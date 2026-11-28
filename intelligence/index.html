@@ -62,7 +62,7 @@ const schemas={
  finance:{title:'Финансовая операция',fields:[['date','Дата','date',true],['kind','Тип операции','select',['Доход','Расход']],['category','Категория','text'],['amount','Сумма (USD)','number',true],['description','Описание','text'],['project','Связанный проект','text'],['source','Источник / подтверждение','text']]}
 };
 
-function go(v){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id==='view-'+v));document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('active',x.dataset.view===v));$('pageTitle').textContent=titles[v][0];$('pageSub').textContent=titles[v][1];if(v==='market'){}}
+function go(id){const el=$(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-scroll]');if(b)go(b.dataset.scroll);});
 
 function table(id,heads,rows){$(id).innerHTML=rows.length?'<table class="data"><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'<th></th></tr></thead><tbody>'+rows.join('')+'</tbody></table>':'<div class="empty">Пока нет записей. Нажми кнопку добавления, чтобы создать первую.</div>'}
