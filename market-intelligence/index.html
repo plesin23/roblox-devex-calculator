@@ -32,7 +32,7 @@ main{width:min(100%,980px);margin:auto}header{display:flex;align-items:center;ga
 (()=> {
 const $=id=>document.getElementById(id);let data=null,active='top-playing-now',country='all';
 const labels={'top-playing-now':'Top Playing Now','most-popular':'Most Popular','top-trending':'Top Trending'};
-const descriptions={'top-playing-now':"Игры по количеству одновременно играющих пользователей (CCU) в чарте Roblox «Сейчас играют».",'most-popular':"Чарт Roblox «Самые популярные». Методика ранжирования определяется Roblox.",'top-trending':"Чарт Roblox «В тренде». Методика ранжирования определяется Roblox."};
+const descriptions={'top-playing-now':"Сколько игроков находится в игре одновременно прямо сейчас. Это показатель текущего онлайна (CCU).",'most-popular':"Игры из текущего чарта Roblox «Самые популярные». Это не рейтинг за всё время существования Roblox: точный период, за который Roblox рассчитывает популярность, в источнике не указан.",'top-trending':"Игры, которые алгоритм Roblox считает набирающими популярность. Чарт помогает замечать растущие игры; точный период и формула расчёта Roblox не раскрывает."};
 const fmt=n=>Number.isFinite(Number(n))?new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(Number(n)):'—';
 function render(){
  if(!data)return;const key=active+'|'+(active==='top-playing-now'?'all':country),entry=data.charts?.[key];$('description').textContent=descriptions[active]+(active==='top-playing-now'&&country!=='all'?' Этот чарт глобальный и не зависит от выбранной страны.':'');
