@@ -44,7 +44,7 @@ async function collect(){
   const metrics=[['Дата создания',date(game.created)],['Последнее обновление',date(game.updated)],['Посещения',fmt(game.visits)],['Текущий онлайн',fmt(game.playing)],['Избранное',fmt(game.favorites)],['Исторический пик CCU',fmt(game.peak)],['Средняя сессия',game.session==null?'Нет данных':String(game.session)],['Universe ID',uid]];
   $('facts').innerHTML=metrics.map(x=>'<div class="metric"><span>'+esc(x[0])+'</span><strong>'+esc(x[1])+'</strong></div>').join('');
   const reportLines=[game.name+' — общая сводка','Разработчик: '+game.creator,'Посещения: '+fmt(game.visits),'Сейчас играют: '+fmt(game.playing),'Избранное: '+fmt(game.favorites),'Исторический пик одновременных игроков: '+fmt(game.peak),'Дата создания: '+date(game.created),'Последнее обновление: '+date(game.updated),'Средняя продолжительность сессии: '+(game.session==null?'Нет данных':String(game.session))];
-  $('report').textContent=reportLines.join('\\n');
+  $('report').textContent=reportLines.join('\n');
   if(raw.errors?.length)status('Снимок загружен, но часть источников завершилась ошибкой: '+raw.errors.join(' · '),'warn');else status('Серверный снимок загружен. Дата сбора: '+(raw.checked_at||'не указана')+'.','ok');
   renderSources();$('bar').style.width='100%';
  }catch(e){status(e.message,'error');$('facts').innerHTML='<div class="empty">Для этой игры серверный снимок пока недоступен.</div>';$('sources').innerHTML='<div class="empty">Источники пока недоступны.</div>'}
