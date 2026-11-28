@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build static, server-collected public analytics snapshots for charted Roblox games."""
-import json, time, urllib.parse, urllib.request
-from datetime import datetime, timezone
+import json, os, time, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 CHARTS = Path("data/market-intelligence.json")
@@ -13,6 +13,30 @@ def get_json(url, timeout=30):
     req=urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=timeout) as response:
         return json.loads(response.read().decode("utf-8"))
+
+def query_average_session(uid, api_key):
+    end=datetime.now(timezone.utc).replace(hour=0,minute=0,second=0,microsecond=0)
+    start=end-timedelta(days=30)
+    body={"metric":"AverageSessionLengthMinutes","granularity":"OneDay",
+          "startTime":start.isoformat().replace("+00:00","Z"),
+          "endTime":end.isoformat().replace("+00:00","Z")}
+    req=urllib.request.Request(
+        f"https://apis.roblox.com/analytics-query-api/v1/universes/{uid}/metrics",
+        data=json.dumps(body).encode("utf-8"),
+        headers={**HEADERS,"Content-Type":"application/json","x-api-key":api_key},
+        method="POST")
+    with urllib.request.urlopen(req,timeout=30) as response:
+        payload=json.loads(response.read().decode("utf-8"))
+    if not payload.get("done",True):
+        return None, "Roblox Analytics returned a long-running operation; polling is not yet implemented"
+    points=[]
+    for series in payload.get("response",{}).get("values",[]):
+        points.extend(series.get("dataPoints",[]))
+    points=[p for p in points if isinstance(p.get("value"),(int,float))]
+    if not points:
+        return None, "Roblox Analytics returned no average-session data for the last 30 days"
+    latest=max(points,key=lambda p:p.get("time",""))
+    return {"value":latest["value"],"time":latest.get("time"),"unit":"minutes","metric":"AverageSessionLengthMinutes"}, None
 
 def main():
     if not CHARTS.exists():
@@ -38,10 +62,20 @@ def main():
         except Exception as e:
             print("Official metadata batch failed:",e)
     total=len(ids)
+    analytics_key=os.environ.get('ROBLOX_ANALYTICS_API_KEY','').strip()
     for n,uid in enumerate(ids,1):
         chart=unique[uid]
         record={"schema_version":1,"universe_id":uid,"checked_at":datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z"),
                 "chart_entry":chart,"robloxGame":metadata.get(uid),"secondary":None,"passes":[],"errors":[]}
+        if analytics_key:
+            try:
+                session, session_error=query_average_session(uid,analytics_key)
+                if session:
+                    record["average_session"]=session
+                elif session_error:
+                    record["errors"].append("Average session: "+session_error)
+            except Exception as e:
+                record["errors"].append("Average session: "+str(e))
         place=chart.get("root_place_id")
         if place:
             url="https://devstack.works/api/game/"+urllib.parse.quote(str(place))
@@ -60,7 +94,7 @@ def main():
         print(f"[{n}/{total}] {uid}: metadata={'yes' if record['robloxGame'] else 'no'}, passes={len(record['passes'])}, errors={len(record['errors'])}")
         time.sleep(0.25)
     index={"schema_version":1,"checked_at":datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z"),
-           "source":"Roblox public charts + official Games API + DevStack + public Game Pass endpoint",
+           "source":"Roblox public charts + official Games API + DevStack + public Game Pass endpoint + Roblox Analytics API when authorized",
            "game_count":total,"universe_ids":ids}
     (OUT/"index.json").write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("Wrote analytics snapshots for",total,"games.")
