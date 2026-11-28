@@ -1,6 +1,6 @@
 # Roblox Intelligence
 
-A unified personal workspace for Roblox market research and game-business operations.
+A focused Roblox market-research workspace.
 
 ## Live app
 
@@ -8,14 +8,13 @@ https://plesin23.github.io/roblox-devex-calculator/intelligence/
 
 ## Modules
 
-- **Overview** — summary counts, recent records and shortcuts.
+- **Overview** — summary of researched games and recent database records.
 - **Market Intelligence** — embeds the existing market dashboard at `/market-intelligence/`.
 - **Game Research** — competitor library with genre, creator, audience metrics, core loop and research notes.
-- **Game Ideas** — idea backlog with demand, competition, retention, monetization and difficulty scoring.
 - **Monetization Research** — observed Game Passes, Developer Products, prices and benefits.
-- **Development Pipeline** — project stages and task list.
-- **Game Analytics** — manual snapshots for the user's own published games.
-- **DevEx & Finance** — embeds the existing DevEx calculator and provides an income/expense ledger.
+- **DevEx & Finance** — embeds the existing DevEx calculator and provides an optional income/expense ledger.
+
+The own-game idea planning, development pipeline, task management and own-game analytics sections are intentionally excluded. This app is focused on researching the Roblox market and recording observations about existing games.
 
 ## Storage and privacy
 
@@ -23,11 +22,11 @@ Version 1 stores user-entered records in the current browser's Local Storage. Da
 
 ## Data quality
 
-- Market Intelligence continues to read its separate scheduled JSON snapshot.
+- Market Intelligence reads its separate scheduled JSON snapshot.
 - The DevEx Calculator continues to use its existing rate-verification workflow.
 - Research and monetization observations are manually entered; public competitor pages do not reveal actual sales.
-- Own-game analytics are manual in this version. A future server-side integration can use Roblox Analytics APIs. Never put Roblox API keys in client-side code.
+- A later version can move records to hosted PostgreSQL to support synchronization and server-side integrations.
 
 ## Architecture
 
-Static frontend on GitHub Pages. Existing market and DevEx tools are embedded rather than rewritten. Workspace records are stored locally in the browser. A later version can move the record model to a hosted PostgreSQL database (for example Supabase) to support synchronization and server-side integrations.
+Static frontend on GitHub Pages. Existing Market Intelligence and DevEx tools are embedded rather than rewritten. Workspace records are stored locally in the browser.
