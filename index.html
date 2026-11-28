@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0f14">
-<title>Roblox DevEx Calculator</title>
+<title>Калькулятор DevEx Roblox</title>
 <style>
 :root{color-scheme:dark;--bg:#0b0f14;--panel:#121922;--line:#293544;--muted:#91a0b1;--text:#edf2f7;--blue:#83baff;--green:#43b581}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#1b2d43 0%,var(--bg) 58%);color:var(--text);font:16px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;justify-content:center;padding:38px 16px}
@@ -12,19 +12,19 @@ main{width:min(100%,590px)}header{display:flex;gap:12px;align-items:center;margi
 .status{margin-top:18px;padding:13px 14px;border:1px solid var(--line);border-radius:11px;background:#0c141c;color:#aab6c4;font-size:12px}.status strong{color:#e6edf5}.status.ok{border-color:#285b48}.status.warn{border-color:#755b2c}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#e3ad4f;margin-right:7px}.ok .dot{background:var(--green)}.details{display:grid;gap:8px;margin-top:17px;padding-top:15px;border-top:1px solid var(--line);font-size:12px;color:#9eacbb}.details b{color:#d9e2ec;font-weight:600}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}footer{text-align:center;color:#6f7d8c;font-size:11px;margin:17px 8px 0}@media(max-width:480px){body{padding:24px 13px}.panel{padding:18px}.result{padding:13px}.value{font-size:17px}h1{font-size:19px}}
 </style></head>
 <body><main>
-<header><div class="logo">R$</div><div><h1>Roblox DevEx Calculator</h1><div class="sub">Estimate the Robux needed for your target payout</div></div></header>
+<header><div class="logo">R$</div><div><h1>Калькулятор DevEx Roblox</h1><div class="sub">Рассчитай, сколько Robux нужно для желаемой выплаты</div></div></header>
 <section class="panel">
-<label for="target">TARGET USD</label><div class="input"><span class="currency">$</span><input id="target" type="number" min="0" step="1" inputmode="decimal" placeholder="1750" autocomplete="off"></div>
-<div class="hint">Enter a target amount in USD. Results update instantly.</div>
+<label for="target">ЦЕЛЕВАЯ СУММА В USD</label><div class="input"><span class="currency">$</span><input id="target" type="number" min="0" step="1" inputmode="decimal" placeholder="1750" autocomplete="off"></div>
+<div class="hint">Введи желаемую сумму в долларах США. Результаты обновляются автоматически.</div>
 <div class="results" aria-live="polite">
-<div class="result primary"><div class="rlabel">Earned Robux<small>Robux you need to earn</small></div><div class="value" id="earned">—</div></div>
-<div class="result"><div class="rlabel">Gross Robux<small>Players spend in your experience</small></div><div class="value" id="gross">—</div></div>
-<div class="result"><div class="rlabel">Estimated DevEx USD<small>Estimated payout before tax</small></div><div class="value" id="payout">—</div></div>
+<div class="result primary"><div class="rlabel">Earned Robux<small>Сколько Robux нужно заработать</small></div><div class="value" id="earned">—</div></div>
+<div class="result"><div class="rlabel">Gross Robux<small>Сколько игроки тратят в твоей игре</small></div><div class="value" id="gross">—</div></div>
+<div class="result"><div class="rlabel">Estimated DevEx USD<small>Ориентировочная выплата до вычета налогов</small></div><div class="value" id="payout">—</div></div>
 </div>
-<div class="actions"><button id="clear" type="button">Clear</button></div>
-<div class="status warn" id="status"><span class="dot"></span><strong id="statusTitle">Loading verified rate…</strong><div id="statusText" style="margin-top:5px">Loading the latest server-checked value.</div></div>
-<div class="details"><div>Standard DevEx rate: <b id="rate">$0.0038 per Earned Robux</b></div><div>Developer share assumption: <b>70%</b> of eligible Robux spent in-experience</div><div>Rate source: <a href="https://create.roblox.com/docs/production/monetization/developer-exchange" target="_blank" rel="noopener">Roblox Creator Hub — Developer Exchange</a></div><div>Server verification: <b id="checkedAt">Not checked yet</b></div></div>
-</section><footer>Excludes taxes, operating costs and Creator Rewards. Actual eligibility and payout are determined by Roblox.</footer>
+<div class="actions"><button id="clear" type="button">Очистить</button></div>
+<div class="status warn" id="status"><span class="dot"></span><strong id="statusTitle">Загрузка проверенного курса…</strong><div id="statusText" style="margin-top:5px">Загрузка последнего значения, проверенного сервером.</div></div>
+<div class="details"><div>Стандартный курс DevEx: <b id="rate">$0.0038 за один Earned Robux</b></div><div>Предполагаемая доля разработчика: <b>70%</b> от подходящих под условия трат Robux внутри игры</div><div>Источник курса: <a href="https://create.roblox.com/docs/production/monetization/developer-exchange" target="_blank" rel="noopener">Roblox Creator Hub — Developer Exchange</a></div><div>Проверка сервером: <b id="checkedAt">Пока не проверено</b></div></div>
+</section><footer>Не учитывает налоги, операционные расходы и Creator Rewards. Фактическое право на вывод и размер выплаты определяет Roblox.</footer>
 </main>
 <script>
 (()=>{const STANDARD_RATE=.0038,SHARE=.70;let rate=STANDARD_RATE;const el=id=>document.getElementById(id);const number=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(n);const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(n);
@@ -40,20 +40,20 @@ async function verify(){
   const checked=new Date(data.checked_at);
   if(!Number.isFinite(checked.getTime()))throw Error('Invalid verification timestamp');
   const ageHours=(Date.now()-checked.getTime())/3600000;
-  el('rate').textContent='$'+rate.toFixed(4)+' per Earned Robux';
+  el('rate').textContent='$'+rate.toFixed(4)+' за один Earned Robux';
   el('checkedAt').textContent=checked.toLocaleString()+' (UTC: '+checked.toISOString()+')';
   if(ageHours>48){
    el('status').className='status warn';el('statusTitle').textContent='Server rate data is stale';
-   el('statusText').textContent='Last successful official-source check: '+checked.toLocaleString()+'. Showing that last verified value; do not treat it as freshly checked.';
+   el('statusText').textContent='Последняя успешная проверка официального источника: '+checked.toLocaleString()+'. Показано последнее проверенное значение; не считай его только что проверенным.';
   }else{
-   el('status').className='status ok';el('statusTitle').textContent='Rate verified from Roblox documentation';
-   el('statusText').textContent='Last server check: '+checked.toLocaleString()+'. Rate data refreshes automatically every 6 hours and can also be refreshed manually in GitHub Actions.';
+   el('status').className='status ok';el('statusTitle').textContent='Курс проверен по документации Roblox';
+   el('statusText').textContent='Последняя проверка сервером: '+checked.toLocaleString()+'. Курс автоматически проверяется каждые 6 часов; также проверку можно запустить вручную через GitHub Actions.';
   }
  }catch(error){
   rate=STANDARD_RATE;
-  el('status').className='status warn';el('statusTitle').textContent='Could not load verified rate data';
-  el('statusText').textContent='Using fallback rate $0.0038. The server check may not have run yet or the data endpoint is unavailable. Check the official Roblox source before relying on this estimate.';
-  el('checkedAt').textContent='Unavailable';
+  el('status').className='status warn';el('statusTitle').textContent='Не удалось загрузить проверенные данные о курсе';
+  el('statusText').textContent='Используется резервный курс $0.0038. Серверная проверка могла ещё не запускаться или источник данных недоступен. Перед тем как полагаться на расчёт, проверь официальный источник Roblox.';
+  el('checkedAt').textContent='Недоступно';
  }
  calc();
 }
