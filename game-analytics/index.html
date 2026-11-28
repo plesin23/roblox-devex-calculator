@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0f14">
+<title>Аналитика игры Roblox</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0f14;--panel:#121a24;--line:#293747;--muted:#91a0b1;--text:#edf2f7;--blue:#8bbcff;--green:#54c58a;--amber:#d9ae62}
+*{box-sizing:border-box}body{margin:0;padding:24px 14px 48px;background:radial-gradient(ellipse at 50% -20%,#1b3048 0%,var(--bg) 58%);color:var(--text);font:15px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:850px;margin:auto}a{color:var(--blue);text-decoration:none}.back{display:inline-block;margin:0 0 18px;font-size:13px}.hero,.section{border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#151e29,#101720);padding:18px;margin-bottom:14px}.hero{display:flex;gap:14px;align-items:center}.cover{width:76px;height:76px;border-radius:14px;background:#1b2938;object-fit:cover}.eyebrow{color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}h1{font-size:23px;line-height:1.2;margin:4px 0}h2{font-size:17px;margin:0 0 14px}.muted{color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{background:#0c141c;border:1px solid #263342;border-radius:11px;padding:11px}.metric span{display:block;color:var(--muted);font-size:11px}.metric strong{display:block;font-size:15px;margin-top:3px;overflow-wrap:anywhere}.description{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;color:#d7e0e9}.status{border:1px solid var(--line);background:#0c141c;padding:12px;border-radius:11px;color:var(--muted);font-size:12px;margin:14px 0}.status.error{border-color:#713d3d}.status.ok{border-color:#285b48}.item{padding:12px 0;border-top:1px solid #263342;display:flex;justify-content:space-between;gap:12px}.item:first-of-type{border-top:0}.item strong{font-size:13px}.price{white-space:nowrap;font-weight:800;color:#d7e8ff}.note{font-size:12px;color:var(--muted)}.pill{display:inline-block;border:1px solid #3b4b5d;border-radius:6px;padding:2px 7px;color:#aab9c8;font-size:10px}.empty{color:var(--muted);font-size:13px;padding:8px 0}.loading{color:var(--blue)}@media(max-width:560px){body{padding:18px 10px 36px}.hero,.section{padding:14px}.cover{width:60px;height:60px}.grid{grid-template-columns:1fr 1fr}h1{font-size:19px}.metric strong{font-size:13px}}
+</style></head>
+<body><main>
+<a class="back" href="../market-intelligence/">← Назад к списку игр</a>
+<div class="hero"><img class="cover" id="cover" alt="" hidden><div><div class="eyebrow">СПРАВОЧНИК ИГРЫ</div><h1 id="title">Загрузка игры…</h1><div class="muted" id="creator"></div><div class="muted" id="gameLink"></div></div></div>
+<div class="status" id="status"><strong class="loading">Собираем публичные данные Roblox…</strong><br>Отчёт формируется по запросу и не сохраняется в приложении.</div>
+<section class="section"><h2>1. Основная информация</h2><div class="grid" id="facts"><div class="metric"><span>Статус</span><strong>Загрузка…</strong></div></div></section>
+<section class="section"><h2>2. Игровой процесс</h2><div id="gameplay"><p class="empty">Получаем описание игры…</p></div></section>
+<section class="section"><h2>3. Монетизация</h2><div id="monetization"><p class="empty">Проверяем публичные предложения…</p></div></section>
+<p class="note">Показываются только сведения, которые удалось получить из публичных источников Roblox. Недоступные данные не заменяются предположениями. Отчёт существует только в текущей вкладке и не записывается в базу приложения.</p>
+</main>
+<script>
+(()=> {
+const q=new URLSearchParams(location.search),uid=q.get('universeId'),place=q.get('placeId'),fallbackName=q.get('name')||'Игра Roblox',fallbackCreator=q.get('creator')||'';
+const $=id=>document.getElementById(id),fmt=n=>n==null||!Number.isFinite(Number(n))?'Нет данных':new Intl.NumberFormat('ru-RU').format(Number(n)),date=s=>s?new Date(s).toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'}):'Нет публичных данных';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function metric(label,value){return '<div class="metric"><span>'+esc(label)+'</span><strong>'+esc(value)+'</strong></div>'}
+function unavailable(msg){return '<p class="empty">'+esc(msg||'Нет публичных данных или Roblox не предоставил доступ к этому разделу.')+'</p>'}
+async function get(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
+async function run(){
+ $('title').textContent=fallbackName;$('creator').textContent=fallbackCreator?'Разработчик: '+fallbackCreator:'';if(!uid){$('status').className='status error';$('status').textContent='В ссылке отсутствует идентификатор игры. Вернитесь к чарту и откройте аналитику ещё раз.';return}
+ const detailsUrl='https://games.roblox.com/v1/games?universeIds='+encodeURIComponent(uid);
+ let game=null,passData=null,fail=[];
+ try{const d=await get(detailsUrl);game=d.data?.[0]||null;if(!game)throw Error('Roblox не вернул карточку игры')}catch(e){fail.push('Основная информация: '+e.message)}
+ try{passData=await get('https://games.roblox.com/v1/games/'+encodeURIComponent(uid)+'/game-passes?limit=100&sortOrder=Asc')}catch(e){fail.push('Game Passes: '+e.message)}
+ if(game){
+  $('title').textContent=game.name||fallbackName;$('creator').textContent='Разработчик: '+(game.creator?.name||fallbackCreator||'Нет данных');
+  $('gameLink').innerHTML='<a href="https://www.roblox.com/games/'+encodeURIComponent(game.rootPlaceId||place||'')+'" target="_blank" rel="noopener">Открыть игру на Roblox ↗</a>';
+  const facts=[['Дата создания',date(game.created)],['Последнее обновление',date(game.updated)],['Посещения',fmt(game.visits)],['Текущий онлайн',fmt(game.playing)],['Избранное',fmt(game.favorited)],['Максимум игроков на сервере',fmt(game.maxPlayers)],['Исторический пик онлайна','Нет в стандартном публичном API'],['Среднее время сессии','Нет в стандартном публичном API']];
+  $('facts').innerHTML=facts.map(x=>metric(x[0],x[1])).join('');
+  const coverUrl='https://thumbnails.roblox.com/v1/games/icons?universeIds='+encodeURIComponent(uid)+'&size=150x150&format=Png&isCircular=false';
+  try{const t=await get(coverUrl),img=t.data?.[0]?.imageUrl;if(img){$('cover').src=img;$('cover').hidden=false}}catch{}
+  $('gameplay').innerHTML='<div class="muted">Описание, опубликованное разработчиком</div>'+(game.description?'<p class="description">'+esc(game.description)+'</p>':unavailable('Разработчик не предоставил публичное описание.'))+'<div class="grid">'+metric('Жанр',game.genre||'Нет данных')+metric('Поджанр',game.genreDescription?.[0]?.name||'Нет данных')+'</div><p class="note">Core Gameplay, Core Loop и причины возвращения игроков не выдаются Roblox как структурированные проверенные показатели. Здесь не генерируются догадки.</p>';
+ }else{
+  $('facts').innerHTML=unavailable('Не удалось получить основную информацию через публичный Roblox API.');
+  $('gameplay').innerHTML=unavailable('Описание и механики недоступны, поскольку Roblox не вернул карточку игры.');
+ }
+ let passes=passData?.data||[];
+ $('monetization').innerHTML='<h3 style="font-size:14px;margin:0 0 8px">Game Passes</h3>'+(passes.length?passes.map(p=>'<div class="item"><div><strong>'+esc(p.name||'Без названия')+'</strong><div class="muted">'+esc(p.description||'Описание не указано')+'</div></div><div class="price">'+(p.price==null?'Цена не указана':fmt(p.price)+' R$')+'</div></div>').join(''):unavailable('Публичный список Game Passes пуст или недоступен.'))+'<div style="height:12px"></div><h3 style="font-size:14px;margin:0 0 8px">Developer Products</h3>'+unavailable('Публичный API не предоставил подтверждённый список Developer Products для этой игры.')+'<div style="height:12px"></div><h3 style="font-size:14px;margin:0 0 8px">Подписки и другие предложения</h3>'+unavailable('Нет подтверждённых публичных данных о подписках и других платных предложениях.');
+ $('status').className=fail.length?'status':'status ok';$('status').innerHTML='<strong>'+(fail.length?'Отчёт сформирован частично':'Публичные данные загружены')+'</strong><br>'+(fail.length?esc(fail.join(' · ')):'Данные получены непосредственно при открытии этой страницы. Отчёт не сохраняется в приложении.');
+}
+run();
+})();
+</script></body></html>
