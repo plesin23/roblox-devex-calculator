@@ -1,36 +1,35 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1017"><meta name="format-detection" content="telephone=no,date=no,address=no,email=no"><title>Roblox — аналитический отчёт</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1017;--panel:#131d28;--line:#29394a;--muted:#9aabba;--text:#edf3f8;--blue:#9bc7ff;--green:#69d2a0;--amber:#e3bd75}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 12px calc(28px + env(safe-area-inset-bottom))}main{max-width:760px;margin:auto}.back-key{display:inline-flex;align-items:center;justify-content:center;width:54px;height:34px;margin:12px 0 16px;padding:0;border:1px solid #3a4a5c;border-radius:7px;background:linear-gradient(180deg,#1b2735,#111a24);box-shadow:inset 0 1px 0 #ffffff12,0 2px 0 #080d13;color:#dce8f5;text-decoration:none;font-size:22px;line-height:1;transform:skewX(-5deg)}.back-key span{transform:skewX(5deg)}.back-key:active{transform:skewX(-5deg) translateY(1px);box-shadow:inset 0 1px 3px #0008}.hero,.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px;margin-bottom:12px}.hero{display:flex;gap:12px;align-items:center}.cover{width:60px;height:60px;object-fit:cover;border-radius:12px;background:#253447}.eyebrow{font-size:10px;letter-spacing:.1em;color:var(--blue);font-weight:800}h1{font-size:20px;line-height:1.25;margin:4px 0}h2{font-size:16px;margin:0 0 11px}.muted,.note{font-size:12px;color:var(--muted)}.status{padding:11px;border:1px solid var(--line);border-radius:10px;margin:12px 0;color:var(--muted);font-size:13px;overflow-wrap:anywhere}.status.ok{border-color:#286348}.status.warn{border-color:#745a2e}.status.error{border-color:#743d3d}.actions{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0}button{width:100%;min-height:46px;padding:11px 14px;border:1px solid #41658d;border-radius:11px;background:#1b3550;color:white;font-size:14px;font-weight:650}button:disabled{opacity:.5}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{background:#0c141d;border:1px solid var(--line);border-radius:10px;padding:10px;min-width:0}.metric span{display:block;color:var(--muted);font-size:11px}.metric strong,.metric strong *,.report,.report *{text-decoration:none!important;-webkit-text-decoration:none!important;text-decoration-line:none!important;-webkit-text-decoration-line:none!important;border-bottom:0!important;box-shadow:none!important} .metric strong{display:block;font-size:14px;overflow-wrap:anywhere;margin-top:3px}.empty{color:var(--muted);font-size:13px}.desc,.report{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.item,.source{padding:10px 0;border-top:1px solid var(--line)}.item{display:flex;justify-content:space-between;gap:10px}.item strong{font-size:13px}.price{white-space:nowrap;font-weight:700}.source a,a{color:var(--blue)}.bar{height:4px;background:#263747;border-radius:5px;overflow:hidden;margin:12px 0}.bar i{display:block;height:100%;width:0;background:var(--blue)}.note{line-height:1.5}@media(min-width:600px){.actions{grid-template-columns:1fr 1fr}}
+:root{color-scheme:dark;--bg:#0b1017;--panel:#131d28;--line:#29394a;--muted:#9aabba;--text:#edf3f8;--blue:#9bc7ff;--green:#69d2a0;--amber:#e3bd75}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 12px calc(28px + env(safe-area-inset-bottom))}main{max-width:760px;margin:auto}.toolbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 16px}.toolbar a,.toolbar button{display:flex;align-items:center;justify-content:center;min-width:0;min-height:42px;padding:9px 10px;border:1px solid #41658d;border-radius:9px;background:#1b3550;color:white;text-decoration:none;text-align:center;font-size:13px;font-weight:650}.toolbar a{border-color:#3a4a5c;background:linear-gradient(180deg,#1b2735,#111a24);color:#dce8f5}.toolbar button:disabled{opacity:.5}.hero,.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px;margin-bottom:12px}.hero{display:flex;gap:12px;align-items:center}.cover{width:60px;height:60px;object-fit:cover;border-radius:12px;background:#253447}.eyebrow{font-size:10px;letter-spacing:.1em;color:var(--blue);font-weight:800}h1{font-size:20px;line-height:1.25;margin:4px 0}h2{font-size:16px;margin:0 0 11px}.muted,.note{font-size:12px;color:var(--muted)}.status{padding:11px;border:1px solid var(--line);border-radius:10px;margin:12px 0;color:var(--muted);font-size:13px;overflow-wrap:anywhere}.status.ok{border-color:#286348}.status.warn{border-color:#745a2e}.status.error{border-color:#743d3d}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{background:#0c141d;border:1px solid var(--line);border-radius:10px;padding:10px;min-width:0}.metric span{display:block;color:var(--muted);font-size:11px}.metric strong,.metric strong *,.report,.report *{text-decoration:none!important;-webkit-text-decoration:none!important;text-decoration-line:none!important;-webkit-text-decoration-line:none!important;border-bottom:0!important;box-shadow:none!important}.metric strong{display:block;font-size:14px;overflow-wrap:anywhere;margin-top:3px}.empty{color:var(--muted);font-size:13px}.desc,.report{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.item,.source{padding:10px 0;border-top:1px solid var(--line)}.item{display:flex;justify-content:space-between;gap:10px}.item strong{font-size:13px}.price{white-space:nowrap;font-weight:700}.source a,a{color:var(--blue)}.bar{height:4px;background:#263747;border-radius:5px;overflow:hidden;margin:12px 0}.bar i{display:block;height:100%;width:0;background:var(--blue)}.note{line-height:1.5}@media(max-width:360px){.toolbar{grid-template-columns:1fr}.toolbar a,.toolbar button{min-height:40px}}
 </style></head><body><main>
-<a class="back-key" href="../market-intelligence/" aria-label="Назад к списку игр"><span>←</span></a>
+<nav class="toolbar" aria-label="Действия">
+<a href="../market-intelligence/">← Назад к списку</a>
+<button id="refresh" type="button">Обновить данные</button>
+</nav>
 <div class="hero"><img class="cover" id="cover" alt="" hidden><div><div class="eyebrow">ROBLOX INTELLIGENCE</div><h1 id="title">Аналитический отчёт по игре</h1><div class="muted" id="creator">Публичные данные и проверяемые источники</div><div class="muted" id="gameLink"></div></div></div>
 <div class="status" id="status">Публичная информация об игре и ссылки на источники.</div>
-<div class="actions"><button id="collect" type="button">Обновить данные</button></div>
 <div class="bar"><i id="bar"></i></div>
 <section class="panel"><h2>Общая информация</h2><div class="grid" id="facts"><div class="empty">Ожидается сбор данных.</div></div></section>
 <section class="panel"><h2>Отчёт</h2><div id="report" class="desc empty">Отчёт появится автоматически после загрузки данных.</div></section>
 <section class="panel"><h2>Источники</h2><div id="sources" class="empty">Появятся после сбора данных.</div></section>
-
 </main>
 <script>
 const $=id=>document.getElementById(id),q=new URLSearchParams(location.search),uid=q.get('universeId')||'',place=q.get('placeId')||'',fallback=q.get('name')||'Roblox experience';
+const workflowUrl='https://github.com/plesin23/roblox-devex-calculator/actions/workflows/refresh-market-intelligence.yml';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=v=>v==null||v===''||!Number.isFinite(Number(v))?'Нет данных':new Intl.NumberFormat('ru-RU').format(Number(v));
 const date=v=>v?v.length?new Date(v).toLocaleDateString('ru-RU'):'Нет данных':'Нет данных';
 const get=(o,paths)=>{for(const p of paths){const v=p.split('.').reduce((x,k)=>x==null?undefined:x[k],o);if(v!=null)return v}return null};
 let raw={},game={},sources=[];
 function status(t,type=''){ $('status').className='status '+type;$('status').textContent=t}
-async function fetchJson(url){let directError;try{const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);return await res.json()}catch(e){directError=e}if(/^https:\/\/(games|apis|robloxgamestats)\.roblox\.com|^https:\/\/robloxgamestats\.com/.test(url)){try{const res=await fetch('https://proxy.cors.dev/'+url,{cache:'no-store'});if(!res.ok)throw Error('proxy HTTP '+res.status);return await res.json()}catch(e){throw Error('прямой запрос: '+directError.message+'; CORS-прокси: '+e.message)}}throw directError}
-function addSource(name,url,detail){sources.push({name,url,detail})}
-function renderSources(){$('sources').innerHTML=sources.map(s=>'<div class="source"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name)+'</a><div class="muted">'+esc(s.detail)+'</div></div>').join('')}
 async function collect(){
  if(!uid){status('В ссылке нет Universe ID. Откройте аналитику из списка рыночных чартов.','error');return}
- $('collect').disabled=true;$('bar').style.width='15%';sources=[];raw={};
+ $('bar').style.width='15%';sources=[];raw={};
  try{
-  status('Загружаю заранее собранный сервером снимок…');
+  status('Загружаю последний серверный снимок…');
   const response=await fetch('../data/game-analytics/'+encodeURIComponent(uid)+'.json?ts='+Date.now(),{cache:'no-store'});
-  if(!response.ok)throw Error('Снимок для этой игры пока не создан (HTTP '+response.status+'). Запустите или дождитесь ежечасного обновления коллектора.');
+  if(!response.ok)throw Error('Снимок для этой игры пока не создан (HTTP '+response.status+').');
   raw=await response.json();
   if(String(raw.universe_id)!==String(uid))throw Error('ID игры в снимке не совпадает с запрошенным.');
   if(raw.robloxGame)addSource('Roblox — официальная карточка игры','https://games.roblox.com/v1/games?universeIds='+encodeURIComponent(uid),'Официальные публичные сведения Roblox');
@@ -43,13 +42,16 @@ async function collect(){
   const image=chart.icon_url||get(a,['iconUrl','thumbnailUrl'])||get(b,['iconUrl','thumbnailUrl']);if(image){$('cover').src=image;$('cover').hidden=false}
   const metrics=[['Дата создания',date(game.created)],['Последнее обновление',date(game.updated)],['Посещения',fmt(game.visits)],['Текущий онлайн',fmt(game.playing)],['Избранное',fmt(game.favorites)],['Исторический пик CCU',fmt(game.peak)],['Средняя сессия',game.session==null?'Нет данных':String(game.session)],['Universe ID',uid]];
   $('facts').innerHTML=metrics.map(x=>'<div class="metric"><span>'+esc(x[0])+'</span><strong>'+esc(x[1])+'</strong></div>').join('');
-  const reportLines=[game.name+' — общая сводка','Разработчик: '+game.creator,'Посещения: '+fmt(game.visits),'Сейчас играют: '+fmt(game.playing),'Избранное: '+fmt(game.favorites),'Исторический пик одновременных игроков: '+fmt(game.peak),'Дата создания: '+date(game.created),'Последнее обновление: '+date(game.updated),'Средняя продолжительность сессии: '+(game.session==null?'Нет данных':String(game.session))];
-  $('report').textContent=reportLines.join('\n');
+  $('report').textContent=[game.name+' — общая сводка','Разработчик: '+game.creator,'Посещения: '+fmt(game.visits),'Сейчас играют: '+fmt(game.playing),'Избранное: '+fmt(game.favorites),'Исторический пик одновременных игроков: '+fmt(game.peak),'Дата создания: '+date(game.created),'Последнее обновление: '+date(game.updated),'Средняя продолжительность сессии: '+(game.session==null?'Нет данных':String(game.session))].join('\n');
   if(raw.errors?.length)status('Снимок загружен, но часть источников завершилась ошибкой: '+raw.errors.join(' · '),'warn');else status('Серверный снимок загружен. Дата сбора: '+(raw.checked_at||'не указана')+'.','ok');
   renderSources();$('bar').style.width='100%';
  }catch(e){status(e.message,'error');$('facts').innerHTML='<div class="empty">Для этой игры серверный снимок пока недоступен.</div>';$('sources').innerHTML='<div class="empty">Источники пока недоступны.</div>'}
- finally{$('collect').disabled=false}
 }
-$('collect').addEventListener('click',()=>{location.href='../market-intelligence/'});
+function addSource(name,url,detail){sources.push({name,url,detail})}
+function renderSources(){$('sources').innerHTML=sources.map(s=>'<div class="source"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name)+'</a><div class="muted">'+esc(s.detail)+'</div></div>').join('')}
+$('refresh').addEventListener('click',()=>{
+ status('Чтобы запустить новый сбор, откройте GitHub Actions и нажмите Run workflow → Run workflow. После завершения вернитесь сюда и обновите страницу.','warn');
+ window.open(workflowUrl,'_blank','noopener');
+});
 if(uid||place)collect();
 </script></body></html>
