@@ -9,10 +9,7 @@
 <div class="actions"><button id="collect">Обновить данные</button></div>
 <div class="bar"><i id="bar"></i></div>
 <section class="panel"><h2>1. Основная информация</h2><div class="grid" id="facts"><div class="empty">Ожидается сбор данных.</div></div></section>
-<section class="panel"><h2>2. Игровой процесс</h2><div id="gameplay" class="empty">Пока нет данных.</div></section>
-<section class="panel"><h2>3. Монетизация</h2><div id="monetization" class="empty">Пока нет данных.</div></section>
-<section class="panel"><h2>4. Сформированный отчёт</h2><div id="analysis" class="report empty">После сбора данных нажмите «Сформировать отчёт».</div></section>
-<section class="panel"><h2>5. Источники</h2><div id="sources" class="empty">Появятся после сбора данных.</div></section>
+<section class="panel"><h2>2. Источники</h2><div id="sources" class="empty">Появятся после сбора данных.</div></section>
 
 </main>
 <script>
@@ -46,23 +43,10 @@ async function collect(){
   const image=chart.icon_url||get(a,['iconUrl','thumbnailUrl'])||get(b,['iconUrl','thumbnailUrl']);if(image){$('cover').src=image;$('cover').hidden=false}
   const metrics=[['Дата создания',date(game.created)],['Последнее обновление',date(game.updated)],['Посещения',fmt(game.visits)],['Текущий онлайн',fmt(game.playing)],['Избранное',fmt(game.favorites)],['Исторический пик CCU',fmt(game.peak)],['Средняя сессия',game.session==null?'Нет данных':String(game.session)],['Universe ID',uid]];
   $('facts').innerHTML=metrics.map(x=>'<div class="metric"><span>'+esc(x[0])+'</span><strong>'+esc(x[1])+'</strong></div>').join('');
-  $('gameplay').innerHTML=game.description?'<div class="muted">Описание из официальной карточки Roblox/API</div><p class="desc">'+esc(game.description)+'</p>':'Описание игры отсутствует в сохранённом ответе источника. Механики, core loop и причины возвращения не подтверждены.';
-  const passes=Array.isArray(raw.passes)?raw.passes:[];
-  $('monetization').innerHTML=passes.length?passes.map(p=>'<div class="item"><div><strong>'+esc(p.name||p.displayName||'Без названия')+'</strong><div class="muted">'+esc(p.description||'Описание не указано')+'</div></div><div class="price">'+(p.price==null?'Цена неизвестна':fmt(p.price)+' R$')+'</div></div>').join(''):'Game Passes не вернулись из публичного endpoint. Это не доказывает, что их нет. Developer Products и подписки этим сборщиком пока не проверяются.';
   if(raw.errors?.length)status('Снимок загружен, но часть источников завершилась ошибкой: '+raw.errors.join(' · '),'warn');else status('Серверный снимок загружен. Дата сбора: '+(raw.checked_at||'не указана')+'.','ok');
   renderSources();$('bar').style.width='100%';
- }catch(e){status(e.message,'error');$('facts').innerHTML='<div class="empty">Для этой игры серверный снимок пока недоступен.</div>';$('sources').innerHTML='<div class="empty">Источники пока недоступны.</div>'}
  finally{$('collect').disabled=false}
-}
-function makeReport(){
  if(!Object.keys(raw).length){status('Сначала соберите данные.','warn');return}
- const lines=['ИГРА: '+game.name,'РАЗРАБОТЧИК: '+game.creator,'','1. ОСНОВНАЯ ИНФОРМАЦИЯ','Дата создания: '+date(game.created),'Последнее обновление: '+date(game.updated),'Посещения: '+fmt(game.visits),'Текущий онлайн: '+fmt(game.playing),'Избранное: '+fmt(game.favorites),'Исторический пик CCU: '+fmt(game.peak),'Средняя сессия: '+(game.session??'Нет данных'),'','2. ИГРОВОЙ ПРОЦЕСС',game.description||'Описание в источниках не найдено. Механики и игровой цикл не установлены.','','3. МОНЕТИЗАЦИЯ'];
- const a=raw.stats?.game||raw.stats?.data||raw.stats||{},passes=raw.passes?.length?raw.passes:(get(a,['gamePasses','gamepasses','passes'])||[]);
- if(Array.isArray(passes)&&passes.length)passes.forEach(p=>lines.push((p.name||p.displayName||'Без названия')+' — '+(p.price==null?'цена неизвестна':p.price+' Robux')+'; '+(p.description||'описание не указано')));
- else lines.push('Game Passes не вернулись из публичного API. Это может быть ограничением доступа, а не отсутствием пропусков. Developer Products и подписки требуют отдельного источника/авторизации и пока не проверены.');
- lines.push('','4. ОГРАНИЧЕНИЯ',...(raw.errors?.length?raw.errors.map(x=>'Ошибка источника: '+x):['Часть показателей может отсутствовать в API. Отсутствие значения не означает нулевое значение.']), '','Это автоматическая сводка полученных полей, а не вывод языковой модели.');
- $('analysis').textContent=lines.join('\n');$('bar').style.width='100%';status('Отчёт сформирован на устройстве. Данные не отправлялись в ИИ-сервис.','ok');
-}
 $('collect').addEventListener('click',collect);
 if(uid||place)collect();
 </script></body></html>
