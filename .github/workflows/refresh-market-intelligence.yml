@@ -1,6 +1,12 @@
 name: Refresh Roblox Market Intelligence
 
 on:
+  push:
+    paths:
+      - "scripts/update_market_intelligence.py"
+      - "scripts/update_game_analytics.py"
+      - "game-analytics/index.html"
+      - ".github/workflows/refresh-market-intelligence.yml"
   schedule:
     - cron: "23 * * * *"
   workflow_dispatch:
