@@ -1,0 +1,34 @@
+name: Refresh Roblox Market Intelligence
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-market-intelligence
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Collect Roblox charts
+        run: python3 scripts/update_market_intelligence.py
+      - name: Commit hourly snapshot
+        run: |
+          if git diff --quiet -- data/market-intelligence.json; then
+            echo "Snapshot unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/market-intelligence.json
+          git commit -m "Refresh Roblox market intelligence snapshot"
+          git push
