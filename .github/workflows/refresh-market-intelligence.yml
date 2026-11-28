@@ -23,12 +23,12 @@ jobs:
         run: python3 scripts/update_market_intelligence.py
       - name: Build game analytics snapshots\n        run: python3 scripts/update_game_analytics.py\n      - name: Commit hourly snapshot
         run: |
-          if git diff --quiet -- data/market-intelligence.json; then
+          if git diff --quiet -- data/market-intelligence.json data/game-analytics/; then
             echo "Snapshot unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/market-intelligence.json
+          git add data/market-intelligence.json data/game-analytics/
           git commit -m "Refresh Roblox market intelligence snapshot"
           git push
