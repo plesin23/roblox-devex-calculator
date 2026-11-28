@@ -6,10 +6,11 @@
 <a class="back" href="../market-intelligence/">← Назад к списку игр</a>
 <div class="hero"><img class="cover" id="cover" alt="" hidden><div><div class="eyebrow">ROBLOX INTELLIGENCE</div><h1 id="title">Аналитический отчёт по игре</h1><div class="muted" id="creator">Публичные данные и проверяемые источники</div><div class="muted" id="gameLink"></div></div></div>
 <div class="status" id="status">Публичная информация об игре и ссылки на источники.</div>
-<div class="actions"><button id="collect">Обновить данные</button></div>
+<div class="actions"><button id="collect" type="button">Обновить данные</button></div>
 <div class="bar"><i id="bar"></i></div>
-<section class="panel"><h2>1. Основная информация</h2><div class="grid" id="facts"><div class="empty">Ожидается сбор данных.</div></div></section>
-<section class="panel"><h2>2. Источники</h2><div id="sources" class="empty">Появятся после сбора данных.</div></section>
+<section class="panel"><h2>Общая информация</h2><div class="grid" id="facts"><div class="empty">Ожидается сбор данных.</div></div></section>
+<section class="panel"><h2>Отчёт</h2><div id="report" class="desc empty">Отчёт появится автоматически после загрузки данных.</div></section>
+<section class="panel"><h2>Источники</h2><div id="sources" class="empty">Появятся после сбора данных.</div></section>
 
 </main>
 <script>
@@ -42,11 +43,13 @@ async function collect(){
   const image=chart.icon_url||get(a,['iconUrl','thumbnailUrl'])||get(b,['iconUrl','thumbnailUrl']);if(image){$('cover').src=image;$('cover').hidden=false}
   const metrics=[['Дата создания',date(game.created)],['Последнее обновление',date(game.updated)],['Посещения',fmt(game.visits)],['Текущий онлайн',fmt(game.playing)],['Избранное',fmt(game.favorites)],['Исторический пик CCU',fmt(game.peak)],['Средняя сессия',game.session==null?'Нет данных':String(game.session)],['Universe ID',uid]];
   $('facts').innerHTML=metrics.map(x=>'<div class="metric"><span>'+esc(x[0])+'</span><strong>'+esc(x[1])+'</strong></div>').join('');
+  const reportLines=[game.name+' — общая сводка','Разработчик: '+game.creator,'Посещения: '+fmt(game.visits),'Сейчас играют: '+fmt(game.playing),'Избранное: '+fmt(game.favorites),'Исторический пик одновременных игроков: '+fmt(game.peak),'Дата создания: '+date(game.created),'Последнее обновление: '+date(game.updated),'Средняя продолжительность сессии: '+(game.session==null?'Нет данных':String(game.session))];
+  $('report').textContent=reportLines.join('\\n');
   if(raw.errors?.length)status('Снимок загружен, но часть источников завершилась ошибкой: '+raw.errors.join(' · '),'warn');else status('Серверный снимок загружен. Дата сбора: '+(raw.checked_at||'не указана')+'.','ok');
   renderSources();$('bar').style.width='100%';
  }catch(e){status(e.message,'error');$('facts').innerHTML='<div class="empty">Для этой игры серверный снимок пока недоступен.</div>';$('sources').innerHTML='<div class="empty">Источники пока недоступны.</div>'}
  finally{$('collect').disabled=false}
 }
-$('collect').addEventListener('click',collect);
+$('collect').addEventListener('click',()=>{location.href='../market-intelligence/'});
 if(uid||place)collect();
 </script></body></html>
