@@ -23,7 +23,7 @@ const date=v=>v?v.length?new Date(v).toLocaleDateString('ru-RU'):'Нет дан�
 const get=(o,paths)=>{for(const p of paths){const v=p.split('.').reduce((x,k)=>x==null?undefined:x[k],o);if(v!=null)return v}return null};
 let raw={},game={},sources=[];
 function status(t,type=''){ $('status').className='status '+type;$('status').textContent=t}
-async function fetchJson(url){const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);return res.json()}
+async function fetchJson(url){let directError;try{const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);return await res.json()}catch(e){directError=e}if(/^https:\/\/(games|apis|robloxgamestats)\.roblox\.com|^https:\/\/robloxgamestats\.com/.test(url)){try{const res=await fetch('https://proxy.cors.dev/'+url,{cache:'no-store'});if(!res.ok)throw Error('proxy HTTP '+res.status);return await res.json()}catch(e){throw Error('прямой запрос: '+directError.message+'; CORS-прокси: '+e.message)}}throw directError}
 function addSource(name,url,detail){sources.push({name,url,detail})}
 function renderSources(){$('sources').innerHTML=sources.map(s=>'<div class="source"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name)+'</a><div class="muted">'+esc(s.detail)+'</div></div>').join('')}
 async function collect(){
