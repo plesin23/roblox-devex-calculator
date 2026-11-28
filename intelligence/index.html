@@ -28,57 +28,21 @@
 
 <body>
 <div class="shell"><main class="main">
-<header class="top"><div><h1>Игровой обозреватель</h1><p>Исследование Roblox-игр, рынка и способов монетизации — в одном месте.</p></div><div class="topright"><span class="pill" id="saveState">Данные в этом браузере</span><button class="btn secondary" id="exportBtn">Экспорт базы</button></div></header>
+<header class="top"><div><h1>Игровой обозреватель</h1><p>Два инструмента для изучения рынка Roblox и расчёта DevEx.</p></div></header>
 <section id="view-dashboard">
-<div class="home-menu" aria-label="Разделы приложения">
-<button class="menu-button" data-scroll="view-market"><span class="menu-icon">◈</span><span class="menu-copy"><strong>Roblox Intelligence</strong><small>Мониторинг рынка, популярные и растущие игры</small></span><span class="menu-arrow">›</span></button>
-<button class="menu-button" data-scroll="view-monetization"><span class="menu-icon">◇</span><span class="menu-copy"><strong>Исследование монетизации</strong><small>Game Pass, Developer Products и цены</small></span><span class="menu-arrow">›</span></button>
-<button class="menu-button" data-scroll="view-calculator"><span class="menu-icon">↗</span><span class="menu-copy"><strong>Калькулятор DevEx</strong><small>Расчёт Robux и примерной выплаты в USD</small></span><span class="menu-arrow">›</span></button>
-<button class="menu-button" data-scroll="view-finance"><span class="menu-icon">$</span><span class="menu-copy"><strong>Финансы</strong><small>Учёт доходов и расходов</small></span><span class="menu-arrow">›</span></button>
+<div class="home-menu" aria-label="Инструменты">
+<button class="menu-button" data-scroll="view-market"><span class="menu-icon">◈</span><span class="menu-copy"><strong>Roblox Intelligence</strong><small>Популярные игры, тренды и мониторинг рынка</small></span><span class="menu-arrow">›</span></button>
+<button class="menu-button" data-scroll="view-calculator"><span class="menu-icon">↗</span><span class="menu-copy"><strong>Калькулятор DevEx</strong><small>Расчёт Earned Robux и примерной выплаты в USD</small></span><span class="menu-arrow">›</span></button>
 </div></section>
 <section class="view section-card" id="view-market"><div class="sectionhead"><div><h2>Roblox Intelligence</h2><p>Мониторинг популярности игр и динамики рынка</p></div><a class="btn secondary" href="https://www.roblox.com/charts" target="_blank" rel="noopener">Чарты Roblox ↗</a></div><div class="iframebox"><iframe src="../market-intelligence/" title="Мониторинг рынка Roblox" loading="lazy"></iframe></div></section>
-<section class="view section-card" id="view-monetization"><div class="sectionhead"><div><h2>Исследование монетизации</h2><p>Товары, цены и модели монетизации изученных игр</p></div><button class="btn" data-add="monetization">+ Добавить</button></div><div class="tablewrap" id="monetizationTable"></div></section>
 <section class="view section-card" id="view-calculator"><div class="sectionhead"><div><h2>Калькулятор DevEx</h2><p>Сколько Earned Robux нужно для желаемой выплаты</p></div><a class="btn secondary" href="../" target="_blank">Открыть отдельно ↗</a></div><div class="iframebox"><iframe src="../" title="Калькулятор DevEx Roblox" loading="lazy"></iframe></div></section>
-<section class="view section-card" id="view-finance"><div class="sectionhead"><div><h2>Финансовый журнал</h2><p>Учёт фактических доходов и расходов</p></div><button class="btn" data-add="finance">+ Добавить</button></div><div class="grid"><div class="card metric"><small>Доходы</small><strong id="fIncome">$0</strong></div><div class="card metric"><small>Расходы</small><strong id="fExpenses">$0</strong></div><div class="card metric"><small>Баланс</small><strong id="fNet">$0</strong></div><div class="card metric"><small>Цель на месяц</small><strong>$1,750</strong></div></div><div class="sectionhead"><div><h2>Операции</h2><p>Фактические суммы в USD</p></div></div><div class="tablewrap" id="financeTable"></div></section>
-<p class="footnote">Записи базы хранятся в памяти браузера на этом устройстве. Регулярно экспортируй резервную копию.</p>
 </main></div>
-<div class="modal" id="modal"><div class="dialog"><div class="dialoghead"><h3 id="modalTitle">Новая запись</h3><button class="btn secondary tiny" id="closeModal">Закрыть</button></div><form id="recordForm"><div class="formgrid" id="formFields"></div><div class="formactions"><button type="button" class="btn secondary" id="cancelModal">Отмена</button><button class="btn" type="submit">Сохранить запись</button></div></form></div></div>
 <script>
-(()=> {
-const KEY='roblox-intelligence-v1';
-const empty={monetization:[],finance:[]};
-let db=load(),editing=null,currentType=null;
-function load(){try{const saved=JSON.parse(localStorage.getItem(KEY)||'{}');return {monetization:saved.monetization||[],finance:saved.finance||[]}}catch(e){return {monetization:[],finance:[]}}}
-function save(){localStorage.setItem(KEY,JSON.stringify(db));$('saveState').textContent='Сохранено в браузере';renderAll()}
-const $=id=>document.getElementById(id);
-const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(Number(n)||0);
-const num=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:1}).format(Number(n)||0);
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const schemas={
- monetization:{title:'Элемент монетизации',fields:[['game','Название игры','text',true],['item','Название товара / пропуска','text',true],['type','Тип','select',['Game Pass','Developer Product','Подписка','Другое']],['price','Цена (Robux)','number'],['repeatable','Можно покупать повторно?','select',['Да','Нет','Неизвестно']],['benefit','Преимущество для игрока','textarea'],['observation','Заметки / источник','textarea']]},
- finance:{title:'Финансовая операция',fields:[['date','Дата','date',true],['kind','Тип операции','select',['Доход','Расход']],['category','Категория','text'],['amount','Сумма (USD)','number',true],['description','Описание','text'],['project','Связанный проект','text'],['source','Источник / подтверждение','text']]}
-};
-
-function go(id){const el=$(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-scroll]');if(b)go(b.dataset.scroll);});
-
-function table(id,heads,rows){$(id).innerHTML=rows.length?'<table class="data"><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'<th></th></tr></thead><tbody>'+rows.join('')+'</tbody></table>':'<div class="empty">Пока нет записей. Нажми кнопку добавления, чтобы создать первую.</div>'}
-function action(type,id){return '<td><div class="actions"><button class="btn secondary tiny" data-edit="'+type+'" data-id="'+id+'">Изменить</button><button class="btn danger tiny" data-delete="'+type+'" data-id="'+id+'">×</button></div></td>'}
-function rows(type,mapper){return db[type].map(r=>'<tr>'+mapper(r)+action(type,r.id)+'</tr>')}
-function renderAll(){
- const inc=db.finance.filter(x=>x.kind==='Доход').reduce((s,x)=>s+(+x.amount||0),0),out=db.finance.filter(x=>x.kind==='Расход').reduce((s,x)=>s+(+x.amount||0),0);
- table('monetizationTable',['Игра','Товар','Тип','Цена','Повторная покупка','Преимущество'],rows('monetization',r=>'<td>'+esc(r.game)+'</td><td><b>'+esc(r.item)+'</b></td><td>'+esc(r.type)+'</td><td>'+num(r.price)+' R$</td><td>'+esc(r.repeatable)+'</td><td>'+esc(r.benefit)+'</td>'));
- $('fIncome').textContent=money(inc);$('fExpenses').textContent=money(out);$('fNet').textContent=money(inc-out);
- table('financeTable',['Дата','Тип','Категория','Описание','Проект','Сумма'],rows('finance',r=>'<td>'+esc(r.date)+'</td><td>'+esc(r.kind)+'</td><td>'+esc(r.category)+'</td><td>'+esc(r.description)+'</td><td>'+esc(r.project)+'</td><td>'+money(r.amount)+'</td>'));
-
-}
-function openForm(type,id){currentType=type;editing=id||null;const schema=schemas[type];const rec=id?db[type].find(x=>x.id===id):{};$('modalTitle').textContent=(id?'Изменить: ':'Добавить: ')+schema.title;$('formFields').innerHTML=schema.fields.map(f=>{const [key,label,kind,required,opts]=f;let input='';const val=rec?.[key]??'';if(kind==='textarea')input='<textarea name="'+key+'">'+esc(val)+'</textarea>';else if(kind==='select')input='<select name="'+key+'">'+opts.map(o=>'<option '+(val===o?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select>';else input='<input name="'+key+'" type="'+kind+'" value="'+esc(val)+'" '+(required?'required':'')+' '+(kind==='number'?'step="any"':'')+'>';return '<div class="field '+(kind==='textarea'?'span2':'')+'"><label>'+esc(label)+(required?' *':'')+'</label>'+input+'</div>'}).join('');$('modal').classList.add('open')}
-function close(){ $('modal').classList.remove('open');}
-document.addEventListener('click',e=>{const add=e.target.closest('[data-add]'),edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');if(add)openForm(add.dataset.add);if(edit)openForm(edit.dataset.edit,edit.dataset.id);if(del&&confirm('Удалить эту запись?')){db[del.dataset.delete]=db[del.dataset.delete].filter(x=>x.id!==del.dataset.id);save()}});
-$('closeModal').onclick=$('cancelModal').onclick=close;
-$('recordForm').addEventListener('submit',e=>{e.preventDefault();const obj=Object.fromEntries(new FormData(e.target).entries());if(editing){const i=db[currentType].findIndex(x=>x.id===editing);db[currentType][i]={...db[currentType][i],...obj}}else db[currentType].push({id:crypto.randomUUID(),createdAt:new Date().toISOString(),...obj});save();close()});
-$('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),...db},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='roblox-intelligence-backup.json';a.click();URL.revokeObjectURL(a.href)};
-renderAll();
-})();
+document.addEventListener('click',e=>{
+ const button=e.target.closest('[data-scroll]');
+ if(!button)return;
+ const section=document.getElementById(button.dataset.scroll);
+ if(section)section.scrollIntoView({behavior:'smooth',block:'start'});
+});
 </script>
 </body></html>
