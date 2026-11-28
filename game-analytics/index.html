@@ -5,15 +5,15 @@
 </style></head><body><main>
 <a class="back" href="../market-intelligence/">← Назад к списку игр</a>
 <div class="hero"><img class="cover" id="cover" alt="" hidden><div><div class="eyebrow">ROBLOX INTELLIGENCE</div><h1 id="title">Аналитический отчёт по игре</h1><div class="muted" id="creator">Публичные данные и проверяемые источники</div><div class="muted" id="gameLink"></div></div></div>
-<div class="status" id="status">Страница рассчитана на мобильный браузер. Сначала соберите данные, затем сформируйте отчёт. Загрузка ИИ-модели и WebGPU не требуются.</div>
-<div class="actions"><button id="collect">1. Собрать публичные данные</button><button id="report" disabled>2. Сформировать отчёт</button></div>
+<div class="status" id="status">Публичная информация об игре и ссылки на источники.</div>
+<div class="actions"><button id="collect">Обновить данные</button></div>
 <div class="bar"><i id="bar"></i></div>
 <section class="panel"><h2>1. Основная информация</h2><div class="grid" id="facts"><div class="empty">Ожидается сбор данных.</div></div></section>
 <section class="panel"><h2>2. Игровой процесс</h2><div id="gameplay" class="empty">Пока нет данных.</div></section>
 <section class="panel"><h2>3. Монетизация</h2><div id="monetization" class="empty">Пока нет данных.</div></section>
 <section class="panel"><h2>4. Сформированный отчёт</h2><div id="analysis" class="report empty">После сбора данных нажмите «Сформировать отчёт».</div></section>
 <section class="panel"><h2>5. Источники</h2><div id="sources" class="empty">Появятся после сбора данных.</div></section>
-<p class="note">Бесплатный режим без локальной ИИ-модели. Описание игры и Game Passes запрашиваются отдельно у публичных Roblox API, статистика — у подключённых источников. Страница не выполняет самостоятельный поиск по всему интернету и не додумывает отсутствующие сведения. Данные не сохраняются на сервере приложения. Доступность сторонних API зависит от их работы и разрешений браузера.</p>
+
 </main>
 <script>
 const $=id=>document.getElementById(id),q=new URLSearchParams(location.search),uid=q.get('universeId')||'',place=q.get('placeId')||'',fallback=q.get('name')||'Roblox experience';
@@ -28,7 +28,7 @@ function addSource(name,url,detail){sources.push({name,url,detail})}
 function renderSources(){$('sources').innerHTML=sources.map(s=>'<div class="source"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name)+'</a><div class="muted">'+esc(s.detail)+'</div></div>').join('')}
 async function collect(){
  if(!uid){status('В ссылке нет Universe ID. Откройте аналитику из списка рыночных чартов.','error');return}
- $('collect').disabled=true;$('report').disabled=true;$('bar').style.width='15%';sources=[];raw={};
+ $('collect').disabled=true;$('bar').style.width='15%';sources=[];raw={};
  try{
   status('Загружаю заранее собранный сервером снимок…');
   const response=await fetch('../data/game-analytics/'+encodeURIComponent(uid)+'.json?ts='+Date.now(),{cache:'no-store'});
@@ -50,8 +50,8 @@ async function collect(){
   const passes=Array.isArray(raw.passes)?raw.passes:[];
   $('monetization').innerHTML=passes.length?passes.map(p=>'<div class="item"><div><strong>'+esc(p.name||p.displayName||'Без названия')+'</strong><div class="muted">'+esc(p.description||'Описание не указано')+'</div></div><div class="price">'+(p.price==null?'Цена неизвестна':fmt(p.price)+' R$')+'</div></div>').join(''):'Game Passes не вернулись из публичного endpoint. Это не доказывает, что их нет. Developer Products и подписки этим сборщиком пока не проверяются.';
   if(raw.errors?.length)status('Снимок загружен, но часть источников завершилась ошибкой: '+raw.errors.join(' · '),'warn');else status('Серверный снимок загружен. Дата сбора: '+(raw.checked_at||'не указана')+'.','ok');
-  renderSources();$('bar').style.width='70%';$('report').disabled=false;
- }catch(e){status(e.message,'error');$('facts').innerHTML='<div class="empty">Для этой игры серверный снимок пока недоступен.</div>';$('gameplay').textContent='Нет подтверждённых данных.';$('monetization').textContent='Нет подтверждённых данных.'}
+  renderSources();$('bar').style.width='100%';
+ }catch(e){status(e.message,'error');$('facts').innerHTML='<div class="empty">Для этой игры серверный снимок пока недоступен.</div>';$('sources').innerHTML='<div class="empty">Источники пока недоступны.</div>'}
  finally{$('collect').disabled=false}
 }
 function makeReport(){
@@ -63,6 +63,6 @@ function makeReport(){
  lines.push('','4. ОГРАНИЧЕНИЯ',...(raw.errors?.length?raw.errors.map(x=>'Ошибка источника: '+x):['Часть показателей может отсутствовать в API. Отсутствие значения не означает нулевое значение.']), '','Это автоматическая сводка полученных полей, а не вывод языковой модели.');
  $('analysis').textContent=lines.join('\n');$('bar').style.width='100%';status('Отчёт сформирован на устройстве. Данные не отправлялись в ИИ-сервис.','ok');
 }
-$('collect').addEventListener('click',collect);$('report').addEventListener('click',makeReport);
+$('collect').addEventListener('click',collect);
 if(uid||place)collect();
 </script></body></html>
