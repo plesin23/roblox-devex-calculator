@@ -19,10 +19,7 @@
   <button class="active" data-view="dashboard"><span class="ico">▦</span>Overview</button>
   <button data-view="market"><span class="ico">◈</span>Market Intelligence</button>
   <button data-view="research"><span class="ico">⌕</span>Game Research</button>
-  <button data-view="ideas"><span class="ico">✧</span>Game Ideas</button>
   <button data-view="monetization"><span class="ico">◇</span>Monetization</button>
-  <button data-view="development"><span class="ico">⌘</span>Development</button>
-  <button data-view="analytics"><span class="ico">▥</span>Game Analytics</button>
   <button data-view="finance"><span class="ico">$</span>DevEx & Finance</button>
  </nav>
  <div class="sidefoot">Personal workspace · Data stored in this browser</div>
@@ -33,18 +30,13 @@
  <section class="view active" id="view-dashboard">
   <div class="grid">
    <div class="card metric"><small>Games researched</small><strong id="kGames">0</strong><span>Карточки конкурентов</span></div>
-   <div class="card metric"><small>Ideas in pipeline</small><strong id="kIdeas">0</strong><span>Сохранённые концепции</span></div>
-   <div class="card metric"><small>Active projects</small><strong id="kProjects">0</strong><span>Не завершённые проекты</span></div>
    <div class="card metric"><small>Net recorded</small><strong id="kNet">$0</strong><span>Доходы минус расходы</span></div>
   </div>
   <div class="sectionhead"><div><h2>Workspace</h2><p>Основные инструменты и рабочие базы</p></div></div>
   <div class="quickgrid">
    <div class="card quick" data-goto="market"><div class="qicon">◈</div><div><strong>Market Intelligence</strong><small>Рейтинги, страны и рыночные тренды</small></div></div>
    <div class="card quick" data-goto="research"><div class="qicon">⌕</div><div><strong>Game Research</strong><small>Конкуренты, жанры и игровые механики</small></div></div>
-   <div class="card quick" data-goto="ideas"><div class="qicon">✧</div><div><strong>Game Ideas</strong><small>Концепции и коммерческие оценки</small></div></div>
    <div class="card quick" data-goto="monetization"><div class="qicon">◇</div><div><strong>Monetization</strong><small>Магазины, товары и цены</small></div></div>
-   <div class="card quick" data-goto="development"><div class="qicon">⌘</div><div><strong>Development</strong><small>Проекты и задачи</small></div></div>
-   <div class="card quick" data-goto="analytics"><div class="qicon">▥</div><div><strong>Game Analytics</strong><small>Метрики собственных игр</small></div></div>
   </div>
   <div class="sectionhead"><div><h2>Recent activity</h2><p>Последние добавленные записи</p></div></div>
   <div class="card" id="recent"><div class="empty">Пока нет записей. Добавь первую игру, идею или проект.</div></div>
@@ -62,38 +54,9 @@
   <div class="tablewrap" id="researchTable"></div>
  </section>
 
- <section class="view" id="view-ideas">
-  <div class="sectionhead"><div><h2>Idea Backlog</h2><p>Идеи, привязанные к рыночным наблюдениям и конкурентам</p></div><button class="btn" data-add="ideas">+ New idea</button></div>
-  <div class="tablewrap" id="ideasTable"></div>
- </section>
-
  <section class="view" id="view-monetization">
   <div class="sectionhead"><div><h2>Monetization Library</h2><p>Зафиксированные товары и модели монетизации изученных игр</p></div><button class="btn" data-add="monetization">+ Add item</button></div>
   <div class="tablewrap" id="monetizationTable"></div>
- </section>
-
- <section class="view" id="view-development">
-  <div class="sectionhead"><div><h2>Development Pipeline</h2><p>Проекты и задачи производства</p></div><button class="btn" data-add="development">+ Add project</button></div>
-  <div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:14px">
-   <div class="card metric"><small>Planned</small><strong id="pPlanned">0</strong></div><div class="card metric"><small>In progress</small><strong id="pProgress">0</strong></div><div class="card metric"><small>Released</small><strong id="pReleased">0</strong></div>
-  </div>
-  <div class="tablewrap" id="developmentTable"></div>
-  <div class="sectionhead"><div><h2>Tasks</h2><p>Задачи по всем проектам</p></div><button class="btn secondary" data-add="tasks">+ Add task</button></div>
-  <div class="tablewrap" id="tasksTable"></div>
- </section>
-
- <section class="view" id="view-analytics">
-  <div class="sectionhead"><div><h2>Own Game Analytics</h2><p>Ручной журнал метрик собственных игр. Показатели конкурентов сюда не подмешиваются.</p></div><button class="btn" data-add="analytics">+ Add snapshot</button></div>
-  <div class="grid">
-   <div class="card metric"><small>Latest DAU</small><strong id="aDau">—</strong><span>Последний сохранённый снимок</span></div>
-   <div class="card metric"><small>Latest D1 Retention</small><strong id="aD1">—</strong><span>Процент вернувшихся игроков</span></div>
-   <div class="card metric"><small>Latest session</small><strong id="aSession">—</strong><span>Среднее время в минутах</span></div>
-   <div class="card metric"><small>Latest revenue</small><strong id="aRevenue">—</strong><span>Указанная выручка в USD</span></div>
-  </div>
-  <div class="chartplaceholder" style="margin-top:14px">Графики появятся после накопления нескольких датированных снимков.<br>Пока данные вводятся вручную или импортируются из отчётов.</div>
-  <div class="sectionhead"><div><h2>Metric history</h2><p>История показателей по собственным играм</p></div></div>
-  <div class="tablewrap" id="analyticsTable"></div>
-  <div class="notice">Для автоматического импорта потребуется серверная интеграция с Roblox Analytics API. API-ключ нельзя размещать в коде публичной страницы.</div>
  </section>
 
  <section class="view" id="view-finance">
@@ -116,7 +79,7 @@
 <script>
 (()=> {
 const KEY='roblox-intelligence-v1';
-const empty={research:[],ideas:[],monetization:[],development:[],tasks:[],analytics:[],finance:[]};
+const empty={research:[],monetization:[],finance:[]};
 let db=load(),editing=null,currentType=null;
 function load(){try{return {...empty,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){return structuredClone(empty)}}
 function save(){localStorage.setItem(KEY,JSON.stringify(db));$('saveState').textContent='Saved locally';renderAll()}
@@ -126,14 +89,10 @@ const num=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:1}).format(Num
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const schemas={
  research:{title:'Research game',fields:[['name','Game name','text',true],['url','Roblox game URL','url'],['genre','Genre','text'],['subgenre','Subgenre','text'],['creator','Creator / studio','text'],['players','Current players','number'],['visits','Total visits','number'],['favorites','Favorites','number'],['launchDate','Launch date','date'],['loop','Core gameplay loop','textarea'],['monetizationNotes','Monetization observed','textarea'],['hypothesis','Why might it work?','textarea'],['difficulty','Development difficulty','select',['Low','Medium','High']],['notes','Research notes','textarea']]},
- ideas:{title:'Game idea',fields:[['name','Idea name','text',true],['genre','Genre','text'],['audience','Target audience','text'],['coreLoop','Core gameplay loop','textarea'],['retention','Why players return','textarea'],['monetization','Monetization plan','textarea'],['demand','Demand (1–10)','number'],['competition','Competition (1–10; 10 = crowded)','number'],['retentionScore','Retention potential (1–10)','number'],['monetizationScore','Monetization potential (1–10)','number'],['difficulty','Build difficulty (1–10)','number'],['status','Status','select',['Inbox','Researching','Prototype','Selected','Rejected']],['competitors','Competitor game names','text'],['notes','Notes / risks','textarea']]},
  monetization:{title:'Monetization item',fields:[['game','Game name','text',true],['item','Product / pass name','text',true],['type','Type','select',['Game Pass','Developer Product','Subscription','Other']],['price','Price (Robux)','number'],['repeatable','Repeat purchase?','select',['Yes','No','Unknown']],['benefit','Player benefit','textarea'],['observation','Notes / source','textarea']]},
- development:{title:'Development project',fields:[['name','Project name','text',true],['idea','Related idea','text'],['stage','Stage','select',['Research','Validation','Prototype','MVP','Launch','Optimization','Paused','Released','Cancelled']],['priority','Priority','select',['Low','Medium','High','Critical']],['startDate','Start date','date'],['targetDate','Target date','date'],['hours','Hours invested','number'],['url','Project link','url'],['notes','Notes','textarea']]},
- tasks:{title:'Development task',fields:[['title','Task','text',true],['project','Project','text'],['status','Status','select',['Backlog','In progress','Blocked','Done']],['priority','Priority','select',['Low','Medium','High']],['due','Due date','date'],['hours','Estimated hours','number'],['notes','Notes','textarea']]},
- analytics:{title:'Game analytics snapshot',fields:[['game','Own game','text',true],['date','Snapshot date','date',true],['dau','DAU','number'],['d1','D1 retention (%)','number'],['d7','D7 retention (%)','number'],['d30','D30 retention (%)','number'],['session','Average session (minutes)','number'],['payer','Payer conversion (%)','number'],['arpdau','ARPDAU (USD)','number'],['revenue','Revenue (USD)','number'],['source','Source / report','text'],['notes','Notes','textarea']]},
  finance:{title:'Financial transaction',fields:[['date','Date','date',true],['kind','Type','select',['Income','Expense']],['category','Category','text'],['amount','Amount (USD)','number',true],['description','Description','text'],['project','Related project','text'],['source','Source / proof','text']]}
 };
-const titles={dashboard:['Overview','Твоя рабочая панель для исследования и развития Roblox-игр.'],market:['Market Intelligence','Рейтинги Roblox и рыночные наблюдения.'],research:['Game Research','Каталог конкурентов и структурированные заметки.'],ideas:['Game Ideas','Банк концепций и оценка потенциала.'],monetization:['Monetization Research','Наблюдения за игровыми магазинами и экономиками.'],development:['Development Pipeline','Проекты, этапы и задачи производства.'],analytics:['Game Analytics','Показатели собственных опубликованных игр.'],finance:['DevEx & Finance','Финансовый журнал и расчёт DevEx.']};
+const titles={dashboard:['Overview','База рыночных исследований Roblox.'],market:['Market Intelligence','Рейтинги Roblox и рыночные наблюдения.'],research:['Game Research','Каталог конкурентов и структурированные заметки.'],monetization:['Monetization Research','Наблюдения за игровыми магазинами и экономиками.'],finance:['DevEx & Finance','Финансовый журнал и расчёт DevEx.']};
 function go(v){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id==='view-'+v));document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('active',x.dataset.view===v));$('pageTitle').textContent=titles[v][0];$('pageSub').textContent=titles[v][1];if(v==='market'){}}
 $('nav').addEventListener('click',e=>{const b=e.target.closest('[data-view]');if(b)go(b.dataset.view)});
 document.querySelectorAll('[data-goto]').forEach(x=>x.addEventListener('click',()=>go(x.dataset.goto)));
@@ -142,21 +101,14 @@ function action(type,id){return '<td><div class="actions"><button class="btn sec
 function rows(type,mapper){return db[type].map(r=>'<tr>'+mapper(r)+action(type,r.id)+'</tr>')}
 function renderResearch(){const q=($('researchSearch').value||'').toLowerCase(),g=$('researchGenre').value;const list=db.research.filter(x=>(!q||(x.name+' '+x.genre+' '+x.creator).toLowerCase().includes(q))&&(!g||x.genre===g));const genres=[...new Set(db.research.map(x=>x.genre).filter(Boolean))];$('researchGenre').innerHTML='<option value="">Все жанры</option>'+genres.map(x=>'<option>'+esc(x)+'</option>').join('');$('researchGenre').value=g;table('researchTable',['Game','Genre','Creator','Players','Visits','Difficulty'],list.map(r=>'<tr><td><b>'+esc(r.name)+'</b>'+(r.url?' <a href="'+esc(r.url)+'" target="_blank">↗</a>':'')+'</td><td>'+esc(r.genre)+'</td><td>'+esc(r.creator)+'</td><td>'+num(r.players)+'</td><td>'+num(r.visits)+'</td><td>'+esc(r.difficulty)+'</td>'+action('research',r.id)+'</tr>'))}
 function renderAll(){
- $('kGames').textContent=db.research.length;$('kIdeas').textContent=db.ideas.length;$('kProjects').textContent=db.development.filter(x=>!['Released','Cancelled'].includes(x.stage)).length;
+ $('kGames').textContent=db.research.length;
  const inc=db.finance.filter(x=>x.kind==='Income').reduce((s,x)=>s+(+x.amount||0),0),out=db.finance.filter(x=>x.kind==='Expense').reduce((s,x)=>s+(+x.amount||0),0);$('kNet').textContent=money(inc-out);
  renderResearch();
- table('ideasTable',['Idea','Genre','Demand','Competition','Score','Status'],rows('ideas',r=>'<td><b>'+esc(r.name)+'</b><div class="muted">'+esc(r.audience)+'</div></td><td>'+esc(r.genre)+'</td><td>'+esc(r.demand)+'/10</td><td>'+esc(r.competition)+'/10</td><td><span class="score">'+score(r)+'</span></td><td>'+esc(r.status)+'</td>'));
  table('monetizationTable',['Game','Item','Type','Price','Repeatable','Benefit'],rows('monetization',r=>'<td>'+esc(r.game)+'</td><td><b>'+esc(r.item)+'</b></td><td>'+esc(r.type)+'</td><td>'+num(r.price)+' R$</td><td>'+esc(r.repeatable)+'</td><td>'+esc(r.benefit)+'</td>'));
- table('developmentTable',['Project','Stage','Priority','Target date','Hours'],rows('development',r=>'<td><b>'+esc(r.name)+'</b><div class="muted">'+esc(r.idea)+'</div></td><td>'+esc(r.stage)+'</td><td>'+esc(r.priority)+'</td><td>'+esc(r.targetDate)+'</td><td>'+num(r.hours)+'</td>'));
- $('pPlanned').textContent=db.development.filter(x=>['Research','Validation','Prototype'].includes(x.stage)).length;$('pProgress').textContent=db.development.filter(x=>['MVP','Launch','Optimization'].includes(x.stage)).length;$('pReleased').textContent=db.development.filter(x=>x.stage==='Released').length;
- table('tasksTable',['Task','Project','Status','Priority','Due'],rows('tasks',r=>'<td><b>'+esc(r.title)+'</b></td><td>'+esc(r.project)+'</td><td>'+esc(r.status)+'</td><td>'+esc(r.priority)+'</td><td>'+esc(r.due)+'</td>'));
- const latest=[...db.analytics].sort((a,b)=>(b.date||'').localeCompare(a.date||''))[0];$('aDau').textContent=latest?num(latest.dau):'—';$('aD1').textContent=latest&&latest.d1!==''?num(latest.d1)+'%':'—';$('aSession').textContent=latest&&latest.session!==''?num(latest.session)+' min':'—';$('aRevenue').textContent=latest?money(latest.revenue):'—';
- table('analyticsTable',['Game','Date','DAU','D1','D7','D30','Session','Revenue'],rows('analytics',r=>'<td>'+esc(r.game)+'</td><td>'+esc(r.date)+'</td><td>'+num(r.dau)+'</td><td>'+esc(r.d1)+'%</td><td>'+esc(r.d7)+'%</td><td>'+esc(r.d30)+'%</td><td>'+num(r.session)+' min</td><td>'+money(r.revenue)+'</td>'));
  $('fIncome').textContent=money(inc);$('fExpenses').textContent=money(out);$('fNet').textContent=money(inc-out);
  table('financeTable',['Date','Type','Category','Description','Project','Amount'],rows('finance',r=>'<td>'+esc(r.date)+'</td><td>'+esc(r.kind)+'</td><td>'+esc(r.category)+'</td><td>'+esc(r.description)+'</td><td>'+esc(r.project)+'</td><td>'+money(r.amount)+'</td>'));
- const recent=[...['research','ideas','development'].flatMap(t=>db[t].map(r=>({...r,_type:t})))].slice(-5).reverse();$('recent').innerHTML=recent.length?recent.map(r=>'<div style="padding:9px 0;border-bottom:1px solid #263342"><b>'+esc(r.name||r.title)+'</b><span class="muted"> · '+({research:'Game Research',ideas:'Game Idea',development:'Project'}[r._type])+'</span></div>').join(''):'<div class="empty">Пока нет записей. Добавь первую игру, идею или проект.</div>';
+ const recent=[...['research','monetization'].flatMap(t=>db[t].map(r=>({...r,_type:t})))].slice(-5).reverse();$('recent').innerHTML=recent.length?recent.map(r=>'<div style="padding:9px 0;border-bottom:1px solid #263342"><b>'+esc(r.name||r.item)+'</b><span class="muted"> · '+({research:'Game Research',monetization:'Monetization'}[r._type])+'</span></div>').join(''):'<div class="empty">Пока нет записей. Добавь первую игру или товар из её магазина.</div>';
 }
-function score(r){const vals=[r.demand,r.retentionScore,r.monetizationScore,10-(+r.competition||0),10-(+r.difficulty||0)].map(Number);if(vals.some(x=>!Number.isFinite(x)))return '—';return (vals.reduce((a,b)=>a+b,0)/5).toFixed(1)}
 function openForm(type,id){currentType=type;editing=id||null;const schema=schemas[type];const rec=id?db[type].find(x=>x.id===id):{};$('modalTitle').textContent=(id?'Edit: ':'Add: ')+schema.title;$('formFields').innerHTML=schema.fields.map(f=>{const [key,label,kind,required,opts]=f;let input='';const val=rec?.[key]??'';if(kind==='textarea')input='<textarea name="'+key+'">'+esc(val)+'</textarea>';else if(kind==='select')input='<select name="'+key+'">'+opts.map(o=>'<option '+(val===o?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select>';else input='<input name="'+key+'" type="'+kind+'" value="'+esc(val)+'" '+(required?'required':'')+' '+(kind==='number'?'step="any"':'')+'>';return '<div class="field '+(kind==='textarea'?'span2':'')+'"><label>'+esc(label)+(required?' *':'')+'</label>'+input+'</div>'}).join('');$('modal').classList.add('open')}
 function close(){ $('modal').classList.remove('open');}
 document.addEventListener('click',e=>{const add=e.target.closest('[data-add]'),edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');if(add)openForm(add.dataset.add);if(edit)openForm(edit.dataset.edit,edit.dataset.id);if(del&&confirm('Удалить эту запись?')){db[del.dataset.delete]=db[del.dataset.delete].filter(x=>x.id!==del.dataset.id);save()}});
