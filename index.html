@@ -22,15 +22,41 @@ main{width:min(100%,590px)}header{display:flex;gap:12px;align-items:center;margi
 <div class="result"><div class="rlabel">Estimated DevEx USD<small>Estimated payout before tax</small></div><div class="value" id="payout">—</div></div>
 </div>
 <div class="actions"><button id="clear" type="button">Clear</button></div>
-<div class="status warn" id="status"><span class="dot"></span><strong id="statusTitle">Checking the official rate…</strong><div id="statusText" style="margin-top:5px">Attempting to read Roblox Creator Hub documentation.</div></div>
-<div class="details"><div>Standard DevEx rate: <b id="rate">$0.0038 per Earned Robux</b></div><div>Developer share assumption: <b>70%</b> of eligible Robux spent in-experience</div><div>Official source: <a href="https://create.roblox.com/docs/production/monetization/developer-exchange" target="_blank" rel="noopener">Roblox Creator Hub — Developer Exchange</a></div></div>
+<div class="status warn" id="status"><span class="dot"></span><strong id="statusTitle">Loading verified rate…</strong><div id="statusText" style="margin-top:5px">Loading the latest server-checked value.</div></div>
+<div class="details"><div>Standard DevEx rate: <b id="rate">$0.0038 per Earned Robux</b></div><div>Developer share assumption: <b>70%</b> of eligible Robux spent in-experience</div><div>Rate source: <a href="https://create.roblox.com/docs/production/monetization/developer-exchange" target="_blank" rel="noopener">Roblox Creator Hub — Developer Exchange</a></div><div>Server verification: <b id="checkedAt">Not checked yet</b></div></div>
 </section><footer>Excludes taxes, operating costs and Creator Rewards. Actual eligibility and payout are determined by Roblox.</footer>
 </main>
 <script>
 (()=>{const STANDARD_RATE=.0038,SHARE=.70;let rate=STANDARD_RATE;const el=id=>document.getElementById(id);const number=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(n);const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(n);
 function calc(){const raw=el('target').value,v=Number(raw);if(!raw||!Number.isFinite(v)||v<=0){el('earned').textContent=el('gross').textContent=el('payout').textContent='—';return}const earned=Math.ceil(v/rate);el('earned').textContent=number(earned)+' R$';el('gross').textContent=number(Math.ceil(earned/SHARE))+' R$';el('payout').textContent=money(earned*rate)}
 el('target').addEventListener('input',calc);el('clear').addEventListener('click',()=>{el('target').value='';calc();el('target').focus()});
-async function verify(){try{const res=await fetch('https://create.roblox.com/docs/production/monetization/developer-exchange',{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);const html=await res.text();if(!html.includes('0.0038'))throw Error('Rate not found in official page');rate=STANDARD_RATE;el('status').className='status ok';el('statusTitle').textContent='Standard rate found on Roblox Creator Hub';el('statusText').textContent='Checked '+new Date().toLocaleString()+'. The standard rate shown is $0.0038.'}catch(e){rate=STANDARD_RATE;el('status').className='status warn';el('statusTitle').textContent='Live verification unavailable in this browser';el('statusText').textContent='Using the last confirmed standard rate ($0.0038). Roblox may block browser access (CORS); use the official source link to verify policy changes. No live check is claimed.'}calc()}
+async function verify(){
+ try{
+  const response=await fetch('./data/devex-rate.json?ts='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw Error('Rate data unavailable');
+  const data=await response.json();
+  if(data.status!=='verified'||typeof data.standard_rate!=='number'||!data.checked_at||!data.source_url)throw Error('No verified rate data');
+  rate=data.standard_rate;
+  const checked=new Date(data.checked_at);
+  if(!Number.isFinite(checked.getTime()))throw Error('Invalid verification timestamp');
+  const ageHours=(Date.now()-checked.getTime())/3600000;
+  el('rate').textContent='$'+rate.toFixed(4)+' per Earned Robux';
+  el('checkedAt').textContent=checked.toLocaleString()+' (UTC: '+checked.toISOString()+')';
+  if(ageHours>48){
+   el('status').className='status warn';el('statusTitle').textContent='Server rate data is stale';
+   el('statusText').textContent='Last successful official-source check: '+checked.toLocaleString()+'. Showing that last verified value; do not treat it as freshly checked.';
+  }else{
+   el('status').className='status ok';el('statusTitle').textContent='Rate verified from Roblox documentation';
+   el('statusText').textContent='Last server check: '+checked.toLocaleString()+'. Rate data refreshes automatically every 6 hours and can also be refreshed manually in GitHub Actions.';
+  }
+ }catch(error){
+  rate=STANDARD_RATE;
+  el('status').className='status warn';el('statusTitle').textContent='Could not load verified rate data';
+  el('statusText').textContent='Using fallback rate $0.0038. The server check may not have run yet or the data endpoint is unavailable. Check the official Roblox source before relying on this estimate.';
+  el('checkedAt').textContent='Unavailable';
+ }
+ calc();
+}
 calc();verify();
 })();
 </script></body></html>
