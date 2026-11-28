@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0f14">
-<title>Roblox Intelligence</title>
+<title>Roblox Intelligence — исследовательская база</title>
 <style>
 :root{color-scheme:dark;--bg:#0b0f14;--panel:#121a24;--panel2:#0f161f;--line:#293747;--muted:#91a0b1;--text:#edf2f7;--blue:#8bbcff;--green:#54c58a;--amber:#e6b45f;--red:#f08c8c}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#1b3048 0%,var(--bg) 58%);color:var(--text);font:14px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{display:grid;grid-template-columns:235px minmax(0,1fr);min-height:100vh}.side{border-right:1px solid var(--line);background:#0c121a;padding:22px 14px;position:sticky;top:0;height:100vh}.brand{display:flex;gap:11px;align-items:center;padding:0 8px 24px}.brandmark{width:39px;height:39px;border-radius:12px;background:#1b3048;color:var(--blue);display:grid;place-items:center;font-size:20px;font-weight:800}.brand strong{display:block;font-size:14px;letter-spacing:.04em}.brand small{color:var(--muted);font-size:10px}.navlabel{font-size:10px;color:#65768a;letter-spacing:.12em;padding:13px 10px 7px}.nav{display:grid;gap:4px}.nav button{border:1px solid transparent;background:transparent;color:#aebdcd;text-align:left;padding:10px;border-radius:9px;display:flex;gap:10px;align-items:center;font-size:13px}.nav button:hover,.nav button.active{background:#172536;border-color:#29435f;color:#f2f7fc}.nav .ico{width:18px;text-align:center;color:#8bbcff}.sidefoot{position:absolute;bottom:18px;left:20px;right:20px;color:#65768a;font-size:10px}.main{min-width:0;padding:28px clamp(16px,3vw,42px) 50px;max-width:1500px;width:100%;margin:auto}.top{display:flex;align-items:center;gap:14px;margin-bottom:24px}.top h1{font-size:23px;letter-spacing:-.4px;margin:0}.top p{margin:3px 0 0;color:var(--muted);font-size:12px}.topright{margin-left:auto;display:flex;gap:8px;align-items:center}.pill{border:1px solid var(--line);border-radius:99px;padding:6px 10px;color:var(--muted);font-size:11px}.view{display:none}.view.active{display:block}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:linear-gradient(180deg,#151e29,#101720);border:1px solid var(--line);border-radius:14px;padding:17px;min-width:0}.metric small{display:block;color:var(--muted);font-size:11px}.metric strong{display:block;font-size:26px;letter-spacing:-.5px;margin:5px 0}.metric span{font-size:11px;color:#75869a}.sectionhead{display:flex;align-items:center;gap:12px;margin:24px 0 12px}.sectionhead h2{font-size:15px;margin:0}.sectionhead p{color:var(--muted);font-size:11px;margin:3px 0 0}.sectionhead button{margin-left:auto}.btn{border:1px solid #3b5067;background:#1b3048;color:#e6f1ff;padding:8px 12px;border-radius:9px;font-size:12px;font-weight:650}.btn:hover{background:#25415f}.btn.secondary{background:#17212c;border-color:var(--line);color:#c3cfdb}.btn.danger{background:#351d23;border-color:#63343d;color:#ffc3c3}.quickgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.quick{display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:inherit}.quick .qicon{width:37px;height:37px;flex:none;border-radius:10px;background:#1b3048;display:grid;place-items:center;color:var(--blue);font-size:17px}.quick strong{font-size:13px;display:block}.quick small{font-size:11px;color:var(--muted);display:block;margin-top:3px}.notice{border:1px solid #66512c;background:#241e13;color:#d9c59e;border-radius:10px;padding:11px 13px;font-size:11px;margin-top:14px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px}.data{width:100%;border-collapse:collapse;min-width:650px}.data th,.data td{text-align:left;padding:11px 12px;border-bottom:1px solid #263342;font-size:12px}.data th{color:#8495a9;font-size:10px;text-transform:uppercase;letter-spacing:.07em;background:#101720}.data tr:last-child td{border-bottom:0}.muted{color:var(--muted)}.empty{text-align:center;padding:34px 16px;color:var(--muted);font-size:12px}.actions{display:flex;gap:6px}.tiny{font-size:10px;padding:5px 8px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.field{display:grid;gap:5px;min-width:0}.field label{font-size:10px;color:#9eafc0;font-weight:700;letter-spacing:.06em}.field input,.field select,.field textarea{width:100%;background:#0c131c;border:1px solid #35475b;border-radius:8px;color:var(--text);padding:9px 10px;outline:none}.field textarea{min-height:75px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue)}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.span2{grid-column:1/-1}.modal{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modal.open{display:flex}.dialog{width:min(100%,620px);max-height:90vh;overflow:auto;background:#121a24;border:1px solid #3a4c60;border-radius:16px;padding:20px;box-shadow:0 25px 90px #0009}.dialoghead{display:flex;align-items:center;margin-bottom:16px}.dialoghead h3{margin:0;font-size:16px}.dialoghead button{margin-left:auto}.formactions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.iframebox{height:calc(100vh - 150px);min-height:600px;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#0b0f14}.iframebox iframe{width:100%;height:100%;border:0}.subnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.subnav a{color:var(--blue);font-size:12px;text-decoration:none}.chartplaceholder{height:170px;border:1px dashed #3a4a5c;border-radius:10px;display:grid;place-items:center;color:var(--muted);font-size:12px;text-align:center;padding:20px}.score{font-size:21px;font-weight:750;color:var(--blue)}.footnote{font-size:10px;color:#718196;margin-top:12px}.hidden{display:none!important}
@@ -13,103 +13,103 @@
 <body>
 <div class="shell">
 <aside class="side">
- <div class="brand"><div class="brandmark">R</div><div><strong>ROBLOX INTELLIGENCE</strong><small>CREATOR BUSINESS WORKSPACE</small></div></div>
- <div class="navlabel">WORKSPACE</div>
+ <div class="brand"><div class="brandmark">R</div><div><strong>ROBLOX INTELLIGENCE</strong><small>РАБОЧАЯ БАЗА ИССЛЕДОВАНИЯ РЫНКА</small></div></div>
+ <div class="navlabel">РАЗДЕЛЫ</div>
  <nav class="nav" id="nav">
-  <button class="active" data-view="dashboard"><span class="ico">▦</span>Overview</button>
-  <button data-view="market"><span class="ico">◈</span>Market Intelligence</button>
-  <button data-view="research"><span class="ico">⌕</span>Game Research</button>
-  <button data-view="monetization"><span class="ico">◇</span>Monetization</button>
-  <button data-view="finance"><span class="ico">$</span>DevEx & Finance</button>
+  <button class="active" data-view="dashboard"><span class="ico">▦</span>Обзор</button>
+  <button data-view="market"><span class="ico">◈</span>Мониторинг рынка</button>
+  <button data-view="research"><span class="ico">⌕</span>Исследование игр</button>
+  <button data-view="monetization"><span class="ico">◇</span>Исследование монетизации</button>
+  <button data-view="finance"><span class="ico">$</span>Доходы и финансы</button>
  </nav>
- <div class="sidefoot">Personal workspace · Data stored in this browser</div>
+ <div class="sidefoot">Личное пространство · Данные хранятся в этом браузере</div>
 </aside>
 <main class="main">
- <header class="top"><div><h1 id="pageTitle">Overview</h1><p id="pageSub">Твоя рабочая панель для исследования и развития Roblox-игр.</p></div><div class="topright"><span class="pill" id="saveState">Локальное хранилище</span><button class="btn secondary" id="exportBtn">Export data</button></div></header>
+ <header class="top"><div><h1 id="pageTitle">Обзор</h1><p id="pageSub">Твоя панель для исследования рынка Roblox.</p></div><div class="topright"><span class="pill" id="saveState">Локальное хранилище</span><button class="btn secondary" id="exportBtn">Экспорт данных</button></div></header>
 
  <section class="view active" id="view-dashboard">
   <div class="grid">
-   <div class="card metric"><small>Games researched</small><strong id="kGames">0</strong><span>Карточки конкурентов</span></div>
-   <div class="card metric"><small>Net recorded</small><strong id="kNet">$0</strong><span>Доходы минус расходы</span></div>
+   <div class="card metric"><small>Изучено игр</small><strong id="kGames">0</strong><span>Карточки исследованных игр</span></div>
+   <div class="card metric"><small>Финансовый результат</small><strong id="kNet">$0</strong><span>Доходы за вычетом расходов</span></div>
   </div>
-  <div class="sectionhead"><div><h2>Workspace</h2><p>Основные инструменты и рабочие базы</p></div></div>
+  <div class="sectionhead"><div><h2>Рабочие разделы</h2><p>Инструменты и базы данных</p></div></div>
   <div class="quickgrid">
-   <div class="card quick" data-goto="market"><div class="qicon">◈</div><div><strong>Market Intelligence</strong><small>Рейтинги, страны и рыночные тренды</small></div></div>
-   <div class="card quick" data-goto="research"><div class="qicon">⌕</div><div><strong>Game Research</strong><small>Конкуренты, жанры и игровые механики</small></div></div>
-   <div class="card quick" data-goto="monetization"><div class="qicon">◇</div><div><strong>Monetization</strong><small>Магазины, товары и цены</small></div></div>
+   <div class="card quick" data-goto="market"><div class="qicon">◈</div><div><strong>Мониторинг рынка</strong><small>Рейтинги, страны и рыночные тенденции</small></div></div>
+   <div class="card quick" data-goto="research"><div class="qicon">⌕</div><div><strong>Исследование игр</strong><small>Конкуренты, жанры и игровые механики</small></div></div>
+   <div class="card quick" data-goto="monetization"><div class="qicon">◇</div><div><strong>Исследование монетизации</strong><small>Внутриигровые магазины, товары и цены</small></div></div>
   </div>
-  <div class="sectionhead"><div><h2>Recent activity</h2><p>Последние добавленные записи</p></div></div>
-  <div class="card" id="recent"><div class="empty">Пока нет записей. Добавь первую игру, идею или проект.</div></div>
-  <div class="notice">Данные в этой версии сохраняются в Local Storage текущего браузера. Используй Export data для резервной копии. Пока нет облачной синхронизации между устройствами.</div>
+  <div class="sectionhead"><div><h2>Последние записи</h2><p>Недавно добавленные материалы</p></div></div>
+  <div class="card" id="recent"><div class="empty">Пока нет записей. Добавь первую исследованную игру или товар из её магазина.</div></div>
+  <div class="notice">Данные сохраняются в памяти браузера на этом устройстве. Используй «Экспорт данных» для резервной копии. Облачной синхронизации пока нет.</div>
  </section>
 
  <section class="view" id="view-market">
-  <div class="subnav"><a href="https://www.roblox.com/charts" target="_blank" rel="noopener">Официальные Roblox Charts ↗</a><span class="muted">·</span><a href="../market-intelligence/" target="_blank">Открыть отдельно ↗</a></div>
-  <div class="iframebox"><iframe src="../market-intelligence/" title="Roblox Market Intelligence" loading="lazy"></iframe></div>
+  <div class="subnav"><a href="https://www.roblox.com/charts" target="_blank" rel="noopener">Официальные чарты Roblox ↗</a><span class="muted">·</span><a href="../market-intelligence/" target="_blank">Открыть в отдельном окне ↗</a></div>
+  <div class="iframebox"><iframe src="../market-intelligence/" title="Мониторинг рынка Roblox" loading="lazy"></iframe></div>
  </section>
 
  <section class="view" id="view-research">
-  <div class="sectionhead"><div><h2>Game Research Library</h2><p>Каталог игр-конкурентов и заметки по их устройству</p></div><button class="btn" data-add="research">+ Add game</button></div>
+  <div class="sectionhead"><div><h2>База исследованных игр</h2><p>Каталог игр, их аудитории, механик и особенностей</p></div><button class="btn" data-add="research">+ Добавить игру</button></div>
   <div class="filters"><input class="field" style="max-width:240px" id="researchSearch" placeholder="Поиск по названию или жанру"><select id="researchGenre" style="max-width:190px"><option value="">Все жанры</option></select></div>
   <div class="tablewrap" id="researchTable"></div>
  </section>
 
  <section class="view" id="view-monetization">
-  <div class="sectionhead"><div><h2>Monetization Library</h2><p>Зафиксированные товары и модели монетизации изученных игр</p></div><button class="btn" data-add="monetization">+ Add item</button></div>
+  <div class="sectionhead"><div><h2>База монетизации</h2><p>Товары, цены и модели монетизации изученных игр</p></div><button class="btn" data-add="monetization">+ Добавить товар</button></div>
   <div class="tablewrap" id="monetizationTable"></div>
  </section>
 
  <section class="view" id="view-finance">
-  <div class="sectionhead"><div><h2>Finance Ledger</h2><p>Доходы, расходы и финансовая цель</p></div><button class="btn" data-add="finance">+ Add transaction</button></div>
+  <div class="sectionhead"><div><h2>Финансовый журнал</h2><p>Доходы, расходы и финансовая цель</p></div><button class="btn" data-add="finance">+ Добавить операцию</button></div>
   <div class="grid">
-   <div class="card metric"><small>Income</small><strong id="fIncome">$0</strong></div>
-   <div class="card metric"><small>Expenses</small><strong id="fExpenses">$0</strong></div>
-   <div class="card metric"><small>Net</small><strong id="fNet">$0</strong></div>
-   <div class="card metric"><small>Monthly target</small><strong>$1,750</strong><span>Редактируемая цель добавится в настройках</span></div>
+   <div class="card metric"><small>Доходы</small><strong id="fIncome">$0</strong></div>
+   <div class="card metric"><small>Расходы</small><strong id="fExpenses">$0</strong></div>
+   <div class="card metric"><small>Баланс</small><strong id="fNet">$0</strong></div>
+   <div class="card metric"><small>Цель на месяц</small><strong>$1,750</strong><span>Целевую сумму можно будет изменить позже</span></div>
   </div>
-  <div class="sectionhead"><div><h2>Transactions</h2><p>Фактические суммы в USD, не прогнозы DevEx</p></div></div>
+  <div class="sectionhead"><div><h2>Операции</h2><p>Фактические суммы в USD, не прогнозы DevEx</p></div></div>
   <div class="tablewrap" id="financeTable"></div>
-  <div class="sectionhead"><div><h2>DevEx Calculator</h2><p>Текущий отдельный калькулятор встроен ниже</p></div><a class="btn secondary" href="../" target="_blank">Open separately ↗</a></div>
-  <div class="iframebox" style="height:700px;min-height:650px"><iframe src="../" title="Roblox DevEx Calculator" loading="lazy"></iframe></div>
+  <div class="sectionhead"><div><h2>Калькулятор DevEx</h2><p>Калькулятор встроен ниже</p></div><a class="btn secondary" href="../" target="_blank">Открыть отдельно ↗</a></div>
+  <div class="iframebox" style="height:700px;min-height:650px"><iframe src="../" title="Калькулятор DevEx Roblox" loading="lazy"></iframe></div>
  </section>
 </main>
 </div>
 
-<div class="modal" id="modal"><div class="dialog"><div class="dialoghead"><h3 id="modalTitle">New record</h3><button class="btn secondary tiny" id="closeModal">Close</button></div><form id="recordForm"><div class="formgrid" id="formFields"></div><div class="formactions"><button type="button" class="btn secondary" id="cancelModal">Cancel</button><button class="btn" type="submit">Save record</button></div></form></div></div>
+<div class="modal" id="modal"><div class="dialog"><div class="dialoghead"><h3 id="modalTitle">Новая запись</h3><button class="btn secondary tiny" id="closeModal">Закрыть</button></div><form id="recordForm"><div class="formgrid" id="formFields"></div><div class="formactions"><button type="button" class="btn secondary" id="cancelModal">Отмена</button><button class="btn" type="submit">Сохранить запись</button></div></form></div></div>
 <script>
 (()=> {
 const KEY='roblox-intelligence-v1';
 const empty={research:[],monetization:[],finance:[]};
 let db=load(),editing=null,currentType=null;
 function load(){try{return {...empty,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){return structuredClone(empty)}}
-function save(){localStorage.setItem(KEY,JSON.stringify(db));$('saveState').textContent='Saved locally';renderAll()}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));$('saveState').textContent='Сохранено в браузере';renderAll()}
 const $=id=>document.getElementById(id);
 const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(Number(n)||0);
 const num=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:1}).format(Number(n)||0);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const schemas={
- research:{title:'Research game',fields:[['name','Game name','text',true],['url','Roblox game URL','url'],['genre','Genre','text'],['subgenre','Subgenre','text'],['creator','Creator / studio','text'],['players','Current players','number'],['visits','Total visits','number'],['favorites','Favorites','number'],['launchDate','Launch date','date'],['loop','Core gameplay loop','textarea'],['monetizationNotes','Monetization observed','textarea'],['hypothesis','Why might it work?','textarea'],['difficulty','Development difficulty','select',['Low','Medium','High']],['notes','Research notes','textarea']]},
- monetization:{title:'Monetization item',fields:[['game','Game name','text',true],['item','Product / pass name','text',true],['type','Type','select',['Game Pass','Developer Product','Subscription','Other']],['price','Price (Robux)','number'],['repeatable','Repeat purchase?','select',['Yes','No','Unknown']],['benefit','Player benefit','textarea'],['observation','Notes / source','textarea']]},
- finance:{title:'Financial transaction',fields:[['date','Date','date',true],['kind','Type','select',['Income','Expense']],['category','Category','text'],['amount','Amount (USD)','number',true],['description','Description','text'],['project','Related project','text'],['source','Source / proof','text']]}
+ research:{title:'Исследование игры',fields:[['name','Название игры','text',true],['url','Ссылка на игру в Roblox','url'],['genre','Жанр','text'],['subgenre','Поджанр','text'],['creator','Создатель / студия','text'],['players','Игроков сейчас','number'],['visits','Всего посещений','number'],['favorites','В избранном','number'],['launchDate','Дата запуска','date'],['loop','Основной игровой цикл (Core Loop)','textarea'],['monetizationNotes','Замеченная монетизация','textarea'],['hypothesis','Почему игра может быть успешной?','textarea'],['difficulty','Сложность разработки','select',['Низкая','Средняя','Высокая']],['notes','Заметки исследования','textarea']]},
+ monetization:{title:'Элемент монетизации',fields:[['game','Название игры','text',true],['item','Название товара / пропуска','text',true],['type','Тип','select',['Game Pass','Developer Product','Подписка','Другое']],['price','Цена (Robux)','number'],['repeatable','Можно покупать повторно?','select',['Yes','No','Unknown']],['benefit','Преимущество для игрока','textarea'],['observation','Заметки / источник','textarea']]},
+ finance:{title:'Финансовая операция',fields:[['date','Дата','date',true],['kind','Тип операции','select',['Доход','Расход']],['category','Категория','text'],['amount','Сумма (USD)','number',true],['description','Описание','text'],['project','Связанный проект','text'],['source','Источник / подтверждение','text']]}
 };
-const titles={dashboard:['Overview','База рыночных исследований Roblox.'],market:['Market Intelligence','Рейтинги Roblox и рыночные наблюдения.'],research:['Game Research','Каталог конкурентов и структурированные заметки.'],monetization:['Monetization Research','Наблюдения за игровыми магазинами и экономиками.'],finance:['DevEx & Finance','Финансовый журнал и расчёт DevEx.']};
+const titles={dashboard:['Обзор','База рыночных исследований Roblox.'],market:['Мониторинг рынка','Рейтинги Roblox и рыночные тенденции.'],research:['Исследование игр','Каталог конкурентов и структурированные заметки.'],monetization:['Исследование монетизации','Наблюдения за игровыми магазинами и экономиками.'],finance:['Доходы и финансы','Финансовый журнал и расчёт DevEx.']};
 function go(v){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id==='view-'+v));document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('active',x.dataset.view===v));$('pageTitle').textContent=titles[v][0];$('pageSub').textContent=titles[v][1];if(v==='market'){}}
 $('nav').addEventListener('click',e=>{const b=e.target.closest('[data-view]');if(b)go(b.dataset.view)});
 document.querySelectorAll('[data-goto]').forEach(x=>x.addEventListener('click',()=>go(x.dataset.goto)));
 function table(id,heads,rows){$(id).innerHTML=rows.length?'<table class="data"><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'<th></th></tr></thead><tbody>'+rows.join('')+'</tbody></table>':'<div class="empty">Пока нет записей. Нажми кнопку добавления, чтобы создать первую.</div>'}
 function action(type,id){return '<td><div class="actions"><button class="btn secondary tiny" data-edit="'+type+'" data-id="'+id+'">Edit</button><button class="btn danger tiny" data-delete="'+type+'" data-id="'+id+'">×</button></div></td>'}
 function rows(type,mapper){return db[type].map(r=>'<tr>'+mapper(r)+action(type,r.id)+'</tr>')}
-function renderResearch(){const q=($('researchSearch').value||'').toLowerCase(),g=$('researchGenre').value;const list=db.research.filter(x=>(!q||(x.name+' '+x.genre+' '+x.creator).toLowerCase().includes(q))&&(!g||x.genre===g));const genres=[...new Set(db.research.map(x=>x.genre).filter(Boolean))];$('researchGenre').innerHTML='<option value="">Все жанры</option>'+genres.map(x=>'<option>'+esc(x)+'</option>').join('');$('researchGenre').value=g;table('researchTable',['Game','Genre','Creator','Players','Visits','Difficulty'],list.map(r=>'<tr><td><b>'+esc(r.name)+'</b>'+(r.url?' <a href="'+esc(r.url)+'" target="_blank">↗</a>':'')+'</td><td>'+esc(r.genre)+'</td><td>'+esc(r.creator)+'</td><td>'+num(r.players)+'</td><td>'+num(r.visits)+'</td><td>'+esc(r.difficulty)+'</td>'+action('research',r.id)+'</tr>'))}
+function renderResearch(){const q=($('researchSearch').value||'').toLowerCase(),g=$('researchGenre').value;const list=db.research.filter(x=>(!q||(x.name+' '+x.genre+' '+x.creator).toLowerCase().includes(q))&&(!g||x.genre===g));const genres=[...new Set(db.research.map(x=>x.genre).filter(Boolean))];$('researchGenre').innerHTML='<option value="">Все жанры</option>'+genres.map(x=>'<option>'+esc(x)+'</option>').join('');$('researchGenre').value=g;table('researchTable',['Игра','Жанр','Создатель','Игроки','Посещения','Сложность'],list.map(r=>'<tr><td><b>'+esc(r.name)+'</b>'+(r.url?' <a href="'+esc(r.url)+'" target="_blank">↗</a>':'')+'</td><td>'+esc(r.genre)+'</td><td>'+esc(r.creator)+'</td><td>'+num(r.players)+'</td><td>'+num(r.visits)+'</td><td>'+esc(r.difficulty)+'</td>'+action('research',r.id)+'</tr>'))}
 function renderAll(){
  $('kGames').textContent=db.research.length;
  const inc=db.finance.filter(x=>x.kind==='Income').reduce((s,x)=>s+(+x.amount||0),0),out=db.finance.filter(x=>x.kind==='Expense').reduce((s,x)=>s+(+x.amount||0),0);$('kNet').textContent=money(inc-out);
  renderResearch();
- table('monetizationTable',['Game','Item','Type','Price','Repeatable','Benefit'],rows('monetization',r=>'<td>'+esc(r.game)+'</td><td><b>'+esc(r.item)+'</b></td><td>'+esc(r.type)+'</td><td>'+num(r.price)+' R$</td><td>'+esc(r.repeatable)+'</td><td>'+esc(r.benefit)+'</td>'));
+ table('monetizationTable',['Игра','Товар','Тип','Цена','Повторная покупка','Преимущество'],rows('monetization',r=>'<td>'+esc(r.game)+'</td><td><b>'+esc(r.item)+'</b></td><td>'+esc(r.type)+'</td><td>'+num(r.price)+' R$</td><td>'+esc(r.repeatable)+'</td><td>'+esc(r.benefit)+'</td>'));
  $('fIncome').textContent=money(inc);$('fExpenses').textContent=money(out);$('fNet').textContent=money(inc-out);
- table('financeTable',['Date','Type','Category','Description','Project','Amount'],rows('finance',r=>'<td>'+esc(r.date)+'</td><td>'+esc(r.kind)+'</td><td>'+esc(r.category)+'</td><td>'+esc(r.description)+'</td><td>'+esc(r.project)+'</td><td>'+money(r.amount)+'</td>'));
- const recent=[...['research','monetization'].flatMap(t=>db[t].map(r=>({...r,_type:t})))].slice(-5).reverse();$('recent').innerHTML=recent.length?recent.map(r=>'<div style="padding:9px 0;border-bottom:1px solid #263342"><b>'+esc(r.name||r.item)+'</b><span class="muted"> · '+({research:'Game Research',monetization:'Monetization'}[r._type])+'</span></div>').join(''):'<div class="empty">Пока нет записей. Добавь первую игру или товар из её магазина.</div>';
+ table('financeTable',['Дата','Тип','Категория','Описание','Проект','Сумма'],rows('finance',r=>'<td>'+esc(r.date)+'</td><td>'+esc(r.kind)+'</td><td>'+esc(r.category)+'</td><td>'+esc(r.description)+'</td><td>'+esc(r.project)+'</td><td>'+money(r.amount)+'</td>'));
+ const recent=[...['research','monetization'].flatMap(t=>db[t].map(r=>({...r,_type:t})))].slice(-5).reverse();$('recent').innerHTML=recent.length?recent.map(r=>'<div style="padding:9px 0;border-bottom:1px solid #263342"><b>'+esc(r.name||r.item)+'</b><span class="muted"> · '+({research:'Исследование игр',monetization:'Монетизация'}[r._type])+'</span></div>').join(''):'<div class="empty">Пока нет записей. Добавь первую игру или товар из её магазина.</div>';
 }
-function openForm(type,id){currentType=type;editing=id||null;const schema=schemas[type];const rec=id?db[type].find(x=>x.id===id):{};$('modalTitle').textContent=(id?'Edit: ':'Add: ')+schema.title;$('formFields').innerHTML=schema.fields.map(f=>{const [key,label,kind,required,opts]=f;let input='';const val=rec?.[key]??'';if(kind==='textarea')input='<textarea name="'+key+'">'+esc(val)+'</textarea>';else if(kind==='select')input='<select name="'+key+'">'+opts.map(o=>'<option '+(val===o?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select>';else input='<input name="'+key+'" type="'+kind+'" value="'+esc(val)+'" '+(required?'required':'')+' '+(kind==='number'?'step="any"':'')+'>';return '<div class="field '+(kind==='textarea'?'span2':'')+'"><label>'+esc(label)+(required?' *':'')+'</label>'+input+'</div>'}).join('');$('modal').classList.add('open')}
+function openForm(type,id){currentType=type;editing=id||null;const schema=schemas[type];const rec=id?db[type].find(x=>x.id===id):{};$('modalTitle').textContent=(id?'Изменить: ':'Добавить: ')+schema.title;$('formFields').innerHTML=schema.fields.map(f=>{const [key,label,kind,required,opts]=f;let input='';const val=rec?.[key]??'';if(kind==='textarea')input='<textarea name="'+key+'">'+esc(val)+'</textarea>';else if(kind==='select')input='<select name="'+key+'">'+opts.map(o=>'<option '+(val===o?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select>';else input='<input name="'+key+'" type="'+kind+'" value="'+esc(val)+'" '+(required?'required':'')+' '+(kind==='number'?'step="any"':'')+'>';return '<div class="field '+(kind==='textarea'?'span2':'')+'"><label>'+esc(label)+(required?' *':'')+'</label>'+input+'</div>'}).join('');$('modal').classList.add('open')}
 function close(){ $('modal').classList.remove('open');}
 document.addEventListener('click',e=>{const add=e.target.closest('[data-add]'),edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');if(add)openForm(add.dataset.add);if(edit)openForm(edit.dataset.edit,edit.dataset.id);if(del&&confirm('Удалить эту запись?')){db[del.dataset.delete]=db[del.dataset.delete].filter(x=>x.id!==del.dataset.id);save()}});
 $('closeModal').onclick=$('cancelModal').onclick=close;
