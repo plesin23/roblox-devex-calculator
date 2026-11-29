@@ -31,11 +31,11 @@ header{margin:0 0 22px}h1{font-size:23px;line-height:1.18;margin:0 0 10px;letter
 <div class="field"><label for="conversion">Конверсия в покупателей (%)</label><div class="input"><select id="conversion" aria-label="Конверсия в покупателей"><option value="" selected disabled>Выберите конверсию</option></select><span class="suffix">%</span></div></div>
 </div>
 <div class="results" aria-live="polite">
-<div class="result"><div class="rlabel">Требуется игроков с учётом конверсии</div><div class="value" id="players">—</div></div>
-<div class="result"><div class="rlabel">Требуется игроков без учёта конверсии</div><div class="value" id="buyers">—</div></div>
-<div class="result"><div class="rlabel">Требуется Robux</div><div class="value" id="robux">—</div></div>
+<div class="result"><div class="rlabel">Всего игроков необходимо привлечь</div><div class="value" id="players">—</div></div>
+<div class="result"><div class="rlabel">Покупателей необходимо привлечь</div><div class="value" id="buyers">—</div></div>
+<div class="result"><div class="rlabel">Общий объём покупок (Robux)</div><div class="value" id="robux">—</div></div>
 </div>
-<div class="note">Количество игроков учитывает заданную конверсию. Robux — общий оборот покупок до комиссии Roblox.</div>
+<div class="note">Первое значение включает всех игроков: и покупателей, и тех, кто не совершит покупку. Второе — число покупателей. Третье — общий оборот Robux до комиссии Roblox. Все значения рассчитаны за выбранный период.</div>
 <div class="status warn" id="status"><span class="dot"></span><strong id="statusTitle">Проверяем курс DevEx…</strong><small id="statusText">Получаем последнее значение, проверенное по официальной документации Roblox.</small></div>
 </section>
 <footer>Модель использует стандартный курс DevEx и расчётную долю разработчика 70% для подходящих внутриигровых покупок. Не учитывает налоги и индивидуальные условия монетизации.</footer>
@@ -47,49 +47,19 @@ let rate=STANDARD_RATE,rateCheckedAt=null,requestTimer=null,requestId=0;
 const $=id=>document.getElementById(id);
 for(let percent=1;percent<=100;percent++){const option=document.createElement('option');option.value=String(percent);option.textContent=percent+'%';$('conversion').appendChild(option);}
 const fmt=n=>new Intl.NumberFormat('ru-RU',{maximumFractionDigits:0}).format(n);
-function val(id){return Number($(id).value.trim().replace(/\s/g,'').replace(',','.'))}
+function val(id){const raw=$(id).value.trim().replace(/\s/g,'').replace(',','.');return raw===''?NaN:Number(raw);}
 function render(){
  const target=val('target'),purchase=val('purchase'),conversion=val('conversion');
- if(!Number.isFinite(target)||target<=0||!Number.isFinite(purchase)||purchase<=0){
+ if(!Number.isFinite(target)||target<=0||!Number.isFinite(purchase)||purchase<=0||!$('period').value){
   $('players').textContent=$('buyers').textContent=$('robux').textContent='—';return;
  }
  const earnedNeeded=target/rate;
  const buyers=Math.ceil(earnedNeeded/(purchase*CREATOR_SHARE));
  const gross=buyers*purchase;
  $('buyers').textContent=fmt(buyers);
- $('robux').textContent=fmt(gross)+' R
-async function verifyRate(){
- const id=++requestId;
- try{
-  const response=await fetch('../data/devex-rate.json?ts='+Date.now(),{cache:'no-store'});
-  if(!response.ok)throw Error('HTTP '+response.status);
-  const data=await response.json();
-  if(id!==requestId)return;
-  if(data.status!=='verified'||typeof data.standard_rate!=='number'||!Number.isFinite(data.standard_rate)||data.standard_rate<=0||!data.checked_at||!data.source_url)throw Error('Нет подтверждённого курса');
-  const checked=new Date(data.checked_at);if(Number.isNaN(checked.getTime()))throw Error('Некорректная дата проверки');
-  rate=data.standard_rate;rateCheckedAt=checked;render();
-  const stale=(Date.now()-checked.getTime())>48*60*60*1000;
-  $('status').className='status '+(stale?'warn':'ok');
-  $('statusTitle').textContent=stale?'Последний проверенный курс устарел':'Курс DevEx подтверждён';
-  $('statusText').textContent='Последнее обновление курса: '+checked.toLocaleString('ru-RU')+'. Стандартный курс: $'+rate.toFixed(4)+' за 1 Earned Robux.'+(stale?' Данные старше 48 часов — используйте результат с осторожностью.':'');
- }catch(e){
-  if(id!==requestId)return;
-  $('status').className='status warn';
-  $('statusTitle').textContent='Не удалось обновить курс';
-  $('statusText').textContent=(rateCheckedAt?'Используется последнее загруженное значение. ':'')+'Нет нового подтверждённого ответа сервера. Проверьте источник Roblox перед использованием результата.';
-  render();
- }
-}
-function scheduleRefresh(){clearTimeout(requestTimer);requestTimer=setTimeout(verifyRate,650)}
-['target','purchase'].forEach(id=>$(id).addEventListener('input',()=>{render();scheduleRefresh()}));
-$('conversion').addEventListener('change',()=>{render();scheduleRefresh()});
-$('period').addEventListener('change',render);
-render();verifyRate();
-})();
-</script></body></html>;
+ $('robux').textContent=fmt(gross)+' R$';
  if(!Number.isFinite(conversion)||conversion<=0||conversion>100){$('players').textContent='—';return;}
- const totalPlayers=Math.ceil(buyers/(conversion/100));
- $('players').textContent=fmt(totalPlayers);
+ $('players').textContent=fmt(Math.ceil(buyers/(conversion/100)));
 }
 async function verifyRate(){
  const id=++requestId;
