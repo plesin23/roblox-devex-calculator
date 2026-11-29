@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 8178086002,
-  "checked_at": "2026-11-29T15:09:52Z",
+  "checked_at": "2026-11-29T16:12:53Z",
   "chart_entry": {
     "universe_id": 8178086002,
     "name": "[UPD] Lethal Ape Experience",
-    "playing": 26377,
+    "playing": 27455,
     "root_place_id": 117713779364528,
     "creator": "Breet Studios",
-    "visits": 208141350,
+    "visits": 208281614,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2b1438b40b087343ae9280a8f61cb7ed/150/150/Image/Png/noFilter",
-    "rank_change": -5,
-    "rank": 70
+    "rank_change": -1,
+    "rank": 71
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 8178086002,
+    "rootPlaceId": 117713779364528,
+    "name": "[UPD] Lethal Ape Experience",
+    "description": "🔷 MAZE UPDATE OUT NOW!\n\n🧪 Welcome to Lethal Ape Experience\n\nYou've entered an abandoned facility where experiments went terribly wrong. Monstrous creatures now roam the halls. Stay silent, stay hidden, and survive for as long as you can.\n\nBeware, each monster behaves differently, and every room hides a new threat. Headphones recommended for full effect.\n\nTags: Horror, Scary, Monster, Lab, Backrooms, Experiment, Survival, Dark, Escape, Gorilla Tag",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 5251408,
+      "name": "Breet Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 27455,
+    "visits": 208283213,
+    "maxPlayers": 20,
+    "created": "2025-07-16T21:10:22.727Z",
+    "updated": "2026-11-22T21:07:39.699Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 480575,
+    "canonicalUrlPath": "/games/117713779364528/Lethal-Ape-Experience",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 8178086002,
@@ -30,41 +70,39 @@
       "maxPlayers": 20,
       "created": "2025-07-16T21:10:22.727Z",
       "updated": "2026-11-22T21:07:39.699Z",
-      "playing": 26353,
-      "visits": 208146208,
-      "favorites": 480262,
-      "likes": 137234,
-      "dislikes": 9655,
+      "playing": 27562,
+      "visits": 208287857,
+      "favorites": 480589,
+      "likes": 137357,
+      "dislikes": 9661,
       "likeRatio": 93.4,
       "peak": 36052,
       "peakAt": 1795919400,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 38263,
-        "lowUsd": 22958,
-        "highUsd": 61221,
-        "monthlyRobux": 10069304,
-        "avgPlaying": 27930,
+        "monthlyUsd": 38395,
+        "lowUsd": 23037,
+        "highUsd": 61433,
+        "monthlyRobux": 10104056,
+        "avgPlaying": 27890,
         "basis": "Top Earning chart",
-        "earningRank": 316,
+        "earningRank": 315,
         "tiers": {
           "low": {
-            "usd": 22958,
-            "robux": 6041582
+            "usd": 23037,
+            "robux": 6062433
           },
           "typical": {
-            "usd": 38263,
-            "robux": 10069304
+            "usd": 38395,
+            "robux": 10104056
           },
           "high": {
-            "usd": 61221,
-            "robux": 16110886
+            "usd": 61433,
+            "robux": 16166489
           }
         }
       },
       "spark": [
-        27570,
-        29711,
         30634,
         30515,
         30560,
@@ -110,11 +148,13 @@
         27052,
         26771,
         26070,
-        26608
+        26608,
+        27059,
+        27467
       ],
       "url": "https://www.roblox.com/games/117713779364528",
-      "change1h": 0,
-      "change24h": -3.3,
+      "change1h": 2.8,
+      "change24h": -9.6,
       "updates": [
         {
           "ts": 1795382100,
@@ -127,27 +167,6 @@
     }
   },
   "passes": [
-    {
-      "id": 1954157496,
-      "productId": 3709559515,
-      "name": "Rainbow Skin",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5251408,
-        "name": "Breet Studios",
-        "deprecatedId": 1302956794
-      },
-      "displayName": "Rainbow Skin",
-      "displayDescription": "Rainbow Skin changes your ape's skin to a cool rainbow effect, making you stand out from the other apes!",
-      "displayIconImageAssetId": 70671560448934,
-      "created": "2026-08-23T21:26:56.491Z",
-      "updated": "2026-09-05T18:26:24.567Z"
-    },
     {
       "id": 1642225301,
       "productId": 3561536971,
@@ -168,6 +187,27 @@
       "displayIconImageAssetId": 79137244768054,
       "created": "2025-12-24T18:05:01.461Z",
       "updated": "2026-08-10T23:33:44.343Z"
+    },
+    {
+      "id": 1954157496,
+      "productId": 3709559515,
+      "name": "Rainbow Skin",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5251408,
+        "name": "Breet Studios",
+        "deprecatedId": 1302956794
+      },
+      "displayName": "Rainbow Skin",
+      "displayDescription": "Rainbow Skin changes your ape's skin to a cool rainbow effect, making you stand out from the other apes!",
+      "displayIconImageAssetId": 70671560448934,
+      "created": "2026-08-23T21:26:56.491Z",
+      "updated": "2026-09-05T18:26:24.567Z"
     },
     {
       "id": 1642345183,
@@ -258,27 +298,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 1954157496,
-        "productId": 3709559515,
-        "name": "Rainbow Skin",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5251408,
-          "name": "Breet Studios",
-          "deprecatedId": 1302956794
-        },
-        "displayName": "Rainbow Skin",
-        "displayDescription": "Rainbow Skin changes your ape's skin to a cool rainbow effect, making you stand out from the other apes!",
-        "displayIconImageAssetId": 70671560448934,
-        "created": "2026-08-23T21:26:56.491Z",
-        "updated": "2026-09-05T18:26:24.567Z"
-      },
-      {
         "id": 1642225301,
         "productId": 3561536971,
         "name": "VIP",
@@ -298,6 +317,27 @@
         "displayIconImageAssetId": 79137244768054,
         "created": "2025-12-24T18:05:01.461Z",
         "updated": "2026-08-10T23:33:44.343Z"
+      },
+      {
+        "id": 1954157496,
+        "productId": 3709559515,
+        "name": "Rainbow Skin",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5251408,
+          "name": "Breet Studios",
+          "deprecatedId": 1302956794
+        },
+        "displayName": "Rainbow Skin",
+        "displayDescription": "Rainbow Skin changes your ape's skin to a cool rainbow effect, making you stand out from the other apes!",
+        "displayIconImageAssetId": 70671560448934,
+        "created": "2026-08-23T21:26:56.491Z",
+        "updated": "2026-09-05T18:26:24.567Z"
       },
       {
         "id": 1642345183,

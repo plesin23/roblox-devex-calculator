@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 4658598196,
-  "checked_at": "2026-11-29T15:08:56Z",
+  "checked_at": "2026-11-29T16:11:55Z",
   "chart_entry": {
     "universe_id": 4658598196,
     "name": "Attack on Titan Revolution",
-    "playing": 49473,
+    "playing": 49392,
     "root_place_id": 13379208636,
-    "creator": "",
-    "visits": null,
+    "creator": "AoTR [PI]",
+    "visits": 1258450396,
     "icon_url": "https://tr.rbxcdn.com/180DAY-71892f9fe174d45e8cd4a297144113ff/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 59
+    "rank_change": 1,
+    "rank": 58
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 4658598196,
+    "rootPlaceId": 13379208636,
+    "name": "Attack on Titan Revolution",
+    "description": "NEW CODE at 1,500,000 LIKES! All current codes are in the community server!\n\n🔥 Join the battle of freedom and lead humanity in the REVOLUTION against the titans! 🔥\n\n🗡️ Customize your ODM play style with Upgrades, Perks, Artifacts, Families, Cosmetics and more! 🗡️\n\n⚡ Take on Shifters in the Raids Gamemode and steal the ABILITY to SHIFT for yourselves... ⚡\n\n✔️ Join the ROBLOX Group for +5.0% XP and +5.0% Gold in-game! ✔️\n\n📅 Check the socials to be updated for future updates! 📅\n\n📱 Available on all platforms! 📱\n\n🎮 All controls can be found in the game settings! 🎮",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 17347863,
+      "name": "AoTR [PI]",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "Adventure"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 49392,
+    "visits": 1258450396,
+    "maxPlayers": 30,
+    "created": "2023-05-07T20:08:19.05Z",
+    "updated": "2026-11-28T21:18:48.126Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "Adventure",
+    "genre_l1": "RPG",
+    "genre_l2": "Action RPG",
+    "untranslated_genre_l1": "rpg",
+    "isAllGenre": false,
+    "isFavoritedByUser": false,
+    "favoritedCount": 1611493,
+    "canonicalUrlPath": "/games/13379208636/Attack-on-Titan-Revolution",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 4658598196,
@@ -30,11 +70,11 @@
       "maxPlayers": 30,
       "created": "2023-05-07T20:08:19.05Z",
       "updated": "2026-11-28T21:18:48.126Z",
-      "playing": 49325,
-      "visits": 1258323362,
-      "favorites": 1611413,
-      "likes": 1489913,
-      "dislikes": 63612,
+      "playing": 49392,
+      "visits": 1258452326,
+      "favorites": 1611493,
+      "likes": 1489965,
+      "dislikes": 63613,
       "likeRatio": 95.9,
       "peak": 50575,
       "peakAt": 1795361400,
@@ -44,7 +84,7 @@
         "lowUsd": 487628,
         "highUsd": 1300342,
         "monthlyRobux": 213872103,
-        "avgPlaying": 44718,
+        "avgPlaying": 44787,
         "basis": "Top Earning chart",
         "earningRank": 19,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        48570,
-        48470,
         49335,
         48824,
         48885,
@@ -110,11 +148,13 @@
         48111,
         48742,
         48768,
-        49681
+        49681,
+        49321,
+        48872
       ],
       "url": "https://www.roblox.com/games/13379208636",
-      "change1h": 1.1,
-      "change24h": 1.4,
+      "change1h": 0.5,
+      "change24h": 0.3,
       "updates": [
         {
           "ts": 1795899600,
@@ -205,27 +245,6 @@
       "updated": "2026-11-29T12:56:16.826Z"
     },
     {
-      "id": 1019110431,
-      "productId": 2687635026,
-      "name": "Memory Bag",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17347863,
-        "name": "AoTR [PI]",
-        "deprecatedId": 4489947817
-      },
-      "displayName": "Memory Bag",
-      "displayDescription": "Increase the maximum amount of memories that you can hold by 5",
-      "displayIconImageAssetId": 85234753285313,
-      "created": "2025-01-01T22:44:15.458Z",
-      "updated": "2026-11-29T12:56:17.57Z"
-    },
-    {
       "id": 841188828,
       "productId": 1856003032,
       "name": "+1 Drop",
@@ -245,6 +264,27 @@
       "displayIconImageAssetId": 18165055079,
       "created": "2024-06-22T19:57:04.876Z",
       "updated": "2026-11-29T12:56:17.796Z"
+    },
+    {
+      "id": 1019110431,
+      "productId": 2687635026,
+      "name": "Memory Bag",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17347863,
+        "name": "AoTR [PI]",
+        "deprecatedId": 4489947817
+      },
+      "displayName": "Memory Bag",
+      "displayDescription": "Increase the maximum amount of memories that you can hold by 5",
+      "displayIconImageAssetId": 85234753285313,
+      "created": "2025-01-01T22:44:15.458Z",
+      "updated": "2026-11-29T12:56:17.57Z"
     },
     {
       "id": 268078688,
@@ -268,27 +308,6 @@
       "updated": "2026-11-29T12:56:17.23Z"
     },
     {
-      "id": 268079397,
-      "productId": 1662824302,
-      "name": "Family Bag",
-      "isForSale": true,
-      "price": 1649,
-      "userBasePriceInRobux": 1649,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17347863,
-        "name": "AoTR [PI]",
-        "deprecatedId": 4489947817
-      },
-      "displayName": "Family Bag",
-      "displayDescription": "Increase the maximum amount of families that you can hold by 10",
-      "displayIconImageAssetId": 17305144611,
-      "created": "2023-10-08T03:20:05.573Z",
-      "updated": "2026-11-29T12:56:17.796Z"
-    },
-    {
       "id": 268078994,
       "productId": 1662825476,
       "name": "VIP Server",
@@ -308,6 +327,27 @@
       "displayIconImageAssetId": 17305158789,
       "created": "2023-10-08T03:19:14.937Z",
       "updated": "2026-11-29T12:56:17.024Z"
+    },
+    {
+      "id": 268079397,
+      "productId": 1662824302,
+      "name": "Family Bag",
+      "isForSale": true,
+      "price": 1649,
+      "userBasePriceInRobux": 1649,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17347863,
+        "name": "AoTR [PI]",
+        "deprecatedId": 4489947817
+      },
+      "displayName": "Family Bag",
+      "displayDescription": "Increase the maximum amount of families that you can hold by 10",
+      "displayIconImageAssetId": 17305144611,
+      "created": "2023-10-08T03:20:05.573Z",
+      "updated": "2026-11-29T12:56:17.796Z"
     },
     {
       "id": 268079222,
@@ -461,27 +501,6 @@
         "updated": "2026-11-29T12:56:16.826Z"
       },
       {
-        "id": 1019110431,
-        "productId": 2687635026,
-        "name": "Memory Bag",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17347863,
-          "name": "AoTR [PI]",
-          "deprecatedId": 4489947817
-        },
-        "displayName": "Memory Bag",
-        "displayDescription": "Increase the maximum amount of memories that you can hold by 5",
-        "displayIconImageAssetId": 85234753285313,
-        "created": "2025-01-01T22:44:15.458Z",
-        "updated": "2026-11-29T12:56:17.57Z"
-      },
-      {
         "id": 841188828,
         "productId": 1856003032,
         "name": "+1 Drop",
@@ -501,6 +520,27 @@
         "displayIconImageAssetId": 18165055079,
         "created": "2024-06-22T19:57:04.876Z",
         "updated": "2026-11-29T12:56:17.796Z"
+      },
+      {
+        "id": 1019110431,
+        "productId": 2687635026,
+        "name": "Memory Bag",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17347863,
+          "name": "AoTR [PI]",
+          "deprecatedId": 4489947817
+        },
+        "displayName": "Memory Bag",
+        "displayDescription": "Increase the maximum amount of memories that you can hold by 5",
+        "displayIconImageAssetId": 85234753285313,
+        "created": "2025-01-01T22:44:15.458Z",
+        "updated": "2026-11-29T12:56:17.57Z"
       },
       {
         "id": 268078688,
@@ -524,27 +564,6 @@
         "updated": "2026-11-29T12:56:17.23Z"
       },
       {
-        "id": 268079397,
-        "productId": 1662824302,
-        "name": "Family Bag",
-        "isForSale": true,
-        "price": 1649,
-        "userBasePriceInRobux": 1649,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17347863,
-          "name": "AoTR [PI]",
-          "deprecatedId": 4489947817
-        },
-        "displayName": "Family Bag",
-        "displayDescription": "Increase the maximum amount of families that you can hold by 10",
-        "displayIconImageAssetId": 17305144611,
-        "created": "2023-10-08T03:20:05.573Z",
-        "updated": "2026-11-29T12:56:17.796Z"
-      },
-      {
         "id": 268078994,
         "productId": 1662825476,
         "name": "VIP Server",
@@ -564,6 +583,27 @@
         "displayIconImageAssetId": 17305158789,
         "created": "2023-10-08T03:19:14.937Z",
         "updated": "2026-11-29T12:56:17.024Z"
+      },
+      {
+        "id": 268079397,
+        "productId": 1662824302,
+        "name": "Family Bag",
+        "isForSale": true,
+        "price": 1649,
+        "userBasePriceInRobux": 1649,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17347863,
+          "name": "AoTR [PI]",
+          "deprecatedId": 4489947817
+        },
+        "displayName": "Family Bag",
+        "displayDescription": "Increase the maximum amount of families that you can hold by 10",
+        "displayIconImageAssetId": 17305144611,
+        "created": "2023-10-08T03:20:05.573Z",
+        "updated": "2026-11-29T12:56:17.796Z"
       },
       {
         "id": 268079222,

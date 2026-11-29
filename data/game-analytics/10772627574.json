@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10772627574,
-  "checked_at": "2026-11-29T15:10:10Z",
+  "checked_at": "2026-11-29T16:13:05Z",
   "chart_entry": {
     "universe_id": 10772627574,
     "name": "Cook Pizzas [Anomaly]",
-    "playing": 24269,
+    "playing": 25430,
     "root_place_id": 99905511294377,
     "creator": "KAJA Survivals",
-    "visits": 29984371,
+    "visits": 30060814,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c9fecd254f353a600670d0c831071488/150/150/Image/Png/noFilter",
-    "rank_change": 12,
-    "rank": 82
+    "rank_change": 4,
+    "rank": 78
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10772627574,
+    "rootPlaceId": 99905511294377,
+    "name": "Cook Pizzas [Anomaly]",
+    "description": "Make the pizzas. Serve the customers.\n\nBut some customers aren’t human...\nAnd when the lights go out, don’t let it see you.\n\n🍕 🍞 🔥 🧊",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 34791999,
+      "name": "KAJA Survivals",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 25577,
+    "visits": 30062560,
+    "maxPlayers": 1,
+    "created": "2026-10-23T21:49:57.128Z",
+    "updated": "2026-11-27T21:41:10.268Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 66894,
+    "canonicalUrlPath": "/games/99905511294377/Cook-Pizzas",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10772627574,
@@ -30,41 +70,39 @@
       "maxPlayers": 1,
       "created": "2026-10-23T21:49:57.128Z",
       "updated": "2026-11-27T21:41:10.268Z",
-      "playing": 24428,
-      "visits": 29987074,
-      "favorites": 66628,
-      "likes": 7009,
-      "dislikes": 2399,
+      "playing": 25542,
+      "visits": 30065266,
+      "favorites": 66903,
+      "likes": 7037,
+      "dislikes": 2407,
       "likeRatio": 74.5,
       "peak": 27596,
       "peakAt": 1795884300,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 45217,
-        "lowUsd": 27130,
-        "highUsd": 72348,
-        "monthlyRobux": 11899307,
-        "avgPlaying": 21830,
+        "monthlyUsd": 45399,
+        "lowUsd": 27240,
+        "highUsd": 72639,
+        "monthlyRobux": 11947221,
+        "avgPlaying": 21872,
         "basis": "Top Earning chart",
-        "earningRank": 271,
+        "earningRank": 270,
         "tiers": {
           "low": {
-            "usd": 27130,
-            "robux": 7139584
+            "usd": 27240,
+            "robux": 7168333
           },
           "typical": {
-            "usd": 45217,
-            "robux": 11899307
+            "usd": 45399,
+            "robux": 11947221
           },
           "high": {
-            "usd": 72348,
-            "robux": 19038892
+            "usd": 72639,
+            "robux": 19115553
           }
         }
       },
       "spark": [
-        19945,
-        20305,
         20259,
         20513,
         20302,
@@ -110,11 +148,13 @@
         21708,
         22927,
         23292,
-        24248
+        24248,
+        25059,
+        25580
       ],
       "url": "https://www.roblox.com/games/99905511294377",
-      "change1h": 5.8,
-      "change24h": -0.4,
+      "change1h": 3.4,
+      "change24h": -5.4,
       "updates": [
         {
           "ts": 1795814100,
@@ -175,6 +215,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-11-21T17:17:19.638Z",
       "updated": "2026-11-27T21:14:52.226Z"
+    },
+    {
+      "id": 2099095412,
+      "productId": 3737061320,
+      "name": "ANOMALY CLASS",
+      "isForSale": true,
+      "price": 279,
+      "userBasePriceInRobux": 279,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34791999,
+        "name": "KAJA Survivals",
+        "deprecatedId": 7206943628
+      },
+      "displayName": "ANOMALY CLASS",
+      "displayDescription": "spooky",
+      "displayIconImageAssetId": 110224735487727,
+      "created": "2026-11-27T19:43:37.142Z",
+      "updated": "2026-11-27T21:14:17.39Z"
     },
     {
       "id": 2074545947,
@@ -259,27 +320,6 @@
       "displayIconImageAssetId": 98888298170663,
       "created": "2026-11-07T20:31:30.361Z",
       "updated": "2026-11-27T21:14:51.612Z"
-    },
-    {
-      "id": 2099095412,
-      "productId": 3737061320,
-      "name": "ANOMALY CLASS",
-      "isForSale": true,
-      "price": 279,
-      "userBasePriceInRobux": 279,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34791999,
-        "name": "KAJA Survivals",
-        "deprecatedId": 7206943628
-      },
-      "displayName": "ANOMALY CLASS",
-      "displayDescription": "spooky",
-      "displayIconImageAssetId": 110224735487727,
-      "created": "2026-11-27T19:43:37.142Z",
-      "updated": "2026-11-27T21:14:17.39Z"
     },
     {
       "id": 2075601879,
@@ -370,6 +410,27 @@
         "updated": "2026-11-27T21:14:52.226Z"
       },
       {
+        "id": 2099095412,
+        "productId": 3737061320,
+        "name": "ANOMALY CLASS",
+        "isForSale": true,
+        "price": 279,
+        "userBasePriceInRobux": 279,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34791999,
+          "name": "KAJA Survivals",
+          "deprecatedId": 7206943628
+        },
+        "displayName": "ANOMALY CLASS",
+        "displayDescription": "spooky",
+        "displayIconImageAssetId": 110224735487727,
+        "created": "2026-11-27T19:43:37.142Z",
+        "updated": "2026-11-27T21:14:17.39Z"
+      },
+      {
         "id": 2074545947,
         "productId": 3729474826,
         "name": "Golden Minigun",
@@ -452,27 +513,6 @@
         "displayIconImageAssetId": 98888298170663,
         "created": "2026-11-07T20:31:30.361Z",
         "updated": "2026-11-27T21:14:51.612Z"
-      },
-      {
-        "id": 2099095412,
-        "productId": 3737061320,
-        "name": "ANOMALY CLASS",
-        "isForSale": true,
-        "price": 279,
-        "userBasePriceInRobux": 279,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34791999,
-          "name": "KAJA Survivals",
-          "deprecatedId": 7206943628
-        },
-        "displayName": "ANOMALY CLASS",
-        "displayDescription": "spooky",
-        "displayIconImageAssetId": 110224735487727,
-        "created": "2026-11-27T19:43:37.142Z",
-        "updated": "2026-11-27T21:14:17.39Z"
       },
       {
         "id": 2075601879,

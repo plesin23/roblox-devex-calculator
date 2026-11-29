@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 5361032378,
-  "checked_at": "2026-11-29T15:08:35Z",
+  "checked_at": "2026-11-29T16:11:32Z",
   "chart_entry": {
     "universe_id": 5361032378,
     "name": "Sol's RNG x Ado",
-    "playing": 65826,
+    "playing": 63347,
     "root_place_id": 15532962292,
-    "creator": "",
-    "visits": null,
+    "creator": "Sol's Studio",
+    "visits": 2326522442,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2dde6bce6c382535fe11413d0cd68b45/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 2
+    "rank_change": -1,
+    "rank": 3
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 5361032378,
+    "rootPlaceId": 15532962292,
+    "name": "Sol's RNG x Ado",
+    "description": "🎲 Sol's RNG is the #1 luck-based RNG game on Roblox! Roll for 400+ unique auras, craft powerful gear, and drink potions to boost your luck. How rare can you go?\n\n🔄 Click \"\"Roll\"\" to discover 400+ unique auras of varying rarity\n🛠️ Craft unique gear using your collected auras\n🍀 Drink potions to increase your luck and chase rare finds\n🎯 Test your fortune and compete with friends for the rarest auras\n🆓 Free private servers available for the best performance!\n\n📢 Join our community for update announcements!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 8509669,
+      "name": "Sol's Studio",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 63347,
+    "visits": 2326522442,
+    "maxPlayers": 20,
+    "created": "2023-12-03T08:42:00.263Z",
+    "updated": "2026-11-28T17:45:38.739Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Incremental Simulator",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 1069171,
+    "canonicalUrlPath": "/games/15532962292/Sols-RNG-x-Ado",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 5361032378,
@@ -30,11 +70,11 @@
       "maxPlayers": 20,
       "created": "2023-12-03T08:42:00.263Z",
       "updated": "2026-11-28T17:45:38.739Z",
-      "playing": 65736,
-      "visits": 2326386821,
-      "favorites": 1069073,
-      "likes": 1454240,
-      "dislikes": 135565,
+      "playing": 63347,
+      "visits": 2326523292,
+      "favorites": 1069172,
+      "likes": 1454366,
+      "dislikes": 135567,
       "likeRatio": 91.5,
       "peak": 189731,
       "peakAt": 1795854600,
@@ -44,7 +84,7 @@
         "lowUsd": 223155,
         "highUsd": 595080,
         "monthlyRobux": 97875068,
-        "avgPlaying": 67881,
+        "avgPlaying": 67553,
         "basis": "Top Earning chart",
         "earningRank": 39,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        72469,
-        70731,
         68783,
         67195,
         67074,
@@ -110,11 +148,13 @@
         69606,
         68472,
         67465,
-        66491
+        66491,
+        64747,
+        63768
       ],
       "url": "https://www.roblox.com/games/15532962292",
-      "change1h": -2.9,
-      "change24h": -9.8,
+      "change1h": -3,
+      "change24h": -8.7,
       "updates": [
         {
           "ts": 1795888800,
@@ -162,6 +202,27 @@
     }
   },
   "passes": [
+    {
+      "id": 2099779160,
+      "productId": 3736934687,
+      "name": "RNG Premium Pass - Season X",
+      "isForSale": true,
+      "price": 374,
+      "userBasePriceInRobux": 374,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 8509669,
+        "name": "Sol's Studio",
+        "deprecatedId": 2057613384
+      },
+      "displayName": "RNG Premium Pass - Season X",
+      "displayDescription": "",
+      "displayIconImageAssetId": 134984325869184,
+      "created": "2026-11-27T10:35:14.31Z",
+      "updated": "2026-11-28T07:05:01.269Z"
+    },
     {
       "id": 952898058,
       "productId": 2655656750,
@@ -287,27 +348,6 @@
       "displayIconImageAssetId": 17447601442,
       "created": "2024-04-25T04:24:33.361Z",
       "updated": "2026-11-28T07:01:40.879Z"
-    },
-    {
-      "id": 2099779160,
-      "productId": 3736934687,
-      "name": "RNG Premium Pass - Season X",
-      "isForSale": true,
-      "price": 374,
-      "userBasePriceInRobux": 374,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 8509669,
-        "name": "Sol's Studio",
-        "deprecatedId": 2057613384
-      },
-      "displayName": "RNG Premium Pass - Season X",
-      "displayDescription": "",
-      "displayIconImageAssetId": 134984325869184,
-      "created": "2026-11-27T10:35:14.31Z",
-      "updated": "2026-11-28T07:05:01.269Z"
     },
     {
       "id": 2052376670,
@@ -566,6 +606,27 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2099779160,
+        "productId": 3736934687,
+        "name": "RNG Premium Pass - Season X",
+        "isForSale": true,
+        "price": 374,
+        "userBasePriceInRobux": 374,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 8509669,
+          "name": "Sol's Studio",
+          "deprecatedId": 2057613384
+        },
+        "displayName": "RNG Premium Pass - Season X",
+        "displayDescription": "",
+        "displayIconImageAssetId": 134984325869184,
+        "created": "2026-11-27T10:35:14.31Z",
+        "updated": "2026-11-28T07:05:01.269Z"
+      },
+      {
         "id": 952898058,
         "productId": 2655656750,
         "name": "VIP+",
@@ -690,27 +751,6 @@
         "displayIconImageAssetId": 17447601442,
         "created": "2024-04-25T04:24:33.361Z",
         "updated": "2026-11-28T07:01:40.879Z"
-      },
-      {
-        "id": 2099779160,
-        "productId": 3736934687,
-        "name": "RNG Premium Pass - Season X",
-        "isForSale": true,
-        "price": 374,
-        "userBasePriceInRobux": 374,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 8509669,
-          "name": "Sol's Studio",
-          "deprecatedId": 2057613384
-        },
-        "displayName": "RNG Premium Pass - Season X",
-        "displayDescription": "",
-        "displayIconImageAssetId": 134984325869184,
-        "created": "2026-11-27T10:35:14.31Z",
-        "updated": "2026-11-28T07:05:01.269Z"
       },
       {
         "id": 2052376670,

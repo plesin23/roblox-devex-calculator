@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10770788664,
-  "checked_at": "2026-11-29T15:12:05Z",
+  "checked_at": "2026-11-29T16:15:13Z",
   "chart_entry": {
     "universe_id": 10770788664,
     "name": "Backseat Offroad",
-    "playing": 11699,
+    "playing": 10942,
     "root_place_id": 92623405941973,
-    "creator": "",
-    "visits": null,
+    "creator": "No crash plez",
+    "visits": 6374431,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ba6322b90b3418fcdfcfcb56a50b537c/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 57
+    "rank_change": 2,
+    "rank": 55
   },
   "robloxGame": null,
   "secondary": {
@@ -30,43 +30,41 @@
       "maxPlayers": 20,
       "created": "2026-10-14T04:27:26.072Z",
       "updated": "2026-11-28T23:49:06.298Z",
-      "playing": 11300,
-      "visits": 6331063,
-      "favorites": 26131,
-      "likes": 5171,
-      "dislikes": 871,
+      "playing": 10915,
+      "visits": 6377814,
+      "favorites": 26254,
+      "likes": 5205,
+      "dislikes": 877,
       "likeRatio": 85.6,
       "peak": 13866,
       "peakAt": 1795956300,
       "trackedSince": 1795203000,
       "estRevenue": {
-        "monthlyUsd": 24126,
-        "lowUsd": 9651,
-        "highUsd": 60316,
-        "monthlyRobux": 6349050,
-        "avgPlaying": 9731,
+        "monthlyUsd": 24181,
+        "lowUsd": 9672,
+        "highUsd": 60452,
+        "monthlyRobux": 6363370,
+        "avgPlaying": 9728,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9651,
-            "robux": 2539620,
+            "usd": 9672,
+            "robux": 2545348,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24126,
-            "robux": 6349050,
+            "usd": 24181,
+            "robux": 6363370,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60316,
-            "robux": 15872626,
+            "usd": 60452,
+            "robux": 15908425,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        10999,
-        11131,
         10829,
         10368,
         9916,
@@ -112,11 +110,13 @@
         13582,
         13248,
         12015,
-        11667
+        11667,
+        10887,
+        10920
       ],
       "url": "https://www.roblox.com/games/92623405941973",
-      "change1h": -11.3,
-      "change24h": 2.7,
+      "change1h": -3.7,
+      "change24h": -1.1,
       "updates": [
         {
           "ts": 1795910400,
@@ -193,27 +193,6 @@
       "updated": "2026-11-07T07:50:17.742Z"
     },
     {
-      "id": 2094057043,
-      "productId": 3732993161,
-      "name": "Expedition Pack",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 383438378,
-        "name": "No crash plez",
-        "deprecatedId": 11768753205
-      },
-      "displayName": "Expedition Pack",
-      "displayDescription": "The Ibex as a camper with a V8 and roof beacons, the biggest truck ready for the summit, a Mustard paint only this pack has, and 6,000 credits. Anything you already own pays its credits back.",
-      "displayIconImageAssetId": 95843462139908,
-      "created": "2026-11-18T06:43:46.354Z",
-      "updated": "2026-11-18T06:45:27.561Z"
-    },
-    {
       "id": 2092478999,
       "productId": 3732993199,
       "name": "Workshop Pack",
@@ -235,6 +214,27 @@
       "updated": "2026-11-18T06:45:33.521Z"
     },
     {
+      "id": 2094057043,
+      "productId": 3732993161,
+      "name": "Expedition Pack",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 383438378,
+        "name": "No crash plez",
+        "deprecatedId": 11768753205
+      },
+      "displayName": "Expedition Pack",
+      "displayDescription": "The Ibex as a camper with a V8 and roof beacons, the biggest truck ready for the summit, a Mustard paint only this pack has, and 6,000 credits. Anything you already own pays its credits back.",
+      "displayIconImageAssetId": 95843462139908,
+      "created": "2026-11-18T06:43:46.354Z",
+      "updated": "2026-11-18T06:45:27.561Z"
+    },
+    {
       "id": 2076063192,
       "productId": 3729164341,
       "name": "VIP",
@@ -254,48 +254,6 @@
       "displayIconImageAssetId": 125116071678142,
       "created": "2026-11-07T07:48:54.271Z",
       "updated": "2026-11-07T07:49:50.912Z"
-    },
-    {
-      "id": 2094231023,
-      "productId": 3732993110,
-      "name": "Overlander Pack",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 383438378,
-        "name": "No crash plez",
-        "deprecatedId": 11768753205
-      },
-      "displayName": "Overlander Pack",
-      "displayDescription": "The Ridgeback built to go a long way: bullbar, light bar, the overland kit on the roof, the big lift, a Canyon paint only this pack has, and 4,000 credits. Anything you already own pays its credits back.",
-      "displayIconImageAssetId": 93147436221255,
-      "created": "2026-11-18T06:43:19.315Z",
-      "updated": "2026-11-18T06:45:20.842Z"
-    },
-    {
-      "id": 2092641060,
-      "productId": 3732993031,
-      "name": "Weekender Pack",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 383438378,
-        "name": "No crash plez",
-        "deprecatedId": 11768753205
-      },
-      "displayName": "Weekender Pack",
-      "displayDescription": "The Burro, loaded for two days out: steel bar, fog lamps, mud tyres, the camp kit on the roof, a Lagoon paint only this pack has, and 2,500 credits. Anything you already own pays its credits back.",
-      "displayIconImageAssetId": 106377367500559,
-      "created": "2026-11-18T06:42:30.542Z",
-      "updated": "2026-11-18T06:44:59.765Z"
     },
     {
       "id": 2094585056,
@@ -338,6 +296,48 @@
       "displayIconImageAssetId": 138176982312083,
       "created": "2026-11-21T13:46:58.846Z",
       "updated": "2026-11-21T13:47:40.515Z"
+    },
+    {
+      "id": 2094231023,
+      "productId": 3732993110,
+      "name": "Overlander Pack",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 383438378,
+        "name": "No crash plez",
+        "deprecatedId": 11768753205
+      },
+      "displayName": "Overlander Pack",
+      "displayDescription": "The Ridgeback built to go a long way: bullbar, light bar, the overland kit on the roof, the big lift, a Canyon paint only this pack has, and 4,000 credits. Anything you already own pays its credits back.",
+      "displayIconImageAssetId": 93147436221255,
+      "created": "2026-11-18T06:43:19.315Z",
+      "updated": "2026-11-18T06:45:20.842Z"
+    },
+    {
+      "id": 2092641060,
+      "productId": 3732993031,
+      "name": "Weekender Pack",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 383438378,
+        "name": "No crash plez",
+        "deprecatedId": 11768753205
+      },
+      "displayName": "Weekender Pack",
+      "displayDescription": "The Burro, loaded for two days out: steel bar, fog lamps, mud tyres, the camp kit on the roof, a Lagoon paint only this pack has, and 2,500 credits. Anything you already own pays its credits back.",
+      "displayIconImageAssetId": 106377367500559,
+      "created": "2026-11-18T06:42:30.542Z",
+      "updated": "2026-11-18T06:44:59.765Z"
     }
   ],
   "errors": [],
@@ -365,27 +365,6 @@
         "updated": "2026-11-07T07:50:17.742Z"
       },
       {
-        "id": 2094057043,
-        "productId": 3732993161,
-        "name": "Expedition Pack",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 383438378,
-          "name": "No crash plez",
-          "deprecatedId": 11768753205
-        },
-        "displayName": "Expedition Pack",
-        "displayDescription": "The Ibex as a camper with a V8 and roof beacons, the biggest truck ready for the summit, a Mustard paint only this pack has, and 6,000 credits. Anything you already own pays its credits back.",
-        "displayIconImageAssetId": 95843462139908,
-        "created": "2026-11-18T06:43:46.354Z",
-        "updated": "2026-11-18T06:45:27.561Z"
-      },
-      {
         "id": 2092478999,
         "productId": 3732993199,
         "name": "Workshop Pack",
@@ -407,6 +386,27 @@
         "updated": "2026-11-18T06:45:33.521Z"
       },
       {
+        "id": 2094057043,
+        "productId": 3732993161,
+        "name": "Expedition Pack",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 383438378,
+          "name": "No crash plez",
+          "deprecatedId": 11768753205
+        },
+        "displayName": "Expedition Pack",
+        "displayDescription": "The Ibex as a camper with a V8 and roof beacons, the biggest truck ready for the summit, a Mustard paint only this pack has, and 6,000 credits. Anything you already own pays its credits back.",
+        "displayIconImageAssetId": 95843462139908,
+        "created": "2026-11-18T06:43:46.354Z",
+        "updated": "2026-11-18T06:45:27.561Z"
+      },
+      {
         "id": 2076063192,
         "productId": 3729164341,
         "name": "VIP",
@@ -426,48 +426,6 @@
         "displayIconImageAssetId": 125116071678142,
         "created": "2026-11-07T07:48:54.271Z",
         "updated": "2026-11-07T07:49:50.912Z"
-      },
-      {
-        "id": 2094231023,
-        "productId": 3732993110,
-        "name": "Overlander Pack",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 383438378,
-          "name": "No crash plez",
-          "deprecatedId": 11768753205
-        },
-        "displayName": "Overlander Pack",
-        "displayDescription": "The Ridgeback built to go a long way: bullbar, light bar, the overland kit on the roof, the big lift, a Canyon paint only this pack has, and 4,000 credits. Anything you already own pays its credits back.",
-        "displayIconImageAssetId": 93147436221255,
-        "created": "2026-11-18T06:43:19.315Z",
-        "updated": "2026-11-18T06:45:20.842Z"
-      },
-      {
-        "id": 2092641060,
-        "productId": 3732993031,
-        "name": "Weekender Pack",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 383438378,
-          "name": "No crash plez",
-          "deprecatedId": 11768753205
-        },
-        "displayName": "Weekender Pack",
-        "displayDescription": "The Burro, loaded for two days out: steel bar, fog lamps, mud tyres, the camp kit on the roof, a Lagoon paint only this pack has, and 2,500 credits. Anything you already own pays its credits back.",
-        "displayIconImageAssetId": 106377367500559,
-        "created": "2026-11-18T06:42:30.542Z",
-        "updated": "2026-11-18T06:44:59.765Z"
       },
       {
         "id": 2094585056,
@@ -510,6 +468,48 @@
         "displayIconImageAssetId": 138176982312083,
         "created": "2026-11-21T13:46:58.846Z",
         "updated": "2026-11-21T13:47:40.515Z"
+      },
+      {
+        "id": 2094231023,
+        "productId": 3732993110,
+        "name": "Overlander Pack",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 383438378,
+          "name": "No crash plez",
+          "deprecatedId": 11768753205
+        },
+        "displayName": "Overlander Pack",
+        "displayDescription": "The Ridgeback built to go a long way: bullbar, light bar, the overland kit on the roof, the big lift, a Canyon paint only this pack has, and 4,000 credits. Anything you already own pays its credits back.",
+        "displayIconImageAssetId": 93147436221255,
+        "created": "2026-11-18T06:43:19.315Z",
+        "updated": "2026-11-18T06:45:20.842Z"
+      },
+      {
+        "id": 2092641060,
+        "productId": 3732993031,
+        "name": "Weekender Pack",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 383438378,
+          "name": "No crash plez",
+          "deprecatedId": 11768753205
+        },
+        "displayName": "Weekender Pack",
+        "displayDescription": "The Burro, loaded for two days out: steel bar, fog lamps, mud tyres, the camp kit on the roof, a Lagoon paint only this pack has, and 2,500 credits. Anything you already own pays its credits back.",
+        "displayIconImageAssetId": 106377367500559,
+        "created": "2026-11-18T06:42:30.542Z",
+        "updated": "2026-11-18T06:44:59.765Z"
       }
     ],
     "nextPageToken": ""

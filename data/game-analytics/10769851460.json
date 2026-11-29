@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10769851460,
-  "checked_at": "2026-11-29T15:09:21Z",
+  "checked_at": "2026-11-29T16:12:17Z",
   "chart_entry": {
     "universe_id": 10769851460,
     "name": "[🏦HEISTS] Criminal Simulator 💰",
-    "playing": 36144,
+    "playing": 36183,
     "root_place_id": 83048653078891,
-    "creator": "",
-    "visits": null,
+    "creator": "Pigged Out Studios",
+    "visits": 45987091,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6a9ccb36412d57444253b73f54b56ec7/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 44
+    "rank_change": 1,
+    "rank": 43
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10769851460,
+    "rootPlaceId": 83048653078891,
+    "name": "[🏦HEISTS] Criminal Simulator 💰",
+    "description": "Rob the city at night with your crew, Sneak past residents, Outrun the police and their dogs, and sell your loot before the deadline.\n\nPay off the debt or face the sniper...\n\n\nPlay with friends! Supports 1-4 players.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 206554150,
+      "name": "Pigged Out Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 36183,
+    "visits": 45987588,
+    "maxPlayers": 16,
+    "created": "2026-10-08T11:17:45.729Z",
+    "updated": "2026-11-28T00:53:00.404Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 581010,
+    "canonicalUrlPath": "/games/83048653078891/Criminal-Simulator",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10769851460,
@@ -30,11 +70,11 @@
       "maxPlayers": 16,
       "created": "2026-10-08T11:17:45.729Z",
       "updated": "2026-11-28T00:53:00.404Z",
-      "playing": 36154,
-      "visits": 45887354,
-      "favorites": 579994,
-      "likes": 113947,
-      "dislikes": 8146,
+      "playing": 36223,
+      "visits": 45989989,
+      "favorites": 581023,
+      "likes": 114114,
+      "dislikes": 8157,
       "likeRatio": 93.3,
       "peak": 38268,
       "peakAt": 1795885200,
@@ -44,7 +84,7 @@
         "lowUsd": 128073,
         "highUsd": 341528,
         "monthlyRobux": 56172336,
-        "avgPlaying": 32903,
+        "avgPlaying": 32882,
         "basis": "Top Earning chart",
         "earningRank": 65,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        37278,
-        37950,
         38026,
         38268,
         37750,
@@ -110,11 +148,13 @@
         34932,
         35950,
         36134,
-        36302
+        36302,
+        35826,
+        36250
       ],
       "url": "https://www.roblox.com/games/83048653078891",
-      "change1h": 0.5,
-      "change24h": -2.9,
+      "change1h": 0,
+      "change24h": -4.7,
       "updates": [
         {
           "ts": 1795822200,
@@ -296,12 +336,12 @@
       "updated": "2026-11-13T23:51:20.608Z"
     },
     {
-      "id": 2089982572,
-      "productId": 3730974775,
-      "name": "AK-47",
+      "id": 2100810095,
+      "productId": 3736366580,
+      "name": "Unlimited Heists (OP)",
       "isForSale": true,
-      "price": 649,
-      "userBasePriceInRobux": 649,
+      "price": 1499,
+      "userBasePriceInRobux": 1499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -310,11 +350,11 @@
         "name": "Pigged Out Studios",
         "deprecatedId": 11794503947
       },
-      "displayName": "AK-47",
-      "displayDescription": "Unlocks the AK-47 free forever!",
-      "displayIconImageAssetId": 104142210392244,
-      "created": "2026-11-13T21:06:22.048Z",
-      "updated": "2026-11-13T23:51:04.801Z"
+      "displayName": "Unlimited Heists (OP)",
+      "displayDescription": "Access all current and future heists forever!",
+      "displayIconImageAssetId": 101811493192132,
+      "created": "2026-11-26T03:40:47.761Z",
+      "updated": "2026-11-26T03:48:34.505Z"
     },
     {
       "id": 2025482766,
@@ -338,12 +378,12 @@
       "updated": "2026-10-23T12:50:29.788Z"
     },
     {
-      "id": 2100810095,
-      "productId": 3736366580,
-      "name": "Unlimited Heists (OP)",
+      "id": 2089982572,
+      "productId": 3730974775,
+      "name": "AK-47",
       "isForSale": true,
-      "price": 1499,
-      "userBasePriceInRobux": 1499,
+      "price": 649,
+      "userBasePriceInRobux": 649,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -352,11 +392,11 @@
         "name": "Pigged Out Studios",
         "deprecatedId": 11794503947
       },
-      "displayName": "Unlimited Heists (OP)",
-      "displayDescription": "Access all current and future heists forever!",
-      "displayIconImageAssetId": 101811493192132,
-      "created": "2026-11-26T03:40:47.761Z",
-      "updated": "2026-11-26T03:48:34.505Z"
+      "displayName": "AK-47",
+      "displayDescription": "Unlocks the AK-47 free forever!",
+      "displayIconImageAssetId": 104142210392244,
+      "created": "2026-11-13T21:06:22.048Z",
+      "updated": "2026-11-13T23:51:04.801Z"
     },
     {
       "id": 2026131163,
@@ -443,6 +483,27 @@
       "updated": "2026-10-15T13:13:41.908Z"
     },
     {
+      "id": 2098554132,
+      "productId": 3736354131,
+      "name": "Duffle Bag",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 206554150,
+        "name": "Pigged Out Studios",
+        "deprecatedId": 11794503947
+      },
+      "displayName": "Duffle Bag",
+      "displayDescription": "Unlocks the Duffle Bag free early forever!",
+      "displayIconImageAssetId": 129212339664109,
+      "created": "2026-11-26T03:05:38.729Z",
+      "updated": "2026-11-26T03:47:34.994Z"
+    },
+    {
       "id": 2096760975,
       "productId": 3734085155,
       "name": "PvP AK-47",
@@ -483,27 +544,6 @@
       "displayIconImageAssetId": 74505790600032,
       "created": "2026-10-12T01:58:57.86Z",
       "updated": "2026-10-23T17:14:26.578Z"
-    },
-    {
-      "id": 2098554132,
-      "productId": 3736354131,
-      "name": "Duffle Bag",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 206554150,
-        "name": "Pigged Out Studios",
-        "deprecatedId": 11794503947
-      },
-      "displayName": "Duffle Bag",
-      "displayDescription": "Unlocks the Duffle Bag free early forever!",
-      "displayIconImageAssetId": 129212339664109,
-      "created": "2026-11-26T03:05:38.729Z",
-      "updated": "2026-11-26T03:47:34.994Z"
     },
     {
       "id": 2025879056,
@@ -548,27 +588,6 @@
       "updated": "2026-10-13T01:34:45.885Z"
     },
     {
-      "id": 2026983074,
-      "productId": 3718069558,
-      "name": "Eye Sight",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 206554150,
-        "name": "Pigged Out Studios",
-        "deprecatedId": 11794503947
-      },
-      "displayName": "Eye Sight",
-      "displayDescription": "Unlocks Eye Sight Forever!",
-      "displayIconImageAssetId": 102613488582390,
-      "created": "2026-10-12T02:02:30.653Z",
-      "updated": "2026-10-13T01:35:33.864Z"
-    },
-    {
       "id": 2036522575,
       "productId": 3718700111,
       "name": "Armored Truck Intel",
@@ -588,6 +607,27 @@
       "displayIconImageAssetId": 111649761398951,
       "created": "2026-10-15T05:30:54.355Z",
       "updated": "2026-10-15T13:13:34.029Z"
+    },
+    {
+      "id": 2026983074,
+      "productId": 3718069558,
+      "name": "Eye Sight",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 206554150,
+        "name": "Pigged Out Studios",
+        "deprecatedId": 11794503947
+      },
+      "displayName": "Eye Sight",
+      "displayDescription": "Unlocks Eye Sight Forever!",
+      "displayIconImageAssetId": 102613488582390,
+      "created": "2026-10-12T02:02:30.653Z",
+      "updated": "2026-10-13T01:35:33.864Z"
     },
     {
       "id": 2079314326,
@@ -783,12 +823,12 @@
         "updated": "2026-11-13T23:51:20.608Z"
       },
       {
-        "id": 2089982572,
-        "productId": 3730974775,
-        "name": "AK-47",
+        "id": 2100810095,
+        "productId": 3736366580,
+        "name": "Unlimited Heists (OP)",
         "isForSale": true,
-        "price": 649,
-        "userBasePriceInRobux": 649,
+        "price": 1499,
+        "userBasePriceInRobux": 1499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -797,11 +837,11 @@
           "name": "Pigged Out Studios",
           "deprecatedId": 11794503947
         },
-        "displayName": "AK-47",
-        "displayDescription": "Unlocks the AK-47 free forever!",
-        "displayIconImageAssetId": 104142210392244,
-        "created": "2026-11-13T21:06:22.048Z",
-        "updated": "2026-11-13T23:51:04.801Z"
+        "displayName": "Unlimited Heists (OP)",
+        "displayDescription": "Access all current and future heists forever!",
+        "displayIconImageAssetId": 101811493192132,
+        "created": "2026-11-26T03:40:47.761Z",
+        "updated": "2026-11-26T03:48:34.505Z"
       },
       {
         "id": 2025482766,
@@ -825,12 +865,12 @@
         "updated": "2026-10-23T12:50:29.788Z"
       },
       {
-        "id": 2100810095,
-        "productId": 3736366580,
-        "name": "Unlimited Heists (OP)",
+        "id": 2089982572,
+        "productId": 3730974775,
+        "name": "AK-47",
         "isForSale": true,
-        "price": 1499,
-        "userBasePriceInRobux": 1499,
+        "price": 649,
+        "userBasePriceInRobux": 649,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -839,11 +879,11 @@
           "name": "Pigged Out Studios",
           "deprecatedId": 11794503947
         },
-        "displayName": "Unlimited Heists (OP)",
-        "displayDescription": "Access all current and future heists forever!",
-        "displayIconImageAssetId": 101811493192132,
-        "created": "2026-11-26T03:40:47.761Z",
-        "updated": "2026-11-26T03:48:34.505Z"
+        "displayName": "AK-47",
+        "displayDescription": "Unlocks the AK-47 free forever!",
+        "displayIconImageAssetId": 104142210392244,
+        "created": "2026-11-13T21:06:22.048Z",
+        "updated": "2026-11-13T23:51:04.801Z"
       },
       {
         "id": 2026131163,
@@ -930,6 +970,27 @@
         "updated": "2026-10-15T13:13:41.908Z"
       },
       {
+        "id": 2098554132,
+        "productId": 3736354131,
+        "name": "Duffle Bag",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 206554150,
+          "name": "Pigged Out Studios",
+          "deprecatedId": 11794503947
+        },
+        "displayName": "Duffle Bag",
+        "displayDescription": "Unlocks the Duffle Bag free early forever!",
+        "displayIconImageAssetId": 129212339664109,
+        "created": "2026-11-26T03:05:38.729Z",
+        "updated": "2026-11-26T03:47:34.994Z"
+      },
+      {
         "id": 2096760975,
         "productId": 3734085155,
         "name": "PvP AK-47",
@@ -970,27 +1031,6 @@
         "displayIconImageAssetId": 74505790600032,
         "created": "2026-10-12T01:58:57.86Z",
         "updated": "2026-10-23T17:14:26.578Z"
-      },
-      {
-        "id": 2098554132,
-        "productId": 3736354131,
-        "name": "Duffle Bag",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 206554150,
-          "name": "Pigged Out Studios",
-          "deprecatedId": 11794503947
-        },
-        "displayName": "Duffle Bag",
-        "displayDescription": "Unlocks the Duffle Bag free early forever!",
-        "displayIconImageAssetId": 129212339664109,
-        "created": "2026-11-26T03:05:38.729Z",
-        "updated": "2026-11-26T03:47:34.994Z"
       },
       {
         "id": 2025879056,
@@ -1035,27 +1075,6 @@
         "updated": "2026-10-13T01:34:45.885Z"
       },
       {
-        "id": 2026983074,
-        "productId": 3718069558,
-        "name": "Eye Sight",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 206554150,
-          "name": "Pigged Out Studios",
-          "deprecatedId": 11794503947
-        },
-        "displayName": "Eye Sight",
-        "displayDescription": "Unlocks Eye Sight Forever!",
-        "displayIconImageAssetId": 102613488582390,
-        "created": "2026-10-12T02:02:30.653Z",
-        "updated": "2026-10-13T01:35:33.864Z"
-      },
-      {
         "id": 2036522575,
         "productId": 3718700111,
         "name": "Armored Truck Intel",
@@ -1075,6 +1094,27 @@
         "displayIconImageAssetId": 111649761398951,
         "created": "2026-10-15T05:30:54.355Z",
         "updated": "2026-10-15T13:13:34.029Z"
+      },
+      {
+        "id": 2026983074,
+        "productId": 3718069558,
+        "name": "Eye Sight",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 206554150,
+          "name": "Pigged Out Studios",
+          "deprecatedId": 11794503947
+        },
+        "displayName": "Eye Sight",
+        "displayDescription": "Unlocks Eye Sight Forever!",
+        "displayIconImageAssetId": 102613488582390,
+        "created": "2026-10-12T02:02:30.653Z",
+        "updated": "2026-10-13T01:35:33.864Z"
       },
       {
         "id": 2079314326,

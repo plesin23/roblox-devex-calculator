@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 1176784616,
-  "checked_at": "2026-11-29T15:09:40Z",
+  "checked_at": "2026-11-29T16:12:46Z",
   "chart_entry": {
     "universe_id": 1176784616,
     "name": "Tower Defense Simulator",
-    "playing": 28763,
+    "playing": 28421,
     "root_place_id": 3260590327,
-    "creator": "",
-    "visits": null,
+    "creator": "Paradoxum Games",
+    "visits": 5107437147,
     "icon_url": "https://tr.rbxcdn.com/180DAY-35166f8c0f985289e94bd6d91a19fea9/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 42
+    "rank_change": 1,
+    "rank": 41
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 1176784616,
+    "rootPlaceId": 3260590327,
+    "name": "Tower Defense Simulator",
+    "description": "Place units to defend against hordes of zombies! Team up with friends and face against even stronger bosses to unlock new units!\n\n👥💵 Join the Paradoxum Games group for +$100 starting cash!\n\n👍 Thumbs up and favorite for more quality updates! 🌟\n\nVersion 2.20.0\n🪖Tower Refresh: Militant\n\nVersion 2.19.0\n🫟 Tower Refresh: Paintballer\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 4914494,
+      "name": "Paradoxum Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 28421,
+    "visits": 5107437147,
+    "maxPlayers": 50,
+    "created": "2019-06-05T04:21:45.977Z",
+    "updated": "2026-11-27T16:42:06.494Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Strategy",
+    "genre_l2": "Tower Defense",
+    "untranslated_genre_l1": "strategy",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 3552224,
+    "canonicalUrlPath": "/games/3260590327/Tower-Defense-Simulator",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 1176784616,
@@ -30,11 +70,11 @@
       "maxPlayers": 50,
       "created": "2019-06-05T04:21:45.977Z",
       "updated": "2026-11-27T16:42:06.494Z",
-      "playing": 28851,
-      "visits": 5107323080,
-      "favorites": 3552200,
-      "likes": 2096416,
-      "dislikes": 131336,
+      "playing": 28486,
+      "visits": 5107440141,
+      "favorites": 3552224,
+      "likes": 2096441,
+      "dislikes": 131338,
       "likeRatio": 94.1,
       "peak": 55841,
       "peakAt": 1795799700,
@@ -44,7 +84,7 @@
         "lowUsd": 437363,
         "highUsd": 1166301,
         "monthlyRobux": 191825761,
-        "avgPlaying": 27595,
+        "avgPlaying": 27352,
         "basis": "Top Earning chart",
         "earningRank": 21,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        35394,
-        34613,
         34190,
         33462,
         33203,
@@ -110,11 +148,13 @@
         28844,
         28941,
         28939,
-        28947
+        28947,
+        28621,
+        28579
       ],
       "url": "https://www.roblox.com/games/3260590327",
-      "change1h": 0,
-      "change24h": -18,
+      "change1h": -1,
+      "change24h": -17.2,
       "updates": [
         {
           "ts": 1795797900,
@@ -184,27 +224,6 @@
       "updated": "2026-11-25T16:59:14.527Z"
     },
     {
-      "id": 40385775,
-      "productId": 1258055886,
-      "name": "💲35% OFF💲 🔧 Engineer",
-      "isForSale": true,
-      "price": 1098,
-      "userBasePriceInRobux": 1098,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4914494,
-        "name": "Paradoxum Games",
-        "deprecatedId": 1073920071
-      },
-      "displayName": "💲35% OFF💲 🔧 Engineer",
-      "displayDescription": "The Engineer is Engi-here! Gain scrap metal to build offensive sentries that SHRED enemies!",
-      "displayIconImageAssetId": 9391412527,
-      "created": "2022-04-17T04:40:33.503Z",
-      "updated": "2026-11-25T16:59:12.92Z"
-    },
-    {
       "id": 1252103819,
       "productId": 3305467216,
       "name": "💲30% OFF💲 💻 Hacker 💻",
@@ -224,6 +243,27 @@
       "displayIconImageAssetId": 90598731263110,
       "created": "2025-06-09T20:17:45.61Z",
       "updated": "2026-11-25T16:59:14.062Z"
+    },
+    {
+      "id": 40385775,
+      "productId": 1258055886,
+      "name": "💲35% OFF💲 🔧 Engineer",
+      "isForSale": true,
+      "price": 1098,
+      "userBasePriceInRobux": 1098,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4914494,
+        "name": "Paradoxum Games",
+        "deprecatedId": 1073920071
+      },
+      "displayName": "💲35% OFF💲 🔧 Engineer",
+      "displayDescription": "The Engineer is Engi-here! Gain scrap metal to build offensive sentries that SHRED enemies!",
+      "displayIconImageAssetId": 9391412527,
+      "created": "2022-04-17T04:40:33.503Z",
+      "updated": "2026-11-25T16:59:12.92Z"
     },
     {
       "id": 10518590,
@@ -457,27 +497,6 @@
       "updated": "2026-11-25T16:58:11.946Z"
     },
     {
-      "id": 193944933,
-      "productId": 1563815983,
-      "name": "🌆 Vigilante Skin Bundle ⚡",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4914494,
-        "name": "Paradoxum Games",
-        "deprecatedId": 1073920071
-      },
-      "displayName": "🌆 Vigilante Skin Bundle ⚡",
-      "displayDescription": "⚠️ This pass requires you to own towers before redeeming skins in the 'Gift Box'! ⚠️\r\n\r\n💸 21,000 coins worth of skins for 370 Robux! A great deal! 💸\r\n📦 This bundle contains the following skins:\r\n\r\n- Vigilante Accelerator\r\n- Vigilante Gladiator\r\n- Vigilante Pyro\r\n- Vigilante Shotgunner\r\n- Vigilante Electroshocker\r\n- Vigilante Mortar",
-      "displayIconImageAssetId": 13850136409,
-      "created": "2023-06-22T16:12:47.977Z",
-      "updated": "2026-11-25T16:58:11.82Z"
-    },
-    {
       "id": 65949871,
       "productId": 1290756183,
       "name": "Resize Your Player!",
@@ -497,6 +516,27 @@
       "displayIconImageAssetId": 10402584980,
       "created": "2022-07-26T22:11:31.187Z",
       "updated": "2026-11-25T16:58:11.946Z"
+    },
+    {
+      "id": 193944933,
+      "productId": 1563815983,
+      "name": "🌆 Vigilante Skin Bundle ⚡",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4914494,
+        "name": "Paradoxum Games",
+        "deprecatedId": 1073920071
+      },
+      "displayName": "🌆 Vigilante Skin Bundle ⚡",
+      "displayDescription": "⚠️ This pass requires you to own towers before redeeming skins in the 'Gift Box'! ⚠️\r\n\r\n💸 21,000 coins worth of skins for 370 Robux! A great deal! 💸\r\n📦 This bundle contains the following skins:\r\n\r\n- Vigilante Accelerator\r\n- Vigilante Gladiator\r\n- Vigilante Pyro\r\n- Vigilante Shotgunner\r\n- Vigilante Electroshocker\r\n- Vigilante Mortar",
+      "displayIconImageAssetId": 13850136409,
+      "created": "2023-06-22T16:12:47.977Z",
+      "updated": "2026-11-25T16:58:11.82Z"
     },
     {
       "id": 6757455,
@@ -1238,27 +1278,6 @@
         "updated": "2026-11-25T16:59:14.527Z"
       },
       {
-        "id": 40385775,
-        "productId": 1258055886,
-        "name": "💲35% OFF💲 🔧 Engineer",
-        "isForSale": true,
-        "price": 1098,
-        "userBasePriceInRobux": 1098,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4914494,
-          "name": "Paradoxum Games",
-          "deprecatedId": 1073920071
-        },
-        "displayName": "💲35% OFF💲 🔧 Engineer",
-        "displayDescription": "The Engineer is Engi-here! Gain scrap metal to build offensive sentries that SHRED enemies!",
-        "displayIconImageAssetId": 9391412527,
-        "created": "2022-04-17T04:40:33.503Z",
-        "updated": "2026-11-25T16:59:12.92Z"
-      },
-      {
         "id": 1252103819,
         "productId": 3305467216,
         "name": "💲30% OFF💲 💻 Hacker 💻",
@@ -1278,6 +1297,27 @@
         "displayIconImageAssetId": 90598731263110,
         "created": "2025-06-09T20:17:45.61Z",
         "updated": "2026-11-25T16:59:14.062Z"
+      },
+      {
+        "id": 40385775,
+        "productId": 1258055886,
+        "name": "💲35% OFF💲 🔧 Engineer",
+        "isForSale": true,
+        "price": 1098,
+        "userBasePriceInRobux": 1098,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4914494,
+          "name": "Paradoxum Games",
+          "deprecatedId": 1073920071
+        },
+        "displayName": "💲35% OFF💲 🔧 Engineer",
+        "displayDescription": "The Engineer is Engi-here! Gain scrap metal to build offensive sentries that SHRED enemies!",
+        "displayIconImageAssetId": 9391412527,
+        "created": "2022-04-17T04:40:33.503Z",
+        "updated": "2026-11-25T16:59:12.92Z"
       },
       {
         "id": 10518590,
@@ -1511,27 +1551,6 @@
         "updated": "2026-11-25T16:58:11.946Z"
       },
       {
-        "id": 193944933,
-        "productId": 1563815983,
-        "name": "🌆 Vigilante Skin Bundle ⚡",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4914494,
-          "name": "Paradoxum Games",
-          "deprecatedId": 1073920071
-        },
-        "displayName": "🌆 Vigilante Skin Bundle ⚡",
-        "displayDescription": "⚠️ This pass requires you to own towers before redeeming skins in the 'Gift Box'! ⚠️\r\n\r\n💸 21,000 coins worth of skins for 370 Robux! A great deal! 💸\r\n📦 This bundle contains the following skins:\r\n\r\n- Vigilante Accelerator\r\n- Vigilante Gladiator\r\n- Vigilante Pyro\r\n- Vigilante Shotgunner\r\n- Vigilante Electroshocker\r\n- Vigilante Mortar",
-        "displayIconImageAssetId": 13850136409,
-        "created": "2023-06-22T16:12:47.977Z",
-        "updated": "2026-11-25T16:58:11.82Z"
-      },
-      {
         "id": 65949871,
         "productId": 1290756183,
         "name": "Resize Your Player!",
@@ -1551,6 +1570,27 @@
         "displayIconImageAssetId": 10402584980,
         "created": "2022-07-26T22:11:31.187Z",
         "updated": "2026-11-25T16:58:11.946Z"
+      },
+      {
+        "id": 193944933,
+        "productId": 1563815983,
+        "name": "🌆 Vigilante Skin Bundle ⚡",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4914494,
+          "name": "Paradoxum Games",
+          "deprecatedId": 1073920071
+        },
+        "displayName": "🌆 Vigilante Skin Bundle ⚡",
+        "displayDescription": "⚠️ This pass requires you to own towers before redeeming skins in the 'Gift Box'! ⚠️\r\n\r\n💸 21,000 coins worth of skins for 370 Robux! A great deal! 💸\r\n📦 This bundle contains the following skins:\r\n\r\n- Vigilante Accelerator\r\n- Vigilante Gladiator\r\n- Vigilante Pyro\r\n- Vigilante Shotgunner\r\n- Vigilante Electroshocker\r\n- Vigilante Mortar",
+        "displayIconImageAssetId": 13850136409,
+        "created": "2023-06-22T16:12:47.977Z",
+        "updated": "2026-11-25T16:58:11.82Z"
       },
       {
         "id": 6757455,

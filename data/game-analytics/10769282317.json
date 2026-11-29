@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10769282317,
-  "checked_at": "2026-11-29T15:11:56Z",
+  "checked_at": "2026-11-29T16:15:06Z",
   "chart_entry": {
     "universe_id": 10769282317,
     "name": "[SSTO + WEAPONS] Wing It!",
-    "playing": 9417,
+    "playing": 8887,
     "root_place_id": 82017132357646,
-    "creator": "",
-    "visits": null,
+    "creator": "catIoaf",
+    "visits": 1100216,
     "icon_url": "https://tr.rbxcdn.com/180DAY-39d17989f5013fc0987a3055da787cab/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 51
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10769282317,
+    "rootPlaceId": 82017132357646,
+    "name": "[SSTO + WEAPONS] Wing It!",
+    "description": "You're Q Labs' underpaid engineer, test pilot, and delivery person.\nDesign your own planes, fight rivals, deliver cargo, and fly to the moon!\n\nRoblox Plus benefits include +20% money and RP from jobs.\nA game heavily inspired by KSP.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 14270014,
+      "name": "catIoaf",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 8887,
+    "visits": 1100216,
+    "maxPlayers": 30,
+    "created": "2026-10-04T06:20:58.108Z",
+    "updated": "2026-11-29T16:00:39.77Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Physics Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 47122,
+    "canonicalUrlPath": "/games/82017132357646/Wing-It",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10769282317,
@@ -29,44 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-39d17989f5013fc0987a3055da787cab/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-04T06:20:58.108Z",
-      "updated": "2026-11-29T13:59:59.119Z",
-      "playing": 9396,
-      "visits": 1085561,
-      "favorites": 46713,
-      "likes": 4379,
-      "dislikes": 1090,
+      "updated": "2026-11-29T16:00:39.77Z",
+      "playing": 8922,
+      "visits": 1101189,
+      "favorites": 47153,
+      "likes": 4431,
+      "dislikes": 1102,
       "likeRatio": 80.1,
       "peak": 10486,
       "peakAt": 1795878000,
       "trackedSince": 1795822200,
       "estRevenue": {
-        "monthlyUsd": 24126,
-        "lowUsd": 9651,
-        "highUsd": 60316,
-        "monthlyRobux": 6349050,
-        "avgPlaying": 8628,
+        "monthlyUsd": 24181,
+        "lowUsd": 9672,
+        "highUsd": 60452,
+        "monthlyRobux": 6363370,
+        "avgPlaying": 8569,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9651,
-            "robux": 2539620,
+            "usd": 9672,
+            "robux": 2545348,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24126,
-            "robux": 6349050,
+            "usd": 24181,
+            "robux": 6363370,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60316,
-            "robux": 15872626,
+            "usd": 60452,
+            "robux": 15908425,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        10374,
-        10354,
         10269,
         10099,
         9986,
@@ -112,12 +150,21 @@
         9724,
         9825,
         9929,
-        9514
+        9514,
+        9323,
+        9203
       ],
       "url": "https://www.roblox.com/games/82017132357646",
-      "change1h": -4.7,
-      "change24h": -9.8,
+      "change1h": -5.1,
+      "change24h": -13.1,
       "updates": [
+        {
+          "ts": 1795967100,
+          "playing": 9220,
+          "before": 9604,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1795950900,
           "playing": 8456,
@@ -180,13 +227,6 @@
           "before": 6000,
           "after": 6308,
           "pct": 5.1
-        },
-        {
-          "ts": 1795823100,
-          "playing": 6098,
-          "before": 6125,
-          "after": 6000,
-          "pct": -2
         }
       ]
     }

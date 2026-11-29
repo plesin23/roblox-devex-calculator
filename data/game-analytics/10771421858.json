@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10771421858,
-  "checked_at": "2026-11-29T15:10:21Z",
+  "checked_at": "2026-11-29T16:13:21Z",
   "chart_entry": {
     "universe_id": 10771421858,
     "name": "DONT SPLASH",
-    "playing": 23319,
+    "playing": 23510,
     "root_place_id": 119958473240233,
-    "creator": "",
-    "visits": null,
+    "creator": "Bacon Theory",
+    "visits": 386351542,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3a6e4da36d815bfd1a27b979ec5349c8/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 40
+    "rank_change": 1,
+    "rank": 39
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10771421858,
+    "rootPlaceId": 119958473240233,
+    "name": "DONT SPLASH",
+    "description": "DONT SPLASH V2\nDONT SPLASH, IT KNOWS\n\n\n\n\nDONT SPLASH is inspired by the eerie atmosphere of the Poolrooms and House of the Locust.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 1065149497,
+      "name": "Bacon Theory",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 23510,
+    "visits": 386353064,
+    "maxPlayers": 10,
+    "created": "2026-10-17T07:10:50.312Z",
+    "updated": "2026-11-28T15:06:43.922Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Obby & Platformer",
+    "genre_l2": "Runner",
+    "untranslated_genre_l1": "obby_and_platformer",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 810914,
+    "canonicalUrlPath": "/games/119958473240233/DONT-SPLASH",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10771421858,
@@ -30,11 +70,11 @@
       "maxPlayers": 10,
       "created": "2026-10-17T07:10:50.312Z",
       "updated": "2026-11-28T15:06:43.922Z",
-      "playing": 23150,
-      "visits": 386165799,
-      "favorites": 810672,
-      "likes": 172348,
-      "dislikes": 30493,
+      "playing": 23792,
+      "visits": 386358970,
+      "favorites": 810927,
+      "likes": 172392,
+      "dislikes": 30512,
       "likeRatio": 85,
       "peak": 42903,
       "peakAt": 1795315500,
@@ -44,7 +84,7 @@
         "lowUsd": 47463,
         "highUsd": 126567,
         "monthlyRobux": 20816920,
-        "avgPlaying": 23874,
+        "avgPlaying": 23779,
         "basis": "Top Earning chart",
         "earningRank": 162,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        25761,
-        27054,
         29073,
         29201,
         29416,
@@ -110,11 +148,13 @@
         21572,
         21913,
         22587,
-        23252
+        23252,
+        23426,
+        23757
       ],
       "url": "https://www.roblox.com/games/119958473240233",
-      "change1h": 5.8,
-      "change24h": -6.2,
+      "change1h": 1.2,
+      "change24h": -17.6,
       "updates": [
         {
           "ts": 1795878000,
@@ -324,27 +364,6 @@
       "updated": "2026-11-13T17:31:15.539Z"
     },
     {
-      "id": 2036721339,
-      "productId": 3719298778,
-      "name": "Max Rescue Speed",
-      "isForSale": true,
-      "price": 75,
-      "userBasePriceInRobux": 75,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1065149497,
-        "name": "Bacon Theory",
-        "deprecatedId": 11484574325
-      },
-      "displayName": "Max Rescue Speed",
-      "displayDescription": "Rescue Speed upgrade at level 3/3 forever.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-10-17T19:06:36.856Z",
-      "updated": "2026-11-13T17:31:12.548Z"
-    },
-    {
       "id": 2038167318,
       "productId": 3719298702,
       "name": "Max Pebble Skipping",
@@ -366,9 +385,9 @@
       "updated": "2026-11-13T17:31:15.539Z"
     },
     {
-      "id": 2040452892,
-      "productId": 3719298729,
-      "name": "Max Flare Radius",
+      "id": 2036721339,
+      "productId": 3719298778,
+      "name": "Max Rescue Speed",
       "isForSale": true,
       "price": 75,
       "userBasePriceInRobux": 75,
@@ -380,11 +399,11 @@
         "name": "Bacon Theory",
         "deprecatedId": 11484574325
       },
-      "displayName": "Max Flare Radius",
-      "displayDescription": "Flare Radius upgrade at level 3/3 forever.",
+      "displayName": "Max Rescue Speed",
+      "displayDescription": "Rescue Speed upgrade at level 3/3 forever.",
       "displayIconImageAssetId": 133448903949274,
-      "created": "2026-10-17T19:06:26.13Z",
-      "updated": "2026-11-13T17:31:17.546Z"
+      "created": "2026-10-17T19:06:36.856Z",
+      "updated": "2026-11-13T17:31:12.548Z"
     },
     {
       "id": 2036991405,
@@ -406,6 +425,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-10-17T19:06:23.38Z",
       "updated": "2026-11-13T17:31:12.548Z"
+    },
+    {
+      "id": 2040452892,
+      "productId": 3719298729,
+      "name": "Max Flare Radius",
+      "isForSale": true,
+      "price": 75,
+      "userBasePriceInRobux": 75,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1065149497,
+        "name": "Bacon Theory",
+        "deprecatedId": 11484574325
+      },
+      "displayName": "Max Flare Radius",
+      "displayDescription": "Flare Radius upgrade at level 3/3 forever.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-10-17T19:06:26.13Z",
+      "updated": "2026-11-13T17:31:17.546Z"
     },
     {
       "id": 2036271353,
@@ -622,27 +662,6 @@
         "updated": "2026-11-13T17:31:15.539Z"
       },
       {
-        "id": 2036721339,
-        "productId": 3719298778,
-        "name": "Max Rescue Speed",
-        "isForSale": true,
-        "price": 75,
-        "userBasePriceInRobux": 75,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1065149497,
-          "name": "Bacon Theory",
-          "deprecatedId": 11484574325
-        },
-        "displayName": "Max Rescue Speed",
-        "displayDescription": "Rescue Speed upgrade at level 3/3 forever.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-10-17T19:06:36.856Z",
-        "updated": "2026-11-13T17:31:12.548Z"
-      },
-      {
         "id": 2038167318,
         "productId": 3719298702,
         "name": "Max Pebble Skipping",
@@ -664,9 +683,9 @@
         "updated": "2026-11-13T17:31:15.539Z"
       },
       {
-        "id": 2040452892,
-        "productId": 3719298729,
-        "name": "Max Flare Radius",
+        "id": 2036721339,
+        "productId": 3719298778,
+        "name": "Max Rescue Speed",
         "isForSale": true,
         "price": 75,
         "userBasePriceInRobux": 75,
@@ -678,11 +697,11 @@
           "name": "Bacon Theory",
           "deprecatedId": 11484574325
         },
-        "displayName": "Max Flare Radius",
-        "displayDescription": "Flare Radius upgrade at level 3/3 forever.",
+        "displayName": "Max Rescue Speed",
+        "displayDescription": "Rescue Speed upgrade at level 3/3 forever.",
         "displayIconImageAssetId": 133448903949274,
-        "created": "2026-10-17T19:06:26.13Z",
-        "updated": "2026-11-13T17:31:17.546Z"
+        "created": "2026-10-17T19:06:36.856Z",
+        "updated": "2026-11-13T17:31:12.548Z"
       },
       {
         "id": 2036991405,
@@ -704,6 +723,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-10-17T19:06:23.38Z",
         "updated": "2026-11-13T17:31:12.548Z"
+      },
+      {
+        "id": 2040452892,
+        "productId": 3719298729,
+        "name": "Max Flare Radius",
+        "isForSale": true,
+        "price": 75,
+        "userBasePriceInRobux": 75,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1065149497,
+          "name": "Bacon Theory",
+          "deprecatedId": 11484574325
+        },
+        "displayName": "Max Flare Radius",
+        "displayDescription": "Flare Radius upgrade at level 3/3 forever.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-10-17T19:06:26.13Z",
+        "updated": "2026-11-13T17:31:17.546Z"
       },
       {
         "id": 2036271353,
