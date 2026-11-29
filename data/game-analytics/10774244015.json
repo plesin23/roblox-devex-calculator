@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774244015,
-  "checked_at": "2026-11-29T15:11:36Z",
+  "checked_at": "2026-11-29T23:13:00Z",
   "chart_entry": {
     "universe_id": 10774244015,
     "name": "[⚔️] Kit PVP FFA ",
-    "playing": 14183,
+    "playing": 6395,
     "root_place_id": 75260404327641,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9aeae74ca18c48b8fe392bdb975337f3/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 32
+    "rank_change": null,
+    "rank": 79
   },
   "robloxGame": null,
   "secondary": {
@@ -29,56 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9aeae74ca18c48b8fe392bdb975337f3/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-01T19:31:44.657Z",
-      "updated": "2026-11-25T17:50:06.397Z",
-      "playing": 14169,
-      "visits": 18557817,
-      "favorites": 31028,
-      "likes": 10589,
-      "dislikes": 2481,
-      "likeRatio": 81,
+      "updated": "2026-11-29T17:46:59.227Z",
+      "playing": 6409,
+      "visits": 18989206,
+      "favorites": 31681,
+      "likes": 10875,
+      "dislikes": 2542,
+      "likeRatio": 81.1,
       "peak": 35125,
       "peakAt": 1795183200,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 37237,
-        "lowUsd": 22342,
-        "highUsd": 59580,
-        "monthlyRobux": 9799341,
-        "avgPlaying": 12357,
+        "monthlyUsd": 34135,
+        "lowUsd": 20481,
+        "highUsd": 54615,
+        "monthlyRobux": 8982774,
+        "avgPlaying": 11223,
         "basis": "Top Earning chart",
-        "earningRank": 324,
+        "earningRank": 351,
         "tiers": {
           "low": {
-            "usd": 22342,
-            "robux": 5879605
+            "usd": 20481,
+            "robux": 5389664
           },
           "typical": {
-            "usd": 37237,
-            "robux": 9799341
+            "usd": 34135,
+            "robux": 8982774
           },
           "high": {
-            "usd": 59580,
-            "robux": 15678946
+            "usd": 54615,
+            "robux": 14372438
           }
         }
       },
       "spark": [
-        15751,
-        16930,
-        18302,
-        17611,
-        16732,
-        15980,
-        14976,
-        14568,
-        13611,
-        12724,
-        12116,
-        11279,
-        10241,
-        9618,
-        9223,
-        8759,
         8784,
         9168,
         9732,
@@ -110,12 +94,35 @@
         13766,
         13931,
         14360,
-        14354
+        14354,
+        13997,
+        13975,
+        13979,
+        13928,
+        13223,
+        12788,
+        12005,
+        11267,
+        10438,
+        9442,
+        8402,
+        7820,
+        7018,
+        6671,
+        6548,
+        6419
       ],
       "url": "https://www.roblox.com/games/75260404327641",
-      "change1h": 0.1,
-      "change24h": -9.3,
+      "change1h": -3.7,
+      "change24h": -26.5,
       "updates": [
+        {
+          "ts": 1795975200,
+          "playing": 12788,
+          "before": 13846,
+          "after": 9882,
+          "pct": -28.6
+        },
         {
           "ts": 1795629600,
           "playing": 12311,
@@ -233,27 +240,6 @@
       "updated": "2026-11-08T14:20:36.9Z"
     },
     {
-      "id": 2075104220,
-      "productId": 3729675890,
-      "name": "Permanent 4x XP",
-      "isForSale": true,
-      "price": 7,
-      "userBasePriceInRobux": 7,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 429110332,
-        "name": "MC PVP Community",
-        "deprecatedId": 11962677344
-      },
-      "displayName": "Permanent 4x XP",
-      "displayDescription": "Earn 4x XP from every kill. Every session. Forever. Your highest XP pass counts.",
-      "displayIconImageAssetId": 125012941064594,
-      "created": "2026-11-08T12:57:38.625Z",
-      "updated": "2026-11-08T13:32:08.458Z"
-    },
-    {
       "id": 2075206138,
       "productId": 3729676095,
       "name": "VIP Rank",
@@ -273,6 +259,27 @@
       "displayIconImageAssetId": 129005085758490,
       "created": "2026-11-08T12:58:29.393Z",
       "updated": "2026-11-08T13:32:41.482Z"
+    },
+    {
+      "id": 2075104220,
+      "productId": 3729675890,
+      "name": "Permanent 4x XP",
+      "isForSale": true,
+      "price": 7,
+      "userBasePriceInRobux": 7,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 429110332,
+        "name": "MC PVP Community",
+        "deprecatedId": 11962677344
+      },
+      "displayName": "Permanent 4x XP",
+      "displayDescription": "Earn 4x XP from every kill. Every session. Forever. Your highest XP pass counts.",
+      "displayIconImageAssetId": 125012941064594,
+      "created": "2026-11-08T12:57:38.625Z",
+      "updated": "2026-11-08T13:32:08.458Z"
     },
     {
       "id": 2074846174,
@@ -317,27 +324,6 @@
       "updated": "2026-11-08T14:20:09.391Z"
     },
     {
-      "id": 2074936261,
-      "productId": 3729675897,
-      "name": "Permanent 16x XP",
-      "isForSale": true,
-      "price": 24,
-      "userBasePriceInRobux": 24,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 429110332,
-        "name": "MC PVP Community",
-        "deprecatedId": 11962677344
-      },
-      "displayName": "Permanent 16x XP",
-      "displayDescription": "Earn 16x XP from every kill. Every session. Forever. Your highest XP pass counts.",
-      "displayIconImageAssetId": 73087789763288,
-      "created": "2026-11-08T12:57:40.551Z",
-      "updated": "2026-11-08T13:32:10.085Z"
-    },
-    {
       "id": 2074480228,
       "productId": 3729675900,
       "name": "Permanent 32x XP",
@@ -380,12 +366,12 @@
       "updated": "2026-11-08T13:32:23.951Z"
     },
     {
-      "id": 2076010172,
-      "productId": 3729676177,
-      "name": "MVP Rank",
+      "id": 2074936261,
+      "productId": 3729675897,
+      "name": "Permanent 16x XP",
       "isForSale": true,
-      "price": 192,
-      "userBasePriceInRobux": 192,
+      "price": 24,
+      "userBasePriceInRobux": 24,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -394,11 +380,11 @@
         "name": "MC PVP Community",
         "deprecatedId": 11962677344
       },
-      "displayName": "MVP Rank",
-      "displayDescription": "The [MVP] tag on your name, in chat and in the tab list, and +35% Coins from every kill and streak. Includes VIP. Forever.",
-      "displayIconImageAssetId": 95690472515760,
-      "created": "2026-11-08T12:58:53.425Z",
-      "updated": "2026-11-08T13:32:42.324Z"
+      "displayName": "Permanent 16x XP",
+      "displayDescription": "Earn 16x XP from every kill. Every session. Forever. Your highest XP pass counts.",
+      "displayIconImageAssetId": 73087789763288,
+      "created": "2026-11-08T12:57:40.551Z",
+      "updated": "2026-11-08T13:32:10.085Z"
     },
     {
       "id": 2075296279,
@@ -422,6 +408,27 @@
       "updated": "2026-11-08T13:32:24.752Z"
     },
     {
+      "id": 2076010172,
+      "productId": 3729676177,
+      "name": "MVP Rank",
+      "isForSale": true,
+      "price": 192,
+      "userBasePriceInRobux": 192,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 429110332,
+        "name": "MC PVP Community",
+        "deprecatedId": 11962677344
+      },
+      "displayName": "MVP Rank",
+      "displayDescription": "The [MVP] tag on your name, in chat and in the tab list, and +35% Coins from every kill and streak. Includes VIP. Forever.",
+      "displayIconImageAssetId": 95690472515760,
+      "created": "2026-11-08T12:58:53.425Z",
+      "updated": "2026-11-08T13:32:42.324Z"
+    },
+    {
       "id": 2075614217,
       "productId": 3729676087,
       "name": "Permanent 1024x XP",
@@ -443,27 +450,6 @@
       "updated": "2026-11-08T13:32:27.461Z"
     },
     {
-      "id": 2074900164,
-      "productId": 3729675983,
-      "name": "Permanent 256x XP",
-      "isForSale": true,
-      "price": 180,
-      "userBasePriceInRobux": 180,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 429110332,
-        "name": "MC PVP Community",
-        "deprecatedId": 11962677344
-      },
-      "displayName": "Permanent 256x XP",
-      "displayDescription": "Earn 256x XP from every kill. Every session. Forever. Your highest XP pass counts.",
-      "displayIconImageAssetId": 98388757719199,
-      "created": "2026-11-08T12:58:04.291Z",
-      "updated": "2026-11-08T13:32:25.64Z"
-    },
-    {
       "id": 2074684147,
       "productId": 3729675989,
       "name": "Permanent 512x XP",
@@ -483,6 +469,27 @@
       "displayIconImageAssetId": 82644703047329,
       "created": "2026-11-08T12:58:05.242Z",
       "updated": "2026-11-08T13:32:26.67Z"
+    },
+    {
+      "id": 2074900164,
+      "productId": 3729675983,
+      "name": "Permanent 256x XP",
+      "isForSale": true,
+      "price": 180,
+      "userBasePriceInRobux": 180,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 429110332,
+        "name": "MC PVP Community",
+        "deprecatedId": 11962677344
+      },
+      "displayName": "Permanent 256x XP",
+      "displayDescription": "Earn 256x XP from every kill. Every session. Forever. Your highest XP pass counts.",
+      "displayIconImageAssetId": 98388757719199,
+      "created": "2026-11-08T12:58:04.291Z",
+      "updated": "2026-11-08T13:32:25.64Z"
     },
     {
       "id": 2076160213,
@@ -615,27 +622,6 @@
         "updated": "2026-11-08T14:20:36.9Z"
       },
       {
-        "id": 2075104220,
-        "productId": 3729675890,
-        "name": "Permanent 4x XP",
-        "isForSale": true,
-        "price": 7,
-        "userBasePriceInRobux": 7,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 429110332,
-          "name": "MC PVP Community",
-          "deprecatedId": 11962677344
-        },
-        "displayName": "Permanent 4x XP",
-        "displayDescription": "Earn 4x XP from every kill. Every session. Forever. Your highest XP pass counts.",
-        "displayIconImageAssetId": 125012941064594,
-        "created": "2026-11-08T12:57:38.625Z",
-        "updated": "2026-11-08T13:32:08.458Z"
-      },
-      {
         "id": 2075206138,
         "productId": 3729676095,
         "name": "VIP Rank",
@@ -655,6 +641,27 @@
         "displayIconImageAssetId": 129005085758490,
         "created": "2026-11-08T12:58:29.393Z",
         "updated": "2026-11-08T13:32:41.482Z"
+      },
+      {
+        "id": 2075104220,
+        "productId": 3729675890,
+        "name": "Permanent 4x XP",
+        "isForSale": true,
+        "price": 7,
+        "userBasePriceInRobux": 7,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 429110332,
+          "name": "MC PVP Community",
+          "deprecatedId": 11962677344
+        },
+        "displayName": "Permanent 4x XP",
+        "displayDescription": "Earn 4x XP from every kill. Every session. Forever. Your highest XP pass counts.",
+        "displayIconImageAssetId": 125012941064594,
+        "created": "2026-11-08T12:57:38.625Z",
+        "updated": "2026-11-08T13:32:08.458Z"
       },
       {
         "id": 2074846174,
@@ -699,27 +706,6 @@
         "updated": "2026-11-08T14:20:09.391Z"
       },
       {
-        "id": 2074936261,
-        "productId": 3729675897,
-        "name": "Permanent 16x XP",
-        "isForSale": true,
-        "price": 24,
-        "userBasePriceInRobux": 24,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 429110332,
-          "name": "MC PVP Community",
-          "deprecatedId": 11962677344
-        },
-        "displayName": "Permanent 16x XP",
-        "displayDescription": "Earn 16x XP from every kill. Every session. Forever. Your highest XP pass counts.",
-        "displayIconImageAssetId": 73087789763288,
-        "created": "2026-11-08T12:57:40.551Z",
-        "updated": "2026-11-08T13:32:10.085Z"
-      },
-      {
         "id": 2074480228,
         "productId": 3729675900,
         "name": "Permanent 32x XP",
@@ -762,12 +748,12 @@
         "updated": "2026-11-08T13:32:23.951Z"
       },
       {
-        "id": 2076010172,
-        "productId": 3729676177,
-        "name": "MVP Rank",
+        "id": 2074936261,
+        "productId": 3729675897,
+        "name": "Permanent 16x XP",
         "isForSale": true,
-        "price": 192,
-        "userBasePriceInRobux": 192,
+        "price": 24,
+        "userBasePriceInRobux": 24,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -776,11 +762,11 @@
           "name": "MC PVP Community",
           "deprecatedId": 11962677344
         },
-        "displayName": "MVP Rank",
-        "displayDescription": "The [MVP] tag on your name, in chat and in the tab list, and +35% Coins from every kill and streak. Includes VIP. Forever.",
-        "displayIconImageAssetId": 95690472515760,
-        "created": "2026-11-08T12:58:53.425Z",
-        "updated": "2026-11-08T13:32:42.324Z"
+        "displayName": "Permanent 16x XP",
+        "displayDescription": "Earn 16x XP from every kill. Every session. Forever. Your highest XP pass counts.",
+        "displayIconImageAssetId": 73087789763288,
+        "created": "2026-11-08T12:57:40.551Z",
+        "updated": "2026-11-08T13:32:10.085Z"
       },
       {
         "id": 2075296279,
@@ -804,6 +790,27 @@
         "updated": "2026-11-08T13:32:24.752Z"
       },
       {
+        "id": 2076010172,
+        "productId": 3729676177,
+        "name": "MVP Rank",
+        "isForSale": true,
+        "price": 192,
+        "userBasePriceInRobux": 192,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 429110332,
+          "name": "MC PVP Community",
+          "deprecatedId": 11962677344
+        },
+        "displayName": "MVP Rank",
+        "displayDescription": "The [MVP] tag on your name, in chat and in the tab list, and +35% Coins from every kill and streak. Includes VIP. Forever.",
+        "displayIconImageAssetId": 95690472515760,
+        "created": "2026-11-08T12:58:53.425Z",
+        "updated": "2026-11-08T13:32:42.324Z"
+      },
+      {
         "id": 2075614217,
         "productId": 3729676087,
         "name": "Permanent 1024x XP",
@@ -825,27 +832,6 @@
         "updated": "2026-11-08T13:32:27.461Z"
       },
       {
-        "id": 2074900164,
-        "productId": 3729675983,
-        "name": "Permanent 256x XP",
-        "isForSale": true,
-        "price": 180,
-        "userBasePriceInRobux": 180,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 429110332,
-          "name": "MC PVP Community",
-          "deprecatedId": 11962677344
-        },
-        "displayName": "Permanent 256x XP",
-        "displayDescription": "Earn 256x XP from every kill. Every session. Forever. Your highest XP pass counts.",
-        "displayIconImageAssetId": 98388757719199,
-        "created": "2026-11-08T12:58:04.291Z",
-        "updated": "2026-11-08T13:32:25.64Z"
-      },
-      {
         "id": 2074684147,
         "productId": 3729675989,
         "name": "Permanent 512x XP",
@@ -865,6 +851,27 @@
         "displayIconImageAssetId": 82644703047329,
         "created": "2026-11-08T12:58:05.242Z",
         "updated": "2026-11-08T13:32:26.67Z"
+      },
+      {
+        "id": 2074900164,
+        "productId": 3729675983,
+        "name": "Permanent 256x XP",
+        "isForSale": true,
+        "price": 180,
+        "userBasePriceInRobux": 180,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 429110332,
+          "name": "MC PVP Community",
+          "deprecatedId": 11962677344
+        },
+        "displayName": "Permanent 256x XP",
+        "displayDescription": "Earn 256x XP from every kill. Every session. Forever. Your highest XP pass counts.",
+        "displayIconImageAssetId": 98388757719199,
+        "created": "2026-11-08T12:58:04.291Z",
+        "updated": "2026-11-08T13:32:25.64Z"
       },
       {
         "id": 2076160213,
