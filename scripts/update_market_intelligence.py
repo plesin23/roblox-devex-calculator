@@ -98,7 +98,7 @@ def fetch_chart(sort_id,country):
     games=extract_games(payload)
     if not games:
         raise RuntimeError("Roblox returned no recognizable game entries for sort "+sort_id)
-    games=enrich(games)[:20]
+    games=enrich(games)[:100]
     return games
 
 def main():
