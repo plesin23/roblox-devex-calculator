@@ -83,6 +83,10 @@ def enrich(games):
         g["playing"]=m.get("playing",g["playing"])
         g["root_place_id"]=m.get("rootPlaceId") or g.get("root_place_id")
         g["visits"]=m.get("visits")
+        # Roblox genre taxonomy; retain legacy genre as a fallback.
+        g["genre"]=m.get("genre") or ""
+        g["genre_l1"]=m.get("genre_l1") or ""
+        g["genre_l2"]=m.get("genre_l2") or ""
     # Fetch icons in a single batched request.
     try:
         q=urllib.parse.urlencode({"universeIds":",".join(ids[:100]),"size":"150x150","format":"Png","isCircular":"false"})
