@@ -29,7 +29,7 @@ header{display:block;margin:0 0 24px}h1{font-size:22px;line-height:1.2;margin:0;
 </main>
 <script>
 (()=>{const STANDARD_RATE=.0038,SHARE=.70;let rate=STANDARD_RATE;const el=id=>document.getElementById(id);const number=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(n);const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(n);
-function calc(){const raw=el('target').value.trim().replace(/\s/g,'').replace(',','.');const v=Number(raw);if(!raw||!Number.isFinite(v)||v<=0){el('earned').textContent=el('gross').textContent=el('payout').textContent='—';return}const earned=Math.ceil(v/rate);el('earned').textContent=number(earned)+' R$';el('gross').textContent=number(Math.ceil(earned/SHARE))+' R$';el('payout').textContent=money(earned*rate)}
+function calc(){const raw=el('target').value.trim().replace(/\s/g,'').replace(',','.');const v=Number(raw);if(!raw||!Number.isFinite(v)||v<=0){el('earned').textContent=el('gross').textContent=el('payout').textContent='';return}const earned=Math.ceil(v/rate);el('earned').textContent=number(earned)+' R$';el('gross').textContent=number(Math.ceil(earned/SHARE))+' R$';el('payout').textContent=money(earned*rate)}
 el('target').addEventListener('input',calc);
 async function verify(){
  try{
