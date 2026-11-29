@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774087375,
-  "checked_at": "2026-11-29T13:31:05Z",
+  "checked_at": "2026-11-29T15:11:42Z",
   "chart_entry": {
     "universe_id": 10774087375,
     "name": "Realistic Climbing Game: Testing",
-    "playing": 21460,
+    "playing": 21185,
     "root_place_id": 87056435925124,
     "creator": "",
     "visits": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6835bfe1f9e67e9a450dd0beeaaae8c4/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-10-31T23:44:23.855Z",
-      "updated": "2026-11-29T10:00:43.211Z",
-      "playing": 21589,
-      "visits": 4700622,
-      "favorites": 21806,
-      "likes": 3943,
-      "dislikes": 1038,
-      "likeRatio": 79.2,
+      "updated": "2026-11-29T14:48:53.771Z",
+      "playing": 21246,
+      "visits": 4877822,
+      "favorites": 22688,
+      "likes": 4386,
+      "dislikes": 1077,
+      "likeRatio": 80.3,
       "peak": 22892,
       "peakAt": 1795894200,
       "trackedSince": 1795767300,
@@ -44,7 +44,7 @@
         "lowUsd": 9651,
         "highUsd": 60316,
         "monthlyRobux": 6349050,
-        "avgPlaying": 18636,
+        "avgPlaying": 18669,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        21274,
-        21044,
-        20715,
         20158,
         20963,
         20692,
@@ -112,12 +109,22 @@
         20147,
         20706,
         20841,
-        21589
+        21589,
+        21577,
+        20777,
+        21100
       ],
       "url": "https://www.roblox.com/games/87056435925124",
-      "change1h": 4.3,
-      "change24h": 4.8,
+      "change1h": 1.1,
+      "change24h": 4.2,
       "updates": [
+        {
+          "ts": 1795960800,
+          "playing": 21577,
+          "before": 20114,
+          "after": 21064,
+          "pct": 4.7
+        },
         {
           "ts": 1795942800,
           "playing": 16964,
@@ -176,6 +183,27 @@
       "displayDescription": "",
       "displayIconImageAssetId": 86200590261601,
       "created": "2026-11-22T18:59:05.199Z",
+      "updated": "2026-11-28T21:31:27.237Z"
+    },
+    {
+      "id": 2098555619,
+      "productId": 3737158285,
+      "name": "Starter Bundle",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 112212173,
+        "name": "Climber Games",
+        "deprecatedId": 12036635423
+      },
+      "displayName": "Starter Bundle",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-28T04:45:13.088Z",
       "updated": "2026-11-28T21:31:27.237Z"
     },
     {
@@ -326,27 +354,6 @@
       "updated": "2026-11-28T21:31:27.237Z"
     },
     {
-      "id": 2098555619,
-      "productId": 3737158285,
-      "name": "Starter Bundle",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 112212173,
-        "name": "Climber Games",
-        "deprecatedId": 12036635423
-      },
-      "displayName": "Starter Bundle",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-28T04:45:13.088Z",
-      "updated": "2026-11-28T21:31:27.237Z"
-    },
-    {
       "id": 2098369566,
       "productId": 3737158013,
       "name": "Rainbow Pack [Rainbow Claw Skins, Chalk, Bandage]",
@@ -411,6 +418,27 @@
         "displayDescription": "",
         "displayIconImageAssetId": 86200590261601,
         "created": "2026-11-22T18:59:05.199Z",
+        "updated": "2026-11-28T21:31:27.237Z"
+      },
+      {
+        "id": 2098555619,
+        "productId": 3737158285,
+        "name": "Starter Bundle",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 112212173,
+          "name": "Climber Games",
+          "deprecatedId": 12036635423
+        },
+        "displayName": "Starter Bundle",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-28T04:45:13.088Z",
         "updated": "2026-11-28T21:31:27.237Z"
       },
       {
@@ -558,27 +586,6 @@
         "displayDescription": "",
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-11-28T04:46:12.118Z",
-        "updated": "2026-11-28T21:31:27.237Z"
-      },
-      {
-        "id": 2098555619,
-        "productId": 3737158285,
-        "name": "Starter Bundle",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 112212173,
-          "name": "Climber Games",
-          "deprecatedId": 12036635423
-        },
-        "displayName": "Starter Bundle",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-28T04:45:13.088Z",
         "updated": "2026-11-28T21:31:27.237Z"
       },
       {

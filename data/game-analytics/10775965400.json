@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775965400,
-  "checked_at": "2026-11-29T13:32:20Z",
+  "checked_at": "2026-11-29T15:11:47Z",
   "chart_entry": {
     "universe_id": 10775965400,
     "name": "Wake Up An Animal",
-    "playing": 16966,
+    "playing": 17987,
     "root_place_id": 122281262593872,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-8f0420c9e02e73e19f3179018762992e/150/150/Image/Png/noFilter",
       "maxPlayers": 5,
       "created": "2026-11-11T18:42:33.99Z",
-      "updated": "2026-11-29T01:56:51.039Z",
-      "playing": 17145,
-      "visits": 5732176,
-      "favorites": 11654,
-      "likes": 4529,
-      "dislikes": 368,
+      "updated": "2026-11-29T14:51:17.392Z",
+      "playing": 17628,
+      "visits": 5850043,
+      "favorites": 11859,
+      "likes": 4602,
+      "dislikes": 375,
       "likeRatio": 92.5,
       "peak": 49291,
       "peakAt": 1795879800,
@@ -44,7 +44,7 @@
         "lowUsd": 19283,
         "highUsd": 51423,
         "monthlyRobux": 8457653,
-        "avgPlaying": 16048,
+        "avgPlaying": 15803,
         "basis": "Top Earning chart",
         "earningRank": 371,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        17995,
-        20453,
-        35616,
         49291,
         34286,
         24255,
@@ -110,12 +107,22 @@
         15930,
         16200,
         16759,
-        17061
+        17061,
+        17282,
+        21285,
+        17795
       ],
       "url": "https://www.roblox.com/games/122281262593872",
-      "change1h": 5.8,
-      "change24h": -3,
+      "change1h": -12.7,
+      "change24h": -62.9,
       "updates": [
+        {
+          "ts": 1795961700,
+          "playing": 20186,
+          "before": 16395,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1795915800,
           "playing": 12031,
@@ -170,27 +177,6 @@
   },
   "passes": [
     {
-      "id": 2092341011,
-      "productId": 3732938806,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 159493385,
-        "name": "FixEyeGames",
-        "deprecatedId": 8974814737
-      },
-      "displayName": "VIP",
-      "displayDescription": "Gold VIP tag, +20% money and a free x1000 LUCK throw every day!",
-      "displayIconImageAssetId": 140616109065877,
-      "created": "2026-11-17T23:40:38.339Z",
-      "updated": "2026-11-17T23:40:38.339Z"
-    },
-    {
       "id": 2082224256,
       "productId": 3730481398,
       "name": "x2 BREATH",
@@ -210,6 +196,27 @@
       "displayIconImageAssetId": 134924848107717,
       "created": "2026-11-11T21:12:00.052Z",
       "updated": "2026-11-11T21:12:00.052Z"
+    },
+    {
+      "id": 2092341011,
+      "productId": 3732938806,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 159493385,
+        "name": "FixEyeGames",
+        "deprecatedId": 8974814737
+      },
+      "displayName": "VIP",
+      "displayDescription": "Gold VIP tag, +20% money and a free x1000 LUCK throw every day!",
+      "displayIconImageAssetId": 140616109065877,
+      "created": "2026-11-17T23:40:38.339Z",
+      "updated": "2026-11-17T23:40:38.339Z"
     },
     {
       "id": 2082224257,
@@ -342,27 +349,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2092341011,
-        "productId": 3732938806,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 159493385,
-          "name": "FixEyeGames",
-          "deprecatedId": 8974814737
-        },
-        "displayName": "VIP",
-        "displayDescription": "Gold VIP tag, +20% money and a free x1000 LUCK throw every day!",
-        "displayIconImageAssetId": 140616109065877,
-        "created": "2026-11-17T23:40:38.339Z",
-        "updated": "2026-11-17T23:40:38.339Z"
-      },
-      {
         "id": 2082224256,
         "productId": 3730481398,
         "name": "x2 BREATH",
@@ -382,6 +368,27 @@
         "displayIconImageAssetId": 134924848107717,
         "created": "2026-11-11T21:12:00.052Z",
         "updated": "2026-11-11T21:12:00.052Z"
+      },
+      {
+        "id": 2092341011,
+        "productId": 3732938806,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 159493385,
+          "name": "FixEyeGames",
+          "deprecatedId": 8974814737
+        },
+        "displayName": "VIP",
+        "displayDescription": "Gold VIP tag, +20% money and a free x1000 LUCK throw every day!",
+        "displayIconImageAssetId": 140616109065877,
+        "created": "2026-11-17T23:40:38.339Z",
+        "updated": "2026-11-17T23:40:38.339Z"
       },
       {
         "id": 2082224257,

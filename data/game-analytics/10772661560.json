@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10772661560,
-  "checked_at": "2026-11-29T13:32:40Z",
+  "checked_at": "2026-11-29T15:12:07Z",
   "chart_entry": {
     "universe_id": 10772661560,
     "name": "[FIXES] Getaway Crew",
-    "playing": 3314,
+    "playing": 3830,
     "root_place_id": 113570827833323,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 20,
       "created": "2026-10-24T03:12:55.692Z",
       "updated": "2026-11-29T07:17:15.509Z",
-      "playing": 3299,
-      "visits": 1894282,
-      "favorites": 8274,
-      "likes": 2677,
-      "dislikes": 1149,
-      "likeRatio": 70,
+      "playing": 3879,
+      "visits": 1955184,
+      "favorites": 8454,
+      "likes": 2741,
+      "dislikes": 1161,
+      "likeRatio": 70.2,
       "peak": 5643,
       "peakAt": 1795890600,
       "trackedSince": 1795788000,
@@ -44,7 +44,7 @@
         "lowUsd": 9651,
         "highUsd": 60316,
         "monthlyRobux": 6349050,
-        "avgPlaying": 3353,
+        "avgPlaying": 3425,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        2553,
-        2392,
-        2437,
         2525,
         2800,
         4213,
@@ -112,11 +109,14 @@
         2941,
         3160,
         3296,
-        3299
+        3299,
+        3479,
+        3572,
+        3801
       ],
       "url": "https://www.roblox.com/games/113570827833323",
-      "change1h": 4.4,
-      "change24h": 37.6,
+      "change1h": 9.7,
+      "change24h": 60.2,
       "updates": [
         {
           "ts": 1795930200,
@@ -172,6 +172,27 @@
   },
   "passes": [
     {
+      "id": 2093309107,
+      "productId": 3734095823,
+      "name": "COLLECTORS PACK",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33007179,
+        "name": "cc softworks.",
+        "deprecatedId": 4975833343
+      },
+      "displayName": "COLLECTORS PACK",
+      "displayDescription": "Five vehicles, yours for good: the Skyrocket GT3, Electric Roadster and Arcanim Speedster supercars, plus the armoured Bastion and Rampart trucks with a roof .50 gun.",
+      "displayIconImageAssetId": 99177681437899,
+      "created": "2026-11-21T07:42:07.825Z",
+      "updated": "2026-11-23T02:59:55.991Z"
+    },
+    {
       "id": 2099368466,
       "productId": 3735530561,
       "name": "OVERKILL BUNDLE",
@@ -212,27 +233,6 @@
       "displayIconImageAssetId": 136259228797326,
       "created": "2026-11-24T05:10:47.725Z",
       "updated": "2026-11-24T05:11:32.078Z"
-    },
-    {
-      "id": 2093309107,
-      "productId": 3734095823,
-      "name": "COLLECTORS PACK",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 33007179,
-        "name": "cc softworks.",
-        "deprecatedId": 4975833343
-      },
-      "displayName": "COLLECTORS PACK",
-      "displayDescription": "Five vehicles, yours for good: the Skyrocket GT3, Electric Roadster and Arcanim Speedster supercars, plus the armoured Bastion and Rampart trucks with a roof .50 gun.",
-      "displayIconImageAssetId": 99177681437899,
-      "created": "2026-11-21T07:42:07.825Z",
-      "updated": "2026-11-23T02:59:55.991Z"
     },
     {
       "id": 2092403098,
@@ -281,6 +281,27 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2093309107,
+        "productId": 3734095823,
+        "name": "COLLECTORS PACK",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33007179,
+          "name": "cc softworks.",
+          "deprecatedId": 4975833343
+        },
+        "displayName": "COLLECTORS PACK",
+        "displayDescription": "Five vehicles, yours for good: the Skyrocket GT3, Electric Roadster and Arcanim Speedster supercars, plus the armoured Bastion and Rampart trucks with a roof .50 gun.",
+        "displayIconImageAssetId": 99177681437899,
+        "created": "2026-11-21T07:42:07.825Z",
+        "updated": "2026-11-23T02:59:55.991Z"
+      },
+      {
         "id": 2099368466,
         "productId": 3735530561,
         "name": "OVERKILL BUNDLE",
@@ -321,27 +342,6 @@
         "displayIconImageAssetId": 136259228797326,
         "created": "2026-11-24T05:10:47.725Z",
         "updated": "2026-11-24T05:11:32.078Z"
-      },
-      {
-        "id": 2093309107,
-        "productId": 3734095823,
-        "name": "COLLECTORS PACK",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 33007179,
-          "name": "cc softworks.",
-          "deprecatedId": 4975833343
-        },
-        "displayName": "COLLECTORS PACK",
-        "displayDescription": "Five vehicles, yours for good: the Skyrocket GT3, Electric Roadster and Arcanim Speedster supercars, plus the armoured Bastion and Rampart trucks with a roof .50 gun.",
-        "displayIconImageAssetId": 99177681437899,
-        "created": "2026-11-21T07:42:07.825Z",
-        "updated": "2026-11-23T02:59:55.991Z"
       },
       {
         "id": 2092403098,

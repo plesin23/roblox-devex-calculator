@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 2619619496,
-  "checked_at": "2026-11-29T13:30:44Z",
+  "checked_at": "2026-11-29T15:10:23Z",
   "chart_entry": {
     "universe_id": 2619619496,
     "name": "[🦃Cornucopia] BedWars",
-    "playing": 23155,
+    "playing": 23227,
     "root_place_id": 6872265039,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 40,
       "created": "2021-05-27T15:14:38.887Z",
       "updated": "2026-11-28T02:19:27.719Z",
-      "playing": 23034,
-      "visits": 11875761628,
-      "favorites": 4673630,
-      "likes": 2500437,
-      "dislikes": 537324,
+      "playing": 23615,
+      "visits": 11875916650,
+      "favorites": 4673675,
+      "likes": 2500476,
+      "dislikes": 537329,
       "likeRatio": 82.3,
       "peak": 36275,
       "peakAt": 1795921200,
@@ -44,7 +44,7 @@
         "lowUsd": 100826,
         "highUsd": 268868,
         "monthlyRobux": 44221767,
-        "avgPlaying": 29043,
+        "avgPlaying": 28776,
         "basis": "Top Earning chart",
         "earningRank": 81,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        26395,
-        26037,
-        26468,
         26519,
         27926,
         29015,
@@ -110,11 +107,14 @@
         24518,
         23983,
         23332,
-        23034
+        23034,
+        22699,
+        22761,
+        23252
       ],
       "url": "https://www.roblox.com/games/6872265039",
-      "change1h": -4,
-      "change24h": -13.6,
+      "change1h": 4,
+      "change24h": -9.9,
       "updates": [
         {
           "ts": 1795833000,
@@ -338,27 +338,6 @@
       "updated": "2026-11-13T17:31:24.542Z"
     },
     {
-      "id": 111620008,
-      "productId": 1347188087,
-      "name": "Adetunde",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Adetunde",
-      "displayDescription": "Start with a powerful Frost Hammer. Damaging people using the hammer has a chance to drop Frost Crystals which can be used to upgrade your hammer.",
-      "displayIconImageAssetId": 11833233692,
-      "created": "2022-12-16T12:13:32.467Z",
-      "updated": "2026-11-13T17:29:53.544Z"
-    },
-    {
       "id": 72590411,
       "productId": 1298651285,
       "name": "Evelynn",
@@ -378,6 +357,27 @@
       "displayIconImageAssetId": 10571973600,
       "created": "2022-08-12T17:53:44.277Z",
       "updated": "2026-11-13T17:31:31.54Z"
+    },
+    {
+      "id": 111620008,
+      "productId": 1347188087,
+      "name": "Adetunde",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Adetunde",
+      "displayDescription": "Start with a powerful Frost Hammer. Damaging people using the hammer has a chance to drop Frost Crystals which can be used to upgrade your hammer.",
+      "displayIconImageAssetId": 11833233692,
+      "created": "2022-12-16T12:13:32.467Z",
+      "updated": "2026-11-13T17:29:53.544Z"
     },
     {
       "id": 20645574,
@@ -674,27 +674,6 @@
       "updated": "2026-11-13T17:31:35.54Z"
     },
     {
-      "id": 20030035,
-      "productId": 1190976139,
-      "name": "Pirate Davey",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Pirate Davey",
-      "displayDescription": "Use a TNT Cannon to bombard your enemies.",
-      "displayIconImageAssetId": 7308732953,
-      "created": "2021-07-19T03:59:52.78Z",
-      "updated": "2026-11-13T17:30:55.54Z"
-    },
-    {
       "id": 19275795,
       "productId": 1186222724,
       "name": "Archer",
@@ -716,9 +695,9 @@
       "updated": "2026-11-13T17:30:27.549Z"
     },
     {
-      "id": 97149830,
-      "productId": 1329091495,
-      "name": "Crypt",
+      "id": 20030035,
+      "productId": 1190976139,
+      "name": "Pirate Davey",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -730,11 +709,11 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Crypt",
-      "displayDescription": "Claim souls to build your undead army!\n\nHalloween Event 2022:\nYou can unlock the Crypt Kit for FREE by completing Crypt's Trials!",
-      "displayIconImageAssetId": 11346679335,
-      "created": "2022-10-22T13:59:14.977Z",
-      "updated": "2026-11-13T17:31:38.543Z"
+      "displayName": "Pirate Davey",
+      "displayDescription": "Use a TNT Cannon to bombard your enemies.",
+      "displayIconImageAssetId": 7308732953,
+      "created": "2021-07-19T03:59:52.78Z",
+      "updated": "2026-11-13T17:30:55.54Z"
     },
     {
       "id": 42490369,
@@ -756,6 +735,27 @@
       "displayIconImageAssetId": 9507139003,
       "created": "2022-04-30T15:25:08.23Z",
       "updated": "2026-11-13T17:31:27.551Z"
+    },
+    {
+      "id": 97149830,
+      "productId": 1329091495,
+      "name": "Crypt",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Crypt",
+      "displayDescription": "Claim souls to build your undead army!\n\nHalloween Event 2022:\nYou can unlock the Crypt Kit for FREE by completing Crypt's Trials!",
+      "displayIconImageAssetId": 11346679335,
+      "created": "2022-10-22T13:59:14.977Z",
+      "updated": "2026-11-13T17:31:38.543Z"
     },
     {
       "id": 21261740,
@@ -926,27 +926,6 @@
       "updated": "2026-11-13T17:31:27.551Z"
     },
     {
-      "id": 952119163,
-      "productId": 2382655205,
-      "name": "Arachne Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Arachne Kit",
-      "displayDescription": "The Spider Queen uses web bridges to traverse the map and can summon spiderlings from her webs to attack enemies. Enemies are slowed if they run into her webs.",
-      "displayIconImageAssetId": 136744283679998,
-      "created": "2024-10-25T20:57:26.709Z",
-      "updated": "2026-11-13T17:31:37.54Z"
-    },
-    {
       "id": 1003015617,
       "productId": 2673708845,
       "name": "Agni Kit",
@@ -966,6 +945,27 @@
       "displayIconImageAssetId": 92526653045581,
       "created": "2024-12-13T04:28:51.285Z",
       "updated": "2026-11-13T17:27:50.004Z"
+    },
+    {
+      "id": 952119163,
+      "productId": 2382655205,
+      "name": "Arachne Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Arachne Kit",
+      "displayDescription": "The Spider Queen uses web bridges to traverse the map and can summon spiderlings from her webs to attack enemies. Enemies are slowed if they run into her webs.",
+      "displayIconImageAssetId": 136744283679998,
+      "created": "2024-10-25T20:57:26.709Z",
+      "updated": "2026-11-13T17:31:37.54Z"
     },
     {
       "id": 1004227635,
@@ -2064,27 +2064,6 @@
         "updated": "2026-11-13T17:31:24.542Z"
       },
       {
-        "id": 111620008,
-        "productId": 1347188087,
-        "name": "Adetunde",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Adetunde",
-        "displayDescription": "Start with a powerful Frost Hammer. Damaging people using the hammer has a chance to drop Frost Crystals which can be used to upgrade your hammer.",
-        "displayIconImageAssetId": 11833233692,
-        "created": "2022-12-16T12:13:32.467Z",
-        "updated": "2026-11-13T17:29:53.544Z"
-      },
-      {
         "id": 72590411,
         "productId": 1298651285,
         "name": "Evelynn",
@@ -2104,6 +2083,27 @@
         "displayIconImageAssetId": 10571973600,
         "created": "2022-08-12T17:53:44.277Z",
         "updated": "2026-11-13T17:31:31.54Z"
+      },
+      {
+        "id": 111620008,
+        "productId": 1347188087,
+        "name": "Adetunde",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Adetunde",
+        "displayDescription": "Start with a powerful Frost Hammer. Damaging people using the hammer has a chance to drop Frost Crystals which can be used to upgrade your hammer.",
+        "displayIconImageAssetId": 11833233692,
+        "created": "2022-12-16T12:13:32.467Z",
+        "updated": "2026-11-13T17:29:53.544Z"
       },
       {
         "id": 20645574,
@@ -2400,27 +2400,6 @@
         "updated": "2026-11-13T17:31:35.54Z"
       },
       {
-        "id": 20030035,
-        "productId": 1190976139,
-        "name": "Pirate Davey",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Pirate Davey",
-        "displayDescription": "Use a TNT Cannon to bombard your enemies.",
-        "displayIconImageAssetId": 7308732953,
-        "created": "2021-07-19T03:59:52.78Z",
-        "updated": "2026-11-13T17:30:55.54Z"
-      },
-      {
         "id": 19275795,
         "productId": 1186222724,
         "name": "Archer",
@@ -2442,9 +2421,9 @@
         "updated": "2026-11-13T17:30:27.549Z"
       },
       {
-        "id": 97149830,
-        "productId": 1329091495,
-        "name": "Crypt",
+        "id": 20030035,
+        "productId": 1190976139,
+        "name": "Pirate Davey",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2456,11 +2435,11 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Crypt",
-        "displayDescription": "Claim souls to build your undead army!\n\nHalloween Event 2022:\nYou can unlock the Crypt Kit for FREE by completing Crypt's Trials!",
-        "displayIconImageAssetId": 11346679335,
-        "created": "2022-10-22T13:59:14.977Z",
-        "updated": "2026-11-13T17:31:38.543Z"
+        "displayName": "Pirate Davey",
+        "displayDescription": "Use a TNT Cannon to bombard your enemies.",
+        "displayIconImageAssetId": 7308732953,
+        "created": "2021-07-19T03:59:52.78Z",
+        "updated": "2026-11-13T17:30:55.54Z"
       },
       {
         "id": 42490369,
@@ -2482,6 +2461,27 @@
         "displayIconImageAssetId": 9507139003,
         "created": "2022-04-30T15:25:08.23Z",
         "updated": "2026-11-13T17:31:27.551Z"
+      },
+      {
+        "id": 97149830,
+        "productId": 1329091495,
+        "name": "Crypt",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Crypt",
+        "displayDescription": "Claim souls to build your undead army!\n\nHalloween Event 2022:\nYou can unlock the Crypt Kit for FREE by completing Crypt's Trials!",
+        "displayIconImageAssetId": 11346679335,
+        "created": "2022-10-22T13:59:14.977Z",
+        "updated": "2026-11-13T17:31:38.543Z"
       },
       {
         "id": 21261740,
@@ -2652,27 +2652,6 @@
         "updated": "2026-11-13T17:31:27.551Z"
       },
       {
-        "id": 952119163,
-        "productId": 2382655205,
-        "name": "Arachne Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Arachne Kit",
-        "displayDescription": "The Spider Queen uses web bridges to traverse the map and can summon spiderlings from her webs to attack enemies. Enemies are slowed if they run into her webs.",
-        "displayIconImageAssetId": 136744283679998,
-        "created": "2024-10-25T20:57:26.709Z",
-        "updated": "2026-11-13T17:31:37.54Z"
-      },
-      {
         "id": 1003015617,
         "productId": 2673708845,
         "name": "Agni Kit",
@@ -2692,6 +2671,27 @@
         "displayIconImageAssetId": 92526653045581,
         "created": "2024-12-13T04:28:51.285Z",
         "updated": "2026-11-13T17:27:50.004Z"
+      },
+      {
+        "id": 952119163,
+        "productId": 2382655205,
+        "name": "Arachne Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Arachne Kit",
+        "displayDescription": "The Spider Queen uses web bridges to traverse the map and can summon spiderlings from her webs to attack enemies. Enemies are slowed if they run into her webs.",
+        "displayIconImageAssetId": 136744283679998,
+        "created": "2024-10-25T20:57:26.709Z",
+        "updated": "2026-11-13T17:31:37.54Z"
       },
       {
         "id": 1004227635,

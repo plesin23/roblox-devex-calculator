@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773311103,
-  "checked_at": "2026-11-29T13:32:25Z",
+  "checked_at": "2026-11-29T15:11:51Z",
   "chart_entry": {
     "universe_id": 10773311103,
     "name": "[📝] Cheat During The Test",
-    "playing": 16780,
+    "playing": 17937,
     "root_place_id": 105124493334322,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 24,
       "created": "2026-10-27T17:25:56.711Z",
       "updated": "2026-11-29T12:57:54.452Z",
-      "playing": 16978,
-      "visits": 2506080,
-      "favorites": 12135,
-      "likes": 1593,
-      "dislikes": 311,
-      "likeRatio": 83.7,
+      "playing": 17811,
+      "visits": 2636038,
+      "favorites": 12608,
+      "likes": 1667,
+      "dislikes": 323,
+      "likeRatio": 83.8,
       "peak": 20298,
       "peakAt": 1795896000,
       "trackedSince": 1795838400,
@@ -44,7 +44,7 @@
         "lowUsd": 9651,
         "highUsd": 60316,
         "monthlyRobux": 6349050,
-        "avgPlaying": 12158,
+        "avgPlaying": 12644,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -100,18 +100,21 @@
         14829,
         15634,
         16441,
-        16978
+        16978,
+        17513,
+        17674,
+        18025
       ],
       "url": "https://www.roblox.com/games/105124493334322",
-      "change1h": 8.6,
+      "change1h": 1,
       "change24h": null,
       "updates": [
         {
           "ts": 1795957200,
           "playing": 16441,
           "before": 14183,
-          "after": null,
-          "pct": null
+          "after": 17530,
+          "pct": 23.6
         },
         {
           "ts": 1795939200,
@@ -181,6 +184,48 @@
       "updated": "2026-11-17T13:45:32.544Z"
     },
     {
+      "id": 2068363726,
+      "productId": 3728031973,
+      "name": "[🪑] Custom Seats",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 653672712,
+        "name": "Dream Up Studios",
+        "deprecatedId": 11896208725
+      },
+      "displayName": "[🪑] Custom Seats",
+      "displayDescription": "Your classroom, your favourite seat! 🏫\r\n\r\n🎒 Tired of being assigned a random desk? Choose any available classroom seat and decide where you want to sit during your exams!\r\n\r\n✅ Choose your preferred available seat.\r\n✅ Sit closer to your friends.\r\n✅ Pick a position that suits your strategy.\r\n\r\n⚠️ Seats already occupied by other players cannot be selected.",
+      "displayIconImageAssetId": 102495710034598,
+      "created": "2026-11-03T19:12:31.756Z",
+      "updated": "2026-11-17T13:45:32.544Z"
+    },
+    {
+      "id": 2066731882,
+      "productId": 3728032197,
+      "name": "[📸] Faster Photo",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 653672712,
+        "name": "Dream Up Studios",
+        "deprecatedId": 11896208725
+      },
+      "displayName": "[📸] Faster Photo",
+      "displayDescription": "#######################################################################################################################################################################################################################################################################################################",
+      "displayIconImageAssetId": 76653183274708,
+      "created": "2026-11-03T19:13:43.218Z",
+      "updated": "2026-11-17T13:45:32.544Z"
+    },
+    {
       "id": 2068651830,
       "productId": 3728032370,
       "name": "[🤖] Auto Answer",
@@ -199,6 +244,27 @@
       "displayDescription": "Let your phone do the hard work for you! ✍️\r\n\r\n📚 Automatically fill in answers you've already obtained through successful phone scans! No more wasting time manually copying every answer onto your exam paper.\r\n\r\n✅ Automatically enter collected answers.\r\n✅ Save time during exams.\r\n✅ Focus more on avoiding the teacher.",
       "displayIconImageAssetId": 78977025883304,
       "created": "2026-11-03T19:14:28.247Z",
+      "updated": "2026-11-17T13:45:32.544Z"
+    },
+    {
+      "id": 2066959844,
+      "productId": 3728032123,
+      "name": "[🛡️] 2x Less Suspicion",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 653672712,
+        "name": "Dream Up Studios",
+        "deprecatedId": 11896208725
+      },
+      "displayName": "[🛡️] 2x Less Suspicion",
+      "displayDescription": "Keep your cool, even when you're cheating! 😎\r\n\r\n🕵️ Permanently reduce the suspicion you gain by 50%, helping you stay under the teacher's radar for much longer!\r\n\r\n✅ Gain 50% less suspicion.\r\n✅ Take more risks before reaching dangerous suspicion levels.\r\n✅ Enjoy a permanent advantage during exams.\r\n\r\n⚠️ The teacher can still catch you cheating!",
+      "displayIconImageAssetId": 97493905368745,
+      "created": "2026-11-03T19:13:22.983Z",
       "updated": "2026-11-17T13:45:32.544Z"
     },
     {
@@ -244,27 +310,6 @@
       "updated": "2026-11-17T13:45:32.544Z"
     },
     {
-      "id": 2068363726,
-      "productId": 3728031973,
-      "name": "[🪑] Custom Seats",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 653672712,
-        "name": "Dream Up Studios",
-        "deprecatedId": 11896208725
-      },
-      "displayName": "[🪑] Custom Seats",
-      "displayDescription": "Your classroom, your favourite seat! 🏫\r\n\r\n🎒 Tired of being assigned a random desk? Choose any available classroom seat and decide where you want to sit during your exams!\r\n\r\n✅ Choose your preferred available seat.\r\n✅ Sit closer to your friends.\r\n✅ Pick a position that suits your strategy.\r\n\r\n⚠️ Seats already occupied by other players cannot be selected.",
-      "displayIconImageAssetId": 102495710034598,
-      "created": "2026-11-03T19:12:31.756Z",
-      "updated": "2026-11-17T13:45:32.544Z"
-    },
-    {
       "id": 2070361529,
       "productId": 3728032030,
       "name": "[⚡] Instant Answers",
@@ -283,48 +328,6 @@
       "displayDescription": "No more waiting for your answers! 📱\r\n\r\n🧠 Get answers instantly after a successful phone scan instead of waiting for them to load! Spend less time waiting and more time filling out your exam.\r\n\r\n✅ Remove the normal answer-loading delay.\r\n✅ Receive scanned answers immediately.\r\n✅ Save valuable time during every exam.",
       "displayIconImageAssetId": 111514747816988,
       "created": "2026-11-03T19:12:50.51Z",
-      "updated": "2026-11-17T13:45:32.544Z"
-    },
-    {
-      "id": 2066959844,
-      "productId": 3728032123,
-      "name": "[🛡️] 2x Less Suspicion",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 653672712,
-        "name": "Dream Up Studios",
-        "deprecatedId": 11896208725
-      },
-      "displayName": "[🛡️] 2x Less Suspicion",
-      "displayDescription": "Keep your cool, even when you're cheating! 😎\r\n\r\n🕵️ Permanently reduce the suspicion you gain by 50%, helping you stay under the teacher's radar for much longer!\r\n\r\n✅ Gain 50% less suspicion.\r\n✅ Take more risks before reaching dangerous suspicion levels.\r\n✅ Enjoy a permanent advantage during exams.\r\n\r\n⚠️ The teacher can still catch you cheating!",
-      "displayIconImageAssetId": 97493905368745,
-      "created": "2026-11-03T19:13:22.983Z",
-      "updated": "2026-11-17T13:45:32.544Z"
-    },
-    {
-      "id": 2066731882,
-      "productId": 3728032197,
-      "name": "[📸] Faster Photo",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 653672712,
-        "name": "Dream Up Studios",
-        "deprecatedId": 11896208725
-      },
-      "displayName": "[📸] Faster Photo",
-      "displayDescription": "#######################################################################################################################################################################################################################################################################################################",
-      "displayIconImageAssetId": 76653183274708,
-      "created": "2026-11-03T19:13:43.218Z",
       "updated": "2026-11-17T13:45:32.544Z"
     },
     {
@@ -521,6 +524,48 @@
         "updated": "2026-11-17T13:45:32.544Z"
       },
       {
+        "id": 2068363726,
+        "productId": 3728031973,
+        "name": "[🪑] Custom Seats",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 653672712,
+          "name": "Dream Up Studios",
+          "deprecatedId": 11896208725
+        },
+        "displayName": "[🪑] Custom Seats",
+        "displayDescription": "Your classroom, your favourite seat! 🏫\r\n\r\n🎒 Tired of being assigned a random desk? Choose any available classroom seat and decide where you want to sit during your exams!\r\n\r\n✅ Choose your preferred available seat.\r\n✅ Sit closer to your friends.\r\n✅ Pick a position that suits your strategy.\r\n\r\n⚠️ Seats already occupied by other players cannot be selected.",
+        "displayIconImageAssetId": 102495710034598,
+        "created": "2026-11-03T19:12:31.756Z",
+        "updated": "2026-11-17T13:45:32.544Z"
+      },
+      {
+        "id": 2066731882,
+        "productId": 3728032197,
+        "name": "[📸] Faster Photo",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 653672712,
+          "name": "Dream Up Studios",
+          "deprecatedId": 11896208725
+        },
+        "displayName": "[📸] Faster Photo",
+        "displayDescription": "#######################################################################################################################################################################################################################################################################################################",
+        "displayIconImageAssetId": 76653183274708,
+        "created": "2026-11-03T19:13:43.218Z",
+        "updated": "2026-11-17T13:45:32.544Z"
+      },
+      {
         "id": 2068651830,
         "productId": 3728032370,
         "name": "[🤖] Auto Answer",
@@ -539,6 +584,27 @@
         "displayDescription": "Let your phone do the hard work for you! ✍️\r\n\r\n📚 Automatically fill in answers you've already obtained through successful phone scans! No more wasting time manually copying every answer onto your exam paper.\r\n\r\n✅ Automatically enter collected answers.\r\n✅ Save time during exams.\r\n✅ Focus more on avoiding the teacher.",
         "displayIconImageAssetId": 78977025883304,
         "created": "2026-11-03T19:14:28.247Z",
+        "updated": "2026-11-17T13:45:32.544Z"
+      },
+      {
+        "id": 2066959844,
+        "productId": 3728032123,
+        "name": "[🛡️] 2x Less Suspicion",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 653672712,
+          "name": "Dream Up Studios",
+          "deprecatedId": 11896208725
+        },
+        "displayName": "[🛡️] 2x Less Suspicion",
+        "displayDescription": "Keep your cool, even when you're cheating! 😎\r\n\r\n🕵️ Permanently reduce the suspicion you gain by 50%, helping you stay under the teacher's radar for much longer!\r\n\r\n✅ Gain 50% less suspicion.\r\n✅ Take more risks before reaching dangerous suspicion levels.\r\n✅ Enjoy a permanent advantage during exams.\r\n\r\n⚠️ The teacher can still catch you cheating!",
+        "displayIconImageAssetId": 97493905368745,
+        "created": "2026-11-03T19:13:22.983Z",
         "updated": "2026-11-17T13:45:32.544Z"
       },
       {
@@ -584,27 +650,6 @@
         "updated": "2026-11-17T13:45:32.544Z"
       },
       {
-        "id": 2068363726,
-        "productId": 3728031973,
-        "name": "[🪑] Custom Seats",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 653672712,
-          "name": "Dream Up Studios",
-          "deprecatedId": 11896208725
-        },
-        "displayName": "[🪑] Custom Seats",
-        "displayDescription": "Your classroom, your favourite seat! 🏫\r\n\r\n🎒 Tired of being assigned a random desk? Choose any available classroom seat and decide where you want to sit during your exams!\r\n\r\n✅ Choose your preferred available seat.\r\n✅ Sit closer to your friends.\r\n✅ Pick a position that suits your strategy.\r\n\r\n⚠️ Seats already occupied by other players cannot be selected.",
-        "displayIconImageAssetId": 102495710034598,
-        "created": "2026-11-03T19:12:31.756Z",
-        "updated": "2026-11-17T13:45:32.544Z"
-      },
-      {
         "id": 2070361529,
         "productId": 3728032030,
         "name": "[⚡] Instant Answers",
@@ -623,48 +668,6 @@
         "displayDescription": "No more waiting for your answers! 📱\r\n\r\n🧠 Get answers instantly after a successful phone scan instead of waiting for them to load! Spend less time waiting and more time filling out your exam.\r\n\r\n✅ Remove the normal answer-loading delay.\r\n✅ Receive scanned answers immediately.\r\n✅ Save valuable time during every exam.",
         "displayIconImageAssetId": 111514747816988,
         "created": "2026-11-03T19:12:50.51Z",
-        "updated": "2026-11-17T13:45:32.544Z"
-      },
-      {
-        "id": 2066959844,
-        "productId": 3728032123,
-        "name": "[🛡️] 2x Less Suspicion",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 653672712,
-          "name": "Dream Up Studios",
-          "deprecatedId": 11896208725
-        },
-        "displayName": "[🛡️] 2x Less Suspicion",
-        "displayDescription": "Keep your cool, even when you're cheating! 😎\r\n\r\n🕵️ Permanently reduce the suspicion you gain by 50%, helping you stay under the teacher's radar for much longer!\r\n\r\n✅ Gain 50% less suspicion.\r\n✅ Take more risks before reaching dangerous suspicion levels.\r\n✅ Enjoy a permanent advantage during exams.\r\n\r\n⚠️ The teacher can still catch you cheating!",
-        "displayIconImageAssetId": 97493905368745,
-        "created": "2026-11-03T19:13:22.983Z",
-        "updated": "2026-11-17T13:45:32.544Z"
-      },
-      {
-        "id": 2066731882,
-        "productId": 3728032197,
-        "name": "[📸] Faster Photo",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 653672712,
-          "name": "Dream Up Studios",
-          "deprecatedId": 11896208725
-        },
-        "displayName": "[📸] Faster Photo",
-        "displayDescription": "#######################################################################################################################################################################################################################################################################################################",
-        "displayIconImageAssetId": 76653183274708,
-        "created": "2026-11-03T19:13:43.218Z",
         "updated": "2026-11-17T13:45:32.544Z"
       },
       {

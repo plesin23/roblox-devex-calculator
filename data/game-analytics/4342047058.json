@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 4342047058,
-  "checked_at": "2026-11-29T13:31:45Z",
+  "checked_at": "2026-11-29T15:11:04Z",
   "chart_entry": {
     "universe_id": 4342047058,
     "name": "[UPDATE] Guts & Blackpowder",
-    "playing": 18921,
+    "playing": 15495,
     "root_place_id": 12334109280,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2023-01-31T05:45:51.933Z",
       "updated": "2026-11-28T03:57:48.512Z",
-      "playing": 18956,
-      "visits": 643772809,
-      "favorites": 1385727,
-      "likes": 545181,
-      "dislikes": 35863,
+      "playing": 15270,
+      "visits": 643851417,
+      "favorites": 1385807,
+      "likes": 545208,
+      "dislikes": 35865,
       "likeRatio": 93.8,
       "peak": 64136,
       "peakAt": 1795310100,
@@ -44,7 +44,7 @@
         "lowUsd": 112892,
         "highUsd": 301045,
         "monthlyRobux": 49513925,
-        "avgPlaying": 18635,
+        "avgPlaying": 18220,
         "basis": "Top Earning chart",
         "earningRank": 73,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        25242,
-        23907,
-        22174,
         20723,
         19360,
         18075,
@@ -110,11 +107,14 @@
         18978,
         19578,
         19627,
-        18956
+        18956,
+        17876,
+        16525,
+        15746
       ],
       "url": "https://www.roblox.com/games/12334109280",
-      "change1h": -3.2,
-      "change24h": -26.3,
+      "change1h": -10,
+      "change24h": -28,
       "updates": [
         {
           "ts": 1795830300,
@@ -317,27 +317,6 @@
       "updated": "2026-11-20T19:07:39.423Z"
     },
     {
-      "id": 1889855207,
-      "productId": 3606753851,
-      "name": "Regiment Pack 14",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 16911831,
-        "name": "Guts & Blackpowder",
-        "deprecatedId": 4293786496
-      },
-      "displayName": "Regiment Pack 14",
-      "displayDescription": "Unlock 3 exclusive Regiments: \r\n1ste Nordenfieldske Skieløber-Bataillon\r\nFyenske Regiment lette Dragoner\r\nBataillon De Neuchâtel\r\n\r\nPlease note that Regiment choice is map dependent.",
-      "displayIconImageAssetId": 122497460942739,
-      "created": "2026-06-26T03:20:44.173Z",
-      "updated": "2026-11-20T19:06:39.066Z"
-    },
-    {
       "id": 177727924,
       "productId": 1543312712,
       "name": "Regiment Pack 1",
@@ -357,6 +336,27 @@
       "displayIconImageAssetId": 13465552744,
       "created": "2023-05-17T04:47:58.347Z",
       "updated": "2026-11-20T19:07:47.526Z"
+    },
+    {
+      "id": 1889855207,
+      "productId": 3606753851,
+      "name": "Regiment Pack 14",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 16911831,
+        "name": "Guts & Blackpowder",
+        "deprecatedId": 4293786496
+      },
+      "displayName": "Regiment Pack 14",
+      "displayDescription": "Unlock 3 exclusive Regiments: \r\n1ste Nordenfieldske Skieløber-Bataillon\r\nFyenske Regiment lette Dragoner\r\nBataillon De Neuchâtel\r\n\r\nPlease note that Regiment choice is map dependent.",
+      "displayIconImageAssetId": 122497460942739,
+      "created": "2026-06-26T03:20:44.173Z",
+      "updated": "2026-11-20T19:06:39.066Z"
     },
     {
       "id": 1890797185,
@@ -464,27 +464,6 @@
       "updated": "2026-11-20T19:07:42.561Z"
     },
     {
-      "id": 1181064428,
-      "productId": 3274601517,
-      "name": "Regiment Pack 11",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 16911831,
-        "name": "Guts & Blackpowder",
-        "deprecatedId": 4293786496
-      },
-      "displayName": "Regiment Pack 11",
-      "displayDescription": "Unlock 3 exclusive Regiments: \r\n1. Fuss Artillerie Regiment\r\nSchlesisches Schützen-Bataillon\r\n1st Life Guards\r\n\r\nPlease note that Regiment choice is map dependent.",
-      "displayIconImageAssetId": 122861945038047,
-      "created": "2025-04-25T20:54:09.957Z",
-      "updated": "2026-11-20T19:06:15.366Z"
-    },
-    {
       "id": 911009867,
       "productId": 1922554582,
       "name": "Regiment Pack 8",
@@ -504,6 +483,27 @@
       "displayIconImageAssetId": 88414388024457,
       "created": "2024-08-30T23:28:33.039Z",
       "updated": "2026-11-20T19:07:09.2Z"
+    },
+    {
+      "id": 1181064428,
+      "productId": 3274601517,
+      "name": "Regiment Pack 11",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 16911831,
+        "name": "Guts & Blackpowder",
+        "deprecatedId": 4293786496
+      },
+      "displayName": "Regiment Pack 11",
+      "displayDescription": "Unlock 3 exclusive Regiments: \r\n1. Fuss Artillerie Regiment\r\nSchlesisches Schützen-Bataillon\r\n1st Life Guards\r\n\r\nPlease note that Regiment choice is map dependent.",
+      "displayIconImageAssetId": 122861945038047,
+      "created": "2025-04-25T20:54:09.957Z",
+      "updated": "2026-11-20T19:06:15.366Z"
     },
     {
       "id": 1543291091,
@@ -779,27 +779,6 @@
       "updated": "2026-11-18T04:34:44.524Z"
     },
     {
-      "id": 175329006,
-      "productId": 1543312667,
-      "name": "Cosmetic Pack 4",
-      "isForSale": true,
-      "price": 50,
-      "userBasePriceInRobux": 50,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 16911831,
-        "name": "Guts & Blackpowder",
-        "deprecatedId": 4293786496
-      },
-      "displayName": "Cosmetic Pack 4",
-      "displayDescription": "Contains two hairs, three beards, and one cosmetic.\r\n\r\nNey - A hair styled like Michel Ney's.\r\nPonytail - A tied-up Ponytail for those who can't get a haircut. Contains a classic variant.\r\nNeckbeard - A beard predominantly grown over the neck.\r\nPiquet - A fancy-styled goatee and moustache.\r\nSideburns - A moustache with sideburns.\r\nDandelion - A dandelion sticking out of the mouth.",
-      "displayIconImageAssetId": 17119951622,
-      "created": "2023-05-11T02:20:44.693Z",
-      "updated": "2026-11-18T04:23:59.092Z"
-    },
-    {
       "id": 943701512,
       "productId": 2154547683,
       "name": "Cosmetic Pack 10",
@@ -819,6 +798,27 @@
       "displayIconImageAssetId": 76427742210975,
       "created": "2024-10-12T17:37:46.771Z",
       "updated": "2026-11-18T04:39:24.184Z"
+    },
+    {
+      "id": 175329006,
+      "productId": 1543312667,
+      "name": "Cosmetic Pack 4",
+      "isForSale": true,
+      "price": 50,
+      "userBasePriceInRobux": 50,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 16911831,
+        "name": "Guts & Blackpowder",
+        "deprecatedId": 4293786496
+      },
+      "displayName": "Cosmetic Pack 4",
+      "displayDescription": "Contains two hairs, three beards, and one cosmetic.\r\n\r\nNey - A hair styled like Michel Ney's.\r\nPonytail - A tied-up Ponytail for those who can't get a haircut. Contains a classic variant.\r\nNeckbeard - A beard predominantly grown over the neck.\r\nPiquet - A fancy-styled goatee and moustache.\r\nSideburns - A moustache with sideburns.\r\nDandelion - A dandelion sticking out of the mouth.",
+      "displayIconImageAssetId": 17119951622,
+      "created": "2023-05-11T02:20:44.693Z",
+      "updated": "2026-11-18T04:23:59.092Z"
     },
     {
       "id": 739404663,
@@ -1119,27 +1119,6 @@
         "updated": "2026-11-20T19:07:39.423Z"
       },
       {
-        "id": 1889855207,
-        "productId": 3606753851,
-        "name": "Regiment Pack 14",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 16911831,
-          "name": "Guts & Blackpowder",
-          "deprecatedId": 4293786496
-        },
-        "displayName": "Regiment Pack 14",
-        "displayDescription": "Unlock 3 exclusive Regiments: \r\n1ste Nordenfieldske Skieløber-Bataillon\r\nFyenske Regiment lette Dragoner\r\nBataillon De Neuchâtel\r\n\r\nPlease note that Regiment choice is map dependent.",
-        "displayIconImageAssetId": 122497460942739,
-        "created": "2026-06-26T03:20:44.173Z",
-        "updated": "2026-11-20T19:06:39.066Z"
-      },
-      {
         "id": 177727924,
         "productId": 1543312712,
         "name": "Regiment Pack 1",
@@ -1159,6 +1138,27 @@
         "displayIconImageAssetId": 13465552744,
         "created": "2023-05-17T04:47:58.347Z",
         "updated": "2026-11-20T19:07:47.526Z"
+      },
+      {
+        "id": 1889855207,
+        "productId": 3606753851,
+        "name": "Regiment Pack 14",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 16911831,
+          "name": "Guts & Blackpowder",
+          "deprecatedId": 4293786496
+        },
+        "displayName": "Regiment Pack 14",
+        "displayDescription": "Unlock 3 exclusive Regiments: \r\n1ste Nordenfieldske Skieløber-Bataillon\r\nFyenske Regiment lette Dragoner\r\nBataillon De Neuchâtel\r\n\r\nPlease note that Regiment choice is map dependent.",
+        "displayIconImageAssetId": 122497460942739,
+        "created": "2026-06-26T03:20:44.173Z",
+        "updated": "2026-11-20T19:06:39.066Z"
       },
       {
         "id": 1890797185,
@@ -1266,27 +1266,6 @@
         "updated": "2026-11-20T19:07:42.561Z"
       },
       {
-        "id": 1181064428,
-        "productId": 3274601517,
-        "name": "Regiment Pack 11",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 16911831,
-          "name": "Guts & Blackpowder",
-          "deprecatedId": 4293786496
-        },
-        "displayName": "Regiment Pack 11",
-        "displayDescription": "Unlock 3 exclusive Regiments: \r\n1. Fuss Artillerie Regiment\r\nSchlesisches Schützen-Bataillon\r\n1st Life Guards\r\n\r\nPlease note that Regiment choice is map dependent.",
-        "displayIconImageAssetId": 122861945038047,
-        "created": "2025-04-25T20:54:09.957Z",
-        "updated": "2026-11-20T19:06:15.366Z"
-      },
-      {
         "id": 911009867,
         "productId": 1922554582,
         "name": "Regiment Pack 8",
@@ -1306,6 +1285,27 @@
         "displayIconImageAssetId": 88414388024457,
         "created": "2024-08-30T23:28:33.039Z",
         "updated": "2026-11-20T19:07:09.2Z"
+      },
+      {
+        "id": 1181064428,
+        "productId": 3274601517,
+        "name": "Regiment Pack 11",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 16911831,
+          "name": "Guts & Blackpowder",
+          "deprecatedId": 4293786496
+        },
+        "displayName": "Regiment Pack 11",
+        "displayDescription": "Unlock 3 exclusive Regiments: \r\n1. Fuss Artillerie Regiment\r\nSchlesisches Schützen-Bataillon\r\n1st Life Guards\r\n\r\nPlease note that Regiment choice is map dependent.",
+        "displayIconImageAssetId": 122861945038047,
+        "created": "2025-04-25T20:54:09.957Z",
+        "updated": "2026-11-20T19:06:15.366Z"
       },
       {
         "id": 1543291091,
@@ -1581,27 +1581,6 @@
         "updated": "2026-11-18T04:34:44.524Z"
       },
       {
-        "id": 175329006,
-        "productId": 1543312667,
-        "name": "Cosmetic Pack 4",
-        "isForSale": true,
-        "price": 50,
-        "userBasePriceInRobux": 50,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 16911831,
-          "name": "Guts & Blackpowder",
-          "deprecatedId": 4293786496
-        },
-        "displayName": "Cosmetic Pack 4",
-        "displayDescription": "Contains two hairs, three beards, and one cosmetic.\r\n\r\nNey - A hair styled like Michel Ney's.\r\nPonytail - A tied-up Ponytail for those who can't get a haircut. Contains a classic variant.\r\nNeckbeard - A beard predominantly grown over the neck.\r\nPiquet - A fancy-styled goatee and moustache.\r\nSideburns - A moustache with sideburns.\r\nDandelion - A dandelion sticking out of the mouth.",
-        "displayIconImageAssetId": 17119951622,
-        "created": "2023-05-11T02:20:44.693Z",
-        "updated": "2026-11-18T04:23:59.092Z"
-      },
-      {
         "id": 943701512,
         "productId": 2154547683,
         "name": "Cosmetic Pack 10",
@@ -1621,6 +1600,27 @@
         "displayIconImageAssetId": 76427742210975,
         "created": "2024-10-12T17:37:46.771Z",
         "updated": "2026-11-18T04:39:24.184Z"
+      },
+      {
+        "id": 175329006,
+        "productId": 1543312667,
+        "name": "Cosmetic Pack 4",
+        "isForSale": true,
+        "price": 50,
+        "userBasePriceInRobux": 50,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 16911831,
+          "name": "Guts & Blackpowder",
+          "deprecatedId": 4293786496
+        },
+        "displayName": "Cosmetic Pack 4",
+        "displayDescription": "Contains two hairs, three beards, and one cosmetic.\r\n\r\nNey - A hair styled like Michel Ney's.\r\nPonytail - A tied-up Ponytail for those who can't get a haircut. Contains a classic variant.\r\nNeckbeard - A beard predominantly grown over the neck.\r\nPiquet - A fancy-styled goatee and moustache.\r\nSideburns - A moustache with sideburns.\r\nDandelion - A dandelion sticking out of the mouth.",
+        "displayIconImageAssetId": 17119951622,
+        "created": "2023-05-11T02:20:44.693Z",
+        "updated": "2026-11-18T04:23:59.092Z"
       },
       {
         "id": 739404663,

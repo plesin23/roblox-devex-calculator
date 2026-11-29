@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 6774320049,
-  "checked_at": "2026-11-29T13:31:02Z",
+  "checked_at": "2026-11-29T15:10:07Z",
   "chart_entry": {
     "universe_id": 6774320049,
     "name": "Dubai 🏡 RP",
-    "playing": 21677,
+    "playing": 24606,
     "root_place_id": 122485613019196,
     "creator": "GameOver Productions.",
-    "visits": 346822557,
+    "visits": 346954382,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0e7a7fdbb119fb21bb7628e0c23b275e/150/150/Image/Png/noFilter",
-    "rank_change": 5,
-    "rank": 90
+    "rank_change": 10,
+    "rank": 80
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2024-11-09T02:32:42.667Z",
       "updated": "2026-11-29T11:53:01.144Z",
-      "playing": 21812,
-      "visits": 346825008,
-      "favorites": 1103457,
-      "likes": 126174,
-      "dislikes": 14561,
+      "playing": 24579,
+      "visits": 346957990,
+      "favorites": 1103687,
+      "likes": 126247,
+      "dislikes": 14567,
       "likeRatio": 89.7,
       "peak": 30098,
       "peakAt": 1795372200,
@@ -44,7 +44,7 @@
         "lowUsd": 44471,
         "highUsd": 118589,
         "monthlyRobux": 19504727,
-        "avgPlaying": 22464,
+        "avgPlaying": 22491,
         "basis": "Top Earning chart",
         "earningRank": 172,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        13922,
-        14599,
-        15474,
         16055,
         16518,
         16538,
@@ -110,18 +107,21 @@
         19728,
         20083,
         20978,
-        21812
+        21812,
+        22917,
+        23433,
+        24461
       ],
       "url": "https://www.roblox.com/games/122485613019196",
-      "change1h": 8.6,
-      "change24h": -0.7,
+      "change1h": 4.9,
+      "change24h": -0.9,
       "updates": [
         {
           "ts": 1795953600,
           "playing": 19728,
           "before": 18658,
-          "after": 20569,
-          "pct": 10.2
+          "after": 21894,
+          "pct": 17.3
         },
         {
           "ts": 1795941000,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 1297917027,
-      "productId": 3326167155,
-      "name": "Radio",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 33807855,
-        "name": "GameOver Productions.",
-        "deprecatedId": 5520786385
-      },
-      "displayName": "Radio",
-      "displayDescription": "",
-      "displayIconImageAssetId": 122639589808074,
-      "created": "2025-07-05T18:11:11.5Z",
-      "updated": "2026-08-09T03:35:59.438Z"
-    },
-    {
       "id": 1284709405,
       "productId": 3319262673,
       "name": "VIP",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 107483950503816,
       "created": "2025-06-28T09:52:08.11Z",
       "updated": "2026-08-09T02:35:12.266Z"
+    },
+    {
+      "id": 1297917027,
+      "productId": 3326167155,
+      "name": "Radio",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33807855,
+        "name": "GameOver Productions.",
+        "deprecatedId": 5520786385
+      },
+      "displayName": "Radio",
+      "displayDescription": "",
+      "displayIconImageAssetId": 122639589808074,
+      "created": "2025-07-05T18:11:11.5Z",
+      "updated": "2026-08-09T03:35:59.438Z"
     },
     {
       "id": 1431533432,
@@ -321,27 +321,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 1297917027,
-        "productId": 3326167155,
-        "name": "Radio",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 33807855,
-          "name": "GameOver Productions.",
-          "deprecatedId": 5520786385
-        },
-        "displayName": "Radio",
-        "displayDescription": "",
-        "displayIconImageAssetId": 122639589808074,
-        "created": "2025-07-05T18:11:11.5Z",
-        "updated": "2026-08-09T03:35:59.438Z"
-      },
-      {
         "id": 1284709405,
         "productId": 3319262673,
         "name": "VIP",
@@ -361,6 +340,27 @@
         "displayIconImageAssetId": 107483950503816,
         "created": "2025-06-28T09:52:08.11Z",
         "updated": "2026-08-09T02:35:12.266Z"
+      },
+      {
+        "id": 1297917027,
+        "productId": 3326167155,
+        "name": "Radio",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33807855,
+          "name": "GameOver Productions.",
+          "deprecatedId": 5520786385
+        },
+        "displayName": "Radio",
+        "displayDescription": "",
+        "displayIconImageAssetId": 122639589808074,
+        "created": "2025-07-05T18:11:11.5Z",
+        "updated": "2026-08-09T03:35:59.438Z"
       },
       {
         "id": 1431533432,
