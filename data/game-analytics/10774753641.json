@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "universe_id": 10774753641,
-  "checked_at": "2026-11-29T17:14:32Z",
+  "checked_at": "2026-11-29T18:08:37Z",
   "chart_entry": {
     "universe_id": 10774753641,
     "name": "Silent Killer Simulator",
-    "playing": 34318,
+    "playing": 35239,
     "root_place_id": 120256203702735,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-097348b0c90b2f5cfd35bf948cd03c1d/150/150/Image/Png/noFilter",
+    "icon_url": "https://tr.rbxcdn.com/180DAY-76ba953da885c51aea5f05363131c247/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 2
   },
@@ -26,25 +26,25 @@
         "verified": false
       },
       "genre": "Shooter",
-      "icon": "https://tr.rbxcdn.com/180DAY-097348b0c90b2f5cfd35bf948cd03c1d/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-76ba953da885c51aea5f05363131c247/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-05T03:24:38.555Z",
-      "updated": "2026-11-29T17:13:11.961Z",
-      "playing": 34268,
-      "visits": 6960194,
-      "favorites": 41706,
-      "likes": 7104,
-      "dislikes": 1761,
-      "likeRatio": 80.1,
-      "peak": 34355,
-      "peakAt": 1795971600,
+      "updated": "2026-11-29T17:58:04.989Z",
+      "playing": 34298,
+      "visits": 7078275,
+      "favorites": 42345,
+      "likes": 7258,
+      "dislikes": 1783,
+      "likeRatio": 80.3,
+      "peak": 35450,
+      "peakAt": 1795974300,
       "trackedSince": 1795515300,
       "estRevenue": {
         "monthlyUsd": 24181,
         "lowUsd": 9672,
         "highUsd": 60452,
         "monthlyRobux": 6363370,
-        "avgPlaying": 24186,
+        "avgPlaying": 24301,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        32675,
-        30435,
         31490,
         31339,
         31026,
@@ -112,18 +110,20 @@
         32011,
         32865,
         33522,
-        34355
+        34355,
+        34563,
+        35251
       ],
       "url": "https://www.roblox.com/games/120256203702735",
-      "change1h": 3.9,
-      "change24h": -0.1,
+      "change1h": 0.1,
+      "change24h": 9.7,
       "updates": [
         {
           "ts": 1795968000,
           "playing": 32865,
           "before": 29300,
-          "after": 33717,
-          "pct": 15.1
+          "after": 34184,
+          "pct": 16.7
         },
         {
           "ts": 1795949100,
@@ -1159,6 +1159,90 @@
       "updated": "2026-11-27T17:21:41.148Z"
     },
     {
+      "id": 2098418195,
+      "productId": 3737600535,
+      "name": "M249 SAW",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "M249 SAW",
+      "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
+      "displayIconImageAssetId": 85025944139336,
+      "created": "2026-11-29T17:27:07.215Z",
+      "updated": "2026-11-29T17:28:44.069Z"
+    },
+    {
+      "id": 2100248180,
+      "productId": 3737600437,
+      "name": "VSS Vintorez",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "VSS Vintorez",
+      "displayDescription": "The VSS Vintorez, yours in every run at any level. A rifle with a built-in silencer, weaker past 60 studs.",
+      "displayIconImageAssetId": 91097829421674,
+      "created": "2026-11-29T17:26:47.37Z",
+      "updated": "2026-11-29T17:28:26.51Z"
+    },
+    {
+      "id": 2101975417,
+      "productId": 3737600363,
+      "name": "Mk 14 EBR",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Mk 14 EBR",
+      "displayDescription": "The Mk 14 EBR, yours in every run at any level. A hard-hitting marksman rifle. Loud.",
+      "displayIconImageAssetId": 76322183748596,
+      "created": "2026-11-29T17:26:27.027Z",
+      "updated": "2026-11-29T17:28:12.358Z"
+    },
+    {
+      "id": 2099720157,
+      "productId": 3737600272,
+      "name": "Tactical Crossbow",
+      "isForSale": true,
+      "price": 175,
+      "userBasePriceInRobux": 175,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Tactical Crossbow",
+      "displayDescription": "The Tactical Crossbow, yours in every run at any level. Silent bolts that drop with distance. A headshot drops anyone.",
+      "displayIconImageAssetId": 119058747652073,
+      "created": "2026-11-29T17:26:02.822Z",
+      "updated": "2026-11-29T17:27:46.693Z"
+    },
+    {
       "id": 2099317369,
       "productId": 3737029520,
       "name": "Black Book",
@@ -2169,6 +2253,90 @@
         "displayIconImageAssetId": 108782111179665,
         "created": "2026-11-27T16:49:27.587Z",
         "updated": "2026-11-27T17:21:41.148Z"
+      },
+      {
+        "id": 2098418195,
+        "productId": 3737600535,
+        "name": "M249 SAW",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "M249 SAW",
+        "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
+        "displayIconImageAssetId": 85025944139336,
+        "created": "2026-11-29T17:27:07.215Z",
+        "updated": "2026-11-29T17:28:44.069Z"
+      },
+      {
+        "id": 2100248180,
+        "productId": 3737600437,
+        "name": "VSS Vintorez",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "VSS Vintorez",
+        "displayDescription": "The VSS Vintorez, yours in every run at any level. A rifle with a built-in silencer, weaker past 60 studs.",
+        "displayIconImageAssetId": 91097829421674,
+        "created": "2026-11-29T17:26:47.37Z",
+        "updated": "2026-11-29T17:28:26.51Z"
+      },
+      {
+        "id": 2101975417,
+        "productId": 3737600363,
+        "name": "Mk 14 EBR",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Mk 14 EBR",
+        "displayDescription": "The Mk 14 EBR, yours in every run at any level. A hard-hitting marksman rifle. Loud.",
+        "displayIconImageAssetId": 76322183748596,
+        "created": "2026-11-29T17:26:27.027Z",
+        "updated": "2026-11-29T17:28:12.358Z"
+      },
+      {
+        "id": 2099720157,
+        "productId": 3737600272,
+        "name": "Tactical Crossbow",
+        "isForSale": true,
+        "price": 175,
+        "userBasePriceInRobux": 175,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Tactical Crossbow",
+        "displayDescription": "The Tactical Crossbow, yours in every run at any level. Silent bolts that drop with distance. A headshot drops anyone.",
+        "displayIconImageAssetId": 119058747652073,
+        "created": "2026-11-29T17:26:02.822Z",
+        "updated": "2026-11-29T17:27:46.693Z"
       },
       {
         "id": 2099317369,
