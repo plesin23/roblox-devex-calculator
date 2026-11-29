@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773493909,
-  "checked_at": "2026-11-29T10:19:21Z",
+  "checked_at": "2026-11-29T11:17:38Z",
   "chart_entry": {
     "universe_id": 10773493909,
     "name": "[🚁] Taxi Getaway 🚖",
-    "playing": 4441,
+    "playing": 4709,
     "root_place_id": 134727247207201,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9b4bcb90195d931a451c9cad0c653203/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-28T13:42:01.402Z",
-      "updated": "2026-11-29T10:13:17.941Z",
-      "playing": 4448,
-      "visits": 4920614,
-      "favorites": 22866,
-      "likes": 3992,
-      "dislikes": 1038,
+      "updated": "2026-11-29T10:43:35.728Z",
+      "playing": 4723,
+      "visits": 4945164,
+      "favorites": 22950,
+      "likes": 3998,
+      "dislikes": 1039,
       "likeRatio": 79.4,
       "peak": 6903,
       "peakAt": 1795803300,
@@ -44,7 +44,7 @@
         "lowUsd": 9651,
         "highUsd": 60316,
         "monthlyRobux": 6349050,
-        "avgPlaying": 4589,
+        "avgPlaying": 4565,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        5073,
-        5336,
         5532,
         5726,
         5699,
@@ -112,18 +110,20 @@
         3963,
         4099,
         4334,
-        4446
+        4446,
+        4629,
+        4723
       ],
       "url": "https://www.roblox.com/games/134727247207201",
-      "change1h": 8.5,
-      "change24h": -10.9,
+      "change1h": 6.2,
+      "change24h": -11.5,
       "updates": [
         {
           "ts": 1795944600,
           "playing": 4230,
           "before": 3421,
-          "after": null,
-          "pct": null
+          "after": 4519,
+          "pct": 32.1
         },
         {
           "ts": 1795901400,
@@ -359,6 +359,48 @@
       "displayIconImageAssetId": 90903240485237,
       "created": "2026-11-15T17:58:14.578Z",
       "updated": "2026-11-17T15:17:18.581Z"
+    },
+    {
+      "id": 2101999397,
+      "productId": 3737520503,
+      "name": "Taxi Tank LAUNCH SALE [💥]",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 279288859,
+        "name": "Garage Games",
+        "deprecatedId": 11065886207
+      },
+      "displayName": "Taxi Tank LAUNCH SALE [💥]",
+      "displayDescription": "Launch price for the first 48 hours! Drive the TAXI TANK: a heavy armored taxi with a cannon that blows up traffic and police cars. Slow, but much harder for the police to bust. Not included in Unlock All Cars.",
+      "displayIconImageAssetId": 88149272889201,
+      "created": "2026-11-29T10:27:50.384Z",
+      "updated": "2026-11-29T10:27:50.384Z"
+    },
+    {
+      "id": 2101909248,
+      "productId": 3737519536,
+      "name": "Taxi Tank [💥]",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 279288859,
+        "name": "Garage Games",
+        "deprecatedId": 11065886207
+      },
+      "displayName": "Taxi Tank [💥]",
+      "displayDescription": "Drive the TAXI TANK: a heavy armored taxi with a cannon that blows up traffic and police cars. Slow, but much harder for the police to bust. Its own pass: not included in Unlock All Cars.",
+      "displayIconImageAssetId": 74737484581048,
+      "created": "2026-11-29T10:22:04.955Z",
+      "updated": "2026-11-29T10:22:04.955Z"
     }
   ],
   "errors": [],
@@ -531,6 +573,48 @@
         "displayIconImageAssetId": 90903240485237,
         "created": "2026-11-15T17:58:14.578Z",
         "updated": "2026-11-17T15:17:18.581Z"
+      },
+      {
+        "id": 2101999397,
+        "productId": 3737520503,
+        "name": "Taxi Tank LAUNCH SALE [💥]",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 279288859,
+          "name": "Garage Games",
+          "deprecatedId": 11065886207
+        },
+        "displayName": "Taxi Tank LAUNCH SALE [💥]",
+        "displayDescription": "Launch price for the first 48 hours! Drive the TAXI TANK: a heavy armored taxi with a cannon that blows up traffic and police cars. Slow, but much harder for the police to bust. Not included in Unlock All Cars.",
+        "displayIconImageAssetId": 88149272889201,
+        "created": "2026-11-29T10:27:50.384Z",
+        "updated": "2026-11-29T10:27:50.384Z"
+      },
+      {
+        "id": 2101909248,
+        "productId": 3737519536,
+        "name": "Taxi Tank [💥]",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 279288859,
+          "name": "Garage Games",
+          "deprecatedId": 11065886207
+        },
+        "displayName": "Taxi Tank [💥]",
+        "displayDescription": "Drive the TAXI TANK: a heavy armored taxi with a cannon that blows up traffic and police cars. Slow, but much harder for the police to bust. Its own pass: not included in Unlock All Cars.",
+        "displayIconImageAssetId": 74737484581048,
+        "created": "2026-11-29T10:22:04.955Z",
+        "updated": "2026-11-29T10:22:04.955Z"
       }
     ],
     "nextPageToken": ""
