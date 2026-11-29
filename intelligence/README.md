@@ -1,4 +1,4 @@
-# Roblox Intelligence
+# Рейтинг плейсов
 
 A focused Roblox market-research workspace.
 
