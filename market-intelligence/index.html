@@ -25,14 +25,14 @@ header{display:flex;align-items:center;gap:13px;margin-bottom:22px}h1{font-size:
 <p class="description" id="description">Игры по количеству одновременно играющих пользователей (CCU) в чарте Roblox «Сейчас играют».</p>
 <div class="status" id="status"><strong>Загрузка данных чарта…</strong><small>Получение последнего ежечасного снимка данных.</small></div>
 <div class="tablehead"><div>МЕСТО</div><div>ИГРА</div><div style="text-align:right">ИГРАЮТ СЕЙЧАС</div><div class="movehead" style="text-align:right">МЕСТО CHANGE</div></div>
-<div id="games"><div class="empty">Загрузка топ-20…</div></div>
+<div id="games"><div class="empty">Загрузка топ-10…</div></div>
 <div class="footer"><span id="updated">Последнее обновление: —</span><span>Source: <a href="https://www.roblox.com/charts" target="_blank" rel="noopener">Roblox Charts</a> · <a href="https://create.roblox.com/docs" target="_blank" rel="noopener">Creator Hub</a></span></div>
 </section>
 <div class="footer"><span>Неофициальный инструмент исследования рынка. Не связан с Roblox.</span><span>Данные обновляются каждый час · Изменение места сравнивается с предыдущим успешным снимком.</span></div>
 </main>
 <script>
 (()=> {
-const $=id=>document.getElementById(id);let data=null,active='top-playing-now',country='all',visibleCount=20;
+const $=id=>document.getElementById(id);let data=null,active='top-playing-now',country='all',visibleCount=10;
 const labels={'top-playing-now':'Top Playing Now','most-popular':'Most Popular','top-trending':'Top Trending'};
 const descriptions={'top-playing-now':"Сколько игроков находится в игре одновременно прямо сейчас. Это показатель текущего онлайна (CCU).",'most-popular':"Игры из текущего чарта Roblox «Самые популярные». Это не рейтинг за всё время существования Roblox: точный период, за который Roblox рассчитывает популярность, в источнике не указан.",'top-trending':"Игры, которые алгоритм Roblox считает набирающими популярность. Чарт помогает замечать растущие игры; точный период и формула расчёта Roblox не раскрывает."};
 const fmt=n=>Number.isFinite(Number(n))?new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(Number(n)):'—';
@@ -44,7 +44,7 @@ function render(){
  const games=entry.games||[];const shown=games.slice(0,visibleCount);$('games').innerHTML=shown.map((g,i)=>{const delta=Number(g.rank_change);let move='<span class="flat">—</span>';if(Number.isFinite(delta)&&delta!==0)move='<span class="'+(delta>0?'up':'down')+'">'+(delta>0?'▲ ':'▼ ')+Math.abs(delta)+'</span>';else if(delta===0)move='<span class="flat">—</span>';const img=g.icon_url?'<img class="icon" loading="lazy" src="'+g.icon_url+'" alt="">':'<div class="icon"></div>';const url='https://www.roblox.com/games/'+encodeURIComponent(g.root_place_id||g.place_id||g.universe_id);const analytics='../game-analytics/?universeId='+encodeURIComponent(g.universe_id||'')+'&placeId='+encodeURIComponent(g.root_place_id||g.place_id||'')+'&name='+encodeURIComponent(g.name||'')+'&creator='+encodeURIComponent(g.creator||'');return '<div class="game"><div class="rank">'+String(i+1).padStart(2,'0')+'</div><div class="gameinfo">'+img+'<div style="min-width:0"><a href="'+url+'" target="_blank" rel="noopener"><div class="name">'+esc(g.name||'Unknown experience')+'</div></a><div class="creator">'+esc(g.creator||'Roblox experience')+'</div><a class="analytics-btn" href="'+analytics+'">Сводка</a></div></div><div class="players">'+fmt(g.playing)+'<small>игроков онлайн</small></div><div class="movement">'+move+'</div></div>'}).join('');
 }
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.tab;visibleCount=20;document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',String(x===b)));render()}));
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.tab;visibleCount=10;document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',String(x===b)));render()}));
 $('country').addEventListener('change',e=>{country=e.target.value;visibleCount=20;render()});
 async function load(){try{const r=await fetch('../data/market-intelligence.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);data=await r.json();const countries=data.countries||[];$('country').innerHTML='<option value="all">Весь мир</option>'+countries.map(c=>'<option value="'+esc(c.code)+'">'+esc(c.name)+'</option>').join('');$('country').value=country;render();if(data.status!=='ok'){$('status').className='status warn';$('status').innerHTML='<strong>Не все данные чарта удалось обновить</strong><small>Показаны последние сохранённые результаты, где они доступны. '+esc(data.message||'')+'</small>'}}catch(e){$('status').className='status error';$('status').innerHTML='<strong>Не удалось загрузить данные рынка</strong><small>'+esc(e.message)+'. Плановое обновление данных, возможно, ещё не завершилось.</small>';$('games').innerHTML='<div class="empty">Нет сохранённых данных для показа.</div>'}}
 load();
