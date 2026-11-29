@@ -60,9 +60,13 @@ def extract_games(payload):
         try: players=int(players or 0)
         except (ValueError,TypeError): players=0
         seen.add(uid)
+        # Preserve genre fields if the Explore response already includes them.
         candidates.append({"universe_id":uid,"name":str(name),"playing":players,
                            "root_place_id":item.get("rootPlaceId") or item.get("root_place_id") or item.get("placeId"),
-                           "creator":item.get("creatorName") or item.get("creator") or ""})
+                           "creator":item.get("creatorName") or item.get("creator") or "",
+                           "genre":item.get("genre") or "",
+                           "genre_l1":item.get("genre_l1") or item.get("genreL1") or "",
+                           "genre_l2":item.get("genre_l2") or item.get("genreL2") or ""})
     return candidates[:100]
 
 def enrich(games):
@@ -83,10 +87,11 @@ def enrich(games):
         g["playing"]=m.get("playing",g["playing"])
         g["root_place_id"]=m.get("rootPlaceId") or g.get("root_place_id")
         g["visits"]=m.get("visits")
-        # Roblox genre taxonomy; retain legacy genre as a fallback.
-        g["genre"]=m.get("genre") or ""
-        g["genre_l1"]=m.get("genre_l1") or ""
-        g["genre_l2"]=m.get("genre_l2") or ""
+        # Prefer current taxonomy, but do not erase fields from Explore when
+        # the separate metadata endpoint omits them.
+        g["genre"]=m.get("genre") or g.get("genre") or ""
+        g["genre_l1"]=m.get("genre_l1") or m.get("genreL1") or g.get("genre_l1") or ""
+        g["genre_l2"]=m.get("genre_l2") or m.get("genreL2") or g.get("genre_l2") or ""
     # Fetch icons in a single batched request.
     try:
         q=urllib.parse.urlencode({"universeIds":",".join(ids[:100]),"size":"150x150","format":"Png","isCircular":"false"})
