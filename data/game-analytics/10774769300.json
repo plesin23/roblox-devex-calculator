@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774769300,
-  "checked_at": "2026-11-29T13:30:55Z",
+  "checked_at": "2026-11-30T09:52:46Z",
   "chart_entry": {
     "universe_id": 10774769300,
     "name": "[EVENT] River Hunter",
-    "playing": 22400,
+    "playing": 11386,
     "root_place_id": 92700843475315,
     "creator": "Mitangsuangchin",
-    "visits": 6855855,
+    "visits": 7286633,
     "icon_url": "https://tr.rbxcdn.com/180DAY-afc70281ba38643a7b792905f1f4feb0/150/150/Image/Png/noFilter",
     "rank_change": null,
-    "rank": 85
+    "rank": 90
   },
   "robloxGame": null,
   "secondary": {
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-afc70281ba38643a7b792905f1f4feb0/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-05T07:08:16.537Z",
-      "updated": "2026-11-29T01:51:16.26Z",
-      "playing": 22304,
-      "visits": 6857987,
-      "favorites": 5938,
-      "likes": 2283,
-      "dislikes": 307,
-      "likeRatio": 88.1,
+      "updated": "2026-11-30T06:25:09.45Z",
+      "playing": 11462,
+      "visits": 7288533,
+      "favorites": 6173,
+      "likes": 2393,
+      "dislikes": 318,
+      "likeRatio": 88.3,
       "peak": 26106,
       "peakAt": 1795698000,
       "trackedSince": 1795310100,
       "estRevenue": {
-        "monthlyUsd": 24126,
-        "lowUsd": 9651,
-        "highUsd": 60316,
-        "monthlyRobux": 6349050,
-        "avgPlaying": 20343,
+        "monthlyUsd": 24290,
+        "lowUsd": 9716,
+        "highUsd": 60726,
+        "monthlyRobux": 6392196,
+        "avgPlaying": 18583,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9651,
-            "robux": 2539620,
+            "usd": 9716,
+            "robux": 2556878,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24126,
-            "robux": 6349050,
+            "usd": 24290,
+            "robux": 6392196,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60316,
-            "robux": 15872626,
+            "usd": 60726,
+            "robux": 15980490,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        10987,
-        12093,
-        13488,
-        13283,
         15720,
         19984,
         22253,
@@ -112,12 +108,30 @@
         20777,
         22808,
         23390,
-        22304
+        22304,
+        20438,
+        18466,
+        14161,
+        11226
       ],
       "url": "https://www.roblox.com/games/92700843475315",
-      "change1h": -2.2,
-      "change24h": -8.8,
+      "change1h": null,
+      "change24h": null,
       "updates": [
+        {
+          "ts": 1796031900,
+          "playing": 11226,
+          "before": null,
+          "after": null,
+          "pct": null
+        },
+        {
+          "ts": 1795959900,
+          "playing": 21330,
+          "before": 21197,
+          "after": 17552,
+          "pct": -17.2
+        },
         {
           "ts": 1795923900,
           "playing": 20139,
@@ -193,27 +207,6 @@
       "updated": "2026-11-16T13:51:36.198Z"
     },
     {
-      "id": 2088680472,
-      "productId": 3730904459,
-      "name": "Fast Bite",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 6105713161,
-        "name": "Mitangsuangchin",
-        "deprecatedId": 6105713161
-      },
-      "displayName": "Fast Bite",
-      "displayDescription": "Fish come to your bait 30% faster. Forever.",
-      "displayIconImageAssetId": 84480675308055,
-      "created": "2026-11-13T16:18:55.583Z",
-      "updated": "2026-11-16T13:51:36.198Z"
-    },
-    {
       "id": 2089592500,
       "productId": 3730904329,
       "name": "Luck x2",
@@ -232,6 +225,27 @@
       "displayDescription": "Rare colour fish (gold, albino and more) show up twice as often. Forever.",
       "displayIconImageAssetId": 135912578993848,
       "created": "2026-11-13T16:18:22.408Z",
+      "updated": "2026-11-16T13:51:36.198Z"
+    },
+    {
+      "id": 2088680472,
+      "productId": 3730904459,
+      "name": "Fast Bite",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 6105713161,
+        "name": "Mitangsuangchin",
+        "deprecatedId": 6105713161
+      },
+      "displayName": "Fast Bite",
+      "displayDescription": "Fish come to your bait 30% faster. Forever.",
+      "displayIconImageAssetId": 84480675308055,
+      "created": "2026-11-13T16:18:55.583Z",
       "updated": "2026-11-16T13:51:36.198Z"
     },
     {
@@ -298,6 +312,27 @@
       "updated": "2026-11-26T23:42:30.252Z"
     },
     {
+      "id": 2089958495,
+      "productId": 3730904419,
+      "name": "Bucket +10",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 6105713161,
+        "name": "Mitangsuangchin",
+        "deprecatedId": 6105713161
+      },
+      "displayName": "Bucket +10",
+      "displayDescription": "Your bucket holds 10 more fish. Forever.",
+      "displayIconImageAssetId": 81525556234201,
+      "created": "2026-11-13T16:18:46.698Z",
+      "updated": "2026-11-16T13:51:36.198Z"
+    },
+    {
       "id": 2087912664,
       "productId": 3731031915,
       "name": "Elephant Fish Tank",
@@ -319,12 +354,12 @@
       "updated": "2026-11-27T00:00:49.445Z"
     },
     {
-      "id": 2089958495,
-      "productId": 3730904419,
-      "name": "Bucket +10",
+      "id": 2098668753,
+      "productId": 3736707563,
+      "name": "Golden Boombox",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 999,
+      "userBasePriceInRobux": 999,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -333,11 +368,11 @@
         "name": "Mitangsuangchin",
         "deprecatedId": 6105713161
       },
-      "displayName": "Bucket +10",
-      "displayDescription": "Your bucket holds 10 more fish. Forever.",
-      "displayIconImageAssetId": 81525556234201,
-      "created": "2026-11-13T16:18:46.698Z",
-      "updated": "2026-11-16T13:51:36.198Z"
+      "displayName": "Golden Boombox",
+      "displayDescription": "A shiny golden boombox on your back. Play music everyone nearby can hear, or your own song ID.",
+      "displayIconImageAssetId": 92669995189685,
+      "created": "2026-11-26T23:21:36.976Z",
+      "updated": "2026-11-26T23:42:59.563Z"
     },
     {
       "id": 2093409109,
@@ -380,27 +415,6 @@
       "displayIconImageAssetId": 77792477070713,
       "created": "2026-11-18T14:46:27.517Z",
       "updated": "2026-11-18T14:47:04.957Z"
-    },
-    {
-      "id": 2098668753,
-      "productId": 3736707563,
-      "name": "Golden Boombox",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 6105713161,
-        "name": "Mitangsuangchin",
-        "deprecatedId": 6105713161
-      },
-      "displayName": "Golden Boombox",
-      "displayDescription": "A shiny golden boombox on your back. Play music everyone nearby can hear, or your own song ID.",
-      "displayIconImageAssetId": 92669995189685,
-      "created": "2026-11-26T23:21:36.976Z",
-      "updated": "2026-11-26T23:42:59.563Z"
     }
   ],
   "errors": [],
@@ -428,27 +442,6 @@
         "updated": "2026-11-16T13:51:36.198Z"
       },
       {
-        "id": 2088680472,
-        "productId": 3730904459,
-        "name": "Fast Bite",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 6105713161,
-          "name": "Mitangsuangchin",
-          "deprecatedId": 6105713161
-        },
-        "displayName": "Fast Bite",
-        "displayDescription": "Fish come to your bait 30% faster. Forever.",
-        "displayIconImageAssetId": 84480675308055,
-        "created": "2026-11-13T16:18:55.583Z",
-        "updated": "2026-11-16T13:51:36.198Z"
-      },
-      {
         "id": 2089592500,
         "productId": 3730904329,
         "name": "Luck x2",
@@ -467,6 +460,27 @@
         "displayDescription": "Rare colour fish (gold, albino and more) show up twice as often. Forever.",
         "displayIconImageAssetId": 135912578993848,
         "created": "2026-11-13T16:18:22.408Z",
+        "updated": "2026-11-16T13:51:36.198Z"
+      },
+      {
+        "id": 2088680472,
+        "productId": 3730904459,
+        "name": "Fast Bite",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 6105713161,
+          "name": "Mitangsuangchin",
+          "deprecatedId": 6105713161
+        },
+        "displayName": "Fast Bite",
+        "displayDescription": "Fish come to your bait 30% faster. Forever.",
+        "displayIconImageAssetId": 84480675308055,
+        "created": "2026-11-13T16:18:55.583Z",
         "updated": "2026-11-16T13:51:36.198Z"
       },
       {
@@ -533,6 +547,27 @@
         "updated": "2026-11-26T23:42:30.252Z"
       },
       {
+        "id": 2089958495,
+        "productId": 3730904419,
+        "name": "Bucket +10",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 6105713161,
+          "name": "Mitangsuangchin",
+          "deprecatedId": 6105713161
+        },
+        "displayName": "Bucket +10",
+        "displayDescription": "Your bucket holds 10 more fish. Forever.",
+        "displayIconImageAssetId": 81525556234201,
+        "created": "2026-11-13T16:18:46.698Z",
+        "updated": "2026-11-16T13:51:36.198Z"
+      },
+      {
         "id": 2087912664,
         "productId": 3731031915,
         "name": "Elephant Fish Tank",
@@ -554,12 +589,12 @@
         "updated": "2026-11-27T00:00:49.445Z"
       },
       {
-        "id": 2089958495,
-        "productId": 3730904419,
-        "name": "Bucket +10",
+        "id": 2098668753,
+        "productId": 3736707563,
+        "name": "Golden Boombox",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 999,
+        "userBasePriceInRobux": 999,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -568,11 +603,11 @@
           "name": "Mitangsuangchin",
           "deprecatedId": 6105713161
         },
-        "displayName": "Bucket +10",
-        "displayDescription": "Your bucket holds 10 more fish. Forever.",
-        "displayIconImageAssetId": 81525556234201,
-        "created": "2026-11-13T16:18:46.698Z",
-        "updated": "2026-11-16T13:51:36.198Z"
+        "displayName": "Golden Boombox",
+        "displayDescription": "A shiny golden boombox on your back. Play music everyone nearby can hear, or your own song ID.",
+        "displayIconImageAssetId": 92669995189685,
+        "created": "2026-11-26T23:21:36.976Z",
+        "updated": "2026-11-26T23:42:59.563Z"
       },
       {
         "id": 2093409109,
@@ -615,27 +650,6 @@
         "displayIconImageAssetId": 77792477070713,
         "created": "2026-11-18T14:46:27.517Z",
         "updated": "2026-11-18T14:47:04.957Z"
-      },
-      {
-        "id": 2098668753,
-        "productId": 3736707563,
-        "name": "Golden Boombox",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 6105713161,
-          "name": "Mitangsuangchin",
-          "deprecatedId": 6105713161
-        },
-        "displayName": "Golden Boombox",
-        "displayDescription": "A shiny golden boombox on your back. Play music everyone nearby can hear, or your own song ID.",
-        "displayIconImageAssetId": 92669995189685,
-        "created": "2026-11-26T23:21:36.976Z",
-        "updated": "2026-11-26T23:42:59.563Z"
       }
     ],
     "nextPageToken": ""
