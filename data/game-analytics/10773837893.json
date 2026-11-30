@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10773837893,
-  "checked_at": "2026-11-30T17:32:42Z",
+  "checked_at": "2026-11-30T19:37:21Z",
   "chart_entry": {
     "universe_id": 10773837893,
     "name": "Play Chess!",
-    "playing": 3099,
+    "playing": 3004,
     "root_place_id": 93365009198479,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-423e7c54c187bff9ae3ec8f3bbff3b71/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 70
+    "rank_change": -5,
+    "rank": 75
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773837893,
+    "rootPlaceId": 93365009198479,
+    "name": "Play Chess!",
+    "description": "♟️ Play Chess! ♟️\n⚔️ Play quick, rated chess against players from around the world!\n\n- 🏆 Rated online games in Bullet, Blitz and Rapid\n- 👥 Friend challenges with 10 different time controls\n- 🧩 30,000+ rated puzzles + a new Daily Puzzle every day\n- 📊 Replay your games and discover your best moves and mistakes\n- 🧠 Study board with a live chess engine\n- 🤖 Bots ranging from Beginner to Master\n- 📖 Hundreds of openings named as you play\n- 🥇 Leaderboards for Bullet, Blitz, Rapid and Puzzles\n\nNew to chess? Start in Learn, beat an easy bot, and work your way up!\n\n👍 Like and ⭐ Favourite to get updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 833743561,
+      "name": "Chess Community",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3050,
+    "visits": 3707753,
+    "maxPlayers": 50,
+    "created": "2026-10-30T15:59:40.424Z",
+    "updated": "2026-11-29T16:31:12.934Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Strategy",
+    "genre_l2": "Board & Card Games",
+    "untranslated_genre_l1": "strategy",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 4708,
+    "canonicalUrlPath": "/games/93365009198479/Play-Chess",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773837893,
@@ -30,45 +70,41 @@
       "maxPlayers": 50,
       "created": "2026-10-30T15:59:40.424Z",
       "updated": "2026-11-29T16:31:12.934Z",
-      "playing": 3076,
-      "visits": 3666741,
-      "favorites": 4670,
-      "likes": 1063,
-      "dislikes": 1182,
+      "playing": 3065,
+      "visits": 3709206,
+      "favorites": 4711,
+      "likes": 1071,
+      "dislikes": 1195,
       "likeRatio": 47.3,
       "peak": 3769,
       "peakAt": 1795975200,
       "trackedSince": 1795307400,
       "estRevenue": {
-        "monthlyUsd": 24231,
-        "lowUsd": 9692,
-        "highUsd": 60577,
-        "monthlyRobux": 6376551,
-        "avgPlaying": 2634,
+        "monthlyUsd": 23670,
+        "lowUsd": 9468,
+        "highUsd": 59176,
+        "monthlyRobux": 6229035,
+        "avgPlaying": 2573,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9692,
-            "robux": 2550620,
+            "usd": 9468,
+            "robux": 2491614,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24231,
-            "robux": 6376551,
+            "usd": 23670,
+            "robux": 6229035,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60577,
-            "robux": 15941377,
+            "usd": 59176,
+            "robux": 15572587,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3769,
-        3593,
-        3691,
-        3568,
         3364,
         3219,
         2880,
@@ -112,11 +148,15 @@
         2902,
         2908,
         3014,
-        3076
+        3076,
+        3114,
+        3075,
+        3100,
+        2984
       ],
       "url": "https://www.roblox.com/games/93365009198479",
-      "change1h": 5.8,
-      "change24h": -14.4,
+      "change1h": -0.3,
+      "change24h": -14.1,
       "updates": [
         {
           "ts": 1795968000,

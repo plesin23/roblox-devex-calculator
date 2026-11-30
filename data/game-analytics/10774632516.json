@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10774632516,
-  "checked_at": "2026-11-30T17:31:49Z",
+  "checked_at": "2026-11-30T19:36:18Z",
   "chart_entry": {
     "universe_id": 10774632516,
     "name": "[UPD 3] HITBLOX",
-    "playing": 6043,
+    "playing": 5295,
     "root_place_id": 135079017614182,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-19871ad9d0ec818de78522b5ae38e41b/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 33
+    "rank_change": 4,
+    "rank": 29
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10774632516,
+    "rootPlaceId": 135079017614182,
+    "name": "[UPD 3] HITBLOX",
+    "description": "Every contract has a clean way out.\n\nHitBlox is a first-person stealth game. You're a hired assassin, and every contract drops you somewhere full of people who must never find out why you're there. How you do the job is up to you. Steal a disguise and walk right past the guards, set up an accident nobody will question, or wait for the perfect moment. Then slip away before anyone notices.\n\nStay unseen to earn the Ghost rank. Get spotted and things get loud.\n\nPlay alone, or team up with friends as a crew.\n\nEarn cash, unlock new gear and guns, and dress your agent your way.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 498402413,
+      "name": "Chaky Productions",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 5291,
+    "visits": 5696906,
+    "maxPlayers": 15,
+    "created": "2026-11-04T09:46:15.139Z",
+    "updated": "2026-11-30T19:22:06.462Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "PvE Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 44021,
+    "canonicalUrlPath": "/games/135079017614182/HITBLOX",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10774632516,
@@ -29,46 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-19871ad9d0ec818de78522b5ae38e41b/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2026-11-04T09:46:15.139Z",
-      "updated": "2026-11-29T19:58:17.683Z",
-      "playing": 6018,
-      "visits": 5641741,
-      "favorites": 43668,
-      "likes": 5756,
-      "dislikes": 3129,
+      "updated": "2026-11-30T19:22:06.462Z",
+      "playing": 5291,
+      "visits": 5698410,
+      "favorites": 44027,
+      "likes": 5799,
+      "dislikes": 3146,
       "likeRatio": 64.8,
       "peak": 8602,
       "peakAt": 1795887900,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24290,
-        "lowUsd": 9716,
-        "highUsd": 60726,
-        "monthlyRobux": 6392196,
-        "avgPlaying": 4768,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 4606,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9716,
-            "robux": 2556878,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24290,
-            "robux": 6392196,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60726,
-            "robux": 15980490,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        7348,
-        7092,
-        6966,
-        6654,
         6318,
         6235,
         5821,
@@ -112,12 +148,23 @@
         5931,
         6080,
         6124,
-        6018
+        6018,
+        5950,
+        5620,
+        5376,
+        5289
       ],
       "url": "https://www.roblox.com/games/135079017614182",
-      "change1h": -1,
-      "change24h": -19.5,
+      "change1h": -5.9,
+      "change24h": -20.5,
       "updates": [
+        {
+          "ts": 1796067000,
+          "playing": 5289,
+          "before": 5792,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1795982400,
           "playing": 6318,
@@ -180,13 +227,6 @@
           "before": 4809,
           "after": 3902,
           "pct": -18.8
-        },
-        {
-          "ts": 1795250700,
-          "playing": 3264,
-          "before": 2936,
-          "after": 3675,
-          "pct": 25.2
         }
       ]
     }

@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10773551785,
-  "checked_at": "2026-11-30T17:33:10Z",
+  "checked_at": "2026-11-30T19:37:36Z",
   "chart_entry": {
     "universe_id": 10773551785,
     "name": "Aero",
-    "playing": 1278,
+    "playing": 1323,
     "root_place_id": 75205943460003,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6977451df8fbc76378278b00a415ba43/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 88
+    "rank_change": 4,
+    "rank": 84
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773551785,
+    "rootPlaceId": 75205943460003,
+    "name": "Aero",
+    "description": "⚡ AERO: movement is the weapon.\n\n🏃 Sprint, slide, wall run and mantle\n🛝 Slides speed up downhill and slide-jumps chain\n🎯 Keep moving. Standing still gets you shot.\n\n🧬 CLASSES\nPick a class with its own ability: grapple across the map, launch into the air, open portals, throw up shields and more.\n\n🎮 MODES\n⚔️ Quick Play: FFA or 1v1 to 5v5\n🤝 Casual: queue from the hub's pads\n🏆 Ranked: three ladders, Bronze to AERO\n\n✨ GEAR UP\nUnlock guns and classes as you level. Collect skins with their own sounds and auras, and keep your win streak alive.\n\n🎁 Redeem codes in Settings\n👍 Like the game to unlock community rewards!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 298317396,
+      "name": "Noctornal Studio",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 1302,
+    "visits": 3912535,
+    "maxPlayers": 20,
+    "created": "2026-10-28T20:25:31.557Z",
+    "updated": "2026-11-30T15:31:16.401Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 16901,
+    "canonicalUrlPath": "/games/75205943460003/Aero",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773551785,
@@ -30,45 +70,41 @@
       "maxPlayers": 20,
       "created": "2026-10-28T20:25:31.557Z",
       "updated": "2026-11-30T15:31:16.401Z",
-      "playing": 1287,
-      "visits": 3864478,
-      "favorites": 16677,
-      "likes": 3215,
-      "dislikes": 662,
-      "likeRatio": 82.9,
+      "playing": 1283,
+      "visits": 3914364,
+      "favorites": 16907,
+      "likes": 3249,
+      "dislikes": 666,
+      "likeRatio": 83,
       "peak": 2377,
       "peakAt": 1795891500,
       "trackedSince": 1795718700,
       "estRevenue": {
-        "monthlyUsd": 11692,
-        "lowUsd": 4677,
-        "highUsd": 29231,
-        "monthlyRobux": 3076968,
-        "avgPlaying": 1271,
+        "monthlyUsd": 11315,
+        "lowUsd": 4526,
+        "highUsd": 28286,
+        "monthlyRobux": 2977513,
+        "avgPlaying": 1230,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 4677,
-            "robux": 1230787,
+            "usd": 4526,
+            "robux": 1191005,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 11692,
-            "robux": 3076968,
+            "usd": 11315,
+            "robux": 2977513,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 29231,
-            "robux": 7692419,
+            "usd": 28286,
+            "robux": 7443783,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        1564,
-        1668,
-        1781,
-        1774,
         1759,
         1817,
         1803,
@@ -112,18 +148,22 @@
         1145,
         1263,
         1219,
-        1280
+        1280,
+        1400,
+        1370,
+        1327,
+        1291
       ],
       "url": "https://www.roblox.com/games/75205943460003",
-      "change1h": 1.9,
-      "change24h": -24.7,
+      "change1h": -5.4,
+      "change24h": -26.3,
       "updates": [
         {
           "ts": 1796050800,
           "playing": 1119,
           "before": 1088,
-          "after": 1203,
-          "pct": 10.6
+          "after": 1232,
+          "pct": 13.3
         },
         {
           "ts": 1795853700,

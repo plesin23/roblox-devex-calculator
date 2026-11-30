@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10775482571,
-  "checked_at": "2026-11-30T17:32:25Z",
+  "checked_at": "2026-11-30T19:37:12Z",
   "chart_entry": {
     "universe_id": 10775482571,
     "name": "Chase a Storm! [1-4 PLAYER!]",
-    "playing": 3800,
+    "playing": 3345,
     "root_place_id": 130973302679846,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4bb16840896adcbafbf82333e8c1815b/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 59
+    "rank_change": -11,
+    "rank": 70
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10775482571,
+    "rootPlaceId": 130973302679846,
+    "name": "Chase a Storm! [1-4 PLAYER!]",
+    "description": "The tornado is coming. Will you get the shot, or get swept away?\n\nGrab your crew of up to 4, load the truck, and race across farm country to chase a real twister. Get close enough to film it, but not so close that it throws you into the sky!\n\n🌪️ Rope, cone, wedge, multi-vortex and rain-wrapped tornadoes\n🎥 Film the storm for Storm Points, but watch your camcorder battery\n⚡ Dodge lightning, hail and flying debris\n🚚 Upgrade your truck and gear between chases\n🎮 Inspired by \"Tornado Watch\"\n\nEvery chase is a new storm. How close can you get?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 964485328,
+      "name": "nonlethal studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3373,
+    "visits": 6136488,
+    "maxPlayers": 20,
+    "created": "2026-11-09T03:23:26.999Z",
+    "updated": "2026-11-30T17:58:28.888Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 215445,
+    "canonicalUrlPath": "/games/130973302679846/Chase-a-Storm",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10775482571,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4bb16840896adcbafbf82333e8c1815b/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-09T03:23:26.999Z",
-      "updated": "2026-11-29T20:34:28.745Z",
-      "playing": 3772,
-      "visits": 6105109,
-      "favorites": 214562,
-      "likes": 26495,
-      "dislikes": 888,
+      "updated": "2026-11-30T17:58:28.888Z",
+      "playing": 3254,
+      "visits": 6137487,
+      "favorites": 215473,
+      "likes": 26596,
+      "dislikes": 890,
       "likeRatio": 96.8,
       "peak": 10763,
       "peakAt": 1795807800,
@@ -44,7 +84,7 @@
         "lowUsd": 28986,
         "highUsd": 77295,
         "monthlyRobux": 12713061,
-        "avgPlaying": 4753,
+        "avgPlaying": 4364,
         "basis": "Top Earning chart",
         "earningRank": 255,
         "tiers": {
@@ -63,10 +103,6 @@
         }
       },
       "spark": [
-        7845,
-        7917,
-        8029,
-        7577,
         7372,
         7104,
         6799,
@@ -110,12 +146,23 @@
         3502,
         3792,
         3732,
-        3761
+        3761,
+        3748,
+        3801,
+        3751,
+        3392
       ],
       "url": "https://www.roblox.com/games/130973302679846",
-      "change1h": -0.5,
-      "change24h": -51.9,
+      "change1h": -14.4,
+      "change24h": -57.1,
       "updates": [
+        {
+          "ts": 1796061600,
+          "playing": 3748,
+          "before": 3680,
+          "after": 3641,
+          "pct": -1.1
+        },
         {
           "ts": 1795984200,
           "playing": 7104,
@@ -178,13 +225,6 @@
           "before": 9765,
           "after": 10526,
           "pct": 7.8
-        },
-        {
-          "ts": 1795771800,
-          "playing": 4651,
-          "before": 5377,
-          "after": 5394,
-          "pct": 0.3
         }
       ]
     }

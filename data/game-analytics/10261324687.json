@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10261324687,
-  "checked_at": "2026-11-30T17:32:38Z",
+  "checked_at": "2026-11-30T19:37:16Z",
   "chart_entry": {
     "universe_id": 10261324687,
     "name": "We Drive [2-5 Player Obby]",
-    "playing": 1255,
+    "playing": 1531,
     "root_place_id": 114939399233307,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-17dd4d98953cb8a8994244901d9380f1/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 67
+    "rank_change": -5,
+    "rank": 72
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10261324687,
+    "rootPlaceId": 114939399233307,
+    "name": "We Drive [2-5 Player Obby]",
+    "description": "Welcome to Drive Together! \n\n⚠️ This game is a CO-OP experience! You need friends or other players in the lobby to drive the car! ⚠️\n\nWork together with 2 to 5 players to control a single car, avoid traps, and beat the obby!\n\n🤝 TEAMWORK - Share the steering, gas, and brakes!\n😈 TROLL ITEMS - Sabotage your friends or help them survive!\n🏆 SPEEDRUN - Beat the tracks fast to climb the leaderboards!\n✨ CHECKPOINTS - Your progress is saved in each world!\n\n👍 Like the game +  Join group to unlock special rewards!\n\nScript: @terola0\nModel/Map: @yusufmsp @Junhantur\n\nTags: car, drive, 2 3 4 5 player, co-op, obby, teamwork, friend, obstacle course, multiplayer, duo, parkour, fun,  platformer, 2 player, 3 player, 4 player, 5 player, We Drive, Car Together, Drive Together, 1 Car, 4 Drivers",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 75797477,
+      "name": "Cubird Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 1495,
+    "visits": 1812978,
+    "maxPlayers": 20,
+    "created": "2026-06-02T13:39:10.196Z",
+    "updated": "2026-11-30T18:25:59.267Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Obby & Platformer",
+    "genre_l2": "",
+    "untranslated_genre_l1": "obby_and_platformer",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 13724,
+    "canonicalUrlPath": "/games/114939399233307/We-Drive",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10261324687,
@@ -29,46 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-17dd4d98953cb8a8994244901d9380f1/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-06-02T13:39:10.196Z",
-      "updated": "2026-11-30T17:17:26.087Z",
-      "playing": 1317,
-      "visits": 1800867,
-      "favorites": 13616,
-      "likes": 929,
-      "dislikes": 279,
+      "updated": "2026-11-30T18:25:59.267Z",
+      "playing": 1510,
+      "visits": 1813412,
+      "favorites": 13728,
+      "likes": 931,
+      "dislikes": 280,
       "likeRatio": 76.9,
       "peak": 4517,
       "peakAt": 1795929300,
       "trackedSince": 1795608900,
       "estRevenue": {
-        "monthlyUsd": 17877,
-        "lowUsd": 7151,
-        "highUsd": 44692,
-        "monthlyRobux": 4704469,
-        "avgPlaying": 1944,
+        "monthlyUsd": 17167,
+        "lowUsd": 6867,
+        "highUsd": 42917,
+        "monthlyRobux": 4517613,
+        "avgPlaying": 1866,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 7151,
-            "robux": 1881788,
+            "usd": 6867,
+            "robux": 1807045,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 17877,
-            "robux": 4704469,
+            "usd": 17167,
+            "robux": 4517613,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 44692,
-            "robux": 11761173,
+            "usd": 42917,
+            "robux": 11294032,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2259,
-        2190,
-        2226,
-        2445,
         2644,
         2783,
         2724,
@@ -112,18 +148,22 @@
         1417,
         1267,
         1370,
-        1311
+        1311,
+        1318,
+        1428,
+        1413,
+        1536
       ],
       "url": "https://www.roblox.com/games/114939399233307",
-      "change1h": 3.9,
-      "change24h": -42.9,
+      "change1h": 5.7,
+      "change24h": -38.2,
       "updates": [
         {
           "ts": 1796055300,
           "playing": 1447,
           "before": 1294,
-          "after": 1287,
-          "pct": -0.5
+          "after": 1340,
+          "pct": 3.6
         },
         {
           "ts": 1795885200,
