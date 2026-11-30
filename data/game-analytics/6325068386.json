@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 6325068386,
-  "checked_at": "2026-11-30T15:33:43Z",
+  "checked_at": "2026-11-30T17:31:30Z",
   "chart_entry": {
     "universe_id": 6325068386,
     "name": "[QOL] Blue Lock: Rivals",
-    "playing": 13382,
+    "playing": 12402,
     "root_place_id": 18668065416,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-786c947e2c0b89d88a4135f0c8f993e7/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2024-07-26T19:16:18.383Z",
-      "updated": "2026-11-29T04:22:41.208Z",
-      "playing": 13296,
-      "visits": 5062849633,
-      "favorites": 6372587,
-      "likes": 10324206,
-      "dislikes": 359723,
+      "updated": "2026-11-30T15:41:59.874Z",
+      "playing": 12356,
+      "visits": 5062944841,
+      "favorites": 6372703,
+      "likes": 10324338,
+      "dislikes": 359724,
       "likeRatio": 96.6,
       "peak": 62624,
       "peakAt": 1795889700,
@@ -44,7 +44,7 @@
         "lowUsd": 62372,
         "highUsd": 166326,
         "monthlyRobux": 27356247,
-        "avgPlaying": 12103,
+        "avgPlaying": 12154,
         "basis": "Top Earning chart",
         "earningRank": 126,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        18827,
-        18272,
-        18438,
-        18641,
         19169,
         20154,
         20939,
@@ -110,12 +106,23 @@
         15273,
         15029,
         14498,
-        13345
+        13345,
+        12792,
+        12617,
+        12554,
+        12356
       ],
       "url": "https://www.roblox.com/games/18668065416",
-      "change1h": -11.5,
+      "change1h": -2.1,
       "change24h": null,
       "updates": [
+        {
+          "ts": 1796053500,
+          "playing": 12895,
+          "before": 14444,
+          "after": 12569,
+          "pct": -13
+        },
         {
           "ts": 1795926600,
           "playing": 19437,
@@ -289,27 +296,6 @@
       "updated": "2026-08-08T09:22:34.06Z"
     },
     {
-      "id": 958185291,
-      "productId": 2652766762,
-      "name": "Toxic Emotes",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34671275,
-        "name": "Blue Lock Rivals Unofficial Fans",
-        "deprecatedId": 7106054989
-      },
-      "displayName": "Toxic Emotes",
-      "displayDescription": "emotes",
-      "displayIconImageAssetId": 101703849151847,
-      "created": "2024-11-04T22:38:44.492Z",
-      "updated": "2026-08-08T00:16:37.053Z"
-    },
-    {
       "id": 1947416525,
       "productId": 3708036386,
       "name": "Custom Steal Sound",
@@ -329,6 +315,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-08-14T14:15:20.12Z",
       "updated": "2026-08-15T19:43:43.691Z"
+    },
+    {
+      "id": 958185291,
+      "productId": 2652766762,
+      "name": "Toxic Emotes",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34671275,
+        "name": "Blue Lock Rivals Unofficial Fans",
+        "deprecatedId": 7106054989
+      },
+      "displayName": "Toxic Emotes",
+      "displayDescription": "emotes",
+      "displayIconImageAssetId": 101703849151847,
+      "created": "2024-11-04T22:38:44.492Z",
+      "updated": "2026-08-08T00:16:37.053Z"
     },
     {
       "id": 1918280712,
@@ -352,27 +359,6 @@
       "updated": "2026-08-12T13:44:49.136Z"
     },
     {
-      "id": 1641457267,
-      "productId": 3488478023,
-      "name": "Second Cosmetic Slot",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34671275,
-        "name": "Blue Lock Rivals Unofficial Fans",
-        "deprecatedId": 7106054989
-      },
-      "displayName": "Second Cosmetic Slot",
-      "displayDescription": "",
-      "displayIconImageAssetId": 118995874608685,
-      "created": "2025-12-23T19:17:04.288Z",
-      "updated": "2026-08-10T05:22:55.915Z"
-    },
-    {
       "id": 1947470495,
       "productId": 3708036412,
       "name": "Custom Save Sound",
@@ -392,6 +378,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-08-14T14:15:27.852Z",
       "updated": "2026-08-15T19:43:35.242Z"
+    },
+    {
+      "id": 1641457267,
+      "productId": 3488478023,
+      "name": "Second Cosmetic Slot",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34671275,
+        "name": "Blue Lock Rivals Unofficial Fans",
+        "deprecatedId": 7106054989
+      },
+      "displayName": "Second Cosmetic Slot",
+      "displayDescription": "",
+      "displayIconImageAssetId": 118995874608685,
+      "created": "2025-12-23T19:17:04.288Z",
+      "updated": "2026-08-10T05:22:55.915Z"
     },
     {
       "id": 924345504,
@@ -587,27 +594,6 @@
         "updated": "2026-08-08T09:22:34.06Z"
       },
       {
-        "id": 958185291,
-        "productId": 2652766762,
-        "name": "Toxic Emotes",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34671275,
-          "name": "Blue Lock Rivals Unofficial Fans",
-          "deprecatedId": 7106054989
-        },
-        "displayName": "Toxic Emotes",
-        "displayDescription": "emotes",
-        "displayIconImageAssetId": 101703849151847,
-        "created": "2024-11-04T22:38:44.492Z",
-        "updated": "2026-08-08T00:16:37.053Z"
-      },
-      {
         "id": 1947416525,
         "productId": 3708036386,
         "name": "Custom Steal Sound",
@@ -627,6 +613,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-08-14T14:15:20.12Z",
         "updated": "2026-08-15T19:43:43.691Z"
+      },
+      {
+        "id": 958185291,
+        "productId": 2652766762,
+        "name": "Toxic Emotes",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34671275,
+          "name": "Blue Lock Rivals Unofficial Fans",
+          "deprecatedId": 7106054989
+        },
+        "displayName": "Toxic Emotes",
+        "displayDescription": "emotes",
+        "displayIconImageAssetId": 101703849151847,
+        "created": "2024-11-04T22:38:44.492Z",
+        "updated": "2026-08-08T00:16:37.053Z"
       },
       {
         "id": 1918280712,
@@ -650,27 +657,6 @@
         "updated": "2026-08-12T13:44:49.136Z"
       },
       {
-        "id": 1641457267,
-        "productId": 3488478023,
-        "name": "Second Cosmetic Slot",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34671275,
-          "name": "Blue Lock Rivals Unofficial Fans",
-          "deprecatedId": 7106054989
-        },
-        "displayName": "Second Cosmetic Slot",
-        "displayDescription": "",
-        "displayIconImageAssetId": 118995874608685,
-        "created": "2025-12-23T19:17:04.288Z",
-        "updated": "2026-08-10T05:22:55.915Z"
-      },
-      {
         "id": 1947470495,
         "productId": 3708036412,
         "name": "Custom Save Sound",
@@ -690,6 +676,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-08-14T14:15:27.852Z",
         "updated": "2026-08-15T19:43:35.242Z"
+      },
+      {
+        "id": 1641457267,
+        "productId": 3488478023,
+        "name": "Second Cosmetic Slot",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34671275,
+          "name": "Blue Lock Rivals Unofficial Fans",
+          "deprecatedId": 7106054989
+        },
+        "displayName": "Second Cosmetic Slot",
+        "displayDescription": "",
+        "displayIconImageAssetId": 118995874608685,
+        "created": "2025-12-23T19:17:04.288Z",
+        "updated": "2026-08-10T05:22:55.915Z"
       },
       {
         "id": 924345504,

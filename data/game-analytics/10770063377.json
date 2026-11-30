@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10770063377,
-  "checked_at": "2026-11-30T15:35:27Z",
+  "checked_at": "2026-11-30T17:32:30Z",
   "chart_entry": {
     "universe_id": 10770063377,
     "name": "Guess The Anime [🌎MATCHMAKING] ",
-    "playing": 1881,
+    "playing": 1841,
     "root_place_id": 117090975481234,
     "creator": "",
     "visits": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-b68324827ffb5f2f9d0140adc1e7388e/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-09T22:22:27.585Z",
-      "updated": "2026-11-30T15:29:56.102Z",
-      "playing": 1907,
-      "visits": 1429529,
-      "favorites": 24363,
-      "likes": 1719,
-      "dislikes": 349,
+      "updated": "2026-11-30T15:52:47.332Z",
+      "playing": 1830,
+      "visits": 1444634,
+      "favorites": 24539,
+      "likes": 1733,
+      "dislikes": 353,
       "likeRatio": 83.1,
       "peak": 3313,
       "peakAt": 1795881600,
       "trackedSince": 1795314600,
       "estRevenue": {
-        "monthlyUsd": 18429,
-        "lowUsd": 7372,
-        "highUsd": 46074,
-        "monthlyRobux": 4849850,
-        "avgPlaying": 2004,
+        "monthlyUsd": 17986,
+        "lowUsd": 7194,
+        "highUsd": 44965,
+        "monthlyRobux": 4733106,
+        "avgPlaying": 1955,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 7372,
-            "robux": 1939940,
+            "usd": 7194,
+            "robux": 1893243,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 18429,
-            "robux": 4849850,
+            "usd": 17986,
+            "robux": 4733106,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 46074,
-            "robux": 12124626,
+            "usd": 44965,
+            "robux": 11832766,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2513,
-        2541,
-        2600,
-        2559,
         2513,
         2448,
         2540,
@@ -112,18 +108,22 @@
         1988,
         1923,
         1920,
-        1867
+        1867,
+        1811,
+        1839,
+        1899,
+        1881
       ],
       "url": "https://www.roblox.com/games/117090975481234",
-      "change1h": -0.8,
-      "change24h": -22.6,
+      "change1h": -0.5,
+      "change24h": -28.5,
       "updates": [
         {
           "ts": 1796052600,
           "playing": 1867,
           "before": 1801,
-          "after": null,
-          "pct": null
+          "after": 1872,
+          "pct": 3.9
         },
         {
           "ts": 1795962600,
@@ -214,6 +214,27 @@
       "updated": "2026-11-28T01:46:42.155Z"
     },
     {
+      "id": 2099809845,
+      "productId": 3737341019,
+      "name": "Unlimited Trolls",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35660786,
+        "name": "Reign: Reboot",
+        "deprecatedId": 8055772934
+      },
+      "displayName": "Unlimited Trolls",
+      "displayDescription": "Use every troll and boost as much as you want! Freeze, Jumpscare, Ink, Blindfold, Sneak Peek and Double Up. 5 second cooldown on each. +1 Life not included.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-28T16:53:28.237Z",
+      "updated": "2026-11-29T13:58:02.578Z"
+    },
+    {
       "id": 2038040536,
       "productId": 3718715292,
       "name": "VIP",
@@ -275,27 +296,6 @@
       "displayIconImageAssetId": 125845677036383,
       "created": "2026-10-15T07:55:19.531Z",
       "updated": "2026-11-14T22:45:19.039Z"
-    },
-    {
-      "id": 2099809845,
-      "productId": 3737341019,
-      "name": "Unlimited Trolls",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 35660786,
-        "name": "Reign: Reboot",
-        "deprecatedId": 8055772934
-      },
-      "displayName": "Unlimited Trolls",
-      "displayDescription": "Use every troll and boost as much as you want! Freeze, Jumpscare, Ink, Blindfold, Sneak Peek and Double Up. 5 second cooldown on each. +1 Life not included.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-28T16:53:28.237Z",
-      "updated": "2026-11-29T13:58:02.578Z"
     },
     {
       "id": 2037140549,
@@ -365,6 +365,27 @@
         "updated": "2026-11-28T01:46:42.155Z"
       },
       {
+        "id": 2099809845,
+        "productId": 3737341019,
+        "name": "Unlimited Trolls",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35660786,
+          "name": "Reign: Reboot",
+          "deprecatedId": 8055772934
+        },
+        "displayName": "Unlimited Trolls",
+        "displayDescription": "Use every troll and boost as much as you want! Freeze, Jumpscare, Ink, Blindfold, Sneak Peek and Double Up. 5 second cooldown on each. +1 Life not included.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-28T16:53:28.237Z",
+        "updated": "2026-11-29T13:58:02.578Z"
+      },
+      {
         "id": 2038040536,
         "productId": 3718715292,
         "name": "VIP",
@@ -426,27 +447,6 @@
         "displayIconImageAssetId": 125845677036383,
         "created": "2026-10-15T07:55:19.531Z",
         "updated": "2026-11-14T22:45:19.039Z"
-      },
-      {
-        "id": 2099809845,
-        "productId": 3737341019,
-        "name": "Unlimited Trolls",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 35660786,
-          "name": "Reign: Reboot",
-          "deprecatedId": 8055772934
-        },
-        "displayName": "Unlimited Trolls",
-        "displayDescription": "Use every troll and boost as much as you want! Freeze, Jumpscare, Ink, Blindfold, Sneak Peek and Double Up. 5 second cooldown on each. +1 Life not included.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-28T16:53:28.237Z",
-        "updated": "2026-11-29T13:58:02.578Z"
       },
       {
         "id": 2037140549,

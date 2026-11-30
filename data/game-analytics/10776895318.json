@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10776895318,
-  "checked_at": "2026-11-30T15:35:55Z",
+  "checked_at": "2026-11-30T17:32:59Z",
   "chart_entry": {
     "universe_id": 10776895318,
     "name": "[🧊] Clean The Stadium",
-    "playing": 7728,
+    "playing": 9682,
     "root_place_id": 132638777097541,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-953a06fca662aed54777b1fa3a9130fa/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 81
   },
   "robloxGame": null,
@@ -30,21 +30,21 @@
       "maxPlayers": 20,
       "created": "2026-11-15T13:58:20.809Z",
       "updated": "2026-11-29T21:22:18.279Z",
-      "playing": 7763,
-      "visits": 2001916,
-      "favorites": 8202,
-      "likes": 1537,
-      "dislikes": 263,
+      "playing": 9862,
+      "visits": 2072051,
+      "favorites": 8374,
+      "likes": 1559,
+      "dislikes": 266,
       "likeRatio": 85.4,
-      "peak": 8943,
-      "peakAt": 1795974300,
+      "peak": 9862,
+      "peakAt": 1796059979,
       "trackedSince": 1795667518,
       "estRevenue": {
         "monthlyUsd": 24290,
         "lowUsd": 9716,
         "highUsd": 60726,
         "monthlyRobux": 6392196,
-        "avgPlaying": 5071,
+        "avgPlaying": 5073,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        8153,
-        8759,
-        8601,
-        8720,
         8728,
         8447,
         8328,
@@ -112,11 +108,15 @@
         6962,
         7243,
         7358,
-        7684
+        7684,
+        7761,
+        8251,
+        8943,
+        9793
       ],
       "url": "https://www.roblox.com/games/132638777097541",
-      "change1h": 7.2,
-      "change24h": -1.4,
+      "change1h": 19.5,
+      "change24h": 13.1,
       "updates": [
         {
           "ts": 1795987800,
@@ -179,27 +179,6 @@
   },
   "passes": [
     {
-      "id": 2089067710,
-      "productId": 3732533354,
-      "name": "x2 Cash",
-      "isForSale": true,
-      "price": 160,
-      "userBasePriceInRobux": 160,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34663512,
-        "name": "SimpleStud",
-        "deprecatedId": 7099656911
-      },
-      "displayName": "x2 Cash",
-      "displayDescription": "Double cash from every seat. Forever!",
-      "displayIconImageAssetId": 82843018014151,
-      "created": "2026-11-16T23:00:27.191Z",
-      "updated": "2026-11-16T23:00:27.191Z"
-    },
-    {
       "id": 2100061920,
       "productId": 3737361093,
       "name": "Permanent Flamethrower",
@@ -219,6 +198,27 @@
       "displayIconImageAssetId": 91843412944384,
       "created": "2026-11-28T18:28:29.402Z",
       "updated": "2026-11-28T18:59:33.938Z"
+    },
+    {
+      "id": 2089067710,
+      "productId": 3732533354,
+      "name": "x2 Cash",
+      "isForSale": true,
+      "price": 160,
+      "userBasePriceInRobux": 160,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34663512,
+        "name": "SimpleStud",
+        "deprecatedId": 7099656911
+      },
+      "displayName": "x2 Cash",
+      "displayDescription": "Double cash from every seat. Forever!",
+      "displayIconImageAssetId": 82843018014151,
+      "created": "2026-11-16T23:00:27.191Z",
+      "updated": "2026-11-16T23:00:27.191Z"
     },
     {
       "id": 2092317023,
@@ -242,6 +242,27 @@
       "updated": "2026-11-17T23:53:11.423Z"
     },
     {
+      "id": 2101789209,
+      "productId": 3737361160,
+      "name": "Permanent Lava Hose",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34663512,
+        "name": "SimpleStud",
+        "deprecatedId": 7099656911
+      },
+      "displayName": "Permanent Lava Hose",
+      "displayDescription": "Start every Ice Arena match with the Lava Hose. Yours forever!",
+      "displayIconImageAssetId": 125930992071077,
+      "created": "2026-11-28T18:28:49.279Z",
+      "updated": "2026-11-28T18:59:50.594Z"
+    },
+    {
       "id": 2098705908,
       "productId": 3737361088,
       "name": "Permanent Propane Burner",
@@ -261,27 +282,6 @@
       "displayIconImageAssetId": 125509322358820,
       "created": "2026-11-28T18:28:27.99Z",
       "updated": "2026-11-28T18:59:33.423Z"
-    },
-    {
-      "id": 2093870986,
-      "productId": 3732941074,
-      "name": "Fast Class Rolls",
-      "isForSale": true,
-      "price": 80,
-      "userBasePriceInRobux": 80,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34663512,
-        "name": "SimpleStud",
-        "deprecatedId": 7099656911
-      },
-      "displayName": "Fast Class Rolls",
-      "displayDescription": "Class spins finish 1.5x faster.",
-      "displayIconImageAssetId": 79728987079618,
-      "created": "2026-11-17T23:53:12.572Z",
-      "updated": "2026-11-17T23:53:12.572Z"
     },
     {
       "id": 2099005971,
@@ -326,27 +326,6 @@
       "updated": "2026-11-28T18:59:32.445Z"
     },
     {
-      "id": 2101789209,
-      "productId": 3737361160,
-      "name": "Permanent Lava Hose",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34663512,
-        "name": "SimpleStud",
-        "deprecatedId": 7099656911
-      },
-      "displayName": "Permanent Lava Hose",
-      "displayDescription": "Start every Ice Arena match with the Lava Hose. Yours forever!",
-      "displayIconImageAssetId": 125930992071077,
-      "created": "2026-11-28T18:28:49.279Z",
-      "updated": "2026-11-28T18:59:50.594Z"
-    },
-    {
       "id": 2099293955,
       "productId": 3737361044,
       "name": "Permanent Lighter",
@@ -368,12 +347,12 @@
       "updated": "2026-11-28T18:59:31.936Z"
     },
     {
-      "id": 2100121830,
-      "productId": 3737361158,
-      "name": "Permanent Salt Blaster",
+      "id": 2093870986,
+      "productId": 3732941074,
+      "name": "Fast Class Rolls",
       "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
+      "price": 80,
+      "userBasePriceInRobux": 80,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -382,32 +361,11 @@
         "name": "SimpleStud",
         "deprecatedId": 7099656911
       },
-      "displayName": "Permanent Salt Blaster",
-      "displayDescription": "Start every Ice Arena match with the Salt Blaster. Yours forever!",
-      "displayIconImageAssetId": 102534467539492,
-      "created": "2026-11-28T18:28:48.068Z",
-      "updated": "2026-11-28T18:59:50.108Z"
-    },
-    {
-      "id": 2099107922,
-      "productId": 3737361150,
-      "name": "Permanent Steam Iron",
-      "isForSale": true,
-      "price": 159,
-      "userBasePriceInRobux": 159,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34663512,
-        "name": "SimpleStud",
-        "deprecatedId": 7099656911
-      },
-      "displayName": "Permanent Steam Iron",
-      "displayDescription": "Start every Ice Arena match with the Steam Iron. Yours forever!",
-      "displayIconImageAssetId": 130471399506312,
-      "created": "2026-11-28T18:28:46.918Z",
-      "updated": "2026-11-28T18:59:49.634Z"
+      "displayName": "Fast Class Rolls",
+      "displayDescription": "Class spins finish 1.5x faster.",
+      "displayIconImageAssetId": 79728987079618,
+      "created": "2026-11-17T23:53:12.572Z",
+      "updated": "2026-11-17T23:53:12.572Z"
     },
     {
       "id": 2100224015,
@@ -450,32 +408,53 @@
       "displayIconImageAssetId": 135822369009486,
       "created": "2026-11-28T18:28:44.631Z",
       "updated": "2026-11-28T18:59:48.687Z"
+    },
+    {
+      "id": 2100121830,
+      "productId": 3737361158,
+      "name": "Permanent Salt Blaster",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34663512,
+        "name": "SimpleStud",
+        "deprecatedId": 7099656911
+      },
+      "displayName": "Permanent Salt Blaster",
+      "displayDescription": "Start every Ice Arena match with the Salt Blaster. Yours forever!",
+      "displayIconImageAssetId": 102534467539492,
+      "created": "2026-11-28T18:28:48.068Z",
+      "updated": "2026-11-28T18:59:50.108Z"
+    },
+    {
+      "id": 2099107922,
+      "productId": 3737361150,
+      "name": "Permanent Steam Iron",
+      "isForSale": true,
+      "price": 159,
+      "userBasePriceInRobux": 159,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34663512,
+        "name": "SimpleStud",
+        "deprecatedId": 7099656911
+      },
+      "displayName": "Permanent Steam Iron",
+      "displayDescription": "Start every Ice Arena match with the Steam Iron. Yours forever!",
+      "displayIconImageAssetId": 130471399506312,
+      "created": "2026-11-28T18:28:46.918Z",
+      "updated": "2026-11-28T18:59:49.634Z"
     }
   ],
   "errors": [],
   "passes_response": {
     "gamePasses": [
-      {
-        "id": 2089067710,
-        "productId": 3732533354,
-        "name": "x2 Cash",
-        "isForSale": true,
-        "price": 160,
-        "userBasePriceInRobux": 160,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34663512,
-          "name": "SimpleStud",
-          "deprecatedId": 7099656911
-        },
-        "displayName": "x2 Cash",
-        "displayDescription": "Double cash from every seat. Forever!",
-        "displayIconImageAssetId": 82843018014151,
-        "created": "2026-11-16T23:00:27.191Z",
-        "updated": "2026-11-16T23:00:27.191Z"
-      },
       {
         "id": 2100061920,
         "productId": 3737361093,
@@ -496,6 +475,27 @@
         "displayIconImageAssetId": 91843412944384,
         "created": "2026-11-28T18:28:29.402Z",
         "updated": "2026-11-28T18:59:33.938Z"
+      },
+      {
+        "id": 2089067710,
+        "productId": 3732533354,
+        "name": "x2 Cash",
+        "isForSale": true,
+        "price": 160,
+        "userBasePriceInRobux": 160,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34663512,
+          "name": "SimpleStud",
+          "deprecatedId": 7099656911
+        },
+        "displayName": "x2 Cash",
+        "displayDescription": "Double cash from every seat. Forever!",
+        "displayIconImageAssetId": 82843018014151,
+        "created": "2026-11-16T23:00:27.191Z",
+        "updated": "2026-11-16T23:00:27.191Z"
       },
       {
         "id": 2092317023,
@@ -519,6 +519,27 @@
         "updated": "2026-11-17T23:53:11.423Z"
       },
       {
+        "id": 2101789209,
+        "productId": 3737361160,
+        "name": "Permanent Lava Hose",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34663512,
+          "name": "SimpleStud",
+          "deprecatedId": 7099656911
+        },
+        "displayName": "Permanent Lava Hose",
+        "displayDescription": "Start every Ice Arena match with the Lava Hose. Yours forever!",
+        "displayIconImageAssetId": 125930992071077,
+        "created": "2026-11-28T18:28:49.279Z",
+        "updated": "2026-11-28T18:59:50.594Z"
+      },
+      {
         "id": 2098705908,
         "productId": 3737361088,
         "name": "Permanent Propane Burner",
@@ -538,27 +559,6 @@
         "displayIconImageAssetId": 125509322358820,
         "created": "2026-11-28T18:28:27.99Z",
         "updated": "2026-11-28T18:59:33.423Z"
-      },
-      {
-        "id": 2093870986,
-        "productId": 3732941074,
-        "name": "Fast Class Rolls",
-        "isForSale": true,
-        "price": 80,
-        "userBasePriceInRobux": 80,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34663512,
-          "name": "SimpleStud",
-          "deprecatedId": 7099656911
-        },
-        "displayName": "Fast Class Rolls",
-        "displayDescription": "Class spins finish 1.5x faster.",
-        "displayIconImageAssetId": 79728987079618,
-        "created": "2026-11-17T23:53:12.572Z",
-        "updated": "2026-11-17T23:53:12.572Z"
       },
       {
         "id": 2099005971,
@@ -603,27 +603,6 @@
         "updated": "2026-11-28T18:59:32.445Z"
       },
       {
-        "id": 2101789209,
-        "productId": 3737361160,
-        "name": "Permanent Lava Hose",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34663512,
-          "name": "SimpleStud",
-          "deprecatedId": 7099656911
-        },
-        "displayName": "Permanent Lava Hose",
-        "displayDescription": "Start every Ice Arena match with the Lava Hose. Yours forever!",
-        "displayIconImageAssetId": 125930992071077,
-        "created": "2026-11-28T18:28:49.279Z",
-        "updated": "2026-11-28T18:59:50.594Z"
-      },
-      {
         "id": 2099293955,
         "productId": 3737361044,
         "name": "Permanent Lighter",
@@ -645,12 +624,12 @@
         "updated": "2026-11-28T18:59:31.936Z"
       },
       {
-        "id": 2100121830,
-        "productId": 3737361158,
-        "name": "Permanent Salt Blaster",
+        "id": 2093870986,
+        "productId": 3732941074,
+        "name": "Fast Class Rolls",
         "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
+        "price": 80,
+        "userBasePriceInRobux": 80,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -659,32 +638,11 @@
           "name": "SimpleStud",
           "deprecatedId": 7099656911
         },
-        "displayName": "Permanent Salt Blaster",
-        "displayDescription": "Start every Ice Arena match with the Salt Blaster. Yours forever!",
-        "displayIconImageAssetId": 102534467539492,
-        "created": "2026-11-28T18:28:48.068Z",
-        "updated": "2026-11-28T18:59:50.108Z"
-      },
-      {
-        "id": 2099107922,
-        "productId": 3737361150,
-        "name": "Permanent Steam Iron",
-        "isForSale": true,
-        "price": 159,
-        "userBasePriceInRobux": 159,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34663512,
-          "name": "SimpleStud",
-          "deprecatedId": 7099656911
-        },
-        "displayName": "Permanent Steam Iron",
-        "displayDescription": "Start every Ice Arena match with the Steam Iron. Yours forever!",
-        "displayIconImageAssetId": 130471399506312,
-        "created": "2026-11-28T18:28:46.918Z",
-        "updated": "2026-11-28T18:59:49.634Z"
+        "displayName": "Fast Class Rolls",
+        "displayDescription": "Class spins finish 1.5x faster.",
+        "displayIconImageAssetId": 79728987079618,
+        "created": "2026-11-17T23:53:12.572Z",
+        "updated": "2026-11-17T23:53:12.572Z"
       },
       {
         "id": 2100224015,
@@ -727,6 +685,48 @@
         "displayIconImageAssetId": 135822369009486,
         "created": "2026-11-28T18:28:44.631Z",
         "updated": "2026-11-28T18:59:48.687Z"
+      },
+      {
+        "id": 2100121830,
+        "productId": 3737361158,
+        "name": "Permanent Salt Blaster",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34663512,
+          "name": "SimpleStud",
+          "deprecatedId": 7099656911
+        },
+        "displayName": "Permanent Salt Blaster",
+        "displayDescription": "Start every Ice Arena match with the Salt Blaster. Yours forever!",
+        "displayIconImageAssetId": 102534467539492,
+        "created": "2026-11-28T18:28:48.068Z",
+        "updated": "2026-11-28T18:59:50.108Z"
+      },
+      {
+        "id": 2099107922,
+        "productId": 3737361150,
+        "name": "Permanent Steam Iron",
+        "isForSale": true,
+        "price": 159,
+        "userBasePriceInRobux": 159,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34663512,
+          "name": "SimpleStud",
+          "deprecatedId": 7099656911
+        },
+        "displayName": "Permanent Steam Iron",
+        "displayDescription": "Start every Ice Arena match with the Steam Iron. Yours forever!",
+        "displayIconImageAssetId": 130471399506312,
+        "created": "2026-11-28T18:28:46.918Z",
+        "updated": "2026-11-28T18:59:49.634Z"
       }
     ],
     "nextPageToken": ""

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774580855,
-  "checked_at": "2026-11-30T15:36:19Z",
+  "checked_at": "2026-11-30T17:33:21Z",
   "chart_entry": {
     "universe_id": 10774580855,
     "name": "She Is Listening(Anomaly)",
-    "playing": 1762,
+    "playing": 2670,
     "root_place_id": 121518208893583,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2026-11-03T23:00:00.402Z",
       "updated": "2026-11-29T21:12:18.871Z",
-      "playing": 1762,
-      "visits": 5753288,
-      "favorites": 54315,
-      "likes": 14778,
-      "dislikes": 764,
+      "playing": 2727,
+      "visits": 5783427,
+      "favorites": 54474,
+      "likes": 14831,
+      "dislikes": 767,
       "likeRatio": 95.1,
       "peak": 7056,
       "peakAt": 1795377600,
@@ -44,7 +44,7 @@
         "lowUsd": 9716,
         "highUsd": 60726,
         "monthlyRobux": 6392196,
-        "avgPlaying": 3480,
+        "avgPlaying": 3254,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        4531,
-        5320,
-        5741,
-        5856,
         6172,
         6338,
         6557,
@@ -112,11 +108,15 @@
         1367,
         1462,
         1741,
-        1720
+        1720,
+        1936,
+        2310,
+        2548,
+        2765
       ],
       "url": "https://www.roblox.com/games/121518208893583",
-      "change1h": 20.5,
-      "change24h": -61.4,
+      "change1h": 18.1,
+      "change24h": -53.4,
       "updates": [
         {
           "ts": 1795986900,
@@ -319,6 +319,48 @@
       "updated": "2026-11-22T04:56:52.782Z"
     },
     {
+      "id": 2099071625,
+      "productId": 3737165079,
+      "name": "Boxing Gloves (OP)",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 147632115,
+        "name": "Scary games bro",
+        "deprecatedId": 11908778659
+      },
+      "displayName": "Boxing Gloves (OP)",
+      "displayDescription": "OP! Punch Mom and Dad OUT COLD for 20 seconds! Grabbed? Mash punch to break free and knock them out. Save your friends by punching the parent holding them, or punch your friends across the room for fun. Click / PUNCH button to punch - no ammo, punch all you want.",
+      "displayIconImageAssetId": 129797901112650,
+      "created": "2026-11-28T05:31:57.126Z",
+      "updated": "2026-11-28T06:33:20.833Z"
+    },
+    {
+      "id": 2068609860,
+      "productId": 3728129842,
+      "name": "Parent Tracker GPS",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 147632115,
+        "name": "Scary games bro",
+        "deprecatedId": 11908778659
+      },
+      "displayName": "Parent Tracker GPS",
+      "displayDescription": "A phone map with rough Mom & Dad positions. [T] opens a floor-plan map on your phone. Approximate positions, refreshed every 10 seconds. Pauses while someone is chasing you. Dad only shows up once he's awake (3 AM+). Uses extra battery while open.",
+      "displayIconImageAssetId": 88336687312269,
+      "created": "2026-11-04T05:58:55.588Z",
+      "updated": "2026-11-22T05:07:25.968Z"
+    },
+    {
       "id": 2070996352,
       "productId": 3728130294,
       "name": "Quiet Slippers",
@@ -338,27 +380,6 @@
       "displayIconImageAssetId": 88471804857315,
       "created": "2026-11-04T06:02:28.702Z",
       "updated": "2026-11-22T05:07:52.45Z"
-    },
-    {
-      "id": 2067793866,
-      "productId": 3728130616,
-      "name": "Smart Phone Bundle",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 147632115,
-        "name": "Scary games bro",
-        "deprecatedId": 11908778659
-      },
-      "displayName": "Smart Phone Bundle",
-      "displayDescription": "Extended Battery + Parent Tracker GPS + Night Vision. Everything in all three phone upgrades. Cheaper than buying all three. GPS stays delayed and approximate.",
-      "displayIconImageAssetId": 101363925743640,
-      "created": "2026-11-04T06:04:24.655Z",
-      "updated": "2026-11-22T04:56:15.979Z"
     },
     {
       "id": 2070600392,
@@ -382,12 +403,12 @@
       "updated": "2026-11-22T04:56:34.621Z"
     },
     {
-      "id": 2068609860,
-      "productId": 3728129842,
-      "name": "Parent Tracker GPS",
+      "id": 2067793866,
+      "productId": 3728130616,
+      "name": "Smart Phone Bundle",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -396,11 +417,11 @@
         "name": "Scary games bro",
         "deprecatedId": 11908778659
       },
-      "displayName": "Parent Tracker GPS",
-      "displayDescription": "A phone map with rough Mom & Dad positions. [T] opens a floor-plan map on your phone. Approximate positions, refreshed every 10 seconds. Pauses while someone is chasing you. Dad only shows up once he's awake (3 AM+). Uses extra battery while open.",
-      "displayIconImageAssetId": 88336687312269,
-      "created": "2026-11-04T05:58:55.588Z",
-      "updated": "2026-11-22T05:07:25.968Z"
+      "displayName": "Smart Phone Bundle",
+      "displayDescription": "Extended Battery + Parent Tracker GPS + Night Vision. Everything in all three phone upgrades. Cheaper than buying all three. GPS stays delayed and approximate.",
+      "displayIconImageAssetId": 101363925743640,
+      "created": "2026-11-04T06:04:24.655Z",
+      "updated": "2026-11-22T04:56:15.979Z"
     },
     {
       "id": 2070439560,
@@ -445,27 +466,6 @@
       "updated": "2026-11-22T05:08:21.656Z"
     },
     {
-      "id": 2067763904,
-      "productId": 3728130341,
-      "name": "Extra Snack Pocket",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 147632115,
-        "name": "Scary games bro",
-        "deprecatedId": 11908778659
-      },
-      "displayName": "Extra Snack Pocket",
-      "displayDescription": "Carry 5 snacks at once instead of 3. 5 snack slots (free: 3, or 4 with Bigger Pockets). Fewer trips back to your room. You still have to find every snack.",
-      "displayIconImageAssetId": 121072347315160,
-      "created": "2026-11-04T06:02:45.503Z",
-      "updated": "2026-11-22T05:07:50.321Z"
-    },
-    {
       "id": 2070409620,
       "productId": 3728130495,
       "name": "Premium Phone",
@@ -487,12 +487,12 @@
       "updated": "2026-11-07T14:05:35.689Z"
     },
     {
-      "id": 2076009092,
-      "productId": 3729110210,
-      "name": "Push (Don't Make Noise)",
+      "id": 2067763904,
+      "productId": 3728130341,
+      "name": "Extra Snack Pocket",
       "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
+      "price": 69,
+      "userBasePriceInRobux": 69,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -501,11 +501,11 @@
         "name": "Scary games bro",
         "deprecatedId": 11908778659
       },
-      "displayName": "Push (Don't Make Noise)",
-      "displayDescription": "Don't Make Noise: shove a nearby player. 8 second cooldown.",
-      "displayIconImageAssetId": 82711192666611,
-      "created": "2026-11-07T02:57:50.463Z",
-      "updated": "2026-11-07T14:05:35.689Z"
+      "displayName": "Extra Snack Pocket",
+      "displayDescription": "Carry 5 snacks at once instead of 3. 5 snack slots (free: 3, or 4 with Bigger Pockets). Fewer trips back to your room. You still have to find every snack.",
+      "displayIconImageAssetId": 121072347315160,
+      "created": "2026-11-04T06:02:45.503Z",
+      "updated": "2026-11-22T05:07:50.321Z"
     },
     {
       "id": 2066503890,
@@ -550,12 +550,12 @@
       "updated": "2026-11-22T05:07:48.097Z"
     },
     {
-      "id": 2099071625,
-      "productId": 3737165079,
-      "name": "Boxing Gloves (OP)",
+      "id": 2076009092,
+      "productId": 3729110210,
+      "name": "Push (Don't Make Noise)",
       "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
+      "price": 49,
+      "userBasePriceInRobux": 49,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -564,11 +564,11 @@
         "name": "Scary games bro",
         "deprecatedId": 11908778659
       },
-      "displayName": "Boxing Gloves (OP)",
-      "displayDescription": "OP! Punch Mom and Dad OUT COLD for 20 seconds! Grabbed? Mash punch to break free and knock them out. Save your friends by punching the parent holding them, or punch your friends across the room for fun. Click / PUNCH button to punch - no ammo, punch all you want.",
-      "displayIconImageAssetId": 129797901112650,
-      "created": "2026-11-28T05:31:57.126Z",
-      "updated": "2026-11-28T06:33:20.833Z"
+      "displayName": "Push (Don't Make Noise)",
+      "displayDescription": "Don't Make Noise: shove a nearby player. 8 second cooldown.",
+      "displayIconImageAssetId": 82711192666611,
+      "created": "2026-11-07T02:57:50.463Z",
+      "updated": "2026-11-07T14:05:35.689Z"
     },
     {
       "id": 2071460517,
@@ -613,12 +613,12 @@
       "updated": "2026-11-22T05:07:20.147Z"
     },
     {
-      "id": 2068045941,
-      "productId": 3728130638,
-      "name": "Bedroom Decoration Pack",
+      "id": 2098585419,
+      "productId": 3737043836,
+      "name": "Better Flashlight (Bob's Mansion)",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 9,
+      "userBasePriceInRobux": 9,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -627,11 +627,11 @@
         "name": "Scary games bro",
         "deprecatedId": 11908778659
       },
-      "displayName": "Bedroom Decoration Pack",
-      "displayDescription": "Premium posters, rugs, lamps, plushies, blankets and bed styles. Unlocks every premium bedroom item. Decorate from the shop's MY ROOM tab. Decor never blocks paths or hiding spots.",
-      "displayIconImageAssetId": 82307232702390,
-      "created": "2026-11-04T06:04:32.931Z",
-      "updated": "2026-11-22T05:06:57.518Z"
+      "displayName": "Better Flashlight (Bob's Mansion)",
+      "displayDescription": "Bob's Mansion: a brighter phone light - about 25% brighter, a little wider, and it reaches further down the dark halls. Yours forever.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-27T18:12:14.323Z",
+      "updated": "2026-11-27T18:12:51.334Z"
     },
     {
       "id": 2068657798,
@@ -655,6 +655,27 @@
       "updated": "2026-11-22T05:08:26.113Z"
     },
     {
+      "id": 2068045941,
+      "productId": 3728130638,
+      "name": "Bedroom Decoration Pack",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 147632115,
+        "name": "Scary games bro",
+        "deprecatedId": 11908778659
+      },
+      "displayName": "Bedroom Decoration Pack",
+      "displayDescription": "Premium posters, rugs, lamps, plushies, blankets and bed styles. Unlocks every premium bedroom item. Decorate from the shop's MY ROOM tab. Decor never blocks paths or hiding spots.",
+      "displayIconImageAssetId": 82307232702390,
+      "created": "2026-11-04T06:04:32.931Z",
+      "updated": "2026-11-22T05:06:57.518Z"
+    },
+    {
       "id": 2071564482,
       "productId": 3728406876,
       "name": "2x Snack Coins",
@@ -674,27 +695,6 @@
       "displayIconImageAssetId": 81529564713150,
       "created": "2026-11-05T02:28:44.315Z",
       "updated": "2026-11-22T05:07:23.935Z"
-    },
-    {
-      "id": 2098585419,
-      "productId": 3737043836,
-      "name": "Better Flashlight (Bob's Mansion)",
-      "isForSale": true,
-      "price": 9,
-      "userBasePriceInRobux": 9,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 147632115,
-        "name": "Scary games bro",
-        "deprecatedId": 11908778659
-      },
-      "displayName": "Better Flashlight (Bob's Mansion)",
-      "displayDescription": "Bob's Mansion: a brighter phone light - about 25% brighter, a little wider, and it reaches further down the dark halls. Yours forever.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-27T18:12:14.323Z",
-      "updated": "2026-11-27T18:12:51.334Z"
     },
     {
       "id": 2070229688,
@@ -869,6 +869,48 @@
         "updated": "2026-11-22T04:56:52.782Z"
       },
       {
+        "id": 2099071625,
+        "productId": 3737165079,
+        "name": "Boxing Gloves (OP)",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 147632115,
+          "name": "Scary games bro",
+          "deprecatedId": 11908778659
+        },
+        "displayName": "Boxing Gloves (OP)",
+        "displayDescription": "OP! Punch Mom and Dad OUT COLD for 20 seconds! Grabbed? Mash punch to break free and knock them out. Save your friends by punching the parent holding them, or punch your friends across the room for fun. Click / PUNCH button to punch - no ammo, punch all you want.",
+        "displayIconImageAssetId": 129797901112650,
+        "created": "2026-11-28T05:31:57.126Z",
+        "updated": "2026-11-28T06:33:20.833Z"
+      },
+      {
+        "id": 2068609860,
+        "productId": 3728129842,
+        "name": "Parent Tracker GPS",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 147632115,
+          "name": "Scary games bro",
+          "deprecatedId": 11908778659
+        },
+        "displayName": "Parent Tracker GPS",
+        "displayDescription": "A phone map with rough Mom & Dad positions. [T] opens a floor-plan map on your phone. Approximate positions, refreshed every 10 seconds. Pauses while someone is chasing you. Dad only shows up once he's awake (3 AM+). Uses extra battery while open.",
+        "displayIconImageAssetId": 88336687312269,
+        "created": "2026-11-04T05:58:55.588Z",
+        "updated": "2026-11-22T05:07:25.968Z"
+      },
+      {
         "id": 2070996352,
         "productId": 3728130294,
         "name": "Quiet Slippers",
@@ -888,27 +930,6 @@
         "displayIconImageAssetId": 88471804857315,
         "created": "2026-11-04T06:02:28.702Z",
         "updated": "2026-11-22T05:07:52.45Z"
-      },
-      {
-        "id": 2067793866,
-        "productId": 3728130616,
-        "name": "Smart Phone Bundle",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 147632115,
-          "name": "Scary games bro",
-          "deprecatedId": 11908778659
-        },
-        "displayName": "Smart Phone Bundle",
-        "displayDescription": "Extended Battery + Parent Tracker GPS + Night Vision. Everything in all three phone upgrades. Cheaper than buying all three. GPS stays delayed and approximate.",
-        "displayIconImageAssetId": 101363925743640,
-        "created": "2026-11-04T06:04:24.655Z",
-        "updated": "2026-11-22T04:56:15.979Z"
       },
       {
         "id": 2070600392,
@@ -932,12 +953,12 @@
         "updated": "2026-11-22T04:56:34.621Z"
       },
       {
-        "id": 2068609860,
-        "productId": 3728129842,
-        "name": "Parent Tracker GPS",
+        "id": 2067793866,
+        "productId": 3728130616,
+        "name": "Smart Phone Bundle",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -946,11 +967,11 @@
           "name": "Scary games bro",
           "deprecatedId": 11908778659
         },
-        "displayName": "Parent Tracker GPS",
-        "displayDescription": "A phone map with rough Mom & Dad positions. [T] opens a floor-plan map on your phone. Approximate positions, refreshed every 10 seconds. Pauses while someone is chasing you. Dad only shows up once he's awake (3 AM+). Uses extra battery while open.",
-        "displayIconImageAssetId": 88336687312269,
-        "created": "2026-11-04T05:58:55.588Z",
-        "updated": "2026-11-22T05:07:25.968Z"
+        "displayName": "Smart Phone Bundle",
+        "displayDescription": "Extended Battery + Parent Tracker GPS + Night Vision. Everything in all three phone upgrades. Cheaper than buying all three. GPS stays delayed and approximate.",
+        "displayIconImageAssetId": 101363925743640,
+        "created": "2026-11-04T06:04:24.655Z",
+        "updated": "2026-11-22T04:56:15.979Z"
       },
       {
         "id": 2070439560,
@@ -995,27 +1016,6 @@
         "updated": "2026-11-22T05:08:21.656Z"
       },
       {
-        "id": 2067763904,
-        "productId": 3728130341,
-        "name": "Extra Snack Pocket",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 147632115,
-          "name": "Scary games bro",
-          "deprecatedId": 11908778659
-        },
-        "displayName": "Extra Snack Pocket",
-        "displayDescription": "Carry 5 snacks at once instead of 3. 5 snack slots (free: 3, or 4 with Bigger Pockets). Fewer trips back to your room. You still have to find every snack.",
-        "displayIconImageAssetId": 121072347315160,
-        "created": "2026-11-04T06:02:45.503Z",
-        "updated": "2026-11-22T05:07:50.321Z"
-      },
-      {
         "id": 2070409620,
         "productId": 3728130495,
         "name": "Premium Phone",
@@ -1037,12 +1037,12 @@
         "updated": "2026-11-07T14:05:35.689Z"
       },
       {
-        "id": 2076009092,
-        "productId": 3729110210,
-        "name": "Push (Don't Make Noise)",
+        "id": 2067763904,
+        "productId": 3728130341,
+        "name": "Extra Snack Pocket",
         "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
+        "price": 69,
+        "userBasePriceInRobux": 69,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1051,11 +1051,11 @@
           "name": "Scary games bro",
           "deprecatedId": 11908778659
         },
-        "displayName": "Push (Don't Make Noise)",
-        "displayDescription": "Don't Make Noise: shove a nearby player. 8 second cooldown.",
-        "displayIconImageAssetId": 82711192666611,
-        "created": "2026-11-07T02:57:50.463Z",
-        "updated": "2026-11-07T14:05:35.689Z"
+        "displayName": "Extra Snack Pocket",
+        "displayDescription": "Carry 5 snacks at once instead of 3. 5 snack slots (free: 3, or 4 with Bigger Pockets). Fewer trips back to your room. You still have to find every snack.",
+        "displayIconImageAssetId": 121072347315160,
+        "created": "2026-11-04T06:02:45.503Z",
+        "updated": "2026-11-22T05:07:50.321Z"
       },
       {
         "id": 2066503890,
@@ -1100,12 +1100,12 @@
         "updated": "2026-11-22T05:07:48.097Z"
       },
       {
-        "id": 2099071625,
-        "productId": 3737165079,
-        "name": "Boxing Gloves (OP)",
+        "id": 2076009092,
+        "productId": 3729110210,
+        "name": "Push (Don't Make Noise)",
         "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
+        "price": 49,
+        "userBasePriceInRobux": 49,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1114,11 +1114,11 @@
           "name": "Scary games bro",
           "deprecatedId": 11908778659
         },
-        "displayName": "Boxing Gloves (OP)",
-        "displayDescription": "OP! Punch Mom and Dad OUT COLD for 20 seconds! Grabbed? Mash punch to break free and knock them out. Save your friends by punching the parent holding them, or punch your friends across the room for fun. Click / PUNCH button to punch - no ammo, punch all you want.",
-        "displayIconImageAssetId": 129797901112650,
-        "created": "2026-11-28T05:31:57.126Z",
-        "updated": "2026-11-28T06:33:20.833Z"
+        "displayName": "Push (Don't Make Noise)",
+        "displayDescription": "Don't Make Noise: shove a nearby player. 8 second cooldown.",
+        "displayIconImageAssetId": 82711192666611,
+        "created": "2026-11-07T02:57:50.463Z",
+        "updated": "2026-11-07T14:05:35.689Z"
       },
       {
         "id": 2071460517,
@@ -1163,12 +1163,12 @@
         "updated": "2026-11-22T05:07:20.147Z"
       },
       {
-        "id": 2068045941,
-        "productId": 3728130638,
-        "name": "Bedroom Decoration Pack",
+        "id": 2098585419,
+        "productId": 3737043836,
+        "name": "Better Flashlight (Bob's Mansion)",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 9,
+        "userBasePriceInRobux": 9,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1177,11 +1177,11 @@
           "name": "Scary games bro",
           "deprecatedId": 11908778659
         },
-        "displayName": "Bedroom Decoration Pack",
-        "displayDescription": "Premium posters, rugs, lamps, plushies, blankets and bed styles. Unlocks every premium bedroom item. Decorate from the shop's MY ROOM tab. Decor never blocks paths or hiding spots.",
-        "displayIconImageAssetId": 82307232702390,
-        "created": "2026-11-04T06:04:32.931Z",
-        "updated": "2026-11-22T05:06:57.518Z"
+        "displayName": "Better Flashlight (Bob's Mansion)",
+        "displayDescription": "Bob's Mansion: a brighter phone light - about 25% brighter, a little wider, and it reaches further down the dark halls. Yours forever.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-27T18:12:14.323Z",
+        "updated": "2026-11-27T18:12:51.334Z"
       },
       {
         "id": 2068657798,
@@ -1205,6 +1205,27 @@
         "updated": "2026-11-22T05:08:26.113Z"
       },
       {
+        "id": 2068045941,
+        "productId": 3728130638,
+        "name": "Bedroom Decoration Pack",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 147632115,
+          "name": "Scary games bro",
+          "deprecatedId": 11908778659
+        },
+        "displayName": "Bedroom Decoration Pack",
+        "displayDescription": "Premium posters, rugs, lamps, plushies, blankets and bed styles. Unlocks every premium bedroom item. Decorate from the shop's MY ROOM tab. Decor never blocks paths or hiding spots.",
+        "displayIconImageAssetId": 82307232702390,
+        "created": "2026-11-04T06:04:32.931Z",
+        "updated": "2026-11-22T05:06:57.518Z"
+      },
+      {
         "id": 2071564482,
         "productId": 3728406876,
         "name": "2x Snack Coins",
@@ -1224,27 +1245,6 @@
         "displayIconImageAssetId": 81529564713150,
         "created": "2026-11-05T02:28:44.315Z",
         "updated": "2026-11-22T05:07:23.935Z"
-      },
-      {
-        "id": 2098585419,
-        "productId": 3737043836,
-        "name": "Better Flashlight (Bob's Mansion)",
-        "isForSale": true,
-        "price": 9,
-        "userBasePriceInRobux": 9,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 147632115,
-          "name": "Scary games bro",
-          "deprecatedId": 11908778659
-        },
-        "displayName": "Better Flashlight (Bob's Mansion)",
-        "displayDescription": "Bob's Mansion: a brighter phone light - about 25% brighter, a little wider, and it reaches further down the dark halls. Yours forever.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-27T18:12:14.323Z",
-        "updated": "2026-11-27T18:12:51.334Z"
       },
       {
         "id": 2070229688,

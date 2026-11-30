@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10090256806,
-  "checked_at": "2026-11-30T15:34:30Z",
+  "checked_at": "2026-11-30T17:31:36Z",
   "chart_entry": {
     "universe_id": 10090256806,
     "name": "TTK Testing [PUMP]",
-    "playing": 2376,
+    "playing": 2760,
     "root_place_id": 120189115846709,
     "creator": "",
     "visits": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4688de61dac4c54aa4be2e2b5f9afb88/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-04-27T03:09:10.77Z",
-      "updated": "2026-11-29T16:41:54.97Z",
-      "playing": 2408,
-      "visits": 82957073,
-      "favorites": 904769,
-      "likes": 254732,
-      "dislikes": 25526,
+      "updated": "2026-11-30T17:18:08.942Z",
+      "playing": 2679,
+      "visits": 82986698,
+      "favorites": 904939,
+      "likes": 254784,
+      "dislikes": 25529,
       "likeRatio": 90.9,
       "peak": 5328,
       "peakAt": 1795370400,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 22565,
-        "lowUsd": 9026,
-        "highUsd": 56413,
-        "monthlyRobux": 5938176,
-        "avgPlaying": 2453,
+        "monthlyUsd": 21648,
+        "lowUsd": 8659,
+        "highUsd": 54119,
+        "monthlyRobux": 5696761,
+        "avgPlaying": 2354,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9026,
-            "robux": 2375270,
+            "usd": 8659,
+            "robux": 2278705,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 22565,
-            "robux": 5938176,
+            "usd": 21648,
+            "robux": 5696761,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 56413,
-            "robux": 14845439,
+            "usd": 54119,
+            "robux": 14241903,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2999,
-        3025,
-        3272,
-        3332,
         3369,
         3421,
         3489,
@@ -112,12 +108,23 @@
         2120,
         2219,
         2365,
-        2427
+        2427,
+        2505,
+        2626,
+        2721,
+        2679
       ],
       "url": "https://www.roblox.com/games/120189115846709",
-      "change1h": 8.5,
-      "change24h": -29.6,
+      "change1h": 2,
+      "change24h": -32.6,
       "updates": [
+        {
+          "ts": 1796058900,
+          "playing": 2682,
+          "before": 2458,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1795970700,
           "playing": 2847,
@@ -214,27 +221,6 @@
       "updated": "2026-10-23T00:20:26.714Z"
     },
     {
-      "id": 1907018528,
-      "productId": 3609741799,
-      "name": "Tip 10000",
-      "isForSale": true,
-      "price": 10000,
-      "userBasePriceInRobux": 10000,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 7358272,
-        "name": "Sable Digital",
-        "deprecatedId": 1811589530
-      },
-      "displayName": "Tip 10000",
-      "displayDescription": "Support further TTK development... like a lot.\r\n(Grants no in-game item or ability)",
-      "displayIconImageAssetId": 78930679321666,
-      "created": "2026-07-13T23:21:06.257Z",
-      "updated": "2026-08-12T12:39:59.399Z"
-    },
-    {
       "id": 1862760375,
       "productId": 3601702624,
       "name": "Tip 800",
@@ -275,6 +261,27 @@
       "displayIconImageAssetId": 129359769918589,
       "created": "2026-06-01T01:46:07.003Z",
       "updated": "2026-08-12T04:49:21.677Z"
+    },
+    {
+      "id": 1907018528,
+      "productId": 3609741799,
+      "name": "Tip 10000",
+      "isForSale": true,
+      "price": 10000,
+      "userBasePriceInRobux": 10000,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 7358272,
+        "name": "Sable Digital",
+        "deprecatedId": 1811589530
+      },
+      "displayName": "Tip 10000",
+      "displayDescription": "Support further TTK development... like a lot.\r\n(Grants no in-game item or ability)",
+      "displayIconImageAssetId": 78930679321666,
+      "created": "2026-07-13T23:21:06.257Z",
+      "updated": "2026-08-12T12:39:59.399Z"
     },
     {
       "id": 1862502743,
@@ -407,27 +414,6 @@
         "updated": "2026-10-23T00:20:26.714Z"
       },
       {
-        "id": 1907018528,
-        "productId": 3609741799,
-        "name": "Tip 10000",
-        "isForSale": true,
-        "price": 10000,
-        "userBasePriceInRobux": 10000,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 7358272,
-          "name": "Sable Digital",
-          "deprecatedId": 1811589530
-        },
-        "displayName": "Tip 10000",
-        "displayDescription": "Support further TTK development... like a lot.\r\n(Grants no in-game item or ability)",
-        "displayIconImageAssetId": 78930679321666,
-        "created": "2026-07-13T23:21:06.257Z",
-        "updated": "2026-08-12T12:39:59.399Z"
-      },
-      {
         "id": 1862760375,
         "productId": 3601702624,
         "name": "Tip 800",
@@ -468,6 +454,27 @@
         "displayIconImageAssetId": 129359769918589,
         "created": "2026-06-01T01:46:07.003Z",
         "updated": "2026-08-12T04:49:21.677Z"
+      },
+      {
+        "id": 1907018528,
+        "productId": 3609741799,
+        "name": "Tip 10000",
+        "isForSale": true,
+        "price": 10000,
+        "userBasePriceInRobux": 10000,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 7358272,
+          "name": "Sable Digital",
+          "deprecatedId": 1811589530
+        },
+        "displayName": "Tip 10000",
+        "displayDescription": "Support further TTK development... like a lot.\r\n(Grants no in-game item or ability)",
+        "displayIconImageAssetId": 78930679321666,
+        "created": "2026-07-13T23:21:06.257Z",
+        "updated": "2026-08-12T12:39:59.399Z"
       },
       {
         "id": 1862502743,

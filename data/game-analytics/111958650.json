@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 111958650,
-  "checked_at": "2026-11-30T15:34:25Z",
+  "checked_at": "2026-11-30T17:31:31Z",
   "chart_entry": {
     "universe_id": 111958650,
     "name": "Arsenal",
-    "playing": 2316,
+    "playing": 2295,
     "root_place_id": 286090429,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 16,
       "created": "2015-08-18T06:19:03.177Z",
       "updated": "2026-11-23T00:06:06.147Z",
-      "playing": 2362,
-      "visits": 6338745234,
-      "favorites": 11530704,
-      "likes": 5132279,
-      "dislikes": 666784,
+      "playing": 2329,
+      "visits": 6338778024,
+      "favorites": 11530719,
+      "likes": 5132292,
+      "dislikes": 666785,
       "likeRatio": 88.5,
       "peak": 4133,
       "peakAt": 1796004900,
@@ -44,7 +44,7 @@
         "lowUsd": 9716,
         "highUsd": 60726,
         "monthlyRobux": 6392196,
-        "avgPlaying": 3052,
+        "avgPlaying": 2973,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        2723,
-        2763,
-        3034,
-        2974,
         3006,
         3185,
         3072,
@@ -112,11 +108,15 @@
         2329,
         2340,
         2317,
-        2317
+        2317,
+        2331,
+        2372,
+        2392,
+        2329
       ],
       "url": "https://www.roblox.com/games/286090429",
-      "change1h": 0.9,
-      "change24h": -26.2,
+      "change1h": -1.8,
+      "change24h": -31.7,
       "updates": []
     }
   },
@@ -164,27 +164,6 @@
       "updated": "2026-08-07T23:09:31.274Z"
     },
     {
-      "id": 7172436,
-      "productId": 788923280,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 395,
-      "userBasePriceInRobux": 395,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 2613928,
-        "name": "ROLVe",
-        "deprecatedId": 88209767
-      },
-      "displayName": "VIP",
-      "displayDescription": "Unlocks the following:\n♦ Two Exclusive Characters: King & Queen\n♦ Exclusive VIP kill effect\n♦ Rainbow text in the chat\n♦ VIP chat tag\n\nPlus upon purchase receive a one-time bonus of 2,400 in-game funds!",
-      "displayIconImageAssetId": 3925239215,
-      "created": "2019-09-16T17:53:55.777Z",
-      "updated": "2026-08-05T00:25:43.327Z"
-    },
-    {
       "id": 53856934,
       "productId": 1275442024,
       "name": "Nexus Bundle",
@@ -204,6 +183,27 @@
       "displayIconImageAssetId": 9975805159,
       "created": "2022-06-21T00:58:33.097Z",
       "updated": "2026-08-05T07:24:34.695Z"
+    },
+    {
+      "id": 7172436,
+      "productId": 788923280,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 395,
+      "userBasePriceInRobux": 395,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 2613928,
+        "name": "ROLVe",
+        "deprecatedId": 88209767
+      },
+      "displayName": "VIP",
+      "displayDescription": "Unlocks the following:\n♦ Two Exclusive Characters: King & Queen\n♦ Exclusive VIP kill effect\n♦ Rainbow text in the chat\n♦ VIP chat tag\n\nPlus upon purchase receive a one-time bonus of 2,400 in-game funds!",
+      "displayIconImageAssetId": 3925239215,
+      "created": "2019-09-16T17:53:55.777Z",
+      "updated": "2026-08-05T00:25:43.327Z"
     },
     {
       "id": 10209814,
@@ -525,27 +525,6 @@
         "updated": "2026-08-07T23:09:31.274Z"
       },
       {
-        "id": 7172436,
-        "productId": 788923280,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 395,
-        "userBasePriceInRobux": 395,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 2613928,
-          "name": "ROLVe",
-          "deprecatedId": 88209767
-        },
-        "displayName": "VIP",
-        "displayDescription": "Unlocks the following:\n♦ Two Exclusive Characters: King & Queen\n♦ Exclusive VIP kill effect\n♦ Rainbow text in the chat\n♦ VIP chat tag\n\nPlus upon purchase receive a one-time bonus of 2,400 in-game funds!",
-        "displayIconImageAssetId": 3925239215,
-        "created": "2019-09-16T17:53:55.777Z",
-        "updated": "2026-08-05T00:25:43.327Z"
-      },
-      {
         "id": 53856934,
         "productId": 1275442024,
         "name": "Nexus Bundle",
@@ -565,6 +544,27 @@
         "displayIconImageAssetId": 9975805159,
         "created": "2022-06-21T00:58:33.097Z",
         "updated": "2026-08-05T07:24:34.695Z"
+      },
+      {
+        "id": 7172436,
+        "productId": 788923280,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 395,
+        "userBasePriceInRobux": 395,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 2613928,
+          "name": "ROLVe",
+          "deprecatedId": 88209767
+        },
+        "displayName": "VIP",
+        "displayDescription": "Unlocks the following:\n♦ Two Exclusive Characters: King & Queen\n♦ Exclusive VIP kill effect\n♦ Rainbow text in the chat\n♦ VIP chat tag\n\nPlus upon purchase receive a one-time bonus of 2,400 in-game funds!",
+        "displayIconImageAssetId": 3925239215,
+        "created": "2019-09-16T17:53:55.777Z",
+        "updated": "2026-08-05T00:25:43.327Z"
       },
       {
         "id": 10209814,

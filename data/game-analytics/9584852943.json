@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 9584852943,
-  "checked_at": "2026-11-30T15:32:57Z",
+  "checked_at": "2026-11-30T17:30:33Z",
   "chart_entry": {
     "universe_id": 9584852943,
     "name": "+1 Speed Keyboard Escape | Candy & Chocolate",
-    "playing": 17715,
+    "playing": 17323,
     "root_place_id": 95082159892680,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 22,
       "created": "2026-01-18T17:49:45.993Z",
       "updated": "2026-11-30T13:28:52.774Z",
-      "playing": 17449,
-      "visits": 6758035381,
-      "favorites": 7363114,
-      "likes": 10143161,
-      "dislikes": 350761,
+      "playing": 17212,
+      "visits": 6758283451,
+      "favorites": 7363428,
+      "likes": 10143297,
+      "dislikes": 350775,
       "likeRatio": 96.7,
       "peak": 499852,
       "peakAt": 1795893300,
@@ -44,7 +44,7 @@
         "lowUsd": 223155,
         "highUsd": 595080,
         "monthlyRobux": 97875068,
-        "avgPlaying": 16434,
+        "avgPlaying": 15357,
         "basis": "Top Earning chart",
         "earningRank": 39,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        27742,
-        27902,
-        27762,
-        27618,
         27144,
         27129,
         25549,
@@ -110,18 +106,22 @@
         16928,
         17466,
         17533,
-        17737
+        17737,
+        17390,
+        17470,
+        17640,
+        17212
       ],
       "url": "https://www.roblox.com/games/95082159892680",
-      "change1h": -0.1,
-      "change24h": -38.1,
+      "change1h": -1.5,
+      "change24h": -37.7,
       "updates": [
         {
           "ts": 1796045400,
           "playing": 16893,
           "before": 16585,
-          "after": 17480,
-          "pct": 5.4
+          "after": 17510,
+          "pct": 5.6
         },
         {
           "ts": 1795966200,
@@ -506,48 +506,6 @@
       "updated": "2026-09-11T05:20:18.71Z"
     },
     {
-      "id": 1898384825,
-      "productId": 3608787158,
-      "name": "Transcendant Trail",
-      "isForSale": true,
-      "price": 2350,
-      "userBasePriceInRobux": 2350,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1074557114,
-        "name": "SecretVerse Studio",
-        "deprecatedId": 9856165412
-      },
-      "displayName": "Transcendant Trail",
-      "displayDescription": "",
-      "displayIconImageAssetId": 104328799007590,
-      "created": "2026-07-06T17:48:01.967Z",
-      "updated": "2026-09-11T05:20:18.506Z"
-    },
-    {
-      "id": 1998662643,
-      "productId": 3714849846,
-      "name": "Spooky Trail",
-      "isForSale": true,
-      "price": 1835,
-      "userBasePriceInRobux": 1835,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1074557114,
-        "name": "SecretVerse Studio",
-        "deprecatedId": 9856165412
-      },
-      "displayName": "Spooky Trail",
-      "displayDescription": "",
-      "displayIconImageAssetId": 106325143050331,
-      "created": "2026-09-26T11:31:08.169Z",
-      "updated": "2026-11-13T17:30:51.543Z"
-    },
-    {
       "id": 1841065578,
       "productId": 3593505349,
       "name": "GlowAura",
@@ -611,27 +569,6 @@
       "updated": "2026-09-11T05:20:19.301Z"
     },
     {
-      "id": 1826883825,
-      "productId": 3589247942,
-      "name": "CosmicTrail",
-      "isForSale": true,
-      "price": 1599,
-      "userBasePriceInRobux": 1599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1074557114,
-        "name": "SecretVerse Studio",
-        "deprecatedId": 9856165412
-      },
-      "displayName": "CosmicTrail",
-      "displayDescription": "",
-      "displayIconImageAssetId": 84608569549617,
-      "created": "2026-05-07T12:53:57.927Z",
-      "updated": "2026-09-11T05:20:19.503Z"
-    },
-    {
       "id": 1883044917,
       "productId": 3605886256,
       "name": "Electric Aura",
@@ -653,12 +590,12 @@
       "updated": "2026-10-23T16:36:30.544Z"
     },
     {
-      "id": 1840979522,
-      "productId": 3593505602,
-      "name": "WaterAura",
+      "id": 1898384825,
+      "productId": 3608787158,
+      "name": "Transcendant Trail",
       "isForSale": true,
-      "price": 395,
-      "userBasePriceInRobux": 395,
+      "price": 2350,
+      "userBasePriceInRobux": 2350,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -667,11 +604,32 @@
         "name": "SecretVerse Studio",
         "deprecatedId": 9856165412
       },
-      "displayName": "WaterAura",
+      "displayName": "Transcendant Trail",
       "displayDescription": "",
-      "displayIconImageAssetId": 103315051192745,
-      "created": "2026-05-16T16:13:58.507Z",
-      "updated": "2026-11-13T17:30:13.545Z"
+      "displayIconImageAssetId": 104328799007590,
+      "created": "2026-07-06T17:48:01.967Z",
+      "updated": "2026-09-11T05:20:18.506Z"
+    },
+    {
+      "id": 1826883825,
+      "productId": 3589247942,
+      "name": "CosmicTrail",
+      "isForSale": true,
+      "price": 1599,
+      "userBasePriceInRobux": 1599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1074557114,
+        "name": "SecretVerse Studio",
+        "deprecatedId": 9856165412
+      },
+      "displayName": "CosmicTrail",
+      "displayDescription": "",
+      "displayIconImageAssetId": 84608569549617,
+      "created": "2026-05-07T12:53:57.927Z",
+      "updated": "2026-09-11T05:20:19.503Z"
     },
     {
       "id": 1906711050,
@@ -695,6 +653,27 @@
       "updated": "2026-09-11T05:20:19.107Z"
     },
     {
+      "id": 1998662643,
+      "productId": 3714849846,
+      "name": "Spooky Trail",
+      "isForSale": true,
+      "price": 1835,
+      "userBasePriceInRobux": 1835,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1074557114,
+        "name": "SecretVerse Studio",
+        "deprecatedId": 9856165412
+      },
+      "displayName": "Spooky Trail",
+      "displayDescription": "",
+      "displayIconImageAssetId": 106325143050331,
+      "created": "2026-09-26T11:31:08.169Z",
+      "updated": "2026-11-13T17:30:51.543Z"
+    },
+    {
       "id": 1705766445,
       "productId": 3533702871,
       "name": "PurpleTrail",
@@ -714,6 +693,27 @@
       "displayIconImageAssetId": 81779444160961,
       "created": "2026-02-09T14:23:40.887Z",
       "updated": "2026-09-11T05:20:18.906Z"
+    },
+    {
+      "id": 1840979522,
+      "productId": 3593505602,
+      "name": "WaterAura",
+      "isForSale": true,
+      "price": 395,
+      "userBasePriceInRobux": 395,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1074557114,
+        "name": "SecretVerse Studio",
+        "deprecatedId": 9856165412
+      },
+      "displayName": "WaterAura",
+      "displayDescription": "",
+      "displayIconImageAssetId": 103315051192745,
+      "created": "2026-05-16T16:13:58.507Z",
+      "updated": "2026-11-13T17:30:13.545Z"
     },
     {
       "id": 1828536440,
@@ -821,6 +821,27 @@
       "updated": "2026-10-23T16:36:30.544Z"
     },
     {
+      "id": 1907497088,
+      "productId": 3609268959,
+      "name": "Storm Aura",
+      "isForSale": true,
+      "price": 1249,
+      "userBasePriceInRobux": 1249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1074557114,
+        "name": "SecretVerse Studio",
+        "deprecatedId": 9856165412
+      },
+      "displayName": "Storm Aura",
+      "displayDescription": "",
+      "displayIconImageAssetId": 129888978185005,
+      "created": "2026-07-10T16:32:27.239Z",
+      "updated": "2026-10-23T16:36:30.544Z"
+    },
+    {
       "id": 1898900881,
       "productId": 3608787130,
       "name": "Ascendant Trail",
@@ -863,12 +884,12 @@
       "updated": "2026-09-11T05:20:19.301Z"
     },
     {
-      "id": 1907497088,
-      "productId": 3609268959,
-      "name": "Storm Aura",
+      "id": 1995224341,
+      "productId": 3714485519,
+      "name": "Premium Trade Booth",
       "isForSale": true,
-      "price": 1249,
-      "userBasePriceInRobux": 1249,
+      "price": 159,
+      "userBasePriceInRobux": 159,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -877,11 +898,11 @@
         "name": "SecretVerse Studio",
         "deprecatedId": 9856165412
       },
-      "displayName": "Storm Aura",
+      "displayName": "Premium Trade Booth",
       "displayDescription": "",
-      "displayIconImageAssetId": 129888978185005,
-      "created": "2026-07-10T16:32:27.239Z",
-      "updated": "2026-10-23T16:36:30.544Z"
+      "displayIconImageAssetId": 137891624628483,
+      "created": "2026-09-24T08:25:35.164Z",
+      "updated": "2026-09-26T16:10:08.62Z"
     },
     {
       "id": 1963986467,
@@ -905,48 +926,6 @@
       "updated": "2026-08-27T19:05:23.816Z"
     },
     {
-      "id": 1995224341,
-      "productId": 3714485519,
-      "name": "Premium Trade Booth",
-      "isForSale": true,
-      "price": 159,
-      "userBasePriceInRobux": 159,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1074557114,
-        "name": "SecretVerse Studio",
-        "deprecatedId": 9856165412
-      },
-      "displayName": "Premium Trade Booth",
-      "displayDescription": "",
-      "displayIconImageAssetId": 137891624628483,
-      "created": "2026-09-24T08:25:35.164Z",
-      "updated": "2026-09-26T16:10:08.62Z"
-    },
-    {
-      "id": 1898660800,
-      "productId": 3608786911,
-      "name": "Divine Trail",
-      "isForSale": true,
-      "price": 2100,
-      "userBasePriceInRobux": 2100,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1074557114,
-        "name": "SecretVerse Studio",
-        "deprecatedId": 9856165412
-      },
-      "displayName": "Divine Trail",
-      "displayDescription": "",
-      "displayIconImageAssetId": 113126045289353,
-      "created": "2026-07-06T17:47:39.422Z",
-      "updated": "2026-10-23T16:36:30.544Z"
-    },
-    {
       "id": 1898888828,
       "productId": 3608787088,
       "name": "Eternal Trail",
@@ -966,6 +945,27 @@
       "displayIconImageAssetId": 134148312301672,
       "created": "2026-07-06T17:48:22.101Z",
       "updated": "2026-10-23T16:36:30.544Z"
+    },
+    {
+      "id": 1950956476,
+      "productId": 3708030580,
+      "name": "Alphabet Aura",
+      "isForSale": true,
+      "price": 1449,
+      "userBasePriceInRobux": 1449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1074557114,
+        "name": "SecretVerse Studio",
+        "deprecatedId": 9856165412
+      },
+      "displayName": "Alphabet Aura",
+      "displayDescription": "Alphabet Aura",
+      "displayIconImageAssetId": 86732681967204,
+      "created": "2026-08-14T13:36:31.258Z",
+      "updated": "2026-09-11T05:20:18.124Z"
     },
     {
       "id": 1963812500,
@@ -1010,12 +1010,12 @@
       "updated": "2026-08-27T19:03:08.059Z"
     },
     {
-      "id": 1950956476,
-      "productId": 3708030580,
-      "name": "Alphabet Aura",
+      "id": 1898660800,
+      "productId": 3608786911,
+      "name": "Divine Trail",
       "isForSale": true,
-      "price": 1449,
-      "userBasePriceInRobux": 1449,
+      "price": 2100,
+      "userBasePriceInRobux": 2100,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -1024,32 +1024,11 @@
         "name": "SecretVerse Studio",
         "deprecatedId": 9856165412
       },
-      "displayName": "Alphabet Aura",
-      "displayDescription": "Alphabet Aura",
-      "displayIconImageAssetId": 86732681967204,
-      "created": "2026-08-14T13:36:31.258Z",
-      "updated": "2026-09-11T05:20:18.124Z"
-    },
-    {
-      "id": 1962480504,
-      "productId": 3710124226,
-      "name": "Caramel Trail",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1074557114,
-        "name": "SecretVerse Studio",
-        "deprecatedId": 9856165412
-      },
-      "displayName": "Caramel Trail",
-      "displayDescription": "Trail for Galaxy 2",
-      "displayIconImageAssetId": 77316373419939,
-      "created": "2026-08-27T18:49:43.182Z",
-      "updated": "2026-08-27T19:04:49.3Z"
+      "displayName": "Divine Trail",
+      "displayDescription": "",
+      "displayIconImageAssetId": 113126045289353,
+      "created": "2026-07-06T17:47:39.422Z",
+      "updated": "2026-10-23T16:36:30.544Z"
     },
     {
       "id": 1962948494,
@@ -1092,6 +1071,48 @@
       "displayIconImageAssetId": 85211780149519,
       "created": "2026-09-04T20:23:06.928Z",
       "updated": "2026-09-04T20:23:38.776Z"
+    },
+    {
+      "id": 1962480504,
+      "productId": 3710124226,
+      "name": "Caramel Trail",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1074557114,
+        "name": "SecretVerse Studio",
+        "deprecatedId": 9856165412
+      },
+      "displayName": "Caramel Trail",
+      "displayDescription": "Trail for Galaxy 2",
+      "displayIconImageAssetId": 77316373419939,
+      "created": "2026-08-27T18:49:43.182Z",
+      "updated": "2026-08-27T19:04:49.3Z"
+    },
+    {
+      "id": 1907952999,
+      "productId": 3609268950,
+      "name": "Chocolate Aura",
+      "isForSale": true,
+      "price": 1099,
+      "userBasePriceInRobux": 1099,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1074557114,
+        "name": "SecretVerse Studio",
+        "deprecatedId": 9856165412
+      },
+      "displayName": "Chocolate Aura",
+      "displayDescription": "",
+      "displayIconImageAssetId": 120761303552396,
+      "created": "2026-07-10T16:32:06.811Z",
+      "updated": "2026-09-11T05:20:19.705Z"
     },
     {
       "id": 1900232827,
@@ -1155,27 +1176,6 @@
       "displayIconImageAssetId": 86400253167962,
       "created": "2026-08-27T18:48:38.644Z",
       "updated": "2026-08-27T19:04:16.43Z"
-    },
-    {
-      "id": 1907952999,
-      "productId": 3609268950,
-      "name": "Chocolate Aura",
-      "isForSale": true,
-      "price": 1099,
-      "userBasePriceInRobux": 1099,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1074557114,
-        "name": "SecretVerse Studio",
-        "deprecatedId": 9856165412
-      },
-      "displayName": "Chocolate Aura",
-      "displayDescription": "",
-      "displayIconImageAssetId": 120761303552396,
-      "created": "2026-07-10T16:32:06.811Z",
-      "updated": "2026-09-11T05:20:19.705Z"
     },
     {
       "id": 1928718370,
@@ -1875,48 +1875,6 @@
         "updated": "2026-09-11T05:20:18.71Z"
       },
       {
-        "id": 1898384825,
-        "productId": 3608787158,
-        "name": "Transcendant Trail",
-        "isForSale": true,
-        "price": 2350,
-        "userBasePriceInRobux": 2350,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1074557114,
-          "name": "SecretVerse Studio",
-          "deprecatedId": 9856165412
-        },
-        "displayName": "Transcendant Trail",
-        "displayDescription": "",
-        "displayIconImageAssetId": 104328799007590,
-        "created": "2026-07-06T17:48:01.967Z",
-        "updated": "2026-09-11T05:20:18.506Z"
-      },
-      {
-        "id": 1998662643,
-        "productId": 3714849846,
-        "name": "Spooky Trail",
-        "isForSale": true,
-        "price": 1835,
-        "userBasePriceInRobux": 1835,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1074557114,
-          "name": "SecretVerse Studio",
-          "deprecatedId": 9856165412
-        },
-        "displayName": "Spooky Trail",
-        "displayDescription": "",
-        "displayIconImageAssetId": 106325143050331,
-        "created": "2026-09-26T11:31:08.169Z",
-        "updated": "2026-11-13T17:30:51.543Z"
-      },
-      {
         "id": 1841065578,
         "productId": 3593505349,
         "name": "GlowAura",
@@ -1980,27 +1938,6 @@
         "updated": "2026-09-11T05:20:19.301Z"
       },
       {
-        "id": 1826883825,
-        "productId": 3589247942,
-        "name": "CosmicTrail",
-        "isForSale": true,
-        "price": 1599,
-        "userBasePriceInRobux": 1599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1074557114,
-          "name": "SecretVerse Studio",
-          "deprecatedId": 9856165412
-        },
-        "displayName": "CosmicTrail",
-        "displayDescription": "",
-        "displayIconImageAssetId": 84608569549617,
-        "created": "2026-05-07T12:53:57.927Z",
-        "updated": "2026-09-11T05:20:19.503Z"
-      },
-      {
         "id": 1883044917,
         "productId": 3605886256,
         "name": "Electric Aura",
@@ -2022,12 +1959,12 @@
         "updated": "2026-10-23T16:36:30.544Z"
       },
       {
-        "id": 1840979522,
-        "productId": 3593505602,
-        "name": "WaterAura",
+        "id": 1898384825,
+        "productId": 3608787158,
+        "name": "Transcendant Trail",
         "isForSale": true,
-        "price": 395,
-        "userBasePriceInRobux": 395,
+        "price": 2350,
+        "userBasePriceInRobux": 2350,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2036,11 +1973,32 @@
           "name": "SecretVerse Studio",
           "deprecatedId": 9856165412
         },
-        "displayName": "WaterAura",
+        "displayName": "Transcendant Trail",
         "displayDescription": "",
-        "displayIconImageAssetId": 103315051192745,
-        "created": "2026-05-16T16:13:58.507Z",
-        "updated": "2026-11-13T17:30:13.545Z"
+        "displayIconImageAssetId": 104328799007590,
+        "created": "2026-07-06T17:48:01.967Z",
+        "updated": "2026-09-11T05:20:18.506Z"
+      },
+      {
+        "id": 1826883825,
+        "productId": 3589247942,
+        "name": "CosmicTrail",
+        "isForSale": true,
+        "price": 1599,
+        "userBasePriceInRobux": 1599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1074557114,
+          "name": "SecretVerse Studio",
+          "deprecatedId": 9856165412
+        },
+        "displayName": "CosmicTrail",
+        "displayDescription": "",
+        "displayIconImageAssetId": 84608569549617,
+        "created": "2026-05-07T12:53:57.927Z",
+        "updated": "2026-09-11T05:20:19.503Z"
       },
       {
         "id": 1906711050,
@@ -2064,6 +2022,27 @@
         "updated": "2026-09-11T05:20:19.107Z"
       },
       {
+        "id": 1998662643,
+        "productId": 3714849846,
+        "name": "Spooky Trail",
+        "isForSale": true,
+        "price": 1835,
+        "userBasePriceInRobux": 1835,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1074557114,
+          "name": "SecretVerse Studio",
+          "deprecatedId": 9856165412
+        },
+        "displayName": "Spooky Trail",
+        "displayDescription": "",
+        "displayIconImageAssetId": 106325143050331,
+        "created": "2026-09-26T11:31:08.169Z",
+        "updated": "2026-11-13T17:30:51.543Z"
+      },
+      {
         "id": 1705766445,
         "productId": 3533702871,
         "name": "PurpleTrail",
@@ -2083,6 +2062,27 @@
         "displayIconImageAssetId": 81779444160961,
         "created": "2026-02-09T14:23:40.887Z",
         "updated": "2026-09-11T05:20:18.906Z"
+      },
+      {
+        "id": 1840979522,
+        "productId": 3593505602,
+        "name": "WaterAura",
+        "isForSale": true,
+        "price": 395,
+        "userBasePriceInRobux": 395,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1074557114,
+          "name": "SecretVerse Studio",
+          "deprecatedId": 9856165412
+        },
+        "displayName": "WaterAura",
+        "displayDescription": "",
+        "displayIconImageAssetId": 103315051192745,
+        "created": "2026-05-16T16:13:58.507Z",
+        "updated": "2026-11-13T17:30:13.545Z"
       },
       {
         "id": 1828536440,
@@ -2190,6 +2190,27 @@
         "updated": "2026-10-23T16:36:30.544Z"
       },
       {
+        "id": 1907497088,
+        "productId": 3609268959,
+        "name": "Storm Aura",
+        "isForSale": true,
+        "price": 1249,
+        "userBasePriceInRobux": 1249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1074557114,
+          "name": "SecretVerse Studio",
+          "deprecatedId": 9856165412
+        },
+        "displayName": "Storm Aura",
+        "displayDescription": "",
+        "displayIconImageAssetId": 129888978185005,
+        "created": "2026-07-10T16:32:27.239Z",
+        "updated": "2026-10-23T16:36:30.544Z"
+      },
+      {
         "id": 1898900881,
         "productId": 3608787130,
         "name": "Ascendant Trail",
@@ -2232,12 +2253,12 @@
         "updated": "2026-09-11T05:20:19.301Z"
       },
       {
-        "id": 1907497088,
-        "productId": 3609268959,
-        "name": "Storm Aura",
+        "id": 1995224341,
+        "productId": 3714485519,
+        "name": "Premium Trade Booth",
         "isForSale": true,
-        "price": 1249,
-        "userBasePriceInRobux": 1249,
+        "price": 159,
+        "userBasePriceInRobux": 159,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2246,11 +2267,11 @@
           "name": "SecretVerse Studio",
           "deprecatedId": 9856165412
         },
-        "displayName": "Storm Aura",
+        "displayName": "Premium Trade Booth",
         "displayDescription": "",
-        "displayIconImageAssetId": 129888978185005,
-        "created": "2026-07-10T16:32:27.239Z",
-        "updated": "2026-10-23T16:36:30.544Z"
+        "displayIconImageAssetId": 137891624628483,
+        "created": "2026-09-24T08:25:35.164Z",
+        "updated": "2026-09-26T16:10:08.62Z"
       },
       {
         "id": 1963986467,
@@ -2274,48 +2295,6 @@
         "updated": "2026-08-27T19:05:23.816Z"
       },
       {
-        "id": 1995224341,
-        "productId": 3714485519,
-        "name": "Premium Trade Booth",
-        "isForSale": true,
-        "price": 159,
-        "userBasePriceInRobux": 159,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1074557114,
-          "name": "SecretVerse Studio",
-          "deprecatedId": 9856165412
-        },
-        "displayName": "Premium Trade Booth",
-        "displayDescription": "",
-        "displayIconImageAssetId": 137891624628483,
-        "created": "2026-09-24T08:25:35.164Z",
-        "updated": "2026-09-26T16:10:08.62Z"
-      },
-      {
-        "id": 1898660800,
-        "productId": 3608786911,
-        "name": "Divine Trail",
-        "isForSale": true,
-        "price": 2100,
-        "userBasePriceInRobux": 2100,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1074557114,
-          "name": "SecretVerse Studio",
-          "deprecatedId": 9856165412
-        },
-        "displayName": "Divine Trail",
-        "displayDescription": "",
-        "displayIconImageAssetId": 113126045289353,
-        "created": "2026-07-06T17:47:39.422Z",
-        "updated": "2026-10-23T16:36:30.544Z"
-      },
-      {
         "id": 1898888828,
         "productId": 3608787088,
         "name": "Eternal Trail",
@@ -2335,6 +2314,27 @@
         "displayIconImageAssetId": 134148312301672,
         "created": "2026-07-06T17:48:22.101Z",
         "updated": "2026-10-23T16:36:30.544Z"
+      },
+      {
+        "id": 1950956476,
+        "productId": 3708030580,
+        "name": "Alphabet Aura",
+        "isForSale": true,
+        "price": 1449,
+        "userBasePriceInRobux": 1449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1074557114,
+          "name": "SecretVerse Studio",
+          "deprecatedId": 9856165412
+        },
+        "displayName": "Alphabet Aura",
+        "displayDescription": "Alphabet Aura",
+        "displayIconImageAssetId": 86732681967204,
+        "created": "2026-08-14T13:36:31.258Z",
+        "updated": "2026-09-11T05:20:18.124Z"
       },
       {
         "id": 1963812500,
@@ -2379,12 +2379,12 @@
         "updated": "2026-08-27T19:03:08.059Z"
       },
       {
-        "id": 1950956476,
-        "productId": 3708030580,
-        "name": "Alphabet Aura",
+        "id": 1898660800,
+        "productId": 3608786911,
+        "name": "Divine Trail",
         "isForSale": true,
-        "price": 1449,
-        "userBasePriceInRobux": 1449,
+        "price": 2100,
+        "userBasePriceInRobux": 2100,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2393,32 +2393,11 @@
           "name": "SecretVerse Studio",
           "deprecatedId": 9856165412
         },
-        "displayName": "Alphabet Aura",
-        "displayDescription": "Alphabet Aura",
-        "displayIconImageAssetId": 86732681967204,
-        "created": "2026-08-14T13:36:31.258Z",
-        "updated": "2026-09-11T05:20:18.124Z"
-      },
-      {
-        "id": 1962480504,
-        "productId": 3710124226,
-        "name": "Caramel Trail",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1074557114,
-          "name": "SecretVerse Studio",
-          "deprecatedId": 9856165412
-        },
-        "displayName": "Caramel Trail",
-        "displayDescription": "Trail for Galaxy 2",
-        "displayIconImageAssetId": 77316373419939,
-        "created": "2026-08-27T18:49:43.182Z",
-        "updated": "2026-08-27T19:04:49.3Z"
+        "displayName": "Divine Trail",
+        "displayDescription": "",
+        "displayIconImageAssetId": 113126045289353,
+        "created": "2026-07-06T17:47:39.422Z",
+        "updated": "2026-10-23T16:36:30.544Z"
       },
       {
         "id": 1962948494,
@@ -2461,6 +2440,48 @@
         "displayIconImageAssetId": 85211780149519,
         "created": "2026-09-04T20:23:06.928Z",
         "updated": "2026-09-04T20:23:38.776Z"
+      },
+      {
+        "id": 1962480504,
+        "productId": 3710124226,
+        "name": "Caramel Trail",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1074557114,
+          "name": "SecretVerse Studio",
+          "deprecatedId": 9856165412
+        },
+        "displayName": "Caramel Trail",
+        "displayDescription": "Trail for Galaxy 2",
+        "displayIconImageAssetId": 77316373419939,
+        "created": "2026-08-27T18:49:43.182Z",
+        "updated": "2026-08-27T19:04:49.3Z"
+      },
+      {
+        "id": 1907952999,
+        "productId": 3609268950,
+        "name": "Chocolate Aura",
+        "isForSale": true,
+        "price": 1099,
+        "userBasePriceInRobux": 1099,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1074557114,
+          "name": "SecretVerse Studio",
+          "deprecatedId": 9856165412
+        },
+        "displayName": "Chocolate Aura",
+        "displayDescription": "",
+        "displayIconImageAssetId": 120761303552396,
+        "created": "2026-07-10T16:32:06.811Z",
+        "updated": "2026-09-11T05:20:19.705Z"
       },
       {
         "id": 1900232827,
@@ -2524,27 +2545,6 @@
         "displayIconImageAssetId": 86400253167962,
         "created": "2026-08-27T18:48:38.644Z",
         "updated": "2026-08-27T19:04:16.43Z"
-      },
-      {
-        "id": 1907952999,
-        "productId": 3609268950,
-        "name": "Chocolate Aura",
-        "isForSale": true,
-        "price": 1099,
-        "userBasePriceInRobux": 1099,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1074557114,
-          "name": "SecretVerse Studio",
-          "deprecatedId": 9856165412
-        },
-        "displayName": "Chocolate Aura",
-        "displayDescription": "",
-        "displayIconImageAssetId": 120761303552396,
-        "created": "2026-07-10T16:32:06.811Z",
-        "updated": "2026-09-11T05:20:19.705Z"
       },
       {
         "id": 1928718370,

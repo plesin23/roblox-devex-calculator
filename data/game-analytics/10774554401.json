@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10774554401,
-  "checked_at": "2026-11-30T15:35:40Z",
+  "checked_at": "2026-11-30T17:32:44Z",
   "chart_entry": {
     "universe_id": 10774554401,
     "name": "Prison Tycoon",
-    "playing": 5936,
+    "playing": 5522,
     "root_place_id": 139752339597157,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-90a0877360c932e0aa38672bc1f8d98c/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 71
   },
   "robloxGame": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 6,
       "created": "2026-11-03T19:24:06.437Z",
       "updated": "2026-11-29T04:00:30.329Z",
-      "playing": 5915,
-      "visits": 7210198,
-      "favorites": 58885,
-      "likes": 68969,
-      "dislikes": 2004,
+      "playing": 5438,
+      "visits": 7256918,
+      "favorites": 59131,
+      "likes": 69278,
+      "dislikes": 2013,
       "likeRatio": 97.2,
       "peak": 16061,
       "peakAt": 1795361400,
@@ -44,7 +44,7 @@
         "lowUsd": 31531,
         "highUsd": 84083,
         "monthlyRobux": 13829420,
-        "avgPlaying": 6038,
+        "avgPlaying": 5764,
         "basis": "Top Earning chart",
         "earningRank": 236,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        9323,
-        9284,
-        9135,
-        9289,
         9132,
         9048,
         8700,
@@ -110,11 +106,15 @@
         5918,
         6088,
         6088,
-        5921
+        5921,
+        5829,
+        5823,
+        5810,
+        5462
       ],
       "url": "https://www.roblox.com/games/139752339597157",
-      "change1h": -2.8,
-      "change24h": -37.5,
+      "change1h": -6.6,
+      "change24h": -41.5,
       "updates": [
         {
           "ts": 1795921200,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 2071182371,
-      "productId": 3728159341,
-      "name": "High-Security Guards",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 299349841,
-        "name": "Big Oof Club",
-        "deprecatedId": 9380124845
-      },
-      "displayName": "High-Security Guards",
-      "displayDescription": "Your guards get riot gear, move 30% faster and catch escapees on touch.",
-      "displayIconImageAssetId": 129993074435223,
-      "created": "2026-11-04T09:45:03.164Z",
-      "updated": "2026-11-22T16:55:01.556Z"
-    },
-    {
       "id": 2066978169,
       "productId": 3728272944,
       "name": "Full Roster",
@@ -233,12 +212,12 @@
       "updated": "2026-11-22T16:55:01.556Z"
     },
     {
-      "id": 2068609911,
-      "productId": 3728159331,
-      "name": "Auto-Lock Doors",
+      "id": 2071182371,
+      "productId": 3728159341,
+      "name": "High-Security Guards",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -247,10 +226,10 @@
         "name": "Big Oof Club",
         "deprecatedId": 9380124845
       },
-      "displayName": "Auto-Lock Doors",
-      "displayDescription": "Cell doors close and lock behind you. No more open-door escapes.",
-      "displayIconImageAssetId": 127924323432105,
-      "created": "2026-11-04T09:44:58.669Z",
+      "displayName": "High-Security Guards",
+      "displayDescription": "Your guards get riot gear, move 30% faster and catch escapees on touch.",
+      "displayIconImageAssetId": 129993074435223,
+      "created": "2026-11-04T09:45:03.164Z",
       "updated": "2026-11-22T16:55:01.556Z"
     },
     {
@@ -272,6 +251,27 @@
       "displayDescription": "A second building site and crews 25% faster. They brought donuts. Build 2 things at once, construction time x0.75.",
       "displayIconImageAssetId": 105676620829919,
       "created": "2026-11-04T18:17:21.055Z",
+      "updated": "2026-11-22T16:55:01.556Z"
+    },
+    {
+      "id": 2068609911,
+      "productId": 3728159331,
+      "name": "Auto-Lock Doors",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 299349841,
+        "name": "Big Oof Club",
+        "deprecatedId": 9380124845
+      },
+      "displayName": "Auto-Lock Doors",
+      "displayDescription": "Cell doors close and lock behind you. No more open-door escapes.",
+      "displayIconImageAssetId": 127924323432105,
+      "created": "2026-11-04T09:44:58.669Z",
       "updated": "2026-11-22T16:55:01.556Z"
     },
     {
@@ -485,6 +485,27 @@
       "updated": "2026-11-22T16:55:01.556Z"
     },
     {
+      "id": 2067080013,
+      "productId": 3728159339,
+      "name": "Taser",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 299349841,
+        "name": "Big Oof Club",
+        "deprecatedId": 9380124845
+      },
+      "displayName": "Taser",
+      "displayDescription": "Stun an escaping or fighting inmate from range for 2 seconds. Never works on calm inmates.",
+      "displayIconImageAssetId": 84536954424772,
+      "created": "2026-11-04T09:45:01.544Z",
+      "updated": "2026-11-22T16:55:01.556Z"
+    },
+    {
       "id": 2068621931,
       "productId": 3728159371,
       "name": "Guard #4",
@@ -524,27 +545,6 @@
       "displayDescription": "A fifth guard for your prison (the maximum). Yours for good: the gold pad builds him for free.",
       "displayIconImageAssetId": 123070357541383,
       "created": "2026-11-04T09:45:13.003Z",
-      "updated": "2026-11-22T16:55:01.556Z"
-    },
-    {
-      "id": 2067080013,
-      "productId": 3728159339,
-      "name": "Taser",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 299349841,
-        "name": "Big Oof Club",
-        "deprecatedId": 9380124845
-      },
-      "displayName": "Taser",
-      "displayDescription": "Stun an escaping or fighting inmate from range for 2 seconds. Never works on calm inmates.",
-      "displayIconImageAssetId": 84536954424772,
-      "created": "2026-11-04T09:45:01.544Z",
       "updated": "2026-11-22T16:55:01.556Z"
     },
     {
@@ -632,6 +632,27 @@
       "updated": "2026-11-22T16:55:01.556Z"
     },
     {
+      "id": 2100301501,
+      "productId": 3737053561,
+      "name": "Baseball Bat",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 299349841,
+        "name": "Big Oof Club",
+        "deprecatedId": 9380124845
+      },
+      "displayName": "Baseball Bat",
+      "displayDescription": "A baseball bat for your toolbox. Swing it to knock escaping inmates off their feet and send your friends flying, just for fun. Yours for good.",
+      "displayIconImageAssetId": 139707682467073,
+      "created": "2026-11-27T18:59:35.171Z",
+      "updated": "2026-11-27T18:59:58.289Z"
+    },
+    {
       "id": 2067433951,
       "productId": 3728159400,
       "name": "Nurse #2",
@@ -672,27 +693,6 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-11-19T23:57:52.081Z",
       "updated": "2026-11-22T16:55:01.556Z"
-    },
-    {
-      "id": 2100301501,
-      "productId": 3737053561,
-      "name": "Baseball Bat",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 299349841,
-        "name": "Big Oof Club",
-        "deprecatedId": 9380124845
-      },
-      "displayName": "Baseball Bat",
-      "displayDescription": "A baseball bat for your toolbox. Swing it to knock escaping inmates off their feet and send your friends flying, just for fun. Yours for good.",
-      "displayIconImageAssetId": 139707682467073,
-      "created": "2026-11-27T18:59:35.171Z",
-      "updated": "2026-11-27T18:59:58.289Z"
     },
     {
       "id": 2099341396,
@@ -909,27 +909,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2071182371,
-        "productId": 3728159341,
-        "name": "High-Security Guards",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 299349841,
-          "name": "Big Oof Club",
-          "deprecatedId": 9380124845
-        },
-        "displayName": "High-Security Guards",
-        "displayDescription": "Your guards get riot gear, move 30% faster and catch escapees on touch.",
-        "displayIconImageAssetId": 129993074435223,
-        "created": "2026-11-04T09:45:03.164Z",
-        "updated": "2026-11-22T16:55:01.556Z"
-      },
-      {
         "id": 2066978169,
         "productId": 3728272944,
         "name": "Full Roster",
@@ -951,12 +930,12 @@
         "updated": "2026-11-22T16:55:01.556Z"
       },
       {
-        "id": 2068609911,
-        "productId": 3728159331,
-        "name": "Auto-Lock Doors",
+        "id": 2071182371,
+        "productId": 3728159341,
+        "name": "High-Security Guards",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -965,10 +944,10 @@
           "name": "Big Oof Club",
           "deprecatedId": 9380124845
         },
-        "displayName": "Auto-Lock Doors",
-        "displayDescription": "Cell doors close and lock behind you. No more open-door escapes.",
-        "displayIconImageAssetId": 127924323432105,
-        "created": "2026-11-04T09:44:58.669Z",
+        "displayName": "High-Security Guards",
+        "displayDescription": "Your guards get riot gear, move 30% faster and catch escapees on touch.",
+        "displayIconImageAssetId": 129993074435223,
+        "created": "2026-11-04T09:45:03.164Z",
         "updated": "2026-11-22T16:55:01.556Z"
       },
       {
@@ -990,6 +969,27 @@
         "displayDescription": "A second building site and crews 25% faster. They brought donuts. Build 2 things at once, construction time x0.75.",
         "displayIconImageAssetId": 105676620829919,
         "created": "2026-11-04T18:17:21.055Z",
+        "updated": "2026-11-22T16:55:01.556Z"
+      },
+      {
+        "id": 2068609911,
+        "productId": 3728159331,
+        "name": "Auto-Lock Doors",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 299349841,
+          "name": "Big Oof Club",
+          "deprecatedId": 9380124845
+        },
+        "displayName": "Auto-Lock Doors",
+        "displayDescription": "Cell doors close and lock behind you. No more open-door escapes.",
+        "displayIconImageAssetId": 127924323432105,
+        "created": "2026-11-04T09:44:58.669Z",
         "updated": "2026-11-22T16:55:01.556Z"
       },
       {
@@ -1203,6 +1203,27 @@
         "updated": "2026-11-22T16:55:01.556Z"
       },
       {
+        "id": 2067080013,
+        "productId": 3728159339,
+        "name": "Taser",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 299349841,
+          "name": "Big Oof Club",
+          "deprecatedId": 9380124845
+        },
+        "displayName": "Taser",
+        "displayDescription": "Stun an escaping or fighting inmate from range for 2 seconds. Never works on calm inmates.",
+        "displayIconImageAssetId": 84536954424772,
+        "created": "2026-11-04T09:45:01.544Z",
+        "updated": "2026-11-22T16:55:01.556Z"
+      },
+      {
         "id": 2068621931,
         "productId": 3728159371,
         "name": "Guard #4",
@@ -1242,27 +1263,6 @@
         "displayDescription": "A fifth guard for your prison (the maximum). Yours for good: the gold pad builds him for free.",
         "displayIconImageAssetId": 123070357541383,
         "created": "2026-11-04T09:45:13.003Z",
-        "updated": "2026-11-22T16:55:01.556Z"
-      },
-      {
-        "id": 2067080013,
-        "productId": 3728159339,
-        "name": "Taser",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 299349841,
-          "name": "Big Oof Club",
-          "deprecatedId": 9380124845
-        },
-        "displayName": "Taser",
-        "displayDescription": "Stun an escaping or fighting inmate from range for 2 seconds. Never works on calm inmates.",
-        "displayIconImageAssetId": 84536954424772,
-        "created": "2026-11-04T09:45:01.544Z",
         "updated": "2026-11-22T16:55:01.556Z"
       },
       {
@@ -1350,6 +1350,27 @@
         "updated": "2026-11-22T16:55:01.556Z"
       },
       {
+        "id": 2100301501,
+        "productId": 3737053561,
+        "name": "Baseball Bat",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 299349841,
+          "name": "Big Oof Club",
+          "deprecatedId": 9380124845
+        },
+        "displayName": "Baseball Bat",
+        "displayDescription": "A baseball bat for your toolbox. Swing it to knock escaping inmates off their feet and send your friends flying, just for fun. Yours for good.",
+        "displayIconImageAssetId": 139707682467073,
+        "created": "2026-11-27T18:59:35.171Z",
+        "updated": "2026-11-27T18:59:58.289Z"
+      },
+      {
         "id": 2067433951,
         "productId": 3728159400,
         "name": "Nurse #2",
@@ -1390,27 +1411,6 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-11-19T23:57:52.081Z",
         "updated": "2026-11-22T16:55:01.556Z"
-      },
-      {
-        "id": 2100301501,
-        "productId": 3737053561,
-        "name": "Baseball Bat",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 299349841,
-          "name": "Big Oof Club",
-          "deprecatedId": 9380124845
-        },
-        "displayName": "Baseball Bat",
-        "displayDescription": "A baseball bat for your toolbox. Swing it to knock escaping inmates off their feet and send your friends flying, just for fun. Yours for good.",
-        "displayIconImageAssetId": 139707682467073,
-        "created": "2026-11-27T18:59:35.171Z",
-        "updated": "2026-11-27T18:59:58.289Z"
       },
       {
         "id": 2099341396,

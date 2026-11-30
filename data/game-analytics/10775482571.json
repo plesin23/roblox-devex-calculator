@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775482571,
-  "checked_at": "2026-11-30T15:35:22Z",
+  "checked_at": "2026-11-30T17:32:25Z",
   "chart_entry": {
     "universe_id": 10775482571,
     "name": "Chase a Storm! [1-4 PLAYER!]",
-    "playing": 3582,
+    "playing": 3800,
     "root_place_id": 130973302679846,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 20,
       "created": "2026-11-09T03:23:26.999Z",
       "updated": "2026-11-29T20:34:28.745Z",
-      "playing": 3589,
-      "visits": 6072512,
-      "favorites": 213590,
-      "likes": 26385,
-      "dislikes": 887,
-      "likeRatio": 96.7,
+      "playing": 3772,
+      "visits": 6105109,
+      "favorites": 214562,
+      "likes": 26495,
+      "dislikes": 888,
+      "likeRatio": 96.8,
       "peak": 10763,
       "peakAt": 1795807800,
       "trackedSince": 1795310100,
@@ -44,7 +44,7 @@
         "lowUsd": 28986,
         "highUsd": 77295,
         "monthlyRobux": 12713061,
-        "avgPlaying": 5080,
+        "avgPlaying": 4753,
         "basis": "Top Earning chart",
         "earningRank": 255,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        7472,
-        7652,
-        7627,
-        7840,
         7845,
         7917,
         8029,
@@ -110,11 +106,15 @@
         3833,
         3677,
         3646,
-        3598
+        3598,
+        3502,
+        3792,
+        3732,
+        3761
       ],
       "url": "https://www.roblox.com/games/130973302679846",
-      "change1h": -2.4,
-      "change24h": -50.7,
+      "change1h": -0.5,
+      "change24h": -51.9,
       "updates": [
         {
           "ts": 1795984200,
@@ -380,27 +380,6 @@
       "updated": "2026-11-20T22:58:46.4Z"
     },
     {
-      "id": 2092444902,
-      "productId": 3733972084,
-      "name": "Dominus Bundle",
-      "isForSale": true,
-      "price": 1499,
-      "userBasePriceInRobux": 1499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 964485328,
-        "name": "nonlethal studios",
-        "deprecatedId": 11735267890
-      },
-      "displayName": "Dominus Bundle",
-      "displayDescription": "",
-      "displayIconImageAssetId": 74794014562828,
-      "created": "2026-11-20T18:25:10.034Z",
-      "updated": "2026-11-20T22:54:07.897Z"
-    },
-    {
       "id": 2093054991,
       "productId": 3732894608,
       "name": "Baseball Bat",
@@ -420,6 +399,27 @@
       "displayIconImageAssetId": 74806165357475,
       "created": "2026-11-17T19:38:07.033Z",
       "updated": "2026-11-18T23:24:52.442Z"
+    },
+    {
+      "id": 2092444902,
+      "productId": 3733972084,
+      "name": "Dominus Bundle",
+      "isForSale": true,
+      "price": 1499,
+      "userBasePriceInRobux": 1499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 964485328,
+        "name": "nonlethal studios",
+        "deprecatedId": 11735267890
+      },
+      "displayName": "Dominus Bundle",
+      "displayDescription": "",
+      "displayIconImageAssetId": 74794014562828,
+      "created": "2026-11-20T18:25:10.034Z",
+      "updated": "2026-11-20T22:54:07.897Z"
     },
     {
       "id": 2094562859,
@@ -443,27 +443,6 @@
       "updated": "2026-11-20T21:06:58.077Z"
     },
     {
-      "id": 2096956745,
-      "productId": 3733971451,
-      "name": "Dominus 1",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 964485328,
-        "name": "nonlethal studios",
-        "deprecatedId": 11735267890
-      },
-      "displayName": "Dominus 1",
-      "displayDescription": "",
-      "displayIconImageAssetId": 84241228008202,
-      "created": "2026-11-20T18:21:33.079Z",
-      "updated": "2026-11-20T21:06:54.026Z"
-    },
-    {
       "id": 2092568939,
       "productId": 3732894647,
       "name": "Lightning Bolt",
@@ -483,6 +462,27 @@
       "displayIconImageAssetId": 105241176723971,
       "created": "2026-11-17T19:38:18.625Z",
       "updated": "2026-11-18T23:22:55.173Z"
+    },
+    {
+      "id": 2096956745,
+      "productId": 3733971451,
+      "name": "Dominus 1",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 964485328,
+        "name": "nonlethal studios",
+        "deprecatedId": 11735267890
+      },
+      "displayName": "Dominus 1",
+      "displayDescription": "",
+      "displayIconImageAssetId": 84241228008202,
+      "created": "2026-11-20T18:21:33.079Z",
+      "updated": "2026-11-20T21:06:54.026Z"
     },
     {
       "id": 2089527597,
@@ -506,27 +506,6 @@
       "updated": "2026-11-17T16:30:13.521Z"
     },
     {
-      "id": 2092306991,
-      "productId": 3733971486,
-      "name": "USAV",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 964485328,
-        "name": "nonlethal studios",
-        "deprecatedId": 11735267890
-      },
-      "displayName": "USAV",
-      "displayDescription": "",
-      "displayIconImageAssetId": 138482837298199,
-      "created": "2026-11-20T18:21:44.58Z",
-      "updated": "2026-11-20T20:56:29.151Z"
-    },
-    {
       "id": 2099046663,
       "productId": 3736635727,
       "name": "Titan Interceptor",
@@ -546,6 +525,27 @@
       "displayIconImageAssetId": 100662560979608,
       "created": "2026-11-26T18:56:28.434Z",
       "updated": "2026-11-27T07:32:03.529Z"
+    },
+    {
+      "id": 2092306991,
+      "productId": 3733971486,
+      "name": "USAV",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 964485328,
+        "name": "nonlethal studios",
+        "deprecatedId": 11735267890
+      },
+      "displayName": "USAV",
+      "displayDescription": "",
+      "displayIconImageAssetId": 138482837298199,
+      "created": "2026-11-20T18:21:44.58Z",
+      "updated": "2026-11-20T20:56:29.151Z"
     },
     {
       "id": 2088519600,
@@ -867,27 +867,6 @@
         "updated": "2026-11-20T22:58:46.4Z"
       },
       {
-        "id": 2092444902,
-        "productId": 3733972084,
-        "name": "Dominus Bundle",
-        "isForSale": true,
-        "price": 1499,
-        "userBasePriceInRobux": 1499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 964485328,
-          "name": "nonlethal studios",
-          "deprecatedId": 11735267890
-        },
-        "displayName": "Dominus Bundle",
-        "displayDescription": "",
-        "displayIconImageAssetId": 74794014562828,
-        "created": "2026-11-20T18:25:10.034Z",
-        "updated": "2026-11-20T22:54:07.897Z"
-      },
-      {
         "id": 2093054991,
         "productId": 3732894608,
         "name": "Baseball Bat",
@@ -907,6 +886,27 @@
         "displayIconImageAssetId": 74806165357475,
         "created": "2026-11-17T19:38:07.033Z",
         "updated": "2026-11-18T23:24:52.442Z"
+      },
+      {
+        "id": 2092444902,
+        "productId": 3733972084,
+        "name": "Dominus Bundle",
+        "isForSale": true,
+        "price": 1499,
+        "userBasePriceInRobux": 1499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 964485328,
+          "name": "nonlethal studios",
+          "deprecatedId": 11735267890
+        },
+        "displayName": "Dominus Bundle",
+        "displayDescription": "",
+        "displayIconImageAssetId": 74794014562828,
+        "created": "2026-11-20T18:25:10.034Z",
+        "updated": "2026-11-20T22:54:07.897Z"
       },
       {
         "id": 2094562859,
@@ -930,27 +930,6 @@
         "updated": "2026-11-20T21:06:58.077Z"
       },
       {
-        "id": 2096956745,
-        "productId": 3733971451,
-        "name": "Dominus 1",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 964485328,
-          "name": "nonlethal studios",
-          "deprecatedId": 11735267890
-        },
-        "displayName": "Dominus 1",
-        "displayDescription": "",
-        "displayIconImageAssetId": 84241228008202,
-        "created": "2026-11-20T18:21:33.079Z",
-        "updated": "2026-11-20T21:06:54.026Z"
-      },
-      {
         "id": 2092568939,
         "productId": 3732894647,
         "name": "Lightning Bolt",
@@ -970,6 +949,27 @@
         "displayIconImageAssetId": 105241176723971,
         "created": "2026-11-17T19:38:18.625Z",
         "updated": "2026-11-18T23:22:55.173Z"
+      },
+      {
+        "id": 2096956745,
+        "productId": 3733971451,
+        "name": "Dominus 1",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 964485328,
+          "name": "nonlethal studios",
+          "deprecatedId": 11735267890
+        },
+        "displayName": "Dominus 1",
+        "displayDescription": "",
+        "displayIconImageAssetId": 84241228008202,
+        "created": "2026-11-20T18:21:33.079Z",
+        "updated": "2026-11-20T21:06:54.026Z"
       },
       {
         "id": 2089527597,
@@ -993,27 +993,6 @@
         "updated": "2026-11-17T16:30:13.521Z"
       },
       {
-        "id": 2092306991,
-        "productId": 3733971486,
-        "name": "USAV",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 964485328,
-          "name": "nonlethal studios",
-          "deprecatedId": 11735267890
-        },
-        "displayName": "USAV",
-        "displayDescription": "",
-        "displayIconImageAssetId": 138482837298199,
-        "created": "2026-11-20T18:21:44.58Z",
-        "updated": "2026-11-20T20:56:29.151Z"
-      },
-      {
         "id": 2099046663,
         "productId": 3736635727,
         "name": "Titan Interceptor",
@@ -1033,6 +1012,27 @@
         "displayIconImageAssetId": 100662560979608,
         "created": "2026-11-26T18:56:28.434Z",
         "updated": "2026-11-27T07:32:03.529Z"
+      },
+      {
+        "id": 2092306991,
+        "productId": 3733971486,
+        "name": "USAV",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 964485328,
+          "name": "nonlethal studios",
+          "deprecatedId": 11735267890
+        },
+        "displayName": "USAV",
+        "displayDescription": "",
+        "displayIconImageAssetId": 138482837298199,
+        "created": "2026-11-20T18:21:44.58Z",
+        "updated": "2026-11-20T20:56:29.151Z"
       },
       {
         "id": 2088519600,

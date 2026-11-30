@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776176370,
-  "checked_at": "2026-11-30T15:34:04Z",
+  "checked_at": "2026-11-30T17:31:14Z",
   "chart_entry": {
     "universe_id": 10776176370,
     "name": " RO-CAM [MOBILE & CONSOLE FIXES]",
-    "playing": 8281,
+    "playing": 8419,
     "root_place_id": 72746154142907,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 12,
       "created": "2026-11-12T16:42:49.204Z",
       "updated": "2026-11-30T15:21:46.191Z",
-      "playing": 8276,
-      "visits": 4108578,
-      "favorites": 39602,
-      "likes": 12889,
-      "dislikes": 3089,
-      "likeRatio": 80.7,
+      "playing": 8462,
+      "visits": 4191633,
+      "favorites": 40185,
+      "likes": 13057,
+      "dislikes": 3146,
+      "likeRatio": 80.6,
       "peak": 10406,
       "peakAt": 1795881600,
       "trackedSince": 1795622400,
@@ -44,7 +44,7 @@
         "lowUsd": 9716,
         "highUsd": 60726,
         "monthlyRobux": 6392196,
-        "avgPlaying": 7304,
+        "avgPlaying": 7192,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        9359,
-        9448,
-        9655,
-        9807,
         10132,
         10055,
         9928,
@@ -112,18 +108,22 @@
         8490,
         8321,
         8328,
-        8262
+        8262,
+        8376,
+        8194,
+        8461,
+        8462
       ],
       "url": "https://www.roblox.com/games/72746154142907",
-      "change1h": -0.5,
-      "change24h": -13.1,
+      "change1h": 3.3,
+      "change24h": -13.7,
       "updates": [
         {
           "ts": 1796045400,
           "playing": 8314,
           "before": 7050,
-          "after": 8333,
-          "pct": 18.2
+          "after": 8311,
+          "pct": 17.9
         },
         {
           "ts": 1796011200,
@@ -298,6 +298,27 @@
       "updated": "2026-11-28T01:53:37.542Z"
     },
     {
+      "id": 2099383833,
+      "productId": 3737400530,
+      "name": "Weapons Collection",
+      "isForSale": true,
+      "price": 1999,
+      "userBasePriceInRobux": 1999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 1536884669,
+        "name": "ShlopShlopz",
+        "deprecatedId": 1536884669
+      },
+      "displayName": "Weapons Collection",
+      "displayDescription": "Unlocks every gun in the game at the time you buy it - save 37% vs the six category passes. Guns added later are not included. Reward guns (like the day-7 TEC-9) are not included. Guns from this pass you already own are refunded at their full Marks value.",
+      "displayIconImageAssetId": 119851390777937,
+      "created": "2026-11-28T21:51:04.421Z",
+      "updated": "2026-11-30T01:34:50.954Z"
+    },
+    {
       "id": 2100163350,
       "productId": 3737033993,
       "name": "Street Weapons",
@@ -340,27 +361,6 @@
       "updated": "2026-11-30T01:23:24.649Z"
     },
     {
-      "id": 2099863449,
-      "productId": 3737033969,
-      "name": "Shotguns",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 1536884669,
-        "name": "ShlopShlopz",
-        "deprecatedId": 1536884669
-      },
-      "displayName": "Shotguns",
-      "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
-      "displayIconImageAssetId": 93676099162045,
-      "created": "2026-11-27T17:20:34.289Z",
-      "updated": "2026-11-30T01:23:24.841Z"
-    },
-    {
       "id": 2102298539,
       "productId": 3737033903,
       "name": "Pistols",
@@ -382,12 +382,12 @@
       "updated": "2026-11-30T01:23:24.442Z"
     },
     {
-      "id": 2089180870,
-      "productId": 3732169055,
-      "name": "Supporter",
+      "id": 2099863449,
+      "productId": 3737033969,
+      "name": "Shotguns",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -396,11 +396,11 @@
         "name": "ShlopShlopz",
         "deprecatedId": 1536884669
       },
-      "displayName": "Supporter",
-      "displayDescription": "Back the game. Adds a SUPPORTER title and a small mark beside your name. Cosmetic only: no Marks bonus, no gameplay effect.",
-      "displayIconImageAssetId": 77335356598496,
-      "created": "2026-11-16T04:58:51.625Z",
-      "updated": "2026-11-28T22:25:08.007Z"
+      "displayName": "Shotguns",
+      "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
+      "displayIconImageAssetId": 93676099162045,
+      "created": "2026-11-27T17:20:34.289Z",
+      "updated": "2026-11-30T01:23:24.841Z"
     },
     {
       "id": 2100427442,
@@ -424,12 +424,12 @@
       "updated": "2026-11-30T01:23:24.227Z"
     },
     {
-      "id": 2099383833,
-      "productId": 3737400530,
-      "name": "Weapons Collection",
+      "id": 2089180870,
+      "productId": 3732169055,
+      "name": "Supporter",
       "isForSale": true,
-      "price": 1999,
-      "userBasePriceInRobux": 1999,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -438,11 +438,11 @@
         "name": "ShlopShlopz",
         "deprecatedId": 1536884669
       },
-      "displayName": "Weapons Collection",
-      "displayDescription": "Unlocks every gun in the game at the time you buy it - save 37% vs the six category passes. Guns added later are not included. Reward guns (like the day-7 TEC-9) are not included. Guns from this pass you already own are refunded at their full Marks value.",
-      "displayIconImageAssetId": 119851390777937,
-      "created": "2026-11-28T21:51:04.421Z",
-      "updated": "2026-11-30T01:34:50.954Z"
+      "displayName": "Supporter",
+      "displayDescription": "Back the game. Adds a SUPPORTER title and a small mark beside your name. Cosmetic only: no Marks bonus, no gameplay effect.",
+      "displayIconImageAssetId": 77335356598496,
+      "created": "2026-11-16T04:58:51.625Z",
+      "updated": "2026-11-28T22:25:08.007Z"
     },
     {
       "id": 2088369423,
@@ -575,6 +575,27 @@
         "updated": "2026-11-28T01:53:37.542Z"
       },
       {
+        "id": 2099383833,
+        "productId": 3737400530,
+        "name": "Weapons Collection",
+        "isForSale": true,
+        "price": 1999,
+        "userBasePriceInRobux": 1999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 1536884669,
+          "name": "ShlopShlopz",
+          "deprecatedId": 1536884669
+        },
+        "displayName": "Weapons Collection",
+        "displayDescription": "Unlocks every gun in the game at the time you buy it - save 37% vs the six category passes. Guns added later are not included. Reward guns (like the day-7 TEC-9) are not included. Guns from this pass you already own are refunded at their full Marks value.",
+        "displayIconImageAssetId": 119851390777937,
+        "created": "2026-11-28T21:51:04.421Z",
+        "updated": "2026-11-30T01:34:50.954Z"
+      },
+      {
         "id": 2100163350,
         "productId": 3737033993,
         "name": "Street Weapons",
@@ -617,27 +638,6 @@
         "updated": "2026-11-30T01:23:24.649Z"
       },
       {
-        "id": 2099863449,
-        "productId": 3737033969,
-        "name": "Shotguns",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 1536884669,
-          "name": "ShlopShlopz",
-          "deprecatedId": 1536884669
-        },
-        "displayName": "Shotguns",
-        "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
-        "displayIconImageAssetId": 93676099162045,
-        "created": "2026-11-27T17:20:34.289Z",
-        "updated": "2026-11-30T01:23:24.841Z"
-      },
-      {
         "id": 2102298539,
         "productId": 3737033903,
         "name": "Pistols",
@@ -659,12 +659,12 @@
         "updated": "2026-11-30T01:23:24.442Z"
       },
       {
-        "id": 2089180870,
-        "productId": 3732169055,
-        "name": "Supporter",
+        "id": 2099863449,
+        "productId": 3737033969,
+        "name": "Shotguns",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -673,11 +673,11 @@
           "name": "ShlopShlopz",
           "deprecatedId": 1536884669
         },
-        "displayName": "Supporter",
-        "displayDescription": "Back the game. Adds a SUPPORTER title and a small mark beside your name. Cosmetic only: no Marks bonus, no gameplay effect.",
-        "displayIconImageAssetId": 77335356598496,
-        "created": "2026-11-16T04:58:51.625Z",
-        "updated": "2026-11-28T22:25:08.007Z"
+        "displayName": "Shotguns",
+        "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
+        "displayIconImageAssetId": 93676099162045,
+        "created": "2026-11-27T17:20:34.289Z",
+        "updated": "2026-11-30T01:23:24.841Z"
       },
       {
         "id": 2100427442,
@@ -701,12 +701,12 @@
         "updated": "2026-11-30T01:23:24.227Z"
       },
       {
-        "id": 2099383833,
-        "productId": 3737400530,
-        "name": "Weapons Collection",
+        "id": 2089180870,
+        "productId": 3732169055,
+        "name": "Supporter",
         "isForSale": true,
-        "price": 1999,
-        "userBasePriceInRobux": 1999,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -715,11 +715,11 @@
           "name": "ShlopShlopz",
           "deprecatedId": 1536884669
         },
-        "displayName": "Weapons Collection",
-        "displayDescription": "Unlocks every gun in the game at the time you buy it - save 37% vs the six category passes. Guns added later are not included. Reward guns (like the day-7 TEC-9) are not included. Guns from this pass you already own are refunded at their full Marks value.",
-        "displayIconImageAssetId": 119851390777937,
-        "created": "2026-11-28T21:51:04.421Z",
-        "updated": "2026-11-30T01:34:50.954Z"
+        "displayName": "Supporter",
+        "displayDescription": "Back the game. Adds a SUPPORTER title and a small mark beside your name. Cosmetic only: no Marks bonus, no gameplay effect.",
+        "displayIconImageAssetId": 77335356598496,
+        "created": "2026-11-16T04:58:51.625Z",
+        "updated": "2026-11-28T22:25:08.007Z"
       },
       {
         "id": 2088369423,

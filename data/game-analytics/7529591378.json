@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 7529591378,
-  "checked_at": "2026-11-30T15:34:35Z",
+  "checked_at": "2026-11-30T17:31:40Z",
   "chart_entry": {
     "universe_id": 7529591378,
     "name": "[THANKSGIVING] Practical Basketball",
-    "playing": 10263,
+    "playing": 12855,
     "root_place_id": 80681221431821,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 50,
       "created": "2025-04-12T21:12:12.84Z",
       "updated": "2026-11-26T01:29:00.289Z",
-      "playing": 10257,
-      "visits": 174933126,
-      "favorites": 205454,
-      "likes": 161955,
-      "dislikes": 13172,
+      "playing": 12999,
+      "visits": 174992015,
+      "favorites": 205505,
+      "likes": 162004,
+      "dislikes": 13177,
       "likeRatio": 92.5,
       "peak": 76668,
       "peakAt": 1795229100,
@@ -44,7 +44,7 @@
         "lowUsd": 1248635,
         "highUsd": 3329692,
         "monthlyRobux": 547646716,
-        "avgPlaying": 38485,
+        "avgPlaying": 36497,
         "basis": "Top Earning chart",
         "earningRank": 8,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        31622,
-        36141,
-        40760,
-        45490,
         49838,
         53385,
         57593,
@@ -110,11 +106,15 @@
         9656,
         9688,
         9863,
-        10187
+        10187,
+        10710,
+        11553,
+        12161,
+        12999
       ],
       "url": "https://www.roblox.com/games/80681221431821",
-      "change1h": 5.9,
-      "change24h": -63.5,
+      "change1h": 12.5,
+      "change24h": -71.4,
       "updates": [
         {
           "ts": 1795656600,
@@ -226,27 +226,6 @@
       "updated": "2026-10-25T19:30:50.611Z"
     },
     {
-      "id": 1930548253,
-      "productId": 3611833567,
-      "name": "Large Private Gym",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 16701350,
-        "name": "Practical's Games",
-        "deprecatedId": 4206698931
-      },
-      "displayName": "Large Private Gym",
-      "displayDescription": "",
-      "displayIconImageAssetId": 103718877831529,
-      "created": "2026-07-23T22:42:24.367Z",
-      "updated": "2026-08-12T15:13:41.208Z"
-    },
-    {
       "id": 1927146348,
       "productId": 3611833685,
       "name": "Extra Slots",
@@ -266,6 +245,27 @@
       "displayIconImageAssetId": 128923871810264,
       "created": "2026-07-23T22:20:49.216Z",
       "updated": "2026-08-12T14:29:39.331Z"
+    },
+    {
+      "id": 1930548253,
+      "productId": 3611833567,
+      "name": "Large Private Gym",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 16701350,
+        "name": "Practical's Games",
+        "deprecatedId": 4206698931
+      },
+      "displayName": "Large Private Gym",
+      "displayDescription": "",
+      "displayIconImageAssetId": 103718877831529,
+      "created": "2026-07-23T22:42:24.367Z",
+      "updated": "2026-08-12T15:13:41.208Z"
     },
     {
       "id": 1927998364,
@@ -503,27 +503,6 @@
         "updated": "2026-10-25T19:30:50.611Z"
       },
       {
-        "id": 1930548253,
-        "productId": 3611833567,
-        "name": "Large Private Gym",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 16701350,
-          "name": "Practical's Games",
-          "deprecatedId": 4206698931
-        },
-        "displayName": "Large Private Gym",
-        "displayDescription": "",
-        "displayIconImageAssetId": 103718877831529,
-        "created": "2026-07-23T22:42:24.367Z",
-        "updated": "2026-08-12T15:13:41.208Z"
-      },
-      {
         "id": 1927146348,
         "productId": 3611833685,
         "name": "Extra Slots",
@@ -543,6 +522,27 @@
         "displayIconImageAssetId": 128923871810264,
         "created": "2026-07-23T22:20:49.216Z",
         "updated": "2026-08-12T14:29:39.331Z"
+      },
+      {
+        "id": 1930548253,
+        "productId": 3611833567,
+        "name": "Large Private Gym",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 16701350,
+          "name": "Practical's Games",
+          "deprecatedId": 4206698931
+        },
+        "displayName": "Large Private Gym",
+        "displayDescription": "",
+        "displayIconImageAssetId": 103718877831529,
+        "created": "2026-07-23T22:42:24.367Z",
+        "updated": "2026-08-12T15:13:41.208Z"
       },
       {
         "id": 1927998364,

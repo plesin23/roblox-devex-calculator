@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774761774,
-  "checked_at": "2026-11-30T15:35:50Z",
+  "checked_at": "2026-11-30T17:32:54Z",
   "chart_entry": {
     "universe_id": 10774761774,
     "name": "Relaxing Nature Obby",
-    "playing": 3882,
+    "playing": 4284,
     "root_place_id": 73535452172577,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-766d0426a166127ef74e3fbcba030bea/150/150/Image/Png/noFilter",
       "maxPlayers": 60,
       "created": "2026-11-05T05:19:50.768Z",
-      "updated": "2026-11-30T15:31:21.504Z",
-      "playing": 4005,
-      "visits": 1819079,
-      "favorites": 18801,
-      "likes": 3809,
-      "dislikes": 995,
+      "updated": "2026-11-30T17:30:50.532Z",
+      "playing": 4287,
+      "visits": 1873777,
+      "favorites": 19207,
+      "likes": 3885,
+      "dislikes": 1012,
       "likeRatio": 79.3,
       "peak": 5431,
       "peakAt": 1795981500,
@@ -44,7 +44,7 @@
         "lowUsd": 9716,
         "highUsd": 60726,
         "monthlyRobux": 6392196,
-        "avgPlaying": 3830,
+        "avgPlaying": 3783,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        4529,
-        4638,
-        5097,
-        5086,
         5147,
         5234,
         5279,
@@ -112,18 +108,29 @@
         4196,
         4103,
         4042,
-        3932
+        3932,
+        4142,
+        4193,
+        4380,
+        4278
       ],
       "url": "https://www.roblox.com/games/73535452172577",
-      "change1h": -2.4,
-      "change24h": -5.2,
+      "change1h": 2.2,
+      "change24h": -15.7,
       "updates": [
+        {
+          "ts": 1796059800,
+          "playing": 4278,
+          "before": 4137,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796048100,
           "playing": 4124,
           "before": 4016,
-          "after": 4044,
-          "pct": 0.7
+          "after": 4137,
+          "pct": 3
         },
         {
           "ts": 1796036400,
@@ -180,25 +187,18 @@
           "before": 3328,
           "after": 3748,
           "pct": 12.6
-        },
-        {
-          "ts": 1795861800,
-          "playing": 2575,
-          "before": 2411,
-          "after": 2863,
-          "pct": 18.8
         }
       ]
     }
   },
   "passes": [
     {
-      "id": 2092241044,
-      "productId": 3734077199,
-      "name": "Frost Trail (Limited)",
+      "id": 2070428071,
+      "productId": 3728438092,
+      "name": "UNLIMITED REVIVE",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -207,10 +207,31 @@
         "name": "ASMR Jumps",
         "deprecatedId": 11942180772
       },
-      "displayName": "Frost Trail (Limited)",
-      "displayDescription": "Limited: on sale for a short time only. An icy ribbon and falling snow that everyone sees. Owners keep it forever.",
-      "displayIconImageAssetId": 100831880000448,
-      "created": "2026-11-21T05:24:29.508Z",
+      "displayName": "UNLIMITED REVIVE",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-05T06:49:11.702Z",
+      "updated": "2026-11-05T06:49:26.803Z"
+    },
+    {
+      "id": 2096926901,
+      "productId": 3734077194,
+      "name": "Aurora Trail",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 424968564,
+        "name": "ASMR Jumps",
+        "deprecatedId": 11942180772
+      },
+      "displayName": "Aurora Trail",
+      "displayDescription": "A northern-lights ribbon and drifting glow that everyone sees. Wear it from the TRAILS tab in your inventory.",
+      "displayIconImageAssetId": 72639312812625,
+      "created": "2026-11-21T05:24:27.288Z",
       "updated": "2026-11-28T10:39:09.861Z"
     },
     {
@@ -235,12 +256,12 @@
       "updated": "2026-11-28T10:39:09.861Z"
     },
     {
-      "id": 2096926901,
-      "productId": 3734077194,
-      "name": "Aurora Trail",
+      "id": 2092241044,
+      "productId": 3734077199,
+      "name": "Frost Trail (Limited)",
       "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -249,10 +270,10 @@
         "name": "ASMR Jumps",
         "deprecatedId": 11942180772
       },
-      "displayName": "Aurora Trail",
-      "displayDescription": "A northern-lights ribbon and drifting glow that everyone sees. Wear it from the TRAILS tab in your inventory.",
-      "displayIconImageAssetId": 72639312812625,
-      "created": "2026-11-21T05:24:27.288Z",
+      "displayName": "Frost Trail (Limited)",
+      "displayDescription": "Limited: on sale for a short time only. An icy ribbon and falling snow that everyone sees. Owners keep it forever.",
+      "displayIconImageAssetId": 100831880000448,
+      "created": "2026-11-21T05:24:29.508Z",
       "updated": "2026-11-28T10:39:09.861Z"
     },
     {
@@ -275,39 +296,18 @@
       "displayIconImageAssetId": 135416203555846,
       "created": "2026-11-21T05:24:09.676Z",
       "updated": "2026-11-28T10:39:09.861Z"
-    },
-    {
-      "id": 2070428071,
-      "productId": 3728438092,
-      "name": "UNLIMITED REVIVE",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 424968564,
-        "name": "ASMR Jumps",
-        "deprecatedId": 11942180772
-      },
-      "displayName": "UNLIMITED REVIVE",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-05T06:49:11.702Z",
-      "updated": "2026-11-05T06:49:26.803Z"
     }
   ],
   "errors": [],
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2092241044,
-        "productId": 3734077199,
-        "name": "Frost Trail (Limited)",
+        "id": 2070428071,
+        "productId": 3728438092,
+        "name": "UNLIMITED REVIVE",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -316,10 +316,31 @@
           "name": "ASMR Jumps",
           "deprecatedId": 11942180772
         },
-        "displayName": "Frost Trail (Limited)",
-        "displayDescription": "Limited: on sale for a short time only. An icy ribbon and falling snow that everyone sees. Owners keep it forever.",
-        "displayIconImageAssetId": 100831880000448,
-        "created": "2026-11-21T05:24:29.508Z",
+        "displayName": "UNLIMITED REVIVE",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-05T06:49:11.702Z",
+        "updated": "2026-11-05T06:49:26.803Z"
+      },
+      {
+        "id": 2096926901,
+        "productId": 3734077194,
+        "name": "Aurora Trail",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 424968564,
+          "name": "ASMR Jumps",
+          "deprecatedId": 11942180772
+        },
+        "displayName": "Aurora Trail",
+        "displayDescription": "A northern-lights ribbon and drifting glow that everyone sees. Wear it from the TRAILS tab in your inventory.",
+        "displayIconImageAssetId": 72639312812625,
+        "created": "2026-11-21T05:24:27.288Z",
         "updated": "2026-11-28T10:39:09.861Z"
       },
       {
@@ -344,12 +365,12 @@
         "updated": "2026-11-28T10:39:09.861Z"
       },
       {
-        "id": 2096926901,
-        "productId": 3734077194,
-        "name": "Aurora Trail",
+        "id": 2092241044,
+        "productId": 3734077199,
+        "name": "Frost Trail (Limited)",
         "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -358,10 +379,10 @@
           "name": "ASMR Jumps",
           "deprecatedId": 11942180772
         },
-        "displayName": "Aurora Trail",
-        "displayDescription": "A northern-lights ribbon and drifting glow that everyone sees. Wear it from the TRAILS tab in your inventory.",
-        "displayIconImageAssetId": 72639312812625,
-        "created": "2026-11-21T05:24:27.288Z",
+        "displayName": "Frost Trail (Limited)",
+        "displayDescription": "Limited: on sale for a short time only. An icy ribbon and falling snow that everyone sees. Owners keep it forever.",
+        "displayIconImageAssetId": 100831880000448,
+        "created": "2026-11-21T05:24:29.508Z",
         "updated": "2026-11-28T10:39:09.861Z"
       },
       {
@@ -384,27 +405,6 @@
         "displayIconImageAssetId": 135416203555846,
         "created": "2026-11-21T05:24:09.676Z",
         "updated": "2026-11-28T10:39:09.861Z"
-      },
-      {
-        "id": 2070428071,
-        "productId": 3728438092,
-        "name": "UNLIMITED REVIVE",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 424968564,
-          "name": "ASMR Jumps",
-          "deprecatedId": 11942180772
-        },
-        "displayName": "UNLIMITED REVIVE",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-05T06:49:11.702Z",
-        "updated": "2026-11-05T06:49:26.803Z"
       }
     ],
     "nextPageToken": ""

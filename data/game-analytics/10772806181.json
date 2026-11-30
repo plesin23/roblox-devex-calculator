@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10772806181,
-  "checked_at": "2026-11-30T15:34:45Z",
+  "checked_at": "2026-11-30T17:31:48Z",
   "chart_entry": {
     "universe_id": 10772806181,
     "name": "[2.0] Volleyball: Spike Evolved!",
-    "playing": 8136,
+    "playing": 7537,
     "root_place_id": 73956715002927,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-954324114df8604ae08fb708210d1c52/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-10-24T19:43:06.274Z",
-      "updated": "2026-11-30T15:12:08.323Z",
-      "playing": 8098,
-      "visits": 6894218,
-      "favorites": 159195,
-      "likes": 13145,
-      "dislikes": 694,
+      "updated": "2026-11-30T16:12:43.505Z",
+      "playing": 7496,
+      "visits": 6958687,
+      "favorites": 160430,
+      "likes": 13228,
+      "dislikes": 699,
       "likeRatio": 95,
       "peak": 12417,
       "peakAt": 1795878000,
@@ -44,7 +44,7 @@
         "lowUsd": 37340,
         "highUsd": 99574,
         "monthlyRobux": 16377302,
-        "avgPlaying": 8305,
+        "avgPlaying": 8016,
         "basis": "Top Earning chart",
         "earningRank": 202,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        11274,
-        11079,
-        10898,
-        10664,
         10697,
         10401,
         10117,
@@ -110,18 +106,22 @@
         9105,
         8796,
         8366,
-        8114
+        8114,
+        7971,
+        7629,
+        7547,
+        7496
       ],
       "url": "https://www.roblox.com/games/73956715002927",
-      "change1h": -7.9,
-      "change24h": -31,
+      "change1h": -1.7,
+      "change24h": -29.7,
       "updates": [
         {
           "ts": 1796048100,
           "playing": 8880,
           "before": 8136,
-          "after": 8410,
-          "pct": 3.4
+          "after": 8025,
+          "pct": -1.4
         },
         {
           "ts": 1796035500,
@@ -191,6 +191,27 @@
   },
   "passes": [
     {
+      "id": 2075902435,
+      "productId": 3729810136,
+      "name": "VIP Championship Pass",
+      "isForSale": true,
+      "price": 229,
+      "userBasePriceInRobux": 229,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4594072,
+        "name": "Jaja's Games!",
+        "deprecatedId": 897960928
+      },
+      "displayName": "VIP Championship Pass",
+      "displayDescription": "Permanent +25% Match XP & Gems, Exclusive VIP Gold Title & VIP Sovereign Ball, +2 Extra Saved Trait Build Slots, and +5 Bonus Trait Summon Spins instantly!",
+      "displayIconImageAssetId": 90129486375796,
+      "created": "2026-11-08T21:23:20.222Z",
+      "updated": "2026-11-22T04:52:12.938Z"
+    },
+    {
       "id": 2074852419,
       "productId": 3729810329,
       "name": "Season 1 Premium Pass",
@@ -233,27 +254,6 @@
       "updated": "2026-11-22T04:52:14.367Z"
     },
     {
-      "id": 2075902435,
-      "productId": 3729810136,
-      "name": "VIP Championship Pass",
-      "isForSale": true,
-      "price": 229,
-      "userBasePriceInRobux": 229,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4594072,
-        "name": "Jaja's Games!",
-        "deprecatedId": 897960928
-      },
-      "displayName": "VIP Championship Pass",
-      "displayDescription": "Permanent +25% Match XP & Gems, Exclusive VIP Gold Title & VIP Sovereign Ball, +2 Extra Saved Trait Build Slots, and +5 Bonus Trait Summon Spins instantly!",
-      "displayIconImageAssetId": 90129486375796,
-      "created": "2026-11-08T21:23:20.222Z",
-      "updated": "2026-11-22T04:52:12.938Z"
-    },
-    {
       "id": 2074582459,
       "productId": 3729810138,
       "name": "+2 Saved Build Slots",
@@ -278,6 +278,27 @@
   "errors": [],
   "passes_response": {
     "gamePasses": [
+      {
+        "id": 2075902435,
+        "productId": 3729810136,
+        "name": "VIP Championship Pass",
+        "isForSale": true,
+        "price": 229,
+        "userBasePriceInRobux": 229,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4594072,
+          "name": "Jaja's Games!",
+          "deprecatedId": 897960928
+        },
+        "displayName": "VIP Championship Pass",
+        "displayDescription": "Permanent +25% Match XP & Gems, Exclusive VIP Gold Title & VIP Sovereign Ball, +2 Extra Saved Trait Build Slots, and +5 Bonus Trait Summon Spins instantly!",
+        "displayIconImageAssetId": 90129486375796,
+        "created": "2026-11-08T21:23:20.222Z",
+        "updated": "2026-11-22T04:52:12.938Z"
+      },
       {
         "id": 2074852419,
         "productId": 3729810329,
@@ -319,27 +340,6 @@
         "displayIconImageAssetId": 78063725336797,
         "created": "2026-11-20T06:23:55.954Z",
         "updated": "2026-11-22T04:52:14.367Z"
-      },
-      {
-        "id": 2075902435,
-        "productId": 3729810136,
-        "name": "VIP Championship Pass",
-        "isForSale": true,
-        "price": 229,
-        "userBasePriceInRobux": 229,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4594072,
-          "name": "Jaja's Games!",
-          "deprecatedId": 897960928
-        },
-        "displayName": "VIP Championship Pass",
-        "displayDescription": "Permanent +25% Match XP & Gems, Exclusive VIP Gold Title & VIP Sovereign Ball, +2 Extra Saved Trait Build Slots, and +5 Bonus Trait Summon Spins instantly!",
-        "displayIconImageAssetId": 90129486375796,
-        "created": "2026-11-08T21:23:20.222Z",
-        "updated": "2026-11-22T04:52:12.938Z"
       },
       {
         "id": 2074582459,

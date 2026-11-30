@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10766176458,
-  "checked_at": "2026-11-30T15:35:37Z",
+  "checked_at": "2026-11-30T17:32:41Z",
   "chart_entry": {
     "universe_id": 10766176458,
     "name": "[W3] +1 Melt Ice for Dinos!",
-    "playing": 12336,
+    "playing": 11290,
     "root_place_id": 135771443416012,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-fb4bafd706acba2161336a61da2a7931/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-09-12T17:03:25.752Z",
-      "updated": "2026-11-30T15:06:42.461Z",
-      "playing": 12569,
-      "visits": 6157081,
-      "favorites": 139946,
-      "likes": 129766,
-      "dislikes": 1098,
+      "updated": "2026-11-30T17:12:02.119Z",
+      "playing": 11121,
+      "visits": 6205284,
+      "favorites": 141041,
+      "likes": 130866,
+      "dislikes": 1105,
       "likeRatio": 99.2,
       "peak": 23787,
       "peakAt": 1795908600,
@@ -44,7 +44,7 @@
         "lowUsd": 37140,
         "highUsd": 99041,
         "monthlyRobux": 16289626,
-        "avgPlaying": 10773,
+        "avgPlaying": 10686,
         "basis": "Top Earning chart",
         "earningRank": 203,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        13236,
-        13115,
-        12883,
-        12813,
         12597,
         12199,
         11890,
@@ -110,18 +106,29 @@
         12480,
         12521,
         12468,
-        12356
+        12356,
+        12342,
+        12102,
+        11678,
+        11199
       ],
       "url": "https://www.roblox.com/games/135771443416012",
-      "change1h": 0.4,
-      "change24h": -4.4,
+      "change1h": -8.1,
+      "change24h": -13.2,
       "updates": [
+        {
+          "ts": 1796058000,
+          "playing": 11678,
+          "before": 12395,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796046300,
           "playing": 12438,
           "before": 11169,
-          "after": 12488,
-          "pct": 11.8
+          "after": 12395,
+          "pct": 11
         },
         {
           "ts": 1796034600,
@@ -178,13 +185,6 @@
           "before": 10516,
           "after": 10884,
           "pct": 3.5
-        },
-        {
-          "ts": 1795859100,
-          "playing": 10067,
-          "before": 10105,
-          "after": 10453,
-          "pct": 3.4
         }
       ]
     }
@@ -296,6 +296,27 @@
       "updated": "2026-11-02T12:46:07.205Z"
     },
     {
+      "id": 2098837772,
+      "productId": 3737263375,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 314891847,
+        "name": "Cryosaur Studios",
+        "deprecatedId": 11659571300
+      },
+      "displayName": "VIP",
+      "displayDescription": "x2 Money, VIP Base, VIP Tag, VIP Zone",
+      "displayIconImageAssetId": 76374938868684,
+      "created": "2026-11-28T11:10:35.989Z",
+      "updated": "2026-11-28T23:04:07.952Z"
+    },
+    {
       "id": 2093561173,
       "productId": 3734100549,
       "name": "Trade Unlock",
@@ -357,27 +378,6 @@
       "displayIconImageAssetId": 104824985003436,
       "created": "2026-09-23T16:19:06.043Z",
       "updated": "2026-10-02T05:20:40.079Z"
-    },
-    {
-      "id": 2098837772,
-      "productId": 3737263375,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 314891847,
-        "name": "Cryosaur Studios",
-        "deprecatedId": 11659571300
-      },
-      "displayName": "VIP",
-      "displayDescription": "x2 Money, VIP Base, VIP Tag, VIP Zone",
-      "displayIconImageAssetId": 76374938868684,
-      "created": "2026-11-28T11:10:35.989Z",
-      "updated": "2026-11-28T23:04:07.952Z"
     },
     {
       "id": 1999736396,
@@ -762,6 +762,27 @@
         "updated": "2026-11-02T12:46:07.205Z"
       },
       {
+        "id": 2098837772,
+        "productId": 3737263375,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 314891847,
+          "name": "Cryosaur Studios",
+          "deprecatedId": 11659571300
+        },
+        "displayName": "VIP",
+        "displayDescription": "x2 Money, VIP Base, VIP Tag, VIP Zone",
+        "displayIconImageAssetId": 76374938868684,
+        "created": "2026-11-28T11:10:35.989Z",
+        "updated": "2026-11-28T23:04:07.952Z"
+      },
+      {
         "id": 2093561173,
         "productId": 3734100549,
         "name": "Trade Unlock",
@@ -823,27 +844,6 @@
         "displayIconImageAssetId": 104824985003436,
         "created": "2026-09-23T16:19:06.043Z",
         "updated": "2026-10-02T05:20:40.079Z"
-      },
-      {
-        "id": 2098837772,
-        "productId": 3737263375,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 314891847,
-          "name": "Cryosaur Studios",
-          "deprecatedId": 11659571300
-        },
-        "displayName": "VIP",
-        "displayDescription": "x2 Money, VIP Base, VIP Tag, VIP Zone",
-        "displayIconImageAssetId": 76374938868684,
-        "created": "2026-11-28T11:10:35.989Z",
-        "updated": "2026-11-28T23:04:07.952Z"
       },
       {
         "id": 1999736396,

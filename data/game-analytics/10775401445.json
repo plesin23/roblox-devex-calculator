@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775401445,
-  "checked_at": "2026-11-30T15:35:58Z",
+  "checked_at": "2026-11-30T17:33:02Z",
   "chart_entry": {
     "universe_id": 10775401445,
     "name": "Hard Enduro | Alpha Testing",
-    "playing": 3352,
+    "playing": 3005,
     "root_place_id": 90686759228638,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 20,
       "created": "2026-11-08T17:27:28.543Z",
       "updated": "2026-11-29T20:44:04.629Z",
-      "playing": 3360,
-      "visits": 3028229,
-      "favorites": 88208,
-      "likes": 2150,
-      "dislikes": 585,
-      "likeRatio": 78.6,
+      "playing": 3104,
+      "visits": 3069283,
+      "favorites": 88318,
+      "likes": 2170,
+      "dislikes": 593,
+      "likeRatio": 78.5,
       "peak": 5977,
       "peakAt": 1795873500,
       "trackedSince": 1795733100,
@@ -44,7 +44,7 @@
         "lowUsd": 9716,
         "highUsd": 60726,
         "monthlyRobux": 6392196,
-        "avgPlaying": 2786,
+        "avgPlaying": 2705,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        4152,
-        4171,
-        4346,
-        4138,
         4366,
         4458,
         4435,
@@ -112,11 +108,15 @@
         3895,
         3710,
         3498,
-        3361
+        3361,
+        3362,
+        3152,
+        3078,
+        3044
       ],
       "url": "https://www.roblox.com/games/90686759228638",
-      "change1h": -9.4,
-      "change24h": -21,
+      "change1h": -1.5,
+      "change24h": -25,
       "updates": [
         {
           "ts": 1795985100,
@@ -193,6 +193,27 @@
       "updated": "2026-11-29T12:22:28.142Z"
     },
     {
+      "id": 2088023143,
+      "productId": 3732276589,
+      "name": "Double Enduro Credits",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 199480494,
+        "name": "Hard Enduro",
+        "deprecatedId": 11964380349
+      },
+      "displayName": "Double Enduro Credits",
+      "displayDescription": "Doubles all EC rewarded to the player.",
+      "displayIconImageAssetId": 99255612316907,
+      "created": "2026-11-16T10:40:52.694Z",
+      "updated": "2026-11-29T12:22:02.168Z"
+    },
+    {
       "id": 2092291635,
       "productId": 3735369535,
       "name": "Never Damaged",
@@ -235,27 +256,6 @@
       "updated": "2026-11-23T21:20:31.141Z"
     },
     {
-      "id": 2088023143,
-      "productId": 3732276589,
-      "name": "Double Enduro Credits",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 199480494,
-        "name": "Hard Enduro",
-        "deprecatedId": 11964380349
-      },
-      "displayName": "Double Enduro Credits",
-      "displayDescription": "Doubles all EC rewarded to the player.",
-      "displayIconImageAssetId": 99255612316907,
-      "created": "2026-11-16T10:40:52.694Z",
-      "updated": "2026-11-29T12:22:02.168Z"
-    },
-    {
       "id": 2088573400,
       "productId": 3731430843,
       "name": "Spray Can",
@@ -275,6 +275,27 @@
       "displayIconImageAssetId": 76560820827344,
       "created": "2026-11-14T21:13:50.402Z",
       "updated": "2026-11-18T12:44:05.283Z"
+    },
+    {
+      "id": 2098820486,
+      "productId": 3737831530,
+      "name": "+2 Garage Slots",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 199480494,
+        "name": "Hard Enduro",
+        "deprecatedId": 11964380349
+      },
+      "displayName": "+2 Garage Slots",
+      "displayDescription": "Expands your garage by two slots.",
+      "displayIconImageAssetId": 101998564672956,
+      "created": "2026-11-30T16:53:34.478Z",
+      "updated": "2026-11-30T16:53:43.753Z"
     },
     {
       "id": 2088754067,
@@ -344,6 +365,27 @@
         "updated": "2026-11-29T12:22:28.142Z"
       },
       {
+        "id": 2088023143,
+        "productId": 3732276589,
+        "name": "Double Enduro Credits",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 199480494,
+          "name": "Hard Enduro",
+          "deprecatedId": 11964380349
+        },
+        "displayName": "Double Enduro Credits",
+        "displayDescription": "Doubles all EC rewarded to the player.",
+        "displayIconImageAssetId": 99255612316907,
+        "created": "2026-11-16T10:40:52.694Z",
+        "updated": "2026-11-29T12:22:02.168Z"
+      },
+      {
         "id": 2092291635,
         "productId": 3735369535,
         "name": "Never Damaged",
@@ -386,27 +428,6 @@
         "updated": "2026-11-23T21:20:31.141Z"
       },
       {
-        "id": 2088023143,
-        "productId": 3732276589,
-        "name": "Double Enduro Credits",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 199480494,
-          "name": "Hard Enduro",
-          "deprecatedId": 11964380349
-        },
-        "displayName": "Double Enduro Credits",
-        "displayDescription": "Doubles all EC rewarded to the player.",
-        "displayIconImageAssetId": 99255612316907,
-        "created": "2026-11-16T10:40:52.694Z",
-        "updated": "2026-11-29T12:22:02.168Z"
-      },
-      {
         "id": 2088573400,
         "productId": 3731430843,
         "name": "Spray Can",
@@ -426,6 +447,27 @@
         "displayIconImageAssetId": 76560820827344,
         "created": "2026-11-14T21:13:50.402Z",
         "updated": "2026-11-18T12:44:05.283Z"
+      },
+      {
+        "id": 2098820486,
+        "productId": 3737831530,
+        "name": "+2 Garage Slots",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 199480494,
+          "name": "Hard Enduro",
+          "deprecatedId": 11964380349
+        },
+        "displayName": "+2 Garage Slots",
+        "displayDescription": "Expands your garage by two slots.",
+        "displayIconImageAssetId": 101998564672956,
+        "created": "2026-11-30T16:53:34.478Z",
+        "updated": "2026-11-30T16:53:43.753Z"
       },
       {
         "id": 2088754067,

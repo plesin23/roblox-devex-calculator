@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10435409529,
-  "checked_at": "2026-11-30T15:35:47Z",
+  "checked_at": "2026-11-30T17:32:51Z",
   "chart_entry": {
     "universe_id": 10435409529,
     "name": "My Cookie Factory 🍪",
-    "playing": 13222,
+    "playing": 12900,
     "root_place_id": 118004288206075,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-fdd2e5d57141af163e6c9126b36d80a5/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 75
   },
   "robloxGame": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 6,
       "created": "2026-07-02T21:13:09.81Z",
       "updated": "2026-11-29T19:57:38.523Z",
-      "playing": 13281,
-      "visits": 10764355,
-      "favorites": 34540,
-      "likes": 4152,
-      "dislikes": 837,
-      "likeRatio": 83.2,
+      "playing": 12889,
+      "visits": 10864303,
+      "favorites": 34720,
+      "likes": 4183,
+      "dislikes": 848,
+      "likeRatio": 83.1,
       "peak": 21766,
       "peakAt": 1795883400,
       "trackedSince": 1795308300,
@@ -44,7 +44,7 @@
         "lowUsd": 9716,
         "highUsd": 60726,
         "monthlyRobux": 6392196,
-        "avgPlaying": 11525,
+        "avgPlaying": 11109,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        18831,
-        18856,
-        19399,
-        19377,
         21299,
         19856,
         18528,
@@ -112,11 +108,15 @@
         12984,
         12866,
         13043,
-        13197
+        13197,
+        13439,
+        13395,
+        13541,
+        12898
       ],
       "url": "https://www.roblox.com/games/118004288206075",
-      "change1h": 3.2,
-      "change24h": -28.7,
+      "change1h": -3.8,
+      "change24h": -33.5,
       "updates": [
         {
           "ts": 1795976100,
@@ -158,27 +158,6 @@
       "updated": "2026-11-19T17:26:03.084Z"
     },
     {
-      "id": 2088987088,
-      "productId": 3731228689,
-      "name": "Billboard",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 290646067,
-        "name": "Cookie Makers Community",
-        "deprecatedId": 12014812447
-      },
-      "displayName": "Billboard",
-      "displayDescription": "",
-      "displayIconImageAssetId": 82772747685805,
-      "created": "2026-11-14T14:28:30.444Z",
-      "updated": "2026-11-19T17:26:03.084Z"
-    },
-    {
       "id": 2089311018,
       "productId": 3731214678,
       "name": "VIP",
@@ -197,6 +176,27 @@
       "displayDescription": "",
       "displayIconImageAssetId": 137502047179876,
       "created": "2026-11-14T13:55:00.587Z",
+      "updated": "2026-11-19T17:26:03.084Z"
+    },
+    {
+      "id": 2088987088,
+      "productId": 3731228689,
+      "name": "Billboard",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 290646067,
+        "name": "Cookie Makers Community",
+        "deprecatedId": 12014812447
+      },
+      "displayName": "Billboard",
+      "displayDescription": "",
+      "displayIconImageAssetId": 82772747685805,
+      "created": "2026-11-14T14:28:30.444Z",
       "updated": "2026-11-19T17:26:03.084Z"
     },
     {
@@ -393,27 +393,6 @@
         "updated": "2026-11-19T17:26:03.084Z"
       },
       {
-        "id": 2088987088,
-        "productId": 3731228689,
-        "name": "Billboard",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 290646067,
-          "name": "Cookie Makers Community",
-          "deprecatedId": 12014812447
-        },
-        "displayName": "Billboard",
-        "displayDescription": "",
-        "displayIconImageAssetId": 82772747685805,
-        "created": "2026-11-14T14:28:30.444Z",
-        "updated": "2026-11-19T17:26:03.084Z"
-      },
-      {
         "id": 2089311018,
         "productId": 3731214678,
         "name": "VIP",
@@ -432,6 +411,27 @@
         "displayDescription": "",
         "displayIconImageAssetId": 137502047179876,
         "created": "2026-11-14T13:55:00.587Z",
+        "updated": "2026-11-19T17:26:03.084Z"
+      },
+      {
+        "id": 2088987088,
+        "productId": 3731228689,
+        "name": "Billboard",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 290646067,
+          "name": "Cookie Makers Community",
+          "deprecatedId": 12014812447
+        },
+        "displayName": "Billboard",
+        "displayDescription": "",
+        "displayIconImageAssetId": 82772747685805,
+        "created": "2026-11-14T14:28:30.444Z",
         "updated": "2026-11-19T17:26:03.084Z"
       },
       {
