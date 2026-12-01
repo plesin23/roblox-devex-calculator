@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775377114,
-  "checked_at": "2026-12-01T11:40:36Z",
+  "checked_at": "2026-12-01T14:38:10Z",
   "chart_entry": {
     "universe_id": 10775377114,
     "name": "[🥊] Tumble Dash",
-    "playing": 4185,
+    "playing": 7681,
     "root_place_id": 140059366102425,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-475592991b07f341d7dcfcb33b83f2f6/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-08T15:26:04.144Z",
-      "updated": "2026-12-01T11:35:57.908Z",
-      "playing": 4276,
-      "visits": 25331283,
-      "favorites": 155501,
-      "likes": 8452,
-      "dislikes": 3393,
+      "updated": "2026-12-01T14:29:22.316Z",
+      "playing": 7704,
+      "visits": 25670992,
+      "favorites": 157372,
+      "likes": 8524,
+      "dislikes": 3418,
       "likeRatio": 71.4,
       "peak": 15887,
       "peakAt": 1795632300,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 6346,
+        "avgPlaying": 6326,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,12 +65,6 @@
         }
       },
       "spark": [
-        4773,
-        5342,
-        6250,
-        7305,
-        7982,
-        8476,
         8608,
         8811,
         8895,
@@ -112,18 +106,31 @@
         2970,
         3328,
         3497,
-        3995
+        3995,
+        4717,
+        5248,
+        6136,
+        6786,
+        7571,
+        7847
       ],
       "url": "https://www.roblox.com/games/140059366102425",
-      "change1h": 27,
-      "change24h": -3.9,
+      "change1h": 4.1,
+      "change24h": -8.1,
       "updates": [
+        {
+          "ts": 1796135400,
+          "playing": 7847,
+          "before": 5798,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796123700,
           "playing": 3660,
           "before": 2820,
-          "after": null,
-          "pct": null
+          "after": 5798,
+          "pct": 105.6
         },
         {
           "ts": 1796112000,
@@ -180,13 +187,6 @@
           "before": 5158,
           "after": 10725,
           "pct": 107.9
-        },
-        {
-          "ts": 1795772700,
-          "playing": 3552,
-          "before": 2971,
-          "after": 5158,
-          "pct": 73.6
         }
       ]
     }
