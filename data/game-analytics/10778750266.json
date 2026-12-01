@@ -1,24 +1,64 @@
 {
   "schema_version": 1,
   "universe_id": 10778750266,
-  "checked_at": "2026-12-01T17:17:57Z",
+  "checked_at": "2026-12-01T19:17:24Z",
   "chart_entry": {
     "universe_id": 10778750266,
-    "name": " [🎮] Jupiter Incident: 2011",
-    "playing": 3106,
+    "name": "Jupiter Incident: 2011",
+    "playing": 3338,
     "root_place_id": 71816964379167,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-923de9ef9008fef7e56809441938a984/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 88
+    "rank_change": 1,
+    "rank": 87
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10778750266,
+    "rootPlaceId": 71816964379167,
+    "name": "Jupiter Incident: 2011",
+    "description": "August 29th, 2011. A crew launched for the Moon. Their flight recorder was found near Jupiter.\n\nPlay the mission that tape came from. Team up with 1 to 4 players, step onto a launch pad in the lobby and ride the shuttle to orbit. Work through your clipboard of hands-on tasks, follow your nav pad through the ship and keep things running when the things go wrong.\n\nFLASHLIGHT: find batteries to keep your light alive in the dark.\nREPAIRS: fix fuse boxes, restart the reactors, shut doors behind you.\nLAST STAND: reach the supply closet, grab a gun and hold the room until the escape pods are ready.\nSTORY: a first-person mission with a voiced crew and a recovered black box that shows how it ends.\n\nCan you make it the end?\n\n⚠️ PHOTOSENSITIVITY WARNING ⚠️\nThis game contains flashing lights and strobing effects that may trigger seizures in people with photosensitive epilepsy. You can turn off flashing effects in Settings.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 49247869,
+      "name": "Motor64D Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3314,
+    "visits": 1498761,
+    "maxPlayers": 50,
+    "created": "2026-11-23T23:50:56.043Z",
+    "updated": "2026-12-01T18:10:45.341Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 8251,
+    "canonicalUrlPath": "/games/71816964379167/Jupiter-Incident-2011",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10778750266,
       "placeId": 71816964379167,
-      "name": " [🎮] Jupiter Incident: 2011",
+      "name": "Jupiter Incident: 2011",
       "creator": {
         "id": 49247869,
         "name": "Motor64D Games",
@@ -29,46 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-923de9ef9008fef7e56809441938a984/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-23T23:50:56.043Z",
-      "updated": "2026-11-30T22:05:24.128Z",
-      "playing": 3071,
-      "visits": 1463569,
-      "favorites": 8064,
-      "likes": 2296,
-      "dislikes": 373,
+      "updated": "2026-12-01T18:10:45.341Z",
+      "playing": 3411,
+      "visits": 1500529,
+      "favorites": 8258,
+      "likes": 2335,
+      "dislikes": 379,
       "likeRatio": 86,
       "peak": 4650,
       "peakAt": 1795977900,
       "trackedSince": 1795838400,
       "estRevenue": {
-        "monthlyUsd": 24184,
-        "lowUsd": 9674,
-        "highUsd": 60460,
-        "monthlyRobux": 6364255,
-        "avgPlaying": 2629,
+        "monthlyUsd": 24290,
+        "lowUsd": 9716,
+        "highUsd": 60726,
+        "monthlyRobux": 6392196,
+        "avgPlaying": 2666,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9674,
-            "robux": 2545702,
+            "usd": 9716,
+            "robux": 2556878,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24184,
-            "robux": 6364255,
+            "usd": 24290,
+            "robux": 6392196,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60460,
-            "robux": 15910638,
+            "usd": 60726,
+            "robux": 15980490,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2860,
-        2811,
-        2775,
-        2708,
         2712,
         2698,
         2673,
@@ -112,12 +148,23 @@
         2592,
         2834,
         3024,
-        3079
+        3079,
+        3179,
+        3282,
+        3234,
+        3318
       ],
       "url": "https://www.roblox.com/games/71816964379167",
-      "change1h": 8.4,
-      "change24h": 13.9,
+      "change1h": 3.9,
+      "change24h": 26,
       "updates": [
+        {
+          "ts": 1796148900,
+          "playing": 3282,
+          "before": 2922,
+          "after": 3276,
+          "pct": 12.1
+        },
         {
           "ts": 1796075100,
           "playing": 2781,

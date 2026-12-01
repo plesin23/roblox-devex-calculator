@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10773493909,
-  "checked_at": "2026-12-01T17:16:33Z",
+  "checked_at": "2026-12-01T19:16:15Z",
   "chart_entry": {
     "universe_id": 10773493909,
     "name": "[🎅] Taxi Getaway 🚖",
-    "playing": 3799,
+    "playing": 3526,
     "root_place_id": 134727247207201,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6ddda34653addd75f43177e8d9f55c95/150/150/Image/Png/noFilter",
-    "rank_change": -4,
-    "rank": 35
+    "rank_change": -8,
+    "rank": 43
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773493909,
+    "rootPlaceId": 134727247207201,
+    "name": "[🎅] Taxi Getaway 🚖",
+    "description": "Pick up fares, floor it across the city and lose the cops when your passenger turns out to be a robber!\n\n🚕 6 cabs, from beat-up sedan to supercar\n🦹 Robbers pay double... if you escape\n🏁 Street races & daily goals\n📦 Crates with rare paints, rims & underglow\n🚔 Go police and bust criminals\n\nTags: taxi, driving, cars, police, chase, racing, simulator, city, roleplay, getaway, backseat rally",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 279288859,
+      "name": "Garage Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3429,
+    "visits": 6034394,
+    "maxPlayers": 10,
+    "created": "2026-10-28T13:42:01.402Z",
+    "updated": "2026-12-01T18:42:23.348Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Vehicle Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 26613,
+    "canonicalUrlPath": "/games/134727247207201/Taxi-Getaway",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773493909,
@@ -29,46 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6ddda34653addd75f43177e8d9f55c95/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-28T13:42:01.402Z",
-      "updated": "2026-12-01T17:12:41.891Z",
-      "playing": 3783,
-      "visits": 5989842,
-      "favorites": 26498,
-      "likes": 4678,
-      "dislikes": 1209,
+      "updated": "2026-12-01T18:42:23.348Z",
+      "playing": 3481,
+      "visits": 6035537,
+      "favorites": 26616,
+      "likes": 4698,
+      "dislikes": 1215,
       "likeRatio": 79.5,
       "peak": 6903,
       "peakAt": 1795803300,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24345,
-        "lowUsd": 9738,
-        "highUsd": 60864,
-        "monthlyRobux": 6406703,
-        "avgPlaying": 2716,
+        "monthlyUsd": 24290,
+        "lowUsd": 9716,
+        "highUsd": 60726,
+        "monthlyRobux": 6392196,
+        "avgPlaying": 2655,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9738,
-            "robux": 2562681,
+            "usd": 9716,
+            "robux": 2556878,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24345,
-            "robux": 6406703,
+            "usd": 24290,
+            "robux": 6392196,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60864,
-            "robux": 16016758,
+            "usd": 60726,
+            "robux": 15980490,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        4592,
-        4666,
-        4332,
-        4243,
         3940,
         3569,
         3405,
@@ -112,18 +148,22 @@
         3363,
         3642,
         3777,
-        3783
+        3783,
+        3942,
+        3778,
+        3702,
+        3481
       ],
       "url": "https://www.roblox.com/games/134727247207201",
-      "change1h": 3.9,
-      "change24h": -20.2,
+      "change1h": -7.9,
+      "change24h": -18,
       "updates": [
         {
           "ts": 1796141700,
           "playing": 3642,
           "before": 3192,
-          "after": 3776,
-          "pct": 18.3
+          "after": 3747,
+          "pct": 17.4
         },
         {
           "ts": 1795975200,

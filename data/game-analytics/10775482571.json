@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10775482571,
-  "checked_at": "2026-12-01T17:18:07Z",
+  "checked_at": "2026-12-01T19:17:40Z",
   "chart_entry": {
     "universe_id": 10775482571,
     "name": "Chase a Storm! [1-4 PLAYER!]",
-    "playing": 3597,
+    "playing": 3643,
     "root_place_id": 130973302679846,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4bb16840896adcbafbf82333e8c1815b/150/150/Image/Png/noFilter",
     "rank_change": -2,
-    "rank": 94
+    "rank": 96
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10775482571,
+    "rootPlaceId": 130973302679846,
+    "name": "Chase a Storm! [1-4 PLAYER!]",
+    "description": "The tornado is coming. Will you get the shot, or get swept away?\n\nGrab your crew of up to 4, load the truck, and race across farm country to chase a real twister. Get close enough to film it, but not so close that it throws you into the sky!\n\n🌪️ Rope, cone, wedge, multi-vortex and rain-wrapped tornadoes\n🎥 Film the storm for Storm Points, but watch your camcorder battery\n⚡ Dodge lightning, hail and flying debris\n🚚 Upgrade your truck and gear between chases\n🎮 Inspired by \"Tornado Watch\"\n\nEvery chase is a new storm. How close can you get?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 964485328,
+      "name": "nonlethal studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3652,
+    "visits": 6433775,
+    "maxPlayers": 20,
+    "created": "2026-11-09T03:23:26.999Z",
+    "updated": "2026-12-01T17:20:14.084Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 224564,
+    "canonicalUrlPath": "/games/130973302679846/Chase-a-Storm",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10775482571,
@@ -29,44 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4bb16840896adcbafbf82333e8c1815b/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-09T03:23:26.999Z",
-      "updated": "2026-12-01T08:46:07.21Z",
-      "playing": 3506,
-      "visits": 6401036,
-      "favorites": 223600,
-      "likes": 27402,
-      "dislikes": 908,
+      "updated": "2026-12-01T17:20:14.084Z",
+      "playing": 3721,
+      "visits": 6435254,
+      "favorites": 224598,
+      "likes": 27480,
+      "dislikes": 910,
       "likeRatio": 96.8,
       "peak": 10763,
       "peakAt": 1795807800,
       "trackedSince": 1795310100,
       "estRevenue": {
-        "monthlyUsd": 51137,
-        "lowUsd": 30682,
-        "highUsd": 81819,
-        "monthlyRobux": 13457116,
-        "avgPlaying": 2813,
+        "monthlyUsd": 53789,
+        "lowUsd": 32274,
+        "highUsd": 86063,
+        "monthlyRobux": 14155105,
+        "avgPlaying": 2817,
         "basis": "Top Earning chart",
-        "earningRank": 242,
+        "earningRank": 231,
         "tiers": {
           "low": {
-            "usd": 30682,
-            "robux": 8074270
+            "usd": 32274,
+            "robux": 8493063
           },
           "typical": {
-            "usd": 51137,
-            "robux": 13457116
+            "usd": 53789,
+            "robux": 14155105
           },
           "high": {
-            "usd": 81819,
-            "robux": 21531386
+            "usd": 86063,
+            "robux": 22648167
           }
         }
       },
       "spark": [
-        3748,
-        3710,
-        3681,
-        3511,
         3177,
         2840,
         2915,
@@ -110,12 +146,23 @@
         3277,
         3370,
         3478,
-        3525
+        3525,
+        3792,
+        3845,
+        3877,
+        3663
       ],
       "url": "https://www.roblox.com/games/130973302679846",
-      "change1h": 4,
-      "change24h": -10,
+      "change1h": -3.2,
+      "change24h": 6,
       "updates": [
+        {
+          "ts": 1796146200,
+          "playing": 3599,
+          "before": 3244,
+          "after": 3795,
+          "pct": 17
+        },
         {
           "ts": 1796115600,
           "playing": 1791,
@@ -178,13 +225,6 @@
           "before": 8220,
           "after": 6443,
           "pct": -21.6
-        },
-        {
-          "ts": 1795831200,
-          "playing": 8555,
-          "before": 8901,
-          "after": 8652,
-          "pct": -2.8
         }
       ]
     }

@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10774761774,
-  "checked_at": "2026-12-01T17:17:33Z",
+  "checked_at": "2026-12-01T19:16:58Z",
   "chart_entry": {
     "universe_id": 10774761774,
     "name": "[UPD] Relaxing Nature Obby",
-    "playing": 4543,
+    "playing": 4765,
     "root_place_id": 73535452172577,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-43453449bd897f60cc29ef92092668e0/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 73
+    "rank_change": 1,
+    "rank": 72
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10774761774,
+    "rootPlaceId": 73535452172577,
+    "name": "[UPD] Relaxing Nature Obby",
+    "description": "✨ Jump across satisfying blocks and explore beautiful worlds.\n🎧 Put on your headphones and enjoy calming ASMR sounds.\n🌸 Travel through peaceful forests, snowy mountains, and dreamy sunsets.\n👟 Bring your friends and see how far you can go!\n\n💚 Relax, jump, and enjoy the journey.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 424968564,
+      "name": "ASMR Jumps",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 4744,
+    "visits": 2533728,
+    "maxPlayers": 60,
+    "created": "2026-11-05T05:19:50.768Z",
+    "updated": "2026-12-01T18:57:07.907Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Obby & Platformer",
+    "genre_l2": "",
+    "untranslated_genre_l1": "obby_and_platformer",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 23522,
+    "canonicalUrlPath": "/games/73535452172577/Relaxing-Nature-Obby",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10774761774,
@@ -29,46 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-43453449bd897f60cc29ef92092668e0/150/150/Image/Png/noFilter",
       "maxPlayers": 60,
       "created": "2026-11-05T05:19:50.768Z",
-      "updated": "2026-12-01T12:30:50.778Z",
-      "playing": 4569,
-      "visits": 2470986,
-      "favorites": 23110,
-      "likes": 4706,
-      "dislikes": 1207,
+      "updated": "2026-12-01T18:57:07.907Z",
+      "playing": 4709,
+      "visits": 2535323,
+      "favorites": 23530,
+      "likes": 4780,
+      "dislikes": 1222,
       "likeRatio": 79.6,
       "peak": 5431,
       "peakAt": 1795981500,
       "trackedSince": 1795808700,
       "estRevenue": {
-        "monthlyUsd": 24345,
-        "lowUsd": 9738,
-        "highUsd": 60864,
-        "monthlyRobux": 6406703,
-        "avgPlaying": 3688,
+        "monthlyUsd": 24290,
+        "lowUsd": 9716,
+        "highUsd": 60726,
+        "monthlyRobux": 6392196,
+        "avgPlaying": 3722,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9738,
-            "robux": 2562681,
+            "usd": 9716,
+            "robux": 2556878,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24345,
-            "robux": 6406703,
+            "usd": 24290,
+            "robux": 6392196,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60864,
-            "robux": 16016758,
+            "usd": 60726,
+            "robux": 15980490,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        4427,
-        4239,
-        4019,
-        4219,
         4280,
         4092,
         4135,
@@ -112,12 +148,23 @@
         4081,
         4331,
         4523,
-        4531
+        4531,
+        4587,
+        4589,
+        4684,
+        4709
       ],
       "url": "https://www.roblox.com/games/73535452172577",
-      "change1h": 5.5,
-      "change24h": 7.4,
+      "change1h": 2.6,
+      "change24h": 11.6,
       "updates": [
+        {
+          "ts": 1796150700,
+          "playing": 4684,
+          "before": 4485,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796125500,
           "playing": 3984,
@@ -180,13 +227,6 @@
           "before": 3396,
           "after": 2770,
           "pct": -18.4
-        },
-        {
-          "ts": 1795995000,
-          "playing": 4541,
-          "before": 4829,
-          "after": 3506,
-          "pct": -27.4
         }
       ]
     }

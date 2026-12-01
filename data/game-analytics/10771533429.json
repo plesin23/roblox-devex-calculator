@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10771533429,
-  "checked_at": "2026-12-01T17:13:48Z",
+  "checked_at": "2026-12-01T19:13:36Z",
   "chart_entry": {
     "universe_id": 10771533429,
     "name": "Stay the Night",
-    "playing": 24532,
+    "playing": 21934,
     "root_place_id": 93349291960708,
     "creator": "Piroomuyo",
-    "visits": 17882865,
+    "visits": 18062850,
     "icon_url": "https://tr.rbxcdn.com/180DAY-781ee2e887697b67bcbc27cab63a91b2/150/150/Image/Png/noFilter",
-    "rank_change": 9,
-    "rank": 48
+    "rank_change": -7,
+    "rank": 55
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10771533429,
+    "rootPlaceId": 93349291960708,
+    "name": "Stay the Night",
+    "description": "🏠 Stay the Night\n\nCozy by day. Hunted by night.\n\n🛒 Grab furniture from the supermarket and haul it home\n✨ Make your house cozier to unlock rarer survivors\n💰 Survivors move in and pay you rent\n🏡 Buy bigger houses, a fence, a playground, a car port\n🌙 At night the Beast prowls the streets... anyone outside gets eaten\n🚪 Get home before dark!\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 344518637,
+      "name": "Piroomuyo",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 21934,
+    "visits": 18063691,
+    "maxPlayers": 7,
+    "created": "2026-10-17T16:35:58.947Z",
+    "updated": "2026-12-01T17:55:51.943Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 78342,
+    "canonicalUrlPath": "/games/93349291960708/Stay-the-Night",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10771533429,
@@ -29,44 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-781ee2e887697b67bcbc27cab63a91b2/150/150/Image/Png/noFilter",
       "maxPlayers": 7,
       "created": "2026-10-17T16:35:58.947Z",
-      "updated": "2026-12-01T00:27:28.159Z",
-      "playing": 24488,
-      "visits": 17887625,
-      "favorites": 77811,
-      "likes": 47196,
-      "dislikes": 1991,
-      "likeRatio": 96,
+      "updated": "2026-12-01T17:55:51.943Z",
+      "playing": 21888,
+      "visits": 18065250,
+      "favorites": 78351,
+      "likes": 47509,
+      "dislikes": 2011,
+      "likeRatio": 95.9,
       "peak": 45921,
       "peakAt": 1795885200,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 65765,
-        "lowUsd": 39459,
-        "highUsd": 105224,
-        "monthlyRobux": 17306565,
-        "avgPlaying": 16927,
+        "monthlyUsd": 71406,
+        "lowUsd": 42844,
+        "highUsd": 114250,
+        "monthlyRobux": 18791124,
+        "avgPlaying": 16874,
         "basis": "Top Earning chart",
-        "earningRank": 192,
+        "earningRank": 178,
         "tiers": {
           "low": {
-            "usd": 39459,
-            "robux": 10383939
+            "usd": 42844,
+            "robux": 11274674
           },
           "typical": {
-            "usd": 65765,
-            "robux": 17306565
+            "usd": 71406,
+            "robux": 18791124
           },
           "high": {
-            "usd": 105224,
-            "robux": 27690503
+            "usd": 114250,
+            "robux": 30065799
           }
         }
       },
       "spark": [
-        24999,
-        24110,
-        23188,
-        22627,
         21565,
         20351,
         19457,
@@ -110,12 +146,23 @@
         21525,
         22809,
         24163,
-        24616
+        24616,
+        24382,
+        23906,
+        23342,
+        22351
       ],
       "url": "https://www.roblox.com/games/93349291960708",
-      "change1h": 5.3,
-      "change24h": -3,
+      "change1h": -7.2,
+      "change24h": 0.1,
       "updates": [
+        {
+          "ts": 1796147100,
+          "playing": 24193,
+          "before": 23017,
+          "after": 23006,
+          "pct": 0
+        },
         {
           "ts": 1796078700,
           "playing": 19268,
@@ -178,13 +225,6 @@
           "before": 25624,
           "after": 34239,
           "pct": 33.6
-        },
-        {
-          "ts": 1795728600,
-          "playing": 20695,
-          "before": 24051,
-          "after": 18111,
-          "pct": -24.7
         }
       ]
     }

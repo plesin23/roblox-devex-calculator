@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10774725421,
-  "checked_at": "2026-12-01T17:15:09Z",
+  "checked_at": "2026-12-01T19:14:22Z",
   "chart_entry": {
     "universe_id": 10774725421,
     "name": "🌎 In This World",
-    "playing": 13745,
+    "playing": 14009,
     "root_place_id": 98272441761103,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-53386c2d7eb19fec7c404169bc6e97a8/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 17
+    "rank_change": -2,
+    "rank": 19
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10774725421,
+    "rootPlaceId": 98272441761103,
+    "name": "🌎 In This World",
+    "description": "🌎 IN THIS WORLD... anything can happen!\n\n🌪️ Survive crazy disasters and unexpected events!\n🎮 Compete in hilarious minigames!\n💀 Every round is a new, unpredictable story!\n🏆 Be the last one standing to win!\n\n🔥 New worlds and disasters every update!\n\nCan YOU survive in this world?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 1067841847,
+      "name": "In This Group...",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 14075,
+    "visits": 17163246,
+    "maxPlayers": 25,
+    "created": "2026-11-04T22:30:40.423Z",
+    "updated": "2026-12-01T19:07:45.658Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 88611,
+    "canonicalUrlPath": "/games/98272441761103/In-This-World",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10774725421,
@@ -29,44 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-53386c2d7eb19fec7c404169bc6e97a8/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-04T22:30:40.423Z",
-      "updated": "2026-12-01T07:50:57.049Z",
-      "playing": 13835,
-      "visits": 17016853,
-      "favorites": 88131,
-      "likes": 58127,
-      "dislikes": 10254,
+      "updated": "2026-12-01T19:11:50.018Z",
+      "playing": 14187,
+      "visits": 17166119,
+      "favorites": 88625,
+      "likes": 58420,
+      "dislikes": 10313,
       "likeRatio": 85,
       "peak": 31108,
       "peakAt": 1795979529,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 125440,
-        "lowUsd": 75264,
-        "highUsd": 200704,
-        "monthlyRobux": 33010479,
-        "avgPlaying": 14077,
+        "monthlyUsd": 141305,
+        "lowUsd": 84783,
+        "highUsd": 226088,
+        "monthlyRobux": 37185510,
+        "avgPlaying": 13967,
         "basis": "Top Earning chart",
-        "earningRank": 106,
+        "earningRank": 95,
         "tiers": {
           "low": {
-            "usd": 75264,
-            "robux": 19806287
+            "usd": 84783,
+            "robux": 22311306
           },
           "typical": {
-            "usd": 125440,
-            "robux": 33010479
+            "usd": 141305,
+            "robux": 37185510
           },
           "high": {
-            "usd": 200704,
-            "robux": 52816767
+            "usd": 226088,
+            "robux": 59496816
           }
         }
       },
       "spark": [
-        15586,
-        16011,
-        15832,
-        16152,
         15749,
         15519,
         14995,
@@ -110,12 +146,23 @@
         12462,
         13065,
         13845,
-        13902
+        13902,
+        14002,
+        14259,
+        14248,
+        14477
       ],
       "url": "https://www.roblox.com/games/98272441761103",
-      "change1h": 1.2,
-      "change24h": -12,
+      "change1h": -0.3,
+      "change24h": -10.1,
       "updates": [
+        {
+          "ts": 1796148000,
+          "playing": 14259,
+          "before": 13326,
+          "after": 14324,
+          "pct": 7.5
+        },
         {
           "ts": 1796106600,
           "playing": 8699,
@@ -178,13 +225,6 @@
           "before": 26932,
           "after": 21599,
           "pct": -19.8
-        },
-        {
-          "ts": 1795912200,
-          "playing": 22664,
-          "before": 20467,
-          "after": 26932,
-          "pct": 31.6
         }
       ]
     }
