@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777337522,
-  "checked_at": "2026-11-30T22:31:10Z",
+  "checked_at": "2026-12-01T00:13:59Z",
   "chart_entry": {
     "universe_id": 10777337522,
     "name": "Crash Engine",
-    "playing": 25171,
+    "playing": 25142,
     "root_place_id": 81268852194868,
     "creator": "",
     "visits": null,
@@ -29,43 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-12a08281e61d9dab91d05d1fb11413b3/150/150/Image/Png/noFilter",
       "maxPlayers": 24,
       "created": "2026-11-17T12:46:58.036Z",
-      "updated": "2026-11-30T02:42:29.094Z",
-      "playing": 25172,
-      "visits": 17870146,
-      "favorites": 50174,
-      "likes": 9498,
-      "dislikes": 1698,
+      "updated": "2026-11-30T23:59:18.766Z",
+      "playing": 25391,
+      "visits": 18062052,
+      "favorites": 50751,
+      "likes": 9600,
+      "dislikes": 1727,
       "likeRatio": 84.8,
       "peak": 65368,
       "peakAt": 1795884963,
       "trackedSince": 1795561807,
       "estRevenue": {
-        "monthlyUsd": 24568,
-        "lowUsd": 14741,
-        "highUsd": 39309,
-        "monthlyRobux": 6465369,
-        "avgPlaying": 31414,
+        "monthlyUsd": 34671,
+        "lowUsd": 20803,
+        "highUsd": 55474,
+        "monthlyRobux": 9123964,
+        "avgPlaying": 31125,
         "basis": "Top Earning chart",
-        "earningRank": 475,
+        "earningRank": 346,
         "tiers": {
           "low": {
-            "usd": 14741,
-            "robux": 3879222
+            "usd": 20803,
+            "robux": 5474379
           },
           "typical": {
-            "usd": 24568,
-            "robux": 6465369
+            "usd": 34671,
+            "robux": 9123964
           },
           "high": {
-            "usd": 39309,
-            "robux": 10344591
+            "usd": 55474,
+            "robux": 14598343
           }
         }
       },
       "spark": [
-        30258,
-        29745,
-        29005,
         27685,
         27102,
         25825,
@@ -110,12 +107,22 @@
         28844,
         26349,
         25782,
-        25172
+        25172,
+        25382,
+        25432,
+        25562
       ],
       "url": "https://www.roblox.com/games/81268852194868",
-      "change1h": -4.5,
-      "change24h": -19.2,
+      "change1h": 0.4,
+      "change24h": -10.2,
       "updates": [
+        {
+          "ts": 1796083200,
+          "playing": 25562,
+          "before": 25998,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796006700,
           "playing": 22862,
@@ -178,13 +185,6 @@
           "before": 22105,
           "after": 17267,
           "pct": -21.9
-        },
-        {
-          "ts": 1795712400,
-          "playing": 24791,
-          "before": 11940,
-          "after": 23805,
-          "pct": 99.4
         }
       ]
     }
