@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776176370,
-  "checked_at": "2026-12-01T14:37:56Z",
+  "checked_at": "2026-12-01T17:15:19Z",
   "chart_entry": {
     "universe_id": 10776176370,
     "name": " RO-CAM [MOBILE & CONSOLE FIXES]",
-    "playing": 8156,
+    "playing": 8337,
     "root_place_id": 72746154142907,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-48be417c35e56dfd15e10ecc444e052d/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 14
+    "rank_change": 1,
+    "rank": 13
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-48be417c35e56dfd15e10ecc444e052d/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-12T16:42:49.204Z",
-      "updated": "2026-12-01T09:36:08.157Z",
-      "playing": 8184,
-      "visits": 4907144,
-      "favorites": 45131,
-      "likes": 14470,
-      "dislikes": 3521,
+      "updated": "2026-12-01T17:06:27.462Z",
+      "playing": 8447,
+      "visits": 5019943,
+      "favorites": 45794,
+      "likes": 14689,
+      "dislikes": 3575,
       "likeRatio": 80.4,
       "peak": 10406,
       "peakAt": 1795881600,
@@ -44,7 +44,7 @@
         "lowUsd": 15941,
         "highUsd": 42510,
         "monthlyRobux": 6991740,
-        "avgPlaying": 6835,
+        "avgPlaying": 6824,
         "basis": "Top Earning chart",
         "earningRank": 442,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        8328,
-        8262,
-        8376,
-        8194,
-        8461,
         8462,
         8499,
         8230,
@@ -110,12 +105,24 @@
         8117,
         8205,
         8484,
-        8217
+        8217,
+        8049,
+        8116,
+        8202,
+        8176,
+        8455
       ],
       "url": "https://www.roblox.com/games/72746154142907",
-      "change1h": -2.7,
-      "change24h": -1.8,
+      "change1h": 4,
+      "change24h": 1.1,
       "updates": [
+        {
+          "ts": 1796137200,
+          "playing": 8049,
+          "before": 7996,
+          "after": 8222,
+          "pct": 2.8
+        },
         {
           "ts": 1796107500,
           "playing": 4814,
@@ -178,13 +185,6 @@
           "before": 8159,
           "after": 7399,
           "pct": -9.3
-        },
-        {
-          "ts": 1795919400,
-          "playing": 8119,
-          "before": 7795,
-          "after": 8159,
-          "pct": 4.7
         }
       ]
     }
@@ -359,27 +359,6 @@
       "updated": "2026-11-30T01:23:24.649Z"
     },
     {
-      "id": 2102298539,
-      "productId": 3737033903,
-      "name": "Pistols",
-      "isForSale": true,
-      "price": 549,
-      "userBasePriceInRobux": 549,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 1536884669,
-        "name": "ShlopShlopz",
-        "deprecatedId": 1536884669
-      },
-      "displayName": "Pistols",
-      "displayDescription": "Unlocks these 19 pistols: Blick 17, Hi-Point C9, CZ P-09, Combat Master, Desert Eagle, Five-seveN, Blick 26, Hi-Power, FNX-45, Colt M1911, Beretta M9, M&P 2.0, Makarov, P226, Ruger P345, P-64, R8 Revolver, USP .45, USP-S. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
-      "displayIconImageAssetId": 82697051190020,
-      "created": "2026-11-27T17:20:13.516Z",
-      "updated": "2026-11-30T01:23:24.442Z"
-    },
-    {
       "id": 2099863449,
       "productId": 3737033969,
       "name": "Shotguns",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 93676099162045,
       "created": "2026-11-27T17:20:34.289Z",
       "updated": "2026-11-30T01:23:24.841Z"
+    },
+    {
+      "id": 2102298539,
+      "productId": 3737033903,
+      "name": "Pistols",
+      "isForSale": true,
+      "price": 549,
+      "userBasePriceInRobux": 549,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 1536884669,
+        "name": "ShlopShlopz",
+        "deprecatedId": 1536884669
+      },
+      "displayName": "Pistols",
+      "displayDescription": "Unlocks these 19 pistols: Blick 17, Hi-Point C9, CZ P-09, Combat Master, Desert Eagle, Five-seveN, Blick 26, Hi-Power, FNX-45, Colt M1911, Beretta M9, M&P 2.0, Makarov, P226, Ruger P345, P-64, R8 Revolver, USP .45, USP-S. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
+      "displayIconImageAssetId": 82697051190020,
+      "created": "2026-11-27T17:20:13.516Z",
+      "updated": "2026-11-30T01:23:24.442Z"
     },
     {
       "id": 2100427442,
@@ -636,27 +636,6 @@
         "updated": "2026-11-30T01:23:24.649Z"
       },
       {
-        "id": 2102298539,
-        "productId": 3737033903,
-        "name": "Pistols",
-        "isForSale": true,
-        "price": 549,
-        "userBasePriceInRobux": 549,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 1536884669,
-          "name": "ShlopShlopz",
-          "deprecatedId": 1536884669
-        },
-        "displayName": "Pistols",
-        "displayDescription": "Unlocks these 19 pistols: Blick 17, Hi-Point C9, CZ P-09, Combat Master, Desert Eagle, Five-seveN, Blick 26, Hi-Power, FNX-45, Colt M1911, Beretta M9, M&P 2.0, Makarov, P226, Ruger P345, P-64, R8 Revolver, USP .45, USP-S. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
-        "displayIconImageAssetId": 82697051190020,
-        "created": "2026-11-27T17:20:13.516Z",
-        "updated": "2026-11-30T01:23:24.442Z"
-      },
-      {
         "id": 2099863449,
         "productId": 3737033969,
         "name": "Shotguns",
@@ -676,6 +655,27 @@
         "displayIconImageAssetId": 93676099162045,
         "created": "2026-11-27T17:20:34.289Z",
         "updated": "2026-11-30T01:23:24.841Z"
+      },
+      {
+        "id": 2102298539,
+        "productId": 3737033903,
+        "name": "Pistols",
+        "isForSale": true,
+        "price": 549,
+        "userBasePriceInRobux": 549,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 1536884669,
+          "name": "ShlopShlopz",
+          "deprecatedId": 1536884669
+        },
+        "displayName": "Pistols",
+        "displayDescription": "Unlocks these 19 pistols: Blick 17, Hi-Point C9, CZ P-09, Combat Master, Desert Eagle, Five-seveN, Blick 26, Hi-Power, FNX-45, Colt M1911, Beretta M9, M&P 2.0, Makarov, P226, Ruger P345, P-64, R8 Revolver, USP .45, USP-S. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
+        "displayIconImageAssetId": 82697051190020,
+        "created": "2026-11-27T17:20:13.516Z",
+        "updated": "2026-11-30T01:23:24.442Z"
       },
       {
         "id": 2100427442,

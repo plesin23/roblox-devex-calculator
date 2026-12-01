@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 2619619496,
-  "checked_at": "2026-12-01T14:37:53Z",
+  "checked_at": "2026-12-01T17:15:33Z",
   "chart_entry": {
     "universe_id": 2619619496,
     "name": "[🦃Cornucopia] BedWars",
-    "playing": 12632,
+    "playing": 13031,
     "root_place_id": 6872265039,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-56f2d049604ece957c59a8b622536938/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 50
+    "rank_change": -6,
+    "rank": 56
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 40,
       "created": "2021-05-27T15:14:38.887Z",
       "updated": "2026-11-30T19:34:58.59Z",
-      "playing": 12674,
-      "visits": 11879409522,
-      "favorites": 4675125,
-      "likes": 2501129,
-      "dislikes": 537384,
+      "playing": 13257,
+      "visits": 11879529835,
+      "favorites": 4675179,
+      "likes": 2501156,
+      "dislikes": 537386,
       "likeRatio": 82.3,
       "peak": 36275,
       "peakAt": 1795921200,
@@ -44,7 +44,7 @@
         "lowUsd": 114597,
         "highUsd": 305592,
         "monthlyRobux": 50261897,
-        "avgPlaying": 14584,
+        "avgPlaying": 14563,
         "basis": "Top Earning chart",
         "earningRank": 72,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        12308,
-        11755,
-        12464,
-        13128,
-        13580,
         13351,
         13478,
         13446,
@@ -110,11 +105,16 @@
         15290,
         14875,
         13717,
-        12737
+        12737,
+        11875,
+        11328,
+        11906,
+        12820,
+        13257
       ],
       "url": "https://www.roblox.com/games/6872265039",
-      "change1h": -12.3,
-      "change24h": 0.3,
+      "change1h": 6.9,
+      "change24h": -1.8,
       "updates": [
         {
           "ts": 1796021100,
@@ -338,27 +338,6 @@
       "updated": "2026-11-13T17:31:24.542Z"
     },
     {
-      "id": 111620008,
-      "productId": 1347188087,
-      "name": "Adetunde",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Adetunde",
-      "displayDescription": "Start with a powerful Frost Hammer. Damaging people using the hammer has a chance to drop Frost Crystals which can be used to upgrade your hammer.",
-      "displayIconImageAssetId": 11833233692,
-      "created": "2022-12-16T12:13:32.467Z",
-      "updated": "2026-11-13T17:29:53.544Z"
-    },
-    {
       "id": 72590411,
       "productId": 1298651285,
       "name": "Evelynn",
@@ -378,6 +357,27 @@
       "displayIconImageAssetId": 10571973600,
       "created": "2022-08-12T17:53:44.277Z",
       "updated": "2026-11-13T17:31:31.54Z"
+    },
+    {
+      "id": 111620008,
+      "productId": 1347188087,
+      "name": "Adetunde",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Adetunde",
+      "displayDescription": "Start with a powerful Frost Hammer. Damaging people using the hammer has a chance to drop Frost Crystals which can be used to upgrade your hammer.",
+      "displayIconImageAssetId": 11833233692,
+      "created": "2022-12-16T12:13:32.467Z",
+      "updated": "2026-11-13T17:29:53.544Z"
     },
     {
       "id": 20645574,
@@ -653,9 +653,9 @@
       "updated": "2026-11-13T17:31:27.551Z"
     },
     {
-      "id": 1027096064,
-      "productId": 2696097775,
-      "name": "Skoll Kit",
+      "id": 20030035,
+      "productId": 1190976139,
+      "name": "Pirate Davey",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -667,11 +667,11 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Skoll Kit",
-      "displayDescription": "",
-      "displayIconImageAssetId": 94878046864832,
-      "created": "2025-01-10T22:17:19.498Z",
-      "updated": "2026-11-13T17:29:51.544Z"
+      "displayName": "Pirate Davey",
+      "displayDescription": "Use a TNT Cannon to bombard your enemies.",
+      "displayIconImageAssetId": 7308732953,
+      "created": "2021-07-19T03:59:52.78Z",
+      "updated": "2026-11-13T17:30:55.54Z"
     },
     {
       "id": 893913917,
@@ -695,6 +695,27 @@
       "updated": "2026-11-13T17:31:35.54Z"
     },
     {
+      "id": 1027096064,
+      "productId": 2696097775,
+      "name": "Skoll Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Skoll Kit",
+      "displayDescription": "",
+      "displayIconImageAssetId": 94878046864832,
+      "created": "2025-01-10T22:17:19.498Z",
+      "updated": "2026-11-13T17:29:51.544Z"
+    },
+    {
       "id": 97149830,
       "productId": 1329091495,
       "name": "Crypt",
@@ -714,27 +735,6 @@
       "displayIconImageAssetId": 11346679335,
       "created": "2022-10-22T13:59:14.977Z",
       "updated": "2026-11-13T17:31:38.543Z"
-    },
-    {
-      "id": 20030035,
-      "productId": 1190976139,
-      "name": "Pirate Davey",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Pirate Davey",
-      "displayDescription": "Use a TNT Cannon to bombard your enemies.",
-      "displayIconImageAssetId": 7308732953,
-      "created": "2021-07-19T03:59:52.78Z",
-      "updated": "2026-11-13T17:30:55.54Z"
     },
     {
       "id": 24393543,
@@ -800,27 +800,6 @@
       "updated": "2026-11-13T17:31:24.542Z"
     },
     {
-      "id": 850765902,
-      "productId": 1867412574,
-      "name": "Marina Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Marina Kit",
-      "displayDescription": "Deploy jellyfish and electrify them with your Electric Pulse ability, causing them to zap nearby enemies. Connect jellyfish to increase the range and power of your ability.",
-      "displayIconImageAssetId": 18351684726,
-      "created": "2024-07-05T22:35:59.728Z",
-      "updated": "2026-11-13T17:31:34.548Z"
-    },
-    {
       "id": 21421966,
       "productId": 1198209190,
       "name": "Vulcan",
@@ -840,6 +819,27 @@
       "displayIconImageAssetId": 7291011528,
       "created": "2021-08-20T18:48:48.243Z",
       "updated": "2026-09-01T16:54:07.883Z"
+    },
+    {
+      "id": 850765902,
+      "productId": 1867412574,
+      "name": "Marina Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Marina Kit",
+      "displayDescription": "Deploy jellyfish and electrify them with your Electric Pulse ability, causing them to zap nearby enemies. Connect jellyfish to increase the range and power of your ability.",
+      "displayIconImageAssetId": 18351684726,
+      "created": "2024-07-05T22:35:59.728Z",
+      "updated": "2026-11-13T17:31:34.548Z"
     },
     {
       "id": 24913310,
@@ -905,6 +905,27 @@
       "updated": "2026-11-13T17:31:31.54Z"
     },
     {
+      "id": 1003015617,
+      "productId": 2673708845,
+      "name": "Agni Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Agni Kit",
+      "displayDescription": "Unlocks the Agni Kit",
+      "displayIconImageAssetId": 92526653045581,
+      "created": "2024-12-13T04:28:51.285Z",
+      "updated": "2026-11-13T17:27:50.004Z"
+    },
+    {
       "id": 1004227635,
       "productId": 2673708694,
       "name": "Bekzat Kit",
@@ -947,9 +968,9 @@
       "updated": "2026-11-13T17:31:37.54Z"
     },
     {
-      "id": 1003015617,
-      "productId": 2673708845,
-      "name": "Agni Kit",
+      "id": 1004557543,
+      "productId": 2673707889,
+      "name": "Uma Kit",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -961,10 +982,10 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Agni Kit",
-      "displayDescription": "Unlocks the Agni Kit",
-      "displayIconImageAssetId": 92526653045581,
-      "created": "2024-12-13T04:28:51.285Z",
+      "displayName": "Uma Kit",
+      "displayDescription": "Unlocks the Uma Kit",
+      "displayIconImageAssetId": 136410912696668,
+      "created": "2024-12-13T04:51:37.562Z",
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
@@ -987,27 +1008,6 @@
       "displayIconImageAssetId": 9041601159,
       "created": "2022-03-06T23:16:19.207Z",
       "updated": "2026-11-13T17:31:27.551Z"
-    },
-    {
-      "id": 1004557543,
-      "productId": 2673707889,
-      "name": "Uma Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Uma Kit",
-      "displayDescription": "Unlocks the Uma Kit",
-      "displayIconImageAssetId": 136410912696668,
-      "created": "2024-12-13T04:51:37.562Z",
-      "updated": "2026-11-13T17:27:50.004Z"
     },
     {
       "id": 169772861,
@@ -1136,27 +1136,6 @@
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
-      "id": 1003729549,
-      "productId": 2673707725,
-      "name": "Grove Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Grove Kit",
-      "displayDescription": "Unlocks the Grove Kit",
-      "displayIconImageAssetId": 73542755633606,
-      "created": "2024-12-13T04:52:11.58Z",
-      "updated": "2026-11-13T17:27:50.004Z"
-    },
-    {
       "id": 19546564,
       "productId": 1187931917,
       "name": "Infernal Shielder",
@@ -1176,6 +1155,27 @@
       "displayIconImageAssetId": 7308063695,
       "created": "2021-07-05T17:16:44.41Z",
       "updated": "2026-11-13T17:30:36.544Z"
+    },
+    {
+      "id": 1003729549,
+      "productId": 2673707725,
+      "name": "Grove Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Grove Kit",
+      "displayDescription": "Unlocks the Grove Kit",
+      "displayIconImageAssetId": 73542755633606,
+      "created": "2024-12-13T04:52:11.58Z",
+      "updated": "2026-11-13T17:27:50.004Z"
     },
     {
       "id": 104797973,
@@ -2064,27 +2064,6 @@
         "updated": "2026-11-13T17:31:24.542Z"
       },
       {
-        "id": 111620008,
-        "productId": 1347188087,
-        "name": "Adetunde",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Adetunde",
-        "displayDescription": "Start with a powerful Frost Hammer. Damaging people using the hammer has a chance to drop Frost Crystals which can be used to upgrade your hammer.",
-        "displayIconImageAssetId": 11833233692,
-        "created": "2022-12-16T12:13:32.467Z",
-        "updated": "2026-11-13T17:29:53.544Z"
-      },
-      {
         "id": 72590411,
         "productId": 1298651285,
         "name": "Evelynn",
@@ -2104,6 +2083,27 @@
         "displayIconImageAssetId": 10571973600,
         "created": "2022-08-12T17:53:44.277Z",
         "updated": "2026-11-13T17:31:31.54Z"
+      },
+      {
+        "id": 111620008,
+        "productId": 1347188087,
+        "name": "Adetunde",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Adetunde",
+        "displayDescription": "Start with a powerful Frost Hammer. Damaging people using the hammer has a chance to drop Frost Crystals which can be used to upgrade your hammer.",
+        "displayIconImageAssetId": 11833233692,
+        "created": "2022-12-16T12:13:32.467Z",
+        "updated": "2026-11-13T17:29:53.544Z"
       },
       {
         "id": 20645574,
@@ -2379,9 +2379,9 @@
         "updated": "2026-11-13T17:31:27.551Z"
       },
       {
-        "id": 1027096064,
-        "productId": 2696097775,
-        "name": "Skoll Kit",
+        "id": 20030035,
+        "productId": 1190976139,
+        "name": "Pirate Davey",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2393,11 +2393,11 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Skoll Kit",
-        "displayDescription": "",
-        "displayIconImageAssetId": 94878046864832,
-        "created": "2025-01-10T22:17:19.498Z",
-        "updated": "2026-11-13T17:29:51.544Z"
+        "displayName": "Pirate Davey",
+        "displayDescription": "Use a TNT Cannon to bombard your enemies.",
+        "displayIconImageAssetId": 7308732953,
+        "created": "2021-07-19T03:59:52.78Z",
+        "updated": "2026-11-13T17:30:55.54Z"
       },
       {
         "id": 893913917,
@@ -2421,6 +2421,27 @@
         "updated": "2026-11-13T17:31:35.54Z"
       },
       {
+        "id": 1027096064,
+        "productId": 2696097775,
+        "name": "Skoll Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Skoll Kit",
+        "displayDescription": "",
+        "displayIconImageAssetId": 94878046864832,
+        "created": "2025-01-10T22:17:19.498Z",
+        "updated": "2026-11-13T17:29:51.544Z"
+      },
+      {
         "id": 97149830,
         "productId": 1329091495,
         "name": "Crypt",
@@ -2440,27 +2461,6 @@
         "displayIconImageAssetId": 11346679335,
         "created": "2022-10-22T13:59:14.977Z",
         "updated": "2026-11-13T17:31:38.543Z"
-      },
-      {
-        "id": 20030035,
-        "productId": 1190976139,
-        "name": "Pirate Davey",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Pirate Davey",
-        "displayDescription": "Use a TNT Cannon to bombard your enemies.",
-        "displayIconImageAssetId": 7308732953,
-        "created": "2021-07-19T03:59:52.78Z",
-        "updated": "2026-11-13T17:30:55.54Z"
       },
       {
         "id": 24393543,
@@ -2526,27 +2526,6 @@
         "updated": "2026-11-13T17:31:24.542Z"
       },
       {
-        "id": 850765902,
-        "productId": 1867412574,
-        "name": "Marina Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Marina Kit",
-        "displayDescription": "Deploy jellyfish and electrify them with your Electric Pulse ability, causing them to zap nearby enemies. Connect jellyfish to increase the range and power of your ability.",
-        "displayIconImageAssetId": 18351684726,
-        "created": "2024-07-05T22:35:59.728Z",
-        "updated": "2026-11-13T17:31:34.548Z"
-      },
-      {
         "id": 21421966,
         "productId": 1198209190,
         "name": "Vulcan",
@@ -2566,6 +2545,27 @@
         "displayIconImageAssetId": 7291011528,
         "created": "2021-08-20T18:48:48.243Z",
         "updated": "2026-09-01T16:54:07.883Z"
+      },
+      {
+        "id": 850765902,
+        "productId": 1867412574,
+        "name": "Marina Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Marina Kit",
+        "displayDescription": "Deploy jellyfish and electrify them with your Electric Pulse ability, causing them to zap nearby enemies. Connect jellyfish to increase the range and power of your ability.",
+        "displayIconImageAssetId": 18351684726,
+        "created": "2024-07-05T22:35:59.728Z",
+        "updated": "2026-11-13T17:31:34.548Z"
       },
       {
         "id": 24913310,
@@ -2631,6 +2631,27 @@
         "updated": "2026-11-13T17:31:31.54Z"
       },
       {
+        "id": 1003015617,
+        "productId": 2673708845,
+        "name": "Agni Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Agni Kit",
+        "displayDescription": "Unlocks the Agni Kit",
+        "displayIconImageAssetId": 92526653045581,
+        "created": "2024-12-13T04:28:51.285Z",
+        "updated": "2026-11-13T17:27:50.004Z"
+      },
+      {
         "id": 1004227635,
         "productId": 2673708694,
         "name": "Bekzat Kit",
@@ -2673,9 +2694,9 @@
         "updated": "2026-11-13T17:31:37.54Z"
       },
       {
-        "id": 1003015617,
-        "productId": 2673708845,
-        "name": "Agni Kit",
+        "id": 1004557543,
+        "productId": 2673707889,
+        "name": "Uma Kit",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2687,10 +2708,10 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Agni Kit",
-        "displayDescription": "Unlocks the Agni Kit",
-        "displayIconImageAssetId": 92526653045581,
-        "created": "2024-12-13T04:28:51.285Z",
+        "displayName": "Uma Kit",
+        "displayDescription": "Unlocks the Uma Kit",
+        "displayIconImageAssetId": 136410912696668,
+        "created": "2024-12-13T04:51:37.562Z",
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {
@@ -2713,27 +2734,6 @@
         "displayIconImageAssetId": 9041601159,
         "created": "2022-03-06T23:16:19.207Z",
         "updated": "2026-11-13T17:31:27.551Z"
-      },
-      {
-        "id": 1004557543,
-        "productId": 2673707889,
-        "name": "Uma Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Uma Kit",
-        "displayDescription": "Unlocks the Uma Kit",
-        "displayIconImageAssetId": 136410912696668,
-        "created": "2024-12-13T04:51:37.562Z",
-        "updated": "2026-11-13T17:27:50.004Z"
       },
       {
         "id": 169772861,
@@ -2862,27 +2862,6 @@
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {
-        "id": 1003729549,
-        "productId": 2673707725,
-        "name": "Grove Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Grove Kit",
-        "displayDescription": "Unlocks the Grove Kit",
-        "displayIconImageAssetId": 73542755633606,
-        "created": "2024-12-13T04:52:11.58Z",
-        "updated": "2026-11-13T17:27:50.004Z"
-      },
-      {
         "id": 19546564,
         "productId": 1187931917,
         "name": "Infernal Shielder",
@@ -2902,6 +2881,27 @@
         "displayIconImageAssetId": 7308063695,
         "created": "2021-07-05T17:16:44.41Z",
         "updated": "2026-11-13T17:30:36.544Z"
+      },
+      {
+        "id": 1003729549,
+        "productId": 2673707725,
+        "name": "Grove Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Grove Kit",
+        "displayDescription": "Unlocks the Grove Kit",
+        "displayIconImageAssetId": 73542755633606,
+        "created": "2024-12-13T04:52:11.58Z",
+        "updated": "2026-11-13T17:27:50.004Z"
       },
       {
         "id": 104797973,

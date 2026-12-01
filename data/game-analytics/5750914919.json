@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "universe_id": 5750914919,
-  "checked_at": "2026-12-01T14:35:30Z",
+  "checked_at": "2026-12-01T17:12:41Z",
   "chart_entry": {
     "universe_id": 5750914919,
-    "name": "Fisch 🦃 [FISCHGIVING]",
-    "playing": 78795,
+    "name": "Fisch ❄️ [ADVENT]",
+    "playing": 116989,
     "root_place_id": 16732694052,
-    "creator": "",
-    "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-33c1ef3d8d5e6fc7d50991e5390a7be1/150/150/Image/Png/noFilter",
+    "creator": "Fisching",
+    "visits": 5196842836,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-988b4e734a179eaef0f5cfa3db794372/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 24
   },
@@ -18,7 +18,7 @@
     "game": {
       "universeId": 5750914919,
       "placeId": 16732694052,
-      "name": "Fisch 🦃 [FISCHGIVING]",
+      "name": "Fisch ❄️ [ADVENT]",
       "creator": {
         "id": 7381705,
         "name": "Fisching",
@@ -26,15 +26,15 @@
         "verified": false
       },
       "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-33c1ef3d8d5e6fc7d50991e5390a7be1/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-988b4e734a179eaef0f5cfa3db794372/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2024-03-13T15:03:39.63Z",
-      "updated": "2026-12-01T06:27:39.501Z",
-      "playing": 78726,
-      "visits": 5196211340,
-      "favorites": 3762404,
-      "likes": 3123890,
-      "dislikes": 313834,
+      "updated": "2026-12-01T17:00:26.2Z",
+      "playing": 116989,
+      "visits": 5196843682,
+      "favorites": 3762581,
+      "likes": 3124088,
+      "dislikes": 313825,
       "likeRatio": 90.9,
       "peak": 359234,
       "peakAt": 1795884300,
@@ -44,7 +44,7 @@
         "lowUsd": 437363,
         "highUsd": 1166301,
         "monthlyRobux": 191825761,
-        "avgPlaying": 62474,
+        "avgPlaying": 64174,
         "basis": "Top Earning chart",
         "earningRank": 21,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        76695,
-        73982,
-        73066,
-        72060,
-        71072,
         69294,
         68050,
         66070,
@@ -110,12 +105,24 @@
         76167,
         78590,
         79748,
-        79070
+        79070,
+        78786,
+        78093,
+        83424,
+        89395,
+        112244
       ],
       "url": "https://www.roblox.com/games/16732694052",
-      "change1h": 0.2,
-      "change24h": -0.3,
+      "change1h": 34.8,
+      "change24h": 67,
       "updates": [
+        {
+          "ts": 1796144400,
+          "playing": 112244,
+          "before": 81982,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796106600,
           "playing": 54128,
@@ -178,13 +185,6 @@
           "before": 56201,
           "after": 51097,
           "pct": -9.1
-        },
-        {
-          "ts": 1795390200,
-          "playing": 59785,
-          "before": 66212,
-          "after": 58350,
-          "pct": -11.9
         }
       ]
     }
@@ -275,27 +275,6 @@
       "updated": "2026-11-18T12:22:41.542Z"
     },
     {
-      "id": 986882975,
-      "productId": 2670244318,
-      "name": "Appraise Anywhere",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 7381705,
-        "name": "Fisching",
-        "deprecatedId": 1815459992
-      },
-      "displayName": "Appraise Anywhere",
-      "displayDescription": "Appraise your fish from anywhere in the Ocean",
-      "displayIconImageAssetId": 137598313438862,
-      "created": "2024-12-06T14:22:17.811Z",
-      "updated": "2026-11-18T12:22:41.338Z"
-    },
-    {
       "id": 986687236,
       "productId": 2670243938,
       "name": "Spawn Boat Anywhere",
@@ -315,6 +294,27 @@
       "displayIconImageAssetId": 115752292445276,
       "created": "2024-12-06T14:22:29.073Z",
       "updated": "2026-11-18T12:22:42.242Z"
+    },
+    {
+      "id": 986882975,
+      "productId": 2670244318,
+      "name": "Appraise Anywhere",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 7381705,
+        "name": "Fisching",
+        "deprecatedId": 1815459992
+      },
+      "displayName": "Appraise Anywhere",
+      "displayDescription": "Appraise your fish from anywhere in the Ocean",
+      "displayIconImageAssetId": 137598313438862,
+      "created": "2024-12-06T14:22:17.811Z",
+      "updated": "2026-11-18T12:22:41.338Z"
     },
     {
       "id": 837341519,
@@ -510,27 +510,6 @@
         "updated": "2026-11-18T12:22:41.542Z"
       },
       {
-        "id": 986882975,
-        "productId": 2670244318,
-        "name": "Appraise Anywhere",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 7381705,
-          "name": "Fisching",
-          "deprecatedId": 1815459992
-        },
-        "displayName": "Appraise Anywhere",
-        "displayDescription": "Appraise your fish from anywhere in the Ocean",
-        "displayIconImageAssetId": 137598313438862,
-        "created": "2024-12-06T14:22:17.811Z",
-        "updated": "2026-11-18T12:22:41.338Z"
-      },
-      {
         "id": 986687236,
         "productId": 2670243938,
         "name": "Spawn Boat Anywhere",
@@ -550,6 +529,27 @@
         "displayIconImageAssetId": 115752292445276,
         "created": "2024-12-06T14:22:29.073Z",
         "updated": "2026-11-18T12:22:42.242Z"
+      },
+      {
+        "id": 986882975,
+        "productId": 2670244318,
+        "name": "Appraise Anywhere",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 7381705,
+          "name": "Fisching",
+          "deprecatedId": 1815459992
+        },
+        "displayName": "Appraise Anywhere",
+        "displayDescription": "Appraise your fish from anywhere in the Ocean",
+        "displayIconImageAssetId": 137598313438862,
+        "created": "2024-12-06T14:22:17.811Z",
+        "updated": "2026-11-18T12:22:41.338Z"
       },
       {
         "id": 837341519,

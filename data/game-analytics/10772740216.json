@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10772740216,
-  "checked_at": "2026-12-01T14:38:41Z",
+  "checked_at": "2026-12-01T17:15:00Z",
   "chart_entry": {
     "universe_id": 10772740216,
     "name": "[UPDATE] Hide & Block⛏️",
-    "playing": 13058,
+    "playing": 14070,
     "root_place_id": 79899177267858,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-fabcc4d1f7a3b5abda69774b5d313fd2/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 12
+    "rank_change": 2,
+    "rank": 10
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 12,
       "created": "2026-10-24T13:13:03.301Z",
       "updated": "2026-11-29T22:28:48.6Z",
-      "playing": 12901,
-      "visits": 2977914,
-      "favorites": 10815,
-      "likes": 1974,
-      "dislikes": 2476,
-      "likeRatio": 44.4,
+      "playing": 14142,
+      "visits": 3114531,
+      "favorites": 11251,
+      "likes": 2057,
+      "dislikes": 2540,
+      "likeRatio": 44.7,
       "peak": 15085,
       "peakAt": 1796061600,
       "trackedSince": 1795935600,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 10910,
+        "avgPlaying": 10991,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        12195,
-        12157,
-        12360,
-        12824,
-        13246,
         13890,
         15085,
         14841,
@@ -112,11 +107,16 @@
         13429,
         13413,
         13446,
-        13059
+        13059,
+        12672,
+        12630,
+        12959,
+        13712,
+        14094
       ],
       "url": "https://www.roblox.com/games/79899177267858",
-      "change1h": -5,
-      "change24h": 7.2,
+      "change1h": 5.5,
+      "change24h": 8.2,
       "updates": [
         {
           "ts": 1795991400,
@@ -144,12 +144,12 @@
   },
   "passes": [
     {
-      "id": 2075230136,
-      "productId": 3729642009,
-      "name": "Better Tools",
+      "id": 2099815946,
+      "productId": 3737353213,
+      "name": "Admin Panel",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 2999,
+      "userBasePriceInRobux": 2999,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -158,11 +158,11 @@
         "name": "Hide & Block",
         "deprecatedId": 12080062703
       },
-      "displayName": "Better Tools",
-      "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
-      "displayIconImageAssetId": 106223585102551,
-      "created": "2026-11-08T10:00:00.745Z",
-      "updated": "2026-11-29T12:18:03.519Z"
+      "displayName": "Admin Panel",
+      "displayDescription": "Get an admin panel to use every round! Permanent, and can use it in both teams. Use commands to help yourself and your teammates, or troll other players.",
+      "displayIconImageAssetId": 116535484376233,
+      "created": "2026-11-28T17:50:15.6Z",
+      "updated": "2026-11-29T15:33:07.516Z"
     },
     {
       "id": 2092354026,
@@ -186,12 +186,12 @@
       "updated": "2026-11-29T12:17:50.847Z"
     },
     {
-      "id": 2099815946,
-      "productId": 3737353213,
-      "name": "Admin Panel",
+      "id": 2075230136,
+      "productId": 3729642009,
+      "name": "Better Tools",
       "isForSale": true,
-      "price": 2999,
-      "userBasePriceInRobux": 2999,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -200,11 +200,11 @@
         "name": "Hide & Block",
         "deprecatedId": 12080062703
       },
-      "displayName": "Admin Panel",
-      "displayDescription": "Get an admin panel to use every round! Permanent, and can use it in both teams. Use commands to help yourself and your teammates, or troll other players.",
-      "displayIconImageAssetId": 116535484376233,
-      "created": "2026-11-28T17:50:15.6Z",
-      "updated": "2026-11-29T15:33:07.516Z"
+      "displayName": "Better Tools",
+      "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
+      "displayIconImageAssetId": 106223585102551,
+      "created": "2026-11-08T10:00:00.745Z",
+      "updated": "2026-11-29T12:18:03.519Z"
     },
     {
       "id": 2074498146,
@@ -253,12 +253,12 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2075230136,
-        "productId": 3729642009,
-        "name": "Better Tools",
+        "id": 2099815946,
+        "productId": 3737353213,
+        "name": "Admin Panel",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 2999,
+        "userBasePriceInRobux": 2999,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -267,11 +267,11 @@
           "name": "Hide & Block",
           "deprecatedId": 12080062703
         },
-        "displayName": "Better Tools",
-        "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
-        "displayIconImageAssetId": 106223585102551,
-        "created": "2026-11-08T10:00:00.745Z",
-        "updated": "2026-11-29T12:18:03.519Z"
+        "displayName": "Admin Panel",
+        "displayDescription": "Get an admin panel to use every round! Permanent, and can use it in both teams. Use commands to help yourself and your teammates, or troll other players.",
+        "displayIconImageAssetId": 116535484376233,
+        "created": "2026-11-28T17:50:15.6Z",
+        "updated": "2026-11-29T15:33:07.516Z"
       },
       {
         "id": 2092354026,
@@ -295,12 +295,12 @@
         "updated": "2026-11-29T12:17:50.847Z"
       },
       {
-        "id": 2099815946,
-        "productId": 3737353213,
-        "name": "Admin Panel",
+        "id": 2075230136,
+        "productId": 3729642009,
+        "name": "Better Tools",
         "isForSale": true,
-        "price": 2999,
-        "userBasePriceInRobux": 2999,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -309,11 +309,11 @@
           "name": "Hide & Block",
           "deprecatedId": 12080062703
         },
-        "displayName": "Admin Panel",
-        "displayDescription": "Get an admin panel to use every round! Permanent, and can use it in both teams. Use commands to help yourself and your teammates, or troll other players.",
-        "displayIconImageAssetId": 116535484376233,
-        "created": "2026-11-28T17:50:15.6Z",
-        "updated": "2026-11-29T15:33:07.516Z"
+        "displayName": "Better Tools",
+        "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
+        "displayIconImageAssetId": 106223585102551,
+        "created": "2026-11-08T10:00:00.745Z",
+        "updated": "2026-11-29T12:18:03.519Z"
       },
       {
         "id": 2074498146,
