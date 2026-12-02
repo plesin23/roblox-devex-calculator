@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777507700,
-  "checked_at": "2026-12-02T06:37:02Z",
+  "checked_at": "2026-12-02T10:02:42Z",
   "chart_entry": {
     "universe_id": 10777507700,
     "name": "🔍CSAT Proctor: Find AI devices",
-    "playing": 4369,
+    "playing": 5904,
     "root_place_id": 90546584351923,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-09b2bcdad355e1387df6928d8b3d5a8a/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 66
+    "rank_change": -2,
+    "rank": 68
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-09b2bcdad355e1387df6928d8b3d5a8a/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-18T12:01:05.63Z",
-      "updated": "2026-12-02T05:39:01.882Z",
-      "playing": 4335,
-      "visits": 6744261,
-      "favorites": 15762,
-      "likes": 1664,
-      "dislikes": 546,
-      "likeRatio": 75.3,
+      "updated": "2026-12-02T09:31:13.573Z",
+      "playing": 5958,
+      "visits": 6949488,
+      "favorites": 16054,
+      "likes": 1704,
+      "dislikes": 552,
+      "likeRatio": 75.5,
       "peak": 11175,
       "peakAt": 1795867200,
       "trackedSince": 1795307400,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 5810,
+        "avgPlaying": 5729,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,13 +65,6 @@
         }
       },
       "spark": [
-        4606,
-        4934,
-        5090,
-        5511,
-        5765,
-        6252,
-        6890,
         7751,
         8848,
         9990,
@@ -112,18 +105,32 @@
         3709,
         4061,
         4222,
-        4429
+        4429,
+        4394,
+        4678,
+        4532,
+        4762,
+        5097,
+        5303,
+        5965
       ],
       "url": "https://www.roblox.com/games/90546584351923",
-      "change1h": 6.7,
-      "change24h": -1.7,
+      "change1h": 16.9,
+      "change24h": -13.5,
       "updates": [
+        {
+          "ts": 1796196600,
+          "playing": 4678,
+          "before": 4041,
+          "after": 5066,
+          "pct": 25.4
+        },
         {
           "ts": 1796184900,
           "playing": 3210,
           "before": 3448,
-          "after": 3932,
-          "pct": 14
+          "after": 4041,
+          "pct": 17.2
         },
         {
           "ts": 1796159700,
@@ -180,13 +187,6 @@
           "before": 3452,
           "after": 6253,
           "pct": 81.1
-        },
-        {
-          "ts": 1796015700,
-          "playing": 2566,
-          "before": 2325,
-          "after": 3296,
-          "pct": 41.8
         }
       ]
     }
@@ -254,6 +254,48 @@
       "displayIconImageAssetId": 131705456262224,
       "created": "2026-11-18T18:36:00.284Z",
       "updated": "2026-11-18T18:45:22.785Z"
+    },
+    {
+      "id": 2107199160,
+      "productId": 3738422003,
+      "name": "스노우볼 블래스터",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 606151713,
+        "name": "JinJi Company",
+        "deprecatedId": 11766929799
+      },
+      "displayName": "스노우볼 블래스터",
+      "displayDescription": "고사장에서 장착할 수 있는 스노우볼 블래스터 스킨입니다. 눈덩이를 쏘아 AI 기기를 잡아요.",
+      "displayIconImageAssetId": 115267941816448,
+      "created": "2026-12-02T07:54:56.756Z",
+      "updated": "2026-12-02T07:54:56.756Z"
+    },
+    {
+      "id": 2108032673,
+      "productId": 3738405272,
+      "name": "AI 잡는 EMP 건",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 606151713,
+        "name": "JinJi Company",
+        "deprecatedId": 11766929799
+      },
+      "displayName": "AI 잡는 EMP 건",
+      "displayDescription": "고사장에서 장착할 수 있는 EMP 건 스킨입니다.",
+      "displayIconImageAssetId": 92500569497682,
+      "created": "2026-12-02T07:01:12.366Z",
+      "updated": "2026-12-02T08:01:53.066Z"
     },
     {
       "id": 2104360824,
@@ -342,6 +384,48 @@
         "displayIconImageAssetId": 131705456262224,
         "created": "2026-11-18T18:36:00.284Z",
         "updated": "2026-11-18T18:45:22.785Z"
+      },
+      {
+        "id": 2107199160,
+        "productId": 3738422003,
+        "name": "스노우볼 블래스터",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 606151713,
+          "name": "JinJi Company",
+          "deprecatedId": 11766929799
+        },
+        "displayName": "스노우볼 블래스터",
+        "displayDescription": "고사장에서 장착할 수 있는 스노우볼 블래스터 스킨입니다. 눈덩이를 쏘아 AI 기기를 잡아요.",
+        "displayIconImageAssetId": 115267941816448,
+        "created": "2026-12-02T07:54:56.756Z",
+        "updated": "2026-12-02T07:54:56.756Z"
+      },
+      {
+        "id": 2108032673,
+        "productId": 3738405272,
+        "name": "AI 잡는 EMP 건",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 606151713,
+          "name": "JinJi Company",
+          "deprecatedId": 11766929799
+        },
+        "displayName": "AI 잡는 EMP 건",
+        "displayDescription": "고사장에서 장착할 수 있는 EMP 건 스킨입니다.",
+        "displayIconImageAssetId": 92500569497682,
+        "created": "2026-12-02T07:01:12.366Z",
+        "updated": "2026-12-02T08:01:53.066Z"
       },
       {
         "id": 2104360824,
