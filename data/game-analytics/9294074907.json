@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 9294074907,
-  "checked_at": "2026-12-02T20:31:23Z",
+  "checked_at": "2026-12-02T23:15:23Z",
   "chart_entry": {
     "universe_id": 9294074907,
     "name": "[FPS] One Tap",
-    "playing": 9038,
+    "playing": 9030,
     "root_place_id": 90568084448279,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-00155b28dc7219013f3365f5def385ef/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 89
+    "rank_change": 1,
+    "rank": 88
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-00155b28dc7219013f3365f5def385ef/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2025-12-04T00:44:19.27Z",
-      "updated": "2026-12-02T03:52:56.691Z",
-      "playing": 8991,
-      "visits": 721387564,
-      "favorites": 811433,
-      "likes": 253318,
-      "dislikes": 34693,
+      "updated": "2026-12-02T22:12:14.532Z",
+      "playing": 9051,
+      "visits": 721544254,
+      "favorites": 811649,
+      "likes": 253373,
+      "dislikes": 34696,
       "likeRatio": 88,
       "peak": 21838,
       "peakAt": 1795870800,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 11229,
+        "avgPlaying": 11313,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        8345,
-        8300,
-        8235,
-        8428,
-        8718,
         9161,
         9675,
         10180,
@@ -112,12 +107,24 @@
         11450,
         10667,
         9837,
-        8991
+        8991,
+        8672,
+        8435,
+        8664,
+        8727,
+        8850
       ],
       "url": "https://www.roblox.com/games/90568084448279",
-      "change1h": -15.7,
-      "change24h": 2,
+      "change1h": 3.9,
+      "change24h": 1,
       "updates": [
+        {
+          "ts": 1796249700,
+          "playing": 8710,
+          "before": 9311,
+          "after": 8853,
+          "pct": -4.9
+        },
         {
           "ts": 1796184000,
           "playing": 9495,
@@ -180,13 +187,6 @@
           "before": 9974,
           "after": 8235,
           "pct": -17.4
-        },
-        {
-          "ts": 1795568400,
-          "playing": 11038,
-          "before": 9740,
-          "after": 10229,
-          "pct": 5
         }
       ]
     }
