@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777305926,
-  "checked_at": "2026-12-02T18:17:46Z",
+  "checked_at": "2026-12-02T20:28:48Z",
   "chart_entry": {
     "universe_id": 10777305926,
     "name": "untitled monkey game",
-    "playing": 45858,
+    "playing": 41501,
     "root_place_id": 78203199643918,
     "creator": "",
     "visits": null,
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-00192ab1951f3e9cfabb0e1e0db85e23/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-11-17T07:09:48.36Z",
-      "updated": "2026-12-02T05:04:14.935Z",
-      "playing": 45784,
-      "visits": 29879301,
-      "favorites": 84404,
-      "likes": 23228,
-      "dislikes": 5240,
+      "updated": "2026-12-02T18:31:56.233Z",
+      "playing": 41491,
+      "visits": 30423660,
+      "favorites": 85755,
+      "likes": 23618,
+      "dislikes": 5321,
       "likeRatio": 81.6,
       "peak": 72593,
       "peakAt": 1795977000,
       "trackedSince": 1795404600,
       "estRevenue": {
-        "monthlyUsd": 39206,
-        "lowUsd": 23524,
-        "highUsd": 62730,
-        "monthlyRobux": 10317499,
-        "avgPlaying": 37114,
+        "monthlyUsd": 44857,
+        "lowUsd": 26914,
+        "highUsd": 71772,
+        "monthlyRobux": 11804579,
+        "avgPlaying": 37033,
         "basis": "Top Earning chart",
-        "earningRank": 309,
+        "earningRank": 273,
         "tiers": {
           "low": {
-            "usd": 23524,
-            "robux": 6190499
+            "usd": 26914,
+            "robux": 7082747
           },
           "typical": {
-            "usd": 39206,
-            "robux": 10317499
+            "usd": 44857,
+            "robux": 11804579
           },
           "high": {
-            "usd": 62730,
-            "robux": 16507998
+            "usd": 71772,
+            "robux": 18887327
           }
         }
       },
       "spark": [
-        45849,
-        44990,
-        44107,
-        43041,
         42302,
         41352,
         41650,
@@ -110,12 +106,23 @@
         44437,
         45490,
         46453,
-        45918
+        45918,
+        45639,
+        44735,
+        43159,
+        41900
       ],
       "url": "https://www.roblox.com/games/78203199643918",
-      "change1h": 0.6,
-      "change24h": 0.8,
+      "change1h": -6.3,
+      "change24h": -2.5,
       "updates": [
+        {
+          "ts": 1796236200,
+          "playing": 46100,
+          "before": 44730,
+          "after": 43552,
+          "pct": -2.6
+        },
         {
           "ts": 1796188500,
           "playing": 25666,
@@ -178,13 +185,6 @@
           "before": 26573,
           "after": 26668,
           "pct": 0.4
-        },
-        {
-          "ts": 1795722300,
-          "playing": 26507,
-          "before": 28154,
-          "after": 24690,
-          "pct": -12.3
         }
       ]
     }
