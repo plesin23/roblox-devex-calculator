@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10768198348,
-  "checked_at": "2026-12-02T23:15:59Z",
+  "checked_at": "2026-12-03T01:23:12Z",
   "chart_entry": {
     "universe_id": 10768198348,
     "name": "Kalye [BETA]",
-    "playing": 3422,
+    "playing": 4331,
     "root_place_id": 84640130995225,
-    "creator": "",
-    "visits": null,
+    "creator": "Istetik Studios",
+    "visits": 2616377,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d8c99869b1f1858ce7ba95e4d11e07ec/150/150/Image/Png/noFilter",
-    "rank_change": -3,
-    "rank": 38
+    "rank_change": -1,
+    "rank": 39
   },
   "robloxGame": null,
   "secondary": {
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d8c99869b1f1858ce7ba95e4d11e07ec/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-09-26T20:38:45.728Z",
-      "updated": "2026-12-02T23:04:29.04Z",
-      "playing": 3446,
-      "visits": 2585458,
-      "favorites": 38942,
-      "likes": 21395,
-      "dislikes": 545,
+      "updated": "2026-12-03T01:21:46.633Z",
+      "playing": 4339,
+      "visits": 2617340,
+      "favorites": 39424,
+      "likes": 21616,
+      "dislikes": 554,
       "likeRatio": 97.5,
       "peak": 11229,
       "peakAt": 1796129100,
       "trackedSince": 1795933800,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 6694,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 6684,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3257,
-        3794,
-        4226,
-        4747,
         4879,
         5229,
         5263,
@@ -112,18 +108,29 @@
         3792,
         3593,
         3410,
-        3446
+        3446,
+        3445,
+        3750,
+        3927,
+        4212
       ],
       "url": "https://www.roblox.com/games/84640130995225",
-      "change1h": -4.1,
-      "change24h": 3.7,
+      "change1h": 13.9,
+      "change24h": -11.8,
       "updates": [
+        {
+          "ts": 1796256900,
+          "playing": 3750,
+          "before": 3586,
+          "after": 4026,
+          "pct": 12.3
+        },
         {
           "ts": 1796245200,
           "playing": 3904,
           "before": 4751,
-          "after": 3621,
-          "pct": -23.8
+          "after": 3586,
+          "pct": -24.5
         },
         {
           "ts": 1796233500,
@@ -180,13 +187,6 @@
           "before": 10815,
           "after": 8559,
           "pct": -20.9
-        },
-        {
-          "ts": 1796091300,
-          "playing": 4765,
-          "before": 3325,
-          "after": 6057,
-          "pct": 82.2
         }
       ]
     }
