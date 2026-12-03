@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774769300,
-  "checked_at": "2026-12-02T12:38:46Z",
+  "checked_at": "2026-12-03T12:44:02Z",
   "chart_entry": {
     "universe_id": 10774769300,
     "name": "[EVENT] River Hunter",
-    "playing": 17255,
+    "playing": 18580,
     "root_place_id": 92700843475315,
     "creator": "Mitangsuangchin",
-    "visits": 8526199,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-afc70281ba38643a7b792905f1f4feb0/150/150/Image/Png/noFilter",
+    "visits": 9062850,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-bb30582c82620e4de26f2126acc2f741/150/150/Image/Png/noFilter",
     "rank_change": null,
-    "rank": 69
+    "rank": 62
   },
   "robloxGame": null,
   "secondary": {
@@ -26,57 +26,45 @@
         "verified": false
       },
       "genre": "Adventure",
-      "icon": "https://tr.rbxcdn.com/180DAY-afc70281ba38643a7b792905f1f4feb0/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-bb30582c82620e4de26f2126acc2f741/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-05T07:08:16.537Z",
-      "updated": "2026-12-02T01:50:54.275Z",
-      "playing": 17479,
-      "visits": 8528041,
-      "favorites": 6808,
-      "likes": 2664,
-      "dislikes": 347,
-      "likeRatio": 88.5,
+      "updated": "2026-12-03T10:19:26.955Z",
+      "playing": 18682,
+      "visits": 9064919,
+      "favorites": 7071,
+      "likes": 2786,
+      "dislikes": 365,
+      "likeRatio": 88.4,
       "peak": 26106,
       "peakAt": 1795698000,
       "trackedSince": 1795310100,
       "estRevenue": {
-        "monthlyUsd": 24345,
-        "lowUsd": 9738,
-        "highUsd": 60864,
-        "monthlyRobux": 6406703,
-        "avgPlaying": 14173,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 12742,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9738,
-            "robux": 2562681,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24345,
-            "robux": 6406703,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60864,
-            "robux": 16016758,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        20375,
-        20053,
-        20542,
-        20055,
-        19713,
-        19569,
-        19082,
-        17537,
-        16194,
-        17928,
-        18641,
-        21870,
         23290,
         23060,
         21330,
@@ -112,17 +100,36 @@
         10602,
         13449,
         15542,
-        16871
+        16871,
+        18000,
+        17837,
+        16583,
+        13556,
+        10619,
+        7914,
+        2886,
+        6550,
+        11069,
+        13746,
+        16464,
+        18151
       ],
       "url": "https://www.roblox.com/games/92700843475315",
-      "change1h": 21.1,
-      "change24h": -3.9,
+      "change1h": 24.9,
+      "change24h": 5.4,
       "updates": [
+        {
+          "ts": 1796295600,
+          "playing": 11069,
+          "before": 5111,
+          "after": 15949,
+          "pct": 212.1
+        },
         {
           "ts": 1796209200,
           "playing": 10602,
           "before": null,
-          "after": 14976,
+          "after": 16267,
           "pct": null
         },
         {
@@ -180,13 +187,6 @@
           "before": 3348,
           "after": 6336,
           "pct": 89.2
-        },
-        {
-          "ts": 1795468500,
-          "playing": 637,
-          "before": null,
-          "after": 2512,
-          "pct": null
         }
       ]
     }
@@ -340,27 +340,6 @@
       "updated": "2026-11-26T23:42:59.563Z"
     },
     {
-      "id": 2087912664,
-      "productId": 3731031915,
-      "name": "Elephant Fish Tank",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 6105713161,
-        "name": "Mitangsuangchin",
-        "deprecatedId": 6105713161
-      },
-      "displayName": "Elephant Fish Tank",
-      "displayDescription": "A glass fish tank on your elephant's back. Move up to 5 fish from your bucket into it: they swim there for everyone to see, and your bucket gets room for 5 more. Needs the Explorer Elephant pass.",
-      "displayIconImageAssetId": 90227877336511,
-      "created": "2026-11-14T01:25:20.412Z",
-      "updated": "2026-11-27T00:00:49.445Z"
-    },
-    {
       "id": 2089958495,
       "productId": 3730904419,
       "name": "Bucket +10",
@@ -380,6 +359,27 @@
       "displayIconImageAssetId": 81525556234201,
       "created": "2026-11-13T16:18:46.698Z",
       "updated": "2026-11-16T13:51:36.198Z"
+    },
+    {
+      "id": 2087912664,
+      "productId": 3731031915,
+      "name": "Elephant Fish Tank",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 6105713161,
+        "name": "Mitangsuangchin",
+        "deprecatedId": 6105713161
+      },
+      "displayName": "Elephant Fish Tank",
+      "displayDescription": "A glass fish tank on your elephant's back. Move up to 5 fish from your bucket into it: they swim there for everyone to see, and your bucket gets room for 5 more. Needs the Explorer Elephant pass.",
+      "displayIconImageAssetId": 90227877336511,
+      "created": "2026-11-14T01:25:20.412Z",
+      "updated": "2026-11-27T00:00:49.445Z"
     },
     {
       "id": 2093409109,
@@ -575,27 +575,6 @@
         "updated": "2026-11-26T23:42:59.563Z"
       },
       {
-        "id": 2087912664,
-        "productId": 3731031915,
-        "name": "Elephant Fish Tank",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 6105713161,
-          "name": "Mitangsuangchin",
-          "deprecatedId": 6105713161
-        },
-        "displayName": "Elephant Fish Tank",
-        "displayDescription": "A glass fish tank on your elephant's back. Move up to 5 fish from your bucket into it: they swim there for everyone to see, and your bucket gets room for 5 more. Needs the Explorer Elephant pass.",
-        "displayIconImageAssetId": 90227877336511,
-        "created": "2026-11-14T01:25:20.412Z",
-        "updated": "2026-11-27T00:00:49.445Z"
-      },
-      {
         "id": 2089958495,
         "productId": 3730904419,
         "name": "Bucket +10",
@@ -615,6 +594,27 @@
         "displayIconImageAssetId": 81525556234201,
         "created": "2026-11-13T16:18:46.698Z",
         "updated": "2026-11-16T13:51:36.198Z"
+      },
+      {
+        "id": 2087912664,
+        "productId": 3731031915,
+        "name": "Elephant Fish Tank",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 6105713161,
+          "name": "Mitangsuangchin",
+          "deprecatedId": 6105713161
+        },
+        "displayName": "Elephant Fish Tank",
+        "displayDescription": "A glass fish tank on your elephant's back. Move up to 5 fish from your bucket into it: they swim there for everyone to see, and your bucket gets room for 5 more. Needs the Explorer Elephant pass.",
+        "displayIconImageAssetId": 90227877336511,
+        "created": "2026-11-14T01:25:20.412Z",
+        "updated": "2026-11-27T00:00:49.445Z"
       },
       {
         "id": 2093409109,
