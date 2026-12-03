@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777830035,
-  "checked_at": "2026-12-03T15:58:50Z",
+  "checked_at": "2026-12-03T18:26:44Z",
   "chart_entry": {
     "universe_id": 10777830035,
     "name": "[UPDATE ☢️] BALLISTIC BREACH: Physics Simulator",
-    "playing": 3341,
+    "playing": 3028,
     "root_place_id": 97920148708469,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-51b90d41b07b2d74155405702e5ad3ba/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 38
+    "rank_change": -1,
+    "rank": 39
   },
   "robloxGame": null,
   "secondary": {
@@ -29,47 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-51b90d41b07b2d74155405702e5ad3ba/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-19T11:25:51.361Z",
-      "updated": "2026-12-03T15:34:43.492Z",
-      "playing": 3308,
-      "visits": 764143,
-      "favorites": 16778,
-      "likes": 1417,
-      "dislikes": 731,
-      "likeRatio": 66,
-      "peak": 3540,
-      "peakAt": 1796238000,
+      "updated": "2026-12-03T18:21:42.962Z",
+      "playing": 3364,
+      "visits": 805747,
+      "favorites": 17359,
+      "likes": 1468,
+      "dislikes": 750,
+      "likeRatio": 66.2,
+      "peak": 3596,
+      "peakAt": 1796320800,
       "trackedSince": 1795937400,
       "estRevenue": {
-        "monthlyUsd": 21677,
-        "lowUsd": 8671,
-        "highUsd": 54192,
-        "monthlyRobux": 5704382,
-        "avgPlaying": 2357,
+        "monthlyUsd": 21685,
+        "lowUsd": 8674,
+        "highUsd": 54213,
+        "monthlyRobux": 5706613,
+        "avgPlaying": 2358,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 8671,
-            "robux": 2281753,
+            "usd": 8674,
+            "robux": 2282645,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 21677,
-            "robux": 5704382,
+            "usd": 21685,
+            "robux": 5706613,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 54192,
-            "robux": 14260955,
+            "usd": 54213,
+            "robux": 14266533,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3263,
-        3327,
-        3456,
-        3406,
-        3405,
         3496,
         3316,
         3229,
@@ -112,18 +107,30 @@
         3137,
         3144,
         3133,
-        3369
+        3369,
+        2421,
+        3478,
+        3467,
+        3584,
+        2676
       ],
       "url": "https://www.roblox.com/games/97920148708469",
-      "change1h": 1,
-      "change24h": 2.4,
+      "change1h": -3.8,
+      "change24h": -2.8,
       "updates": [
+        {
+          "ts": 1796317200,
+          "playing": 3529,
+          "before": 3195,
+          "after": 3364,
+          "pct": 5.3
+        },
         {
           "ts": 1796305500,
           "playing": 3137,
           "before": 2554,
-          "after": 3233,
-          "pct": 26.6
+          "after": 3195,
+          "pct": 25.1
         },
         {
           "ts": 1796293800,
@@ -180,39 +187,11 @@
           "before": null,
           "after": 755,
           "pct": null
-        },
-        {
-          "ts": 1795991400,
-          "playing": 547,
-          "before": null,
-          "after": 476,
-          "pct": null
         }
       ]
     }
   },
   "passes": [
-    {
-      "id": 2104822964,
-      "productId": 3738276645,
-      "name": "Hyper Weapons",
-      "isForSale": true,
-      "price": 9,
-      "userBasePriceInRobux": 9,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1013549389,
-        "name": "Royal Dynamics",
-        "deprecatedId": 9462377274
-      },
-      "displayName": "Hyper Weapons",
-      "displayDescription": "",
-      "displayIconImageAssetId": 96158250080215,
-      "created": "2026-12-02T00:11:33.722Z",
-      "updated": "2026-12-02T20:07:17.206Z"
-    },
     {
       "id": 2093909063,
       "productId": 3734157284,
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 133559784553790,
       "created": "2026-11-21T14:26:43.415Z",
       "updated": "2026-11-21T15:01:32.914Z"
+    },
+    {
+      "id": 2094070102,
+      "productId": 3733585848,
+      "name": "Unlimited Breech Energy",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1013549389,
+        "name": "Royal Dynamics",
+        "deprecatedId": 9462377274
+      },
+      "displayName": "Unlimited Breech Energy",
+      "displayDescription": "",
+      "displayIconImageAssetId": 72826803393550,
+      "created": "2026-11-19T18:03:08.18Z",
+      "updated": "2026-11-28T17:28:17.049Z"
     },
     {
       "id": 2092726966,
@@ -256,12 +256,12 @@
       "updated": "2026-11-21T15:01:40.7Z"
     },
     {
-      "id": 2094070102,
-      "productId": 3733585848,
-      "name": "Unlimited Breech Energy",
+      "id": 2104822964,
+      "productId": 3738276645,
+      "name": "Hyper Weapons",
       "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
+      "price": 9,
+      "userBasePriceInRobux": 9,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -270,11 +270,11 @@
         "name": "Royal Dynamics",
         "deprecatedId": 9462377274
       },
-      "displayName": "Unlimited Breech Energy",
+      "displayName": "Hyper Weapons",
       "displayDescription": "",
-      "displayIconImageAssetId": 72826803393550,
-      "created": "2026-11-19T18:03:08.18Z",
-      "updated": "2026-11-28T17:28:17.049Z"
+      "displayIconImageAssetId": 96158250080215,
+      "created": "2026-12-02T00:11:33.722Z",
+      "updated": "2026-12-02T20:07:17.206Z"
     },
     {
       "id": 2094382210,
@@ -323,27 +323,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2104822964,
-        "productId": 3738276645,
-        "name": "Hyper Weapons",
-        "isForSale": true,
-        "price": 9,
-        "userBasePriceInRobux": 9,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1013549389,
-          "name": "Royal Dynamics",
-          "deprecatedId": 9462377274
-        },
-        "displayName": "Hyper Weapons",
-        "displayDescription": "",
-        "displayIconImageAssetId": 96158250080215,
-        "created": "2026-12-02T00:11:33.722Z",
-        "updated": "2026-12-02T20:07:17.206Z"
-      },
-      {
         "id": 2093909063,
         "productId": 3734157284,
         "name": "Superweapons",
@@ -363,6 +342,27 @@
         "displayIconImageAssetId": 133559784553790,
         "created": "2026-11-21T14:26:43.415Z",
         "updated": "2026-11-21T15:01:32.914Z"
+      },
+      {
+        "id": 2094070102,
+        "productId": 3733585848,
+        "name": "Unlimited Breech Energy",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1013549389,
+          "name": "Royal Dynamics",
+          "deprecatedId": 9462377274
+        },
+        "displayName": "Unlimited Breech Energy",
+        "displayDescription": "",
+        "displayIconImageAssetId": 72826803393550,
+        "created": "2026-11-19T18:03:08.18Z",
+        "updated": "2026-11-28T17:28:17.049Z"
       },
       {
         "id": 2092726966,
@@ -386,12 +386,12 @@
         "updated": "2026-11-21T15:01:40.7Z"
       },
       {
-        "id": 2094070102,
-        "productId": 3733585848,
-        "name": "Unlimited Breech Energy",
+        "id": 2104822964,
+        "productId": 3738276645,
+        "name": "Hyper Weapons",
         "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
+        "price": 9,
+        "userBasePriceInRobux": 9,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -400,11 +400,11 @@
           "name": "Royal Dynamics",
           "deprecatedId": 9462377274
         },
-        "displayName": "Unlimited Breech Energy",
+        "displayName": "Hyper Weapons",
         "displayDescription": "",
-        "displayIconImageAssetId": 72826803393550,
-        "created": "2026-11-19T18:03:08.18Z",
-        "updated": "2026-11-28T17:28:17.049Z"
+        "displayIconImageAssetId": 96158250080215,
+        "created": "2026-12-02T00:11:33.722Z",
+        "updated": "2026-12-02T20:07:17.206Z"
       },
       {
         "id": 2094382210,

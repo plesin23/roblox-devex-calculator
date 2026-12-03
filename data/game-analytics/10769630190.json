@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10769630190,
-  "checked_at": "2026-12-03T15:58:42Z",
+  "checked_at": "2026-12-03T18:26:35Z",
   "chart_entry": {
     "universe_id": 10769630190,
     "name": "Create Swords!",
-    "playing": 7799,
+    "playing": 7512,
     "root_place_id": 93453899201090,
     "creator": "",
     "visits": null,
@@ -30,21 +30,21 @@
       "maxPlayers": 6,
       "created": "2026-10-06T15:43:08.464Z",
       "updated": "2026-12-03T07:55:15.819Z",
-      "playing": 7842,
-      "visits": 1528899,
-      "favorites": 144252,
-      "likes": 3471,
-      "dislikes": 827,
+      "playing": 7473,
+      "visits": 1573492,
+      "favorites": 148012,
+      "likes": 3557,
+      "dislikes": 843,
       "likeRatio": 80.8,
-      "peak": 7842,
-      "peakAt": 1796313522,
+      "peak": 7860,
+      "peakAt": 1796314500,
       "trackedSince": 1796061600,
       "estRevenue": {
         "monthlyUsd": 30784,
         "lowUsd": 18470,
         "highUsd": 49254,
         "monthlyRobux": 8101005,
-        "avgPlaying": 5973,
+        "avgPlaying": 6018,
         "basis": "Top Earning chart",
         "earningRank": 386,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        7282,
-        7455,
-        7411,
-        7382,
-        7379,
         7338,
         7318,
         7304,
@@ -110,11 +105,16 @@
         7016,
         7411,
         7549,
-        7776
+        7776,
+        7860,
+        7657,
+        7529,
+        7665,
+        7550
       ],
       "url": "https://www.roblox.com/games/93453899201090",
-      "change1h": 4.6,
-      "change24h": 7.8,
+      "change1h": -1.6,
+      "change24h": 1.9,
       "updates": [
         {
           "ts": 1796276700,
@@ -195,8 +195,8 @@
       "productId": 3730116264,
       "name": "Everything Bundle",
       "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
+      "price": 799,
+      "userBasePriceInRobux": 799,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -209,7 +209,28 @@
       "displayDescription": "All 9 game passes for less: Auto Ore Roller, Auto Anvil, Auto Etch, Auto Polish, 2x Coins, 2x Gems, VIP, Swift Boots and Bigger Bag.",
       "displayIconImageAssetId": 74367502438919,
       "created": "2026-11-10T03:59:27.385Z",
-      "updated": "2026-11-26T07:29:45.496Z"
+      "updated": "2026-12-03T16:49:08.053Z"
+    },
+    {
+      "id": 2075830643,
+      "productId": 3729904178,
+      "name": "Auto Ore Roller",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 336242048,
+        "name": "ADEM Games",
+        "deprecatedId": 11781787583
+      },
+      "displayName": "Auto Ore Roller",
+      "displayDescription": "Your ore roller pulls its lever by itself until a rarity you keep lands. Switch it on or off by your roller.",
+      "displayIconImageAssetId": 112630317630178,
+      "created": "2026-11-09T04:15:54.406Z",
+      "updated": "2026-12-03T16:46:39.412Z"
     },
     {
       "id": 2096800912,
@@ -233,33 +254,12 @@
       "updated": "2026-12-01T21:47:11.666Z"
     },
     {
-      "id": 2075830643,
-      "productId": 3729904178,
-      "name": "Auto Ore Roller",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 336242048,
-        "name": "ADEM Games",
-        "deprecatedId": 11781787583
-      },
-      "displayName": "Auto Ore Roller",
-      "displayDescription": "Your ore roller pulls its lever by itself until a rarity you keep lands. Switch it on or off by your roller.",
-      "displayIconImageAssetId": 112630317630178,
-      "created": "2026-11-09T04:15:54.406Z",
-      "updated": "2026-11-29T20:16:26.379Z"
-    },
-    {
       "id": 2075458562,
       "productId": 3729904163,
       "name": "Auto Anvil",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 119,
+      "userBasePriceInRobux": 119,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -272,7 +272,7 @@
       "displayDescription": "Your anvil strikes by itself. Switch it on at the anvil and watch the blade take shape. You can still forge by hand any time.",
       "displayIconImageAssetId": 98686842351527,
       "created": "2026-11-09T04:15:45.291Z",
-      "updated": "2026-11-26T06:01:15.403Z"
+      "updated": "2026-12-03T16:50:33.508Z"
     },
     {
       "id": 2074438497,
@@ -300,8 +300,8 @@
       "productId": 3729904106,
       "name": "Automation Pack",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -314,7 +314,7 @@
       "displayDescription": "Auto Ore Roller, Auto Anvil, Auto Etch and Auto Polish together, for less than the four apart.",
       "displayIconImageAssetId": 138269981182283,
       "created": "2026-11-09T04:15:21.874Z",
-      "updated": "2026-11-22T16:53:45.401Z"
+      "updated": "2026-12-03T16:47:46.404Z"
     },
     {
       "id": 2078408322,
@@ -338,6 +338,27 @@
       "updated": "2026-11-22T16:53:37.623Z"
     },
     {
+      "id": 2100114159,
+      "productId": 3736375384,
+      "name": "Furnace Space",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 336242048,
+        "name": "ADEM Games",
+        "deprecatedId": 11781787583
+      },
+      "displayName": "Furnace Space",
+      "displayDescription": "Every furnace heats 2 ingots at once.",
+      "displayIconImageAssetId": 132998669997514,
+      "created": "2026-11-26T04:07:12.58Z",
+      "updated": "2026-11-26T04:41:27.716Z"
+    },
+    {
       "id": 2074450621,
       "productId": 3729904130,
       "name": "Auto Etch",
@@ -359,12 +380,12 @@
       "updated": "2026-11-22T16:53:42.898Z"
     },
     {
-      "id": 2100114159,
-      "productId": 3736375384,
-      "name": "Furnace Space",
+      "id": 2105818296,
+      "productId": 3737934692,
+      "name": "Auto-Store to Rack",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 1499,
+      "userBasePriceInRobux": 1499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -373,11 +394,11 @@
         "name": "ADEM Games",
         "deprecatedId": 11781787583
       },
-      "displayName": "Furnace Space",
-      "displayDescription": "Every furnace heats 2 ingots at once.",
-      "displayIconImageAssetId": 132998669997514,
-      "created": "2026-11-26T04:07:12.58Z",
-      "updated": "2026-11-26T04:41:27.716Z"
+      "displayName": "Auto-Store to Rack",
+      "displayDescription": "AFK grind much?",
+      "displayIconImageAssetId": 119966556671331,
+      "created": "2026-12-01T02:44:58.33Z",
+      "updated": "2026-12-03T14:03:49.468Z"
     },
     {
       "id": 2074216539,
@@ -483,27 +504,6 @@
       "displayIconImageAssetId": 117495662813819,
       "created": "2026-11-09T04:15:47.161Z",
       "updated": "2026-11-26T04:06:42.496Z"
-    },
-    {
-      "id": 2105818296,
-      "productId": 3737934692,
-      "name": "Auto-Store to Rack",
-      "isForSale": true,
-      "price": 1499,
-      "userBasePriceInRobux": 1499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 336242048,
-        "name": "ADEM Games",
-        "deprecatedId": 11781787583
-      },
-      "displayName": "Auto-Store to Rack",
-      "displayDescription": "AFK grind much?",
-      "displayIconImageAssetId": 119966556671331,
-      "created": "2026-12-01T02:44:58.33Z",
-      "updated": "2026-12-03T14:03:49.468Z"
     },
     {
       "id": 2108393576,
@@ -1165,8 +1165,8 @@
         "productId": 3730116264,
         "name": "Everything Bundle",
         "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
+        "price": 799,
+        "userBasePriceInRobux": 799,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1179,7 +1179,28 @@
         "displayDescription": "All 9 game passes for less: Auto Ore Roller, Auto Anvil, Auto Etch, Auto Polish, 2x Coins, 2x Gems, VIP, Swift Boots and Bigger Bag.",
         "displayIconImageAssetId": 74367502438919,
         "created": "2026-11-10T03:59:27.385Z",
-        "updated": "2026-11-26T07:29:45.496Z"
+        "updated": "2026-12-03T16:49:08.053Z"
+      },
+      {
+        "id": 2075830643,
+        "productId": 3729904178,
+        "name": "Auto Ore Roller",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 336242048,
+          "name": "ADEM Games",
+          "deprecatedId": 11781787583
+        },
+        "displayName": "Auto Ore Roller",
+        "displayDescription": "Your ore roller pulls its lever by itself until a rarity you keep lands. Switch it on or off by your roller.",
+        "displayIconImageAssetId": 112630317630178,
+        "created": "2026-11-09T04:15:54.406Z",
+        "updated": "2026-12-03T16:46:39.412Z"
       },
       {
         "id": 2096800912,
@@ -1203,33 +1224,12 @@
         "updated": "2026-12-01T21:47:11.666Z"
       },
       {
-        "id": 2075830643,
-        "productId": 3729904178,
-        "name": "Auto Ore Roller",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 336242048,
-          "name": "ADEM Games",
-          "deprecatedId": 11781787583
-        },
-        "displayName": "Auto Ore Roller",
-        "displayDescription": "Your ore roller pulls its lever by itself until a rarity you keep lands. Switch it on or off by your roller.",
-        "displayIconImageAssetId": 112630317630178,
-        "created": "2026-11-09T04:15:54.406Z",
-        "updated": "2026-11-29T20:16:26.379Z"
-      },
-      {
         "id": 2075458562,
         "productId": 3729904163,
         "name": "Auto Anvil",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 119,
+        "userBasePriceInRobux": 119,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1242,7 +1242,7 @@
         "displayDescription": "Your anvil strikes by itself. Switch it on at the anvil and watch the blade take shape. You can still forge by hand any time.",
         "displayIconImageAssetId": 98686842351527,
         "created": "2026-11-09T04:15:45.291Z",
-        "updated": "2026-11-26T06:01:15.403Z"
+        "updated": "2026-12-03T16:50:33.508Z"
       },
       {
         "id": 2074438497,
@@ -1270,8 +1270,8 @@
         "productId": 3729904106,
         "name": "Automation Pack",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1284,7 +1284,7 @@
         "displayDescription": "Auto Ore Roller, Auto Anvil, Auto Etch and Auto Polish together, for less than the four apart.",
         "displayIconImageAssetId": 138269981182283,
         "created": "2026-11-09T04:15:21.874Z",
-        "updated": "2026-11-22T16:53:45.401Z"
+        "updated": "2026-12-03T16:47:46.404Z"
       },
       {
         "id": 2078408322,
@@ -1308,6 +1308,27 @@
         "updated": "2026-11-22T16:53:37.623Z"
       },
       {
+        "id": 2100114159,
+        "productId": 3736375384,
+        "name": "Furnace Space",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 336242048,
+          "name": "ADEM Games",
+          "deprecatedId": 11781787583
+        },
+        "displayName": "Furnace Space",
+        "displayDescription": "Every furnace heats 2 ingots at once.",
+        "displayIconImageAssetId": 132998669997514,
+        "created": "2026-11-26T04:07:12.58Z",
+        "updated": "2026-11-26T04:41:27.716Z"
+      },
+      {
         "id": 2074450621,
         "productId": 3729904130,
         "name": "Auto Etch",
@@ -1329,12 +1350,12 @@
         "updated": "2026-11-22T16:53:42.898Z"
       },
       {
-        "id": 2100114159,
-        "productId": 3736375384,
-        "name": "Furnace Space",
+        "id": 2105818296,
+        "productId": 3737934692,
+        "name": "Auto-Store to Rack",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 1499,
+        "userBasePriceInRobux": 1499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1343,11 +1364,11 @@
           "name": "ADEM Games",
           "deprecatedId": 11781787583
         },
-        "displayName": "Furnace Space",
-        "displayDescription": "Every furnace heats 2 ingots at once.",
-        "displayIconImageAssetId": 132998669997514,
-        "created": "2026-11-26T04:07:12.58Z",
-        "updated": "2026-11-26T04:41:27.716Z"
+        "displayName": "Auto-Store to Rack",
+        "displayDescription": "AFK grind much?",
+        "displayIconImageAssetId": 119966556671331,
+        "created": "2026-12-01T02:44:58.33Z",
+        "updated": "2026-12-03T14:03:49.468Z"
       },
       {
         "id": 2074216539,
@@ -1453,27 +1474,6 @@
         "displayIconImageAssetId": 117495662813819,
         "created": "2026-11-09T04:15:47.161Z",
         "updated": "2026-11-26T04:06:42.496Z"
-      },
-      {
-        "id": 2105818296,
-        "productId": 3737934692,
-        "name": "Auto-Store to Rack",
-        "isForSale": true,
-        "price": 1499,
-        "userBasePriceInRobux": 1499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 336242048,
-          "name": "ADEM Games",
-          "deprecatedId": 11781787583
-        },
-        "displayName": "Auto-Store to Rack",
-        "displayDescription": "AFK grind much?",
-        "displayIconImageAssetId": 119966556671331,
-        "created": "2026-12-01T02:44:58.33Z",
-        "updated": "2026-12-03T14:03:49.468Z"
       },
       {
         "id": 2108393576,

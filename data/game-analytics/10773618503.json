@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773618503,
-  "checked_at": "2026-12-03T15:54:56Z",
+  "checked_at": "2026-12-03T18:23:00Z",
   "chart_entry": {
     "universe_id": 10773618503,
     "name": "Hyper Realistic Ragdoll",
-    "playing": 100300,
+    "playing": 96198,
     "root_place_id": 101277003916102,
     "creator": "",
     "visits": null,
@@ -23,18 +23,18 @@
         "id": 500380578,
         "name": "Emo Playworks",
         "type": "Group",
-        "verified": false
+        "verified": true
       },
       "genre": "Simulation",
       "icon": "https://tr.rbxcdn.com/180DAY-53df62d0ff3e6885e50612cdc98e2548/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-10-29T08:44:13.696Z",
       "updated": "2026-12-01T19:59:07.987Z",
-      "playing": 100250,
-      "visits": 135669577,
-      "favorites": 399561,
-      "likes": 123563,
-      "dislikes": 11096,
+      "playing": 96160,
+      "visits": 136543829,
+      "favorites": 401331,
+      "likes": 124193,
+      "dislikes": 11148,
       "likeRatio": 91.8,
       "peak": 178531,
       "peakAt": 1795973400,
@@ -44,7 +44,7 @@
         "lowUsd": 137227,
         "highUsd": 365940,
         "monthlyRobux": 60187426,
-        "avgPlaying": 77391,
+        "avgPlaying": 77290,
         "basis": "Top Earning chart",
         "earningRank": 61,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        100934,
-        100810,
-        100202,
-        100519,
-        97509,
         94285,
         90428,
         86680,
@@ -110,11 +105,16 @@
         96454,
         97126,
         97118,
-        99323
+        99323,
+        100434,
+        100589,
+        98548,
+        98415,
+        96192
       ],
       "url": "https://www.roblox.com/games/101277003916102",
-      "change1h": 3.1,
-      "change24h": 0.4,
+      "change1h": -3,
+      "change24h": 0.7,
       "updates": [
         {
           "ts": 1796155200,
@@ -226,6 +226,27 @@
       "updated": "2026-11-28T15:18:08.807Z"
     },
     {
+      "id": 2099981168,
+      "productId": 3735854604,
+      "name": "Ultimate Pass",
+      "isForSale": true,
+      "price": 1999,
+      "userBasePriceInRobux": 1999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "Ultimate Pass",
+      "displayDescription": "The Everything Pass and every vehicle: all tools, all events, every other pass.",
+      "displayIconImageAssetId": 125817111728705,
+      "created": "2026-11-24T20:46:34.129Z",
+      "updated": "2026-11-30T22:03:10.849Z"
+    },
+    {
       "id": 2058437792,
       "productId": 3723524172,
       "name": "Plague Pack",
@@ -266,27 +287,6 @@
       "displayIconImageAssetId": 94725586758171,
       "created": "2026-11-24T20:02:08.161Z",
       "updated": "2026-11-28T15:06:24.589Z"
-    },
-    {
-      "id": 2099981168,
-      "productId": 3735854604,
-      "name": "Ultimate Pass",
-      "isForSale": true,
-      "price": 1999,
-      "userBasePriceInRobux": 1999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "Ultimate Pass",
-      "displayDescription": "The Everything Pass and every vehicle: all tools, all events, every other pass.",
-      "displayIconImageAssetId": 125817111728705,
-      "created": "2026-11-24T20:46:34.129Z",
-      "updated": "2026-11-30T22:03:10.849Z"
     },
     {
       "id": 2099135156,
@@ -373,6 +373,48 @@
       "updated": "2026-11-28T15:18:09.971Z"
     },
     {
+      "id": 2099822273,
+      "productId": 3737590074,
+      "name": "Fighter Jet",
+      "isForSale": true,
+      "price": 549,
+      "userBasePriceInRobux": 549,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "Fighter Jet",
+      "displayDescription": "Fly the Fighter Jet, forever. It fires a machine gun and missiles. Not in the Everything Pass.",
+      "displayIconImageAssetId": 80726740882949,
+      "created": "2026-11-29T16:41:45.978Z",
+      "updated": "2026-11-30T22:03:09.776Z"
+    },
+    {
+      "id": 2100071158,
+      "productId": 3735837895,
+      "name": "Road Roller",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "Road Roller",
+      "displayDescription": "Drive the Road Roller, forever. Its drum flattens what it rolls over. Not in the Everything Pass.",
+      "displayIconImageAssetId": 93872335403839,
+      "created": "2026-11-24T20:02:05.614Z",
+      "updated": "2026-11-28T15:06:22.276Z"
+    },
+    {
       "id": 2058677777,
       "productId": 3723524220,
       "name": "Endless Events",
@@ -436,12 +478,12 @@
       "updated": "2026-11-28T15:18:10.085Z"
     },
     {
-      "id": 2100071158,
-      "productId": 3735837895,
-      "name": "Road Roller",
+      "id": 2099207137,
+      "productId": 3735837924,
+      "name": "Vehicle Pack II",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 1149,
+      "userBasePriceInRobux": 1149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -450,32 +492,11 @@
         "name": "Emo Playworks",
         "deprecatedId": 11706596141
       },
-      "displayName": "Road Roller",
-      "displayDescription": "Drive the Road Roller, forever. Its drum flattens what it rolls over. Not in the Everything Pass.",
-      "displayIconImageAssetId": 93872335403839,
-      "created": "2026-11-24T20:02:05.614Z",
-      "updated": "2026-11-28T15:06:22.276Z"
-    },
-    {
-      "id": 2099822273,
-      "productId": 3737590074,
-      "name": "Fighter Jet",
-      "isForSale": true,
-      "price": 549,
-      "userBasePriceInRobux": 549,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "Fighter Jet",
-      "displayDescription": "Fly the Fighter Jet, forever. It fires a machine gun and missiles. Not in the Everything Pass.",
-      "displayIconImageAssetId": 80726740882949,
-      "created": "2026-11-29T16:41:45.978Z",
-      "updated": "2026-11-30T22:03:09.776Z"
+      "displayName": "Vehicle Pack II",
+      "displayDescription": "Drive the Road Roller, Bulldozer, UFO and Attack Helicopter, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
+      "displayIconImageAssetId": 128442209058897,
+      "created": "2026-11-24T20:02:09.954Z",
+      "updated": "2026-11-28T15:06:25.13Z"
     },
     {
       "id": 2063755677,
@@ -499,12 +520,12 @@
       "updated": "2026-11-28T21:02:23.883Z"
     },
     {
-      "id": 2099207137,
-      "productId": 3735837924,
-      "name": "Vehicle Pack II",
+      "id": 2099162324,
+      "productId": 3737590067,
+      "name": "Shredder Truck",
       "isForSale": true,
-      "price": 1149,
-      "userBasePriceInRobux": 1149,
+      "price": 449,
+      "userBasePriceInRobux": 449,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -513,11 +534,11 @@
         "name": "Emo Playworks",
         "deprecatedId": 11706596141
       },
-      "displayName": "Vehicle Pack II",
-      "displayDescription": "Drive the Road Roller, Bulldozer, UFO and Attack Helicopter, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
-      "displayIconImageAssetId": 128442209058897,
-      "created": "2026-11-24T20:02:09.954Z",
-      "updated": "2026-11-28T15:06:25.13Z"
+      "displayName": "Shredder Truck",
+      "displayDescription": "Drive the Shredder Truck, forever. Its front drums shred what they reach. Not in the Everything Pass.",
+      "displayIconImageAssetId": 103226329914236,
+      "created": "2026-11-29T16:41:44.76Z",
+      "updated": "2026-11-30T22:03:09.011Z"
     },
     {
       "id": 2058623832,
@@ -562,27 +583,6 @@
       "updated": "2026-11-30T22:05:01.621Z"
     },
     {
-      "id": 2078834454,
-      "productId": 3730457209,
-      "name": "All Medic",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "All Medic",
-      "displayDescription": "Unlocks every medic tool now, forever, new ones included.",
-      "displayIconImageAssetId": 72554443518895,
-      "created": "2026-11-11T19:04:52.221Z",
-      "updated": "2026-11-28T15:18:09.504Z"
-    },
-    {
       "id": 2098679596,
       "productId": 3736098335,
       "name": "Bulldozer",
@@ -604,12 +604,12 @@
       "updated": "2026-11-28T15:06:23.034Z"
     },
     {
-      "id": 2099162324,
-      "productId": 3737590067,
-      "name": "Shredder Truck",
+      "id": 2078834454,
+      "productId": 3730457209,
+      "name": "All Medic",
       "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
+      "price": 69,
+      "userBasePriceInRobux": 69,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -618,11 +618,32 @@
         "name": "Emo Playworks",
         "deprecatedId": 11706596141
       },
-      "displayName": "Shredder Truck",
-      "displayDescription": "Drive the Shredder Truck, forever. Its front drums shred what they reach. Not in the Everything Pass.",
-      "displayIconImageAssetId": 103226329914236,
-      "created": "2026-11-29T16:41:44.76Z",
-      "updated": "2026-11-30T22:03:09.011Z"
+      "displayName": "All Medic",
+      "displayDescription": "Unlocks every medic tool now, forever, new ones included.",
+      "displayIconImageAssetId": 72554443518895,
+      "created": "2026-11-11T19:04:52.221Z",
+      "updated": "2026-11-28T15:18:09.504Z"
+    },
+    {
+      "id": 2098322118,
+      "productId": 3737590080,
+      "name": "Vehicle Pack III",
+      "isForSale": true,
+      "price": 749,
+      "userBasePriceInRobux": 749,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "Vehicle Pack III",
+      "displayDescription": "Fly the Fighter Jet and drive the Shredder Truck, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
+      "displayIconImageAssetId": 130210360189844,
+      "created": "2026-11-29T16:41:47.351Z",
+      "updated": "2026-11-30T22:03:10.299Z"
     },
     {
       "id": 2060765026,
@@ -686,27 +707,6 @@
       "displayIconImageAssetId": 128607443992154,
       "created": "2026-10-29T11:36:57.971Z",
       "updated": "2026-11-28T15:18:08.452Z"
-    },
-    {
-      "id": 2098322118,
-      "productId": 3737590080,
-      "name": "Vehicle Pack III",
-      "isForSale": true,
-      "price": 749,
-      "userBasePriceInRobux": 749,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "Vehicle Pack III",
-      "displayDescription": "Fly the Fighter Jet and drive the Shredder Truck, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
-      "displayIconImageAssetId": 130210360189844,
-      "created": "2026-11-29T16:41:47.351Z",
-      "updated": "2026-11-30T22:03:10.299Z"
     }
   ],
   "errors": [],
@@ -776,6 +776,27 @@
         "updated": "2026-11-28T15:18:08.807Z"
       },
       {
+        "id": 2099981168,
+        "productId": 3735854604,
+        "name": "Ultimate Pass",
+        "isForSale": true,
+        "price": 1999,
+        "userBasePriceInRobux": 1999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "Ultimate Pass",
+        "displayDescription": "The Everything Pass and every vehicle: all tools, all events, every other pass.",
+        "displayIconImageAssetId": 125817111728705,
+        "created": "2026-11-24T20:46:34.129Z",
+        "updated": "2026-11-30T22:03:10.849Z"
+      },
+      {
         "id": 2058437792,
         "productId": 3723524172,
         "name": "Plague Pack",
@@ -816,27 +837,6 @@
         "displayIconImageAssetId": 94725586758171,
         "created": "2026-11-24T20:02:08.161Z",
         "updated": "2026-11-28T15:06:24.589Z"
-      },
-      {
-        "id": 2099981168,
-        "productId": 3735854604,
-        "name": "Ultimate Pass",
-        "isForSale": true,
-        "price": 1999,
-        "userBasePriceInRobux": 1999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "Ultimate Pass",
-        "displayDescription": "The Everything Pass and every vehicle: all tools, all events, every other pass.",
-        "displayIconImageAssetId": 125817111728705,
-        "created": "2026-11-24T20:46:34.129Z",
-        "updated": "2026-11-30T22:03:10.849Z"
       },
       {
         "id": 2099135156,
@@ -923,6 +923,48 @@
         "updated": "2026-11-28T15:18:09.971Z"
       },
       {
+        "id": 2099822273,
+        "productId": 3737590074,
+        "name": "Fighter Jet",
+        "isForSale": true,
+        "price": 549,
+        "userBasePriceInRobux": 549,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "Fighter Jet",
+        "displayDescription": "Fly the Fighter Jet, forever. It fires a machine gun and missiles. Not in the Everything Pass.",
+        "displayIconImageAssetId": 80726740882949,
+        "created": "2026-11-29T16:41:45.978Z",
+        "updated": "2026-11-30T22:03:09.776Z"
+      },
+      {
+        "id": 2100071158,
+        "productId": 3735837895,
+        "name": "Road Roller",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "Road Roller",
+        "displayDescription": "Drive the Road Roller, forever. Its drum flattens what it rolls over. Not in the Everything Pass.",
+        "displayIconImageAssetId": 93872335403839,
+        "created": "2026-11-24T20:02:05.614Z",
+        "updated": "2026-11-28T15:06:22.276Z"
+      },
+      {
         "id": 2058677777,
         "productId": 3723524220,
         "name": "Endless Events",
@@ -986,12 +1028,12 @@
         "updated": "2026-11-28T15:18:10.085Z"
       },
       {
-        "id": 2100071158,
-        "productId": 3735837895,
-        "name": "Road Roller",
+        "id": 2099207137,
+        "productId": 3735837924,
+        "name": "Vehicle Pack II",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 1149,
+        "userBasePriceInRobux": 1149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1000,32 +1042,11 @@
           "name": "Emo Playworks",
           "deprecatedId": 11706596141
         },
-        "displayName": "Road Roller",
-        "displayDescription": "Drive the Road Roller, forever. Its drum flattens what it rolls over. Not in the Everything Pass.",
-        "displayIconImageAssetId": 93872335403839,
-        "created": "2026-11-24T20:02:05.614Z",
-        "updated": "2026-11-28T15:06:22.276Z"
-      },
-      {
-        "id": 2099822273,
-        "productId": 3737590074,
-        "name": "Fighter Jet",
-        "isForSale": true,
-        "price": 549,
-        "userBasePriceInRobux": 549,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "Fighter Jet",
-        "displayDescription": "Fly the Fighter Jet, forever. It fires a machine gun and missiles. Not in the Everything Pass.",
-        "displayIconImageAssetId": 80726740882949,
-        "created": "2026-11-29T16:41:45.978Z",
-        "updated": "2026-11-30T22:03:09.776Z"
+        "displayName": "Vehicle Pack II",
+        "displayDescription": "Drive the Road Roller, Bulldozer, UFO and Attack Helicopter, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
+        "displayIconImageAssetId": 128442209058897,
+        "created": "2026-11-24T20:02:09.954Z",
+        "updated": "2026-11-28T15:06:25.13Z"
       },
       {
         "id": 2063755677,
@@ -1049,12 +1070,12 @@
         "updated": "2026-11-28T21:02:23.883Z"
       },
       {
-        "id": 2099207137,
-        "productId": 3735837924,
-        "name": "Vehicle Pack II",
+        "id": 2099162324,
+        "productId": 3737590067,
+        "name": "Shredder Truck",
         "isForSale": true,
-        "price": 1149,
-        "userBasePriceInRobux": 1149,
+        "price": 449,
+        "userBasePriceInRobux": 449,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1063,11 +1084,11 @@
           "name": "Emo Playworks",
           "deprecatedId": 11706596141
         },
-        "displayName": "Vehicle Pack II",
-        "displayDescription": "Drive the Road Roller, Bulldozer, UFO and Attack Helicopter, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
-        "displayIconImageAssetId": 128442209058897,
-        "created": "2026-11-24T20:02:09.954Z",
-        "updated": "2026-11-28T15:06:25.13Z"
+        "displayName": "Shredder Truck",
+        "displayDescription": "Drive the Shredder Truck, forever. Its front drums shred what they reach. Not in the Everything Pass.",
+        "displayIconImageAssetId": 103226329914236,
+        "created": "2026-11-29T16:41:44.76Z",
+        "updated": "2026-11-30T22:03:09.011Z"
       },
       {
         "id": 2058623832,
@@ -1112,27 +1133,6 @@
         "updated": "2026-11-30T22:05:01.621Z"
       },
       {
-        "id": 2078834454,
-        "productId": 3730457209,
-        "name": "All Medic",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "All Medic",
-        "displayDescription": "Unlocks every medic tool now, forever, new ones included.",
-        "displayIconImageAssetId": 72554443518895,
-        "created": "2026-11-11T19:04:52.221Z",
-        "updated": "2026-11-28T15:18:09.504Z"
-      },
-      {
         "id": 2098679596,
         "productId": 3736098335,
         "name": "Bulldozer",
@@ -1154,12 +1154,12 @@
         "updated": "2026-11-28T15:06:23.034Z"
       },
       {
-        "id": 2099162324,
-        "productId": 3737590067,
-        "name": "Shredder Truck",
+        "id": 2078834454,
+        "productId": 3730457209,
+        "name": "All Medic",
         "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
+        "price": 69,
+        "userBasePriceInRobux": 69,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1168,11 +1168,32 @@
           "name": "Emo Playworks",
           "deprecatedId": 11706596141
         },
-        "displayName": "Shredder Truck",
-        "displayDescription": "Drive the Shredder Truck, forever. Its front drums shred what they reach. Not in the Everything Pass.",
-        "displayIconImageAssetId": 103226329914236,
-        "created": "2026-11-29T16:41:44.76Z",
-        "updated": "2026-11-30T22:03:09.011Z"
+        "displayName": "All Medic",
+        "displayDescription": "Unlocks every medic tool now, forever, new ones included.",
+        "displayIconImageAssetId": 72554443518895,
+        "created": "2026-11-11T19:04:52.221Z",
+        "updated": "2026-11-28T15:18:09.504Z"
+      },
+      {
+        "id": 2098322118,
+        "productId": 3737590080,
+        "name": "Vehicle Pack III",
+        "isForSale": true,
+        "price": 749,
+        "userBasePriceInRobux": 749,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "Vehicle Pack III",
+        "displayDescription": "Fly the Fighter Jet and drive the Shredder Truck, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
+        "displayIconImageAssetId": 130210360189844,
+        "created": "2026-11-29T16:41:47.351Z",
+        "updated": "2026-11-30T22:03:10.299Z"
       },
       {
         "id": 2060765026,
@@ -1236,27 +1257,6 @@
         "displayIconImageAssetId": 128607443992154,
         "created": "2026-10-29T11:36:57.971Z",
         "updated": "2026-11-28T15:18:08.452Z"
-      },
-      {
-        "id": 2098322118,
-        "productId": 3737590080,
-        "name": "Vehicle Pack III",
-        "isForSale": true,
-        "price": 749,
-        "userBasePriceInRobux": 749,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "Vehicle Pack III",
-        "displayDescription": "Fly the Fighter Jet and drive the Shredder Truck, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
-        "displayIconImageAssetId": 130210360189844,
-        "created": "2026-11-29T16:41:47.351Z",
-        "updated": "2026-11-30T22:03:10.299Z"
       }
     ],
     "nextPageToken": ""

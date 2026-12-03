@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10771743818,
-  "checked_at": "2026-12-03T16:00:08Z",
+  "checked_at": "2026-12-03T18:28:05Z",
   "chart_entry": {
     "universe_id": 10771743818,
     "name": "🚂 Steam Engine Simulator",
-    "playing": 2340,
+    "playing": 2387,
     "root_place_id": 137543838911581,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4637304b684f36508459eaa618962367/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 90
+    "rank_change": -2,
+    "rank": 92
   },
   "robloxGame": null,
   "secondary": {
@@ -29,47 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4637304b684f36508459eaa618962367/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-10-18T14:56:49.625Z",
-      "updated": "2026-12-02T23:00:41.588Z",
-      "playing": 2272,
-      "visits": 1372233,
-      "favorites": 122975,
-      "likes": 3516,
-      "dislikes": 381,
-      "likeRatio": 90.2,
+      "updated": "2026-12-03T16:33:22.609Z",
+      "playing": 2357,
+      "visits": 1391865,
+      "favorites": 124163,
+      "likes": 3566,
+      "dislikes": 384,
+      "likeRatio": 90.3,
       "peak": 4158,
       "peakAt": 1796133600,
       "trackedSince": 1795937400,
       "estRevenue": {
-        "monthlyUsd": 16244,
-        "lowUsd": 6498,
-        "highUsd": 40609,
-        "monthlyRobux": 4274674,
-        "avgPlaying": 1766,
+        "monthlyUsd": 16107,
+        "lowUsd": 6443,
+        "highUsd": 40268,
+        "monthlyRobux": 4238729,
+        "avgPlaying": 1751,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 6498,
-            "robux": 1709870,
+            "usd": 6443,
+            "robux": 1695492,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 16244,
-            "robux": 4274674,
+            "usd": 16107,
+            "robux": 4238729,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 40609,
-            "robux": 10686685,
+            "usd": 40268,
+            "robux": 10596822,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2771,
-        2711,
-        2652,
-        2638,
-        2494,
         2595,
         2540,
         2453,
@@ -112,12 +107,24 @@
         2371,
         2371,
         2400,
-        2349
+        2349,
+        2356,
+        2379,
+        2319,
+        2347,
+        2405
       ],
       "url": "https://www.roblox.com/games/137543838911581",
-      "change1h": -4.1,
-      "change24h": -15.5,
+      "change1h": 1.7,
+      "change24h": -4.1,
       "updates": [
+        {
+          "ts": 1796316300,
+          "playing": 2379,
+          "before": 2352,
+          "after": 2353,
+          "pct": 0
+        },
         {
           "ts": 1796252400,
           "playing": 1715,
@@ -179,27 +186,6 @@
       "updated": "2026-10-25T22:04:12.888Z"
     },
     {
-      "id": 2092795440,
-      "productId": 3735256845,
-      "name": "Infinite Cash",
-      "isForSale": true,
-      "price": 1199,
-      "userBasePriceInRobux": 1199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 986443717,
-        "name": "not.DOPPLER",
-        "deprecatedId": 8763647838
-      },
-      "displayName": "Infinite Cash",
-      "displayDescription": "Never worry about cash again! This gamepass gives you unlimited cash to spend on engines, upgrades, themes, and more!",
-      "displayIconImageAssetId": 90196386965437,
-      "created": "2026-11-23T16:29:18.614Z",
-      "updated": "2026-11-28T15:04:13.682Z"
-    },
-    {
       "id": 2094103344,
       "productId": 3735247811,
       "name": "ALL Gamepasses",
@@ -219,6 +205,27 @@
       "displayIconImageAssetId": 109011072519608,
       "created": "2026-11-23T16:06:04.077Z",
       "updated": "2026-11-28T15:05:07.097Z"
+    },
+    {
+      "id": 2092795440,
+      "productId": 3735256845,
+      "name": "Infinite Cash",
+      "isForSale": true,
+      "price": 1199,
+      "userBasePriceInRobux": 1199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 986443717,
+        "name": "not.DOPPLER",
+        "deprecatedId": 8763647838
+      },
+      "displayName": "Infinite Cash",
+      "displayDescription": "Never worry about cash again! This gamepass gives you unlimited cash to spend on engines, upgrades, themes, and more!",
+      "displayIconImageAssetId": 90196386965437,
+      "created": "2026-11-23T16:29:18.614Z",
+      "updated": "2026-11-28T15:04:13.682Z"
     },
     {
       "id": 2039799648,
@@ -351,27 +358,6 @@
         "updated": "2026-10-25T22:04:12.888Z"
       },
       {
-        "id": 2092795440,
-        "productId": 3735256845,
-        "name": "Infinite Cash",
-        "isForSale": true,
-        "price": 1199,
-        "userBasePriceInRobux": 1199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 986443717,
-          "name": "not.DOPPLER",
-          "deprecatedId": 8763647838
-        },
-        "displayName": "Infinite Cash",
-        "displayDescription": "Never worry about cash again! This gamepass gives you unlimited cash to spend on engines, upgrades, themes, and more!",
-        "displayIconImageAssetId": 90196386965437,
-        "created": "2026-11-23T16:29:18.614Z",
-        "updated": "2026-11-28T15:04:13.682Z"
-      },
-      {
         "id": 2094103344,
         "productId": 3735247811,
         "name": "ALL Gamepasses",
@@ -391,6 +377,27 @@
         "displayIconImageAssetId": 109011072519608,
         "created": "2026-11-23T16:06:04.077Z",
         "updated": "2026-11-28T15:05:07.097Z"
+      },
+      {
+        "id": 2092795440,
+        "productId": 3735256845,
+        "name": "Infinite Cash",
+        "isForSale": true,
+        "price": 1199,
+        "userBasePriceInRobux": 1199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 986443717,
+          "name": "not.DOPPLER",
+          "deprecatedId": 8763647838
+        },
+        "displayName": "Infinite Cash",
+        "displayDescription": "Never worry about cash again! This gamepass gives you unlimited cash to spend on engines, upgrades, themes, and more!",
+        "displayIconImageAssetId": 90196386965437,
+        "created": "2026-11-23T16:29:18.614Z",
+        "updated": "2026-11-28T15:04:13.682Z"
       },
       {
         "id": 2039799648,

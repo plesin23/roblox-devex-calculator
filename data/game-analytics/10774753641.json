@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774753641,
-  "checked_at": "2026-12-03T15:56:02Z",
+  "checked_at": "2026-12-03T18:24:03Z",
   "chart_entry": {
     "universe_id": 10774753641,
     "name": "Silent Killer Simulator",
-    "playing": 24857,
+    "playing": 27211,
     "root_place_id": 120256203702735,
     "creator": "",
     "visits": null,
@@ -23,18 +23,18 @@
         "id": 529847425,
         "name": "RomeX Labs",
         "type": "Group",
-        "verified": true
+        "verified": false
       },
       "genre": "Shooter",
       "icon": "https://tr.rbxcdn.com/180DAY-d32f80f79bb06507da4d24b5eed5bb14/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-05T03:24:38.555Z",
-      "updated": "2026-12-03T01:26:10.366Z",
-      "playing": 24960,
-      "visits": 14141445,
-      "favorites": 83383,
-      "likes": 15052,
-      "dislikes": 3195,
+      "updated": "2026-12-03T18:00:14.661Z",
+      "playing": 27106,
+      "visits": 14399057,
+      "favorites": 84472,
+      "likes": 15255,
+      "dislikes": 3232,
       "likeRatio": 82.5,
       "peak": 35654,
       "peakAt": 1795977900,
@@ -44,7 +44,7 @@
         "lowUsd": 26389,
         "highUsd": 70370,
         "monthlyRobux": 11573977,
-        "avgPlaying": 19163,
+        "avgPlaying": 19058,
         "basis": "Top Earning chart",
         "earningRank": 278,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        26038,
-        27073,
-        27225,
-        28046,
-        27837,
         27151,
         26576,
         25276,
@@ -110,12 +105,24 @@
         23051,
         23552,
         23961,
-        24647
+        24647,
+        25238,
+        25941,
+        26107,
+        26646,
+        27118
       ],
       "url": "https://www.roblox.com/games/120256203702735",
-      "change1h": 5.1,
-      "change24h": -3.2,
+      "change1h": 3.8,
+      "change24h": -0.8,
       "updates": [
+        {
+          "ts": 1796314500,
+          "playing": 25238,
+          "before": 23341,
+          "after": 26358,
+          "pct": 12.9
+        },
         {
           "ts": 1796256000,
           "playing": 20682,
@@ -178,13 +185,6 @@
           "before": 29300,
           "after": 34418,
           "pct": 17.5
-        },
-        {
-          "ts": 1795949100,
-          "playing": 22138,
-          "before": 19992,
-          "after": 25046,
-          "pct": 25.3
         }
       ]
     }
@@ -485,27 +485,6 @@
       "updated": "2026-11-27T17:22:21.804Z"
     },
     {
-      "id": 2097078370,
-      "productId": 3734788640,
-      "name": "RPG",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "RPG",
-      "displayDescription": "The RPG-7, yours forever. A rocket that goes off like C4 where it lands. Equip it on the truck's computer.",
-      "displayIconImageAssetId": 97010959172503,
-      "created": "2026-11-22T18:04:06.161Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2100415493,
       "productId": 3737028049,
       "name": "Hack Kit",
@@ -525,6 +504,27 @@
       "displayIconImageAssetId": 109029134365849,
       "created": "2026-11-27T16:47:32.244Z",
       "updated": "2026-11-27T17:21:03.75Z"
+    },
+    {
+      "id": 2097078370,
+      "productId": 3734788640,
+      "name": "RPG",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "RPG",
+      "displayDescription": "The RPG-7, yours forever. A rocket that goes off like C4 where it lands. Equip it on the truck's computer.",
+      "displayIconImageAssetId": 97010959172503,
+      "created": "2026-11-22T18:04:06.161Z",
+      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2094132174,
@@ -590,27 +590,6 @@
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
-      "id": 2094198454,
-      "productId": 3734788243,
-      "name": "Airstrike",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Airstrike",
-      "displayDescription": "Call in jets once every job. Mark the spot, then stand well back: a line of bombs lands four seconds later.",
-      "displayIconImageAssetId": 95293551009474,
-      "created": "2026-11-22T18:03:05.404Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2098969449,
       "productId": 3737028974,
       "name": "Lung Capacity",
@@ -653,6 +632,27 @@
       "updated": "2026-11-27T17:22:13.072Z"
     },
     {
+      "id": 2094198454,
+      "productId": 3734788243,
+      "name": "Airstrike",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Airstrike",
+      "displayDescription": "Call in jets once every job. Mark the spot, then stand well back: a line of bombs lands four seconds later.",
+      "displayIconImageAssetId": 95293551009474,
+      "created": "2026-11-22T18:03:05.404Z",
+      "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
       "id": 2102070598,
       "productId": 3737028989,
       "name": "Running Shoes",
@@ -674,27 +674,6 @@
       "updated": "2026-11-27T17:22:59.177Z"
     },
     {
-      "id": 2092680272,
-      "productId": 3734705635,
-      "name": "2x XP",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "2x XP",
-      "displayDescription": "Double the XP you earn from everything, forever. Level up twice as fast. Stacks with VIP for 2.5x.",
-      "displayIconImageAssetId": 86755055625752,
-      "created": "2026-11-22T14:46:29.294Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2100248180,
       "productId": 3737600437,
       "name": "VSS Vintorez",
@@ -714,6 +693,27 @@
       "displayIconImageAssetId": 91097829421674,
       "created": "2026-11-29T17:26:47.37Z",
       "updated": "2026-11-29T17:28:26.51Z"
+    },
+    {
+      "id": 2092680272,
+      "productId": 3734705635,
+      "name": "2x XP",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "2x XP",
+      "displayDescription": "Double the XP you earn from everything, forever. Level up twice as fast. Stacks with VIP for 2.5x.",
+      "displayIconImageAssetId": 86755055625752,
+      "created": "2026-11-22T14:46:29.294Z",
+      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2099971463,
@@ -800,48 +800,6 @@
       "updated": "2026-11-27T17:21:33.518Z"
     },
     {
-      "id": 2100433424,
-      "productId": 3737029428,
-      "name": "Hacker",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Hacker",
-      "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
-      "displayIconImageAssetId": 73429786202484,
-      "created": "2026-11-27T16:55:42.975Z",
-      "updated": "2026-11-27T17:25:29.96Z"
-    },
-    {
-      "id": 2102046623,
-      "productId": 3737028139,
-      "name": "Glass Cutter",
-      "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Glass Cutter",
-      "displayDescription": "The Glass Cutter, yours in every run at any level. Cuts a window's glass out without a sound.",
-      "displayIconImageAssetId": 136495879682149,
-      "created": "2026-11-27T16:48:08.537Z",
-      "updated": "2026-11-27T17:20:48.087Z"
-    },
-    {
       "id": 2099689564,
       "productId": 3737029442,
       "name": "Ghost Steps",
@@ -882,6 +840,48 @@
       "displayIconImageAssetId": 119058747652073,
       "created": "2026-11-29T17:26:02.822Z",
       "updated": "2026-11-29T17:27:46.693Z"
+    },
+    {
+      "id": 2102046623,
+      "productId": 3737028139,
+      "name": "Glass Cutter",
+      "isForSale": true,
+      "price": 25,
+      "userBasePriceInRobux": 25,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Glass Cutter",
+      "displayDescription": "The Glass Cutter, yours in every run at any level. Cuts a window's glass out without a sound.",
+      "displayIconImageAssetId": 136495879682149,
+      "created": "2026-11-27T16:48:08.537Z",
+      "updated": "2026-11-27T17:20:48.087Z"
+    },
+    {
+      "id": 2099035383,
+      "productId": 3737029561,
+      "name": "Bargainer",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Bargainer",
+      "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
+      "displayIconImageAssetId": 137598257608931,
+      "created": "2026-11-27T16:56:31.067Z",
+      "updated": "2026-11-27T17:25:52.979Z"
     },
     {
       "id": 2098195499,
@@ -926,12 +926,12 @@
       "updated": "2026-11-27T17:21:25.313Z"
     },
     {
-      "id": 2099035383,
-      "productId": 3737029561,
-      "name": "Bargainer",
+      "id": 2100433424,
+      "productId": 3737029428,
+      "name": "Hacker",
       "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -940,11 +940,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Bargainer",
-      "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
-      "displayIconImageAssetId": 137598257608931,
-      "created": "2026-11-27T16:56:31.067Z",
-      "updated": "2026-11-27T17:25:52.979Z"
+      "displayName": "Hacker",
+      "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
+      "displayIconImageAssetId": 73429786202484,
+      "created": "2026-11-27T16:55:42.975Z",
+      "updated": "2026-11-27T17:25:29.96Z"
     },
     {
       "id": 2099791491,
@@ -1052,48 +1052,6 @@
       "updated": "2026-11-27T17:25:03.96Z"
     },
     {
-      "id": 2098345444,
-      "productId": 3737028425,
-      "name": "M4A1",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "M4A1",
-      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-      "displayIconImageAssetId": 94681184805665,
-      "created": "2026-11-27T16:49:46.153Z",
-      "updated": "2026-11-27T17:22:03.87Z"
-    },
-    {
-      "id": 2102220646,
-      "productId": 3737029102,
-      "name": "Quick Hands",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Quick Hands",
-      "displayDescription": "Quick Hands at its top level for good, whatever your level. Reload 35% faster.",
-      "displayIconImageAssetId": 115260008816330,
-      "created": "2026-11-27T16:53:42.734Z",
-      "updated": "2026-11-27T17:23:53.41Z"
-    },
-    {
       "id": 2098921432,
       "productId": 3737029290,
       "name": "Body Armor",
@@ -1136,6 +1094,27 @@
       "updated": "2026-11-27T17:24:00.983Z"
     },
     {
+      "id": 2098345444,
+      "productId": 3737028425,
+      "name": "M4A1",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "M4A1",
+      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+      "displayIconImageAssetId": 94681184805665,
+      "created": "2026-11-27T16:49:46.153Z",
+      "updated": "2026-11-27T17:22:03.87Z"
+    },
+    {
       "id": 2098418195,
       "productId": 3737600535,
       "name": "M249 SAW",
@@ -1155,6 +1134,27 @@
       "displayIconImageAssetId": 85025944139336,
       "created": "2026-11-29T17:27:07.215Z",
       "updated": "2026-11-29T17:28:44.069Z"
+    },
+    {
+      "id": 2102220646,
+      "productId": 3737029102,
+      "name": "Quick Hands",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Quick Hands",
+      "displayDescription": "Quick Hands at its top level for good, whatever your level. Reload 35% faster.",
+      "displayIconImageAssetId": 115260008816330,
+      "created": "2026-11-27T16:53:42.734Z",
+      "updated": "2026-11-27T17:23:53.41Z"
     },
     {
       "id": 2101878659,
@@ -1178,27 +1178,6 @@
       "updated": "2026-11-27T17:24:16.571Z"
     },
     {
-      "id": 2099215397,
-      "productId": 3737028355,
-      "name": "SPAS-12",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "SPAS-12",
-      "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
-      "displayIconImageAssetId": 108782111179665,
-      "created": "2026-11-27T16:49:27.587Z",
-      "updated": "2026-11-27T17:21:41.148Z"
-    },
-    {
       "id": 2101975417,
       "productId": 3737600363,
       "name": "Mk 14 EBR",
@@ -1218,6 +1197,27 @@
       "displayIconImageAssetId": 76322183748596,
       "created": "2026-11-29T17:26:27.027Z",
       "updated": "2026-11-29T17:28:12.358Z"
+    },
+    {
+      "id": 2099215397,
+      "productId": 3737028355,
+      "name": "SPAS-12",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "SPAS-12",
+      "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
+      "displayIconImageAssetId": 108782111179665,
+      "created": "2026-11-27T16:49:27.587Z",
+      "updated": "2026-11-27T17:21:41.148Z"
     },
     {
       "id": 2099401479,
@@ -1581,27 +1581,6 @@
         "updated": "2026-11-27T17:22:21.804Z"
       },
       {
-        "id": 2097078370,
-        "productId": 3734788640,
-        "name": "RPG",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "RPG",
-        "displayDescription": "The RPG-7, yours forever. A rocket that goes off like C4 where it lands. Equip it on the truck's computer.",
-        "displayIconImageAssetId": 97010959172503,
-        "created": "2026-11-22T18:04:06.161Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2100415493,
         "productId": 3737028049,
         "name": "Hack Kit",
@@ -1621,6 +1600,27 @@
         "displayIconImageAssetId": 109029134365849,
         "created": "2026-11-27T16:47:32.244Z",
         "updated": "2026-11-27T17:21:03.75Z"
+      },
+      {
+        "id": 2097078370,
+        "productId": 3734788640,
+        "name": "RPG",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "RPG",
+        "displayDescription": "The RPG-7, yours forever. A rocket that goes off like C4 where it lands. Equip it on the truck's computer.",
+        "displayIconImageAssetId": 97010959172503,
+        "created": "2026-11-22T18:04:06.161Z",
+        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2094132174,
@@ -1686,27 +1686,6 @@
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
-        "id": 2094198454,
-        "productId": 3734788243,
-        "name": "Airstrike",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Airstrike",
-        "displayDescription": "Call in jets once every job. Mark the spot, then stand well back: a line of bombs lands four seconds later.",
-        "displayIconImageAssetId": 95293551009474,
-        "created": "2026-11-22T18:03:05.404Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2098969449,
         "productId": 3737028974,
         "name": "Lung Capacity",
@@ -1749,6 +1728,27 @@
         "updated": "2026-11-27T17:22:13.072Z"
       },
       {
+        "id": 2094198454,
+        "productId": 3734788243,
+        "name": "Airstrike",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Airstrike",
+        "displayDescription": "Call in jets once every job. Mark the spot, then stand well back: a line of bombs lands four seconds later.",
+        "displayIconImageAssetId": 95293551009474,
+        "created": "2026-11-22T18:03:05.404Z",
+        "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
         "id": 2102070598,
         "productId": 3737028989,
         "name": "Running Shoes",
@@ -1770,27 +1770,6 @@
         "updated": "2026-11-27T17:22:59.177Z"
       },
       {
-        "id": 2092680272,
-        "productId": 3734705635,
-        "name": "2x XP",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "2x XP",
-        "displayDescription": "Double the XP you earn from everything, forever. Level up twice as fast. Stacks with VIP for 2.5x.",
-        "displayIconImageAssetId": 86755055625752,
-        "created": "2026-11-22T14:46:29.294Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2100248180,
         "productId": 3737600437,
         "name": "VSS Vintorez",
@@ -1810,6 +1789,27 @@
         "displayIconImageAssetId": 91097829421674,
         "created": "2026-11-29T17:26:47.37Z",
         "updated": "2026-11-29T17:28:26.51Z"
+      },
+      {
+        "id": 2092680272,
+        "productId": 3734705635,
+        "name": "2x XP",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "2x XP",
+        "displayDescription": "Double the XP you earn from everything, forever. Level up twice as fast. Stacks with VIP for 2.5x.",
+        "displayIconImageAssetId": 86755055625752,
+        "created": "2026-11-22T14:46:29.294Z",
+        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2099971463,
@@ -1896,48 +1896,6 @@
         "updated": "2026-11-27T17:21:33.518Z"
       },
       {
-        "id": 2100433424,
-        "productId": 3737029428,
-        "name": "Hacker",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Hacker",
-        "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
-        "displayIconImageAssetId": 73429786202484,
-        "created": "2026-11-27T16:55:42.975Z",
-        "updated": "2026-11-27T17:25:29.96Z"
-      },
-      {
-        "id": 2102046623,
-        "productId": 3737028139,
-        "name": "Glass Cutter",
-        "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Glass Cutter",
-        "displayDescription": "The Glass Cutter, yours in every run at any level. Cuts a window's glass out without a sound.",
-        "displayIconImageAssetId": 136495879682149,
-        "created": "2026-11-27T16:48:08.537Z",
-        "updated": "2026-11-27T17:20:48.087Z"
-      },
-      {
         "id": 2099689564,
         "productId": 3737029442,
         "name": "Ghost Steps",
@@ -1978,6 +1936,48 @@
         "displayIconImageAssetId": 119058747652073,
         "created": "2026-11-29T17:26:02.822Z",
         "updated": "2026-11-29T17:27:46.693Z"
+      },
+      {
+        "id": 2102046623,
+        "productId": 3737028139,
+        "name": "Glass Cutter",
+        "isForSale": true,
+        "price": 25,
+        "userBasePriceInRobux": 25,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Glass Cutter",
+        "displayDescription": "The Glass Cutter, yours in every run at any level. Cuts a window's glass out without a sound.",
+        "displayIconImageAssetId": 136495879682149,
+        "created": "2026-11-27T16:48:08.537Z",
+        "updated": "2026-11-27T17:20:48.087Z"
+      },
+      {
+        "id": 2099035383,
+        "productId": 3737029561,
+        "name": "Bargainer",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Bargainer",
+        "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
+        "displayIconImageAssetId": 137598257608931,
+        "created": "2026-11-27T16:56:31.067Z",
+        "updated": "2026-11-27T17:25:52.979Z"
       },
       {
         "id": 2098195499,
@@ -2022,12 +2022,12 @@
         "updated": "2026-11-27T17:21:25.313Z"
       },
       {
-        "id": 2099035383,
-        "productId": 3737029561,
-        "name": "Bargainer",
+        "id": 2100433424,
+        "productId": 3737029428,
+        "name": "Hacker",
         "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2036,11 +2036,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Bargainer",
-        "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
-        "displayIconImageAssetId": 137598257608931,
-        "created": "2026-11-27T16:56:31.067Z",
-        "updated": "2026-11-27T17:25:52.979Z"
+        "displayName": "Hacker",
+        "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
+        "displayIconImageAssetId": 73429786202484,
+        "created": "2026-11-27T16:55:42.975Z",
+        "updated": "2026-11-27T17:25:29.96Z"
       },
       {
         "id": 2099791491,
@@ -2148,48 +2148,6 @@
         "updated": "2026-11-27T17:25:03.96Z"
       },
       {
-        "id": 2098345444,
-        "productId": 3737028425,
-        "name": "M4A1",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "M4A1",
-        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-        "displayIconImageAssetId": 94681184805665,
-        "created": "2026-11-27T16:49:46.153Z",
-        "updated": "2026-11-27T17:22:03.87Z"
-      },
-      {
-        "id": 2102220646,
-        "productId": 3737029102,
-        "name": "Quick Hands",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Quick Hands",
-        "displayDescription": "Quick Hands at its top level for good, whatever your level. Reload 35% faster.",
-        "displayIconImageAssetId": 115260008816330,
-        "created": "2026-11-27T16:53:42.734Z",
-        "updated": "2026-11-27T17:23:53.41Z"
-      },
-      {
         "id": 2098921432,
         "productId": 3737029290,
         "name": "Body Armor",
@@ -2232,6 +2190,27 @@
         "updated": "2026-11-27T17:24:00.983Z"
       },
       {
+        "id": 2098345444,
+        "productId": 3737028425,
+        "name": "M4A1",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "M4A1",
+        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+        "displayIconImageAssetId": 94681184805665,
+        "created": "2026-11-27T16:49:46.153Z",
+        "updated": "2026-11-27T17:22:03.87Z"
+      },
+      {
         "id": 2098418195,
         "productId": 3737600535,
         "name": "M249 SAW",
@@ -2251,6 +2230,27 @@
         "displayIconImageAssetId": 85025944139336,
         "created": "2026-11-29T17:27:07.215Z",
         "updated": "2026-11-29T17:28:44.069Z"
+      },
+      {
+        "id": 2102220646,
+        "productId": 3737029102,
+        "name": "Quick Hands",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Quick Hands",
+        "displayDescription": "Quick Hands at its top level for good, whatever your level. Reload 35% faster.",
+        "displayIconImageAssetId": 115260008816330,
+        "created": "2026-11-27T16:53:42.734Z",
+        "updated": "2026-11-27T17:23:53.41Z"
       },
       {
         "id": 2101878659,
@@ -2274,27 +2274,6 @@
         "updated": "2026-11-27T17:24:16.571Z"
       },
       {
-        "id": 2099215397,
-        "productId": 3737028355,
-        "name": "SPAS-12",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "SPAS-12",
-        "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
-        "displayIconImageAssetId": 108782111179665,
-        "created": "2026-11-27T16:49:27.587Z",
-        "updated": "2026-11-27T17:21:41.148Z"
-      },
-      {
         "id": 2101975417,
         "productId": 3737600363,
         "name": "Mk 14 EBR",
@@ -2314,6 +2293,27 @@
         "displayIconImageAssetId": 76322183748596,
         "created": "2026-11-29T17:26:27.027Z",
         "updated": "2026-11-29T17:28:12.358Z"
+      },
+      {
+        "id": 2099215397,
+        "productId": 3737028355,
+        "name": "SPAS-12",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "SPAS-12",
+        "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
+        "displayIconImageAssetId": 108782111179665,
+        "created": "2026-11-27T16:49:27.587Z",
+        "updated": "2026-11-27T17:21:41.148Z"
       },
       {
         "id": 2099401479,

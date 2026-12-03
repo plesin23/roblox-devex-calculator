@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10766176458,
-  "checked_at": "2026-12-03T15:59:46Z",
+  "checked_at": "2026-12-03T18:27:42Z",
   "chart_entry": {
     "universe_id": 10766176458,
     "name": "[UPD] +1 Melt Ice for Dinos!",
-    "playing": 7719,
+    "playing": 6814,
     "root_place_id": 135771443416012,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ec6d1adfc0c2a4c06069e7e8e0416eb3/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 77
+    "rank_change": -1,
+    "rank": 78
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 6,
       "created": "2026-09-12T17:03:25.752Z",
       "updated": "2026-12-03T15:17:23.964Z",
-      "playing": 7730,
-      "visits": 7534372,
-      "favorites": 161192,
-      "likes": 150579,
-      "dislikes": 1304,
+      "playing": 6762,
+      "visits": 7573758,
+      "favorites": 161826,
+      "likes": 151196,
+      "dislikes": 1310,
       "likeRatio": 99.1,
       "peak": 23787,
       "peakAt": 1795908600,
@@ -44,7 +44,7 @@
         "lowUsd": 50505,
         "highUsd": 134680,
         "monthlyRobux": 22151325,
-        "avgPlaying": 7510,
+        "avgPlaying": 7444,
         "basis": "Top Earning chart",
         "earningRank": 153,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        8423,
-        8172,
-        7982,
-        7770,
-        7442,
         7251,
         7077,
         6838,
@@ -110,18 +105,23 @@
         7978,
         8037,
         7970,
-        7813
+        7813,
+        7640,
+        7719,
+        7313,
+        7219,
+        6967
       ],
       "url": "https://www.roblox.com/games/135771443416012",
-      "change1h": -3,
-      "change24h": -8.1,
+      "change1h": -7,
+      "change24h": -7.2,
       "updates": [
         {
           "ts": 1796302800,
           "playing": 7577,
           "before": 6931,
-          "after": 7878,
-          "pct": 13.6
+          "after": 7866,
+          "pct": 13.5
         },
         {
           "ts": 1796288400,
@@ -212,27 +212,6 @@
       "updated": "2026-11-27T00:16:56.257Z"
     },
     {
-      "id": 1986993263,
-      "productId": 3713964564,
-      "name": "Auto Cash",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 314891847,
-        "name": "Cryosaur Studios",
-        "deprecatedId": 11659571300
-      },
-      "displayName": "Auto Cash",
-      "displayDescription": "Your base's cash collects itself — switch Auto on at your cash station and never walk to the pad again.",
-      "displayIconImageAssetId": 80036132947635,
-      "created": "2026-09-21T06:42:05.888Z",
-      "updated": "2026-11-13T01:10:20.342Z"
-    },
-    {
       "id": 2092643183,
       "productId": 3734156983,
       "name": "Rainbow Base",
@@ -254,12 +233,12 @@
       "updated": "2026-11-26T16:42:43.122Z"
     },
     {
-      "id": 1976769458,
-      "productId": 3712710730,
-      "name": "Six Open",
+      "id": 1986993263,
+      "productId": 3713964564,
+      "name": "Auto Cash",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -268,11 +247,11 @@
         "name": "Cryosaur Studios",
         "deprecatedId": 11659571300
       },
-      "displayName": "Six Open",
-      "displayDescription": "Opens six eggs in a single tap.",
-      "displayIconImageAssetId": 109622908384959,
-      "created": "2026-09-13T11:06:42.248Z",
-      "updated": "2026-10-02T05:20:40.079Z"
+      "displayName": "Auto Cash",
+      "displayDescription": "Your base's cash collects itself — switch Auto on at your cash station and never walk to the pad again.",
+      "displayIconImageAssetId": 80036132947635,
+      "created": "2026-09-21T06:42:05.888Z",
+      "updated": "2026-11-13T01:10:20.342Z"
     },
     {
       "id": 2098837772,
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 76374938868684,
       "created": "2026-11-28T11:10:35.989Z",
       "updated": "2026-11-28T23:04:07.952Z"
+    },
+    {
+      "id": 1976769458,
+      "productId": 3712710730,
+      "name": "Six Open",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 314891847,
+        "name": "Cryosaur Studios",
+        "deprecatedId": 11659571300
+      },
+      "displayName": "Six Open",
+      "displayDescription": "Opens six eggs in a single tap.",
+      "displayIconImageAssetId": 109622908384959,
+      "created": "2026-09-13T11:06:42.248Z",
+      "updated": "2026-10-02T05:20:40.079Z"
     },
     {
       "id": 1976127540,
@@ -678,27 +678,6 @@
         "updated": "2026-11-27T00:16:56.257Z"
       },
       {
-        "id": 1986993263,
-        "productId": 3713964564,
-        "name": "Auto Cash",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 314891847,
-          "name": "Cryosaur Studios",
-          "deprecatedId": 11659571300
-        },
-        "displayName": "Auto Cash",
-        "displayDescription": "Your base's cash collects itself — switch Auto on at your cash station and never walk to the pad again.",
-        "displayIconImageAssetId": 80036132947635,
-        "created": "2026-09-21T06:42:05.888Z",
-        "updated": "2026-11-13T01:10:20.342Z"
-      },
-      {
         "id": 2092643183,
         "productId": 3734156983,
         "name": "Rainbow Base",
@@ -720,12 +699,12 @@
         "updated": "2026-11-26T16:42:43.122Z"
       },
       {
-        "id": 1976769458,
-        "productId": 3712710730,
-        "name": "Six Open",
+        "id": 1986993263,
+        "productId": 3713964564,
+        "name": "Auto Cash",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -734,11 +713,11 @@
           "name": "Cryosaur Studios",
           "deprecatedId": 11659571300
         },
-        "displayName": "Six Open",
-        "displayDescription": "Opens six eggs in a single tap.",
-        "displayIconImageAssetId": 109622908384959,
-        "created": "2026-09-13T11:06:42.248Z",
-        "updated": "2026-10-02T05:20:40.079Z"
+        "displayName": "Auto Cash",
+        "displayDescription": "Your base's cash collects itself — switch Auto on at your cash station and never walk to the pad again.",
+        "displayIconImageAssetId": 80036132947635,
+        "created": "2026-09-21T06:42:05.888Z",
+        "updated": "2026-11-13T01:10:20.342Z"
       },
       {
         "id": 2098837772,
@@ -760,6 +739,27 @@
         "displayIconImageAssetId": 76374938868684,
         "created": "2026-11-28T11:10:35.989Z",
         "updated": "2026-11-28T23:04:07.952Z"
+      },
+      {
+        "id": 1976769458,
+        "productId": 3712710730,
+        "name": "Six Open",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 314891847,
+          "name": "Cryosaur Studios",
+          "deprecatedId": 11659571300
+        },
+        "displayName": "Six Open",
+        "displayDescription": "Opens six eggs in a single tap.",
+        "displayIconImageAssetId": 109622908384959,
+        "created": "2026-09-13T11:06:42.248Z",
+        "updated": "2026-10-02T05:20:40.079Z"
       },
       {
         "id": 1976127540,

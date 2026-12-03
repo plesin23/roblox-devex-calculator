@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10772740216,
-  "checked_at": "2026-12-03T15:57:15Z",
+  "checked_at": "2026-12-03T18:25:29Z",
   "chart_entry": {
     "universe_id": 10772740216,
     "name": "[UPDATE] Hide & Block⛏️",
-    "playing": 14072,
+    "playing": 14136,
     "root_place_id": 79899177267858,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-fabcc4d1f7a3b5abda69774b5d313fd2/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-10-24T13:13:03.301Z",
-      "updated": "2026-12-03T15:55:09.247Z",
-      "playing": 13956,
-      "visits": 5473330,
-      "favorites": 17907,
-      "likes": 3271,
-      "dislikes": 3900,
+      "updated": "2026-12-03T17:08:22.614Z",
+      "playing": 14295,
+      "visits": 5622824,
+      "favorites": 18242,
+      "likes": 3337,
+      "dislikes": 3975,
       "likeRatio": 45.6,
       "peak": 16478,
       "peakAt": 1796302800,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 12361,
+        "avgPlaying": 12342,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        14044,
-        14557,
-        14781,
-        15184,
-        15334,
         15285,
         14520,
         13430,
@@ -112,18 +107,23 @@
         15342,
         14572,
         13985,
-        13975
+        13975,
+        13957,
+        14370,
+        14823,
+        14571,
+        14091
       ],
       "url": "https://www.roblox.com/games/79899177267858",
-      "change1h": -3.8,
-      "change24h": -0.2,
+      "change1h": -3.6,
+      "change24h": -7.2,
       "updates": [
         {
           "ts": 1796310900,
           "playing": 13985,
           "before": 15673,
-          "after": null,
-          "pct": null
+          "after": 14280,
+          "pct": -8.9
         },
         {
           "ts": 1796299200,
@@ -214,27 +214,6 @@
       "updated": "2026-11-29T15:33:07.516Z"
     },
     {
-      "id": 2075230136,
-      "productId": 3729642009,
-      "name": "Better Tools",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 402826117,
-        "name": "Hide & Block",
-        "deprecatedId": 12080062703
-      },
-      "displayName": "Better Tools",
-      "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
-      "displayIconImageAssetId": 106223585102551,
-      "created": "2026-11-08T10:00:00.745Z",
-      "updated": "2026-12-02T18:11:02.666Z"
-    },
-    {
       "id": 2092354026,
       "productId": 3733513417,
       "name": "Extra Utility Slot",
@@ -254,6 +233,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-11-19T14:54:56.24Z",
       "updated": "2026-12-02T18:11:13.11Z"
+    },
+    {
+      "id": 2075230136,
+      "productId": 3729642009,
+      "name": "Better Tools",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 402826117,
+        "name": "Hide & Block",
+        "deprecatedId": 12080062703
+      },
+      "displayName": "Better Tools",
+      "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
+      "displayIconImageAssetId": 106223585102551,
+      "created": "2026-11-08T10:00:00.745Z",
+      "updated": "2026-12-02T18:11:02.666Z"
     },
     {
       "id": 2074498146,
@@ -323,27 +323,6 @@
         "updated": "2026-11-29T15:33:07.516Z"
       },
       {
-        "id": 2075230136,
-        "productId": 3729642009,
-        "name": "Better Tools",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 402826117,
-          "name": "Hide & Block",
-          "deprecatedId": 12080062703
-        },
-        "displayName": "Better Tools",
-        "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
-        "displayIconImageAssetId": 106223585102551,
-        "created": "2026-11-08T10:00:00.745Z",
-        "updated": "2026-12-02T18:11:02.666Z"
-      },
-      {
         "id": 2092354026,
         "productId": 3733513417,
         "name": "Extra Utility Slot",
@@ -363,6 +342,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-11-19T14:54:56.24Z",
         "updated": "2026-12-02T18:11:13.11Z"
+      },
+      {
+        "id": 2075230136,
+        "productId": 3729642009,
+        "name": "Better Tools",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 402826117,
+          "name": "Hide & Block",
+          "deprecatedId": 12080062703
+        },
+        "displayName": "Better Tools",
+        "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
+        "displayIconImageAssetId": 106223585102551,
+        "created": "2026-11-08T10:00:00.745Z",
+        "updated": "2026-12-02T18:11:02.666Z"
       },
       {
         "id": 2074498146,

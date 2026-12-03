@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10770604649,
-  "checked_at": "2026-12-03T15:55:57Z",
+  "checked_at": "2026-12-03T18:24:05Z",
   "chart_entry": {
     "universe_id": 10770604649,
     "name": "BloxNG [CRASH PHYSICS] 💥",
-    "playing": 25743,
+    "playing": 26634,
     "root_place_id": 83784149502814,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 10,
       "created": "2026-10-13T00:35:20.674Z",
       "updated": "2026-12-03T00:03:40.383Z",
-      "playing": 25821,
-      "visits": 70003244,
-      "favorites": 159289,
-      "likes": 57072,
-      "dislikes": 6275,
+      "playing": 26263,
+      "visits": 70380172,
+      "favorites": 159773,
+      "likes": 57262,
+      "dislikes": 6299,
       "likeRatio": 90.1,
       "peak": 71756,
       "peakAt": 1795804200,
@@ -44,7 +44,7 @@
         "lowUsd": 296800,
         "highUsd": 791466,
         "monthlyRobux": 130175274,
-        "avgPlaying": 21634,
+        "avgPlaying": 21534,
         "basis": "Top Earning chart",
         "earningRank": 30,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        27277,
-        27580,
-        27693,
-        28125,
-        27525,
         27122,
         25943,
         24830,
@@ -110,11 +105,16 @@
         23885,
         24184,
         24267,
-        25680
+        25680,
+        26102,
+        26955,
+        26764,
+        27039,
+        26200
       ],
       "url": "https://www.roblox.com/games/83784149502814",
-      "change1h": 7.4,
-      "change24h": -3.6,
+      "change1h": -3.5,
+      "change24h": -3.8,
       "updates": [
         {
           "ts": 1796256900,
@@ -233,27 +233,6 @@
       "updated": "2026-11-13T17:02:19.103Z"
     },
     {
-      "id": 2075648287,
-      "productId": 3728699021,
-      "name": "Ramp Car",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "Ramp Car",
-      "displayDescription": "Limited game pass car: a steel wedge that never takes a scratch. Drive into traffic and watch it fly. Yours for good, in your garage.",
-      "displayIconImageAssetId": 84567158849797,
-      "created": "2026-11-06T02:34:13.798Z",
-      "updated": "2026-11-07T01:55:55.682Z"
-    },
-    {
       "id": 2098423469,
       "productId": 3737019953,
       "name": "Monster Truck",
@@ -275,12 +254,12 @@
       "updated": "2026-11-27T17:57:16.689Z"
     },
     {
-      "id": 2074412327,
-      "productId": 3728699154,
-      "name": "Supercar Pack",
+      "id": 2075648287,
+      "productId": 3728699021,
+      "name": "Ramp Car",
       "isForSale": true,
-      "price": 1299,
-      "userBasePriceInRobux": 1299,
+      "price": 799,
+      "userBasePriceInRobux": 799,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -289,11 +268,11 @@
         "name": "Deform Dynamics",
         "deprecatedId": 11803077021
       },
-      "displayName": "Supercar Pack",
-      "displayDescription": "Two hypercars, yours for good: the Valtori Fiamma (950 hp V12 hybrid) and the Aurelle Serac (1,200 hp, 224 mph).",
-      "displayIconImageAssetId": 119898358735111,
-      "created": "2026-11-06T02:34:41.137Z",
-      "updated": "2026-11-08T00:48:52.782Z"
+      "displayName": "Ramp Car",
+      "displayDescription": "Limited game pass car: a steel wedge that never takes a scratch. Drive into traffic and watch it fly. Yours for good, in your garage.",
+      "displayIconImageAssetId": 84567158849797,
+      "created": "2026-11-06T02:34:13.798Z",
+      "updated": "2026-11-07T01:55:55.682Z"
     },
     {
       "id": 2100169489,
@@ -315,6 +294,27 @@
       "displayIconImageAssetId": 125208469651042,
       "created": "2026-11-27T16:02:59.62Z",
       "updated": "2026-11-27T17:57:06.647Z"
+    },
+    {
+      "id": 2074412327,
+      "productId": 3728699154,
+      "name": "Supercar Pack",
+      "isForSale": true,
+      "price": 1299,
+      "userBasePriceInRobux": 1299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Supercar Pack",
+      "displayDescription": "Two hypercars, yours for good: the Valtori Fiamma (950 hp V12 hybrid) and the Aurelle Serac (1,200 hp, 224 mph).",
+      "displayIconImageAssetId": 119898358735111,
+      "created": "2026-11-06T02:34:41.137Z",
+      "updated": "2026-11-08T00:48:52.782Z"
     },
     {
       "id": 2074676302,
@@ -573,27 +573,6 @@
         "updated": "2026-11-13T17:02:19.103Z"
       },
       {
-        "id": 2075648287,
-        "productId": 3728699021,
-        "name": "Ramp Car",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "Ramp Car",
-        "displayDescription": "Limited game pass car: a steel wedge that never takes a scratch. Drive into traffic and watch it fly. Yours for good, in your garage.",
-        "displayIconImageAssetId": 84567158849797,
-        "created": "2026-11-06T02:34:13.798Z",
-        "updated": "2026-11-07T01:55:55.682Z"
-      },
-      {
         "id": 2098423469,
         "productId": 3737019953,
         "name": "Monster Truck",
@@ -615,12 +594,12 @@
         "updated": "2026-11-27T17:57:16.689Z"
       },
       {
-        "id": 2074412327,
-        "productId": 3728699154,
-        "name": "Supercar Pack",
+        "id": 2075648287,
+        "productId": 3728699021,
+        "name": "Ramp Car",
         "isForSale": true,
-        "price": 1299,
-        "userBasePriceInRobux": 1299,
+        "price": 799,
+        "userBasePriceInRobux": 799,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -629,11 +608,11 @@
           "name": "Deform Dynamics",
           "deprecatedId": 11803077021
         },
-        "displayName": "Supercar Pack",
-        "displayDescription": "Two hypercars, yours for good: the Valtori Fiamma (950 hp V12 hybrid) and the Aurelle Serac (1,200 hp, 224 mph).",
-        "displayIconImageAssetId": 119898358735111,
-        "created": "2026-11-06T02:34:41.137Z",
-        "updated": "2026-11-08T00:48:52.782Z"
+        "displayName": "Ramp Car",
+        "displayDescription": "Limited game pass car: a steel wedge that never takes a scratch. Drive into traffic and watch it fly. Yours for good, in your garage.",
+        "displayIconImageAssetId": 84567158849797,
+        "created": "2026-11-06T02:34:13.798Z",
+        "updated": "2026-11-07T01:55:55.682Z"
       },
       {
         "id": 2100169489,
@@ -655,6 +634,27 @@
         "displayIconImageAssetId": 125208469651042,
         "created": "2026-11-27T16:02:59.62Z",
         "updated": "2026-11-27T17:57:06.647Z"
+      },
+      {
+        "id": 2074412327,
+        "productId": 3728699154,
+        "name": "Supercar Pack",
+        "isForSale": true,
+        "price": 1299,
+        "userBasePriceInRobux": 1299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Supercar Pack",
+        "displayDescription": "Two hypercars, yours for good: the Valtori Fiamma (950 hp V12 hybrid) and the Aurelle Serac (1,200 hp, 224 mph).",
+        "displayIconImageAssetId": 119898358735111,
+        "created": "2026-11-06T02:34:41.137Z",
+        "updated": "2026-11-08T00:48:52.782Z"
       },
       {
         "id": 2074676302,

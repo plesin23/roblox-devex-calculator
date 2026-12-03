@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10770703729,
-  "checked_at": "2026-12-03T15:56:04Z",
+  "checked_at": "2026-12-03T18:24:10Z",
   "chart_entry": {
     "universe_id": 10770703729,
     "name": "🎃 KRN: Crosshair",
-    "playing": 24743,
+    "playing": 24625,
     "root_place_id": 129382295065915,
     "creator": "Killer Or Not Games",
-    "visits": 44733344,
+    "visits": 44992188,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9d5aa430406e3fc13e57f657b9514525/150/150/Image/Png/noFilter",
-    "rank_change": 3,
-    "rank": 50
+    "rank_change": -1,
+    "rank": 51
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-10-13T18:44:45.854Z",
       "updated": "2026-12-02T12:30:56.902Z",
-      "playing": 24791,
-      "visits": 44737471,
-      "favorites": 1782207,
-      "likes": 14243,
-      "dislikes": 3867,
+      "playing": 24480,
+      "visits": 44995384,
+      "favorites": 1789614,
+      "likes": 14300,
+      "dislikes": 3883,
       "likeRatio": 78.6,
       "peak": 36173,
       "peakAt": 1795969800,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 19639,
+        "avgPlaying": 19658,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        24307,
-        25076,
-        24921,
-        25128,
-        24304,
         24224,
         23504,
         22660,
@@ -112,11 +107,16 @@
         23366,
         23622,
         24093,
-        24672
+        24672,
+        24289,
+        24975,
+        25348,
+        25179,
+        24734
       ],
       "url": "https://www.roblox.com/games/129382295065915",
-      "change1h": 3.3,
-      "change24h": 2.9,
+      "change1h": -3.2,
+      "change24h": 1.1,
       "updates": [
         {
           "ts": 1796044500,
@@ -424,27 +424,6 @@
       "updated": "2026-11-25T17:42:22.705Z"
     },
     {
-      "id": 2044971600,
-      "productId": 3721126916,
-      "name": "BUNDLE : Kitty",
-      "isForSale": true,
-      "price": 85,
-      "userBasePriceInRobux": 85,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 516787468,
-        "name": "Killer Or Not Games",
-        "deprecatedId": 12025459471
-      },
-      "displayName": "BUNDLE : Kitty",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-10-22T14:01:25.641Z",
-      "updated": "2026-10-28T10:21:54.023Z"
-    },
-    {
       "id": 2048072866,
       "productId": 3721127006,
       "name": "BUNDLE : Highrise",
@@ -466,12 +445,12 @@
       "updated": "2026-10-28T10:21:40.792Z"
     },
     {
-      "id": 2044275628,
-      "productId": 3721126658,
-      "name": "BUNDLE : Space",
+      "id": 2044971600,
+      "productId": 3721126916,
+      "name": "BUNDLE : Kitty",
       "isForSale": true,
-      "price": 210,
-      "userBasePriceInRobux": 210,
+      "price": 85,
+      "userBasePriceInRobux": 85,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -480,11 +459,11 @@
         "name": "Killer Or Not Games",
         "deprecatedId": 12025459471
       },
-      "displayName": "BUNDLE : Space",
+      "displayName": "BUNDLE : Kitty",
       "displayDescription": "",
       "displayIconImageAssetId": 133448903949274,
-      "created": "2026-10-22T14:00:08.402Z",
-      "updated": "2026-11-03T22:14:28.455Z"
+      "created": "2026-10-22T14:01:25.641Z",
+      "updated": "2026-10-28T10:21:54.023Z"
     },
     {
       "id": 2044821587,
@@ -508,6 +487,27 @@
       "updated": "2026-11-03T17:16:04.166Z"
     },
     {
+      "id": 2044275628,
+      "productId": 3721126658,
+      "name": "BUNDLE : Space",
+      "isForSale": true,
+      "price": 210,
+      "userBasePriceInRobux": 210,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 516787468,
+        "name": "Killer Or Not Games",
+        "deprecatedId": 12025459471
+      },
+      "displayName": "BUNDLE : Space",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-10-22T14:00:08.402Z",
+      "updated": "2026-11-03T22:14:28.455Z"
+    },
+    {
       "id": 2047514995,
       "productId": 3721127114,
       "name": "BUNDLE : Core",
@@ -529,27 +529,6 @@
       "updated": "2026-10-28T10:21:03.683Z"
     },
     {
-      "id": 2047712995,
-      "productId": 3721127058,
-      "name": "BUNDLE : Bunny",
-      "isForSale": true,
-      "price": 85,
-      "userBasePriceInRobux": 85,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 516787468,
-        "name": "Killer Or Not Games",
-        "deprecatedId": 12025459471
-      },
-      "displayName": "BUNDLE : Bunny",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-10-22T14:02:03.621Z",
-      "updated": "2026-10-28T10:21:15.383Z"
-    },
-    {
       "id": 2045541571,
       "productId": 3721131322,
       "name": "BUNDLE : Celebratic",
@@ -569,6 +548,27 @@
       "displayIconImageAssetId": 91701362723433,
       "created": "2026-10-22T14:24:58.143Z",
       "updated": "2026-11-03T17:15:10.583Z"
+    },
+    {
+      "id": 2047712995,
+      "productId": 3721127058,
+      "name": "BUNDLE : Bunny",
+      "isForSale": true,
+      "price": 85,
+      "userBasePriceInRobux": 85,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 516787468,
+        "name": "Killer Or Not Games",
+        "deprecatedId": 12025459471
+      },
+      "displayName": "BUNDLE : Bunny",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-10-22T14:02:03.621Z",
+      "updated": "2026-10-28T10:21:15.383Z"
     },
     {
       "id": 2044707665,
@@ -911,27 +911,6 @@
         "updated": "2026-11-25T17:42:22.705Z"
       },
       {
-        "id": 2044971600,
-        "productId": 3721126916,
-        "name": "BUNDLE : Kitty",
-        "isForSale": true,
-        "price": 85,
-        "userBasePriceInRobux": 85,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 516787468,
-          "name": "Killer Or Not Games",
-          "deprecatedId": 12025459471
-        },
-        "displayName": "BUNDLE : Kitty",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-10-22T14:01:25.641Z",
-        "updated": "2026-10-28T10:21:54.023Z"
-      },
-      {
         "id": 2048072866,
         "productId": 3721127006,
         "name": "BUNDLE : Highrise",
@@ -953,12 +932,12 @@
         "updated": "2026-10-28T10:21:40.792Z"
       },
       {
-        "id": 2044275628,
-        "productId": 3721126658,
-        "name": "BUNDLE : Space",
+        "id": 2044971600,
+        "productId": 3721126916,
+        "name": "BUNDLE : Kitty",
         "isForSale": true,
-        "price": 210,
-        "userBasePriceInRobux": 210,
+        "price": 85,
+        "userBasePriceInRobux": 85,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -967,11 +946,11 @@
           "name": "Killer Or Not Games",
           "deprecatedId": 12025459471
         },
-        "displayName": "BUNDLE : Space",
+        "displayName": "BUNDLE : Kitty",
         "displayDescription": "",
         "displayIconImageAssetId": 133448903949274,
-        "created": "2026-10-22T14:00:08.402Z",
-        "updated": "2026-11-03T22:14:28.455Z"
+        "created": "2026-10-22T14:01:25.641Z",
+        "updated": "2026-10-28T10:21:54.023Z"
       },
       {
         "id": 2044821587,
@@ -995,6 +974,27 @@
         "updated": "2026-11-03T17:16:04.166Z"
       },
       {
+        "id": 2044275628,
+        "productId": 3721126658,
+        "name": "BUNDLE : Space",
+        "isForSale": true,
+        "price": 210,
+        "userBasePriceInRobux": 210,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 516787468,
+          "name": "Killer Or Not Games",
+          "deprecatedId": 12025459471
+        },
+        "displayName": "BUNDLE : Space",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-10-22T14:00:08.402Z",
+        "updated": "2026-11-03T22:14:28.455Z"
+      },
+      {
         "id": 2047514995,
         "productId": 3721127114,
         "name": "BUNDLE : Core",
@@ -1016,27 +1016,6 @@
         "updated": "2026-10-28T10:21:03.683Z"
       },
       {
-        "id": 2047712995,
-        "productId": 3721127058,
-        "name": "BUNDLE : Bunny",
-        "isForSale": true,
-        "price": 85,
-        "userBasePriceInRobux": 85,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 516787468,
-          "name": "Killer Or Not Games",
-          "deprecatedId": 12025459471
-        },
-        "displayName": "BUNDLE : Bunny",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-10-22T14:02:03.621Z",
-        "updated": "2026-10-28T10:21:15.383Z"
-      },
-      {
         "id": 2045541571,
         "productId": 3721131322,
         "name": "BUNDLE : Celebratic",
@@ -1056,6 +1035,27 @@
         "displayIconImageAssetId": 91701362723433,
         "created": "2026-10-22T14:24:58.143Z",
         "updated": "2026-11-03T17:15:10.583Z"
+      },
+      {
+        "id": 2047712995,
+        "productId": 3721127058,
+        "name": "BUNDLE : Bunny",
+        "isForSale": true,
+        "price": 85,
+        "userBasePriceInRobux": 85,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 516787468,
+          "name": "Killer Or Not Games",
+          "deprecatedId": 12025459471
+        },
+        "displayName": "BUNDLE : Bunny",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-10-22T14:02:03.621Z",
+        "updated": "2026-10-28T10:21:15.383Z"
       },
       {
         "id": 2044707665,

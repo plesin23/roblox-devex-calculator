@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 2619619496,
-  "checked_at": "2026-12-03T15:57:47Z",
+  "checked_at": "2026-12-03T18:25:49Z",
   "chart_entry": {
     "universe_id": 2619619496,
     "name": "[🦃Cornucopia] BedWars",
-    "playing": 11569,
+    "playing": 13083,
     "root_place_id": 6872265039,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 40,
       "created": "2021-05-27T15:14:38.887Z",
       "updated": "2026-12-03T02:46:28.536Z",
-      "playing": 11643,
-      "visits": 11882439516,
-      "favorites": 4677441,
-      "likes": 2501661,
-      "dislikes": 537443,
+      "playing": 13126,
+      "visits": 11882570437,
+      "favorites": 4677587,
+      "likes": 2501682,
+      "dislikes": 537445,
       "likeRatio": 82.3,
       "peak": 36275,
       "peakAt": 1795921200,
@@ -44,7 +44,7 @@
         "lowUsd": 120023,
         "highUsd": 320062,
         "monthlyRobux": 52641753,
-        "avgPlaying": 13675,
+        "avgPlaying": 13636,
         "basis": "Top Earning chart",
         "earningRank": 69,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        12189,
-        12734,
-        12699,
-        13016,
-        12746,
         12729,
         12704,
         12688,
@@ -110,11 +105,16 @@
         12630,
         12118,
         11651,
-        11491
+        11491,
+        11726,
+        11987,
+        12271,
+        12727,
+        12909
       ],
       "url": "https://www.roblox.com/games/6872265039",
-      "change1h": -1.1,
-      "change24h": -1.4,
+      "change1h": 4,
+      "change24h": 2.9,
       "updates": [
         {
           "ts": 1796266800,
@@ -632,27 +632,6 @@
       "updated": "2026-11-13T17:31:35.54Z"
     },
     {
-      "id": 20030035,
-      "productId": 1190976139,
-      "name": "Pirate Davey",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Pirate Davey",
-      "displayDescription": "Use a TNT Cannon to bombard your enemies.",
-      "displayIconImageAssetId": 7308732953,
-      "created": "2021-07-19T03:59:52.78Z",
-      "updated": "2026-11-13T17:30:55.54Z"
-    },
-    {
       "id": 97149830,
       "productId": 1329091495,
       "name": "Crypt",
@@ -672,6 +651,27 @@
       "displayIconImageAssetId": 11346679335,
       "created": "2022-10-22T13:59:14.977Z",
       "updated": "2026-11-13T17:31:38.543Z"
+    },
+    {
+      "id": 20030035,
+      "productId": 1190976139,
+      "name": "Pirate Davey",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Pirate Davey",
+      "displayDescription": "Use a TNT Cannon to bombard your enemies.",
+      "displayIconImageAssetId": 7308732953,
+      "created": "2021-07-19T03:59:52.78Z",
+      "updated": "2026-11-13T17:30:55.54Z"
     },
     {
       "id": 42490369,
@@ -758,27 +758,6 @@
       "updated": "2026-11-13T17:31:35.54Z"
     },
     {
-      "id": 21261740,
-      "productId": 1197297461,
-      "name": "Wizard",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Wizard",
-      "displayDescription": "Use a magical staff to cast lightning strikes and electricity orbs.",
-      "displayIconImageAssetId": 7266093124,
-      "created": "2021-08-16T18:39:32.67Z",
-      "updated": "2026-11-13T17:31:24.542Z"
-    },
-    {
       "id": 21421966,
       "productId": 1198209190,
       "name": "Vulcan",
@@ -800,9 +779,9 @@
       "updated": "2026-09-01T16:54:07.883Z"
     },
     {
-      "id": 24393543,
-      "productId": 1217030295,
-      "name": "Axolotl Amy",
+      "id": 21261740,
+      "productId": 1197297461,
+      "name": "Wizard",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -814,11 +793,32 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Axolotl Amy",
-      "displayDescription": "Use your pet axolotls to empower yourself and nearby teammates with shields, increased attack damage, faster break speed and health regen.",
-      "displayIconImageAssetId": 7873479307,
-      "created": "2021-11-01T20:38:13.267Z",
-      "updated": "2026-11-13T17:31:25.547Z"
+      "displayName": "Wizard",
+      "displayDescription": "Use a magical staff to cast lightning strikes and electricity orbs.",
+      "displayIconImageAssetId": 7266093124,
+      "created": "2021-08-16T18:39:32.67Z",
+      "updated": "2026-11-13T17:31:24.542Z"
+    },
+    {
+      "id": 850765902,
+      "productId": 1867412574,
+      "name": "Marina Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Marina Kit",
+      "displayDescription": "Deploy jellyfish and electrify them with your Electric Pulse ability, causing them to zap nearby enemies. Connect jellyfish to increase the range and power of your ability.",
+      "displayIconImageAssetId": 18351684726,
+      "created": "2024-07-05T22:35:59.728Z",
+      "updated": "2026-11-13T17:31:34.548Z"
     },
     {
       "id": 24913310,
@@ -842,9 +842,9 @@
       "updated": "2026-11-13T17:31:26.55Z"
     },
     {
-      "id": 850765902,
-      "productId": 1867412574,
-      "name": "Marina Kit",
+      "id": 24393543,
+      "productId": 1217030295,
+      "name": "Axolotl Amy",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -856,11 +856,32 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Marina Kit",
-      "displayDescription": "Deploy jellyfish and electrify them with your Electric Pulse ability, causing them to zap nearby enemies. Connect jellyfish to increase the range and power of your ability.",
-      "displayIconImageAssetId": 18351684726,
-      "created": "2024-07-05T22:35:59.728Z",
-      "updated": "2026-11-13T17:31:34.548Z"
+      "displayName": "Axolotl Amy",
+      "displayDescription": "Use your pet axolotls to empower yourself and nearby teammates with shields, increased attack damage, faster break speed and health regen.",
+      "displayIconImageAssetId": 7873479307,
+      "created": "2021-11-01T20:38:13.267Z",
+      "updated": "2026-11-13T17:31:25.547Z"
+    },
+    {
+      "id": 719110861,
+      "productId": 1758774566,
+      "name": "Lian",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Lian",
+      "displayDescription": "Unlocks the Lian Kit",
+      "displayIconImageAssetId": 16443534348,
+      "created": "2024-02-19T23:22:52.13Z",
+      "updated": "2026-11-13T17:31:31.54Z"
     },
     {
       "id": 19722364,
@@ -905,9 +926,9 @@
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
-      "id": 719110861,
-      "productId": 1758774566,
-      "name": "Lian",
+      "id": 1003015617,
+      "productId": 2673708845,
+      "name": "Agni Kit",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -919,11 +940,11 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Lian",
-      "displayDescription": "Unlocks the Lian Kit",
-      "displayIconImageAssetId": 16443534348,
-      "created": "2024-02-19T23:22:52.13Z",
-      "updated": "2026-11-13T17:31:31.54Z"
+      "displayName": "Agni Kit",
+      "displayDescription": "Unlocks the Agni Kit",
+      "displayIconImageAssetId": 92526653045581,
+      "created": "2024-12-13T04:28:51.285Z",
+      "updated": "2026-11-13T17:27:50.004Z"
     },
     {
       "id": 952119163,
@@ -945,27 +966,6 @@
       "displayIconImageAssetId": 136744283679998,
       "created": "2024-10-25T20:57:26.709Z",
       "updated": "2026-11-13T17:31:37.54Z"
-    },
-    {
-      "id": 1003015617,
-      "productId": 2673708845,
-      "name": "Agni Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Agni Kit",
-      "displayDescription": "Unlocks the Agni Kit",
-      "displayIconImageAssetId": 92526653045581,
-      "created": "2024-12-13T04:28:51.285Z",
-      "updated": "2026-11-13T17:27:50.004Z"
     },
     {
       "id": 169772861,
@@ -1094,27 +1094,6 @@
       "updated": "2026-11-13T17:31:35.54Z"
     },
     {
-      "id": 1002745620,
-      "productId": 2673708637,
-      "name": "Nyoka Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Nyoka Kit",
-      "displayDescription": "Unlocks the Nyoka kit",
-      "displayIconImageAssetId": 92329024487687,
-      "created": "2024-12-13T04:29:54.757Z",
-      "updated": "2026-11-13T17:27:50.004Z"
-    },
-    {
       "id": 1003729549,
       "productId": 2673707725,
       "name": "Grove Kit",
@@ -1133,6 +1112,27 @@
       "displayDescription": "Unlocks the Grove Kit",
       "displayIconImageAssetId": 73542755633606,
       "created": "2024-12-13T04:52:11.58Z",
+      "updated": "2026-11-13T17:27:50.004Z"
+    },
+    {
+      "id": 1002745620,
+      "productId": 2673708637,
+      "name": "Nyoka Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Nyoka Kit",
+      "displayDescription": "Unlocks the Nyoka kit",
+      "displayIconImageAssetId": 92329024487687,
+      "created": "2024-12-13T04:29:54.757Z",
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
@@ -2358,27 +2358,6 @@
         "updated": "2026-11-13T17:31:35.54Z"
       },
       {
-        "id": 20030035,
-        "productId": 1190976139,
-        "name": "Pirate Davey",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Pirate Davey",
-        "displayDescription": "Use a TNT Cannon to bombard your enemies.",
-        "displayIconImageAssetId": 7308732953,
-        "created": "2021-07-19T03:59:52.78Z",
-        "updated": "2026-11-13T17:30:55.54Z"
-      },
-      {
         "id": 97149830,
         "productId": 1329091495,
         "name": "Crypt",
@@ -2398,6 +2377,27 @@
         "displayIconImageAssetId": 11346679335,
         "created": "2022-10-22T13:59:14.977Z",
         "updated": "2026-11-13T17:31:38.543Z"
+      },
+      {
+        "id": 20030035,
+        "productId": 1190976139,
+        "name": "Pirate Davey",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Pirate Davey",
+        "displayDescription": "Use a TNT Cannon to bombard your enemies.",
+        "displayIconImageAssetId": 7308732953,
+        "created": "2021-07-19T03:59:52.78Z",
+        "updated": "2026-11-13T17:30:55.54Z"
       },
       {
         "id": 42490369,
@@ -2484,27 +2484,6 @@
         "updated": "2026-11-13T17:31:35.54Z"
       },
       {
-        "id": 21261740,
-        "productId": 1197297461,
-        "name": "Wizard",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Wizard",
-        "displayDescription": "Use a magical staff to cast lightning strikes and electricity orbs.",
-        "displayIconImageAssetId": 7266093124,
-        "created": "2021-08-16T18:39:32.67Z",
-        "updated": "2026-11-13T17:31:24.542Z"
-      },
-      {
         "id": 21421966,
         "productId": 1198209190,
         "name": "Vulcan",
@@ -2526,9 +2505,9 @@
         "updated": "2026-09-01T16:54:07.883Z"
       },
       {
-        "id": 24393543,
-        "productId": 1217030295,
-        "name": "Axolotl Amy",
+        "id": 21261740,
+        "productId": 1197297461,
+        "name": "Wizard",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2540,11 +2519,32 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Axolotl Amy",
-        "displayDescription": "Use your pet axolotls to empower yourself and nearby teammates with shields, increased attack damage, faster break speed and health regen.",
-        "displayIconImageAssetId": 7873479307,
-        "created": "2021-11-01T20:38:13.267Z",
-        "updated": "2026-11-13T17:31:25.547Z"
+        "displayName": "Wizard",
+        "displayDescription": "Use a magical staff to cast lightning strikes and electricity orbs.",
+        "displayIconImageAssetId": 7266093124,
+        "created": "2021-08-16T18:39:32.67Z",
+        "updated": "2026-11-13T17:31:24.542Z"
+      },
+      {
+        "id": 850765902,
+        "productId": 1867412574,
+        "name": "Marina Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Marina Kit",
+        "displayDescription": "Deploy jellyfish and electrify them with your Electric Pulse ability, causing them to zap nearby enemies. Connect jellyfish to increase the range and power of your ability.",
+        "displayIconImageAssetId": 18351684726,
+        "created": "2024-07-05T22:35:59.728Z",
+        "updated": "2026-11-13T17:31:34.548Z"
       },
       {
         "id": 24913310,
@@ -2568,9 +2568,9 @@
         "updated": "2026-11-13T17:31:26.55Z"
       },
       {
-        "id": 850765902,
-        "productId": 1867412574,
-        "name": "Marina Kit",
+        "id": 24393543,
+        "productId": 1217030295,
+        "name": "Axolotl Amy",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2582,11 +2582,32 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Marina Kit",
-        "displayDescription": "Deploy jellyfish and electrify them with your Electric Pulse ability, causing them to zap nearby enemies. Connect jellyfish to increase the range and power of your ability.",
-        "displayIconImageAssetId": 18351684726,
-        "created": "2024-07-05T22:35:59.728Z",
-        "updated": "2026-11-13T17:31:34.548Z"
+        "displayName": "Axolotl Amy",
+        "displayDescription": "Use your pet axolotls to empower yourself and nearby teammates with shields, increased attack damage, faster break speed and health regen.",
+        "displayIconImageAssetId": 7873479307,
+        "created": "2021-11-01T20:38:13.267Z",
+        "updated": "2026-11-13T17:31:25.547Z"
+      },
+      {
+        "id": 719110861,
+        "productId": 1758774566,
+        "name": "Lian",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Lian",
+        "displayDescription": "Unlocks the Lian Kit",
+        "displayIconImageAssetId": 16443534348,
+        "created": "2024-02-19T23:22:52.13Z",
+        "updated": "2026-11-13T17:31:31.54Z"
       },
       {
         "id": 19722364,
@@ -2631,9 +2652,9 @@
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {
-        "id": 719110861,
-        "productId": 1758774566,
-        "name": "Lian",
+        "id": 1003015617,
+        "productId": 2673708845,
+        "name": "Agni Kit",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2645,11 +2666,11 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Lian",
-        "displayDescription": "Unlocks the Lian Kit",
-        "displayIconImageAssetId": 16443534348,
-        "created": "2024-02-19T23:22:52.13Z",
-        "updated": "2026-11-13T17:31:31.54Z"
+        "displayName": "Agni Kit",
+        "displayDescription": "Unlocks the Agni Kit",
+        "displayIconImageAssetId": 92526653045581,
+        "created": "2024-12-13T04:28:51.285Z",
+        "updated": "2026-11-13T17:27:50.004Z"
       },
       {
         "id": 952119163,
@@ -2671,27 +2692,6 @@
         "displayIconImageAssetId": 136744283679998,
         "created": "2024-10-25T20:57:26.709Z",
         "updated": "2026-11-13T17:31:37.54Z"
-      },
-      {
-        "id": 1003015617,
-        "productId": 2673708845,
-        "name": "Agni Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Agni Kit",
-        "displayDescription": "Unlocks the Agni Kit",
-        "displayIconImageAssetId": 92526653045581,
-        "created": "2024-12-13T04:28:51.285Z",
-        "updated": "2026-11-13T17:27:50.004Z"
       },
       {
         "id": 169772861,
@@ -2820,27 +2820,6 @@
         "updated": "2026-11-13T17:31:35.54Z"
       },
       {
-        "id": 1002745620,
-        "productId": 2673708637,
-        "name": "Nyoka Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Nyoka Kit",
-        "displayDescription": "Unlocks the Nyoka kit",
-        "displayIconImageAssetId": 92329024487687,
-        "created": "2024-12-13T04:29:54.757Z",
-        "updated": "2026-11-13T17:27:50.004Z"
-      },
-      {
         "id": 1003729549,
         "productId": 2673707725,
         "name": "Grove Kit",
@@ -2859,6 +2838,27 @@
         "displayDescription": "Unlocks the Grove Kit",
         "displayIconImageAssetId": 73542755633606,
         "created": "2024-12-13T04:52:11.58Z",
+        "updated": "2026-11-13T17:27:50.004Z"
+      },
+      {
+        "id": 1002745620,
+        "productId": 2673708637,
+        "name": "Nyoka Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Nyoka Kit",
+        "displayDescription": "Unlocks the Nyoka kit",
+        "displayIconImageAssetId": 92329024487687,
+        "created": "2024-12-13T04:29:54.757Z",
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {

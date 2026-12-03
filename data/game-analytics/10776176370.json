@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776176370,
-  "checked_at": "2026-12-03T15:57:33Z",
+  "checked_at": "2026-12-03T18:25:34Z",
   "chart_entry": {
     "universe_id": 10776176370,
     "name": " RO-CAM [MOBILE & CONSOLE FIXES]",
-    "playing": 6757,
+    "playing": 6925,
     "root_place_id": 72746154142907,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-48be417c35e56dfd15e10ecc444e052d/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 16
+    "rank_change": -2,
+    "rank": 18
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-48be417c35e56dfd15e10ecc444e052d/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-12T16:42:49.204Z",
-      "updated": "2026-12-03T13:50:25.579Z",
-      "playing": 6819,
-      "visits": 6674345,
-      "favorites": 54931,
-      "likes": 17551,
-      "dislikes": 4402,
+      "updated": "2026-12-03T17:05:48.845Z",
+      "playing": 6916,
+      "visits": 6769229,
+      "favorites": 55371,
+      "likes": 17731,
+      "dislikes": 4447,
       "likeRatio": 79.9,
       "peak": 10406,
       "peakAt": 1795881600,
@@ -44,7 +44,7 @@
         "lowUsd": 18950,
         "highUsd": 50534,
         "monthlyRobux": 8311440,
-        "avgPlaying": 6062,
+        "avgPlaying": 5966,
         "basis": "Top Earning chart",
         "earningRank": 377,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        7679,
-        7899,
-        7865,
-        7450,
-        7967,
         8036,
         7934,
         7268,
@@ -110,18 +105,30 @@
         6730,
         6680,
         6699,
-        6728
+        6728,
+        6732,
+        6593,
+        6745,
+        6846,
+        6855
       ],
       "url": "https://www.roblox.com/games/72746154142907",
-      "change1h": 1.9,
-      "change24h": -12.3,
+      "change1h": 1.2,
+      "change24h": -14.4,
       "updates": [
+        {
+          "ts": 1796318100,
+          "playing": 6745,
+          "before": 6737,
+          "after": 6883,
+          "pct": 2.2
+        },
         {
           "ts": 1796306400,
           "playing": 6849,
           "before": 6074,
-          "after": 6750,
-          "pct": 11.1
+          "after": 6737,
+          "pct": 10.9
         },
         {
           "ts": 1796251500,
@@ -178,13 +185,6 @@
           "before": 7996,
           "after": 8309,
           "pct": 3.9
-        },
-        {
-          "ts": 1796107500,
-          "playing": 4814,
-          "before": 5441,
-          "after": 4880,
-          "pct": -10.3
         }
       ]
     }
@@ -359,27 +359,6 @@
       "updated": "2026-11-30T01:23:24.649Z"
     },
     {
-      "id": 2099863449,
-      "productId": 3737033969,
-      "name": "Shotguns",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 453426621,
-        "name": "shlop games",
-        "deprecatedId": 11371994238
-      },
-      "displayName": "Shotguns",
-      "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
-      "displayIconImageAssetId": 93676099162045,
-      "created": "2026-11-27T17:20:34.289Z",
-      "updated": "2026-11-30T01:23:24.841Z"
-    },
-    {
       "id": 2102298539,
       "productId": 3737033903,
       "name": "Pistols",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 82697051190020,
       "created": "2026-11-27T17:20:13.516Z",
       "updated": "2026-11-30T01:23:24.442Z"
+    },
+    {
+      "id": 2099863449,
+      "productId": 3737033969,
+      "name": "Shotguns",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 453426621,
+        "name": "shlop games",
+        "deprecatedId": 11371994238
+      },
+      "displayName": "Shotguns",
+      "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
+      "displayIconImageAssetId": 93676099162045,
+      "created": "2026-11-27T17:20:34.289Z",
+      "updated": "2026-11-30T01:23:24.841Z"
     },
     {
       "id": 2100427442,
@@ -636,27 +636,6 @@
         "updated": "2026-11-30T01:23:24.649Z"
       },
       {
-        "id": 2099863449,
-        "productId": 3737033969,
-        "name": "Shotguns",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 453426621,
-          "name": "shlop games",
-          "deprecatedId": 11371994238
-        },
-        "displayName": "Shotguns",
-        "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
-        "displayIconImageAssetId": 93676099162045,
-        "created": "2026-11-27T17:20:34.289Z",
-        "updated": "2026-11-30T01:23:24.841Z"
-      },
-      {
         "id": 2102298539,
         "productId": 3737033903,
         "name": "Pistols",
@@ -676,6 +655,27 @@
         "displayIconImageAssetId": 82697051190020,
         "created": "2026-11-27T17:20:13.516Z",
         "updated": "2026-11-30T01:23:24.442Z"
+      },
+      {
+        "id": 2099863449,
+        "productId": 3737033969,
+        "name": "Shotguns",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 453426621,
+          "name": "shlop games",
+          "deprecatedId": 11371994238
+        },
+        "displayName": "Shotguns",
+        "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
+        "displayIconImageAssetId": 93676099162045,
+        "created": "2026-11-27T17:20:34.289Z",
+        "updated": "2026-11-30T01:23:24.841Z"
       },
       {
         "id": 2100427442,

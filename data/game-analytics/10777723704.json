@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777723704,
-  "checked_at": "2026-12-03T15:58:43Z",
+  "checked_at": "2026-12-03T18:26:38Z",
   "chart_entry": {
     "universe_id": 10777723704,
     "name": "Unstable SMP FFA [JAVA PVP!]",
-    "playing": 9453,
+    "playing": 11462,
     "root_place_id": 113284083387633,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-8cfb99432e31b9954ff9847ec265c535/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 32
+    "rank_change": -1,
+    "rank": 33
   },
   "robloxGame": null,
   "secondary": {
@@ -29,22 +29,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-8cfb99432e31b9954ff9847ec265c535/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-19T00:28:37.685Z",
-      "updated": "2026-12-03T15:50:05.447Z",
-      "playing": 9507,
-      "visits": 3511429,
-      "favorites": 7508,
-      "likes": 3576,
-      "dislikes": 950,
-      "likeRatio": 79,
-      "peak": 9507,
-      "peakAt": 1796313523,
+      "updated": "2026-12-03T18:20:35.316Z",
+      "playing": 11665,
+      "visits": 3629119,
+      "favorites": 7778,
+      "likes": 3664,
+      "dislikes": 961,
+      "likeRatio": 79.2,
+      "peak": 11665,
+      "peakAt": 1796322398,
       "trackedSince": 1795876862,
       "estRevenue": {
         "monthlyUsd": 24456,
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 6245,
+        "avgPlaying": 6466,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        8464,
-        8349,
-        7965,
-        7701,
-        7337,
         7181,
         6694,
         6281,
@@ -112,12 +107,24 @@
         9469,
         9315,
         9384,
-        9488
+        9488,
+        9449,
+        9257,
+        8991,
+        9702,
+        11448
       ],
       "url": "https://www.roblox.com/games/113284083387633",
-      "change1h": 0.1,
-      "change24h": 10.5,
+      "change1h": 29.8,
+      "change24h": 58.9,
       "updates": [
+        {
+          "ts": 1796316300,
+          "playing": 9257,
+          "before": 9416,
+          "after": 10092,
+          "pct": 7.2
+        },
         {
           "ts": 1796301900,
           "playing": 8674,
@@ -180,13 +187,6 @@
           "before": 4793,
           "after": 3759,
           "pct": -21.6
-        },
-        {
-          "ts": 1796058000,
-          "playing": 7053,
-          "before": 7043,
-          "after": 5836,
-          "pct": -17.1
         }
       ]
     }
@@ -319,27 +319,6 @@
       "updated": "2026-11-23T23:39:05.745Z"
     },
     {
-      "id": 2093447503,
-      "productId": 3734335912,
-      "name": "Unlock Antagonists",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 799301602,
-        "name": "[US] Unstable Studios",
-        "deprecatedId": 12020726178
-      },
-      "displayName": "Unlock Antagonists",
-      "displayDescription": "Unlocks every antagonist kit.",
-      "displayIconImageAssetId": 82625108069926,
-      "created": "2026-11-21T23:01:53.144Z",
-      "updated": "2026-11-23T23:39:04.537Z"
-    },
-    {
       "id": 2092787419,
       "productId": 3734335794,
       "name": "The Invisible Knight Kit",
@@ -359,6 +338,27 @@
       "displayIconImageAssetId": 98831474001269,
       "created": "2026-11-21T23:01:38.928Z",
       "updated": "2026-11-23T23:39:11.304Z"
+    },
+    {
+      "id": 2093447503,
+      "productId": 3734335912,
+      "name": "Unlock Antagonists",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 799301602,
+        "name": "[US] Unstable Studios",
+        "deprecatedId": 12020726178
+      },
+      "displayName": "Unlock Antagonists",
+      "displayDescription": "Unlocks every antagonist kit.",
+      "displayIconImageAssetId": 82625108069926,
+      "created": "2026-11-21T23:01:53.144Z",
+      "updated": "2026-11-23T23:39:04.537Z"
     },
     {
       "id": 2093621398,
@@ -466,27 +466,6 @@
       "updated": "2026-11-23T23:39:09.47Z"
     },
     {
-      "id": 2093999452,
-      "productId": 3734335878,
-      "name": "Custom Death Messages",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 799301602,
-        "name": "[US] Unstable Studios",
-        "deprecatedId": 12020726178
-      },
-      "displayName": "Custom Death Messages",
-      "displayDescription": "Write the message everyone sees when you kill someone.",
-      "displayIconImageAssetId": 77130737571188,
-      "created": "2026-11-21T23:01:49.306Z",
-      "updated": "2026-11-23T23:39:06.366Z"
-    },
-    {
       "id": 2099774499,
       "productId": 3737829646,
       "name": "Netherite Throwing Disc",
@@ -508,9 +487,9 @@
       "updated": "2026-11-30T16:58:21.172Z"
     },
     {
-      "id": 2094227502,
-      "productId": 3734335856,
-      "name": "Custom Shield",
+      "id": 2093999452,
+      "productId": 3734335878,
+      "name": "Custom Death Messages",
       "isForSale": true,
       "price": 99,
       "userBasePriceInRobux": 99,
@@ -522,19 +501,19 @@
         "name": "[US] Unstable Studios",
         "deprecatedId": 12020726178
       },
-      "displayName": "Custom Shield",
-      "displayDescription": "Put your own banner on your shield: a base colour and up to six patterns in any of the 16 dyes, just like Minecraft.",
-      "displayIconImageAssetId": 80288185991555,
-      "created": "2026-11-21T23:01:46.728Z",
-      "updated": "2026-11-23T23:39:07.638Z"
+      "displayName": "Custom Death Messages",
+      "displayDescription": "Write the message everyone sees when you kill someone.",
+      "displayIconImageAssetId": 77130737571188,
+      "created": "2026-11-21T23:01:49.306Z",
+      "updated": "2026-11-23T23:39:06.366Z"
     },
     {
-      "id": 2101070441,
-      "productId": 3737829619,
-      "name": "Iron Throwing Disc",
+      "id": 2101933743,
+      "productId": 3737829556,
+      "name": "Copper Throwing Disc",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 49,
+      "userBasePriceInRobux": 49,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -543,11 +522,11 @@
         "name": "[US] Unstable Studios",
         "deprecatedId": 12020726178
       },
-      "displayName": "Iron Throwing Disc",
-      "displayDescription": "Skip to the Iron Throwing Disc: it comes with every Free For All kit. Needs the Copper Throwing Disc (pass or quest).",
-      "displayIconImageAssetId": 118715538199079,
-      "created": "2026-11-30T16:42:12.301Z",
-      "updated": "2026-11-30T16:58:01.679Z"
+      "displayName": "Copper Throwing Disc",
+      "displayDescription": "Skip the first Disc Master step: a Copper Throwing Disc comes with every Free For All kit.",
+      "displayIconImageAssetId": 88226272874570,
+      "created": "2026-11-30T16:41:54.87Z",
+      "updated": "2026-11-30T16:57:56.924Z"
     },
     {
       "id": 2099822517,
@@ -571,12 +550,12 @@
       "updated": "2026-11-30T16:58:17.222Z"
     },
     {
-      "id": 2101933743,
-      "productId": 3737829556,
-      "name": "Copper Throwing Disc",
+      "id": 2101070441,
+      "productId": 3737829619,
+      "name": "Iron Throwing Disc",
       "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -585,11 +564,32 @@
         "name": "[US] Unstable Studios",
         "deprecatedId": 12020726178
       },
-      "displayName": "Copper Throwing Disc",
-      "displayDescription": "Skip the first Disc Master step: a Copper Throwing Disc comes with every Free For All kit.",
-      "displayIconImageAssetId": 88226272874570,
-      "created": "2026-11-30T16:41:54.87Z",
-      "updated": "2026-11-30T16:57:56.924Z"
+      "displayName": "Iron Throwing Disc",
+      "displayDescription": "Skip to the Iron Throwing Disc: it comes with every Free For All kit. Needs the Copper Throwing Disc (pass or quest).",
+      "displayIconImageAssetId": 118715538199079,
+      "created": "2026-11-30T16:42:12.301Z",
+      "updated": "2026-11-30T16:58:01.679Z"
+    },
+    {
+      "id": 2094227502,
+      "productId": 3734335856,
+      "name": "Custom Shield",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 799301602,
+        "name": "[US] Unstable Studios",
+        "deprecatedId": 12020726178
+      },
+      "displayName": "Custom Shield",
+      "displayDescription": "Put your own banner on your shield: a base colour and up to six patterns in any of the 16 dyes, just like Minecraft.",
+      "displayIconImageAssetId": 80288185991555,
+      "created": "2026-11-21T23:01:46.728Z",
+      "updated": "2026-11-23T23:39:07.638Z"
     },
     {
       "id": 2099480542,
@@ -764,27 +764,6 @@
         "updated": "2026-11-23T23:39:05.745Z"
       },
       {
-        "id": 2093447503,
-        "productId": 3734335912,
-        "name": "Unlock Antagonists",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 799301602,
-          "name": "[US] Unstable Studios",
-          "deprecatedId": 12020726178
-        },
-        "displayName": "Unlock Antagonists",
-        "displayDescription": "Unlocks every antagonist kit.",
-        "displayIconImageAssetId": 82625108069926,
-        "created": "2026-11-21T23:01:53.144Z",
-        "updated": "2026-11-23T23:39:04.537Z"
-      },
-      {
         "id": 2092787419,
         "productId": 3734335794,
         "name": "The Invisible Knight Kit",
@@ -804,6 +783,27 @@
         "displayIconImageAssetId": 98831474001269,
         "created": "2026-11-21T23:01:38.928Z",
         "updated": "2026-11-23T23:39:11.304Z"
+      },
+      {
+        "id": 2093447503,
+        "productId": 3734335912,
+        "name": "Unlock Antagonists",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 799301602,
+          "name": "[US] Unstable Studios",
+          "deprecatedId": 12020726178
+        },
+        "displayName": "Unlock Antagonists",
+        "displayDescription": "Unlocks every antagonist kit.",
+        "displayIconImageAssetId": 82625108069926,
+        "created": "2026-11-21T23:01:53.144Z",
+        "updated": "2026-11-23T23:39:04.537Z"
       },
       {
         "id": 2093621398,
@@ -911,27 +911,6 @@
         "updated": "2026-11-23T23:39:09.47Z"
       },
       {
-        "id": 2093999452,
-        "productId": 3734335878,
-        "name": "Custom Death Messages",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 799301602,
-          "name": "[US] Unstable Studios",
-          "deprecatedId": 12020726178
-        },
-        "displayName": "Custom Death Messages",
-        "displayDescription": "Write the message everyone sees when you kill someone.",
-        "displayIconImageAssetId": 77130737571188,
-        "created": "2026-11-21T23:01:49.306Z",
-        "updated": "2026-11-23T23:39:06.366Z"
-      },
-      {
         "id": 2099774499,
         "productId": 3737829646,
         "name": "Netherite Throwing Disc",
@@ -953,9 +932,9 @@
         "updated": "2026-11-30T16:58:21.172Z"
       },
       {
-        "id": 2094227502,
-        "productId": 3734335856,
-        "name": "Custom Shield",
+        "id": 2093999452,
+        "productId": 3734335878,
+        "name": "Custom Death Messages",
         "isForSale": true,
         "price": 99,
         "userBasePriceInRobux": 99,
@@ -967,19 +946,19 @@
           "name": "[US] Unstable Studios",
           "deprecatedId": 12020726178
         },
-        "displayName": "Custom Shield",
-        "displayDescription": "Put your own banner on your shield: a base colour and up to six patterns in any of the 16 dyes, just like Minecraft.",
-        "displayIconImageAssetId": 80288185991555,
-        "created": "2026-11-21T23:01:46.728Z",
-        "updated": "2026-11-23T23:39:07.638Z"
+        "displayName": "Custom Death Messages",
+        "displayDescription": "Write the message everyone sees when you kill someone.",
+        "displayIconImageAssetId": 77130737571188,
+        "created": "2026-11-21T23:01:49.306Z",
+        "updated": "2026-11-23T23:39:06.366Z"
       },
       {
-        "id": 2101070441,
-        "productId": 3737829619,
-        "name": "Iron Throwing Disc",
+        "id": 2101933743,
+        "productId": 3737829556,
+        "name": "Copper Throwing Disc",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 49,
+        "userBasePriceInRobux": 49,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -988,11 +967,11 @@
           "name": "[US] Unstable Studios",
           "deprecatedId": 12020726178
         },
-        "displayName": "Iron Throwing Disc",
-        "displayDescription": "Skip to the Iron Throwing Disc: it comes with every Free For All kit. Needs the Copper Throwing Disc (pass or quest).",
-        "displayIconImageAssetId": 118715538199079,
-        "created": "2026-11-30T16:42:12.301Z",
-        "updated": "2026-11-30T16:58:01.679Z"
+        "displayName": "Copper Throwing Disc",
+        "displayDescription": "Skip the first Disc Master step: a Copper Throwing Disc comes with every Free For All kit.",
+        "displayIconImageAssetId": 88226272874570,
+        "created": "2026-11-30T16:41:54.87Z",
+        "updated": "2026-11-30T16:57:56.924Z"
       },
       {
         "id": 2099822517,
@@ -1016,12 +995,12 @@
         "updated": "2026-11-30T16:58:17.222Z"
       },
       {
-        "id": 2101933743,
-        "productId": 3737829556,
-        "name": "Copper Throwing Disc",
+        "id": 2101070441,
+        "productId": 3737829619,
+        "name": "Iron Throwing Disc",
         "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1030,11 +1009,32 @@
           "name": "[US] Unstable Studios",
           "deprecatedId": 12020726178
         },
-        "displayName": "Copper Throwing Disc",
-        "displayDescription": "Skip the first Disc Master step: a Copper Throwing Disc comes with every Free For All kit.",
-        "displayIconImageAssetId": 88226272874570,
-        "created": "2026-11-30T16:41:54.87Z",
-        "updated": "2026-11-30T16:57:56.924Z"
+        "displayName": "Iron Throwing Disc",
+        "displayDescription": "Skip to the Iron Throwing Disc: it comes with every Free For All kit. Needs the Copper Throwing Disc (pass or quest).",
+        "displayIconImageAssetId": 118715538199079,
+        "created": "2026-11-30T16:42:12.301Z",
+        "updated": "2026-11-30T16:58:01.679Z"
+      },
+      {
+        "id": 2094227502,
+        "productId": 3734335856,
+        "name": "Custom Shield",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 799301602,
+          "name": "[US] Unstable Studios",
+          "deprecatedId": 12020726178
+        },
+        "displayName": "Custom Shield",
+        "displayDescription": "Put your own banner on your shield: a base colour and up to six patterns in any of the 16 dyes, just like Minecraft.",
+        "displayIconImageAssetId": 80288185991555,
+        "created": "2026-11-21T23:01:46.728Z",
+        "updated": "2026-11-23T23:39:07.638Z"
       },
       {
         "id": 2099480542,

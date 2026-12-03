@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 3647333358,
-  "checked_at": "2026-12-03T15:55:34Z",
+  "checked_at": "2026-12-03T18:23:38Z",
   "chart_entry": {
     "universe_id": 3647333358,
     "name": "Evade",
-    "playing": 38762,
+    "playing": 37304,
     "root_place_id": 9872472334,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 15,
       "created": "2022-06-10T19:20:37.097Z",
       "updated": "2026-12-03T09:10:35.745Z",
-      "playing": 38556,
-      "visits": 9563657083,
-      "favorites": 9217419,
-      "likes": 3328648,
-      "dislikes": 216116,
+      "playing": 37162,
+      "visits": 9564191318,
+      "favorites": 9219299,
+      "likes": 3328854,
+      "dislikes": 216119,
       "likeRatio": 93.9,
       "peak": 60500,
       "peakAt": 1795871700,
@@ -44,7 +44,7 @@
         "lowUsd": 205884,
         "highUsd": 549023,
         "monthlyRobux": 90299912,
-        "avgPlaying": 31139,
+        "avgPlaying": 31625,
         "basis": "Top Earning chart",
         "earningRank": 42,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        34752,
-        34321,
-        33131,
-        32733,
-        31385,
         29898,
         28544,
         27017,
@@ -110,11 +105,16 @@
         44075,
         43017,
         40850,
-        39386
+        39386,
+        38084,
+        38294,
+        38684,
+        38911,
+        37544
       ],
       "url": "https://www.roblox.com/games/9872472334",
-      "change1h": -8.9,
-      "change24h": 8.5,
+      "change1h": -4.9,
+      "change24h": 21.7,
       "updates": [
         {
           "ts": 1796289300,
@@ -268,27 +268,6 @@
       "updated": "2026-12-01T23:37:16.553Z"
     },
     {
-      "id": 1861289435,
-      "productId": 3602166364,
-      "name": "RELICS Boombox",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5693735,
-        "name": "Hexagon Development Community",
-        "deprecatedId": 1481173079
-      },
-      "displayName": "RELICS Boombox",
-      "displayDescription": "Blast music, survive the Nextbots. The RELICSxyz Boombox UGC item unlocks 30+ songs across expanded playlists of different music genres, curated specifically for the best action parkour game, Evade, Moving to the music is the key to success. ",
-      "displayIconImageAssetId": 134515047431353,
-      "created": "2026-05-29T23:24:15.534Z",
-      "updated": "2026-12-01T23:31:59.368Z"
-    },
-    {
       "id": 1128324493,
       "productId": 3251175411,
       "name": "Classic Roblox Set",
@@ -308,6 +287,27 @@
       "displayIconImageAssetId": 131342389720804,
       "created": "2025-03-28T20:57:38.993Z",
       "updated": "2026-12-01T23:37:41.796Z"
+    },
+    {
+      "id": 1861289435,
+      "productId": 3602166364,
+      "name": "RELICS Boombox",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5693735,
+        "name": "Hexagon Development Community",
+        "deprecatedId": 1481173079
+      },
+      "displayName": "RELICS Boombox",
+      "displayDescription": "Blast music, survive the Nextbots. The RELICSxyz Boombox UGC item unlocks 30+ songs across expanded playlists of different music genres, curated specifically for the best action parkour game, Evade, Moving to the music is the key to success. ",
+      "displayIconImageAssetId": 134515047431353,
+      "created": "2026-05-29T23:24:15.534Z",
+      "updated": "2026-12-01T23:31:59.368Z"
     },
     {
       "id": 2037692280,
@@ -604,27 +604,6 @@
       "updated": "2026-12-01T23:35:35.965Z"
     },
     {
-      "id": 1860058612,
-      "productId": 3602166500,
-      "name": "[ADD-ON] Topaz Aura - Evade",
-      "isForSale": true,
-      "price": 600,
-      "userBasePriceInRobux": 600,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5693735,
-        "name": "Hexagon Development Community",
-        "deprecatedId": 1481173079
-      },
-      "displayName": "[ADD-ON] Topaz Aura - Evade",
-      "displayDescription": "Requires RELICS Boombox to use.",
-      "displayIconImageAssetId": 134199471286689,
-      "created": "2026-05-29T23:19:23.489Z",
-      "updated": "2026-12-01T23:33:19.986Z"
-    },
-    {
       "id": 1860963604,
       "productId": 3602166631,
       "name": "[ADD-ON] Emerald Aura - Evade",
@@ -644,6 +623,27 @@
       "displayIconImageAssetId": 127215710242478,
       "created": "2026-05-29T23:16:46.298Z",
       "updated": "2026-12-01T23:34:03.216Z"
+    },
+    {
+      "id": 1860058612,
+      "productId": 3602166500,
+      "name": "[ADD-ON] Topaz Aura - Evade",
+      "isForSale": true,
+      "price": 600,
+      "userBasePriceInRobux": 600,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5693735,
+        "name": "Hexagon Development Community",
+        "deprecatedId": 1481173079
+      },
+      "displayName": "[ADD-ON] Topaz Aura - Evade",
+      "displayDescription": "Requires RELICS Boombox to use.",
+      "displayIconImageAssetId": 134199471286689,
+      "created": "2026-05-29T23:19:23.489Z",
+      "updated": "2026-12-01T23:33:19.986Z"
     },
     {
       "id": 1862137161,
@@ -1217,27 +1217,6 @@
         "updated": "2026-12-01T23:37:16.553Z"
       },
       {
-        "id": 1861289435,
-        "productId": 3602166364,
-        "name": "RELICS Boombox",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5693735,
-          "name": "Hexagon Development Community",
-          "deprecatedId": 1481173079
-        },
-        "displayName": "RELICS Boombox",
-        "displayDescription": "Blast music, survive the Nextbots. The RELICSxyz Boombox UGC item unlocks 30+ songs across expanded playlists of different music genres, curated specifically for the best action parkour game, Evade, Moving to the music is the key to success. ",
-        "displayIconImageAssetId": 134515047431353,
-        "created": "2026-05-29T23:24:15.534Z",
-        "updated": "2026-12-01T23:31:59.368Z"
-      },
-      {
         "id": 1128324493,
         "productId": 3251175411,
         "name": "Classic Roblox Set",
@@ -1257,6 +1236,27 @@
         "displayIconImageAssetId": 131342389720804,
         "created": "2025-03-28T20:57:38.993Z",
         "updated": "2026-12-01T23:37:41.796Z"
+      },
+      {
+        "id": 1861289435,
+        "productId": 3602166364,
+        "name": "RELICS Boombox",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5693735,
+          "name": "Hexagon Development Community",
+          "deprecatedId": 1481173079
+        },
+        "displayName": "RELICS Boombox",
+        "displayDescription": "Blast music, survive the Nextbots. The RELICSxyz Boombox UGC item unlocks 30+ songs across expanded playlists of different music genres, curated specifically for the best action parkour game, Evade, Moving to the music is the key to success. ",
+        "displayIconImageAssetId": 134515047431353,
+        "created": "2026-05-29T23:24:15.534Z",
+        "updated": "2026-12-01T23:31:59.368Z"
       },
       {
         "id": 2037692280,
@@ -1553,27 +1553,6 @@
         "updated": "2026-12-01T23:35:35.965Z"
       },
       {
-        "id": 1860058612,
-        "productId": 3602166500,
-        "name": "[ADD-ON] Topaz Aura - Evade",
-        "isForSale": true,
-        "price": 600,
-        "userBasePriceInRobux": 600,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5693735,
-          "name": "Hexagon Development Community",
-          "deprecatedId": 1481173079
-        },
-        "displayName": "[ADD-ON] Topaz Aura - Evade",
-        "displayDescription": "Requires RELICS Boombox to use.",
-        "displayIconImageAssetId": 134199471286689,
-        "created": "2026-05-29T23:19:23.489Z",
-        "updated": "2026-12-01T23:33:19.986Z"
-      },
-      {
         "id": 1860963604,
         "productId": 3602166631,
         "name": "[ADD-ON] Emerald Aura - Evade",
@@ -1593,6 +1572,27 @@
         "displayIconImageAssetId": 127215710242478,
         "created": "2026-05-29T23:16:46.298Z",
         "updated": "2026-12-01T23:34:03.216Z"
+      },
+      {
+        "id": 1860058612,
+        "productId": 3602166500,
+        "name": "[ADD-ON] Topaz Aura - Evade",
+        "isForSale": true,
+        "price": 600,
+        "userBasePriceInRobux": 600,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5693735,
+          "name": "Hexagon Development Community",
+          "deprecatedId": 1481173079
+        },
+        "displayName": "[ADD-ON] Topaz Aura - Evade",
+        "displayDescription": "Requires RELICS Boombox to use.",
+        "displayIconImageAssetId": 134199471286689,
+        "created": "2026-05-29T23:19:23.489Z",
+        "updated": "2026-12-01T23:33:19.986Z"
       },
       {
         "id": 1862137161,

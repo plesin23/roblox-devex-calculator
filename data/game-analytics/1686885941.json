@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 1686885941,
-  "checked_at": "2026-12-03T15:54:41Z",
+  "checked_at": "2026-12-03T18:22:46Z",
   "chart_entry": {
     "universe_id": 1686885941,
     "name": "Brookhaven 🏡RP",
-    "playing": 333088,
+    "playing": 377954,
     "root_place_id": 4924922222,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2020-04-21T02:15:38.373Z",
       "updated": "2026-12-01T19:20:01.29Z",
-      "playing": 333096,
-      "visits": 90021426228,
-      "favorites": 31292612,
-      "likes": 8822093,
-      "dislikes": 1446740,
+      "playing": 377889,
+      "visits": 90024821902,
+      "favorites": 31294622,
+      "likes": 8822559,
+      "dislikes": 1446791,
       "likeRatio": 85.9,
       "peak": 636191,
       "peakAt": 1795887900,
@@ -44,7 +44,7 @@
         "lowUsd": 736610,
         "highUsd": 1964294,
         "monthlyRobux": 323074648,
-        "avgPlaying": 267572,
+        "avgPlaying": 269261,
         "basis": "Top Earning chart",
         "earningRank": 13,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        338944,
-        352536,
-        356415,
-        357674,
-        352179,
         343228,
         331171,
         322288,
@@ -110,11 +105,16 @@
         311694,
         313360,
         316210,
-        329816
+        329816,
+        344490,
+        365488,
+        377170,
+        383122,
+        378181
       ],
       "url": "https://www.roblox.com/games/4924922222",
-      "change1h": 6,
-      "change24h": -0.1,
+      "change1h": -1.2,
+      "change24h": 8.4,
       "updates": [
         {
           "ts": 1796153400,
@@ -366,27 +366,6 @@
       "updated": "2026-09-25T00:15:31.174Z"
     },
     {
-      "id": 1924902263,
-      "productId": 3611051129,
-      "name": "House Pets",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3104358,
-        "name": "Brookhaven by Voldex",
-        "deprecatedId": 234909477
-      },
-      "displayName": "House Pets",
-      "displayDescription": "Your own personal Pet! Unlock additional unique pets: Shiba Inu, German Shepherd, Dachshund, Bengal Cat, Turtle, and Bunny! And more coming soon!",
-      "displayIconImageAssetId": 109155999966618,
-      "created": "2026-07-21T23:41:50.118Z",
-      "updated": "2026-09-25T00:15:30.396Z"
-    },
-    {
       "id": 9066988,
       "productId": 975631858,
       "name": "Music Unlocked",
@@ -406,6 +385,27 @@
       "displayIconImageAssetId": 6116230089,
       "created": "2020-04-21T02:32:52.48Z",
       "updated": "2026-09-25T00:15:31.174Z"
+    },
+    {
+      "id": 1924902263,
+      "productId": 3611051129,
+      "name": "House Pets",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3104358,
+        "name": "Brookhaven by Voldex",
+        "deprecatedId": 234909477
+      },
+      "displayName": "House Pets",
+      "displayDescription": "Your own personal Pet! Unlock additional unique pets: Shiba Inu, German Shepherd, Dachshund, Bengal Cat, Turtle, and Bunny! And more coming soon!",
+      "displayIconImageAssetId": 109155999966618,
+      "created": "2026-07-21T23:41:50.118Z",
+      "updated": "2026-09-25T00:15:30.396Z"
     },
     {
       "id": 48857519,
@@ -874,27 +874,6 @@
         "updated": "2026-09-25T00:15:31.174Z"
       },
       {
-        "id": 1924902263,
-        "productId": 3611051129,
-        "name": "House Pets",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3104358,
-          "name": "Brookhaven by Voldex",
-          "deprecatedId": 234909477
-        },
-        "displayName": "House Pets",
-        "displayDescription": "Your own personal Pet! Unlock additional unique pets: Shiba Inu, German Shepherd, Dachshund, Bengal Cat, Turtle, and Bunny! And more coming soon!",
-        "displayIconImageAssetId": 109155999966618,
-        "created": "2026-07-21T23:41:50.118Z",
-        "updated": "2026-09-25T00:15:30.396Z"
-      },
-      {
         "id": 9066988,
         "productId": 975631858,
         "name": "Music Unlocked",
@@ -914,6 +893,27 @@
         "displayIconImageAssetId": 6116230089,
         "created": "2020-04-21T02:32:52.48Z",
         "updated": "2026-09-25T00:15:31.174Z"
+      },
+      {
+        "id": 1924902263,
+        "productId": 3611051129,
+        "name": "House Pets",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3104358,
+          "name": "Brookhaven by Voldex",
+          "deprecatedId": 234909477
+        },
+        "displayName": "House Pets",
+        "displayDescription": "Your own personal Pet! Unlock additional unique pets: Shiba Inu, German Shepherd, Dachshund, Bengal Cat, Turtle, and Bunny! And more coming soon!",
+        "displayIconImageAssetId": 109155999966618,
+        "created": "2026-07-21T23:41:50.118Z",
+        "updated": "2026-09-25T00:15:30.396Z"
       },
       {
         "id": 48857519,

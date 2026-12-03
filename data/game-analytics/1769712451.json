@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 1769712451,
-  "checked_at": "2026-12-03T15:58:35Z",
+  "checked_at": "2026-12-03T18:26:26Z",
   "chart_entry": {
     "universe_id": 1769712451,
     "name": "[REVAMP!] Southwest Florida",
-    "playing": 8683,
+    "playing": 9781,
     "root_place_id": 5104202731,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d1e4ea76373e60e2c536c0ae3a354713/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 18
+    "rank_change": 2,
+    "rank": 16
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d1e4ea76373e60e2c536c0ae3a354713/150/150/Image/Png/noFilter",
       "maxPlayers": 40,
       "created": "2020-05-28T23:02:14.1Z",
-      "updated": "2026-12-03T08:33:38.629Z",
-      "playing": 8675,
-      "visits": 784948848,
-      "favorites": 1777821,
-      "likes": 745964,
-      "dislikes": 81941,
+      "updated": "2026-12-03T17:37:08.473Z",
+      "playing": 9746,
+      "visits": 785011130,
+      "favorites": 1777930,
+      "likes": 746079,
+      "dislikes": 81968,
       "likeRatio": 90.1,
       "peak": 15130,
       "peakAt": 1796257800,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 10412,
+        "avgPlaying": 10209,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        9645,
-        11157,
-        11691,
-        11698,
-        11290,
         11366,
         11461,
         11573,
@@ -112,12 +107,24 @@
         7994,
         8202,
         8513,
-        8654
+        8654,
+        8980,
+        8967,
+        9246,
+        9357,
+        9768
       ],
       "url": "https://www.roblox.com/games/5104202731",
-      "change1h": 6.1,
-      "change24h": -22.2,
+      "change1h": 2.9,
+      "change24h": -14.1,
       "updates": [
+        {
+          "ts": 1796319900,
+          "playing": 9357,
+          "before": 8774,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796281200,
           "playing": 7474,
@@ -207,27 +214,6 @@
       "updated": "2026-11-30T23:03:24.514Z"
     },
     {
-      "id": 13411377,
-      "productId": 1130806139,
-      "name": "Firearms Pro",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 6464780,
-        "name": "Strigid",
-        "deprecatedId": 1656293378
-      },
-      "displayName": "Firearms Pro",
-      "displayDescription": "Allows the purchase of specialty weapons at Edy's Gun Store and the randomly spawning Black Market Weapons Dealer.",
-      "displayIconImageAssetId": 98851272735030,
-      "created": "2020-12-17T21:13:40.847Z",
-      "updated": "2026-11-30T23:04:35.45Z"
-    },
-    {
       "id": 14960866,
       "productId": 1151383714,
       "name": "LEO Pro",
@@ -291,12 +277,12 @@
       "updated": "2026-11-30T23:04:09.144Z"
     },
     {
-      "id": 10684888,
-      "productId": 1028950591,
-      "name": "Paint Pro",
+      "id": 13411377,
+      "productId": 1130806139,
+      "name": "Firearms Pro",
       "isForSale": true,
-      "price": 75,
-      "userBasePriceInRobux": 75,
+      "price": 499,
+      "userBasePriceInRobux": 499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -305,32 +291,11 @@
         "name": "Strigid",
         "deprecatedId": 1656293378
       },
-      "displayName": "Paint Pro",
-      "displayDescription": "Allows the ability to apply custom colors and finishes to your vehicles paint, wheels, and brake calipers.",
-      "displayIconImageAssetId": 120677969019739,
-      "created": "2020-07-13T14:59:42.787Z",
-      "updated": "2026-11-30T23:06:27.477Z"
-    },
-    {
-      "id": 13512700,
-      "productId": 1131826337,
-      "name": "2x Robbery",
-      "isForSale": true,
-      "price": 125,
-      "userBasePriceInRobux": 125,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 6464780,
-        "name": "Strigid",
-        "deprecatedId": 1656293378
-      },
-      "displayName": "2x Robbery",
-      "displayDescription": "Doubles cash stealing speed when robbing ATMs, Safes, and the bank vault.",
-      "displayIconImageAssetId": 132730450551086,
-      "created": "2020-12-23T00:43:07.4Z",
-      "updated": "2026-11-30T23:05:12.938Z"
+      "displayName": "Firearms Pro",
+      "displayDescription": "Allows the purchase of specialty weapons at Edy's Gun Store and the randomly spawning Black Market Weapons Dealer.",
+      "displayIconImageAssetId": 98851272735030,
+      "created": "2020-12-17T21:13:40.847Z",
+      "updated": "2026-11-30T23:04:35.45Z"
     },
     {
       "id": 14961255,
@@ -354,6 +319,27 @@
       "updated": "2026-11-30T23:05:35.408Z"
     },
     {
+      "id": 10684888,
+      "productId": 1028950591,
+      "name": "Paint Pro",
+      "isForSale": true,
+      "price": 75,
+      "userBasePriceInRobux": 75,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 6464780,
+        "name": "Strigid",
+        "deprecatedId": 1656293378
+      },
+      "displayName": "Paint Pro",
+      "displayDescription": "Allows the ability to apply custom colors and finishes to your vehicles paint, wheels, and brake calipers.",
+      "displayIconImageAssetId": 120677969019739,
+      "created": "2020-07-13T14:59:42.787Z",
+      "updated": "2026-11-30T23:06:27.477Z"
+    },
+    {
       "id": 10954208,
       "productId": 1050688943,
       "name": "Custom Plates",
@@ -373,6 +359,27 @@
       "displayIconImageAssetId": 89425097598481,
       "created": "2020-07-28T02:21:08.067Z",
       "updated": "2026-11-30T21:40:29.459Z"
+    },
+    {
+      "id": 13512700,
+      "productId": 1131826337,
+      "name": "2x Robbery",
+      "isForSale": true,
+      "price": 125,
+      "userBasePriceInRobux": 125,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 6464780,
+        "name": "Strigid",
+        "deprecatedId": 1656293378
+      },
+      "displayName": "2x Robbery",
+      "displayDescription": "Doubles cash stealing speed when robbing ATMs, Safes, and the bank vault.",
+      "displayIconImageAssetId": 132730450551086,
+      "created": "2020-12-23T00:43:07.4Z",
+      "updated": "2026-11-30T23:05:12.938Z"
     },
     {
       "id": 1760779483,
@@ -526,27 +533,6 @@
         "updated": "2026-11-30T23:03:24.514Z"
       },
       {
-        "id": 13411377,
-        "productId": 1130806139,
-        "name": "Firearms Pro",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 6464780,
-          "name": "Strigid",
-          "deprecatedId": 1656293378
-        },
-        "displayName": "Firearms Pro",
-        "displayDescription": "Allows the purchase of specialty weapons at Edy's Gun Store and the randomly spawning Black Market Weapons Dealer.",
-        "displayIconImageAssetId": 98851272735030,
-        "created": "2020-12-17T21:13:40.847Z",
-        "updated": "2026-11-30T23:04:35.45Z"
-      },
-      {
         "id": 14960866,
         "productId": 1151383714,
         "name": "LEO Pro",
@@ -610,12 +596,12 @@
         "updated": "2026-11-30T23:04:09.144Z"
       },
       {
-        "id": 10684888,
-        "productId": 1028950591,
-        "name": "Paint Pro",
+        "id": 13411377,
+        "productId": 1130806139,
+        "name": "Firearms Pro",
         "isForSale": true,
-        "price": 75,
-        "userBasePriceInRobux": 75,
+        "price": 499,
+        "userBasePriceInRobux": 499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -624,32 +610,11 @@
           "name": "Strigid",
           "deprecatedId": 1656293378
         },
-        "displayName": "Paint Pro",
-        "displayDescription": "Allows the ability to apply custom colors and finishes to your vehicles paint, wheels, and brake calipers.",
-        "displayIconImageAssetId": 120677969019739,
-        "created": "2020-07-13T14:59:42.787Z",
-        "updated": "2026-11-30T23:06:27.477Z"
-      },
-      {
-        "id": 13512700,
-        "productId": 1131826337,
-        "name": "2x Robbery",
-        "isForSale": true,
-        "price": 125,
-        "userBasePriceInRobux": 125,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 6464780,
-          "name": "Strigid",
-          "deprecatedId": 1656293378
-        },
-        "displayName": "2x Robbery",
-        "displayDescription": "Doubles cash stealing speed when robbing ATMs, Safes, and the bank vault.",
-        "displayIconImageAssetId": 132730450551086,
-        "created": "2020-12-23T00:43:07.4Z",
-        "updated": "2026-11-30T23:05:12.938Z"
+        "displayName": "Firearms Pro",
+        "displayDescription": "Allows the purchase of specialty weapons at Edy's Gun Store and the randomly spawning Black Market Weapons Dealer.",
+        "displayIconImageAssetId": 98851272735030,
+        "created": "2020-12-17T21:13:40.847Z",
+        "updated": "2026-11-30T23:04:35.45Z"
       },
       {
         "id": 14961255,
@@ -673,6 +638,27 @@
         "updated": "2026-11-30T23:05:35.408Z"
       },
       {
+        "id": 10684888,
+        "productId": 1028950591,
+        "name": "Paint Pro",
+        "isForSale": true,
+        "price": 75,
+        "userBasePriceInRobux": 75,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 6464780,
+          "name": "Strigid",
+          "deprecatedId": 1656293378
+        },
+        "displayName": "Paint Pro",
+        "displayDescription": "Allows the ability to apply custom colors and finishes to your vehicles paint, wheels, and brake calipers.",
+        "displayIconImageAssetId": 120677969019739,
+        "created": "2020-07-13T14:59:42.787Z",
+        "updated": "2026-11-30T23:06:27.477Z"
+      },
+      {
         "id": 10954208,
         "productId": 1050688943,
         "name": "Custom Plates",
@@ -692,6 +678,27 @@
         "displayIconImageAssetId": 89425097598481,
         "created": "2020-07-28T02:21:08.067Z",
         "updated": "2026-11-30T21:40:29.459Z"
+      },
+      {
+        "id": 13512700,
+        "productId": 1131826337,
+        "name": "2x Robbery",
+        "isForSale": true,
+        "price": 125,
+        "userBasePriceInRobux": 125,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 6464780,
+          "name": "Strigid",
+          "deprecatedId": 1656293378
+        },
+        "displayName": "2x Robbery",
+        "displayDescription": "Doubles cash stealing speed when robbing ATMs, Safes, and the bank vault.",
+        "displayIconImageAssetId": 132730450551086,
+        "created": "2020-12-23T00:43:07.4Z",
+        "updated": "2026-11-30T23:05:12.938Z"
       },
       {
         "id": 1760779483,

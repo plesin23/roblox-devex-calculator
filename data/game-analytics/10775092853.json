@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10775092853,
-  "checked_at": "2026-12-03T15:59:48Z",
+  "checked_at": "2026-12-03T18:27:44Z",
   "chart_entry": {
     "universe_id": 10775092853,
     "name": "PRIMAL: Evolved (BETA 1.01)",
-    "playing": 4347,
+    "playing": 4776,
     "root_place_id": 125688046049749,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-39aaf397fcfb2a69293763035a133da6/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 78
+    "rank_change": -1,
+    "rank": 79
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-39aaf397fcfb2a69293763035a133da6/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-07T07:51:01.19Z",
-      "updated": "2026-12-02T19:09:27.293Z",
-      "playing": 4372,
-      "visits": 1791092,
-      "favorites": 15573,
-      "likes": 5009,
-      "dislikes": 338,
-      "likeRatio": 93.7,
+      "updated": "2026-12-03T16:56:04.201Z",
+      "playing": 4969,
+      "visits": 1827903,
+      "favorites": 15821,
+      "likes": 5063,
+      "dislikes": 345,
+      "likeRatio": 93.6,
       "peak": 7605,
       "peakAt": 1795989600,
       "trackedSince": 1795788000,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 4514,
+        "avgPlaying": 4490,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        4513,
-        4722,
-        4908,
-        5210,
-        5406,
         5421,
         5537,
         5623,
@@ -112,12 +107,24 @@
         3520,
         3857,
         4046,
-        4256
+        4256,
+        4409,
+        4527,
+        4777,
+        4962,
+        4738
       ],
       "url": "https://www.roblox.com/games/125688046049749",
-      "change1h": 10.7,
-      "change24h": -2.4,
+      "change1h": 2.6,
+      "change24h": -8.4,
       "updates": [
+        {
+          "ts": 1796317200,
+          "playing": 4657,
+          "before": 4086,
+          "after": 4791,
+          "pct": 17.2
+        },
         {
           "ts": 1796236200,
           "playing": 5424,
@@ -180,13 +187,6 @@
           "before": 2000,
           "after": 3223,
           "pct": 61.1
-        },
-        {
-          "ts": 1796019300,
-          "playing": 3495,
-          "before": 5131,
-          "after": 2538,
-          "pct": -50.5
         }
       ]
     }
@@ -277,27 +277,6 @@
       "updated": "2026-11-26T04:22:41.12Z"
     },
     {
-      "id": 2093886737,
-      "productId": 3735005037,
-      "name": "Magma All Dinos",
-      "isForSale": true,
-      "price": 1999,
-      "userBasePriceInRobux": 1999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 738939315,
-        "name": "Bad Wave Studios",
-        "deprecatedId": 11796409392
-      },
-      "displayName": "Magma All Dinos",
-      "displayDescription": "The Magma skin for every tameable creature: living volcanic rock with glowing lava seams and a heat aura. Includes the Magma Rex and Magma Giga. Cosmetic only.",
-      "displayIconImageAssetId": 112794026169844,
-      "created": "2026-11-23T03:53:26.53Z",
-      "updated": "2026-11-24T14:55:50.247Z"
-    },
-    {
       "id": 2098196087,
       "productId": 3737450511,
       "name": "Obsidian Weapons Bundle",
@@ -338,6 +317,27 @@
       "displayIconImageAssetId": 93505923863824,
       "created": "2026-11-17T04:50:04.683Z",
       "updated": "2026-11-24T14:55:43.273Z"
+    },
+    {
+      "id": 2093886737,
+      "productId": 3735005037,
+      "name": "Magma All Dinos",
+      "isForSale": true,
+      "price": 1999,
+      "userBasePriceInRobux": 1999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 738939315,
+        "name": "Bad Wave Studios",
+        "deprecatedId": 11796409392
+      },
+      "displayName": "Magma All Dinos",
+      "displayDescription": "The Magma skin for every tameable creature: living volcanic rock with glowing lava seams and a heat aura. Includes the Magma Rex and Magma Giga. Cosmetic only.",
+      "displayIconImageAssetId": 112794026169844,
+      "created": "2026-11-23T03:53:26.53Z",
+      "updated": "2026-11-24T14:55:50.247Z"
     },
     {
       "id": 2097023509,
@@ -466,27 +466,6 @@
       "updated": "2026-11-24T14:55:48.126Z"
     },
     {
-      "id": 2099504501,
-      "productId": 3737732038,
-      "name": "Radiant Weapons Bundle",
-      "isForSale": true,
-      "price": 899,
-      "userBasePriceInRobux": 899,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 738939315,
-        "name": "Bad Wave Studios",
-        "deprecatedId": 11796409392
-      },
-      "displayName": "Radiant Weapons Bundle",
-      "displayDescription": "Radiant skins for 11 weapons: the Radiant Ranged Set (with the Crossbow) and the Radiant Melee Set. Skins you already own stay owned.",
-      "displayIconImageAssetId": 131633057460394,
-      "created": "2026-11-30T05:04:55.392Z",
-      "updated": "2026-11-30T05:21:07.202Z"
-    },
-    {
       "id": 2089611291,
       "productId": 3731337708,
       "name": "Argentavis Tech Skin",
@@ -508,12 +487,12 @@
       "updated": "2026-11-24T14:55:42.231Z"
     },
     {
-      "id": 2092614817,
-      "productId": 3735005009,
-      "name": "Magma Giga Skin",
+      "id": 2099504501,
+      "productId": 3737732038,
+      "name": "Radiant Weapons Bundle",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 899,
+      "userBasePriceInRobux": 899,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -522,11 +501,11 @@
         "name": "Bad Wave Studios",
         "deprecatedId": 11796409392
       },
-      "displayName": "Magma Giga Skin",
-      "displayDescription": "Turns your Giganotosaurus into living volcanic rock: glowing lava seams and a heat aura. Cosmetic only. Apply it to a Giga Saddle.",
-      "displayIconImageAssetId": 73381514036180,
-      "created": "2026-11-23T03:53:15.421Z",
-      "updated": "2026-11-24T14:55:45.286Z"
+      "displayName": "Radiant Weapons Bundle",
+      "displayDescription": "Radiant skins for 11 weapons: the Radiant Ranged Set (with the Crossbow) and the Radiant Melee Set. Skins you already own stay owned.",
+      "displayIconImageAssetId": 131633057460394,
+      "created": "2026-11-30T05:04:55.392Z",
+      "updated": "2026-11-30T05:21:07.202Z"
     },
     {
       "id": 2089203282,
@@ -550,12 +529,12 @@
       "updated": "2026-11-24T14:55:38.321Z"
     },
     {
-      "id": 2094126889,
-      "productId": 3735005034,
-      "name": "Magma Bundle",
+      "id": 2092614817,
+      "productId": 3735005009,
+      "name": "Magma Giga Skin",
       "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -564,11 +543,32 @@
         "name": "Bad Wave Studios",
         "deprecatedId": 11796409392
       },
-      "displayName": "Magma Bundle",
-      "displayDescription": "The Magma Rex and the Magma Giga skins: living volcanic rock with glowing lava seams and a heat aura. Cosmetic only. Skins you already own stay owned.",
-      "displayIconImageAssetId": 112782000935889,
-      "created": "2026-11-23T03:53:25.417Z",
-      "updated": "2026-11-24T14:55:49.072Z"
+      "displayName": "Magma Giga Skin",
+      "displayDescription": "Turns your Giganotosaurus into living volcanic rock: glowing lava seams and a heat aura. Cosmetic only. Apply it to a Giga Saddle.",
+      "displayIconImageAssetId": 73381514036180,
+      "created": "2026-11-23T03:53:15.421Z",
+      "updated": "2026-11-24T14:55:45.286Z"
+    },
+    {
+      "id": 2100440430,
+      "productId": 3737732067,
+      "name": "Frost Weapons Bundle",
+      "isForSale": true,
+      "price": 899,
+      "userBasePriceInRobux": 899,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 738939315,
+        "name": "Bad Wave Studios",
+        "deprecatedId": 11796409392
+      },
+      "displayName": "Frost Weapons Bundle",
+      "displayDescription": "Frost skins for 11 weapons: the Frost Ranged Set (with the Crossbow) and the Frost Melee Set. Skins you already own stay owned.",
+      "displayIconImageAssetId": 129642517723726,
+      "created": "2026-11-30T05:05:01.871Z",
+      "updated": "2026-11-30T05:05:01.871Z"
     },
     {
       "id": 2099297340,
@@ -592,12 +592,12 @@
       "updated": "2026-11-25T01:41:51.672Z"
     },
     {
-      "id": 2100440430,
-      "productId": 3737732067,
-      "name": "Frost Weapons Bundle",
+      "id": 2094126889,
+      "productId": 3735005034,
+      "name": "Magma Bundle",
       "isForSale": true,
-      "price": 899,
-      "userBasePriceInRobux": 899,
+      "price": 499,
+      "userBasePriceInRobux": 499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -606,11 +606,11 @@
         "name": "Bad Wave Studios",
         "deprecatedId": 11796409392
       },
-      "displayName": "Frost Weapons Bundle",
-      "displayDescription": "Frost skins for 11 weapons: the Frost Ranged Set (with the Crossbow) and the Frost Melee Set. Skins you already own stay owned.",
-      "displayIconImageAssetId": 129642517723726,
-      "created": "2026-11-30T05:05:01.871Z",
-      "updated": "2026-11-30T05:05:01.871Z"
+      "displayName": "Magma Bundle",
+      "displayDescription": "The Magma Rex and the Magma Giga skins: living volcanic rock with glowing lava seams and a heat aura. Cosmetic only. Skins you already own stay owned.",
+      "displayIconImageAssetId": 112782000935889,
+      "created": "2026-11-23T03:53:25.417Z",
+      "updated": "2026-11-24T14:55:49.072Z"
     },
     {
       "id": 2088321245,
@@ -781,27 +781,6 @@
       "updated": "2026-11-24T14:55:41.233Z"
     },
     {
-      "id": 2088069301,
-      "productId": 3731337025,
-      "name": "Trike Skeleton Skin",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 738939315,
-        "name": "Bad Wave Studios",
-        "deprecatedId": 11796409392
-      },
-      "displayName": "Trike Skeleton Skin",
-      "displayDescription": "Turns your Triceratops into an ivory skeleton. Cosmetic only. Apply it to a Trike Saddle.",
-      "displayIconImageAssetId": 94077777943678,
-      "created": "2026-11-14T18:09:30.342Z",
-      "updated": "2026-11-24T14:55:35.37Z"
-    },
-    {
       "id": 2092302771,
       "productId": 3734927173,
       "name": "Magma Rex Skin",
@@ -821,6 +800,48 @@
       "displayIconImageAssetId": 120483840822188,
       "created": "2026-11-22T23:47:53.013Z",
       "updated": "2026-11-24T14:55:44.282Z"
+    },
+    {
+      "id": 2088399250,
+      "productId": 3731336989,
+      "name": "Rex Skeleton Skin",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 738939315,
+        "name": "Bad Wave Studios",
+        "deprecatedId": 11796409392
+      },
+      "displayName": "Rex Skeleton Skin",
+      "displayDescription": "Turns your Rex into an ivory skeleton. Cosmetic only. Apply it to a Rex Saddle.",
+      "displayIconImageAssetId": 115046079236206,
+      "created": "2026-11-14T18:09:24.997Z",
+      "updated": "2026-11-24T14:54:47.458Z"
+    },
+    {
+      "id": 2088069301,
+      "productId": 3731337025,
+      "name": "Trike Skeleton Skin",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 738939315,
+        "name": "Bad Wave Studios",
+        "deprecatedId": 11796409392
+      },
+      "displayName": "Trike Skeleton Skin",
+      "displayDescription": "Turns your Triceratops into an ivory skeleton. Cosmetic only. Apply it to a Trike Saddle.",
+      "displayIconImageAssetId": 94077777943678,
+      "created": "2026-11-14T18:09:30.342Z",
+      "updated": "2026-11-24T14:55:35.37Z"
     },
     {
       "id": 2099780281,
@@ -865,27 +886,6 @@
       "updated": "2026-11-30T05:21:39.4Z"
     },
     {
-      "id": 2088399250,
-      "productId": 3731336989,
-      "name": "Rex Skeleton Skin",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 738939315,
-        "name": "Bad Wave Studios",
-        "deprecatedId": 11796409392
-      },
-      "displayName": "Rex Skeleton Skin",
-      "displayDescription": "Turns your Rex into an ivory skeleton. Cosmetic only. Apply it to a Rex Saddle.",
-      "displayIconImageAssetId": 115046079236206,
-      "created": "2026-11-14T18:09:24.997Z",
-      "updated": "2026-11-24T14:54:47.458Z"
-    },
-    {
       "id": 2101879571,
       "productId": 3737732085,
       "name": "Storm Ranged Set",
@@ -905,6 +905,27 @@
       "displayIconImageAssetId": 129902866960894,
       "created": "2026-11-30T05:05:06.243Z",
       "updated": "2026-11-30T05:05:06.243Z"
+    },
+    {
+      "id": 2088135228,
+      "productId": 3731337443,
+      "name": "Parasaur Tech Skin",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 738939315,
+        "name": "Bad Wave Studios",
+        "deprecatedId": 11796409392
+      },
+      "displayName": "Parasaur Tech Skin",
+      "displayDescription": "Dark metal panels with a glowing accent for your Parasaur. Cosmetic only. Apply it to a Parasaur Saddle.",
+      "displayIconImageAssetId": 93517944979783,
+      "created": "2026-11-14T18:10:20.743Z",
+      "updated": "2026-11-24T14:55:39.277Z"
     },
     {
       "id": 2101921618,
@@ -947,27 +968,6 @@
       "displayIconImageAssetId": 136671445098268,
       "created": "2026-11-30T05:04:54.273Z",
       "updated": "2026-11-30T05:21:40.231Z"
-    },
-    {
-      "id": 2088135228,
-      "productId": 3731337443,
-      "name": "Parasaur Tech Skin",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 738939315,
-        "name": "Bad Wave Studios",
-        "deprecatedId": 11796409392
-      },
-      "displayName": "Parasaur Tech Skin",
-      "displayDescription": "Dark metal panels with a glowing accent for your Parasaur. Cosmetic only. Apply it to a Parasaur Saddle.",
-      "displayIconImageAssetId": 93517944979783,
-      "created": "2026-11-14T18:10:20.743Z",
-      "updated": "2026-11-24T14:55:39.277Z"
     },
     {
       "id": 2099258350,
@@ -1205,27 +1205,6 @@
         "updated": "2026-11-26T04:22:41.12Z"
       },
       {
-        "id": 2093886737,
-        "productId": 3735005037,
-        "name": "Magma All Dinos",
-        "isForSale": true,
-        "price": 1999,
-        "userBasePriceInRobux": 1999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 738939315,
-          "name": "Bad Wave Studios",
-          "deprecatedId": 11796409392
-        },
-        "displayName": "Magma All Dinos",
-        "displayDescription": "The Magma skin for every tameable creature: living volcanic rock with glowing lava seams and a heat aura. Includes the Magma Rex and Magma Giga. Cosmetic only.",
-        "displayIconImageAssetId": 112794026169844,
-        "created": "2026-11-23T03:53:26.53Z",
-        "updated": "2026-11-24T14:55:50.247Z"
-      },
-      {
         "id": 2098196087,
         "productId": 3737450511,
         "name": "Obsidian Weapons Bundle",
@@ -1266,6 +1245,27 @@
         "displayIconImageAssetId": 93505923863824,
         "created": "2026-11-17T04:50:04.683Z",
         "updated": "2026-11-24T14:55:43.273Z"
+      },
+      {
+        "id": 2093886737,
+        "productId": 3735005037,
+        "name": "Magma All Dinos",
+        "isForSale": true,
+        "price": 1999,
+        "userBasePriceInRobux": 1999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 738939315,
+          "name": "Bad Wave Studios",
+          "deprecatedId": 11796409392
+        },
+        "displayName": "Magma All Dinos",
+        "displayDescription": "The Magma skin for every tameable creature: living volcanic rock with glowing lava seams and a heat aura. Includes the Magma Rex and Magma Giga. Cosmetic only.",
+        "displayIconImageAssetId": 112794026169844,
+        "created": "2026-11-23T03:53:26.53Z",
+        "updated": "2026-11-24T14:55:50.247Z"
       },
       {
         "id": 2097023509,
@@ -1394,27 +1394,6 @@
         "updated": "2026-11-24T14:55:48.126Z"
       },
       {
-        "id": 2099504501,
-        "productId": 3737732038,
-        "name": "Radiant Weapons Bundle",
-        "isForSale": true,
-        "price": 899,
-        "userBasePriceInRobux": 899,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 738939315,
-          "name": "Bad Wave Studios",
-          "deprecatedId": 11796409392
-        },
-        "displayName": "Radiant Weapons Bundle",
-        "displayDescription": "Radiant skins for 11 weapons: the Radiant Ranged Set (with the Crossbow) and the Radiant Melee Set. Skins you already own stay owned.",
-        "displayIconImageAssetId": 131633057460394,
-        "created": "2026-11-30T05:04:55.392Z",
-        "updated": "2026-11-30T05:21:07.202Z"
-      },
-      {
         "id": 2089611291,
         "productId": 3731337708,
         "name": "Argentavis Tech Skin",
@@ -1436,12 +1415,12 @@
         "updated": "2026-11-24T14:55:42.231Z"
       },
       {
-        "id": 2092614817,
-        "productId": 3735005009,
-        "name": "Magma Giga Skin",
+        "id": 2099504501,
+        "productId": 3737732038,
+        "name": "Radiant Weapons Bundle",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 899,
+        "userBasePriceInRobux": 899,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1450,11 +1429,11 @@
           "name": "Bad Wave Studios",
           "deprecatedId": 11796409392
         },
-        "displayName": "Magma Giga Skin",
-        "displayDescription": "Turns your Giganotosaurus into living volcanic rock: glowing lava seams and a heat aura. Cosmetic only. Apply it to a Giga Saddle.",
-        "displayIconImageAssetId": 73381514036180,
-        "created": "2026-11-23T03:53:15.421Z",
-        "updated": "2026-11-24T14:55:45.286Z"
+        "displayName": "Radiant Weapons Bundle",
+        "displayDescription": "Radiant skins for 11 weapons: the Radiant Ranged Set (with the Crossbow) and the Radiant Melee Set. Skins you already own stay owned.",
+        "displayIconImageAssetId": 131633057460394,
+        "created": "2026-11-30T05:04:55.392Z",
+        "updated": "2026-11-30T05:21:07.202Z"
       },
       {
         "id": 2089203282,
@@ -1478,12 +1457,12 @@
         "updated": "2026-11-24T14:55:38.321Z"
       },
       {
-        "id": 2094126889,
-        "productId": 3735005034,
-        "name": "Magma Bundle",
+        "id": 2092614817,
+        "productId": 3735005009,
+        "name": "Magma Giga Skin",
         "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1492,11 +1471,32 @@
           "name": "Bad Wave Studios",
           "deprecatedId": 11796409392
         },
-        "displayName": "Magma Bundle",
-        "displayDescription": "The Magma Rex and the Magma Giga skins: living volcanic rock with glowing lava seams and a heat aura. Cosmetic only. Skins you already own stay owned.",
-        "displayIconImageAssetId": 112782000935889,
-        "created": "2026-11-23T03:53:25.417Z",
-        "updated": "2026-11-24T14:55:49.072Z"
+        "displayName": "Magma Giga Skin",
+        "displayDescription": "Turns your Giganotosaurus into living volcanic rock: glowing lava seams and a heat aura. Cosmetic only. Apply it to a Giga Saddle.",
+        "displayIconImageAssetId": 73381514036180,
+        "created": "2026-11-23T03:53:15.421Z",
+        "updated": "2026-11-24T14:55:45.286Z"
+      },
+      {
+        "id": 2100440430,
+        "productId": 3737732067,
+        "name": "Frost Weapons Bundle",
+        "isForSale": true,
+        "price": 899,
+        "userBasePriceInRobux": 899,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 738939315,
+          "name": "Bad Wave Studios",
+          "deprecatedId": 11796409392
+        },
+        "displayName": "Frost Weapons Bundle",
+        "displayDescription": "Frost skins for 11 weapons: the Frost Ranged Set (with the Crossbow) and the Frost Melee Set. Skins you already own stay owned.",
+        "displayIconImageAssetId": 129642517723726,
+        "created": "2026-11-30T05:05:01.871Z",
+        "updated": "2026-11-30T05:05:01.871Z"
       },
       {
         "id": 2099297340,
@@ -1520,12 +1520,12 @@
         "updated": "2026-11-25T01:41:51.672Z"
       },
       {
-        "id": 2100440430,
-        "productId": 3737732067,
-        "name": "Frost Weapons Bundle",
+        "id": 2094126889,
+        "productId": 3735005034,
+        "name": "Magma Bundle",
         "isForSale": true,
-        "price": 899,
-        "userBasePriceInRobux": 899,
+        "price": 499,
+        "userBasePriceInRobux": 499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1534,11 +1534,11 @@
           "name": "Bad Wave Studios",
           "deprecatedId": 11796409392
         },
-        "displayName": "Frost Weapons Bundle",
-        "displayDescription": "Frost skins for 11 weapons: the Frost Ranged Set (with the Crossbow) and the Frost Melee Set. Skins you already own stay owned.",
-        "displayIconImageAssetId": 129642517723726,
-        "created": "2026-11-30T05:05:01.871Z",
-        "updated": "2026-11-30T05:05:01.871Z"
+        "displayName": "Magma Bundle",
+        "displayDescription": "The Magma Rex and the Magma Giga skins: living volcanic rock with glowing lava seams and a heat aura. Cosmetic only. Skins you already own stay owned.",
+        "displayIconImageAssetId": 112782000935889,
+        "created": "2026-11-23T03:53:25.417Z",
+        "updated": "2026-11-24T14:55:49.072Z"
       },
       {
         "id": 2088321245,
@@ -1709,27 +1709,6 @@
         "updated": "2026-11-24T14:55:41.233Z"
       },
       {
-        "id": 2088069301,
-        "productId": 3731337025,
-        "name": "Trike Skeleton Skin",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 738939315,
-          "name": "Bad Wave Studios",
-          "deprecatedId": 11796409392
-        },
-        "displayName": "Trike Skeleton Skin",
-        "displayDescription": "Turns your Triceratops into an ivory skeleton. Cosmetic only. Apply it to a Trike Saddle.",
-        "displayIconImageAssetId": 94077777943678,
-        "created": "2026-11-14T18:09:30.342Z",
-        "updated": "2026-11-24T14:55:35.37Z"
-      },
-      {
         "id": 2092302771,
         "productId": 3734927173,
         "name": "Magma Rex Skin",
@@ -1749,6 +1728,48 @@
         "displayIconImageAssetId": 120483840822188,
         "created": "2026-11-22T23:47:53.013Z",
         "updated": "2026-11-24T14:55:44.282Z"
+      },
+      {
+        "id": 2088399250,
+        "productId": 3731336989,
+        "name": "Rex Skeleton Skin",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 738939315,
+          "name": "Bad Wave Studios",
+          "deprecatedId": 11796409392
+        },
+        "displayName": "Rex Skeleton Skin",
+        "displayDescription": "Turns your Rex into an ivory skeleton. Cosmetic only. Apply it to a Rex Saddle.",
+        "displayIconImageAssetId": 115046079236206,
+        "created": "2026-11-14T18:09:24.997Z",
+        "updated": "2026-11-24T14:54:47.458Z"
+      },
+      {
+        "id": 2088069301,
+        "productId": 3731337025,
+        "name": "Trike Skeleton Skin",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 738939315,
+          "name": "Bad Wave Studios",
+          "deprecatedId": 11796409392
+        },
+        "displayName": "Trike Skeleton Skin",
+        "displayDescription": "Turns your Triceratops into an ivory skeleton. Cosmetic only. Apply it to a Trike Saddle.",
+        "displayIconImageAssetId": 94077777943678,
+        "created": "2026-11-14T18:09:30.342Z",
+        "updated": "2026-11-24T14:55:35.37Z"
       },
       {
         "id": 2099780281,
@@ -1793,27 +1814,6 @@
         "updated": "2026-11-30T05:21:39.4Z"
       },
       {
-        "id": 2088399250,
-        "productId": 3731336989,
-        "name": "Rex Skeleton Skin",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 738939315,
-          "name": "Bad Wave Studios",
-          "deprecatedId": 11796409392
-        },
-        "displayName": "Rex Skeleton Skin",
-        "displayDescription": "Turns your Rex into an ivory skeleton. Cosmetic only. Apply it to a Rex Saddle.",
-        "displayIconImageAssetId": 115046079236206,
-        "created": "2026-11-14T18:09:24.997Z",
-        "updated": "2026-11-24T14:54:47.458Z"
-      },
-      {
         "id": 2101879571,
         "productId": 3737732085,
         "name": "Storm Ranged Set",
@@ -1833,6 +1833,27 @@
         "displayIconImageAssetId": 129902866960894,
         "created": "2026-11-30T05:05:06.243Z",
         "updated": "2026-11-30T05:05:06.243Z"
+      },
+      {
+        "id": 2088135228,
+        "productId": 3731337443,
+        "name": "Parasaur Tech Skin",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 738939315,
+          "name": "Bad Wave Studios",
+          "deprecatedId": 11796409392
+        },
+        "displayName": "Parasaur Tech Skin",
+        "displayDescription": "Dark metal panels with a glowing accent for your Parasaur. Cosmetic only. Apply it to a Parasaur Saddle.",
+        "displayIconImageAssetId": 93517944979783,
+        "created": "2026-11-14T18:10:20.743Z",
+        "updated": "2026-11-24T14:55:39.277Z"
       },
       {
         "id": 2101921618,
@@ -1875,27 +1896,6 @@
         "displayIconImageAssetId": 136671445098268,
         "created": "2026-11-30T05:04:54.273Z",
         "updated": "2026-11-30T05:21:40.231Z"
-      },
-      {
-        "id": 2088135228,
-        "productId": 3731337443,
-        "name": "Parasaur Tech Skin",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 738939315,
-          "name": "Bad Wave Studios",
-          "deprecatedId": 11796409392
-        },
-        "displayName": "Parasaur Tech Skin",
-        "displayDescription": "Dark metal panels with a glowing accent for your Parasaur. Cosmetic only. Apply it to a Parasaur Saddle.",
-        "displayIconImageAssetId": 93517944979783,
-        "created": "2026-11-14T18:10:20.743Z",
-        "updated": "2026-11-24T14:55:39.277Z"
       },
       {
         "id": 2099258350,
