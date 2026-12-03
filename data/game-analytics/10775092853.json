@@ -1,59 +1,19 @@
 {
   "schema_version": 1,
   "universe_id": 10775092853,
-  "checked_at": "2026-12-03T20:38:03Z",
+  "checked_at": "2026-12-03T23:06:09Z",
   "chart_entry": {
     "universe_id": 10775092853,
     "name": "PRIMAL: Evolved (BETA 1.01)",
-    "playing": 5799,
+    "playing": 5650,
     "root_place_id": 125688046049749,
-    "creator": "Bad Wave Studios",
-    "visits": 1855681,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-39aaf397fcfb2a69293763035a133da6/150/150/Image/Png/noFilter",
-    "rank_change": 4,
-    "rank": 75
+    "rank_change": -4,
+    "rank": 79
   },
-  "robloxGame": {
-    "id": 10775092853,
-    "rootPlaceId": 125688046049749,
-    "name": "PRIMAL: Evolved (BETA 1.01)",
-    "description": "Beta for Primal: Evolved! Expect Bugs, Glitches, and imbalances. Check social link below on game page!",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 738939315,
-      "name": "Bad Wave Studios",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 5799,
-    "visits": 1855681,
-    "maxPlayers": 50,
-    "created": "2026-11-07T07:51:01.19Z",
-    "updated": "2026-12-03T16:56:04.201Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Survival",
-    "genre_l2": "",
-    "untranslated_genre_l1": "survival",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 16014,
-    "canonicalUrlPath": "/games/125688046049749/PRIMAL-Evolved",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10775092853,
@@ -69,47 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-39aaf397fcfb2a69293763035a133da6/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-07T07:51:01.19Z",
-      "updated": "2026-12-03T16:56:04.201Z",
-      "playing": 5842,
-      "visits": 1856625,
-      "favorites": 16021,
-      "likes": 5105,
-      "dislikes": 349,
-      "likeRatio": 93.6,
+      "updated": "2026-12-03T21:45:04.748Z",
+      "playing": 5754,
+      "visits": 1898437,
+      "favorites": 16277,
+      "likes": 5153,
+      "dislikes": 357,
+      "likeRatio": 93.5,
       "peak": 7605,
       "peakAt": 1795989600,
       "trackedSince": 1795788000,
       "estRevenue": {
-        "monthlyUsd": 24456,
-        "lowUsd": 9783,
-        "highUsd": 61141,
-        "monthlyRobux": 6435908,
-        "avgPlaying": 4477,
+        "monthlyUsd": 24512,
+        "lowUsd": 9805,
+        "highUsd": 61281,
+        "monthlyRobux": 6450606,
+        "avgPlaying": 4467,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9783,
-            "robux": 2574363,
+            "usd": 9805,
+            "robux": 2580243,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24456,
-            "robux": 6435908,
+            "usd": 24512,
+            "robux": 6450606,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61141,
-            "robux": 16089770,
+            "usd": 61281,
+            "robux": 16126516,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        5873,
-        6016,
-        6114,
-        6119,
-        6184,
         6351,
         6144,
         5880,
@@ -152,12 +107,24 @@
         5255,
         5577,
         5714,
-        5772
+        5772,
+        5939,
+        6058,
+        6028,
+        6061,
+        5639
       ],
       "url": "https://www.roblox.com/games/125688046049749",
-      "change1h": 4.3,
-      "change24h": -0.2,
+      "change1h": -4.5,
+      "change24h": -7,
       "updates": [
+        {
+          "ts": 1796333400,
+          "playing": 6058,
+          "before": 5587,
+          "after": 5955,
+          "pct": 6.6
+        },
         {
           "ts": 1796317200,
           "playing": 4657,
@@ -220,13 +187,6 @@
           "before": 3223,
           "after": 4645,
           "pct": 44.1
-        },
-        {
-          "ts": 1796043600,
-          "playing": 2411,
-          "before": 2000,
-          "after": 3223,
-          "pct": 61.1
         }
       ]
     }

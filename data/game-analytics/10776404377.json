@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776404377,
-  "checked_at": "2026-12-03T15:57:20Z",
+  "checked_at": "2026-12-03T23:03:24Z",
   "chart_entry": {
     "universe_id": 10776404377,
     "name": " [🔨] Block Building Sandbox [PLOTS]",
-    "playing": 13609,
+    "playing": 14885,
     "root_place_id": 80185241599008,
     "creator": "1 CCU Building Games",
-    "visits": 4209985,
+    "visits": 4502298,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7f6c59f2d005163b860dcb9e45e3a39b/150/150/Image/Png/noFilter",
-    "rank_change": -38,
-    "rank": 93
+    "rank_change": null,
+    "rank": 75
   },
   "robloxGame": null,
   "secondary": {
@@ -30,48 +30,41 @@
       "maxPlayers": 12,
       "created": "2026-11-13T18:49:44.38Z",
       "updated": "2026-12-02T23:25:16.901Z",
-      "playing": 13538,
-      "visits": 4213501,
-      "favorites": 400462,
-      "likes": 602,
-      "dislikes": 334,
+      "playing": 15058,
+      "visits": 4505098,
+      "favorites": 421980,
+      "likes": 652,
+      "dislikes": 362,
       "likeRatio": 64.3,
       "peak": 20549,
       "peakAt": 1796302800,
       "trackedSince": 1795986900,
       "estRevenue": {
-        "monthlyUsd": 24456,
-        "lowUsd": 9783,
-        "highUsd": 61141,
-        "monthlyRobux": 6435908,
-        "avgPlaying": 14768,
+        "monthlyUsd": 24512,
+        "lowUsd": 9805,
+        "highUsd": 61281,
+        "monthlyRobux": 6450606,
+        "avgPlaying": 14736,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9783,
-            "robux": 2574363,
+            "usd": 9805,
+            "robux": 2580243,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24456,
-            "robux": 6435908,
+            "usd": 24512,
+            "robux": 6450606,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61141,
-            "robux": 16089770,
+            "usd": 61281,
+            "robux": 16126516,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        19682,
-        20144,
-        19325,
-        17639,
-        15954,
-        14676,
-        13970,
         13762,
         13581,
         13431,
@@ -112,11 +105,18 @@
         17244,
         15637,
         14312,
-        13806
+        13806,
+        13426,
+        13613,
+        13598,
+        12597,
+        11494,
+        12165,
+        14885
       ],
       "url": "https://www.roblox.com/games/80185241599008",
-      "change1h": -9.1,
-      "change24h": -1.6,
+      "change1h": null,
+      "change24h": -3.6,
       "updates": [
         {
           "ts": 1796254200,
@@ -291,27 +291,6 @@
       "updated": "2026-11-13T22:09:53.586Z"
     },
     {
-      "id": 2087900652,
-      "productId": 3730989884,
-      "name": "Candy Pack",
-      "isForSale": true,
-      "price": 35,
-      "userBasePriceInRobux": 35,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1046311243,
-        "name": "1 CCU Building Games",
-        "deprecatedId": 11996260411
-      },
-      "displayName": "Candy Pack",
-      "displayDescription": "Candy canes, cookies, waffles, frosting, gumdrops, cotton candy, gingerbread, chocolate, mint, a lollipop and a cupcake.",
-      "displayIconImageAssetId": 104489820814697,
-      "created": "2026-11-13T22:04:00.34Z",
-      "updated": "2026-11-13T22:09:51.962Z"
-    },
-    {
       "id": 2089124635,
       "productId": 3730989791,
       "name": "Boombox",
@@ -331,6 +310,27 @@
       "displayIconImageAssetId": 128167159831246,
       "created": "2026-11-13T22:03:39.993Z",
       "updated": "2026-11-13T22:09:34.018Z"
+    },
+    {
+      "id": 2087900652,
+      "productId": 3730989884,
+      "name": "Candy Pack",
+      "isForSale": true,
+      "price": 35,
+      "userBasePriceInRobux": 35,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1046311243,
+        "name": "1 CCU Building Games",
+        "deprecatedId": 11996260411
+      },
+      "displayName": "Candy Pack",
+      "displayDescription": "Candy canes, cookies, waffles, frosting, gumdrops, cotton candy, gingerbread, chocolate, mint, a lollipop and a cupcake.",
+      "displayIconImageAssetId": 104489820814697,
+      "created": "2026-11-13T22:04:00.34Z",
+      "updated": "2026-11-13T22:09:51.962Z"
     },
     {
       "id": 2089520626,
@@ -396,27 +396,6 @@
       "updated": "2026-11-29T19:43:57.962Z"
     },
     {
-      "id": 2101789540,
-      "productId": 3737626646,
-      "name": "Rain Weather",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1046311243,
-        "name": "1 CCU Building Games",
-        "deprecatedId": 11996260411
-      },
-      "displayName": "Rain Weather",
-      "displayDescription": "Rain falls on your plot for everyone to see. Turn it on in My Plot.",
-      "displayIconImageAssetId": 131836225748022,
-      "created": "2026-11-29T19:16:40.734Z",
-      "updated": "2026-11-29T19:43:58.585Z"
-    },
-    {
       "id": 2089658904,
       "productId": 3731170473,
       "name": "Save Slot 3",
@@ -438,12 +417,12 @@
       "updated": "2026-11-14T18:00:16.278Z"
     },
     {
-      "id": 2089580640,
-      "productId": 3730997542,
-      "name": "Save Slot 10",
+      "id": 2101789540,
+      "productId": 3737626646,
+      "name": "Rain Weather",
       "isForSale": true,
-      "price": 85,
-      "userBasePriceInRobux": 85,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -452,11 +431,11 @@
         "name": "1 CCU Building Games",
         "deprecatedId": 11996260411
       },
-      "displayName": "Save Slot 10",
-      "displayDescription": "Unlocks map save slot 10 (needs slot 9).",
-      "displayIconImageAssetId": 108154075031333,
-      "created": "2026-11-13T22:33:24.16Z",
-      "updated": "2026-11-13T22:33:24.16Z"
+      "displayName": "Rain Weather",
+      "displayDescription": "Rain falls on your plot for everyone to see. Turn it on in My Plot.",
+      "displayIconImageAssetId": 131836225748022,
+      "created": "2026-11-29T19:16:40.734Z",
+      "updated": "2026-11-29T19:43:58.585Z"
     },
     {
       "id": 2088272631,
@@ -480,12 +459,12 @@
       "updated": "2026-11-13T22:33:02.327Z"
     },
     {
-      "id": 2088602650,
-      "productId": 3730997462,
-      "name": "Save Slot 7",
+      "id": 2089580640,
+      "productId": 3730997542,
+      "name": "Save Slot 10",
       "isForSale": true,
-      "price": 55,
-      "userBasePriceInRobux": 55,
+      "price": 85,
+      "userBasePriceInRobux": 85,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -494,11 +473,32 @@
         "name": "1 CCU Building Games",
         "deprecatedId": 11996260411
       },
-      "displayName": "Save Slot 7",
-      "displayDescription": "Unlocks map save slot 7 (needs slot 6).",
-      "displayIconImageAssetId": 109151250955953,
-      "created": "2026-11-13T22:33:05.289Z",
-      "updated": "2026-11-13T22:33:05.289Z"
+      "displayName": "Save Slot 10",
+      "displayDescription": "Unlocks map save slot 10 (needs slot 9).",
+      "displayIconImageAssetId": 108154075031333,
+      "created": "2026-11-13T22:33:24.16Z",
+      "updated": "2026-11-13T22:33:24.16Z"
+    },
+    {
+      "id": 2087882645,
+      "productId": 3730997456,
+      "name": "Save Slot 6",
+      "isForSale": true,
+      "price": 45,
+      "userBasePriceInRobux": 45,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1046311243,
+        "name": "1 CCU Building Games",
+        "deprecatedId": 11996260411
+      },
+      "displayName": "Save Slot 6",
+      "displayDescription": "Unlocks map save slot 6 (needs slot 5).",
+      "displayIconImageAssetId": 72532659024113,
+      "created": "2026-11-13T22:33:04.262Z",
+      "updated": "2026-11-13T22:33:04.262Z"
     },
     {
       "id": 2089964648,
@@ -522,12 +522,12 @@
       "updated": "2026-11-13T22:33:03.225Z"
     },
     {
-      "id": 2087882645,
-      "productId": 3730997456,
-      "name": "Save Slot 6",
+      "id": 2088602650,
+      "productId": 3730997462,
+      "name": "Save Slot 7",
       "isForSale": true,
-      "price": 45,
-      "userBasePriceInRobux": 45,
+      "price": 55,
+      "userBasePriceInRobux": 55,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -536,11 +536,11 @@
         "name": "1 CCU Building Games",
         "deprecatedId": 11996260411
       },
-      "displayName": "Save Slot 6",
-      "displayDescription": "Unlocks map save slot 6 (needs slot 5).",
-      "displayIconImageAssetId": 72532659024113,
-      "created": "2026-11-13T22:33:04.262Z",
-      "updated": "2026-11-13T22:33:04.262Z"
+      "displayName": "Save Slot 7",
+      "displayDescription": "Unlocks map save slot 7 (needs slot 6).",
+      "displayIconImageAssetId": 109151250955953,
+      "created": "2026-11-13T22:33:05.289Z",
+      "updated": "2026-11-13T22:33:05.289Z"
     },
     {
       "id": 2089178617,
@@ -757,27 +757,6 @@
         "updated": "2026-11-13T22:09:53.586Z"
       },
       {
-        "id": 2087900652,
-        "productId": 3730989884,
-        "name": "Candy Pack",
-        "isForSale": true,
-        "price": 35,
-        "userBasePriceInRobux": 35,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1046311243,
-          "name": "1 CCU Building Games",
-          "deprecatedId": 11996260411
-        },
-        "displayName": "Candy Pack",
-        "displayDescription": "Candy canes, cookies, waffles, frosting, gumdrops, cotton candy, gingerbread, chocolate, mint, a lollipop and a cupcake.",
-        "displayIconImageAssetId": 104489820814697,
-        "created": "2026-11-13T22:04:00.34Z",
-        "updated": "2026-11-13T22:09:51.962Z"
-      },
-      {
         "id": 2089124635,
         "productId": 3730989791,
         "name": "Boombox",
@@ -797,6 +776,27 @@
         "displayIconImageAssetId": 128167159831246,
         "created": "2026-11-13T22:03:39.993Z",
         "updated": "2026-11-13T22:09:34.018Z"
+      },
+      {
+        "id": 2087900652,
+        "productId": 3730989884,
+        "name": "Candy Pack",
+        "isForSale": true,
+        "price": 35,
+        "userBasePriceInRobux": 35,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1046311243,
+          "name": "1 CCU Building Games",
+          "deprecatedId": 11996260411
+        },
+        "displayName": "Candy Pack",
+        "displayDescription": "Candy canes, cookies, waffles, frosting, gumdrops, cotton candy, gingerbread, chocolate, mint, a lollipop and a cupcake.",
+        "displayIconImageAssetId": 104489820814697,
+        "created": "2026-11-13T22:04:00.34Z",
+        "updated": "2026-11-13T22:09:51.962Z"
       },
       {
         "id": 2089520626,
@@ -862,27 +862,6 @@
         "updated": "2026-11-29T19:43:57.962Z"
       },
       {
-        "id": 2101789540,
-        "productId": 3737626646,
-        "name": "Rain Weather",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1046311243,
-          "name": "1 CCU Building Games",
-          "deprecatedId": 11996260411
-        },
-        "displayName": "Rain Weather",
-        "displayDescription": "Rain falls on your plot for everyone to see. Turn it on in My Plot.",
-        "displayIconImageAssetId": 131836225748022,
-        "created": "2026-11-29T19:16:40.734Z",
-        "updated": "2026-11-29T19:43:58.585Z"
-      },
-      {
         "id": 2089658904,
         "productId": 3731170473,
         "name": "Save Slot 3",
@@ -904,12 +883,12 @@
         "updated": "2026-11-14T18:00:16.278Z"
       },
       {
-        "id": 2089580640,
-        "productId": 3730997542,
-        "name": "Save Slot 10",
+        "id": 2101789540,
+        "productId": 3737626646,
+        "name": "Rain Weather",
         "isForSale": true,
-        "price": 85,
-        "userBasePriceInRobux": 85,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -918,11 +897,11 @@
           "name": "1 CCU Building Games",
           "deprecatedId": 11996260411
         },
-        "displayName": "Save Slot 10",
-        "displayDescription": "Unlocks map save slot 10 (needs slot 9).",
-        "displayIconImageAssetId": 108154075031333,
-        "created": "2026-11-13T22:33:24.16Z",
-        "updated": "2026-11-13T22:33:24.16Z"
+        "displayName": "Rain Weather",
+        "displayDescription": "Rain falls on your plot for everyone to see. Turn it on in My Plot.",
+        "displayIconImageAssetId": 131836225748022,
+        "created": "2026-11-29T19:16:40.734Z",
+        "updated": "2026-11-29T19:43:58.585Z"
       },
       {
         "id": 2088272631,
@@ -946,12 +925,12 @@
         "updated": "2026-11-13T22:33:02.327Z"
       },
       {
-        "id": 2088602650,
-        "productId": 3730997462,
-        "name": "Save Slot 7",
+        "id": 2089580640,
+        "productId": 3730997542,
+        "name": "Save Slot 10",
         "isForSale": true,
-        "price": 55,
-        "userBasePriceInRobux": 55,
+        "price": 85,
+        "userBasePriceInRobux": 85,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -960,11 +939,32 @@
           "name": "1 CCU Building Games",
           "deprecatedId": 11996260411
         },
-        "displayName": "Save Slot 7",
-        "displayDescription": "Unlocks map save slot 7 (needs slot 6).",
-        "displayIconImageAssetId": 109151250955953,
-        "created": "2026-11-13T22:33:05.289Z",
-        "updated": "2026-11-13T22:33:05.289Z"
+        "displayName": "Save Slot 10",
+        "displayDescription": "Unlocks map save slot 10 (needs slot 9).",
+        "displayIconImageAssetId": 108154075031333,
+        "created": "2026-11-13T22:33:24.16Z",
+        "updated": "2026-11-13T22:33:24.16Z"
+      },
+      {
+        "id": 2087882645,
+        "productId": 3730997456,
+        "name": "Save Slot 6",
+        "isForSale": true,
+        "price": 45,
+        "userBasePriceInRobux": 45,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1046311243,
+          "name": "1 CCU Building Games",
+          "deprecatedId": 11996260411
+        },
+        "displayName": "Save Slot 6",
+        "displayDescription": "Unlocks map save slot 6 (needs slot 5).",
+        "displayIconImageAssetId": 72532659024113,
+        "created": "2026-11-13T22:33:04.262Z",
+        "updated": "2026-11-13T22:33:04.262Z"
       },
       {
         "id": 2089964648,
@@ -988,12 +988,12 @@
         "updated": "2026-11-13T22:33:03.225Z"
       },
       {
-        "id": 2087882645,
-        "productId": 3730997456,
-        "name": "Save Slot 6",
+        "id": 2088602650,
+        "productId": 3730997462,
+        "name": "Save Slot 7",
         "isForSale": true,
-        "price": 45,
-        "userBasePriceInRobux": 45,
+        "price": 55,
+        "userBasePriceInRobux": 55,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1002,11 +1002,11 @@
           "name": "1 CCU Building Games",
           "deprecatedId": 11996260411
         },
-        "displayName": "Save Slot 6",
-        "displayDescription": "Unlocks map save slot 6 (needs slot 5).",
-        "displayIconImageAssetId": 72532659024113,
-        "created": "2026-11-13T22:33:04.262Z",
-        "updated": "2026-11-13T22:33:04.262Z"
+        "displayName": "Save Slot 7",
+        "displayDescription": "Unlocks map save slot 7 (needs slot 6).",
+        "displayIconImageAssetId": 109151250955953,
+        "created": "2026-11-13T22:33:05.289Z",
+        "updated": "2026-11-13T22:33:05.289Z"
       },
       {
         "id": 2089178617,
