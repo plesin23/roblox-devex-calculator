@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10771524063,
-  "checked_at": "2026-12-03T12:44:49Z",
+  "checked_at": "2026-12-03T20:37:34Z",
   "chart_entry": {
     "universe_id": 10771524063,
     "name": "Shadow Legends [Beta]",
-    "playing": 13714,
+    "playing": 5846,
     "root_place_id": 129347988554907,
     "creator": "Polstra x Shadow Legends",
-    "visits": 2526944,
+    "visits": 2837461,
     "icon_url": "https://tr.rbxcdn.com/180DAY-63c0edecbc3504a5edae8bf135426cf5/150/150/Image/Png/noFilter",
-    "rank_change": 3,
-    "rank": 92
+    "rank_change": null,
+    "rank": 54
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10771524063,
+    "rootPlaceId": 129347988554907,
+    "name": "Shadow Legends [Beta]",
+    "description": "Fight through the story, gear up, and duel other players.\n\nEARLY BETA\nGame balancing is subject to change. Found a bug or have an idea? Send feedback with the Feedback button via update log.\n\nPC Controls\nA / D - Move\nW / Space - Jump\nS - Duck\nHold back - Block\nDouble tap forward - Dash\nDouble tap back - Flip back\nLeft Click / P - Punch\nRight Click / L - Kick\nQ - Throw\nE - Magic\n\nEdit controls in settings!\n\nPlay on mobile, PC and Console\nLike and favorite for more updates!\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 681439279,
+      "name": "Polstra x Shadow Legends",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 5846,
+    "visits": 2837461,
+    "maxPlayers": 10,
+    "created": "2026-10-17T15:53:50.168Z",
+    "updated": "2026-12-03T20:27:41.046Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 24709,
+    "canonicalUrlPath": "/games/129347988554907/Shadow-Legends",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10771524063,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-63c0edecbc3504a5edae8bf135426cf5/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-17T15:53:50.168Z",
-      "updated": "2026-12-03T11:55:51.641Z",
-      "playing": 13652,
-      "visits": 2530309,
-      "favorites": 22427,
-      "likes": 16562,
-      "dislikes": 1337,
+      "updated": "2026-12-03T20:27:41.046Z",
+      "playing": 5813,
+      "visits": 2839290,
+      "favorites": 24727,
+      "likes": 18558,
+      "dislikes": 1514,
       "likeRatio": 92.5,
       "peak": 13696,
       "peakAt": 1796216400,
@@ -44,7 +84,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 8595,
+        "avgPlaying": 8401,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,22 +105,6 @@
         }
       },
       "spark": [
-        13696,
-        13411,
-        12932,
-        11795,
-        10531,
-        9874,
-        9201,
-        9026,
-        8517,
-        8357,
-        7880,
-        7445,
-        7422,
-        6859,
-        6629,
-        6445,
         6375,
         6403,
         6789,
@@ -112,18 +136,48 @@
         11465,
         11954,
         12956,
-        13578
+        13578,
+        13448,
+        12963,
+        12086,
+        10599,
+        10060,
+        9096,
+        8704,
+        8360,
+        7879,
+        7714,
+        7475,
+        7034,
+        6752,
+        6297,
+        6080,
+        5858
       ],
       "url": "https://www.roblox.com/games/129347988554907",
-      "change1h": 8.9,
-      "change24h": 0.9,
+      "change1h": -3.9,
+      "change24h": -8.5,
       "updates": [
+        {
+          "ts": 1796321700,
+          "playing": 7218,
+          "before": 8297,
+          "after": 6362,
+          "pct": -23.3
+        },
+        {
+          "ts": 1796307300,
+          "playing": 11297,
+          "before": 12854,
+          "after": 8990,
+          "pct": -30.1
+        },
         {
           "ts": 1796294700,
           "playing": 11203,
           "before": 8986,
-          "after": 12578,
-          "pct": 40
+          "after": 12807,
+          "pct": 42.5
         },
         {
           "ts": 1796278500,
@@ -173,20 +227,6 @@
           "before": 2426,
           "after": 4525,
           "pct": 86.5
-        },
-        {
-          "ts": 1796011200,
-          "playing": 1131,
-          "before": 1190,
-          "after": 1860,
-          "pct": 56.3
-        },
-        {
-          "ts": 1795993200,
-          "playing": 1334,
-          "before": null,
-          "after": 1216,
-          "pct": null
         }
       ]
     }
@@ -235,27 +275,6 @@
       "updated": "2026-11-06T01:23:29.727Z"
     },
     {
-      "id": 2038143362,
-      "productId": 3719245144,
-      "name": "Double Exp",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 681439279,
-        "name": "Polstra x Shadow Legends",
-        "deprecatedId": 11826170923
-      },
-      "displayName": "Double Exp",
-      "displayDescription": "Every story fight pays twice the exp.",
-      "displayIconImageAssetId": 126947764049676,
-      "created": "2026-10-17T16:08:41.854Z",
-      "updated": "2026-10-19T02:06:06.789Z"
-    },
-    {
       "id": 2040422796,
       "productId": 3719245133,
       "name": "Double Coins",
@@ -275,6 +294,27 @@
       "displayIconImageAssetId": 85160182673468,
       "created": "2026-10-17T16:08:40.046Z",
       "updated": "2026-10-19T02:06:02.863Z"
+    },
+    {
+      "id": 2038143362,
+      "productId": 3719245144,
+      "name": "Double Exp",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 681439279,
+        "name": "Polstra x Shadow Legends",
+        "deprecatedId": 11826170923
+      },
+      "displayName": "Double Exp",
+      "displayDescription": "Every story fight pays twice the exp.",
+      "displayIconImageAssetId": 126947764049676,
+      "created": "2026-10-17T16:08:41.854Z",
+      "updated": "2026-10-19T02:06:06.789Z"
     },
     {
       "id": 2036265259,
@@ -344,27 +384,6 @@
         "updated": "2026-11-06T01:23:29.727Z"
       },
       {
-        "id": 2038143362,
-        "productId": 3719245144,
-        "name": "Double Exp",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 681439279,
-          "name": "Polstra x Shadow Legends",
-          "deprecatedId": 11826170923
-        },
-        "displayName": "Double Exp",
-        "displayDescription": "Every story fight pays twice the exp.",
-        "displayIconImageAssetId": 126947764049676,
-        "created": "2026-10-17T16:08:41.854Z",
-        "updated": "2026-10-19T02:06:06.789Z"
-      },
-      {
         "id": 2040422796,
         "productId": 3719245133,
         "name": "Double Coins",
@@ -384,6 +403,27 @@
         "displayIconImageAssetId": 85160182673468,
         "created": "2026-10-17T16:08:40.046Z",
         "updated": "2026-10-19T02:06:02.863Z"
+      },
+      {
+        "id": 2038143362,
+        "productId": 3719245144,
+        "name": "Double Exp",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 681439279,
+          "name": "Polstra x Shadow Legends",
+          "deprecatedId": 11826170923
+        },
+        "displayName": "Double Exp",
+        "displayDescription": "Every story fight pays twice the exp.",
+        "displayIconImageAssetId": 126947764049676,
+        "created": "2026-10-17T16:08:41.854Z",
+        "updated": "2026-10-19T02:06:06.789Z"
       },
       {
         "id": 2036265259,
