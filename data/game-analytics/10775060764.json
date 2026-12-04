@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10775060764,
-  "checked_at": "2026-12-03T23:04:20Z",
+  "checked_at": "2026-12-04T01:35:11Z",
   "chart_entry": {
     "universe_id": 10775060764,
     "name": "BODYWORN [ALPHA]",
-    "playing": 2321,
+    "playing": 1928,
     "root_place_id": 98178886298485,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c71209f4ffbc21910e4185ff552edad2/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 32
+    "rank_change": -2,
+    "rank": 34
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10775060764,
+    "rootPlaceId": 98178886298485,
+    "name": "BODYWORN [ALPHA]",
+    "description": "It looks like real bodycam footage. Except you're the one wearing it. 📹\n\nNo crosshair. No HUD. Just what your camera sees, and one wrong corner ends it. 💀\n\n🏠 CLEAR HOUSE: stack up with your squad and clear the house room by room. Some levels are pitch black. Fewer than 1 in 100 players have cleared all ten.\n⚔️ FREE FOR ALL: 4 minutes, first to 30 kills.\n🌲 HARDPOINT: 12v12 on Corrie Wood.\n🥊 1V1 and 2V2: first to 6 rounds.\n\nEarn Credits and build your rifle in the gunsmith: sights, lights, lasers. Night vision for the dark rooms.\n\nNew here? You get a free rifle and range training on day one.\n\n🛠️ Early access from a solo dev, updated almost every day. Tell me what to add with the FEEDBACK button in game.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 11775741550,
+      "name": "Jacata77",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 1924,
+    "visits": 3152319,
+    "maxPlayers": 8,
+    "created": "2026-11-07T03:21:16.626Z",
+    "updated": "2026-12-04T00:52:09.995Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 247490,
+    "canonicalUrlPath": "/games/98178886298485/BODYWORN",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10775060764,
@@ -29,47 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c71209f4ffbc21910e4185ff552edad2/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-07T03:21:16.626Z",
-      "updated": "2026-12-03T22:52:03.747Z",
-      "playing": 2276,
-      "visits": 3072414,
-      "favorites": 241808,
-      "likes": 2663,
-      "dislikes": 547,
-      "likeRatio": 83,
+      "updated": "2026-12-04T00:52:09.995Z",
+      "playing": 1889,
+      "visits": 3153626,
+      "favorites": 247585,
+      "likes": 2729,
+      "dislikes": 555,
+      "likeRatio": 83.1,
       "peak": 4935,
       "peakAt": 1796153400,
       "trackedSince": 1796018400,
       "estRevenue": {
-        "monthlyUsd": 20713,
-        "lowUsd": 8285,
-        "highUsd": 51784,
-        "monthlyRobux": 5450903,
-        "avgPlaying": 2252,
+        "monthlyUsd": 20523,
+        "lowUsd": 8209,
+        "highUsd": 51307,
+        "monthlyRobux": 5400757,
+        "avgPlaying": 2231,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 8285,
-            "robux": 2180361,
+            "usd": 8209,
+            "robux": 2160303,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 20713,
-            "robux": 5450903,
+            "usd": 20523,
+            "robux": 5400757,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 51784,
-            "robux": 13627258,
+            "usd": 51307,
+            "robux": 13501891,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2664,
-        2341,
-        2116,
-        2158,
-        2147,
         2080,
         2119,
         1975,
@@ -112,18 +147,30 @@
         2455,
         2336,
         2314,
-        2331
+        2331,
+        2400,
+        2251,
+        2002,
+        1873,
+        1924
       ],
       "url": "https://www.roblox.com/games/98178886298485",
-      "change1h": -2.6,
-      "change24h": -8.7,
+      "change1h": -5.6,
+      "change24h": -12,
       "updates": [
+        {
+          "ts": 1796342400,
+          "playing": 2251,
+          "before": 2401,
+          "after": 1937,
+          "pct": -19.3
+        },
         {
           "ts": 1796330700,
           "playing": 2659,
           "before": 3166,
-          "after": 2402,
-          "pct": -24.1
+          "after": 2401,
+          "pct": -24.2
         },
         {
           "ts": 1796319000,
@@ -180,13 +227,6 @@
           "before": 1298,
           "after": 1876,
           "pct": 44.5
-        },
-        {
-          "ts": 1796073300,
-          "playing": 958,
-          "before": 1111,
-          "after": 845,
-          "pct": -24
         }
       ]
     }

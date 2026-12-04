@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10764627709,
-  "checked_at": "2026-12-03T23:03:05Z",
+  "checked_at": "2026-12-04T01:33:27Z",
   "chart_entry": {
     "universe_id": 10764627709,
     "name": "Huss Valley [TEAMS]",
-    "playing": 16946,
+    "playing": 22325,
     "root_place_id": 107535308163741,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 46
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10764627709,
+    "rootPlaceId": 107535308163741,
+    "name": "Huss Valley [TEAMS]",
+    "description": "One Chaser. Everyone else has to make it across.\nGet caught and you're a Chaser too.\n\nWill you make it across... or will you fall? 👀\n\nThe HEAT is on! Carry CASH across the line to bank it, build your STARS, and survive the BOUNTY hunt!\n\n👍 Like & ⭐ Favorite for new maps!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 281831224,
+      "name": "Huss Valley Official",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 22211,
+    "visits": 336782037,
+    "maxPlayers": 30,
+    "created": "2026-08-31T16:39:36.989Z",
+    "updated": "2026-12-03T23:21:41.305Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 475159,
+    "canonicalUrlPath": "/games/107535308163741/Huss-Valley",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10764627709,
@@ -29,45 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-8e70fa6b45af4b292acb62cab1e84ada/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-08-31T16:39:36.989Z",
-      "updated": "2026-12-03T19:09:24.588Z",
-      "playing": 16956,
-      "visits": 336442351,
-      "favorites": 474751,
-      "likes": 277736,
-      "dislikes": 43122,
+      "updated": "2026-12-03T23:21:41.305Z",
+      "playing": 22211,
+      "visits": 336785641,
+      "favorites": 475162,
+      "likes": 277875,
+      "dislikes": 43158,
       "likeRatio": 86.6,
       "peak": 35871,
       "peakAt": 1795889700,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 272049,
-        "lowUsd": 163229,
-        "highUsd": 435279,
-        "monthlyRobux": 71591864,
-        "avgPlaying": 15736,
+        "monthlyUsd": 261114,
+        "lowUsd": 156669,
+        "highUsd": 417783,
+        "monthlyRobux": 68714325,
+        "avgPlaying": 15778,
         "basis": "Top Earning chart",
-        "earningRank": 52,
+        "earningRank": 54,
         "tiers": {
           "low": {
-            "usd": 163229,
-            "robux": 42955118
+            "usd": 156669,
+            "robux": 41228595
           },
           "typical": {
-            "usd": 272049,
-            "robux": 71591864
+            "usd": 261114,
+            "robux": 68714325
           },
           "high": {
-            "usd": 435279,
-            "robux": 114546982
+            "usd": 417783,
+            "robux": 109942920
           }
         }
       },
       "spark": [
-        17389,
-        19242,
-        21083,
-        21666,
-        22030,
         21419,
         20045,
         18515,
@@ -110,12 +145,24 @@
         16036,
         15966,
         16338,
-        16944
+        16944,
+        17871,
+        20424,
+        21640,
+        22272,
+        22296
       ],
       "url": "https://www.roblox.com/games/107535308163741",
-      "change1h": 6.2,
-      "change24h": 2.6,
+      "change1h": 2.6,
+      "change24h": 0.8,
       "updates": [
+        {
+          "ts": 1796340600,
+          "playing": 17871,
+          "before": 16537,
+          "after": 21303,
+          "pct": 28.8
+        },
         {
           "ts": 1796325300,
           "playing": 18414,
@@ -178,13 +225,6 @@
           "before": 19941,
           "after": 14980,
           "pct": -24.9
-        },
-        {
-          "ts": 1795640400,
-          "playing": 22341,
-          "before": 25205,
-          "after": 19375,
-          "pct": -23.1
         }
       ]
     }

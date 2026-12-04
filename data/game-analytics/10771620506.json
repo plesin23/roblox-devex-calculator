@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10771620506,
-  "checked_at": "2026-12-03T23:05:19Z",
+  "checked_at": "2026-12-04T01:36:11Z",
   "chart_entry": {
     "universe_id": 10771620506,
     "name": "[🔨 UPD] Build a Bank",
-    "playing": 5548,
+    "playing": 5166,
     "root_place_id": 76827275723724,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4c8f58a58c82b3300293b3b0c9764a62/150/150/Image/Png/noFilter",
-    "rank_change": 2,
+    "rank_change": 0,
     "rank": 45
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10771620506,
+    "rootPlaceId": 76827275723724,
+    "name": "[🔨 UPD] Build a Bank",
+    "description": "🎄 Christmas is here!\n\nStart with an empty lot. Build a bank worth billions. 🏦\n\n- 🎨 Design it your way with hundreds of customization options\n- 👔 Hire staff and serve customers\n- 🚚 Run supply trips with your own fleet\n- 🚨 Catch thieves before they reach your vault\n\nNew updates added often!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 11744696719,
+      "name": "AverageDevStudios",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 5168,
+    "visits": 2008283,
+    "maxPlayers": 6,
+    "created": "2026-10-18T02:05:40.154Z",
+    "updated": "2026-12-04T01:20:54.577Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Tycoon",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 26308,
+    "canonicalUrlPath": "/games/76827275723724/Build-a-Bank",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10771620506,
@@ -29,45 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4c8f58a58c82b3300293b3b0c9764a62/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-18T02:05:40.154Z",
-      "updated": "2026-12-03T06:32:37.872Z",
-      "playing": 5497,
-      "visits": 1983184,
-      "favorites": 26038,
-      "likes": 5370,
-      "dislikes": 1130,
-      "likeRatio": 82.6,
+      "updated": "2026-12-04T01:20:54.577Z",
+      "playing": 5175,
+      "visits": 2008984,
+      "favorites": 26316,
+      "likes": 5502,
+      "dislikes": 1141,
+      "likeRatio": 82.8,
       "peak": 7835,
       "peakAt": 1795962600,
       "trackedSince": 1795743900,
       "estRevenue": {
-        "monthlyUsd": 43640,
-        "lowUsd": 26184,
-        "highUsd": 69824,
-        "monthlyRobux": 11484141,
-        "avgPlaying": 5892,
+        "monthlyUsd": 49794,
+        "lowUsd": 29876,
+        "highUsd": 79670,
+        "monthlyRobux": 13103591,
+        "avgPlaying": 5931,
         "basis": "Top Earning chart",
-        "earningRank": 280,
+        "earningRank": 248,
         "tiers": {
           "low": {
-            "usd": 26184,
-            "robux": 6890485
+            "usd": 29876,
+            "robux": 7862155
           },
           "typical": {
-            "usd": 43640,
-            "robux": 11484141
+            "usd": 49794,
+            "robux": 13103591
           },
           "high": {
-            "usd": 69824,
-            "robux": 18374626
+            "usd": 79670,
+            "robux": 20965745
           }
         }
       },
       "spark": [
-        4777,
-        4638,
-        4695,
-        4904,
-        5013,
         5140,
         5177,
         5089,
@@ -110,12 +145,24 @@
         6418,
         6045,
         5732,
-        5564
+        5564,
+        5263,
+        5049,
+        5211,
+        5111,
+        5179
       ],
       "url": "https://www.roblox.com/games/76827275723724",
-      "change1h": -9.1,
-      "change24h": 11,
+      "change1h": -0.7,
+      "change24h": 3.2,
       "updates": [
+        {
+          "ts": 1796341500,
+          "playing": 5167,
+          "before": 6010,
+          "after": 5142,
+          "pct": -14.4
+        },
         {
           "ts": 1796274000,
           "playing": 4841,
@@ -178,13 +225,6 @@
           "before": 6924,
           "after": 6876,
           "pct": -0.7
-        },
-        {
-          "ts": 1796101200,
-          "playing": 4235,
-          "before": 4627,
-          "after": 4275,
-          "pct": -7.6
         }
       ]
     }

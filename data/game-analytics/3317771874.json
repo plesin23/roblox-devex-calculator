@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 3317771874,
-  "checked_at": "2026-12-03T23:01:33Z",
+  "checked_at": "2026-12-04T01:32:18Z",
   "chart_entry": {
     "universe_id": 3317771874,
     "name": "🧸 [SQUISHY] Pet Simulator 99! 🍡",
-    "playing": 108854,
+    "playing": 104131,
     "root_place_id": 8737899170,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c3a01fa4838e97d815ca5cda66472922/150/150/Image/Png/noFilter",
-    "rank_change": -4,
+    "rank_change": 0,
     "rank": 97
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 3317771874,
+    "rootPlaceId": 8737899170,
+    "name": "🧸 [SQUISHY] Pet Simulator 99! 🍡",
+    "description": "Create an army of the coolest pets! They will help you get RICH!\n\n✨ Currently 3,000+ pets to collect! 🐾\n\n🧡 Thanks for playing!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 3959677,
+      "name": "BIG Games Pets",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 104707,
+    "visits": 2738808408,
+    "maxPlayers": 10,
+    "created": "2022-02-05T13:30:02.357Z",
+    "updated": "2026-12-04T00:31:57.3Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Incremental Simulator",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 2241043,
+    "canonicalUrlPath": "/games/8737899170/Pet-Simulator-99",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 3317771874,
@@ -29,45 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c3a01fa4838e97d815ca5cda66472922/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2022-02-05T13:30:02.357Z",
-      "updated": "2026-12-03T17:15:32.579Z",
-      "playing": 108890,
-      "visits": 2738664012,
-      "favorites": 2240887,
-      "likes": 3086259,
-      "dislikes": 171613,
+      "updated": "2026-12-04T00:31:57.3Z",
+      "playing": 104707,
+      "visits": 2738808561,
+      "favorites": 2241043,
+      "likes": 3086278,
+      "dislikes": 171618,
       "likeRatio": 94.7,
       "peak": 192469,
       "peakAt": 1795923000,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 692994,
-        "lowUsd": 415796,
-        "highUsd": 1108790,
-        "monthlyRobux": 182366830,
-        "avgPlaying": 103375,
+        "monthlyUsd": 728938,
+        "lowUsd": 437363,
+        "highUsd": 1166301,
+        "monthlyRobux": 191825761,
+        "avgPlaying": 104610,
         "basis": "Top Earning chart",
-        "earningRank": 22,
+        "earningRank": 21,
         "tiers": {
           "low": {
-            "usd": 415796,
-            "robux": 109420098
+            "usd": 437363,
+            "robux": 115095457
           },
           "typical": {
-            "usd": 692994,
-            "robux": 182366830
+            "usd": 728938,
+            "robux": 191825761
           },
           "high": {
-            "usd": 1108790,
-            "robux": 291786928
+            "usd": 1166301,
+            "robux": 306921218
           }
         }
       },
       "spark": [
-        95184,
-        92316,
-        91482,
-        91163,
-        92791,
         92563,
         92376,
         92065,
@@ -110,12 +145,24 @@
         110733,
         110314,
         110022,
-        108890
+        108890,
+        106678,
+        103545,
+        100645,
+        104031,
+        104707
       ],
       "url": "https://www.roblox.com/games/8737899170",
-      "change1h": -1.3,
+      "change1h": 4,
       "change24h": 12.8,
       "updates": [
+        {
+          "ts": 1796343300,
+          "playing": 102021,
+          "before": 108604,
+          "after": 103287,
+          "pct": -4.9
+        },
         {
           "ts": 1796319000,
           "playing": 142742,
@@ -178,13 +225,6 @@
           "before": 58814,
           "after": 65978,
           "pct": 12.2
-        },
-        {
-          "ts": 1795737600,
-          "playing": 48438,
-          "before": 50105,
-          "after": 51674,
-          "pct": 3.1
         }
       ]
     }

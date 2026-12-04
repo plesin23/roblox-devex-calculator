@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10770730129,
-  "checked_at": "2026-11-29T15:08:37Z",
+  "checked_at": "2026-12-04T01:32:50Z",
   "chart_entry": {
     "universe_id": 10770730129,
     "name": "Ragdoll Soccer",
-    "playing": 63873,
+    "playing": 45479,
     "root_place_id": 106931373443671,
-    "creator": "",
-    "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-b6539785ded0939d70e08d7d69d7966a/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 24
+    "creator": "Ragdoll Athletics",
+    "visits": 112902201,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-1f6dfbce95cec84d2cadf1f7f334d31e/150/150/Image/Png/noFilter",
+    "rank_change": null,
+    "rank": 27
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770730129,
+    "rootPlaceId": 106931373443671,
+    "name": "Ragdoll Soccer",
+    "description": "Soccer physics engine\n\n- 4v4 quickplay\n- 8v8 pro servers with referees, yellow and red cards, offsides, VAR, extra time, and penalty kicks\n- 4v4 Clubs to climb your way to Division 1\n- 4v4 and 8v8 ranked mode to climb the leaderboards and become the best\n\nWe appreciate your patience while we work on improving our game as it's early in development!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 305006599,
+      "name": "Ragdoll Athletics",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 45479,
+    "visits": 112897904,
+    "maxPlayers": 8,
+    "created": "2026-10-13T22:05:15.803Z",
+    "updated": "2026-12-04T01:29:09.209Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Sports & Racing",
+    "genre_l2": "Sports",
+    "untranslated_genre_l1": "sports_and_racing",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 127456,
+    "canonicalUrlPath": "/games/106931373443671/Ragdoll-Soccer",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10770730129,
@@ -23,105 +63,114 @@
         "id": 305006599,
         "name": "Ragdoll Athletics",
         "type": "Group",
-        "verified": false
+        "verified": true
       },
       "genre": "Sports & Racing",
-      "icon": "https://tr.rbxcdn.com/180DAY-b6539785ded0939d70e08d7d69d7966a/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-1f6dfbce95cec84d2cadf1f7f334d31e/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-13T22:05:15.803Z",
-      "updated": "2026-11-29T14:16:46.721Z",
-      "playing": 64126,
-      "visits": 112624954,
-      "favorites": 126290,
-      "likes": 48085,
-      "dislikes": 17029,
-      "likeRatio": 73.8,
+      "updated": "2026-12-04T01:29:09.209Z",
+      "playing": 45479,
+      "visits": 112905177,
+      "favorites": 127472,
+      "likes": 49469,
+      "dislikes": 17076,
+      "likeRatio": 74.3,
       "peak": 81116,
       "peakAt": 1795374000,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 75549,
-        "lowUsd": 45330,
-        "highUsd": 120879,
-        "monthlyRobux": 19881377,
-        "avgPlaying": 56725,
-        "basis": "Top Earning chart",
-        "earningRank": 169,
+        "monthlyUsd": 24512,
+        "lowUsd": 9805,
+        "highUsd": 61281,
+        "monthlyRobux": 6450606,
+        "avgPlaying": 45479,
+        "basis": "now",
         "tiers": {
           "low": {
-            "usd": 45330,
-            "robux": 11928826
+            "usd": 9805,
+            "robux": 2580243,
+            "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 75549,
-            "robux": 19881377
+            "usd": 24512,
+            "robux": 6450606,
+            "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 120879,
-            "robux": 31810203
+            "usd": 61281,
+            "robux": 16126516,
+            "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        63235,
-        68687,
-        72518,
-        73706,
-        77957,
-        79415,
-        79428,
-        80082,
-        78502,
-        75382,
-        73604,
-        73773,
-        71787,
-        67355,
-        65268,
-        62763,
-        60640,
-        60575,
-        60796,
-        60286,
-        60600,
-        60196,
-        59326,
-        58646,
-        56496,
-        54368,
-        51976,
-        48070,
-        44617,
-        41386,
-        38397,
-        36540,
-        35233,
-        35228,
-        35873,
-        36564,
-        37890,
-        39443,
-        41505,
-        43710,
-        45833,
-        48423,
-        50834,
-        54457,
-        57315,
-        59490,
-        61809,
-        64042
+        71712,
+        72596,
+        75407,
+        79336,
+        79663,
+        80926,
+        78507,
+        77051,
+        73520,
+        72580,
+        73321,
+        70017,
+        66098,
+        64176,
+        61125,
+        60894,
+        60213,
+        60700,
+        60030,
+        61040,
+        59548,
+        59043,
+        57088,
+        55448,
+        53670,
+        50692,
+        45973,
+        43024,
+        39431,
+        37610,
+        35939,
+        35005,
+        35211,
+        36166,
+        37091,
+        38737,
+        40343,
+        42806,
+        44261,
+        47231,
+        49667,
+        52481,
+        55507,
+        58497,
+        60294,
+        62994,
+        29158,
+        45235
       ],
       "url": "https://www.roblox.com/games/106931373443671",
-      "change1h": 6.4,
-      "change24h": 4.5,
+      "change1h": null,
+      "change24h": null,
       "updates": [
+        {
+          "ts": 1796346000,
+          "playing": 29158,
+          "before": null,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1795961700,
           "playing": 60294,
           "before": 52181,
-          "after": null,
-          "pct": null
+          "after": 62948,
+          "pct": 20.6
         },
         {
           "ts": 1795946400,
@@ -178,13 +227,6 @@
           "before": 61121,
           "after": 48973,
           "pct": -19.9
-        },
-        {
-          "ts": 1795816800,
-          "playing": 69601,
-          "before": 75346,
-          "after": 62072,
-          "pct": -17.6
         }
       ]
     }
@@ -207,14 +249,14 @@
       },
       "displayName": "Legendary Bundle",
       "displayDescription": "Three Legendary items: the Cyborg face, the Viking Helmet and the Sniper emote.",
-      "displayIconImageAssetId": 108882016036089,
+      "displayIconImageAssetId": 74040037186934,
       "created": "2026-11-04T20:29:10.785Z",
-      "updated": "2026-11-05T00:20:51.996Z"
+      "updated": "2026-12-03T05:50:10.017Z"
     },
     {
       "id": 2071086666,
       "productId": 3728318161,
-      "name": "Siuuu Bundle",
+      "name": "Superstar Bundle",
       "isForSale": true,
       "price": 599,
       "userBasePriceInRobux": 599,
@@ -226,11 +268,11 @@
         "name": "Ragdoll Athletics",
         "deprecatedId": 11921324893
       },
-      "displayName": "Siuuu Bundle",
-      "displayDescription": "The Mythic Siuuu celebration, the Furious face and the Comb Over hairstyle.",
-      "displayIconImageAssetId": 101794912056008,
+      "displayName": "Superstar Bundle",
+      "displayDescription": "The Mythic Sky Landing celebration, the Furious face and the Comb Over hairstyle.",
+      "displayIconImageAssetId": 100583086952499,
       "created": "2026-11-04T20:29:17.187Z",
-      "updated": "2026-11-05T00:20:51.996Z"
+      "updated": "2026-12-03T06:31:05.839Z"
     },
     {
       "id": 2071848284,
@@ -248,10 +290,10 @@
         "deprecatedId": 11921324893
       },
       "displayName": "Starter Pack",
-      "displayDescription": "One time only: 500 coins (where coin purchases are offered), the Eye Black face, Shades and the Swagger emote.",
-      "displayIconImageAssetId": 85130747297499,
+      "displayDescription": "One time only: 500 coins (where coin purchases are offered), the Rosy face, Shades and the Swagger emote.",
+      "displayIconImageAssetId": 117823394552177,
       "created": "2026-11-04T20:28:58.198Z",
-      "updated": "2026-11-05T09:10:10.673Z"
+      "updated": "2026-12-03T20:41:00.516Z"
     },
     {
       "id": 2074089069,
@@ -270,9 +312,9 @@
       },
       "displayName": "Leo Bundle",
       "displayDescription": "The Mythic Sky Point celebration, the Overjoyed face and the Legendary Wonderkid hairstyle.",
-      "displayIconImageAssetId": 94952782993260,
+      "displayIconImageAssetId": 130881182598744,
       "created": "2026-11-07T00:09:13.169Z",
-      "updated": "2026-11-07T12:11:01.15Z"
+      "updated": "2026-12-03T05:50:12.601Z"
     },
     {
       "id": 2076243094,
@@ -291,9 +333,9 @@
       },
       "displayName": "Private 8v8 Servers",
       "displayDescription": "Open your own private 8v8 Pro server any time, as often as you like. Your friends see it in the 8v8 server browser and can join you, and anyone inside can invite more players.",
-      "displayIconImageAssetId": 140379242401298,
+      "displayIconImageAssetId": 129872298487756,
       "created": "2026-11-07T01:38:23.163Z",
-      "updated": "2026-11-07T12:10:51.027Z"
+      "updated": "2026-12-03T05:50:13.771Z"
     }
   ],
   "errors": [],
@@ -316,14 +358,14 @@
         },
         "displayName": "Legendary Bundle",
         "displayDescription": "Three Legendary items: the Cyborg face, the Viking Helmet and the Sniper emote.",
-        "displayIconImageAssetId": 108882016036089,
+        "displayIconImageAssetId": 74040037186934,
         "created": "2026-11-04T20:29:10.785Z",
-        "updated": "2026-11-05T00:20:51.996Z"
+        "updated": "2026-12-03T05:50:10.017Z"
       },
       {
         "id": 2071086666,
         "productId": 3728318161,
-        "name": "Siuuu Bundle",
+        "name": "Superstar Bundle",
         "isForSale": true,
         "price": 599,
         "userBasePriceInRobux": 599,
@@ -335,11 +377,11 @@
           "name": "Ragdoll Athletics",
           "deprecatedId": 11921324893
         },
-        "displayName": "Siuuu Bundle",
-        "displayDescription": "The Mythic Siuuu celebration, the Furious face and the Comb Over hairstyle.",
-        "displayIconImageAssetId": 101794912056008,
+        "displayName": "Superstar Bundle",
+        "displayDescription": "The Mythic Sky Landing celebration, the Furious face and the Comb Over hairstyle.",
+        "displayIconImageAssetId": 100583086952499,
         "created": "2026-11-04T20:29:17.187Z",
-        "updated": "2026-11-05T00:20:51.996Z"
+        "updated": "2026-12-03T06:31:05.839Z"
       },
       {
         "id": 2071848284,
@@ -357,10 +399,10 @@
           "deprecatedId": 11921324893
         },
         "displayName": "Starter Pack",
-        "displayDescription": "One time only: 500 coins (where coin purchases are offered), the Eye Black face, Shades and the Swagger emote.",
-        "displayIconImageAssetId": 85130747297499,
+        "displayDescription": "One time only: 500 coins (where coin purchases are offered), the Rosy face, Shades and the Swagger emote.",
+        "displayIconImageAssetId": 117823394552177,
         "created": "2026-11-04T20:28:58.198Z",
-        "updated": "2026-11-05T09:10:10.673Z"
+        "updated": "2026-12-03T20:41:00.516Z"
       },
       {
         "id": 2074089069,
@@ -379,9 +421,9 @@
         },
         "displayName": "Leo Bundle",
         "displayDescription": "The Mythic Sky Point celebration, the Overjoyed face and the Legendary Wonderkid hairstyle.",
-        "displayIconImageAssetId": 94952782993260,
+        "displayIconImageAssetId": 130881182598744,
         "created": "2026-11-07T00:09:13.169Z",
-        "updated": "2026-11-07T12:11:01.15Z"
+        "updated": "2026-12-03T05:50:12.601Z"
       },
       {
         "id": 2076243094,
@@ -400,9 +442,9 @@
         },
         "displayName": "Private 8v8 Servers",
         "displayDescription": "Open your own private 8v8 Pro server any time, as often as you like. Your friends see it in the 8v8 server browser and can join you, and anyone inside can invite more players.",
-        "displayIconImageAssetId": 140379242401298,
+        "displayIconImageAssetId": 129872298487756,
         "created": "2026-11-07T01:38:23.163Z",
-        "updated": "2026-11-07T12:10:51.027Z"
+        "updated": "2026-12-03T05:50:13.771Z"
       }
     ],
     "nextPageToken": ""

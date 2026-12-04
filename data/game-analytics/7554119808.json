@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 7554119808,
-  "checked_at": "2026-12-03T23:03:04Z",
+  "checked_at": "2026-12-04T01:33:51Z",
   "chart_entry": {
     "universe_id": 7554119808,
     "name": "🛍️ My Avatar!",
-    "playing": 17075,
+    "playing": 18625,
     "root_place_id": 75387700043737,
     "creator": "THINK DIFFERENT.",
-    "visits": 545231812,
+    "visits": 545472589,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6456e2461fc537a77f35c225493137b9/150/150/Image/Png/noFilter",
-    "rank_change": 14,
+    "rank_change": 0,
     "rank": 63
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 7554119808,
+    "rootPlaceId": 75387700043737,
+    "name": "🛍️ My Avatar!",
+    "description": "👍  New FREE point shop item at 92% Likes. Please Like the game! \n\nMy Avatar! lets you browse the entire Roblox catalog and build avatars for free, plus explore a wide range of community-made outfits.\n\n✨ Earn Points whenever you make purchases in-game.\n🛍️ Spend Points in our Point Store to claim 100+ Free accessories.\n✅ All purchases made in-game will be be added to your Roblox inventory & can be used in all games. \n\n🤝 Sign up to Roblox Plus within My Avatar and earn 1,000 Points!\n\nMore updates coming soon!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 35878697,
+      "name": "THINK DIFFERENT.",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 18625,
+    "visits": 545473566,
+    "maxPlayers": 28,
+    "created": "2025-04-17T15:46:01.82Z",
+    "updated": "2026-12-04T01:15:11.722Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "PlayerChoice",
+    "genre": "All",
+    "genre_l1": "Shopping",
+    "genre_l2": "Avatar Shopping",
+    "untranslated_genre_l1": "shopping",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 6339840,
+    "canonicalUrlPath": "/games/75387700043737/My-Avatar",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 7554119808,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6456e2461fc537a77f35c225493137b9/150/150/Image/Png/noFilter",
       "maxPlayers": 28,
       "created": "2025-04-17T15:46:01.82Z",
-      "updated": "2026-12-03T22:04:57.088Z",
-      "playing": 16984,
-      "visits": 545234719,
-      "favorites": 6338212,
-      "likes": 195014,
-      "dislikes": 18583,
+      "updated": "2026-12-04T01:15:11.722Z",
+      "playing": 18806,
+      "visits": 545476444,
+      "favorites": 6339871,
+      "likes": 195106,
+      "dislikes": 18585,
       "likeRatio": 91.3,
       "peak": 42016,
       "peakAt": 1795884300,
@@ -44,7 +84,7 @@
         "lowUsd": 9805,
         "highUsd": 61281,
         "monthlyRobux": 6450606,
-        "avgPlaying": 13944,
+        "avgPlaying": 13970,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +105,6 @@
         }
       },
       "spark": [
-        17049,
-        17177,
-        17586,
-        17957,
-        17711,
         17597,
         17330,
         16491,
@@ -112,18 +147,30 @@
         15396,
         16128,
         16454,
-        17075
+        17075,
+        17245,
+        17764,
+        18429,
+        18602,
+        18625
       ],
       "url": "https://www.roblox.com/games/75387700043737",
-      "change1h": 5.3,
-      "change24h": 3.1,
+      "change1h": 2,
+      "change24h": 6.2,
       "updates": [
+        {
+          "ts": 1796344200,
+          "playing": 18429,
+          "before": 16780,
+          "after": 18629,
+          "pct": 11
+        },
         {
           "ts": 1796331600,
           "playing": 15428,
           "before": 14596,
-          "after": 16128,
-          "pct": 10.5
+          "after": 16527,
+          "pct": 13.2
         },
         {
           "ts": 1796319000,
@@ -180,13 +227,6 @@
           "before": 13829,
           "after": 14010,
           "pct": 1.3
-        },
-        {
-          "ts": 1796209200,
-          "playing": 11169,
-          "before": 9458,
-          "after": 13829,
-          "pct": 46.2
         }
       ]
     }

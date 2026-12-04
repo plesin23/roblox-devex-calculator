@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10766972131,
-  "checked_at": "2026-12-03T23:01:47Z",
+  "checked_at": "2026-12-04T01:32:35Z",
   "chart_entry": {
     "universe_id": 10766972131,
     "name": "Throw Food For Animals",
-    "playing": 61727,
+    "playing": 61359,
     "root_place_id": 120219252362013,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-79118a90c31d115457979147133d5c3a/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 9
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10766972131,
+    "rootPlaceId": 120219252362013,
+    "name": "Throw Food For Animals",
+    "description": "🍖 Welcome to Throw Food for Animals!\n\nHow to Play:\n🥕 Throw food as far as you can\n🦁 Attract and collect animals from different areas\n💰 Earn money from your animals\n🍔 Buy better food to attract rarer animals\n💪 Train on pull-up stands to gain Throw Power\n🌍 Reach new areas with stronger and rarer animals",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 670988975,
+      "name": "Goofy Chupacabra",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 61809,
+    "visits": 567545167,
+    "maxPlayers": 5,
+    "created": "2026-09-18T21:29:29.437Z",
+    "updated": "2026-11-29T00:19:35.075Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Tycoon",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 520930,
+    "canonicalUrlPath": "/games/120219252362013/Throw-Food-For-Animals",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10766972131,
@@ -30,44 +70,39 @@
       "maxPlayers": 5,
       "created": "2026-09-18T21:29:29.437Z",
       "updated": "2026-11-29T00:19:35.075Z",
-      "playing": 61680,
-      "visits": 566907291,
-      "favorites": 520446,
-      "likes": 287470,
-      "dislikes": 18529,
+      "playing": 61809,
+      "visits": 567548066,
+      "favorites": 520930,
+      "likes": 287792,
+      "dislikes": 18557,
       "likeRatio": 93.9,
       "peak": 1769693,
       "peakAt": 1795876200,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 1830970,
-        "lowUsd": 1098582,
-        "highUsd": 2929552,
-        "monthlyRobux": 481834281,
-        "avgPlaying": 81315,
+        "monthlyUsd": 1632837,
+        "lowUsd": 979702,
+        "highUsd": 2612540,
+        "monthlyRobux": 429694014,
+        "avgPlaying": 81125,
         "basis": "Top Earning chart",
-        "earningRank": 9,
+        "earningRank": 10,
         "tiers": {
           "low": {
-            "usd": 1098582,
-            "robux": 289100569
+            "usd": 979702,
+            "robux": 257816408
           },
           "typical": {
-            "usd": 1830970,
-            "robux": 481834281
+            "usd": 1632837,
+            "robux": 429694014
           },
           "high": {
-            "usd": 2929552,
-            "robux": 770934850
+            "usd": 2612540,
+            "robux": 687510422
           }
         }
       },
       "spark": [
-        65286,
-        64139,
-        63905,
-        63724,
-        64902,
         65784,
         64979,
         63759,
@@ -110,11 +145,16 @@
         62127,
         61032,
         61525,
-        61680
+        61680,
+        60397,
+        59372,
+        59695,
+        60249,
+        61461
       ],
       "url": "https://www.roblox.com/games/120219252362013",
-      "change1h": 1.1,
-      "change24h": -6.7,
+      "change1h": 3.5,
+      "change24h": -4.8,
       "updates": [
         {
           "ts": 1795902300,
@@ -188,8 +228,8 @@
       "productId": 3715670062,
       "name": "x2 Training Power",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 175,
+      "userBasePriceInRobux": 175,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -202,7 +242,7 @@
       "displayDescription": "Double XP on every pull up, forever!",
       "displayIconImageAssetId": 106977197986933,
       "created": "2026-09-30T18:31:29.369Z",
-      "updated": "2026-11-03T16:45:36.523Z"
+      "updated": "2026-12-03T23:13:16.735Z"
     },
     {
       "id": 1998783910,
@@ -223,7 +263,7 @@
       "displayDescription": "Double cash from every animal, forever!",
       "displayIconImageAssetId": 135140921661507,
       "created": "2026-09-30T18:31:13.123Z",
-      "updated": "2026-11-03T16:45:43.443Z"
+      "updated": "2026-12-03T23:13:16.4Z"
     },
     {
       "id": 2105680937,
@@ -255,8 +295,8 @@
         "productId": 3715670062,
         "name": "x2 Training Power",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 175,
+        "userBasePriceInRobux": 175,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -269,7 +309,7 @@
         "displayDescription": "Double XP on every pull up, forever!",
         "displayIconImageAssetId": 106977197986933,
         "created": "2026-09-30T18:31:29.369Z",
-        "updated": "2026-11-03T16:45:36.523Z"
+        "updated": "2026-12-03T23:13:16.735Z"
       },
       {
         "id": 1998783910,
@@ -290,7 +330,7 @@
         "displayDescription": "Double cash from every animal, forever!",
         "displayIconImageAssetId": 135140921661507,
         "created": "2026-09-30T18:31:13.123Z",
-        "updated": "2026-11-03T16:45:43.443Z"
+        "updated": "2026-12-03T23:13:16.4Z"
       },
       {
         "id": 2105680937,

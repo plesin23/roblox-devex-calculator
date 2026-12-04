@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10770449429,
-  "checked_at": "2026-12-03T23:06:32Z",
+  "checked_at": "2026-12-04T01:37:25Z",
   "chart_entry": {
     "universe_id": 10770449429,
     "name": "Puzzle Game [350+]",
-    "playing": 6904,
+    "playing": 5187,
     "root_place_id": 128759181646981,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-64e4bbe258acd1b14948751c7a2931bd/150/150/Image/Png/noFilter",
-    "rank_change": null,
+    "rank_change": 0,
     "rank": 92
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770449429,
+    "rootPlaceId": 128759181646981,
+    "name": "Puzzle Game [350+]",
+    "description": "Can you beat every puzzle game out there? 🧠\n\n\nThere's over 350+ puzzles to complete, each getting harder as you reach the end 🏆",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 571765126,
+      "name": "Bigger Cat Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 5132,
+    "visits": 8120043,
+    "maxPlayers": 20,
+    "created": "2026-10-11T22:42:46.563Z",
+    "updated": "2026-12-04T01:16:59.291Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Puzzle",
+    "genre_l2": "",
+    "untranslated_genre_l1": "puzzle",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 349170,
+    "canonicalUrlPath": "/games/128759181646981/Puzzle-Game",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10770449429,
@@ -29,13 +69,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-64e4bbe258acd1b14948751c7a2931bd/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-10-11T22:42:46.563Z",
-      "updated": "2026-12-03T23:04:29.539Z",
-      "playing": 7000,
-      "visits": 8041921,
-      "favorites": 344752,
-      "likes": 2596,
-      "dislikes": 2640,
-      "likeRatio": 49.6,
+      "updated": "2026-12-04T01:16:59.291Z",
+      "playing": 5107,
+      "visits": 8122572,
+      "favorites": 349305,
+      "likes": 2626,
+      "dislikes": 2660,
+      "likeRatio": 49.7,
       "peak": 8877,
       "peakAt": 1796324400,
       "trackedSince": 1795315500,
@@ -44,7 +84,7 @@
         "lowUsd": 9805,
         "highUsd": 61281,
         "monthlyRobux": 6450606,
-        "avgPlaying": 5845,
+        "avgPlaying": 5759,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +105,6 @@
         }
       },
       "spark": [
-        7327,
-        7876,
-        7525,
-        7190,
-        6529,
         6892,
         7180,
         6620,
@@ -112,18 +147,30 @@
         6578,
         6476,
         6514,
-        7054
+        7054,
+        6577,
+        5765,
+        5728,
+        5493,
+        5132
       ],
       "url": "https://www.roblox.com/games/128759181646981",
-      "change1h": 8.1,
-      "change24h": null,
+      "change1h": -10.8,
+      "change24h": -22.9,
       "updates": [
+        {
+          "ts": 1796346000,
+          "playing": 5493,
+          "before": 6300,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796334300,
           "playing": 6457,
           "before": 7828,
-          "after": 6665,
-          "pct": -14.9
+          "after": 6300,
+          "pct": -19.5
         },
         {
           "ts": 1796265900,
@@ -178,13 +225,6 @@
           "ts": 1796069700,
           "playing": 3965,
           "before": 4459,
-          "after": null,
-          "pct": null
-        },
-        {
-          "ts": 1796033700,
-          "playing": 1878,
-          "before": null,
           "after": null,
           "pct": null
         }

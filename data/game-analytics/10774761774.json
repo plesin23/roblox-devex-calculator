@@ -1,24 +1,64 @@
 {
   "schema_version": 1,
   "universe_id": 10774761774,
-  "checked_at": "2026-12-03T23:05:24Z",
+  "checked_at": "2026-12-04T01:36:14Z",
   "chart_entry": {
     "universe_id": 10774761774,
-    "name": "[UPD] Relaxing Nature Obby",
-    "playing": 4318,
+    "name": "Relaxing Nature Obby",
+    "playing": 3885,
     "root_place_id": 73535452172577,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-43453449bd897f60cc29ef92092668e0/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 48
+    "icon_url": "https://tr.rbxcdn.com/180DAY-cf687f1303aa3ec254667426d8f63370/150/150/Image/Png/noFilter",
+    "rank_change": 1,
+    "rank": 47
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10774761774,
+    "rootPlaceId": 73535452172577,
+    "name": "Relaxing Nature Obby",
+    "description": "✨ Jump across satisfying blocks and explore beautiful worlds.\n🎧 Put on your headphones and enjoy calming ASMR sounds.\n🌸 Travel through peaceful forests, snowy mountains, and dreamy sunsets.\n👟 Bring your friends and see how far you can go!\n\n💚 Relax, jump, and enjoy the journey.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 424968564,
+      "name": "ASMR Jumps",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3858,
+    "visits": 4168922,
+    "maxPlayers": 60,
+    "created": "2026-11-05T05:19:50.768Z",
+    "updated": "2026-12-03T23:59:27.169Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Obby & Platformer",
+    "genre_l2": "",
+    "untranslated_genre_l1": "obby_and_platformer",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 32478,
+    "canonicalUrlPath": "/games/73535452172577/Relaxing-Nature-Obby",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10774761774,
       "placeId": 73535452172577,
-      "name": "[UPD] Relaxing Nature Obby",
+      "name": "Relaxing Nature Obby",
       "creator": {
         "id": 424968564,
         "name": "ASMR Jumps",
@@ -26,16 +66,16 @@
         "verified": false
       },
       "genre": "Obby & Platformer",
-      "icon": "https://tr.rbxcdn.com/180DAY-43453449bd897f60cc29ef92092668e0/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-cf687f1303aa3ec254667426d8f63370/150/150/Image/Png/noFilter",
       "maxPlayers": 60,
       "created": "2026-11-05T05:19:50.768Z",
-      "updated": "2026-12-03T13:10:44.875Z",
-      "playing": 4282,
-      "visits": 4099893,
-      "favorites": 32180,
-      "likes": 6532,
-      "dislikes": 1681,
-      "likeRatio": 79.5,
+      "updated": "2026-12-03T23:59:27.169Z",
+      "playing": 3897,
+      "visits": 4171226,
+      "favorites": 32488,
+      "likes": 6628,
+      "dislikes": 1697,
+      "likeRatio": 79.6,
       "peak": 5431,
       "peakAt": 1795981500,
       "trackedSince": 1795808700,
@@ -44,7 +84,7 @@
         "lowUsd": 9805,
         "highUsd": 61281,
         "monthlyRobux": 6450606,
-        "avgPlaying": 4099,
+        "avgPlaying": 4059,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +105,6 @@
         }
       },
       "spark": [
-        4920,
-        4569,
-        3986,
-        3953,
-        4130,
         4027,
         3876,
         3673,
@@ -112,12 +147,24 @@
         4276,
         4390,
         4321,
-        4346
+        4346,
+        4195,
+        3909,
+        3711,
+        3789,
+        3893
       ],
       "url": "https://www.roblox.com/games/73535452172577",
-      "change1h": -2.5,
-      "change24h": -11.9,
+      "change1h": 5,
+      "change24h": -5.6,
       "updates": [
+        {
+          "ts": 1796342400,
+          "playing": 3909,
+          "before": 4321,
+          "after": 3779,
+          "pct": -12.5
+        },
         {
           "ts": 1796303700,
           "playing": 4982,
@@ -180,13 +227,6 @@
           "before": 4485,
           "after": 4532,
           "pct": 1.1
-        },
-        {
-          "ts": 1796125500,
-          "playing": 3984,
-          "before": 3285,
-          "after": 4230,
-          "pct": 28.8
         }
       ]
     }
