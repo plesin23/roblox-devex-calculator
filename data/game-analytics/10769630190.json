@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10769630190,
-  "checked_at": "2026-12-04T22:18:54Z",
+  "checked_at": "2026-12-04T23:22:54Z",
   "chart_entry": {
     "universe_id": 10769630190,
     "name": "Create Swords!",
-    "playing": 8180,
+    "playing": 7483,
     "root_place_id": 93453899201090,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-b694ac0049770476a38271494b0c1fff/150/150/Image/Png/noFilter",
     "rank_change": -1,
-    "rank": 34
+    "rank": 35
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-b694ac0049770476a38271494b0c1fff/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-06T15:43:08.464Z",
-      "updated": "2026-12-04T22:13:28.285Z",
-      "playing": 7707,
-      "visits": 2005954,
-      "favorites": 183427,
-      "likes": 4294,
-      "dislikes": 978,
-      "likeRatio": 81.4,
+      "updated": "2026-12-04T23:18:27.608Z",
+      "playing": 7373,
+      "visits": 2026690,
+      "favorites": 185224,
+      "likes": 4345,
+      "dislikes": 982,
+      "likeRatio": 81.6,
       "peak": 8203,
       "peakAt": 1796422500,
       "trackedSince": 1796061600,
@@ -44,7 +44,7 @@
         "lowUsd": 22958,
         "highUsd": 61221,
         "monthlyRobux": 10069304,
-        "avgPlaying": 6135,
+        "avgPlaying": 6164,
         "basis": "Top Earning chart",
         "earningRank": 316,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        7234,
-        6576,
         5740,
         5568,
         5629,
@@ -110,18 +108,27 @@
         7848,
         7879,
         8111,
-        8203
+        8203,
+        7788,
+        7672
       ],
       "url": "https://www.roblox.com/games/93453899201090",
-      "change1h": -2.2,
-      "change24h": 5,
+      "change1h": -6.6,
+      "change24h": 19.3,
       "updates": [
+        {
+          "ts": 1796426100,
+          "playing": 7672,
+          "before": 7901,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796414400,
           "playing": 7539,
           "before": 7654,
-          "after": 7920,
-          "pct": 3.5
+          "after": 7901,
+          "pct": 3.2
         },
         {
           "ts": 1796402700,
@@ -178,13 +185,6 @@
           "before": 7232,
           "after": 5804,
           "pct": -19.7
-        },
-        {
-          "ts": 1796221800,
-          "playing": 6838,
-          "before": 5621,
-          "after": 7269,
-          "pct": 29.3
         }
       ]
     }
@@ -524,7 +524,7 @@
       "displayDescription": "Hands-free Masterworks training! Auto-slices rounds at max score, auto-loops rounds, and optionally auto-feeds your chosen Infusion until 5 stars or out of energy.",
       "displayIconImageAssetId": 125497764883858,
       "created": "2026-12-03T03:53:38.974Z",
-      "updated": "2026-12-04T20:52:08.888Z"
+      "updated": "2026-12-04T22:20:48.887Z"
     },
     {
       "id": 2109442600,
@@ -545,7 +545,7 @@
       "displayDescription": "Permanently doubles all Masterworks Mastery XP earned from training rounds and Blade Infusions.",
       "displayIconImageAssetId": 119142506135362,
       "created": "2026-12-03T03:53:34.304Z",
-      "updated": "2026-12-04T20:52:08.58Z"
+      "updated": "2026-12-04T22:20:49.254Z"
     },
     {
       "id": 2107805746,
@@ -566,7 +566,7 @@
       "displayDescription": "5x max Masterworks Training Energy and 5x faster energy regeneration! Train nonstop and get 5x more out of every Energy Refill.",
       "displayIconImageAssetId": 116780714063596,
       "created": "2026-12-03T03:53:29.618Z",
-      "updated": "2026-12-04T20:52:08.137Z"
+      "updated": "2026-12-04T22:20:49.598Z"
     },
     {
       "id": 2105316062,
@@ -587,7 +587,7 @@
       "displayDescription": "5x faster Masterworks timers! Cuts Soul Forge rest and Masterwork prep times by 80% — stacks with Fast Forge for 10x speed (90% off!).",
       "displayIconImageAssetId": 120840116011001,
       "created": "2026-12-03T03:53:25.841Z",
-      "updated": "2026-12-04T20:52:07.775Z"
+      "updated": "2026-12-04T22:20:49.937Z"
     },
     {
       "id": 2109262628,
@@ -608,7 +608,7 @@
       "displayDescription": "2x faster Masterworks timers! Cuts Soul Forge rest and Masterwork prep times in half (stacks with Hyper Forge for 90% off).",
       "displayIconImageAssetId": 126228775573415,
       "created": "2026-12-03T03:52:50.261Z",
-      "updated": "2026-12-04T20:52:07.5Z"
+      "updated": "2026-12-04T22:20:50.293Z"
     },
     {
       "id": 2107756652,
@@ -1494,7 +1494,7 @@
         "displayDescription": "Hands-free Masterworks training! Auto-slices rounds at max score, auto-loops rounds, and optionally auto-feeds your chosen Infusion until 5 stars or out of energy.",
         "displayIconImageAssetId": 125497764883858,
         "created": "2026-12-03T03:53:38.974Z",
-        "updated": "2026-12-04T20:52:08.888Z"
+        "updated": "2026-12-04T22:20:48.887Z"
       },
       {
         "id": 2109442600,
@@ -1515,7 +1515,7 @@
         "displayDescription": "Permanently doubles all Masterworks Mastery XP earned from training rounds and Blade Infusions.",
         "displayIconImageAssetId": 119142506135362,
         "created": "2026-12-03T03:53:34.304Z",
-        "updated": "2026-12-04T20:52:08.58Z"
+        "updated": "2026-12-04T22:20:49.254Z"
       },
       {
         "id": 2107805746,
@@ -1536,7 +1536,7 @@
         "displayDescription": "5x max Masterworks Training Energy and 5x faster energy regeneration! Train nonstop and get 5x more out of every Energy Refill.",
         "displayIconImageAssetId": 116780714063596,
         "created": "2026-12-03T03:53:29.618Z",
-        "updated": "2026-12-04T20:52:08.137Z"
+        "updated": "2026-12-04T22:20:49.598Z"
       },
       {
         "id": 2105316062,
@@ -1557,7 +1557,7 @@
         "displayDescription": "5x faster Masterworks timers! Cuts Soul Forge rest and Masterwork prep times by 80% — stacks with Fast Forge for 10x speed (90% off!).",
         "displayIconImageAssetId": 120840116011001,
         "created": "2026-12-03T03:53:25.841Z",
-        "updated": "2026-12-04T20:52:07.775Z"
+        "updated": "2026-12-04T22:20:49.937Z"
       },
       {
         "id": 2109262628,
@@ -1578,7 +1578,7 @@
         "displayDescription": "2x faster Masterworks timers! Cuts Soul Forge rest and Masterwork prep times in half (stacks with Hyper Forge for 90% off).",
         "displayIconImageAssetId": 126228775573415,
         "created": "2026-12-03T03:52:50.261Z",
-        "updated": "2026-12-04T20:52:07.5Z"
+        "updated": "2026-12-04T22:20:50.293Z"
       },
       {
         "id": 2107756652,

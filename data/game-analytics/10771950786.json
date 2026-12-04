@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10771950786,
-  "checked_at": "2026-12-04T22:20:09Z",
+  "checked_at": "2026-12-04T23:24:10Z",
   "chart_entry": {
     "universe_id": 10771950786,
     "name": "[W6] +1 Samurai Adventure",
-    "playing": 3744,
+    "playing": 3788,
     "root_place_id": 120076752101491,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-231706dca13b21efd569b5d0e86cfdef/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 89
+    "rank_change": 1,
+    "rank": 88
   },
   "robloxGame": null,
   "secondary": {
@@ -29,11 +29,11 @@
       "icon": "https://tr.rbxcdn.com/180DAY-231706dca13b21efd569b5d0e86cfdef/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-19T17:33:28.402Z",
-      "updated": "2026-12-04T22:06:45.732Z",
+      "updated": "2026-12-04T23:19:57.574Z",
       "playing": 3773,
-      "visits": 3001465,
-      "favorites": 13759,
-      "likes": 3649,
+      "visits": 3011000,
+      "favorites": 13799,
+      "likes": 3660,
       "dislikes": 239,
       "likeRatio": 93.9,
       "peak": 8571,
@@ -44,7 +44,7 @@
         "lowUsd": 9873,
         "highUsd": 61703,
         "monthlyRobux": 6495091,
-        "avgPlaying": 5601,
+        "avgPlaying": 5588,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        4135,
-        4079,
         3646,
         3861,
         4268,
@@ -112,18 +110,20 @@
         4073,
         3885,
         3778,
-        3746
+        3746,
+        3814,
+        3806
       ],
       "url": "https://www.roblox.com/games/120076752101491",
-      "change1h": -2.9,
-      "change24h": -11,
+      "change1h": -1.1,
+      "change24h": -2.2,
       "updates": [
         {
           "ts": 1796418000,
           "playing": 3925,
           "before": 4757,
-          "after": 3790,
-          "pct": -20.3
+          "after": 3807,
+          "pct": -20
         },
         {
           "ts": 1796406300,
@@ -1031,6 +1031,48 @@
       "displayIconImageAssetId": 124328468330393,
       "created": "2026-11-15T10:09:02.628Z",
       "updated": "2026-11-16T14:39:21.192Z"
+    },
+    {
+      "id": 2110893373,
+      "productId": 3739788686,
+      "name": "2x Loot Drop",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 610928252,
+        "name": "FightClub Studio",
+        "deprecatedId": 11537952036
+      },
+      "displayName": "2x Loot Drop",
+      "displayDescription": "Doubles the chances of getting rewards from bosses, enemies, chests and other activities!",
+      "displayIconImageAssetId": 101689169355759,
+      "created": "2026-12-04T22:54:50.527Z",
+      "updated": "2026-12-04T22:54:50.527Z"
+    },
+    {
+      "id": 2108737297,
+      "productId": 3739788648,
+      "name": "Auto Hatch",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 610928252,
+        "name": "FightClub Studio",
+        "deprecatedId": 11537952036
+      },
+      "displayName": "Auto Hatch",
+      "displayDescription": "Hatch eggs automatically! Turn on AUTO at an egg and it keeps opening, again and again, with no clicks.",
+      "displayIconImageAssetId": 87010556740145,
+      "created": "2026-12-04T22:54:45.54Z",
+      "updated": "2026-12-04T22:54:45.54Z"
     },
     {
       "id": 2110815187,
@@ -2022,6 +2064,48 @@
         "displayIconImageAssetId": 124328468330393,
         "created": "2026-11-15T10:09:02.628Z",
         "updated": "2026-11-16T14:39:21.192Z"
+      },
+      {
+        "id": 2110893373,
+        "productId": 3739788686,
+        "name": "2x Loot Drop",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 610928252,
+          "name": "FightClub Studio",
+          "deprecatedId": 11537952036
+        },
+        "displayName": "2x Loot Drop",
+        "displayDescription": "Doubles the chances of getting rewards from bosses, enemies, chests and other activities!",
+        "displayIconImageAssetId": 101689169355759,
+        "created": "2026-12-04T22:54:50.527Z",
+        "updated": "2026-12-04T22:54:50.527Z"
+      },
+      {
+        "id": 2108737297,
+        "productId": 3739788648,
+        "name": "Auto Hatch",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 610928252,
+          "name": "FightClub Studio",
+          "deprecatedId": 11537952036
+        },
+        "displayName": "Auto Hatch",
+        "displayDescription": "Hatch eggs automatically! Turn on AUTO at an egg and it keeps opening, again and again, with no clicks.",
+        "displayIconImageAssetId": 87010556740145,
+        "created": "2026-12-04T22:54:45.54Z",
+        "updated": "2026-12-04T22:54:45.54Z"
       },
       {
         "id": 2110815187,
