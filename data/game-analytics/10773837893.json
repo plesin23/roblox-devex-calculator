@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10773837893,
-  "checked_at": "2026-12-04T21:18:36Z",
+  "checked_at": "2026-12-04T22:19:06Z",
   "chart_entry": {
     "universe_id": 10773837893,
     "name": "Play Chess!",
-    "playing": 4790,
+    "playing": 4426,
     "root_place_id": 93365009198479,
-    "creator": "Chess Community",
-    "visits": 6023058,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-423e7c54c187bff9ae3ec8f3bbff3b71/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 44
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-423e7c54c187bff9ae3ec8f3bbff3b71/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-10-30T15:59:40.424Z",
-      "updated": "2026-12-04T21:17:17.037Z",
-      "playing": 4741,
-      "visits": 6024914,
-      "favorites": 6746,
-      "likes": 1573,
-      "dislikes": 1643,
+      "updated": "2026-12-04T21:49:35.302Z",
+      "playing": 4346,
+      "visits": 6056914,
+      "favorites": 6775,
+      "likes": 1580,
+      "dislikes": 1648,
       "likeRatio": 48.9,
       "peak": 5844,
       "peakAt": 1796391900,
@@ -44,7 +44,7 @@
         "lowUsd": 9873,
         "highUsd": 61703,
         "monthlyRobux": 6495091,
-        "avgPlaying": 4167,
+        "avgPlaying": 4209,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        3420,
-        3373,
         3419,
         3459,
         3798,
@@ -112,12 +110,21 @@
         4957,
         5099,
         5023,
-        4788
+        4788,
+        4411,
+        4407
       ],
       "url": "https://www.roblox.com/games/93365009198479",
-      "change1h": -7,
-      "change24h": 33.2,
+      "change1h": -9.2,
+      "change24h": 28.8,
       "updates": [
+        {
+          "ts": 1796419800,
+          "playing": 4574,
+          "before": 4968,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796408100,
           "playing": 5012,
@@ -180,13 +187,6 @@
           "before": 1749,
           "after": 1754,
           "pct": 0.3
-        },
-        {
-          "ts": 1795619700,
-          "playing": 1636,
-          "before": 1497,
-          "after": 1749,
-          "pct": 16.8
         }
       ]
     }

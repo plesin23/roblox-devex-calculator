@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10764627709,
-  "checked_at": "2026-12-04T21:16:17Z",
+  "checked_at": "2026-12-04T22:17:03Z",
   "chart_entry": {
     "universe_id": 10764627709,
     "name": "Huss Valley [TEAMS]",
-    "playing": 22784,
+    "playing": 21800,
     "root_place_id": 107535308163741,
-    "creator": "Huss Valley Official",
-    "visits": 339013455,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6e03220f134763f9a3822d4c0a3af367/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 45
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2026-08-31T16:39:36.989Z",
       "updated": "2026-12-04T08:39:46.372Z",
-      "playing": 22906,
-      "visits": 339015524,
-      "favorites": 477840,
-      "likes": 278708,
-      "dislikes": 43369,
+      "playing": 21813,
+      "visits": 339162363,
+      "favorites": 478000,
+      "likes": 278784,
+      "dislikes": 43386,
       "likeRatio": 86.5,
       "peak": 35871,
       "peakAt": 1795889700,
@@ -44,7 +44,7 @@
         "lowUsd": 156669,
         "highUsd": 417783,
         "monthlyRobux": 68714325,
-        "avgPlaying": 17708,
+        "avgPlaying": 17942,
         "basis": "Top Earning chart",
         "earningRank": 54,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        16129,
-        15874,
         16414,
         17172,
         18556,
@@ -110,11 +108,13 @@
         22338,
         22702,
         23084,
-        22906
+        22906,
+        21742,
+        21813
       ],
       "url": "https://www.roblox.com/games/107535308163741",
-      "change1h": 0.9,
-      "change24h": 39.7,
+      "change1h": -4.8,
+      "change24h": 37.4,
       "updates": [
         {
           "ts": 1796369400,
@@ -191,30 +191,9 @@
   },
   "passes": [
     {
-      "id": 2021630275,
-      "productId": 3717322633,
-      "name": "Football Knife",
-      "isForSale": true,
-      "price": 1799,
-      "userBasePriceInRobux": 1799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 281831224,
-        "name": "Huss Valley Official",
-        "deprecatedId": 11738445276
-      },
-      "displayName": "Football Knife",
-      "displayDescription": "",
-      "displayIconImageAssetId": 107710491371475,
-      "created": "2026-10-08T21:28:18.934Z",
-      "updated": "2026-11-26T17:54:02.989Z"
-    },
-    {
       "id": 2070930807,
       "productId": 3728374791,
-      "name": "Premium",
+      "name": "Premium Pass 2",
       "isForSale": true,
       "price": 799,
       "userBasePriceInRobux": 799,
@@ -226,11 +205,11 @@
         "name": "Huss Valley Official",
         "deprecatedId": 11738445276
       },
-      "displayName": "Premium",
+      "displayName": "Premium Pass 2",
       "displayDescription": "Unlocks the Championship Journey's premium track.",
       "displayIconImageAssetId": 97812986681075,
       "created": "2026-11-05T00:04:47.476Z",
-      "updated": "2026-11-16T21:27:32.203Z"
+      "updated": "2026-12-04T21:58:39.929Z"
     },
     {
       "id": 1990310290,
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 131046762456995,
       "created": "2026-10-10T15:08:49.992Z",
       "updated": "2026-11-13T17:31:07.551Z"
+    },
+    {
+      "id": 2108869320,
+      "productId": 3739761324,
+      "name": "Premium Pass 3",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 281831224,
+        "name": "Huss Valley Official",
+        "deprecatedId": 11738445276
+      },
+      "displayName": "Premium Pass 3",
+      "displayDescription": "",
+      "displayIconImageAssetId": 92137157255760,
+      "created": "2026-12-04T21:57:48.804Z",
+      "updated": "2026-12-04T21:58:02.43Z"
     },
     {
       "id": 2105212421,
@@ -378,6 +378,27 @@
       "displayIconImageAssetId": 126236814428444,
       "created": "2026-10-09T15:39:04.681Z",
       "updated": "2026-10-18T01:58:00.499Z"
+    },
+    {
+      "id": 2021630275,
+      "productId": 3717322633,
+      "name": "Football Knife",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 281831224,
+        "name": "Huss Valley Official",
+        "deprecatedId": 11738445276
+      },
+      "displayName": "Football Knife",
+      "displayDescription": "",
+      "displayIconImageAssetId": 107710491371475,
+      "created": "2026-10-08T21:28:18.934Z",
+      "updated": "2026-12-04T21:56:55.797Z"
     },
     {
       "id": 2007002633,
@@ -468,30 +489,9 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2021630275,
-        "productId": 3717322633,
-        "name": "Football Knife",
-        "isForSale": true,
-        "price": 1799,
-        "userBasePriceInRobux": 1799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 281831224,
-          "name": "Huss Valley Official",
-          "deprecatedId": 11738445276
-        },
-        "displayName": "Football Knife",
-        "displayDescription": "",
-        "displayIconImageAssetId": 107710491371475,
-        "created": "2026-10-08T21:28:18.934Z",
-        "updated": "2026-11-26T17:54:02.989Z"
-      },
-      {
         "id": 2070930807,
         "productId": 3728374791,
-        "name": "Premium",
+        "name": "Premium Pass 2",
         "isForSale": true,
         "price": 799,
         "userBasePriceInRobux": 799,
@@ -503,11 +503,11 @@
           "name": "Huss Valley Official",
           "deprecatedId": 11738445276
         },
-        "displayName": "Premium",
+        "displayName": "Premium Pass 2",
         "displayDescription": "Unlocks the Championship Journey's premium track.",
         "displayIconImageAssetId": 97812986681075,
         "created": "2026-11-05T00:04:47.476Z",
-        "updated": "2026-11-16T21:27:32.203Z"
+        "updated": "2026-12-04T21:58:39.929Z"
       },
       {
         "id": 1990310290,
@@ -571,6 +571,27 @@
         "displayIconImageAssetId": 131046762456995,
         "created": "2026-10-10T15:08:49.992Z",
         "updated": "2026-11-13T17:31:07.551Z"
+      },
+      {
+        "id": 2108869320,
+        "productId": 3739761324,
+        "name": "Premium Pass 3",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 281831224,
+          "name": "Huss Valley Official",
+          "deprecatedId": 11738445276
+        },
+        "displayName": "Premium Pass 3",
+        "displayDescription": "",
+        "displayIconImageAssetId": 92137157255760,
+        "created": "2026-12-04T21:57:48.804Z",
+        "updated": "2026-12-04T21:58:02.43Z"
       },
       {
         "id": 2105212421,
@@ -655,6 +676,27 @@
         "displayIconImageAssetId": 126236814428444,
         "created": "2026-10-09T15:39:04.681Z",
         "updated": "2026-10-18T01:58:00.499Z"
+      },
+      {
+        "id": 2021630275,
+        "productId": 3717322633,
+        "name": "Football Knife",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 281831224,
+          "name": "Huss Valley Official",
+          "deprecatedId": 11738445276
+        },
+        "displayName": "Football Knife",
+        "displayDescription": "",
+        "displayIconImageAssetId": 107710491371475,
+        "created": "2026-10-08T21:28:18.934Z",
+        "updated": "2026-12-04T21:56:55.797Z"
       },
       {
         "id": 2007002633,
