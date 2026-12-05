@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774769300,
-  "checked_at": "2026-12-04T14:42:31Z",
+  "checked_at": "2026-12-05T03:30:41Z",
   "chart_entry": {
     "universe_id": 10774769300,
     "name": "[🏞️ UPDATE] River Hunter",
-    "playing": 21120,
+    "playing": 19806,
     "root_place_id": 92700843475315,
     "creator": "Mitangsuangchin",
-    "visits": 9845948,
+    "visits": 10163752,
     "icon_url": "https://tr.rbxcdn.com/180DAY-bcf4ac108fa6e992c2a6d9b3a451dedc/150/150/Image/Png/noFilter",
-    "rank_change": -9,
-    "rank": 67
+    "rank_change": null,
+    "rank": 88
   },
   "robloxGame": null,
   "secondary": {
@@ -29,101 +29,108 @@
       "icon": "https://tr.rbxcdn.com/180DAY-bcf4ac108fa6e992c2a6d9b3a451dedc/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-05T07:08:16.537Z",
-      "updated": "2026-12-04T13:20:45.938Z",
-      "playing": 20855,
-      "visits": 9848133,
-      "favorites": 7454,
-      "likes": 2940,
-      "dislikes": 391,
-      "likeRatio": 88.3,
+      "updated": "2026-12-04T17:12:58.574Z",
+      "playing": 19802,
+      "visits": 10166338,
+      "favorites": 7586,
+      "likes": 3015,
+      "dislikes": 397,
+      "likeRatio": 88.4,
       "peak": 33431,
       "peakAt": 1796390100,
       "trackedSince": 1795310100,
       "estRevenue": {
-        "monthlyUsd": 24625,
-        "lowUsd": 9850,
-        "highUsd": 61562,
-        "monthlyRobux": 6480198,
-        "avgPlaying": 13114,
+        "monthlyUsd": 24738,
+        "lowUsd": 9895,
+        "highUsd": 61845,
+        "monthlyRobux": 6510050,
+        "avgPlaying": 19713,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9850,
-            "robux": 2592079,
+            "usd": 9895,
+            "robux": 2604020,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24625,
-            "robux": 6480198,
+            "usd": 24738,
+            "robux": 6510050,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61562,
-            "robux": 16200494,
+            "usd": 61845,
+            "robux": 16275126,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3142,
-        10401,
-        11609,
-        11638,
-        15501,
-        17723,
-        18320,
-        18200,
-        15446,
-        14047,
-        11119,
-        1321,
-        13213,
-        14437,
-        16343,
-        17731,
-        17990,
-        17207,
-        15093,
-        12333,
-        9308,
-        905,
-        6214,
-        5111,
-        12251,
-        14963,
-        17388,
-        18682,
-        18918,
-        18607,
-        16085,
-        13284,
-        10145,
-        7296,
-        5496,
-        3942,
-        3053,
-        2404,
-        1907,
-        3737,
-        6861,
-        14761,
-        18341,
-        21691,
-        28571,
-        32163,
-        26608,
-        22332
+        18190,
+        18545,
+        17991,
+        13470,
+        12379,
+        9797,
+        10602,
+        13449,
+        15542,
+        16871,
+        18000,
+        17837,
+        16583,
+        13556,
+        10619,
+        7914,
+        2886,
+        6550,
+        11069,
+        13746,
+        16464,
+        18151,
+        19008,
+        18781,
+        17825,
+        15030,
+        11788,
+        8608,
+        6240,
+        4664,
+        3490,
+        2700,
+        2132,
+        1689,
+        6099,
+        12948,
+        16183,
+        20426,
+        23949,
+        33431,
+        29093,
+        24292,
+        20608,
+        16885,
+        13503,
+        10844,
+        19166,
+        19802
       ],
       "url": "https://www.roblox.com/games/92700843475315",
-      "change1h": -28.3,
-      "change24h": 57,
+      "change1h": 6.2,
+      "change24h": null,
       "updates": [
+        {
+          "ts": 1796438700,
+          "playing": 18645,
+          "before": null,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796390100,
           "playing": 33431,
           "before": 19032,
-          "after": 25891,
-          "pct": 36
+          "after": 20241,
+          "pct": 6.4
         },
         {
           "ts": 1796340600,
@@ -180,13 +187,6 @@
           "before": null,
           "after": 12428,
           "pct": null
-        },
-        {
-          "ts": 1795549500,
-          "playing": 1041,
-          "before": 2205,
-          "after": 867,
-          "pct": -60.7
         }
       ]
     }
@@ -250,10 +250,10 @@
         "deprecatedId": 6105713161
       },
       "displayName": "Fast Bite",
-      "displayDescription": "Fish come to your bait 30% faster. Forever.",
+      "displayDescription": "Fish come to your bait 2x faster. Forever.",
       "displayIconImageAssetId": 84480675308055,
       "created": "2026-11-13T16:18:55.583Z",
-      "updated": "2026-11-16T13:51:36.198Z"
+      "updated": "2026-12-04T17:06:32.096Z"
     },
     {
       "id": 2099622828,
@@ -440,9 +440,9 @@
       },
       "displayName": "สีปลาก้างจางช้า x4",
       "displayDescription": "ปลาก้างทุกตัวสีจางช้าลง 4 เท่า (เริ่มจางหลัง 4 วัน) ตลอดไป",
-      "displayIconImageAssetId": 133448903949274,
+      "displayIconImageAssetId": 85575020231864,
       "created": "2026-12-04T12:21:21.64Z",
-      "updated": "2026-12-04T12:22:15.995Z"
+      "updated": "2026-12-04T16:21:21.81Z"
     },
     {
       "id": 2111496717,
@@ -461,9 +461,9 @@
       },
       "displayName": "สีปลาก้างจางช้า x2",
       "displayDescription": "ปลาก้างทุกตัวสีจางช้าลง 2 เท่า (เริ่มจางหลัง 2 วัน) ตลอดไป",
-      "displayIconImageAssetId": 133448903949274,
+      "displayIconImageAssetId": 90383460163137,
       "created": "2026-12-04T12:20:58.983Z",
-      "updated": "2026-12-04T12:22:03.987Z"
+      "updated": "2026-12-04T16:19:53.396Z"
     },
     {
       "id": 2108652757,
@@ -482,9 +482,9 @@
       },
       "displayName": "ครูฝึกปลาก้าง",
       "displayDescription": "ปลาก้างทุกตัวฝึกฟอร์มได้เพิ่มวันละ 1 แต้ม ตลอดไป",
-      "displayIconImageAssetId": 133448903949274,
+      "displayIconImageAssetId": 79647808942295,
       "created": "2026-12-04T12:20:32.273Z",
-      "updated": "2026-12-04T12:21:47.259Z"
+      "updated": "2026-12-04T16:18:22.604Z"
     }
   ],
   "errors": [],
@@ -548,10 +548,10 @@
           "deprecatedId": 6105713161
         },
         "displayName": "Fast Bite",
-        "displayDescription": "Fish come to your bait 30% faster. Forever.",
+        "displayDescription": "Fish come to your bait 2x faster. Forever.",
         "displayIconImageAssetId": 84480675308055,
         "created": "2026-11-13T16:18:55.583Z",
-        "updated": "2026-11-16T13:51:36.198Z"
+        "updated": "2026-12-04T17:06:32.096Z"
       },
       {
         "id": 2099622828,
@@ -738,9 +738,9 @@
         },
         "displayName": "สีปลาก้างจางช้า x4",
         "displayDescription": "ปลาก้างทุกตัวสีจางช้าลง 4 เท่า (เริ่มจางหลัง 4 วัน) ตลอดไป",
-        "displayIconImageAssetId": 133448903949274,
+        "displayIconImageAssetId": 85575020231864,
         "created": "2026-12-04T12:21:21.64Z",
-        "updated": "2026-12-04T12:22:15.995Z"
+        "updated": "2026-12-04T16:21:21.81Z"
       },
       {
         "id": 2111496717,
@@ -759,9 +759,9 @@
         },
         "displayName": "สีปลาก้างจางช้า x2",
         "displayDescription": "ปลาก้างทุกตัวสีจางช้าลง 2 เท่า (เริ่มจางหลัง 2 วัน) ตลอดไป",
-        "displayIconImageAssetId": 133448903949274,
+        "displayIconImageAssetId": 90383460163137,
         "created": "2026-12-04T12:20:58.983Z",
-        "updated": "2026-12-04T12:22:03.987Z"
+        "updated": "2026-12-04T16:19:53.396Z"
       },
       {
         "id": 2108652757,
@@ -780,9 +780,9 @@
         },
         "displayName": "ครูฝึกปลาก้าง",
         "displayDescription": "ปลาก้างทุกตัวฝึกฟอร์มได้เพิ่มวันละ 1 แต้ม ตลอดไป",
-        "displayIconImageAssetId": 133448903949274,
+        "displayIconImageAssetId": 79647808942295,
         "created": "2026-12-04T12:20:32.273Z",
-        "updated": "2026-12-04T12:21:47.259Z"
+        "updated": "2026-12-04T16:18:22.604Z"
       }
     ],
     "nextPageToken": ""

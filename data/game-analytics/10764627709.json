@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10764627709,
-  "checked_at": "2026-12-05T01:56:29Z",
+  "checked_at": "2026-12-05T03:29:35Z",
   "chart_entry": {
     "universe_id": 10764627709,
     "name": "Huss Valley [TEAMS]",
-    "playing": 28958,
+    "playing": 28252,
     "root_place_id": 107535308163741,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2026-08-31T16:39:36.989Z",
       "updated": "2026-12-04T22:26:46.422Z",
-      "playing": 29054,
-      "visits": 339759703,
-      "favorites": 478656,
-      "likes": 279002,
-      "dislikes": 43440,
+      "playing": 27887,
+      "visits": 340044818,
+      "favorites": 478975,
+      "likes": 279130,
+      "dislikes": 43474,
       "likeRatio": 86.5,
       "peak": 35871,
       "peakAt": 1795889700,
@@ -44,7 +44,7 @@
         "lowUsd": 156669,
         "highUsd": 417783,
         "monthlyRobux": 68714325,
-        "avgPlaying": 18704,
+        "avgPlaying": 19297,
         "basis": "Top Earning chart",
         "earningRank": 54,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        21310,
-        20145,
-        18584,
         17403,
         15734,
         14767,
@@ -110,11 +107,14 @@
         24985,
         26994,
         28101,
-        29145
+        29145,
+        29111,
+        29624,
+        28423
       ],
       "url": "https://www.roblox.com/games/107535308163741",
-      "change1h": 4.7,
-      "change24h": 31.9,
+      "change1h": -5.9,
+      "change24h": 53.6,
       "updates": [
         {
           "ts": 1796423400,
@@ -190,27 +190,6 @@
     }
   },
   "passes": [
-    {
-      "id": 2070930807,
-      "productId": 3728374791,
-      "name": "Premium Pass 2",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 281831224,
-        "name": "Huss Valley Official",
-        "deprecatedId": 11738445276
-      },
-      "displayName": "Premium Pass 2",
-      "displayDescription": "Unlocks the Championship Journey's premium track.",
-      "displayIconImageAssetId": 97812986681075,
-      "created": "2026-11-05T00:04:47.476Z",
-      "updated": "2026-12-04T21:58:39.929Z"
-    },
     {
       "id": 1990310290,
       "productId": 3714081786,
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-01T12:26:17.938Z",
       "updated": "2026-12-01T12:26:17.938Z"
+    },
+    {
+      "id": 2070930807,
+      "productId": 3728374791,
+      "name": "Premium Pass 2",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 281831224,
+        "name": "Huss Valley Official",
+        "deprecatedId": 11738445276
+      },
+      "displayName": "Premium Pass 2",
+      "displayDescription": "Unlocks the Championship Journey's premium track.",
+      "displayIconImageAssetId": 97812986681075,
+      "created": "2026-11-05T00:04:47.476Z",
+      "updated": "2026-12-05T03:10:59.253Z"
     },
     {
       "id": 2037321030,
@@ -489,27 +489,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2070930807,
-        "productId": 3728374791,
-        "name": "Premium Pass 2",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 281831224,
-          "name": "Huss Valley Official",
-          "deprecatedId": 11738445276
-        },
-        "displayName": "Premium Pass 2",
-        "displayDescription": "Unlocks the Championship Journey's premium track.",
-        "displayIconImageAssetId": 97812986681075,
-        "created": "2026-11-05T00:04:47.476Z",
-        "updated": "2026-12-04T21:58:39.929Z"
-      },
-      {
         "id": 1990310290,
         "productId": 3714081786,
         "name": "VIP",
@@ -634,6 +613,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-01T12:26:17.938Z",
         "updated": "2026-12-01T12:26:17.938Z"
+      },
+      {
+        "id": 2070930807,
+        "productId": 3728374791,
+        "name": "Premium Pass 2",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 281831224,
+          "name": "Huss Valley Official",
+          "deprecatedId": 11738445276
+        },
+        "displayName": "Premium Pass 2",
+        "displayDescription": "Unlocks the Championship Journey's premium track.",
+        "displayIconImageAssetId": 97812986681075,
+        "created": "2026-11-05T00:04:47.476Z",
+        "updated": "2026-12-05T03:10:59.253Z"
       },
       {
         "id": 2037321030,
