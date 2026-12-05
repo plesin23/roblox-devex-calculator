@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 3347009580,
-  "checked_at": "2026-12-05T07:45:57Z",
+  "checked_at": "2026-12-05T09:20:30Z",
   "chart_entry": {
     "universe_id": 3347009580,
     "name": "[PATCH] fight in a town",
-    "playing": 8900,
+    "playing": 8548,
     "root_place_id": 8839087061,
     "creator": "",
     "visits": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-5746667685068e871b813f1c5e1cdc83/150/150/Image/Png/noFilter",
       "maxPlayers": 24,
       "created": "2022-02-16T08:24:58.473Z",
-      "updated": "2026-12-05T05:47:44.954Z",
-      "playing": 8758,
-      "visits": 7248752,
-      "favorites": 59525,
-      "likes": 56587,
-      "dislikes": 6752,
-      "likeRatio": 89.3,
+      "updated": "2026-12-05T09:16:31.615Z",
+      "playing": 8574,
+      "visits": 7305541,
+      "favorites": 59873,
+      "likes": 57019,
+      "dislikes": 6789,
+      "likeRatio": 89.4,
       "peak": 14771,
       "peakAt": 1796261400,
       "trackedSince": 1796014800,
@@ -44,7 +44,7 @@
         "lowUsd": 35797,
         "highUsd": 95458,
         "monthlyRobux": 15700263,
-        "avgPlaying": 10366,
+        "avgPlaying": 10595,
         "basis": "Top Earning chart",
         "earningRank": 210,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        5592,
-        5627,
-        5669,
         5855,
         6120,
         6408,
@@ -110,18 +107,28 @@
         10075,
         9791,
         9117,
-        8758
+        8758,
+        8673,
+        8692,
+        8543
       ],
       "url": "https://www.roblox.com/games/8839087061",
-      "change1h": -10.6,
-      "change24h": 55.4,
+      "change1h": -1.1,
+      "change24h": 51.2,
       "updates": [
+        {
+          "ts": 1796459400,
+          "playing": 8603,
+          "before": 9752,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796446800,
           "playing": 13061,
           "before": 13868,
-          "after": 10191,
-          "pct": -26.5
+          "after": 10084,
+          "pct": -27.3
         },
         {
           "ts": 1796418000,
@@ -178,13 +185,6 @@
           "before": 8091,
           "after": 10318,
           "pct": 27.5
-        },
-        {
-          "ts": 1796195700,
-          "playing": 6760,
-          "before": 7645,
-          "after": 7066,
-          "pct": -7.6
         }
       ]
     }

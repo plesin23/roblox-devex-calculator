@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777830035,
-  "checked_at": "2026-12-05T07:47:06Z",
+  "checked_at": "2026-12-05T09:21:42Z",
   "chart_entry": {
     "universe_id": 10777830035,
     "name": "BALLISTIC BREACH: Physics Simulator",
-    "playing": 2479,
+    "playing": 2893,
     "root_place_id": 97920148708469,
     "creator": "",
     "visits": null,
@@ -29,45 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-51b90d41b07b2d74155405702e5ad3ba/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-19T11:25:51.361Z",
-      "updated": "2026-12-04T23:13:24.405Z",
-      "playing": 2554,
-      "visits": 1222960,
-      "favorites": 23778,
-      "likes": 1958,
-      "dislikes": 939,
+      "updated": "2026-12-05T09:17:19.31Z",
+      "playing": 2944,
+      "visits": 1241744,
+      "favorites": 24047,
+      "likes": 1979,
+      "dislikes": 947,
       "likeRatio": 67.6,
       "peak": 4214,
       "peakAt": 1796398200,
       "trackedSince": 1795937400,
       "estRevenue": {
-        "monthlyUsd": 24738,
-        "lowUsd": 9895,
-        "highUsd": 61845,
-        "monthlyRobux": 6510050,
-        "avgPlaying": 2902,
+        "monthlyUsd": 24853,
+        "lowUsd": 9941,
+        "highUsd": 62132,
+        "monthlyRobux": 6540168,
+        "avgPlaying": 2961,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9895,
-            "robux": 2604020,
+            "usd": 9941,
+            "robux": 2616067,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24738,
-            "robux": 6510050,
+            "usd": 24853,
+            "robux": 6540168,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61845,
-            "robux": 16275126,
+            "usd": 62132,
+            "robux": 16350421,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        1832,
-        1936,
-        2023,
         2099,
         2274,
         2433,
@@ -112,12 +109,22 @@
         2297,
         2274,
         2351,
-        2554
+        2554,
+        2672,
+        2695,
+        2895
       ],
       "url": "https://www.roblox.com/games/97920148708469",
-      "change1h": 12.3,
-      "change24h": 44.3,
+      "change1h": 10.2,
+      "change24h": 45.5,
       "updates": [
+        {
+          "ts": 1796460300,
+          "playing": 2695,
+          "before": 2423,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796418000,
           "playing": 3542,
@@ -180,13 +187,6 @@
           "before": 1997,
           "after": 1720,
           "pct": -13.9
-        },
-        {
-          "ts": 1796159700,
-          "playing": 2506,
-          "before": 2842,
-          "after": 1997,
-          "pct": -29.7
         }
       ]
     }
