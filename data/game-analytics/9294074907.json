@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 9294074907,
-  "checked_at": "2026-12-04T23:22:28Z",
+  "checked_at": "2026-12-05T00:21:48Z",
   "chart_entry": {
     "universe_id": 9294074907,
     "name": "[FPS] One Tap",
-    "playing": 12233,
+    "playing": 14141,
     "root_place_id": 90568084448279,
-    "creator": "",
-    "visits": null,
+    "creator": "Stringless Banjo",
+    "visits": 725609010,
     "icon_url": "https://tr.rbxcdn.com/180DAY-00155b28dc7219013f3365f5def385ef/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 88
@@ -29,44 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-00155b28dc7219013f3365f5def385ef/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2025-12-04T00:44:19.27Z",
-      "updated": "2026-12-04T19:58:15.315Z",
-      "playing": 12185,
-      "visits": 725530819,
-      "favorites": 816709,
-      "likes": 254169,
-      "dislikes": 34794,
+      "updated": "2026-12-04T23:51:33.39Z",
+      "playing": 14203,
+      "visits": 725614196,
+      "favorites": 816788,
+      "likes": 254201,
+      "dislikes": 34801,
       "likeRatio": 88,
       "peak": 21838,
       "peakAt": 1795870800,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24681,
-        "lowUsd": 9873,
-        "highUsd": 61703,
-        "monthlyRobux": 6495091,
-        "avgPlaying": 14045,
+        "monthlyUsd": 24738,
+        "lowUsd": 9895,
+        "highUsd": 61845,
+        "monthlyRobux": 6510050,
+        "avgPlaying": 14150,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9873,
-            "robux": 2598036,
+            "usd": 9895,
+            "robux": 2604020,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24681,
-            "robux": 6495091,
+            "usd": 24738,
+            "robux": 6510050,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61703,
-            "robux": 16237728,
+            "usd": 61845,
+            "robux": 16275126,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        10554,
-        10804,
         10460,
         10505,
         10488,
@@ -112,12 +110,21 @@
         11350,
         11341,
         11233,
-        11939
+        11939,
+        12988,
+        13956
       ],
       "url": "https://www.roblox.com/games/90568084448279",
-      "change1h": 7.4,
-      "change24h": 22.5,
+      "change1h": 19,
+      "change24h": 31.5,
       "updates": [
+        {
+          "ts": 1796428800,
+          "playing": 13651,
+          "before": 11792,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796414400,
           "playing": 14015,
@@ -180,13 +187,6 @@
           "before": 9559,
           "after": 9390,
           "pct": -1.8
-        },
-        {
-          "ts": 1795985100,
-          "playing": 12495,
-          "before": 15694,
-          "after": 11062,
-          "pct": -29.5
         }
       ]
     }

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10771950786,
-  "checked_at": "2026-12-04T23:24:10Z",
+  "checked_at": "2026-12-05T00:23:39Z",
   "chart_entry": {
     "universe_id": 10771950786,
     "name": "[W6] +1 Samurai Adventure",
-    "playing": 3788,
+    "playing": 4349,
     "root_place_id": 120076752101491,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-231706dca13b21efd569b5d0e86cfdef/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 88
+    "rank_change": -3,
+    "rank": 91
   },
   "robloxGame": null,
   "secondary": {
@@ -29,44 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-231706dca13b21efd569b5d0e86cfdef/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-19T17:33:28.402Z",
-      "updated": "2026-12-04T23:19:57.574Z",
-      "playing": 3773,
-      "visits": 3011000,
-      "favorites": 13799,
-      "likes": 3660,
-      "dislikes": 239,
+      "updated": "2026-12-05T00:19:27.72Z",
+      "playing": 4677,
+      "visits": 3020354,
+      "favorites": 13836,
+      "likes": 3667,
+      "dislikes": 240,
       "likeRatio": 93.9,
       "peak": 8571,
       "peakAt": 1796308200,
       "trackedSince": 1795327200,
       "estRevenue": {
-        "monthlyUsd": 24681,
-        "lowUsd": 9873,
-        "highUsd": 61703,
-        "monthlyRobux": 6495091,
-        "avgPlaying": 5588,
+        "monthlyUsd": 24738,
+        "lowUsd": 9895,
+        "highUsd": 61845,
+        "monthlyRobux": 6510050,
+        "avgPlaying": 5595,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9873,
-            "robux": 2598036,
+            "usd": 9895,
+            "robux": 2604020,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24681,
-            "robux": 6495091,
+            "usd": 24738,
+            "robux": 6510050,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61703,
-            "robux": 16237728,
+            "usd": 61845,
+            "robux": 16275126,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3646,
-        3861,
         4268,
         4420,
         4711,
@@ -112,18 +110,27 @@
         3778,
         3746,
         3814,
-        3806
+        3806,
+        3810,
+        4268
       ],
       "url": "https://www.roblox.com/games/120076752101491",
-      "change1h": -1.1,
-      "change24h": -2.2,
+      "change1h": 23.7,
+      "change24h": 14.5,
       "updates": [
+        {
+          "ts": 1796429700,
+          "playing": 4268,
+          "before": 3811,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796418000,
           "playing": 3925,
           "before": 4757,
-          "after": 3807,
-          "pct": -20
+          "after": 3811,
+          "pct": -19.9
         },
         {
           "ts": 1796406300,
@@ -180,13 +187,6 @@
           "before": 6980,
           "after": 8086,
           "pct": 15.8
-        },
-        {
-          "ts": 1796292000,
-          "playing": 5892,
-          "before": 5392,
-          "after": 6980,
-          "pct": 29.4
         }
       ]
     }
