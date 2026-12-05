@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777337522,
-  "checked_at": "2026-12-05T15:07:16Z",
+  "checked_at": "2026-12-05T16:11:42Z",
   "chart_entry": {
     "universe_id": 10777337522,
     "name": "Crash Engine",
-    "playing": 53392,
+    "playing": 56500,
     "root_place_id": 81268852194868,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 6
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10777337522,
+    "rootPlaceId": 81268852194868,
+    "name": "Crash Engine",
+    "description": "Real soft-body car physics. Crash into anything and watch the car bend, break and fall apart right where it hit.\n\nEverything is realistic:\n• Every car has its own engine sound, weight and handling\n• Realistic driving: suspension, grip, skids and tire marks\n• Realistic crashes: metal bends, glass breaks, parts tear off, and it all sounds like it should\n\nGrab and throw cars, place obstacles, rewind every crash, and play with friends in private servers.\n\nTags: Softbody, Flexbody, Destruction, Physics, Beam",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 756343468,
+      "name": "Softbody Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 56363,
+    "visits": 34081747,
+    "maxPlayers": 24,
+    "created": "2026-11-17T12:46:58.036Z",
+    "updated": "2026-12-05T16:03:03.222Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Physics Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 78527,
+    "canonicalUrlPath": "/games/81268852194868/Crash-Engine",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10777337522,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-12a08281e61d9dab91d05d1fb11413b3/150/150/Image/Png/noFilter",
       "maxPlayers": 24,
       "created": "2026-11-17T12:46:58.036Z",
-      "updated": "2026-11-30T23:59:18.766Z",
-      "playing": 53371,
-      "visits": 33796252,
-      "favorites": 78107,
-      "likes": 15344,
-      "dislikes": 2750,
+      "updated": "2026-12-05T16:03:03.222Z",
+      "playing": 56363,
+      "visits": 34085684,
+      "favorites": 78530,
+      "likes": 15451,
+      "dislikes": 2763,
       "likeRatio": 84.8,
       "peak": 65368,
       "peakAt": 1795884963,
@@ -44,7 +84,7 @@
         "lowUsd": 31243,
         "highUsd": 83315,
         "monthlyRobux": 13703142,
-        "avgPlaying": 37822,
+        "avgPlaying": 38337,
         "basis": "Top Earning chart",
         "earningRank": 238,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        45285,
-        46915,
         47139,
         46859,
         46140,
@@ -110,11 +148,13 @@
         53419,
         54974,
         55180,
-        54574
+        54574,
+        53372,
+        55931
       ],
       "url": "https://www.roblox.com/games/81268852194868",
-      "change1h": -2.9,
-      "change24h": 20.6,
+      "change1h": 5,
+      "change24h": 20.1,
       "updates": [
         {
           "ts": 1796083200,
@@ -425,9 +465,9 @@
       "id": 2111456094,
       "productId": 3740160062,
       "name": "World Pass",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -440,15 +480,15 @@
       "displayDescription": "",
       "displayIconImageAssetId": 93144549699865,
       "created": "2026-12-05T14:36:37.59Z",
-      "updated": "2026-12-05T15:05:50.727Z"
+      "updated": "2026-12-05T15:57:23.728Z"
     },
     {
       "id": 2109103355,
       "productId": 3740160028,
       "name": "Kestrel",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -461,7 +501,7 @@
       "displayDescription": "",
       "displayIconImageAssetId": 133817320188182,
       "created": "2026-12-05T14:36:31.473Z",
-      "updated": "2026-12-05T15:06:17.674Z"
+      "updated": "2026-12-05T15:58:15.208Z"
     }
   ],
   "errors": [],
@@ -702,9 +742,9 @@
         "id": 2111456094,
         "productId": 3740160062,
         "name": "World Pass",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -717,15 +757,15 @@
         "displayDescription": "",
         "displayIconImageAssetId": 93144549699865,
         "created": "2026-12-05T14:36:37.59Z",
-        "updated": "2026-12-05T15:05:50.727Z"
+        "updated": "2026-12-05T15:57:23.728Z"
       },
       {
         "id": 2109103355,
         "productId": 3740160028,
         "name": "Kestrel",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -738,7 +778,7 @@
         "displayDescription": "",
         "displayIconImageAssetId": 133817320188182,
         "created": "2026-12-05T14:36:31.473Z",
-        "updated": "2026-12-05T15:06:17.674Z"
+        "updated": "2026-12-05T15:58:15.208Z"
       }
     ],
     "nextPageToken": ""

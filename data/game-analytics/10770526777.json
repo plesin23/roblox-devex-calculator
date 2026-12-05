@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10770526777,
-  "checked_at": "2026-12-05T15:07:06Z",
+  "checked_at": "2026-12-05T16:11:30Z",
   "chart_entry": {
     "universe_id": 10770526777,
     "name": "100 Miles Down the River",
-    "playing": 63462,
+    "playing": 70928,
     "root_place_id": 95105291546154,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-40b78d04bcccbed00d929d44fad83ad8/150/150/Image/Png/noFilter",
+    "icon_url": "https://tr.rbxcdn.com/180DAY-667ef1e38831a096efea073eed779f5f/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 73
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770526777,
+    "rootPlaceId": 95105291546154,
+    "name": "100 Miles Down the River",
+    "description": "No one has ever made it to Mile 100.\n\nBuild a raft with friends and ride the river.\n\nSomething in the storm is hunting you. Stay in the light.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 1084602234,
+      "name": "goin with the flow",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 71054,
+    "visits": 55833784,
+    "maxPlayers": 20,
+    "created": "2026-10-12T14:18:44.284Z",
+    "updated": "2026-12-05T15:58:12.985Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 1170369,
+    "canonicalUrlPath": "/games/95105291546154/100-Miles-Down-the-River",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10770526777,
@@ -26,15 +66,15 @@
         "verified": true
       },
       "genre": "Survival",
-      "icon": "https://tr.rbxcdn.com/180DAY-40b78d04bcccbed00d929d44fad83ad8/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-667ef1e38831a096efea073eed779f5f/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-10-12T14:18:44.284Z",
-      "updated": "2026-12-02T17:33:48.357Z",
-      "playing": 63447,
-      "visits": 55586697,
-      "favorites": 1166119,
-      "likes": 116386,
-      "dislikes": 5378,
+      "updated": "2026-12-05T15:58:12.985Z",
+      "playing": 71054,
+      "visits": 55837233,
+      "favorites": 1170408,
+      "likes": 116657,
+      "dislikes": 5389,
       "likeRatio": 95.6,
       "peak": 89279,
       "peakAt": 1795883400,
@@ -44,7 +84,7 @@
         "lowUsd": 147726,
         "highUsd": 393937,
         "monthlyRobux": 64792291,
-        "avgPlaying": 45261,
+        "avgPlaying": 46052,
         "basis": "Top Earning chart",
         "earningRank": 57,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        51915,
-        52974,
         52470,
         52281,
         51471,
@@ -110,12 +148,21 @@
         58986,
         61970,
         63980,
-        64072
+        64072,
+        64732,
+        69210
       ],
       "url": "https://www.roblox.com/games/95105291546154",
-      "change1h": 2.4,
-      "change24h": 24.7,
+      "change1h": 11.8,
+      "change24h": 34.6,
       "updates": [
+        {
+          "ts": 1796486400,
+          "playing": 69210,
+          "before": 61980,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796233500,
           "playing": 45104,
@@ -178,13 +225,6 @@
           "before": 41441,
           "after": 57176,
           "pct": 38
-        },
-        {
-          "ts": 1795412700,
-          "playing": 27938,
-          "before": 33072,
-          "after": 24568,
-          "pct": -25.7
         }
       ]
     }

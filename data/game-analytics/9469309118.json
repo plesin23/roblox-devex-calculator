@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 9469309118,
-  "checked_at": "2026-12-05T15:07:28Z",
+  "checked_at": "2026-12-05T16:11:58Z",
   "chart_entry": {
     "universe_id": 9469309118,
     "name": "Build a Bakery 🥐",
-    "playing": 46070,
+    "playing": 47496,
     "root_place_id": 113450637321433,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-09337c6cf9bbf0daa13347fc717020bb/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 23
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 9469309118,
+    "rootPlaceId": 113450637321433,
+    "name": "Build a Bakery 🥐",
+    "description": "Cozy & Chill game, where you discover recipes, bake and build. \n\n[how to play] \n~ Buy ingredients at the stands \n~ Mix dough and batter in your Mixer \n~ Bake it in the Oven \n~ Stock your Display Case and serve customers \n~ Collect cash and upgrade your machines \n~ Discover new recipes and fill your Recipe Book \n~ Hire animal helpers to bake and sell for you \n~ Expand and decorate your bakery  \n\n👥 Visit your friends' bakeries and buy their treats!  \n\n👍 Click the notification bell to follow for updates!\n~ Made by Bertik, Olikus and Sameek ~",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 1044434315,
+      "name": "Baking Community",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 47475,
+    "visits": 14281940,
+    "maxPlayers": 6,
+    "created": "2025-12-30T20:13:47.783Z",
+    "updated": "2026-12-05T15:37:44.421Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Tycoon",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 673043,
+    "canonicalUrlPath": "/games/113450637321433/Build-a-Bakery",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 9469309118,
@@ -29,22 +69,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-09337c6cf9bbf0daa13347fc717020bb/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2025-12-30T20:13:47.783Z",
-      "updated": "2026-12-05T15:04:01.367Z",
-      "playing": 46001,
-      "visits": 14168357,
-      "favorites": 668016,
-      "likes": 45389,
-      "dislikes": 975,
+      "updated": "2026-12-05T15:37:44.421Z",
+      "playing": 47666,
+      "visits": 14284921,
+      "favorites": 673123,
+      "likes": 45644,
+      "dislikes": 982,
       "likeRatio": 97.9,
-      "peak": 46151,
-      "peakAt": 1796482293,
+      "peak": 47787,
+      "peakAt": 1796486400,
       "trackedSince": 1795661100,
       "estRevenue": {
         "monthlyUsd": 101329,
         "lowUsd": 60797,
         "highUsd": 162126,
         "monthlyRobux": 26665411,
-        "avgPlaying": 34490,
+        "avgPlaying": 35111,
         "basis": "Top Earning chart",
         "earningRank": 129,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        35725,
-        36167,
         35210,
         33158,
         32305,
@@ -110,18 +148,27 @@
         42927,
         44146,
         45197,
-        46060
+        46060,
+        46751,
+        47787
       ],
       "url": "https://www.roblox.com/games/113450637321433",
-      "change1h": 3.6,
-      "change24h": 27,
+      "change1h": 3.7,
+      "change24h": 33.5,
       "updates": [
+        {
+          "ts": 1796484600,
+          "playing": 46751,
+          "before": 43604,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796472900,
           "playing": 37631,
           "before": 35695,
-          "after": 43338,
-          "pct": 21.4
+          "after": 43604,
+          "pct": 22.2
         },
         {
           "ts": 1796429700,
@@ -178,13 +225,6 @@
           "before": 19269,
           "after": 23179,
           "pct": 20.3
-        },
-        {
-          "ts": 1796119200,
-          "playing": 17256,
-          "before": 17426,
-          "after": 19269,
-          "pct": 10.6
         }
       ]
     }

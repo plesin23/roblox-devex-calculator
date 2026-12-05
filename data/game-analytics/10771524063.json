@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10771524063,
-  "checked_at": "2026-12-05T15:10:26Z",
+  "checked_at": "2026-12-05T16:15:03Z",
   "chart_entry": {
     "universe_id": 10771524063,
     "name": "Shadow Legends [Beta]",
-    "playing": 12837,
+    "playing": 12080,
     "root_place_id": 129347988554907,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-cd46986f1b6982ef88689840800cb867/150/150/Image/Png/noFilter",
-    "rank_change": -3,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-646edc7c647e0515b14d08aa70a90116/150/150/Image/Png/noFilter",
+    "rank_change": 0,
     "rank": 51
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10771524063,
+    "rootPlaceId": 129347988554907,
+    "name": "Shadow Legends [Beta]",
+    "description": "Fight through the story, gear up, and duel other players.\n\nEARLY BETA\nGame balancing is subject to change. Found a bug or have an idea? Send feedback with the Feedback button via update log.\n\nPC Controls\nA / D - Move\nW / Space - Jump\nS - Duck\nHold back - Block\nDouble tap forward - Dash\nDouble tap back - Flip back\nLeft Click / P - Punch\nRight Click / L - Kick\nQ - Throw\nE - Magic\n\nEdit controls in settings!\n\nPlay on mobile, PC and Console\nLike and favorite for more updates!\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 681439279,
+      "name": "Polstra x Shadow Legends",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 12075,
+    "visits": 4725276,
+    "maxPlayers": 10,
+    "created": "2026-10-17T15:53:50.168Z",
+    "updated": "2026-12-05T15:57:30.595Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 39691,
+    "canonicalUrlPath": "/games/129347988554907/Shadow-Legends",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10771524063,
@@ -26,47 +66,45 @@
         "verified": false
       },
       "genre": "Action",
-      "icon": "https://tr.rbxcdn.com/180DAY-cd46986f1b6982ef88689840800cb867/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-646edc7c647e0515b14d08aa70a90116/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-17T15:53:50.168Z",
-      "updated": "2026-12-05T15:09:13.481Z",
-      "playing": 12707,
-      "visits": 4670238,
-      "favorites": 39255,
-      "likes": 33179,
-      "dislikes": 2443,
-      "likeRatio": 93.1,
+      "updated": "2026-12-05T15:57:30.595Z",
+      "playing": 11979,
+      "visits": 4728761,
+      "favorites": 39728,
+      "likes": 33699,
+      "dislikes": 2472,
+      "likeRatio": 93.2,
       "peak": 15591,
       "peakAt": 1796390100,
       "trackedSince": 1795932000,
       "estRevenue": {
-        "monthlyUsd": 24853,
-        "lowUsd": 9941,
-        "highUsd": 62132,
-        "monthlyRobux": 6540168,
-        "avgPlaying": 10336,
+        "monthlyUsd": 24910,
+        "lowUsd": 9964,
+        "highUsd": 62276,
+        "monthlyRobux": 6555328,
+        "avgPlaying": 10414,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9941,
-            "robux": 2616067,
+            "usd": 9964,
+            "robux": 2622131,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24853,
-            "robux": 6540168,
+            "usd": 24910,
+            "robux": 6555328,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62132,
-            "robux": 16350421,
+            "usd": 62276,
+            "robux": 16388320,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        11279,
-        10386,
         9658,
         9166,
         8829,
@@ -112,18 +150,27 @@
         13602,
         13973,
         13752,
-        13273
+        13273,
+        12602,
+        12682
       ],
       "url": "https://www.roblox.com/games/129347988554907",
-      "change1h": -8.4,
-      "change24h": 7.3,
+      "change1h": -4.8,
+      "change24h": 18.4,
       "updates": [
+        {
+          "ts": 1796486400,
+          "playing": 12682,
+          "before": 13293,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796474700,
           "playing": 13319,
           "before": 11750,
-          "after": 13520,
-          "pct": 15.1
+          "after": 13293,
+          "pct": 13.1
         },
         {
           "ts": 1796458500,
@@ -180,13 +227,6 @@
           "before": 6141,
           "after": 6583,
           "pct": 7.2
-        },
-        {
-          "ts": 1796321700,
-          "playing": 7218,
-          "before": 8297,
-          "after": 6229,
-          "pct": -24.9
         }
       ]
     }

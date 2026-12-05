@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773907070,
-  "checked_at": "2026-12-05T15:09:17Z",
+  "checked_at": "2026-12-05T16:13:51Z",
   "chart_entry": {
     "universe_id": 10773907070,
     "name": "RoChess!",
-    "playing": 11928,
+    "playing": 11527,
     "root_place_id": 130878180532794,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 57
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773907070,
+    "rootPlaceId": 130878180532794,
+    "name": "RoChess!",
+    "description": "♟️ RoChess! ♟️\nPlay fast, rated chess on Roblox against real people!\n\n♟️ Rated online games across 9 time controls\n🔍 Game Review with accuracy scores, see your excellent moves and blunders!\n🧩 20,000+ rated puzzles\n📊 Analysis Board with a live engine\n🤖 19 bots from Beginner to Master\n📖 3,800+ openings recognised as you play\n🏆 Leaderboards for Bullet, Blitz, Rapid and Puzzles\n\n💡 New to chess? Start with an easy bot and work your way up to master!\n\n👍 Like and ⭐ Favourite to get updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 991905923,
+      "name": "1 Elo Chess",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 11458,
+    "visits": 35952049,
+    "maxPlayers": 50,
+    "created": "2026-10-31T00:31:58.935Z",
+    "updated": "2026-12-05T10:15:26.837Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Strategy",
+    "genre_l2": "Board & Card Games",
+    "untranslated_genre_l1": "strategy",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 39382,
+    "canonicalUrlPath": "/games/130878180532794/RoChess",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773907070,
@@ -30,43 +70,41 @@
       "maxPlayers": 50,
       "created": "2026-10-31T00:31:58.935Z",
       "updated": "2026-12-05T10:15:26.837Z",
-      "playing": 11913,
-      "visits": 35810877,
-      "favorites": 39306,
-      "likes": 13136,
-      "dislikes": 4580,
-      "likeRatio": 74.1,
+      "playing": 11375,
+      "visits": 35958600,
+      "favorites": 39385,
+      "likes": 13173,
+      "dislikes": 4589,
+      "likeRatio": 74.2,
       "peak": 12495,
       "peakAt": 1796480100,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24853,
-        "lowUsd": 9941,
-        "highUsd": 62132,
-        "monthlyRobux": 6540168,
-        "avgPlaying": 9582,
+        "monthlyUsd": 24910,
+        "lowUsd": 9964,
+        "highUsd": 62276,
+        "monthlyRobux": 6555328,
+        "avgPlaying": 9709,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9941,
-            "robux": 2616067,
+            "usd": 9964,
+            "robux": 2622131,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24853,
-            "robux": 6540168,
+            "usd": 24910,
+            "robux": 6555328,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62132,
-            "robux": 16350421,
+            "usd": 62276,
+            "robux": 16388320,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        10105,
-        9568,
         9308,
         9185,
         9272,
@@ -112,11 +150,13 @@
         11307,
         12298,
         12289,
-        12233
+        12233,
+        11968,
+        11770
       ],
       "url": "https://www.roblox.com/games/130878180532794",
-      "change1h": -4.7,
-      "change24h": 26.6,
+      "change1h": -4.9,
+      "change24h": 20,
       "updates": [
         {
           "ts": 1796456700,

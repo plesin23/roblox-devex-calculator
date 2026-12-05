@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10770063377,
-  "checked_at": "2026-12-05T15:10:20Z",
+  "checked_at": "2026-12-05T16:14:58Z",
   "chart_entry": {
     "universe_id": 10770063377,
     "name": "Guess The Anime [🌎MATCHMAKING] ",
-    "playing": 3681,
+    "playing": 3502,
     "root_place_id": 117090975481234,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-1f354247f8e356a550c9347312252713/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 46
+    "rank_change": -1,
+    "rank": 47
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770063377,
+    "rootPlaceId": 117090975481234,
+    "name": "Guess The Anime [🌎MATCHMAKING] ",
+    "description": "🎌 Think you know your anime? 👀🔥\n🤯 The game currently 160+ unique animes to guess from, don't see your favourite? Use our suggestion feature!\n\n🧠 Guess the anime from :\n👤 Characters: guess from its cast\n👁️ Eyes: guess from a single eye\n🏞️ Scenes: guess from its places\n🍜 Food: guess from a dish\n👟 Feet: yes, really\n📝 Bad Description: they're genuinely bad\n🌈 All: every mode mixed together\n\n⭐ Test your knowledge.\n🏆 Challenge your friends and prove you're the ultimate anime fan!\n📖 Fill your Index with every anime you've guessed\n🧠Increase your anime knowledge\n\n👍 Leave a like if you've enjoyed!!!\n⭐ Favourite too!!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 35660786,
+      "name": "Reign: Reboot",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3369,
+    "visits": 2380447,
+    "maxPlayers": 30,
+    "created": "2026-10-09T22:22:27.585Z",
+    "updated": "2026-12-05T14:15:32.423Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Party & Casual",
+    "genre_l2": "",
+    "untranslated_genre_l1": "party_and_casual",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 35409,
+    "canonicalUrlPath": "/games/117090975481234/Guess-The-Anime",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10770063377,
@@ -30,43 +70,41 @@
       "maxPlayers": 30,
       "created": "2026-10-09T22:22:27.585Z",
       "updated": "2026-12-05T14:15:32.423Z",
-      "playing": 3631,
-      "visits": 2366903,
-      "favorites": 35252,
-      "likes": 2472,
+      "playing": 3325,
+      "visits": 2381339,
+      "favorites": 35424,
+      "likes": 2476,
       "dislikes": 522,
       "likeRatio": 82.6,
-      "peak": 3715,
-      "peakAt": 1796397300,
+      "peak": 3734,
+      "peakAt": 1796485500,
       "trackedSince": 1795314600,
       "estRevenue": {
-        "monthlyUsd": 24853,
-        "lowUsd": 9941,
-        "highUsd": 62132,
-        "monthlyRobux": 6540168,
-        "avgPlaying": 2821,
+        "monthlyUsd": 24910,
+        "lowUsd": 9964,
+        "highUsd": 62276,
+        "monthlyRobux": 6555328,
+        "avgPlaying": 2825,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9941,
-            "robux": 2616067,
+            "usd": 9964,
+            "robux": 2622131,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24853,
-            "robux": 6540168,
+            "usd": 24910,
+            "robux": 6555328,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62132,
-            "robux": 16350421,
+            "usd": 62276,
+            "robux": 16388320,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3689,
-        3577,
         3562,
         3546,
         3305,
@@ -112,18 +150,20 @@
         3213,
         3449,
         3596,
-        3667
+        3667,
+        3586,
+        3658
       ],
       "url": "https://www.roblox.com/games/117090975481234",
-      "change1h": 2.2,
-      "change24h": -2.3,
+      "change1h": -6.9,
+      "change24h": -6.8,
       "updates": [
         {
           "ts": 1796481000,
           "playing": 3596,
           "before": 2762,
-          "after": null,
-          "pct": null
+          "after": 3606,
+          "pct": 30.6
         },
         {
           "ts": 1796454900,

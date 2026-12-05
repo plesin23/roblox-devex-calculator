@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 4750561026,
-  "checked_at": "2026-12-05T15:09:45Z",
+  "checked_at": "2026-12-05T16:14:20Z",
   "chart_entry": {
     "universe_id": 4750561026,
     "name": "Cold War",
-    "playing": 7384,
+    "playing": 7398,
     "root_place_id": 13687899540,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 92
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 4750561026,
+    "rootPlaceId": 13687899540,
+    "name": "Cold War",
+    "description": "A large-scale 80 player shooter set in an alternative history scenario where the cold war goes hot, engage in a fun simcade combat experience, fight among destructible environments, use realistic loadouts with unique weapons and features within them.\n\nAll scenarios and events depicted are fictional and do not represent real historical events.\n\nExploiting permanent bans, these can be appealed in the communications server, do not lie.\nExploiter association is bannable.\n\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 32519006,
+      "name": "Grip Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "War"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 7386,
+    "visits": 74215791,
+    "maxPlayers": 80,
+    "created": "2023-06-08T10:28:14.25Z",
+    "updated": "2026-12-05T15:55:53.295Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "Military",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": false,
+    "isFavoritedByUser": false,
+    "favoritedCount": 437481,
+    "canonicalUrlPath": "/games/13687899540/Cold-War",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 4750561026,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c9f0f458accdde7b46eb6d608c539815/150/150/Image/Png/noFilter",
       "maxPlayers": 80,
       "created": "2023-06-08T10:28:14.25Z",
-      "updated": "2026-12-05T08:24:05.586Z",
-      "playing": 7437,
-      "visits": 74193121,
-      "favorites": 437413,
-      "likes": 276295,
-      "dislikes": 28116,
+      "updated": "2026-12-05T15:55:53.295Z",
+      "playing": 7310,
+      "visits": 74217039,
+      "favorites": 437481,
+      "likes": 276345,
+      "dislikes": 28118,
       "likeRatio": 90.8,
       "peak": 7851,
       "peakAt": 1796408636,
@@ -44,7 +84,7 @@
         "lowUsd": 163229,
         "highUsd": 435279,
         "monthlyRobux": 71591864,
-        "avgPlaying": 5511,
+        "avgPlaying": 5582,
         "basis": "Top Earning chart",
         "earningRank": 52,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        6284,
-        6166,
         6076,
         6137,
         6229,
@@ -110,12 +148,21 @@
         6772,
         6799,
         7252,
-        7407
+        7407,
+        7605,
+        7475
       ],
       "url": "https://www.roblox.com/games/13687899540",
-      "change1h": 4.9,
-      "change24h": 23.7,
+      "change1h": -1.5,
+      "change24h": 19.4,
       "updates": [
+        {
+          "ts": 1796486400,
+          "playing": 7475,
+          "before": 7105,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796459400,
           "playing": 4793,
@@ -178,13 +225,6 @@
           "before": 5381,
           "after": 5506,
           "pct": 2.3
-        },
-        {
-          "ts": 1796114700,
-          "playing": 3063,
-          "before": 2759,
-          "after": 3416,
-          "pct": 23.8
         }
       ]
     }

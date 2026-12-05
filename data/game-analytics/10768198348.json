@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10768198348,
-  "checked_at": "2026-12-05T15:10:36Z",
+  "checked_at": "2026-12-05T16:15:13Z",
   "chart_entry": {
     "universe_id": 10768198348,
     "name": "Kalye [BETA]",
-    "playing": 9781,
+    "playing": 9076,
     "root_place_id": 84640130995225,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d8c99869b1f1858ce7ba95e4d11e07ec/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 57
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10768198348,
+    "rootPlaceId": 84640130995225,
+    "name": "Kalye [BETA]",
+    "description": "Guns are prohibited in this city, forcing hoodlums, thugs, and gang members to pick up martial arts as their main weapon.\n\nWelcome to Kampilan City, a Filipino street-life game where gangs fight for every block. Start or join a gang, spray your tag to claim turf, and lead turf wars against rival players and NPC gangs. Roll for fighting styles like Boxing, Capoeira and Karate and master their combos. Work jobs for cash, pickpocket and threaten civilians, and keep your heat low or the cops will come for you. Lose a fight and you could wake up in a coma.\n\nYOU CAN CHANGE EVERY KEYBIND IN THE KEYBINDS MENU\n\nM1 - Light\nF - Heavy\nR - Grab / Finisher\nHold M2 - Block\nQ - Dash (twice to dodge)\nZ - Lock on (Assisted combat)\nLeft Shift - Sprint\nLeft Ctrl - Shift lock\n\nKalye is in beta. Expect changes, fixes and new content as we build it out.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 35789213,
+      "name": "Istetik Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 9068,
+    "visits": 4165172,
+    "maxPlayers": 50,
+    "created": "2026-09-26T20:38:45.728Z",
+    "updated": "2026-12-05T16:06:12.478Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Open World Action",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 57038,
+    "canonicalUrlPath": "/games/84640130995225/Kalye",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10768198348,
@@ -29,44 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d8c99869b1f1858ce7ba95e4d11e07ec/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-09-26T20:38:45.728Z",
-      "updated": "2026-12-05T05:51:19.949Z",
-      "playing": 9727,
-      "visits": 4134665,
-      "favorites": 56719,
-      "likes": 30834,
-      "dislikes": 870,
-      "likeRatio": 97.3,
+      "updated": "2026-12-05T16:06:12.478Z",
+      "playing": 9035,
+      "visits": 4167458,
+      "favorites": 57056,
+      "likes": 31038,
+      "dislikes": 878,
+      "likeRatio": 97.2,
       "peak": 11229,
       "peakAt": 1796129100,
       "trackedSince": 1795933800,
       "estRevenue": {
-        "monthlyUsd": 24853,
-        "lowUsd": 9941,
-        "highUsd": 62132,
-        "monthlyRobux": 6540168,
-        "avgPlaying": 8073,
+        "monthlyUsd": 24910,
+        "lowUsd": 9964,
+        "highUsd": 62276,
+        "monthlyRobux": 6555328,
+        "avgPlaying": 8135,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9941,
-            "robux": 2616067,
+            "usd": 9964,
+            "robux": 2622131,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24853,
-            "robux": 6540168,
+            "usd": 24910,
+            "robux": 6555328,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62132,
-            "robux": 16350421,
+            "usd": 62276,
+            "robux": 16388320,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        8275,
-        8077,
         7594,
         7220,
         6732,
@@ -112,12 +150,21 @@
         11065,
         11116,
         10503,
-        9915
+        9915,
+        9470,
+        9396
       ],
       "url": "https://www.roblox.com/games/84640130995225",
-      "change1h": -8.9,
-      "change24h": 13.7,
+      "change1h": -6.5,
+      "change24h": 15.5,
       "updates": [
+        {
+          "ts": 1796486400,
+          "playing": 9396,
+          "before": 10412,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796443200,
           "playing": 9045,
@@ -180,13 +227,6 @@
           "before": 7131,
           "after": 4908,
           "pct": -31.2
-        },
-        {
-          "ts": 1796302800,
-          "playing": 8919,
-          "before": 8398,
-          "after": 7488,
-          "pct": -10.8
         }
       ]
     }

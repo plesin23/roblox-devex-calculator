@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10090256806,
-  "checked_at": "2026-12-05T15:09:09Z",
+  "checked_at": "2026-12-05T16:13:42Z",
   "chart_entry": {
     "universe_id": 10090256806,
     "name": "TTK Testing [INFECTED]",
-    "playing": 8055,
+    "playing": 7511,
     "root_place_id": 120189115846709,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 46
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10090256806,
+    "rootPlaceId": 120189115846709,
+    "name": "TTK Testing [INFECTED]",
+    "description": "Go into Settings->Experimental for Bodycam(ish) mode\nPress P for Helmetcam Mode\nGo to Settings->Gameplay for Transparent Optics (Both eyes open)\nOtherwise the game is a fairly standard free-aiming controller.\n\nI'm excited to present PvE soon.\nThis is the quickplay iteration of a game that ultimately will be intended for more intentional squad-based PvP, as well as PvE missions with roomclearing etc.\n\nWEEKLY UPDATES, AND EVEN DAILY UPDATES SOMETIMES. \n\nThe Game Awards 2026 nominee for Best User Creation. First Roblox game to be TGA nominated ever!\nInnovation Awards 2026 winner for Innovation in Tech.\n\nhttps://devforum.roblox.com/t/ttk-our-very-early-tactical-fps/4664539\n\nControls\nFire: M1\nAim: M2\nCrouch: C\nLean left / right: Q / E\nHelmetcam: P\nSwap weapon: Number\n\nLEAD DEVS: PoptartNoahh, CanyonJack.\nBans/detection are randomly delayed/waved :)",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 7358272,
+      "name": "Sable Digital",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 7548,
+    "visits": 86398519,
+    "maxPlayers": 12,
+    "created": "2026-04-27T03:09:10.77Z",
+    "updated": "2026-12-05T14:55:33.649Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 937708,
+    "canonicalUrlPath": "/games/120189115846709/TTK-Testing",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10090256806,
@@ -30,43 +70,41 @@
       "maxPlayers": 12,
       "created": "2026-04-27T03:09:10.77Z",
       "updated": "2026-12-05T14:55:33.649Z",
-      "playing": 7931,
-      "visits": 86341795,
-      "favorites": 937521,
-      "likes": 262232,
-      "dislikes": 26629,
+      "playing": 7463,
+      "visits": 86401371,
+      "favorites": 937723,
+      "likes": 262306,
+      "dislikes": 26648,
       "likeRatio": 90.8,
       "peak": 13062,
       "peakAt": 1796430074,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24853,
-        "lowUsd": 9941,
-        "highUsd": 62132,
-        "monthlyRobux": 6540168,
-        "avgPlaying": 5680,
+        "monthlyUsd": 24910,
+        "lowUsd": 9964,
+        "highUsd": 62276,
+        "monthlyRobux": 6555328,
+        "avgPlaying": 5872,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9941,
-            "robux": 2616067,
+            "usd": 9964,
+            "robux": 2622131,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24853,
-            "robux": 6540168,
+            "usd": 24910,
+            "robux": 6555328,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62132,
-            "robux": 16350421,
+            "usd": 62276,
+            "robux": 16388320,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3215,
-        3370,
         3427,
         3618,
         3524,
@@ -112,18 +150,20 @@
         7926,
         8195,
         8118,
-        8190
+        8190,
+        7653,
+        7675
       ],
       "url": "https://www.roblox.com/games/120189115846709",
-      "change1h": -1.8,
-      "change24h": 129.6,
+      "change1h": -2.9,
+      "change24h": 108.5,
       "updates": [
         {
           "ts": 1796481000,
           "playing": 8118,
           "before": 7890,
-          "after": null,
-          "pct": null
+          "after": 7791,
+          "pct": -1.2
         },
         {
           "ts": 1796424300,

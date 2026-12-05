@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775233577,
-  "checked_at": "2026-12-05T15:07:43Z",
+  "checked_at": "2026-12-05T16:12:18Z",
   "chart_entry": {
     "universe_id": 10775233577,
     "name": "Grow Wings!",
-    "playing": 38479,
+    "playing": 37963,
     "root_place_id": 135213262003668,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 13
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10775233577,
+    "rootPlaceId": 135213262003668,
+    "name": "Grow Wings!",
+    "description": "🪽 Start with tiny wings. Grow them HUGE!\n\nWelcome to Grow Wings! Bounce into the sky, catch amazing pets, and unlock their wings! From little birds to mighty dragons, what will YOU discover above the clouds?\n\n🐦 Catch flying pets and bring them home!\n🪶 Collect feathers to grow BIGGER wings!\n⚡ Unlock new wings and awesome abilities!\n☁️ Fly higher to explore floating islands!\n🐉 Discover sky whales, phoenixes, and rare dragons!\n🌪️ Barrel roll into rivals in mid-air!\n⛈️ Brave the storms to find secret pets!\n\nYour next amazing catch could be just above the clouds. How high can you fly? 🚀",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 887447000,
+      "name": "Scute Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 37882,
+    "visits": 4749205,
+    "maxPlayers": 8,
+    "created": "2026-11-07T22:03:09.51Z",
+    "updated": "2026-12-05T14:11:26.496Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 228189,
+    "canonicalUrlPath": "/games/135213262003668/Grow-Wings",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10775233577,
@@ -30,43 +70,41 @@
       "maxPlayers": 8,
       "created": "2026-11-07T22:03:09.51Z",
       "updated": "2026-12-05T14:11:26.496Z",
-      "playing": 38306,
-      "visits": 4625157,
-      "favorites": 222139,
-      "likes": 35327,
-      "dislikes": 1320,
+      "playing": 38147,
+      "visits": 4751621,
+      "favorites": 228275,
+      "likes": 36264,
+      "dislikes": 1356,
       "likeRatio": 96.4,
       "peak": 39352,
       "peakAt": 1796481900,
       "trackedSince": 1796114700,
       "estRevenue": {
-        "monthlyUsd": 24853,
-        "lowUsd": 9941,
-        "highUsd": 62132,
-        "monthlyRobux": 6540168,
-        "avgPlaying": 25114,
+        "monthlyUsd": 24910,
+        "lowUsd": 9964,
+        "highUsd": 62276,
+        "monthlyRobux": 6555328,
+        "avgPlaying": 25657,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9941,
-            "robux": 2616067,
+            "usd": 9964,
+            "robux": 2622131,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24853,
-            "robux": 6540168,
+            "usd": 24910,
+            "robux": 6555328,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62132,
-            "robux": 16350421,
+            "usd": 62276,
+            "robux": 16388320,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        27163,
-        26582,
         25728,
         24709,
         23978,
@@ -112,18 +150,20 @@
         30716,
         34565,
         38474,
-        38818
+        38818,
+        38047,
+        38333
       ],
       "url": "https://www.roblox.com/games/135213262003668",
-      "change1h": 2.6,
-      "change24h": 40.4,
+      "change1h": -0.3,
+      "change24h": 45.9,
       "updates": [
         {
           "ts": 1796475600,
           "playing": 29743,
           "before": 26817,
-          "after": 35106,
-          "pct": 30.9
+          "after": 36103,
+          "pct": 34.6
         },
         {
           "ts": 1796463900,
