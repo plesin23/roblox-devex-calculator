@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776189082,
-  "checked_at": "2026-12-05T11:22:37Z",
+  "checked_at": "2026-12-05T12:19:10Z",
   "chart_entry": {
     "universe_id": 10776189082,
     "name": "[UPD] Ragdoll Streets",
-    "playing": 5894,
+    "playing": 6250,
     "root_place_id": 138682348616613,
     "creator": "",
     "visits": null,
@@ -29,22 +29,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-12T18:01:17.595Z",
-      "updated": "2026-12-05T10:27:57.702Z",
-      "playing": 5918,
-      "visits": 2351314,
-      "favorites": 75822,
-      "likes": 1419,
-      "dislikes": 1363,
-      "likeRatio": 51,
-      "peak": 5969,
-      "peakAt": 1796324400,
+      "updated": "2026-12-05T12:06:23.591Z",
+      "playing": 6606,
+      "visits": 2392083,
+      "favorites": 76716,
+      "likes": 1444,
+      "dislikes": 1380,
+      "likeRatio": 51.1,
+      "peak": 6606,
+      "peakAt": 1796473150,
       "trackedSince": 1795732406,
       "estRevenue": {
         "monthlyUsd": 24795,
         "lowUsd": 9918,
         "highUsd": 61988,
         "monthlyRobux": 6525076,
-        "avgPlaying": 5008,
+        "avgPlaying": 5120,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        3735,
-        4120,
         4595,
         4952,
         4966,
@@ -112,18 +110,27 @@
         5540,
         5622,
         5758,
-        5894
+        5894,
+        6285,
+        6361
       ],
       "url": "https://www.roblox.com/games/138682348616613",
-      "change1h": 3,
-      "change24h": 65.2,
+      "change1h": 12.1,
+      "change24h": 60.3,
       "updates": [
+        {
+          "ts": 1796472900,
+          "playing": 6361,
+          "before": 5784,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796460300,
           "playing": 5182,
           "before": 4611,
-          "after": 5609,
-          "pct": 21.6
+          "after": 5699,
+          "pct": 23.6
         },
         {
           "ts": 1796437800,
@@ -180,13 +187,6 @@
           "before": 1992,
           "after": 1823,
           "pct": -8.5
-        },
-        {
-          "ts": 1796164200,
-          "playing": 2424,
-          "before": null,
-          "after": 2115,
-          "pct": null
         }
       ]
     }
@@ -280,9 +280,9 @@
       "id": 2105142349,
       "productId": 3739010132,
       "name": "Second Gun Slot",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -295,15 +295,15 @@
       "displayDescription": "A second main gun slot on your hotbar, key 2: carry two main guns at once. Equip a new main gun and your last one moves to slot 2. For good, in every server.",
       "displayIconImageAssetId": 74868506758585,
       "created": "2026-12-03T10:40:31.869Z",
-      "updated": "2026-12-03T10:40:31.869Z"
+      "updated": "2026-12-05T12:01:31.979Z"
     },
     {
       "id": 2108981090,
       "productId": 3739010124,
       "name": "Insured Bag",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -316,15 +316,15 @@
       "displayDescription": "Go down with a heist bag and half of it is paid to you at once. The other half drops as before. The small bank, the jeweller and the Borough Reserve. For good, in every server.",
       "displayIconImageAssetId": 80316722704457,
       "created": "2026-12-03T10:40:30.663Z",
-      "updated": "2026-12-03T10:40:30.663Z"
+      "updated": "2026-12-05T12:01:31.534Z"
     },
     {
       "id": 2107901954,
       "productId": 3739010116,
       "name": "Medic",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -337,15 +337,15 @@
       "displayDescription": "Every life starts with 6 bandages, not 3. Putting one on takes half the time, and so does reviving another player. For good, in every server.",
       "displayIconImageAssetId": 131628516070856,
       "created": "2026-12-03T10:40:29.45Z",
-      "updated": "2026-12-03T10:48:01.212Z"
+      "updated": "2026-12-05T12:01:31.033Z"
     },
     {
       "id": 2105658402,
       "productId": 3739010002,
       "name": "Armoured",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -358,7 +358,7 @@
       "displayDescription": "Heavy armour goes on every time you spawn or revive. Pistols, buckshot and rifles on the chest only bruise you. The .50s go through, your head is open, and you move a little slower. For good, in every server.",
       "displayIconImageAssetId": 105186025835106,
       "created": "2026-12-03T10:40:10.001Z",
-      "updated": "2026-12-03T10:40:10.001Z"
+      "updated": "2026-12-05T12:01:20.399Z"
     }
   ],
   "errors": [],
@@ -452,9 +452,9 @@
         "id": 2105142349,
         "productId": 3739010132,
         "name": "Second Gun Slot",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -467,15 +467,15 @@
         "displayDescription": "A second main gun slot on your hotbar, key 2: carry two main guns at once. Equip a new main gun and your last one moves to slot 2. For good, in every server.",
         "displayIconImageAssetId": 74868506758585,
         "created": "2026-12-03T10:40:31.869Z",
-        "updated": "2026-12-03T10:40:31.869Z"
+        "updated": "2026-12-05T12:01:31.979Z"
       },
       {
         "id": 2108981090,
         "productId": 3739010124,
         "name": "Insured Bag",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -488,15 +488,15 @@
         "displayDescription": "Go down with a heist bag and half of it is paid to you at once. The other half drops as before. The small bank, the jeweller and the Borough Reserve. For good, in every server.",
         "displayIconImageAssetId": 80316722704457,
         "created": "2026-12-03T10:40:30.663Z",
-        "updated": "2026-12-03T10:40:30.663Z"
+        "updated": "2026-12-05T12:01:31.534Z"
       },
       {
         "id": 2107901954,
         "productId": 3739010116,
         "name": "Medic",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -509,15 +509,15 @@
         "displayDescription": "Every life starts with 6 bandages, not 3. Putting one on takes half the time, and so does reviving another player. For good, in every server.",
         "displayIconImageAssetId": 131628516070856,
         "created": "2026-12-03T10:40:29.45Z",
-        "updated": "2026-12-03T10:48:01.212Z"
+        "updated": "2026-12-05T12:01:31.033Z"
       },
       {
         "id": 2105658402,
         "productId": 3739010002,
         "name": "Armoured",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -530,7 +530,7 @@
         "displayDescription": "Heavy armour goes on every time you spawn or revive. Pistols, buckshot and rifles on the chest only bruise you. The .50s go through, your head is open, and you move a little slower. For good, in every server.",
         "displayIconImageAssetId": 105186025835106,
         "created": "2026-12-03T10:40:10.001Z",
-        "updated": "2026-12-03T10:40:10.001Z"
+        "updated": "2026-12-05T12:01:20.399Z"
       }
     ],
     "nextPageToken": ""

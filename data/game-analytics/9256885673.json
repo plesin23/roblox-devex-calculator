@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 9256885673,
-  "checked_at": "2026-12-05T11:23:19Z",
+  "checked_at": "2026-12-05T12:19:47Z",
   "chart_entry": {
     "universe_id": 9256885673,
     "name": "[⚖️ TRADE] Eldforge",
-    "playing": 3305,
+    "playing": 3635,
     "root_place_id": 102667004801396,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-01e058ad53b00c90c25d3405d11abdf4/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 78
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-01e058ad53b00c90c25d3405d11abdf4/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2025-11-28T05:25:07.89Z",
-      "updated": "2026-12-05T11:18:21.693Z",
-      "playing": 3319,
-      "visits": 1063530,
-      "favorites": 17461,
-      "likes": 5115,
-      "dislikes": 1306,
+      "updated": "2026-12-05T12:03:57.586Z",
+      "playing": 3679,
+      "visits": 1072856,
+      "favorites": 17602,
+      "likes": 5180,
+      "dislikes": 1316,
       "likeRatio": 79.7,
       "peak": 3834,
       "peakAt": 1796445900,
@@ -44,7 +44,7 @@
         "lowUsd": 9918,
         "highUsd": 61988,
         "monthlyRobux": 6525076,
-        "avgPlaying": 3193,
+        "avgPlaying": 3214,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        2359,
-        2419,
         1962,
         1882,
         2017,
@@ -112,18 +110,27 @@
         3151,
         3227,
         3242,
-        3334
+        3334,
+        3401,
+        3660
       ],
       "url": "https://www.roblox.com/games/102667004801396",
-      "change1h": 3.7,
-      "change24h": null,
+      "change1h": 10.3,
+      "change24h": 39.8,
       "updates": [
+        {
+          "ts": 1796471100,
+          "playing": 3401,
+          "before": 3251,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796459400,
           "playing": 3279,
           "before": 3541,
-          "after": 3240,
-          "pct": -8.5
+          "after": 3251,
+          "pct": -8.2
         },
         {
           "ts": 1796441400,
@@ -180,13 +187,6 @@
           "before": 2496,
           "after": 2068,
           "pct": -17.2
-        },
-        {
-          "ts": 1796295600,
-          "playing": 1857,
-          "before": 1679,
-          "after": 2187,
-          "pct": 30.2
         }
       ]
     }
