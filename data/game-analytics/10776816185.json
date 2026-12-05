@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10776816185,
-  "checked_at": "2026-12-05T21:15:25Z",
+  "checked_at": "2026-12-05T22:12:21Z",
   "chart_entry": {
     "universe_id": 10776816185,
     "name": "Road to Area 51",
-    "playing": 18837,
+    "playing": 18182,
     "root_place_id": 115862955981341,
-    "creator": "",
-    "visits": null,
+    "creator": "Road to Area 51",
+    "visits": 3158651,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cc6a63fbeb0cc2a3462e2447b2e195e9/150/150/Image/Png/noFilter",
-    "rank_change": 4,
-    "rank": 38
+    "rank_change": 3,
+    "rank": 35
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10776816185,
+    "rootPlaceId": 115862955981341,
+    "name": "Road to Area 51",
+    "description": "The aliens took the city in one night. The emergency broadcast gave one order: get to Area 51.\n\nPile your crew onto an old flatbed truck and drive 51 miles of open road, from quiet farm towns to the alien desert.\n\n🚚 Keep the truck fueled and upgrade it on the way\n🔍 Search houses, cars and roadside stops for loot\n💰 Sell your finds in town for better gear\n👽 Fight off aliens and giant monsters, day and night\n🎖️ Unlock classes, each with its own kit and perk\n🛸 Break into Area 51 and end the invasion\n\nUp to 4 players per truck. No crew has made it there yet. Will yours?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 51718762,
+      "name": "Road to Area 51",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 18231,
+    "visits": 3158651,
+    "maxPlayers": 50,
+    "created": "2026-11-15T05:36:08.169Z",
+    "updated": "2026-12-05T17:35:04.239Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Adventure",
+    "genre_l2": "",
+    "untranslated_genre_l1": "adventure",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 10797,
+    "canonicalUrlPath": "/games/115862955981341/Road-to-Area-51",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10776816185,
@@ -30,12 +70,12 @@
       "maxPlayers": 50,
       "created": "2026-11-15T05:36:08.169Z",
       "updated": "2026-12-05T17:35:04.239Z",
-      "playing": 18860,
-      "visits": 3071712,
-      "favorites": 10391,
-      "likes": 1149,
-      "dislikes": 122,
-      "likeRatio": 90.4,
+      "playing": 18246,
+      "visits": 3162417,
+      "favorites": 10813,
+      "likes": 1218,
+      "dislikes": 124,
+      "likeRatio": 90.8,
       "peak": 20031,
       "peakAt": 1796502487,
       "trackedSince": 1796236200,
@@ -44,7 +84,7 @@
         "lowUsd": 9895,
         "highUsd": 61845,
         "monthlyRobux": 6510050,
-        "avgPlaying": 11533,
+        "avgPlaying": 11995,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +105,6 @@
         }
       },
       "spark": [
-        7164,
-        7012,
         6777,
         6700,
         6663,
@@ -112,11 +150,13 @@
         18817,
         19918,
         20031,
-        19284
+        19284,
+        18663,
+        18180
       ],
       "url": "https://www.roblox.com/games/115862955981341",
-      "change1h": -5.6,
-      "change24h": 161.7,
+      "change1h": -3.1,
+      "change24h": 161.1,
       "updates": [
         {
           "ts": 1796484600,
@@ -192,27 +232,6 @@
     }
   },
   "passes": [
-    {
-      "id": 2107786364,
-      "productId": 3738233408,
-      "name": "Limited Tank",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 51718762,
-        "name": "Road to Area 51",
-        "deprecatedId": 11980955093
-      },
-      "displayName": "Limited Tank",
-      "displayDescription": "The Ironclad: a missile tank truck with its own gunner seat and tank trailer. Equipped the moment you buy it. Only 100 will ever be sold. Yours forever.",
-      "displayIconImageAssetId": 91357360853627,
-      "created": "2026-12-01T22:06:25.836Z",
-      "updated": "2026-12-02T08:25:15.793Z"
-    },
     {
       "id": 2098559428,
       "productId": 3735980032,
@@ -359,32 +378,32 @@
       "displayIconImageAssetId": 75504160697339,
       "created": "2026-12-05T19:12:37.232Z",
       "updated": "2026-12-05T19:12:37.232Z"
+    },
+    {
+      "id": 2107786364,
+      "productId": 3738233408,
+      "name": "Limited Tank",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 51718762,
+        "name": "Road to Area 51",
+        "deprecatedId": 11980955093
+      },
+      "displayName": "Limited Tank",
+      "displayDescription": "The Ironclad: a missile tank truck with its own gunner seat and tank trailer. Equipped the moment you buy it. Only 100 will ever be sold. Yours forever.",
+      "displayIconImageAssetId": 91357360853627,
+      "created": "2026-12-01T22:06:25.836Z",
+      "updated": "2026-12-05T21:17:36.046Z"
     }
   ],
   "errors": [],
   "passes_response": {
     "gamePasses": [
-      {
-        "id": 2107786364,
-        "productId": 3738233408,
-        "name": "Limited Tank",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 51718762,
-          "name": "Road to Area 51",
-          "deprecatedId": 11980955093
-        },
-        "displayName": "Limited Tank",
-        "displayDescription": "The Ironclad: a missile tank truck with its own gunner seat and tank trailer. Equipped the moment you buy it. Only 100 will ever be sold. Yours forever.",
-        "displayIconImageAssetId": 91357360853627,
-        "created": "2026-12-01T22:06:25.836Z",
-        "updated": "2026-12-02T08:25:15.793Z"
-      },
       {
         "id": 2098559428,
         "productId": 3735980032,
@@ -531,6 +550,27 @@
         "displayIconImageAssetId": 75504160697339,
         "created": "2026-12-05T19:12:37.232Z",
         "updated": "2026-12-05T19:12:37.232Z"
+      },
+      {
+        "id": 2107786364,
+        "productId": 3738233408,
+        "name": "Limited Tank",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 51718762,
+          "name": "Road to Area 51",
+          "deprecatedId": 11980955093
+        },
+        "displayName": "Limited Tank",
+        "displayDescription": "The Ironclad: a missile tank truck with its own gunner seat and tank trailer. Equipped the moment you buy it. Only 100 will ever be sold. Yours forever.",
+        "displayIconImageAssetId": 91357360853627,
+        "created": "2026-12-01T22:06:25.836Z",
+        "updated": "2026-12-05T21:17:36.046Z"
       }
     ],
     "nextPageToken": ""

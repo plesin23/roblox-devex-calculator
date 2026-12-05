@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 3347009580,
-  "checked_at": "2026-12-05T21:14:30Z",
+  "checked_at": "2026-12-05T22:12:33Z",
   "chart_entry": {
     "universe_id": 3347009580,
     "name": "[PATCH] fight in a town",
-    "playing": 15018,
+    "playing": 13921,
     "root_place_id": 8839087061,
-    "creator": "",
-    "visits": null,
+    "creator": "Games At 3AM",
+    "visits": 8029875,
     "icon_url": "https://tr.rbxcdn.com/180DAY-5746667685068e871b813f1c5e1cdc83/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 23
+    "rank_change": -1,
+    "rank": 24
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 3347009580,
+    "rootPlaceId": 8839087061,
+    "name": "[PATCH] fight in a town",
+    "description": "\"fight in a town\" is a ffa fighting game with the setting being a town. You can do parkour to get around, hangout with friends, and fight random people.\n\nGAME IS IN BETA, EXPECT BUGS!\nCONTROLS ARE DISPLAYED IN GAME!\nGAME SUPPORTS: PC, MOBILE, CONSOLE\n\nDeveloped by: @ethourah, @xXUltraGodXx\nContributions: @Nymfei, @axteurv1\nTags: Battleground, Fighting, PVP, RP, Roleplay",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 14001153,
+      "name": "Games At 3AM",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 13921,
+    "visits": 8029875,
+    "maxPlayers": 24,
+    "created": "2022-02-16T08:24:58.473Z",
+    "updated": "2026-12-05T21:59:33.665Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 64614,
+    "canonicalUrlPath": "/games/8839087061/fight-in-a-town",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 3347009580,
@@ -29,13 +69,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-5746667685068e871b813f1c5e1cdc83/150/150/Image/Png/noFilter",
       "maxPlayers": 24,
       "created": "2022-02-16T08:24:58.473Z",
-      "updated": "2026-12-05T19:10:53.496Z",
-      "playing": 14985,
-      "visits": 7970848,
-      "favorites": 64152,
-      "likes": 62176,
-      "dislikes": 7202,
-      "likeRatio": 89.6,
+      "updated": "2026-12-05T21:59:33.665Z",
+      "playing": 13742,
+      "visits": 8032684,
+      "favorites": 64626,
+      "likes": 62836,
+      "dislikes": 7246,
+      "likeRatio": 89.7,
       "peak": 16386,
       "peakAt": 1796499900,
       "trackedSince": 1796014800,
@@ -44,7 +84,7 @@
         "lowUsd": 49797,
         "highUsd": 132792,
         "monthlyRobux": 21840810,
-        "avgPlaying": 12144,
+        "avgPlaying": 12272,
         "basis": "Top Earning chart",
         "earningRank": 155,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        11475,
-        11700,
         11358,
         11050,
         11489,
@@ -110,18 +148,27 @@
         13881,
         16342,
         15759,
-        15410
+        15410,
+        14770,
+        13942
       ],
       "url": "https://www.roblox.com/games/8839087061",
-      "change1h": -7.1,
-      "change24h": 27.2,
+      "change1h": -8.3,
+      "change24h": 20.2,
       "updates": [
+        {
+          "ts": 1796508000,
+          "playing": 13942,
+          "before": 15001,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796495400,
           "playing": 14354,
           "before": 14048,
-          "after": 15023,
-          "pct": 6.9
+          "after": 15002,
+          "pct": 6.8
         },
         {
           "ts": 1796459400,
@@ -178,13 +225,6 @@
           "before": 10998,
           "after": 11508,
           "pct": 4.6
-        },
-        {
-          "ts": 1796227200,
-          "playing": 10311,
-          "before": 10302,
-          "after": 10998,
-          "pct": 6.8
         }
       ]
     }
