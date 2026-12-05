@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 3347009580,
-  "checked_at": "2026-12-05T03:31:01Z",
+  "checked_at": "2026-12-05T05:30:42Z",
   "chart_entry": {
     "universe_id": 3347009580,
     "name": "[PATCH] fight in a town",
-    "playing": 13910,
+    "playing": 12087,
     "root_place_id": 8839087061,
     "creator": "",
     "visits": null,
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-5746667685068e871b813f1c5e1cdc83/150/150/Image/Png/noFilter",
       "maxPlayers": 24,
       "created": "2022-02-16T08:24:58.473Z",
-      "updated": "2026-12-04T22:54:11.966Z",
-      "playing": 13866,
-      "visits": 7036624,
-      "favorites": 58325,
-      "likes": 54786,
-      "dislikes": 6611,
-      "likeRatio": 89.2,
+      "updated": "2026-12-05T05:15:30.088Z",
+      "playing": 12012,
+      "visits": 7157630,
+      "favorites": 58997,
+      "likes": 55755,
+      "dislikes": 6694,
+      "likeRatio": 89.3,
       "peak": 14771,
       "peakAt": 1796261400,
       "trackedSince": 1796014800,
       "estRevenue": {
-        "monthlyUsd": 59971,
-        "lowUsd": 35983,
-        "highUsd": 95954,
-        "monthlyRobux": 15781936,
-        "avgPlaying": 9620,
+        "monthlyUsd": 59661,
+        "lowUsd": 35797,
+        "highUsd": 95458,
+        "monthlyRobux": 15700263,
+        "avgPlaying": 10045,
         "basis": "Top Earning chart",
-        "earningRank": 209,
+        "earningRank": 210,
         "tiers": {
           "low": {
-            "usd": 35983,
-            "robux": 9469162
+            "usd": 35797,
+            "robux": 9420158
           },
           "typical": {
-            "usd": 59971,
-            "robux": 15781936
+            "usd": 59661,
+            "robux": 15700263
           },
           "high": {
-            "usd": 95954,
-            "robux": 25251098
+            "usd": 95458,
+            "robux": 25120421
           }
         }
       },
       "spark": [
-        8698,
-        8010,
-        7255,
-        6666,
         6332,
         6178,
         6031,
@@ -110,12 +106,23 @@
         13759,
         14321,
         14382,
-        13866
+        13866,
+        13249,
+        13627,
+        13061,
+        12012
       ],
       "url": "https://www.roblox.com/games/8839087061",
-      "change1h": -3.2,
-      "change24h": 44.8,
+      "change1h": -11.9,
+      "change24h": 80.2,
       "updates": [
+        {
+          "ts": 1796446800,
+          "playing": 13061,
+          "before": 13868,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796418000,
           "playing": 11860,
@@ -178,13 +185,6 @@
           "before": 7645,
           "after": 7066,
           "pct": -7.6
-        },
-        {
-          "ts": 1796182200,
-          "playing": 10777,
-          "before": 11376,
-          "after": 8271,
-          "pct": -27.3
         }
       ]
     }

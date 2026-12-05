@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 111958650,
-  "checked_at": "2026-12-05T03:31:26Z",
+  "checked_at": "2026-12-05T05:31:08Z",
   "chart_entry": {
     "universe_id": 111958650,
     "name": "Arsenal",
-    "playing": 5151,
+    "playing": 4394,
     "root_place_id": 286090429,
     "creator": "",
     "visits": null,
@@ -30,45 +30,41 @@
       "maxPlayers": 16,
       "created": "2015-08-18T06:19:03.177Z",
       "updated": "2026-12-05T03:01:02.558Z",
-      "playing": 5251,
-      "visits": 6340931202,
-      "favorites": 11531484,
-      "likes": 5133080,
-      "dislikes": 666915,
+      "playing": 4305,
+      "visits": 6340996919,
+      "favorites": 11531525,
+      "likes": 5133103,
+      "dislikes": 666916,
       "likeRatio": 88.5,
       "peak": 5251,
       "peakAt": 1796441400,
       "trackedSince": 1795931636,
       "estRevenue": {
-        "monthlyUsd": 24738,
-        "lowUsd": 9895,
-        "highUsd": 61845,
-        "monthlyRobux": 6510050,
-        "avgPlaying": 3404,
+        "monthlyUsd": 24681,
+        "lowUsd": 9873,
+        "highUsd": 61703,
+        "monthlyRobux": 6495091,
+        "avgPlaying": 3507,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9895,
-            "robux": 2604020,
+            "usd": 9873,
+            "robux": 2598036,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24738,
-            "robux": 6510050,
+            "usd": 24681,
+            "robux": 6495091,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61845,
-            "robux": 16275126,
+            "usd": 61703,
+            "robux": 16237728,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        4001,
-        3969,
-        3803,
-        3574,
         3360,
         3128,
         3037,
@@ -112,18 +108,22 @@
         4601,
         5121,
         5229,
-        5251
+        5251,
+        5079,
+        4775,
+        4482,
+        4305
       ],
       "url": "https://www.roblox.com/games/286090429",
-      "change1h": 2.5,
-      "change24h": 36.4,
+      "change1h": -9.8,
+      "change24h": 33.9,
       "updates": [
         {
           "ts": 1796440500,
           "playing": 5150,
           "before": 4558,
-          "after": null,
-          "pct": null
+          "after": 4790,
+          "pct": 5.1
         },
         {
           "ts": 1796414400,

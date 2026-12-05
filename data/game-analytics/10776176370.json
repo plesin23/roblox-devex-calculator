@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776176370,
-  "checked_at": "2026-12-05T03:31:03Z",
+  "checked_at": "2026-12-05T05:30:44Z",
   "chart_entry": {
     "universe_id": 10776176370,
-    "name": " RO-CAM [NIGHTVISION]",
-    "playing": 7139,
+    "name": " RO-CAM [NEW ZOMBIES MAP]",
+    "playing": 5933,
     "root_place_id": 72746154142907,
     "creator": "",
     "visits": null,
@@ -18,7 +18,7 @@
     "game": {
       "universeId": 10776176370,
       "placeId": 72746154142907,
-      "name": " RO-CAM [NIGHTVISION]",
+      "name": " RO-CAM [NEW ZOMBIES MAP]",
       "creator": {
         "id": 453426621,
         "name": "shlop games",
@@ -27,46 +27,42 @@
       },
       "genre": "Shooter",
       "icon": "https://tr.rbxcdn.com/180DAY-48be417c35e56dfd15e10ecc444e052d/150/150/Image/Png/noFilter",
-      "maxPlayers": 12,
+      "maxPlayers": 16,
       "created": "2026-11-12T16:42:49.204Z",
-      "updated": "2026-12-05T01:17:46.269Z",
-      "playing": 7097,
-      "visits": 7976400,
-      "favorites": 61175,
-      "likes": 19532,
-      "dislikes": 4938,
+      "updated": "2026-12-05T05:24:19.03Z",
+      "playing": 5900,
+      "visits": 8063018,
+      "favorites": 61602,
+      "likes": 19654,
+      "dislikes": 4984,
       "likeRatio": 79.8,
       "peak": 10406,
       "peakAt": 1795881600,
       "trackedSince": 1795622400,
       "estRevenue": {
-        "monthlyUsd": 32910,
-        "lowUsd": 19746,
-        "highUsd": 52656,
-        "monthlyRobux": 8660457,
-        "avgPlaying": 6043,
+        "monthlyUsd": 32811,
+        "lowUsd": 19687,
+        "highUsd": 52498,
+        "monthlyRobux": 8634598,
+        "avgPlaying": 6195,
         "basis": "Top Earning chart",
-        "earningRank": 363,
+        "earningRank": 364,
         "tiers": {
           "low": {
-            "usd": 19746,
-            "robux": 5196274
+            "usd": 19687,
+            "robux": 5180759
           },
           "typical": {
-            "usd": 32910,
-            "robux": 8660457
+            "usd": 32811,
+            "robux": 8634598
           },
           "high": {
-            "usd": 52656,
-            "robux": 13856731
+            "usd": 52498,
+            "robux": 13815356
           }
         }
       },
       "spark": [
-        5262,
-        4585,
-        4252,
-        3900,
         4159,
         3892,
         3819,
@@ -110,18 +106,29 @@
         6803,
         7095,
         7227,
-        7097
+        7097,
+        7156,
+        6422,
+        6044,
+        5900
       ],
       "url": "https://www.roblox.com/games/72746154142907",
-      "change1h": 0,
-      "change24h": 30.2,
+      "change1h": -8.1,
+      "change24h": 51.3,
       "updates": [
+        {
+          "ts": 1796445000,
+          "playing": 6422,
+          "before": 6892,
+          "after": 6023,
+          "pct": -12.6
+        },
         {
           "ts": 1796433300,
           "playing": 6099,
           "before": 6195,
-          "after": 6815,
-          "pct": 10
+          "after": 6892,
+          "pct": 11.2
         },
         {
           "ts": 1796421600,
@@ -178,13 +185,6 @@
           "before": 6789,
           "after": 6108,
           "pct": -10
-        },
-        {
-          "ts": 1796229900,
-          "playing": 7899,
-          "before": 7830,
-          "after": 7827,
-          "pct": 0
         }
       ]
     }

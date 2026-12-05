@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10770730129,
-  "checked_at": "2026-12-05T03:29:10Z",
+  "checked_at": "2026-12-05T05:29:07Z",
   "chart_entry": {
     "universe_id": 10770730129,
     "name": "Ragdoll Soccer",
-    "playing": 41009,
+    "playing": 27597,
     "root_place_id": 106931373443671,
     "creator": "Ragdoll Athletics",
-    "visits": 118544275,
+    "visits": 118979855,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4798af331cc87a809121ebaa681d8681/150/150/Image/Png/noFilter",
-    "rank_change": -2,
-    "rank": 35
+    "rank_change": -14,
+    "rank": 49
   },
   "robloxGame": null,
   "secondary": {
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4798af331cc87a809121ebaa681d8681/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-13T22:05:15.803Z",
-      "updated": "2026-12-05T02:04:24.054Z",
-      "playing": 41009,
-      "visits": 118549656,
-      "favorites": 136015,
-      "likes": 57350,
-      "dislikes": 17395,
-      "likeRatio": 76.7,
+      "updated": "2026-12-05T04:21:13.98Z",
+      "playing": 27489,
+      "visits": 118985019,
+      "favorites": 136364,
+      "likes": 57644,
+      "dislikes": 17427,
+      "likeRatio": 76.8,
       "peak": 81116,
       "peakAt": 1795374000,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24738,
-        "lowUsd": 9895,
-        "highUsd": 61845,
-        "monthlyRobux": 6510050,
-        "avgPlaying": 30766,
+        "monthlyUsd": 24681,
+        "lowUsd": 9873,
+        "highUsd": 61703,
+        "monthlyRobux": 6495091,
+        "avgPlaying": 31682,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9895,
-            "robux": 2604020,
+            "usd": 9873,
+            "robux": 2598036,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24738,
-            "robux": 6510050,
+            "usd": 24681,
+            "robux": 6495091,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61845,
-            "robux": 16275126,
+            "usd": 61703,
+            "robux": 16237728,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        27079,
-        23246,
-        19208,
-        16704,
         14829,
         13146,
         12124,
@@ -112,18 +108,29 @@
         44173,
         44521,
         44552,
-        42255
+        42255,
+        39213,
+        35477,
+        32515,
+        28815
       ],
       "url": "https://www.roblox.com/games/106931373443671",
-      "change1h": -8,
-      "change24h": 42.8,
+      "change1h": -18.9,
+      "change24h": 73.5,
       "updates": [
+        {
+          "ts": 1796444100,
+          "playing": 35477,
+          "before": 42785,
+          "after": 30654,
+          "pct": -28.4
+        },
         {
           "ts": 1796430600,
           "playing": 42594,
           "before": 44353,
-          "after": 43702,
-          "pct": -1.5
+          "after": 43509,
+          "pct": -1.9
         },
         {
           "ts": 1796418000,
@@ -180,13 +187,6 @@
           "before": 50907,
           "after": 36483,
           "pct": -28.3
-        },
-        {
-          "ts": 1795919400,
-          "playing": 59326,
-          "before": 60460,
-          "after": 53007,
-          "pct": -12.3
         }
       ]
     }

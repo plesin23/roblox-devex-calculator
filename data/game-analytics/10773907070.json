@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773907070,
-  "checked_at": "2026-12-05T03:31:16Z",
+  "checked_at": "2026-12-05T05:30:57Z",
   "chart_entry": {
     "universe_id": 10773907070,
     "name": "RoChess!",
-    "playing": 11593,
+    "playing": 9481,
     "root_place_id": 130878180532794,
     "creator": "",
     "visits": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4b6ef8506db705f63e3227ba4af0e962/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-10-31T00:31:58.935Z",
-      "updated": "2026-12-04T07:36:25.911Z",
-      "playing": 11528,
-      "visits": 34649241,
-      "favorites": 38562,
-      "likes": 12857,
-      "dislikes": 4448,
+      "updated": "2026-12-05T04:46:34.624Z",
+      "playing": 9476,
+      "visits": 34816387,
+      "favorites": 38737,
+      "likes": 12925,
+      "dislikes": 4474,
       "likeRatio": 74.3,
       "peak": 11528,
       "peakAt": 1796441400,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24738,
-        "lowUsd": 9895,
-        "highUsd": 61845,
-        "monthlyRobux": 6510050,
-        "avgPlaying": 8320,
+        "monthlyUsd": 24681,
+        "lowUsd": 9873,
+        "highUsd": 61703,
+        "monthlyRobux": 6495091,
+        "avgPlaying": 8693,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9895,
-            "robux": 2604020,
+            "usd": 9873,
+            "robux": 2598036,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24738,
-            "robux": 6510050,
+            "usd": 24681,
+            "robux": 6495091,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61845,
-            "robux": 16275126,
+            "usd": 61703,
+            "robux": 16237728,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        7430,
-        6895,
-        6862,
-        6128,
         5691,
         5512,
         5645,
@@ -112,12 +108,23 @@
         10707,
         11312,
         11179,
-        11528
+        11528,
+        11243,
+        10706,
+        9989,
+        9476
       ],
       "url": "https://www.roblox.com/games/130878180532794",
-      "change1h": 1.9,
-      "change24h": 67.2,
+      "change1h": -11.5,
+      "change24h": 71.9,
       "updates": [
+        {
+          "ts": 1796445000,
+          "playing": 10706,
+          "before": 10954,
+          "after": 9904,
+          "pct": -9.6
+        },
         {
           "ts": 1796365800,
           "playing": 5806,
@@ -180,13 +187,6 @@
           "before": 6873,
           "after": 8086,
           "pct": 17.7
-        },
-        {
-          "ts": 1795689900,
-          "playing": 5080,
-          "before": 4857,
-          "after": 6165,
-          "pct": 26.9
         }
       ]
     }
