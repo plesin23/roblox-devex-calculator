@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10772627574,
-  "checked_at": "2026-11-30T17:30:54Z",
+  "checked_at": "2026-12-05T07:45:42Z",
   "chart_entry": {
     "universe_id": 10772627574,
     "name": "Cook Pizzas [Anomaly]",
-    "playing": 14627,
+    "playing": 16216,
     "root_place_id": 99905511294377,
     "creator": "KAJA Survivals",
-    "visits": 31140714,
+    "visits": 34613501,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c9fecd254f353a600670d0c831071488/150/150/Image/Png/noFilter",
     "rank_change": null,
-    "rank": 94
+    "rank": 93
   },
   "robloxGame": null,
   "secondary": {
@@ -23,53 +23,46 @@
         "id": 34791999,
         "name": "KAJA Survivals",
         "type": "Group",
-        "verified": false
+        "verified": true
       },
       "genre": "Survival",
       "icon": "https://tr.rbxcdn.com/180DAY-c9fecd254f353a600670d0c831071488/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-10-23T21:49:57.128Z",
-      "updated": "2026-11-30T13:21:26.964Z",
-      "playing": 14502,
-      "visits": 31142557,
-      "favorites": 70935,
-      "likes": 7494,
-      "dislikes": 2514,
-      "likeRatio": 74.9,
+      "updated": "2026-12-03T13:18:58.38Z",
+      "playing": 16318,
+      "visits": 34615848,
+      "favorites": 82325,
+      "likes": 8697,
+      "dislikes": 2824,
+      "likeRatio": 75.5,
       "peak": 27596,
       "peakAt": 1795884300,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 43810,
-        "lowUsd": 26286,
-        "highUsd": 70096,
-        "monthlyRobux": 11528891,
-        "avgPlaying": 16607,
+        "monthlyUsd": 42164,
+        "lowUsd": 25299,
+        "highUsd": 67463,
+        "monthlyRobux": 11095921,
+        "avgPlaying": 16318,
         "basis": "Top Earning chart",
-        "earningRank": 279,
+        "earningRank": 289,
         "tiers": {
           "low": {
-            "usd": 26286,
-            "robux": 6917335
+            "usd": 25299,
+            "robux": 6657552
           },
           "typical": {
-            "usd": 43810,
-            "robux": 11528891
+            "usd": 42164,
+            "robux": 11095921
           },
           "high": {
-            "usd": 70096,
-            "robux": 18446226
+            "usd": 67463,
+            "robux": 17753473
           }
         }
       },
       "spark": [
-        20004,
-        19694,
-        19175,
-        18564,
-        18317,
-        18295,
-        18050,
         18993,
         19039,
         19608,
@@ -110,17 +103,31 @@
         9731,
         14318,
         14777,
-        14502
+        14502,
+        13715,
+        12972,
+        11832,
+        11178,
+        8824,
+        8507,
+        16318
       ],
       "url": "https://www.roblox.com/games/99905511294377",
-      "change1h": 1.3,
-      "change24h": -43.1,
+      "change1h": null,
+      "change24h": null,
       "updates": [
+        {
+          "ts": 1796373000,
+          "playing": 8844,
+          "before": null,
+          "after": 8697,
+          "pct": null
+        },
         {
           "ts": 1796055300,
           "playing": 13922,
           "before": null,
-          "after": 14574,
+          "after": 13552,
           "pct": null
         },
         {
@@ -163,33 +170,12 @@
   },
   "passes": [
     {
-      "id": 2094023159,
-      "productId": 3734200769,
-      "name": "RPG [LIMITED TIME]",
-      "isForSale": true,
-      "price": 297,
-      "userBasePriceInRobux": 297,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34791999,
-        "name": "KAJA Survivals",
-        "deprecatedId": 7206943628
-      },
-      "displayName": "RPG [LIMITED TIME]",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-21T17:17:19.638Z",
-      "updated": "2026-11-30T16:09:46.143Z"
-    },
-    {
       "id": 2099095412,
       "productId": 3737061320,
       "name": "ANOMALY CLASS",
       "isForSale": true,
-      "price": 837,
-      "userBasePriceInRobux": 837,
+      "price": 839,
+      "userBasePriceInRobux": 839,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -202,15 +188,36 @@
       "displayDescription": "spooky",
       "displayIconImageAssetId": 110224735487727,
       "created": "2026-11-27T19:43:37.142Z",
-      "updated": "2026-11-30T16:09:43.786Z"
+      "updated": "2026-11-30T18:20:16.309Z"
+    },
+    {
+      "id": 2094023159,
+      "productId": 3734200769,
+      "name": "RPG [LIMITED TIME]",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34791999,
+        "name": "KAJA Survivals",
+        "deprecatedId": 7206943628
+      },
+      "displayName": "RPG [LIMITED TIME]",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-21T17:17:19.638Z",
+      "updated": "2026-11-30T18:20:14.17Z"
     },
     {
       "id": 2074545947,
       "productId": 3729474826,
       "name": "Golden Minigun",
       "isForSale": true,
-      "price": 297,
-      "userBasePriceInRobux": 297,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -223,15 +230,15 @@
       "displayDescription": "",
       "displayIconImageAssetId": 74682627932057,
       "created": "2026-11-07T20:31:21.612Z",
-      "updated": "2026-11-30T16:09:53.102Z"
+      "updated": "2026-11-30T18:20:07.161Z"
     },
     {
       "id": 2075097842,
       "productId": 3729474784,
       "name": "VIP",
       "isForSale": true,
-      "price": 246,
-      "userBasePriceInRobux": 246,
+      "price": 249,
+      "userBasePriceInRobux": 249,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -244,15 +251,15 @@
       "displayDescription": "thanks",
       "displayIconImageAssetId": 73678674346944,
       "created": "2026-11-07T20:31:13.309Z",
-      "updated": "2026-11-30T16:09:55.353Z"
+      "updated": "2026-11-30T18:20:04.66Z"
     },
     {
       "id": 2074743880,
       "productId": 3729475621,
       "name": "Revive Pass",
       "isForSale": true,
-      "price": 297,
-      "userBasePriceInRobux": 297,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -265,15 +272,15 @@
       "displayDescription": "",
       "displayIconImageAssetId": 93114412394104,
       "created": "2026-11-07T20:33:32.289Z",
-      "updated": "2026-11-30T16:09:48.495Z"
+      "updated": "2026-11-30T18:20:11.861Z"
     },
     {
       "id": 2075625821,
       "productId": 3729474871,
       "name": "2x Cash",
       "isForSale": true,
-      "price": 147,
-      "userBasePriceInRobux": 147,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -286,7 +293,7 @@
       "displayDescription": "",
       "displayIconImageAssetId": 98888298170663,
       "created": "2026-11-07T20:31:30.361Z",
-      "updated": "2026-11-30T16:09:50.746Z"
+      "updated": "2026-11-30T18:20:09.522Z"
     },
     {
       "id": 2075601879,
@@ -356,33 +363,12 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2094023159,
-        "productId": 3734200769,
-        "name": "RPG [LIMITED TIME]",
-        "isForSale": true,
-        "price": 297,
-        "userBasePriceInRobux": 297,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34791999,
-          "name": "KAJA Survivals",
-          "deprecatedId": 7206943628
-        },
-        "displayName": "RPG [LIMITED TIME]",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-21T17:17:19.638Z",
-        "updated": "2026-11-30T16:09:46.143Z"
-      },
-      {
         "id": 2099095412,
         "productId": 3737061320,
         "name": "ANOMALY CLASS",
         "isForSale": true,
-        "price": 837,
-        "userBasePriceInRobux": 837,
+        "price": 839,
+        "userBasePriceInRobux": 839,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -395,15 +381,36 @@
         "displayDescription": "spooky",
         "displayIconImageAssetId": 110224735487727,
         "created": "2026-11-27T19:43:37.142Z",
-        "updated": "2026-11-30T16:09:43.786Z"
+        "updated": "2026-11-30T18:20:16.309Z"
+      },
+      {
+        "id": 2094023159,
+        "productId": 3734200769,
+        "name": "RPG [LIMITED TIME]",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34791999,
+          "name": "KAJA Survivals",
+          "deprecatedId": 7206943628
+        },
+        "displayName": "RPG [LIMITED TIME]",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-21T17:17:19.638Z",
+        "updated": "2026-11-30T18:20:14.17Z"
       },
       {
         "id": 2074545947,
         "productId": 3729474826,
         "name": "Golden Minigun",
         "isForSale": true,
-        "price": 297,
-        "userBasePriceInRobux": 297,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -416,15 +423,15 @@
         "displayDescription": "",
         "displayIconImageAssetId": 74682627932057,
         "created": "2026-11-07T20:31:21.612Z",
-        "updated": "2026-11-30T16:09:53.102Z"
+        "updated": "2026-11-30T18:20:07.161Z"
       },
       {
         "id": 2075097842,
         "productId": 3729474784,
         "name": "VIP",
         "isForSale": true,
-        "price": 246,
-        "userBasePriceInRobux": 246,
+        "price": 249,
+        "userBasePriceInRobux": 249,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -437,15 +444,15 @@
         "displayDescription": "thanks",
         "displayIconImageAssetId": 73678674346944,
         "created": "2026-11-07T20:31:13.309Z",
-        "updated": "2026-11-30T16:09:55.353Z"
+        "updated": "2026-11-30T18:20:04.66Z"
       },
       {
         "id": 2074743880,
         "productId": 3729475621,
         "name": "Revive Pass",
         "isForSale": true,
-        "price": 297,
-        "userBasePriceInRobux": 297,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -458,15 +465,15 @@
         "displayDescription": "",
         "displayIconImageAssetId": 93114412394104,
         "created": "2026-11-07T20:33:32.289Z",
-        "updated": "2026-11-30T16:09:48.495Z"
+        "updated": "2026-11-30T18:20:11.861Z"
       },
       {
         "id": 2075625821,
         "productId": 3729474871,
         "name": "2x Cash",
         "isForSale": true,
-        "price": 147,
-        "userBasePriceInRobux": 147,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -479,7 +486,7 @@
         "displayDescription": "",
         "displayIconImageAssetId": 98888298170663,
         "created": "2026-11-07T20:31:30.361Z",
-        "updated": "2026-11-30T16:09:50.746Z"
+        "updated": "2026-11-30T18:20:09.522Z"
       },
       {
         "id": 2075601879,
