@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10768198348,
-  "checked_at": "2026-12-06T01:47:32Z",
+  "checked_at": "2026-12-06T03:21:49Z",
   "chart_entry": {
     "universe_id": 10768198348,
     "name": "Kalye [BETA]",
-    "playing": 8492,
+    "playing": 9707,
     "root_place_id": 84640130995225,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d8c99869b1f1858ce7ba95e4d11e07ec/150/150/Image/Png/noFilter",
-    "rank_change": -3,
+    "rank_change": 0,
     "rank": 62
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d8c99869b1f1858ce7ba95e4d11e07ec/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-09-26T20:38:45.728Z",
-      "updated": "2026-12-06T01:46:25.93Z",
-      "playing": 8619,
-      "visits": 4367971,
-      "favorites": 59384,
-      "likes": 32298,
-      "dislikes": 906,
+      "updated": "2026-12-06T02:49:03.611Z",
+      "playing": 9712,
+      "visits": 4419610,
+      "favorites": 59914,
+      "likes": 32560,
+      "dislikes": 915,
       "likeRatio": 97.3,
       "peak": 11229,
       "peakAt": 1796129100,
@@ -44,7 +44,7 @@
         "lowUsd": 9895,
         "highUsd": 61845,
         "monthlyRobux": 6510050,
-        "avgPlaying": 8307,
+        "avgPlaying": 8370,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        8093,
-        8513,
-        8831,
         8888,
         9178,
         9134,
@@ -112,18 +109,28 @@
         6150,
         6921,
         7811,
-        8602
+        8602,
+        9190,
+        9513,
+        9680
       ],
       "url": "https://www.roblox.com/games/84640130995225",
-      "change1h": 24.5,
-      "change24h": 12.8,
+      "change1h": 5.7,
+      "change24h": 10,
       "updates": [
+        {
+          "ts": 1796525100,
+          "playing": 9513,
+          "before": 7526,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796513400,
           "playing": 5167,
           "before": 4881,
-          "after": 6981,
-          "pct": 43
+          "after": 7526,
+          "pct": 54.2
         },
         {
           "ts": 1796498100,
@@ -180,13 +187,6 @@
           "before": 5420,
           "after": 7345,
           "pct": 35.5
-        },
-        {
-          "ts": 1796350500,
-          "playing": 4666,
-          "before": 3941,
-          "after": 5420,
-          "pct": 37.6
         }
       ]
     }
@@ -254,6 +254,27 @@
       "displayIconImageAssetId": 115205629620293,
       "created": "2026-11-12T05:22:04.946Z",
       "updated": "2026-11-26T13:59:44.253Z"
+    },
+    {
+      "id": 2110430930,
+      "productId": 3740515302,
+      "name": "Unlimited Members",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35789213,
+        "name": "Istetik Studios",
+        "deprecatedId": 8208322568
+      },
+      "displayName": "Unlimited Members",
+      "displayDescription": "Your gang has no member limit while you are its Boss.",
+      "displayIconImageAssetId": 133876311408218,
+      "created": "2026-12-06T03:04:11.561Z",
+      "updated": "2026-12-06T03:04:11.561Z"
     }
   ],
   "errors": [],
@@ -321,6 +342,27 @@
         "displayIconImageAssetId": 115205629620293,
         "created": "2026-11-12T05:22:04.946Z",
         "updated": "2026-11-26T13:59:44.253Z"
+      },
+      {
+        "id": 2110430930,
+        "productId": 3740515302,
+        "name": "Unlimited Members",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35789213,
+          "name": "Istetik Studios",
+          "deprecatedId": 8208322568
+        },
+        "displayName": "Unlimited Members",
+        "displayDescription": "Your gang has no member limit while you are its Boss.",
+        "displayIconImageAssetId": 133876311408218,
+        "created": "2026-12-06T03:04:11.561Z",
+        "updated": "2026-12-06T03:04:11.561Z"
       }
     ],
     "nextPageToken": ""
