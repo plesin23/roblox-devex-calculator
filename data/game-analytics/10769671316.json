@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10769671316,
-  "checked_at": "2026-12-06T19:26:18Z",
+  "checked_at": "2026-12-06T20:21:47Z",
   "chart_entry": {
     "universe_id": 10769671316,
     "name": "🎄 Survive Your Ideas",
-    "playing": 15640,
+    "playing": 14047,
     "root_place_id": 77900175935766,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 60
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10769671316,
+    "rootPlaceId": 77900175935766,
+    "name": "🎄 Survive Your Ideas",
+    "description": "✏️ Type ANY word. It happens. Can you survive?\n\n💥 Every round, one random player writes a word… and it COMES TO LIFE!\n🌊 Tsunami? 🦖 Dinosaur? ☢️ Nuke? 🌮 Tacos? Anything goes.\n😈 Words stack up, chaos keeps growing. Last one alive WINS!\n\n👍 Like & ⭐ Favorite to get new words first!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 1111201510,
+      "name": "Survive Your Ideas",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 14016,
+    "visits": 217347977,
+    "maxPlayers": 40,
+    "created": "2026-10-06T22:04:00.807Z",
+    "updated": "2026-12-06T20:18:04.09Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 317465,
+    "canonicalUrlPath": "/games/77900175935766/Survive-Your-Ideas",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10769671316,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4b9ea847d9c4a93b79e285e42954ce23/150/150/Image/Png/noFilter",
       "maxPlayers": 40,
       "created": "2026-10-06T22:04:00.807Z",
-      "updated": "2026-12-06T19:13:50.138Z",
-      "playing": 15675,
-      "visits": 217235607,
-      "favorites": 317347,
-      "likes": 128687,
-      "dislikes": 17032,
+      "updated": "2026-12-06T20:18:04.09Z",
+      "playing": 13763,
+      "visits": 217353062,
+      "favorites": 317477,
+      "likes": 128734,
+      "dislikes": 17040,
       "likeRatio": 88.3,
       "peak": 58724,
       "peakAt": 1795183200,
@@ -44,7 +84,7 @@
         "lowUsd": 36747,
         "highUsd": 97991,
         "monthlyRobux": 16116950,
-        "avgPlaying": 15401,
+        "avgPlaying": 15371,
         "basis": "Top Earning chart",
         "earningRank": 205,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        16910,
-        17007,
         17075,
         18708,
         17985,
@@ -110,12 +148,21 @@
         18085,
         17379,
         16815,
-        16376
+        16376,
+        15136,
+        14063
       ],
       "url": "https://www.roblox.com/games/77900175935766",
-      "change1h": -6.8,
-      "change24h": 1.5,
+      "change1h": -12.2,
+      "change24h": -9.3,
       "updates": [
+        {
+          "ts": 1796588100,
+          "playing": 14063,
+          "before": 16636,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796506200,
           "playing": 13509,
@@ -178,13 +225,6 @@
           "before": 19643,
           "after": 14311,
           "pct": -27.1
-        },
-        {
-          "ts": 1795568400,
-          "playing": 26957,
-          "before": 23741,
-          "after": 25281,
-          "pct": 6.5
         }
       ]
     }
