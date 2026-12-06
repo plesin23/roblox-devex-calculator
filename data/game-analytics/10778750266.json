@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "universe_id": 10778750266,
-  "checked_at": "2026-12-06T00:06:41Z",
+  "checked_at": "2026-12-06T01:44:54Z",
   "chart_entry": {
     "universe_id": 10778750266,
-    "name": "Jupiter Incident: 2011",
-    "playing": 26714,
+    "name": "[CHAPTER 2] Jupiter Incident: 2011",
+    "playing": 26969,
     "root_place_id": 71816964379167,
-    "creator": "Motor64D Games",
-    "visits": 7605888,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f4fc935ccac97bfa1d8ad18de4f4d25f/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 8
+    "rank_change": 1,
+    "rank": 7
   },
   "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10778750266,
       "placeId": 71816964379167,
-      "name": "Jupiter Incident: 2011",
+      "name": "[CHAPTER 2] Jupiter Incident: 2011",
       "creator": {
         "id": 49247869,
         "name": "Motor64D Games",
@@ -29,22 +29,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-f4fc935ccac97bfa1d8ad18de4f4d25f/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-23T23:50:56.043Z",
-      "updated": "2026-12-01T18:10:45.341Z",
-      "playing": 27007,
-      "visits": 7613903,
-      "favorites": 42747,
-      "likes": 8516,
-      "dislikes": 1392,
-      "likeRatio": 86,
-      "peak": 31777,
-      "peakAt": 1796499900,
+      "updated": "2026-12-06T01:18:39.009Z",
+      "playing": 26865,
+      "visits": 7876112,
+      "favorites": 43676,
+      "likes": 8718,
+      "dislikes": 1453,
+      "likeRatio": 85.7,
+      "peak": 32883,
+      "peakAt": 1796517000,
       "trackedSince": 1795838400,
       "estRevenue": {
         "monthlyUsd": 24738,
         "lowUsd": 9895,
         "highUsd": 61845,
         "monthlyRobux": 6510050,
-        "avgPlaying": 21003,
+        "avgPlaying": 21539,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        20308,
-        21106,
-        21956,
         22717,
         23704,
         23390,
@@ -112,12 +109,22 @@
         23709,
         24027,
         24179,
-        24728
+        24728,
+        32883,
+        29729,
+        27282
       ],
       "url": "https://www.roblox.com/games/71816964379167",
-      "change1h": 12.4,
-      "change24h": 49.6,
+      "change1h": -15.7,
+      "change24h": 19.2,
       "updates": [
+        {
+          "ts": 1796516100,
+          "playing": 25358,
+          "before": 24288,
+          "after": 29459,
+          "pct": 21.3
+        },
         {
           "ts": 1796148900,
           "playing": 3282,
@@ -180,13 +187,6 @@
           "before": 3261,
           "after": 3712,
           "pct": 13.8
-        },
-        {
-          "ts": 1795887000,
-          "playing": 2311,
-          "before": 2906,
-          "after": 3671,
-          "pct": 26.3
         }
       ]
     }
@@ -238,9 +238,9 @@
       "id": 2109247885,
       "productId": 3740444696,
       "name": "Pulse Operator Class",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -253,15 +253,15 @@
       "displayDescription": "Unlocks the PULSE OPERATOR class. A pulse rifle that never reloads: it builds heat instead, its bolts pierce through Kies and light the dark, and Overclock fires full auto.",
       "displayIconImageAssetId": 133896012581101,
       "created": "2026-12-06T00:00:03.139Z",
-      "updated": "2026-12-06T00:00:03.139Z"
+      "updated": "2026-12-06T00:07:07.06Z"
     },
     {
       "id": 2109079928,
       "productId": 3740444686,
       "name": "EXO-11 Class",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -274,7 +274,7 @@
       "displayDescription": "Unlocks the EXO-11 class. A prototype exoskeleton with twin machine pistols: taller, faster, it cannot be pinned, and it carries power cells at full speed.",
       "displayIconImageAssetId": 121070235137520,
       "created": "2026-12-06T00:00:01.517Z",
-      "updated": "2026-12-06T00:00:01.517Z"
+      "updated": "2026-12-06T00:07:05.891Z"
     }
   ],
   "errors": [],
@@ -326,9 +326,9 @@
         "id": 2109247885,
         "productId": 3740444696,
         "name": "Pulse Operator Class",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -341,15 +341,15 @@
         "displayDescription": "Unlocks the PULSE OPERATOR class. A pulse rifle that never reloads: it builds heat instead, its bolts pierce through Kies and light the dark, and Overclock fires full auto.",
         "displayIconImageAssetId": 133896012581101,
         "created": "2026-12-06T00:00:03.139Z",
-        "updated": "2026-12-06T00:00:03.139Z"
+        "updated": "2026-12-06T00:07:07.06Z"
       },
       {
         "id": 2109079928,
         "productId": 3740444686,
         "name": "EXO-11 Class",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -362,7 +362,7 @@
         "displayDescription": "Unlocks the EXO-11 class. A prototype exoskeleton with twin machine pistols: taller, faster, it cannot be pinned, and it carries power cells at full speed.",
         "displayIconImageAssetId": 121070235137520,
         "created": "2026-12-06T00:00:01.517Z",
-        "updated": "2026-12-06T00:00:01.517Z"
+        "updated": "2026-12-06T00:07:05.891Z"
       }
     ],
     "nextPageToken": ""
