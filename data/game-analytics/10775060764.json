@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10775060764,
-  "checked_at": "2026-12-06T13:31:24Z",
+  "checked_at": "2026-12-06T15:13:31Z",
   "chart_entry": {
     "universe_id": 10775060764,
     "name": "BODYWORN [ALPHA]",
-    "playing": 2681,
+    "playing": 2970,
     "root_place_id": 98178886298485,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9c97c04c39f15d66f73c7266a7edc443/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 38
+    "rank_change": -1,
+    "rank": 39
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9c97c04c39f15d66f73c7266a7edc443/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-07T03:21:16.626Z",
-      "updated": "2026-12-05T23:38:31.294Z",
-      "playing": 2729,
-      "visits": 5799712,
-      "favorites": 412668,
-      "likes": 4339,
-      "dislikes": 953,
+      "updated": "2026-12-06T15:12:26.505Z",
+      "playing": 2955,
+      "visits": 5878291,
+      "favorites": 416486,
+      "likes": 4376,
+      "dislikes": 962,
       "likeRatio": 82,
       "peak": 5750,
       "peakAt": 1796499900,
@@ -44,7 +44,7 @@
         "lowUsd": 9873,
         "highUsd": 61703,
         "monthlyRobux": 6495091,
-        "avgPlaying": 3196,
+        "avgPlaying": 3126,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        3924,
-        4033,
-        4124,
         4225,
         4308,
         4216,
@@ -112,12 +109,22 @@
         2521,
         2531,
         2601,
-        2729
+        2729,
+        2814,
+        2858,
+        2927
       ],
       "url": "https://www.roblox.com/games/98178886298485",
-      "change1h": 7.8,
-      "change24h": -29.3,
+      "change1h": 4.7,
+      "change24h": -29.2,
       "updates": [
+        {
+          "ts": 1796565600,
+          "playing": 2814,
+          "before": 2548,
+          "after": 2893,
+          "pct": 13.6
+        },
         {
           "ts": 1796514300,
           "playing": 3887,
@@ -180,13 +187,6 @@
           "before": 3166,
           "after": 2401,
           "pct": -24.2
-        },
-        {
-          "ts": 1796319000,
-          "playing": 3298,
-          "before": 3037,
-          "after": 3166,
-          "pct": 4.2
         }
       ]
     }

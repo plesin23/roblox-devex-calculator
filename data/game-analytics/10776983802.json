@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776983802,
-  "checked_at": "2026-12-06T13:32:34Z",
+  "checked_at": "2026-12-06T15:14:49Z",
   "chart_entry": {
     "universe_id": 10776983802,
     "name": "Extreme Realistic Ragdoll",
-    "playing": 2664,
+    "playing": 2611,
     "root_place_id": 107485171358860,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-624c74947f2cadc33c2a71e2fe22bdfb/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 73
+    "rank_change": -6,
+    "rank": 79
   },
   "robloxGame": null,
   "secondary": {
@@ -30,44 +30,41 @@
       "maxPlayers": 1,
       "created": "2026-11-15T20:27:31.009Z",
       "updated": "2026-12-04T20:27:00.349Z",
-      "playing": 2640,
-      "visits": 1614422,
-      "favorites": 7083,
-      "likes": 927,
-      "dislikes": 357,
-      "likeRatio": 72.2,
+      "playing": 2642,
+      "visits": 1639715,
+      "favorites": 7157,
+      "likes": 943,
+      "dislikes": 364,
+      "likeRatio": 72.1,
       "peak": 3189,
       "peakAt": 1796493600,
       "trackedSince": 1795939200,
       "estRevenue": {
-        "monthlyUsd": 23244,
-        "lowUsd": 9298,
-        "highUsd": 58111,
-        "monthlyRobux": 6116958,
-        "avgPlaying": 2527,
+        "monthlyUsd": 23004,
+        "lowUsd": 9202,
+        "highUsd": 57511,
+        "monthlyRobux": 6053784,
+        "avgPlaying": 2501,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9298,
-            "robux": 2446783,
+            "usd": 9202,
+            "robux": 2421514,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 23244,
-            "robux": 6116958,
+            "usd": 23004,
+            "robux": 6053784,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 58111,
-            "robux": 15292394,
+            "usd": 57511,
+            "robux": 15134461,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3085,
-        3046,
-        2972,
         2870,
         2980,
         2983,
@@ -112,11 +109,14 @@
         2256,
         2287,
         2552,
-        2663
+        2663,
+        2752,
+        2643,
+        2646
       ],
       "url": "https://www.roblox.com/games/107485171358860",
-      "change1h": 15.4,
-      "change24h": -10.1,
+      "change1h": 0.8,
+      "change24h": -8.7,
       "updates": [
         {
           "ts": 1796416200,
@@ -235,27 +235,6 @@
       "updated": "2026-11-18T05:24:00.983Z"
     },
     {
-      "id": 2093084999,
-      "productId": 3732984760,
-      "name": "Arsenal",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 551586536,
-        "name": "ez Bonka",
-        "deprecatedId": 12005347861
-      },
-      "displayName": "Arsenal",
-      "displayDescription": "Every showpiece, and every one to come",
-      "displayIconImageAssetId": 116255820233692,
-      "created": "2026-11-18T05:24:01.828Z",
-      "updated": "2026-11-18T05:24:01.828Z"
-    },
-    {
       "id": 2092773029,
       "productId": 3732984782,
       "name": "VIP",
@@ -275,6 +254,27 @@
       "displayIconImageAssetId": 80619609710630,
       "created": "2026-11-18T05:24:07.356Z",
       "updated": "2026-11-18T05:24:07.356Z"
+    },
+    {
+      "id": 2093084999,
+      "productId": 3732984760,
+      "name": "Arsenal",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 551586536,
+        "name": "ez Bonka",
+        "deprecatedId": 12005347861
+      },
+      "displayName": "Arsenal",
+      "displayDescription": "Every showpiece, and every one to come",
+      "displayIconImageAssetId": 116255820233692,
+      "created": "2026-11-18T05:24:01.828Z",
+      "updated": "2026-11-18T05:24:01.828Z"
     },
     {
       "id": 2094033018,
@@ -338,6 +338,27 @@
       "displayIconImageAssetId": 127099198343346,
       "created": "2026-11-18T05:24:06.562Z",
       "updated": "2026-11-18T05:24:06.562Z"
+    },
+    {
+      "id": 2094530978,
+      "productId": 3732984785,
+      "name": "Event Key",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 551586536,
+        "name": "ez Bonka",
+        "deprecatedId": 12005347861
+      },
+      "displayName": "Event Key",
+      "displayDescription": "Any event, any time, 30 s apart",
+      "displayIconImageAssetId": 132966810019792,
+      "created": "2026-11-18T05:24:08.288Z",
+      "updated": "2026-11-18T05:24:08.288Z"
     },
     {
       "id": 2091825108,
@@ -422,27 +443,6 @@
       "displayIconImageAssetId": 83846209992157,
       "created": "2026-11-18T05:24:05.798Z",
       "updated": "2026-11-18T05:24:05.798Z"
-    },
-    {
-      "id": 2094530978,
-      "productId": 3732984785,
-      "name": "Event Key",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 551586536,
-        "name": "ez Bonka",
-        "deprecatedId": 12005347861
-      },
-      "displayName": "Event Key",
-      "displayDescription": "Any event, any time, 30 s apart",
-      "displayIconImageAssetId": 132966810019792,
-      "created": "2026-11-18T05:24:08.288Z",
-      "updated": "2026-11-18T05:24:08.288Z"
     }
   ],
   "errors": [],
@@ -554,27 +554,6 @@
         "updated": "2026-11-18T05:24:00.983Z"
       },
       {
-        "id": 2093084999,
-        "productId": 3732984760,
-        "name": "Arsenal",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 551586536,
-          "name": "ez Bonka",
-          "deprecatedId": 12005347861
-        },
-        "displayName": "Arsenal",
-        "displayDescription": "Every showpiece, and every one to come",
-        "displayIconImageAssetId": 116255820233692,
-        "created": "2026-11-18T05:24:01.828Z",
-        "updated": "2026-11-18T05:24:01.828Z"
-      },
-      {
         "id": 2092773029,
         "productId": 3732984782,
         "name": "VIP",
@@ -594,6 +573,27 @@
         "displayIconImageAssetId": 80619609710630,
         "created": "2026-11-18T05:24:07.356Z",
         "updated": "2026-11-18T05:24:07.356Z"
+      },
+      {
+        "id": 2093084999,
+        "productId": 3732984760,
+        "name": "Arsenal",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 551586536,
+          "name": "ez Bonka",
+          "deprecatedId": 12005347861
+        },
+        "displayName": "Arsenal",
+        "displayDescription": "Every showpiece, and every one to come",
+        "displayIconImageAssetId": 116255820233692,
+        "created": "2026-11-18T05:24:01.828Z",
+        "updated": "2026-11-18T05:24:01.828Z"
       },
       {
         "id": 2094033018,
@@ -657,6 +657,27 @@
         "displayIconImageAssetId": 127099198343346,
         "created": "2026-11-18T05:24:06.562Z",
         "updated": "2026-11-18T05:24:06.562Z"
+      },
+      {
+        "id": 2094530978,
+        "productId": 3732984785,
+        "name": "Event Key",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 551586536,
+          "name": "ez Bonka",
+          "deprecatedId": 12005347861
+        },
+        "displayName": "Event Key",
+        "displayDescription": "Any event, any time, 30 s apart",
+        "displayIconImageAssetId": 132966810019792,
+        "created": "2026-11-18T05:24:08.288Z",
+        "updated": "2026-11-18T05:24:08.288Z"
       },
       {
         "id": 2091825108,
@@ -741,27 +762,6 @@
         "displayIconImageAssetId": 83846209992157,
         "created": "2026-11-18T05:24:05.798Z",
         "updated": "2026-11-18T05:24:05.798Z"
-      },
-      {
-        "id": 2094530978,
-        "productId": 3732984785,
-        "name": "Event Key",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 551586536,
-          "name": "ez Bonka",
-          "deprecatedId": 12005347861
-        },
-        "displayName": "Event Key",
-        "displayDescription": "Any event, any time, 30 s apart",
-        "displayIconImageAssetId": 132966810019792,
-        "created": "2026-11-18T05:24:08.288Z",
-        "updated": "2026-11-18T05:24:08.288Z"
       }
     ],
     "nextPageToken": ""

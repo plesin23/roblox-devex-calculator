@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10769630190,
-  "checked_at": "2026-12-06T13:31:46Z",
+  "checked_at": "2026-12-06T15:13:56Z",
   "chart_entry": {
     "universe_id": 10769630190,
     "name": "[UPD3] Create Swords!",
-    "playing": 9432,
+    "playing": 10960,
     "root_place_id": 93453899201090,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2c087d9deac9dc924f691399d4b3bde3/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 36
+    "rank_change": -1,
+    "rank": 37
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-2c087d9deac9dc924f691399d4b3bde3/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-06T15:43:08.464Z",
-      "updated": "2026-12-06T07:42:18.744Z",
-      "playing": 9535,
-      "visits": 2809446,
-      "favorites": 245303,
-      "likes": 5548,
-      "dislikes": 1157,
-      "likeRatio": 82.7,
+      "updated": "2026-12-06T15:10:56.096Z",
+      "playing": 11044,
+      "visits": 2853194,
+      "favorites": 248376,
+      "likes": 5611,
+      "dislikes": 1168,
+      "likeRatio": 82.8,
       "peak": 12689,
       "peakAt": 1796485500,
       "trackedSince": 1796061600,
@@ -44,7 +44,7 @@
         "lowUsd": 31101,
         "highUsd": 82936,
         "monthlyRobux": 13640830,
-        "avgPlaying": 9420,
+        "avgPlaying": 9353,
         "basis": "Top Earning chart",
         "earningRank": 239,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        11009,
-        11752,
-        12116,
         12487,
         12593,
         12210,
@@ -110,12 +107,22 @@
         8034,
         8459,
         8892,
-        9535
+        9535,
+        10191,
+        10611,
+        11003
       ],
       "url": "https://www.roblox.com/games/93453899201090",
-      "change1h": 12.7,
-      "change24h": -4.2,
+      "change1h": 6.3,
+      "change24h": -10.5,
       "updates": [
+        {
+          "ts": 1796567400,
+          "playing": 10611,
+          "before": 8880,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796537700,
           "playing": 7371,
@@ -178,13 +185,6 @@
           "before": 7654,
           "after": 7901,
           "pct": 3.2
-        },
-        {
-          "ts": 1796402700,
-          "playing": 8075,
-          "before": 7820,
-          "after": 7654,
-          "pct": -2.1
         }
       ]
     }
@@ -254,27 +254,6 @@
       "updated": "2026-12-01T21:47:11.666Z"
     },
     {
-      "id": 2075458562,
-      "productId": 3729904163,
-      "name": "Auto Anvil",
-      "isForSale": true,
-      "price": 119,
-      "userBasePriceInRobux": 119,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 336242048,
-        "name": "ADEM Games",
-        "deprecatedId": 11781787583
-      },
-      "displayName": "Auto Anvil",
-      "displayDescription": "Your anvil strikes by itself. Switch it on at the anvil and watch the blade take shape. You can still forge by hand any time.",
-      "displayIconImageAssetId": 98686842351527,
-      "created": "2026-11-09T04:15:45.291Z",
-      "updated": "2026-12-03T16:50:33.508Z"
-    },
-    {
       "id": 2105818296,
       "productId": 3737934692,
       "name": "Auto-Store to Rack",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 119966556671331,
       "created": "2026-12-01T02:44:58.33Z",
       "updated": "2026-12-03T14:03:49.468Z"
+    },
+    {
+      "id": 2075458562,
+      "productId": 3729904163,
+      "name": "Auto Anvil",
+      "isForSale": true,
+      "price": 119,
+      "userBasePriceInRobux": 119,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 336242048,
+        "name": "ADEM Games",
+        "deprecatedId": 11781787583
+      },
+      "displayName": "Auto Anvil",
+      "displayDescription": "Your anvil strikes by itself. Switch it on at the anvil and watch the blade take shape. You can still forge by hand any time.",
+      "displayIconImageAssetId": 98686842351527,
+      "created": "2026-11-09T04:15:45.291Z",
+      "updated": "2026-12-03T16:50:33.508Z"
     },
     {
       "id": 2074438497,
@@ -527,6 +527,27 @@
       "updated": "2026-12-04T22:20:48.887Z"
     },
     {
+      "id": 2109262628,
+      "productId": 3738873067,
+      "name": "Fast Forge (2x)",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 336242048,
+        "name": "ADEM Games",
+        "deprecatedId": 11781787583
+      },
+      "displayName": "Fast Forge (2x)",
+      "displayDescription": "2x faster Masterworks timers! Cuts Soul Forge rest and Masterwork prep times in half (stacks with Hyper Forge for 90% off).",
+      "displayIconImageAssetId": 126228775573415,
+      "created": "2026-12-03T03:52:50.261Z",
+      "updated": "2026-12-04T22:20:50.293Z"
+    },
+    {
       "id": 2109442600,
       "productId": 3738873477,
       "name": "2x Mastery XP",
@@ -588,27 +609,6 @@
       "displayIconImageAssetId": 120840116011001,
       "created": "2026-12-03T03:53:25.841Z",
       "updated": "2026-12-04T22:20:49.937Z"
-    },
-    {
-      "id": 2109262628,
-      "productId": 3738873067,
-      "name": "Fast Forge (2x)",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 336242048,
-        "name": "ADEM Games",
-        "deprecatedId": 11781787583
-      },
-      "displayName": "Fast Forge (2x)",
-      "displayDescription": "2x faster Masterworks timers! Cuts Soul Forge rest and Masterwork prep times in half (stacks with Hyper Forge for 90% off).",
-      "displayIconImageAssetId": 126228775573415,
-      "created": "2026-12-03T03:52:50.261Z",
-      "updated": "2026-12-04T22:20:50.293Z"
     },
     {
       "id": 2107756652,
@@ -1224,27 +1224,6 @@
         "updated": "2026-12-01T21:47:11.666Z"
       },
       {
-        "id": 2075458562,
-        "productId": 3729904163,
-        "name": "Auto Anvil",
-        "isForSale": true,
-        "price": 119,
-        "userBasePriceInRobux": 119,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 336242048,
-          "name": "ADEM Games",
-          "deprecatedId": 11781787583
-        },
-        "displayName": "Auto Anvil",
-        "displayDescription": "Your anvil strikes by itself. Switch it on at the anvil and watch the blade take shape. You can still forge by hand any time.",
-        "displayIconImageAssetId": 98686842351527,
-        "created": "2026-11-09T04:15:45.291Z",
-        "updated": "2026-12-03T16:50:33.508Z"
-      },
-      {
         "id": 2105818296,
         "productId": 3737934692,
         "name": "Auto-Store to Rack",
@@ -1264,6 +1243,27 @@
         "displayIconImageAssetId": 119966556671331,
         "created": "2026-12-01T02:44:58.33Z",
         "updated": "2026-12-03T14:03:49.468Z"
+      },
+      {
+        "id": 2075458562,
+        "productId": 3729904163,
+        "name": "Auto Anvil",
+        "isForSale": true,
+        "price": 119,
+        "userBasePriceInRobux": 119,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 336242048,
+          "name": "ADEM Games",
+          "deprecatedId": 11781787583
+        },
+        "displayName": "Auto Anvil",
+        "displayDescription": "Your anvil strikes by itself. Switch it on at the anvil and watch the blade take shape. You can still forge by hand any time.",
+        "displayIconImageAssetId": 98686842351527,
+        "created": "2026-11-09T04:15:45.291Z",
+        "updated": "2026-12-03T16:50:33.508Z"
       },
       {
         "id": 2074438497,
@@ -1497,6 +1497,27 @@
         "updated": "2026-12-04T22:20:48.887Z"
       },
       {
+        "id": 2109262628,
+        "productId": 3738873067,
+        "name": "Fast Forge (2x)",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 336242048,
+          "name": "ADEM Games",
+          "deprecatedId": 11781787583
+        },
+        "displayName": "Fast Forge (2x)",
+        "displayDescription": "2x faster Masterworks timers! Cuts Soul Forge rest and Masterwork prep times in half (stacks with Hyper Forge for 90% off).",
+        "displayIconImageAssetId": 126228775573415,
+        "created": "2026-12-03T03:52:50.261Z",
+        "updated": "2026-12-04T22:20:50.293Z"
+      },
+      {
         "id": 2109442600,
         "productId": 3738873477,
         "name": "2x Mastery XP",
@@ -1558,27 +1579,6 @@
         "displayIconImageAssetId": 120840116011001,
         "created": "2026-12-03T03:53:25.841Z",
         "updated": "2026-12-04T22:20:49.937Z"
-      },
-      {
-        "id": 2109262628,
-        "productId": 3738873067,
-        "name": "Fast Forge (2x)",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 336242048,
-          "name": "ADEM Games",
-          "deprecatedId": 11781787583
-        },
-        "displayName": "Fast Forge (2x)",
-        "displayDescription": "2x faster Masterworks timers! Cuts Soul Forge rest and Masterwork prep times in half (stacks with Hyper Forge for 90% off).",
-        "displayIconImageAssetId": 126228775573415,
-        "created": "2026-12-03T03:52:50.261Z",
-        "updated": "2026-12-04T22:20:50.293Z"
       },
       {
         "id": 2107756652,

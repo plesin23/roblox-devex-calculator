@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774795801,
-  "checked_at": "2026-12-06T13:32:11Z",
+  "checked_at": "2026-12-06T15:14:21Z",
   "chart_entry": {
     "universe_id": 10774795801,
     "name": "obby but you get tinier every stage",
-    "playing": 11200,
+    "playing": 12400,
     "root_place_id": 80263474558659,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0fe8500f35b6887b512e8872a5f7a912/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 55
+    "rank_change": -4,
+    "rank": 59
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 12,
       "created": "2026-11-05T12:23:10.636Z",
       "updated": "2026-12-01T10:41:06.25Z",
-      "playing": 11144,
-      "visits": 4723588,
-      "favorites": 278366,
-      "likes": 3934,
-      "dislikes": 2326,
-      "likeRatio": 62.8,
+      "playing": 12447,
+      "visits": 4825252,
+      "favorites": 283538,
+      "likes": 3995,
+      "dislikes": 2376,
+      "likeRatio": 62.7,
       "peak": 14858,
       "peakAt": 1796492700,
       "trackedSince": 1796114700,
@@ -44,7 +44,7 @@
         "lowUsd": 9873,
         "highUsd": 61703,
         "monthlyRobux": 6495091,
-        "avgPlaying": 10830,
+        "avgPlaying": 10764,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        12344,
-        13197,
-        13449,
         13665,
         14467,
         14534,
@@ -112,11 +109,14 @@
         10724,
         10998,
         11144,
-        11288
+        11288,
+        11686,
+        11923,
+        12472
       ],
       "url": "https://www.roblox.com/games/80263474558659",
-      "change1h": 1.3,
-      "change24h": -2.7,
+      "change1h": 6,
+      "change24h": -7.3,
       "updates": [
         {
           "ts": 1796145300,
@@ -298,27 +298,6 @@
       "updated": "2026-11-23T09:32:13.23Z"
     },
     {
-      "id": 2093442520,
-      "productId": 3734848716,
-      "name": "Ember Trail",
-      "isForSale": true,
-      "price": 29,
-      "userBasePriceInRobux": 29,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1042329023,
-        "name": "Promising Studios",
-        "deprecatedId": 11813047868
-      },
-      "displayName": "Ember Trail",
-      "displayDescription": "Leave a fiery trail behind you as you run. Permanent cosmetic.",
-      "displayIconImageAssetId": 138002703831760,
-      "created": "2026-11-22T20:26:53.693Z",
-      "updated": "2026-11-25T02:13:43.097Z"
-    },
-    {
       "id": 2075577143,
       "productId": 3729134404,
       "name": "VIP",
@@ -338,6 +317,27 @@
       "displayIconImageAssetId": 120654162221044,
       "created": "2026-11-07T05:51:53.155Z",
       "updated": "2026-11-07T05:51:53.155Z"
+    },
+    {
+      "id": 2093442520,
+      "productId": 3734848716,
+      "name": "Ember Trail",
+      "isForSale": true,
+      "price": 29,
+      "userBasePriceInRobux": 29,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1042329023,
+        "name": "Promising Studios",
+        "deprecatedId": 11813047868
+      },
+      "displayName": "Ember Trail",
+      "displayDescription": "Leave a fiery trail behind you as you run. Permanent cosmetic.",
+      "displayIconImageAssetId": 138002703831760,
+      "created": "2026-11-22T20:26:53.693Z",
+      "updated": "2026-11-25T02:13:43.097Z"
     },
     {
       "id": 2093664448,
@@ -596,27 +596,6 @@
         "updated": "2026-11-23T09:32:13.23Z"
       },
       {
-        "id": 2093442520,
-        "productId": 3734848716,
-        "name": "Ember Trail",
-        "isForSale": true,
-        "price": 29,
-        "userBasePriceInRobux": 29,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1042329023,
-          "name": "Promising Studios",
-          "deprecatedId": 11813047868
-        },
-        "displayName": "Ember Trail",
-        "displayDescription": "Leave a fiery trail behind you as you run. Permanent cosmetic.",
-        "displayIconImageAssetId": 138002703831760,
-        "created": "2026-11-22T20:26:53.693Z",
-        "updated": "2026-11-25T02:13:43.097Z"
-      },
-      {
         "id": 2075577143,
         "productId": 3729134404,
         "name": "VIP",
@@ -636,6 +615,27 @@
         "displayIconImageAssetId": 120654162221044,
         "created": "2026-11-07T05:51:53.155Z",
         "updated": "2026-11-07T05:51:53.155Z"
+      },
+      {
+        "id": 2093442520,
+        "productId": 3734848716,
+        "name": "Ember Trail",
+        "isForSale": true,
+        "price": 29,
+        "userBasePriceInRobux": 29,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1042329023,
+          "name": "Promising Studios",
+          "deprecatedId": 11813047868
+        },
+        "displayName": "Ember Trail",
+        "displayDescription": "Leave a fiery trail behind you as you run. Permanent cosmetic.",
+        "displayIconImageAssetId": 138002703831760,
+        "created": "2026-11-22T20:26:53.693Z",
+        "updated": "2026-11-25T02:13:43.097Z"
       },
       {
         "id": 2093664448,

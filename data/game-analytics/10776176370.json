@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776176370,
-  "checked_at": "2026-12-06T13:30:56Z",
+  "checked_at": "2026-12-06T15:13:01Z",
   "chart_entry": {
     "universe_id": 10776176370,
     "name": " RO-CAM [NEW ZOMBIES MAP]",
-    "playing": 5220,
+    "playing": 5272,
     "root_place_id": 72746154142907,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-48be417c35e56dfd15e10ecc444e052d/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 23
+    "rank_change": -2,
+    "rank": 25
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 16,
       "created": "2026-11-12T16:42:49.204Z",
       "updated": "2026-12-06T11:50:32.149Z",
-      "playing": 5213,
-      "visits": 9189497,
-      "favorites": 66677,
-      "likes": 21259,
-      "dislikes": 5475,
+      "playing": 5259,
+      "visits": 9244272,
+      "favorites": 66916,
+      "likes": 21334,
+      "dislikes": 5497,
       "likeRatio": 79.5,
       "peak": 10406,
       "peakAt": 1795881600,
@@ -44,7 +44,7 @@
         "lowUsd": 20230,
         "highUsd": 53947,
         "monthlyRobux": 8872808,
-        "avgPlaying": 5475,
+        "avgPlaying": 5390,
         "basis": "Top Earning chart",
         "earningRank": 355,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        6752,
-        6662,
-        6734,
         6585,
         6564,
         6441,
@@ -110,11 +107,14 @@
         4924,
         4889,
         5052,
-        5213
+        5213,
+        5195,
+        5214,
+        5246
       ],
       "url": "https://www.roblox.com/games/72746154142907",
-      "change1h": 6.6,
-      "change24h": -23.3,
+      "change1h": -0.3,
+      "change24h": -21,
       "updates": [
         {
           "ts": 1796552100,
@@ -212,27 +212,6 @@
       "updated": "2026-11-28T22:24:37.18Z"
     },
     {
-      "id": 2087877429,
-      "productId": 3731440607,
-      "name": "Own Avatar",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 453426621,
-        "name": "shlop games",
-        "deprecatedId": 11371994238
-      },
-      "displayName": "Own Avatar",
-      "displayDescription": "Play as your own Roblox avatar. Without this pass every soldier wears the game's standard uniform plus the items you pick in game; with it, your avatar is your soldier. Cosmetic only: no stats or advantages.",
-      "displayIconImageAssetId": 77717873259324,
-      "created": "2026-11-14T21:28:02.714Z",
-      "updated": "2026-11-28T22:24:53.122Z"
-    },
-    {
       "id": 2100163349,
       "productId": 3737033840,
       "name": "Rifles",
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 111396991712717,
       "created": "2026-11-27T17:19:52.803Z",
       "updated": "2026-11-30T01:23:24.029Z"
+    },
+    {
+      "id": 2087877429,
+      "productId": 3731440607,
+      "name": "Own Avatar",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 453426621,
+        "name": "shlop games",
+        "deprecatedId": 11371994238
+      },
+      "displayName": "Own Avatar",
+      "displayDescription": "Play as your own Roblox avatar. Without this pass every soldier wears the game's standard uniform plus the items you pick in game; with it, your avatar is your soldier. Cosmetic only: no stats or advantages.",
+      "displayIconImageAssetId": 77717873259324,
+      "created": "2026-11-14T21:28:02.714Z",
+      "updated": "2026-11-28T22:24:53.122Z"
     },
     {
       "id": 2088566715,
@@ -317,27 +317,6 @@
       "updated": "2026-11-30T01:23:25.034Z"
     },
     {
-      "id": 2097125826,
-      "productId": 3734617473,
-      "name": "JBL Speaker",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 453426621,
-        "name": "shlop games",
-        "deprecatedId": 11371994238
-      },
-      "displayName": "JBL Speaker",
-      "displayDescription": "Wear a JBL speaker on your back and play any public Creator Store audio for everyone around you. Other players can mute speakers in Settings.",
-      "displayIconImageAssetId": 80314197340210,
-      "created": "2026-11-22T12:18:42.7Z",
-      "updated": "2026-11-28T01:53:37.542Z"
-    },
-    {
       "id": 2099971471,
       "productId": 3737033938,
       "name": "Snipers",
@@ -378,6 +357,27 @@
       "displayIconImageAssetId": 82697051190020,
       "created": "2026-11-27T17:20:13.516Z",
       "updated": "2026-11-30T01:23:24.442Z"
+    },
+    {
+      "id": 2097125826,
+      "productId": 3734617473,
+      "name": "JBL Speaker",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 453426621,
+        "name": "shlop games",
+        "deprecatedId": 11371994238
+      },
+      "displayName": "JBL Speaker",
+      "displayDescription": "Wear a JBL speaker on your back and play any public Creator Store audio for everyone around you. Other players can mute speakers in Settings.",
+      "displayIconImageAssetId": 80314197340210,
+      "created": "2026-11-22T12:18:42.7Z",
+      "updated": "2026-11-28T01:53:37.542Z"
     },
     {
       "id": 2099863449,
@@ -489,27 +489,6 @@
         "updated": "2026-11-28T22:24:37.18Z"
       },
       {
-        "id": 2087877429,
-        "productId": 3731440607,
-        "name": "Own Avatar",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 453426621,
-          "name": "shlop games",
-          "deprecatedId": 11371994238
-        },
-        "displayName": "Own Avatar",
-        "displayDescription": "Play as your own Roblox avatar. Without this pass every soldier wears the game's standard uniform plus the items you pick in game; with it, your avatar is your soldier. Cosmetic only: no stats or advantages.",
-        "displayIconImageAssetId": 77717873259324,
-        "created": "2026-11-14T21:28:02.714Z",
-        "updated": "2026-11-28T22:24:53.122Z"
-      },
-      {
         "id": 2100163349,
         "productId": 3737033840,
         "name": "Rifles",
@@ -529,6 +508,27 @@
         "displayIconImageAssetId": 111396991712717,
         "created": "2026-11-27T17:19:52.803Z",
         "updated": "2026-11-30T01:23:24.029Z"
+      },
+      {
+        "id": 2087877429,
+        "productId": 3731440607,
+        "name": "Own Avatar",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 453426621,
+          "name": "shlop games",
+          "deprecatedId": 11371994238
+        },
+        "displayName": "Own Avatar",
+        "displayDescription": "Play as your own Roblox avatar. Without this pass every soldier wears the game's standard uniform plus the items you pick in game; with it, your avatar is your soldier. Cosmetic only: no stats or advantages.",
+        "displayIconImageAssetId": 77717873259324,
+        "created": "2026-11-14T21:28:02.714Z",
+        "updated": "2026-11-28T22:24:53.122Z"
       },
       {
         "id": 2088566715,
@@ -594,27 +594,6 @@
         "updated": "2026-11-30T01:23:25.034Z"
       },
       {
-        "id": 2097125826,
-        "productId": 3734617473,
-        "name": "JBL Speaker",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 453426621,
-          "name": "shlop games",
-          "deprecatedId": 11371994238
-        },
-        "displayName": "JBL Speaker",
-        "displayDescription": "Wear a JBL speaker on your back and play any public Creator Store audio for everyone around you. Other players can mute speakers in Settings.",
-        "displayIconImageAssetId": 80314197340210,
-        "created": "2026-11-22T12:18:42.7Z",
-        "updated": "2026-11-28T01:53:37.542Z"
-      },
-      {
         "id": 2099971471,
         "productId": 3737033938,
         "name": "Snipers",
@@ -655,6 +634,27 @@
         "displayIconImageAssetId": 82697051190020,
         "created": "2026-11-27T17:20:13.516Z",
         "updated": "2026-11-30T01:23:24.442Z"
+      },
+      {
+        "id": 2097125826,
+        "productId": 3734617473,
+        "name": "JBL Speaker",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 453426621,
+          "name": "shlop games",
+          "deprecatedId": 11371994238
+        },
+        "displayName": "JBL Speaker",
+        "displayDescription": "Wear a JBL speaker on your back and play any public Creator Store audio for everyone around you. Other players can mute speakers in Settings.",
+        "displayIconImageAssetId": 80314197340210,
+        "created": "2026-11-22T12:18:42.7Z",
+        "updated": "2026-11-28T01:53:37.542Z"
       },
       {
         "id": 2099863449,

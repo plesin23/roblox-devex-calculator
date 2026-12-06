@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 1516533665,
-  "checked_at": "2026-12-06T13:32:51Z",
+  "checked_at": "2026-12-06T15:15:00Z",
   "chart_entry": {
     "universe_id": 1516533665,
     "name": "Piggy [REWORK UPDATE]",
-    "playing": 5369,
+    "playing": 6915,
     "root_place_id": 4623386862,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7f96b6c4cb6310d5a8f131021b888526/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 85
+    "rank_change": -1,
+    "rank": 86
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 6,
       "created": "2020-01-23T02:11:32.343Z",
       "updated": "2026-12-05T01:06:18.892Z",
-      "playing": 5533,
-      "visits": 14475572963,
-      "favorites": 12309430,
-      "likes": 4093291,
-      "dislikes": 437088,
+      "playing": 7120,
+      "visits": 14475631347,
+      "favorites": 12309471,
+      "likes": 4093327,
+      "dislikes": 437092,
       "likeRatio": 90.4,
       "peak": 26119,
       "peakAt": 1795976100,
@@ -44,7 +44,7 @@
         "lowUsd": 9873,
         "highUsd": 61703,
         "monthlyRobux": 6495091,
-        "avgPlaying": 6560,
+        "avgPlaying": 6546,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        6338,
-        6805,
-        7104,
         7414,
         7796,
         7988,
@@ -112,10 +109,13 @@
         4490,
         4693,
         5087,
-        5533
+        5533,
+        5989,
+        6576,
+        6919
       ],
       "url": "https://www.roblox.com/games/4623386862",
-      "change1h": 17.9,
+      "change1h": 14.9,
       "change24h": -1.8,
       "updates": [
         {
@@ -284,27 +284,6 @@
       "updated": "2026-08-08T13:25:38.596Z"
     },
     {
-      "id": 12174219,
-      "productId": 1105445022,
-      "name": "Build Map Slot 6",
-      "isForSale": true,
-      "price": 100,
-      "userBasePriceInRobux": 100,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 722903330,
-        "name": "Piggy Dev Team",
-        "deprecatedId": 10913016875
-      },
-      "displayName": "Build Map Slot 6",
-      "displayDescription": "You can use Map Slot 6 in the build mode with this game pass!\n\nJoining a new server for this to work may be needed.",
-      "displayIconImageAssetId": 5809835921,
-      "created": "2020-10-10T02:13:51.68Z",
-      "updated": "2026-08-05T01:12:31.682Z"
-    },
-    {
       "id": 10769098,
       "productId": 1032959937,
       "name": "Build Map Slot 5",
@@ -324,6 +303,27 @@
       "displayIconImageAssetId": 5809832571,
       "created": "2020-07-18T00:21:39.36Z",
       "updated": "2026-08-05T00:59:30.328Z"
+    },
+    {
+      "id": 12174219,
+      "productId": 1105445022,
+      "name": "Build Map Slot 6",
+      "isForSale": true,
+      "price": 100,
+      "userBasePriceInRobux": 100,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 722903330,
+        "name": "Piggy Dev Team",
+        "deprecatedId": 10913016875
+      },
+      "displayName": "Build Map Slot 6",
+      "displayDescription": "You can use Map Slot 6 in the build mode with this game pass!\n\nJoining a new server for this to work may be needed.",
+      "displayIconImageAssetId": 5809835921,
+      "created": "2020-10-10T02:13:51.68Z",
+      "updated": "2026-08-05T01:12:31.682Z"
     }
   ],
   "errors": [],
@@ -456,27 +456,6 @@
         "updated": "2026-08-08T13:25:38.596Z"
       },
       {
-        "id": 12174219,
-        "productId": 1105445022,
-        "name": "Build Map Slot 6",
-        "isForSale": true,
-        "price": 100,
-        "userBasePriceInRobux": 100,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 722903330,
-          "name": "Piggy Dev Team",
-          "deprecatedId": 10913016875
-        },
-        "displayName": "Build Map Slot 6",
-        "displayDescription": "You can use Map Slot 6 in the build mode with this game pass!\n\nJoining a new server for this to work may be needed.",
-        "displayIconImageAssetId": 5809835921,
-        "created": "2020-10-10T02:13:51.68Z",
-        "updated": "2026-08-05T01:12:31.682Z"
-      },
-      {
         "id": 10769098,
         "productId": 1032959937,
         "name": "Build Map Slot 5",
@@ -496,6 +475,27 @@
         "displayIconImageAssetId": 5809832571,
         "created": "2020-07-18T00:21:39.36Z",
         "updated": "2026-08-05T00:59:30.328Z"
+      },
+      {
+        "id": 12174219,
+        "productId": 1105445022,
+        "name": "Build Map Slot 6",
+        "isForSale": true,
+        "price": 100,
+        "userBasePriceInRobux": 100,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 722903330,
+          "name": "Piggy Dev Team",
+          "deprecatedId": 10913016875
+        },
+        "displayName": "Build Map Slot 6",
+        "displayDescription": "You can use Map Slot 6 in the build mode with this game pass!\n\nJoining a new server for this to work may be needed.",
+        "displayIconImageAssetId": 5809835921,
+        "created": "2020-10-10T02:13:51.68Z",
+        "updated": "2026-08-05T01:12:31.682Z"
       }
     ],
     "nextPageToken": ""

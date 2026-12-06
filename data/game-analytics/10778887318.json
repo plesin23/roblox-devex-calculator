@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778887318,
-  "checked_at": "2026-12-06T13:31:49Z",
+  "checked_at": "2026-12-06T15:13:54Z",
   "chart_entry": {
     "universe_id": 10778887318,
     "name": "Realistic Bike Crashes",
-    "playing": 18356,
+    "playing": 18014,
     "root_place_id": 86643068378208,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-68fff4298ed77205ef44f3dff70cbb54/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 39
+    "rank_change": 3,
+    "rank": 36
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 20,
       "created": "2026-11-24T19:18:17.192Z",
       "updated": "2026-12-06T11:37:31.876Z",
-      "playing": 18391,
-      "visits": 4411455,
-      "favorites": 9905,
-      "likes": 1576,
-      "dislikes": 594,
-      "likeRatio": 72.6,
+      "playing": 17947,
+      "visits": 4574308,
+      "favorites": 10202,
+      "likes": 1643,
+      "dislikes": 614,
+      "likeRatio": 72.8,
       "peak": 19338,
       "peakAt": 1796481000,
       "trackedSince": 1796170641,
@@ -44,7 +44,7 @@
         "lowUsd": 9873,
         "highUsd": 61703,
         "monthlyRobux": 6495091,
-        "avgPlaying": 15092,
+        "avgPlaying": 15096,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        18759,
-        19338,
-        18380,
         17587,
         17747,
         17423,
@@ -112,18 +109,21 @@
         16845,
         17538,
         18109,
-        18391
+        18391,
+        18363,
+        18257,
+        18277
       ],
       "url": "https://www.roblox.com/games/86643068378208",
-      "change1h": 4.9,
-      "change24h": 8.2,
+      "change1h": -1.8,
+      "change24h": 0.2,
       "updates": [
         {
           "ts": 1796557500,
           "playing": 16733,
           "before": 14593,
-          "after": 17628,
-          "pct": 20.8
+          "after": 17897,
+          "pct": 22.6
         },
         {
           "ts": 1796522400,
@@ -193,12 +193,12 @@
   },
   "passes": [
     {
-      "id": 2100431167,
-      "productId": 3735862573,
-      "name": "Performance Pack",
+      "id": 2100227115,
+      "productId": 3735824082,
+      "name": "Vellora Corsa GP",
       "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
+      "price": 499,
+      "userBasePriceInRobux": 499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -207,19 +207,19 @@
         "name": "Realistic Bike Studios",
         "deprecatedId": 11835139075
       },
-      "displayName": "Performance Pack",
-      "displayDescription": "Every bike pulls harder and goes faster flat out: +15% power and +10% top speed on every bike, for good. Garage upgrades stack on top of it.",
-      "displayIconImageAssetId": 79118716907144,
-      "created": "2026-11-24T21:08:41.744Z",
-      "updated": "2026-11-24T21:08:41.744Z"
+      "displayName": "Vellora Corsa GP",
+      "displayDescription": "Limited time. A grand prix race bike: 262 flat out, with the sharpest handling in the game. Yours for good.",
+      "displayIconImageAssetId": 76327000270377,
+      "created": "2026-11-24T19:24:46.552Z",
+      "updated": "2026-11-24T19:24:46.552Z"
     },
     {
-      "id": 2098583127,
-      "productId": 3735824118,
-      "name": "VIP",
+      "id": 2099189161,
+      "productId": 3735823901,
+      "name": "Apex Pack",
       "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
+      "price": 899,
+      "userBasePriceInRobux": 899,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -228,74 +228,11 @@
         "name": "Realistic Bike Studios",
         "deprecatedId": 11835139075
       },
-      "displayName": "VIP",
-      "displayDescription": "+20% on every dollar you earn, for good, with a VIP tag by your cash and in the chat.",
-      "displayIconImageAssetId": 126192475884249,
-      "created": "2026-11-24T19:24:52.749Z",
-      "updated": "2026-11-24T19:24:52.749Z"
-    },
-    {
-      "id": 2098349123,
-      "productId": 3735824112,
-      "name": "Rocket Booster",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Rocket Booster",
-      "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
-      "displayIconImageAssetId": 95783118503033,
-      "created": "2026-11-24T19:24:51.529Z",
-      "updated": "2026-11-24T19:24:51.529Z"
-    },
-    {
-      "id": 2098697108,
-      "productId": 3735824104,
-      "name": "Nitro",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Nitro",
-      "displayDescription": "Hold NITRO for a few seconds of pure shove on any bike. It accelerates for you and refills by itself.",
-      "displayIconImageAssetId": 140337560541452,
-      "created": "2026-11-24T19:24:50.26Z",
-      "updated": "2026-11-24T19:24:50.26Z"
-    },
-    {
-      "id": 2098739112,
-      "productId": 3735824096,
-      "name": "2X Cash",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "2X Cash",
-      "displayDescription": "Every dollar you earn, doubled for good: tricks, combos, riding and police escapes.",
-      "displayIconImageAssetId": 99697451357297,
-      "created": "2026-11-24T19:24:48.934Z",
-      "updated": "2026-11-24T19:24:48.934Z"
+      "displayName": "Apex Pack",
+      "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
+      "displayIconImageAssetId": 121907793127622,
+      "created": "2026-11-24T19:24:21.449Z",
+      "updated": "2026-12-05T14:51:13.555Z"
     },
     {
       "id": 2098937128,
@@ -319,27 +256,6 @@
       "updated": "2026-12-02T00:36:54.44Z"
     },
     {
-      "id": 2100227115,
-      "productId": 3735824082,
-      "name": "Vellora Corsa GP",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Vellora Corsa GP",
-      "displayDescription": "Limited time. A grand prix race bike: 262 flat out, with the sharpest handling in the game. Yours for good.",
-      "displayIconImageAssetId": 76327000270377,
-      "created": "2026-11-24T19:24:46.552Z",
-      "updated": "2026-11-24T19:24:46.552Z"
-    },
-    {
       "id": 2102188276,
       "productId": 3735824076,
       "name": "Tyrant Mk II",
@@ -361,12 +277,12 @@
       "updated": "2026-11-24T19:24:45.259Z"
     },
     {
-      "id": 2099189161,
-      "productId": 3735823901,
-      "name": "Apex Pack",
+      "id": 2098349123,
+      "productId": 3735824112,
+      "name": "Rocket Booster",
       "isForSale": true,
-      "price": 899,
-      "userBasePriceInRobux": 899,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -375,23 +291,107 @@
         "name": "Realistic Bike Studios",
         "deprecatedId": 11835139075
       },
-      "displayName": "Apex Pack",
-      "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
-      "displayIconImageAssetId": 121907793127622,
-      "created": "2026-11-24T19:24:21.449Z",
-      "updated": "2026-12-05T14:51:13.555Z"
+      "displayName": "Rocket Booster",
+      "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
+      "displayIconImageAssetId": 95783118503033,
+      "created": "2026-11-24T19:24:51.529Z",
+      "updated": "2026-11-24T19:24:51.529Z"
+    },
+    {
+      "id": 2100431167,
+      "productId": 3735862573,
+      "name": "Performance Pack",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "Performance Pack",
+      "displayDescription": "Every bike pulls harder and goes faster flat out: +15% power and +10% top speed on every bike, for good. Garage upgrades stack on top of it.",
+      "displayIconImageAssetId": 79118716907144,
+      "created": "2026-11-24T21:08:41.744Z",
+      "updated": "2026-11-24T21:08:41.744Z"
+    },
+    {
+      "id": 2098697108,
+      "productId": 3735824104,
+      "name": "Nitro",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "Nitro",
+      "displayDescription": "Hold NITRO for a few seconds of pure shove on any bike. It accelerates for you and refills by itself.",
+      "displayIconImageAssetId": 140337560541452,
+      "created": "2026-11-24T19:24:50.26Z",
+      "updated": "2026-11-24T19:24:50.26Z"
+    },
+    {
+      "id": 2098583127,
+      "productId": 3735824118,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "VIP",
+      "displayDescription": "+20% on every dollar you earn, for good, with a VIP tag by your cash and in the chat.",
+      "displayIconImageAssetId": 126192475884249,
+      "created": "2026-11-24T19:24:52.749Z",
+      "updated": "2026-11-24T19:24:52.749Z"
+    },
+    {
+      "id": 2098739112,
+      "productId": 3735824096,
+      "name": "2X Cash",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "2X Cash",
+      "displayDescription": "Every dollar you earn, doubled for good: tricks, combos, riding and police escapes.",
+      "displayIconImageAssetId": 99697451357297,
+      "created": "2026-11-24T19:24:48.934Z",
+      "updated": "2026-11-24T19:24:48.934Z"
     }
   ],
   "errors": [],
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2100431167,
-        "productId": 3735862573,
-        "name": "Performance Pack",
+        "id": 2100227115,
+        "productId": 3735824082,
+        "name": "Vellora Corsa GP",
         "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
+        "price": 499,
+        "userBasePriceInRobux": 499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -400,19 +400,19 @@
           "name": "Realistic Bike Studios",
           "deprecatedId": 11835139075
         },
-        "displayName": "Performance Pack",
-        "displayDescription": "Every bike pulls harder and goes faster flat out: +15% power and +10% top speed on every bike, for good. Garage upgrades stack on top of it.",
-        "displayIconImageAssetId": 79118716907144,
-        "created": "2026-11-24T21:08:41.744Z",
-        "updated": "2026-11-24T21:08:41.744Z"
+        "displayName": "Vellora Corsa GP",
+        "displayDescription": "Limited time. A grand prix race bike: 262 flat out, with the sharpest handling in the game. Yours for good.",
+        "displayIconImageAssetId": 76327000270377,
+        "created": "2026-11-24T19:24:46.552Z",
+        "updated": "2026-11-24T19:24:46.552Z"
       },
       {
-        "id": 2098583127,
-        "productId": 3735824118,
-        "name": "VIP",
+        "id": 2099189161,
+        "productId": 3735823901,
+        "name": "Apex Pack",
         "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
+        "price": 899,
+        "userBasePriceInRobux": 899,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -421,74 +421,11 @@
           "name": "Realistic Bike Studios",
           "deprecatedId": 11835139075
         },
-        "displayName": "VIP",
-        "displayDescription": "+20% on every dollar you earn, for good, with a VIP tag by your cash and in the chat.",
-        "displayIconImageAssetId": 126192475884249,
-        "created": "2026-11-24T19:24:52.749Z",
-        "updated": "2026-11-24T19:24:52.749Z"
-      },
-      {
-        "id": 2098349123,
-        "productId": 3735824112,
-        "name": "Rocket Booster",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Rocket Booster",
-        "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
-        "displayIconImageAssetId": 95783118503033,
-        "created": "2026-11-24T19:24:51.529Z",
-        "updated": "2026-11-24T19:24:51.529Z"
-      },
-      {
-        "id": 2098697108,
-        "productId": 3735824104,
-        "name": "Nitro",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Nitro",
-        "displayDescription": "Hold NITRO for a few seconds of pure shove on any bike. It accelerates for you and refills by itself.",
-        "displayIconImageAssetId": 140337560541452,
-        "created": "2026-11-24T19:24:50.26Z",
-        "updated": "2026-11-24T19:24:50.26Z"
-      },
-      {
-        "id": 2098739112,
-        "productId": 3735824096,
-        "name": "2X Cash",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "2X Cash",
-        "displayDescription": "Every dollar you earn, doubled for good: tricks, combos, riding and police escapes.",
-        "displayIconImageAssetId": 99697451357297,
-        "created": "2026-11-24T19:24:48.934Z",
-        "updated": "2026-11-24T19:24:48.934Z"
+        "displayName": "Apex Pack",
+        "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
+        "displayIconImageAssetId": 121907793127622,
+        "created": "2026-11-24T19:24:21.449Z",
+        "updated": "2026-12-05T14:51:13.555Z"
       },
       {
         "id": 2098937128,
@@ -512,27 +449,6 @@
         "updated": "2026-12-02T00:36:54.44Z"
       },
       {
-        "id": 2100227115,
-        "productId": 3735824082,
-        "name": "Vellora Corsa GP",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Vellora Corsa GP",
-        "displayDescription": "Limited time. A grand prix race bike: 262 flat out, with the sharpest handling in the game. Yours for good.",
-        "displayIconImageAssetId": 76327000270377,
-        "created": "2026-11-24T19:24:46.552Z",
-        "updated": "2026-11-24T19:24:46.552Z"
-      },
-      {
         "id": 2102188276,
         "productId": 3735824076,
         "name": "Tyrant Mk II",
@@ -554,12 +470,12 @@
         "updated": "2026-11-24T19:24:45.259Z"
       },
       {
-        "id": 2099189161,
-        "productId": 3735823901,
-        "name": "Apex Pack",
+        "id": 2098349123,
+        "productId": 3735824112,
+        "name": "Rocket Booster",
         "isForSale": true,
-        "price": 899,
-        "userBasePriceInRobux": 899,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -568,11 +484,95 @@
           "name": "Realistic Bike Studios",
           "deprecatedId": 11835139075
         },
-        "displayName": "Apex Pack",
-        "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
-        "displayIconImageAssetId": 121907793127622,
-        "created": "2026-11-24T19:24:21.449Z",
-        "updated": "2026-12-05T14:51:13.555Z"
+        "displayName": "Rocket Booster",
+        "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
+        "displayIconImageAssetId": 95783118503033,
+        "created": "2026-11-24T19:24:51.529Z",
+        "updated": "2026-11-24T19:24:51.529Z"
+      },
+      {
+        "id": 2100431167,
+        "productId": 3735862573,
+        "name": "Performance Pack",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "Performance Pack",
+        "displayDescription": "Every bike pulls harder and goes faster flat out: +15% power and +10% top speed on every bike, for good. Garage upgrades stack on top of it.",
+        "displayIconImageAssetId": 79118716907144,
+        "created": "2026-11-24T21:08:41.744Z",
+        "updated": "2026-11-24T21:08:41.744Z"
+      },
+      {
+        "id": 2098697108,
+        "productId": 3735824104,
+        "name": "Nitro",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "Nitro",
+        "displayDescription": "Hold NITRO for a few seconds of pure shove on any bike. It accelerates for you and refills by itself.",
+        "displayIconImageAssetId": 140337560541452,
+        "created": "2026-11-24T19:24:50.26Z",
+        "updated": "2026-11-24T19:24:50.26Z"
+      },
+      {
+        "id": 2098583127,
+        "productId": 3735824118,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "VIP",
+        "displayDescription": "+20% on every dollar you earn, for good, with a VIP tag by your cash and in the chat.",
+        "displayIconImageAssetId": 126192475884249,
+        "created": "2026-11-24T19:24:52.749Z",
+        "updated": "2026-11-24T19:24:52.749Z"
+      },
+      {
+        "id": 2098739112,
+        "productId": 3735824096,
+        "name": "2X Cash",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "2X Cash",
+        "displayDescription": "Every dollar you earn, doubled for good: tricks, combos, riding and police escapes.",
+        "displayIconImageAssetId": 99697451357297,
+        "created": "2026-11-24T19:24:48.934Z",
+        "updated": "2026-11-24T19:24:48.934Z"
       }
     ],
     "nextPageToken": ""

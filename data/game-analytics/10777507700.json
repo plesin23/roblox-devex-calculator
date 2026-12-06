@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777507700,
-  "checked_at": "2026-12-06T13:32:40Z",
+  "checked_at": "2026-12-06T15:14:54Z",
   "chart_entry": {
     "universe_id": 10777507700,
     "name": "[Update]🔍CSAT Proctor: Finding AI Devices",
-    "playing": 7903,
+    "playing": 6901,
     "root_place_id": 90546584351923,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-09b2bcdad355e1387df6928d8b3d5a8a/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 77
+    "rank_change": -5,
+    "rank": 82
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 20,
       "created": "2026-11-18T12:01:05.63Z",
       "updated": "2026-12-06T10:01:27.991Z",
-      "playing": 7880,
-      "visits": 14820627,
-      "favorites": 28344,
-      "likes": 2762,
-      "dislikes": 914,
-      "likeRatio": 75.1,
+      "playing": 6905,
+      "visits": 14971749,
+      "favorites": 28548,
+      "likes": 2780,
+      "dislikes": 917,
+      "likeRatio": 75.2,
       "peak": 12490,
       "peakAt": 1796474700,
       "trackedSince": 1795307400,
@@ -44,7 +44,7 @@
         "lowUsd": 9873,
         "highUsd": 61703,
         "monthlyRobux": 6495091,
-        "avgPlaying": 7220,
+        "avgPlaying": 6996,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        11509,
-        10576,
-        9720,
         9191,
         9049,
         8619,
@@ -112,11 +109,14 @@
         8813,
         8423,
         8356,
-        7891
+        7891,
+        7801,
+        7296,
+        7047
       ],
       "url": "https://www.roblox.com/games/90546584351923",
-      "change1h": -6.4,
-      "change24h": -33.3,
+      "change1h": -9.1,
+      "change24h": -26.4,
       "updates": [
         {
           "ts": 1796551200,
@@ -256,6 +256,27 @@
       "updated": "2026-12-02T07:54:56.756Z"
     },
     {
+      "id": 2104360824,
+      "productId": 3738241997,
+      "name": "VIP 감독관",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 606151713,
+        "name": "JinJi Company",
+        "deprecatedId": 11766929799
+      },
+      "displayName": "VIP 감독관",
+      "displayDescription": "금빛 닉네임, 채팅 VIP 태그, 하루 다이아 50개를 받습니다.",
+      "displayIconImageAssetId": 106383424993372,
+      "created": "2026-12-01T22:30:37.87Z",
+      "updated": "2026-12-01T22:50:56.489Z"
+    },
+    {
       "id": 2092737173,
       "productId": 3733112578,
       "name": "다이아 2배",
@@ -296,27 +317,6 @@
       "displayIconImageAssetId": 131705456262224,
       "created": "2026-11-18T18:36:00.284Z",
       "updated": "2026-11-18T18:45:22.785Z"
-    },
-    {
-      "id": 2104360824,
-      "productId": 3738241997,
-      "name": "VIP 감독관",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 606151713,
-        "name": "JinJi Company",
-        "deprecatedId": 11766929799
-      },
-      "displayName": "VIP 감독관",
-      "displayDescription": "금빛 닉네임, 채팅 VIP 태그, 하루 다이아 50개를 받습니다.",
-      "displayIconImageAssetId": 106383424993372,
-      "created": "2026-12-01T22:30:37.87Z",
-      "updated": "2026-12-01T22:50:56.489Z"
     }
   ],
   "errors": [],
@@ -386,6 +386,27 @@
         "updated": "2026-12-02T07:54:56.756Z"
       },
       {
+        "id": 2104360824,
+        "productId": 3738241997,
+        "name": "VIP 감독관",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 606151713,
+          "name": "JinJi Company",
+          "deprecatedId": 11766929799
+        },
+        "displayName": "VIP 감독관",
+        "displayDescription": "금빛 닉네임, 채팅 VIP 태그, 하루 다이아 50개를 받습니다.",
+        "displayIconImageAssetId": 106383424993372,
+        "created": "2026-12-01T22:30:37.87Z",
+        "updated": "2026-12-01T22:50:56.489Z"
+      },
+      {
         "id": 2092737173,
         "productId": 3733112578,
         "name": "다이아 2배",
@@ -426,27 +447,6 @@
         "displayIconImageAssetId": 131705456262224,
         "created": "2026-11-18T18:36:00.284Z",
         "updated": "2026-11-18T18:45:22.785Z"
-      },
-      {
-        "id": 2104360824,
-        "productId": 3738241997,
-        "name": "VIP 감독관",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 606151713,
-          "name": "JinJi Company",
-          "deprecatedId": 11766929799
-        },
-        "displayName": "VIP 감독관",
-        "displayDescription": "금빛 닉네임, 채팅 VIP 태그, 하루 다이아 50개를 받습니다.",
-        "displayIconImageAssetId": 106383424993372,
-        "created": "2026-12-01T22:30:37.87Z",
-        "updated": "2026-12-01T22:50:56.489Z"
       }
     ],
     "nextPageToken": ""

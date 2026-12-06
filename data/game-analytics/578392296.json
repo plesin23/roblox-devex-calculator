@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 578392296,
-  "checked_at": "2026-12-06T13:31:06Z",
+  "checked_at": "2026-12-06T15:13:13Z",
   "chart_entry": {
     "universe_id": 578392296,
     "name": "ABA",
-    "playing": 9902,
+    "playing": 10782,
     "root_place_id": 1458767429,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 16,
       "created": "2018-02-25T17:09:21.81Z",
       "updated": "2026-12-05T22:07:58.511Z",
-      "playing": 9910,
-      "visits": 1405298513,
-      "favorites": 1006470,
-      "likes": 526622,
-      "dislikes": 126913,
+      "playing": 10754,
+      "visits": 1405364322,
+      "favorites": 1006504,
+      "likes": 526643,
+      "dislikes": 126921,
       "likeRatio": 80.6,
       "peak": 28790,
       "peakAt": 1796092200,
@@ -44,7 +44,7 @@
         "lowUsd": 319914,
         "highUsd": 853104,
         "monthlyRobux": 140313198,
-        "avgPlaying": 12393,
+        "avgPlaying": 12332,
         "basis": "Top Earning chart",
         "earningRank": 28,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        10920,
-        11072,
-        11610,
         11856,
         11556,
         9862,
@@ -110,11 +107,14 @@
         8839,
         9130,
         9529,
-        9910
+        9910,
+        10420,
+        10657,
+        10858
       ],
       "url": "https://www.roblox.com/games/1458767429",
-      "change1h": 8.5,
-      "change24h": -4.9,
+      "change1h": 2.6,
+      "change24h": -8.3,
       "updates": [
         {
           "ts": 1796276700,
@@ -163,27 +163,6 @@
   },
   "passes": [
     {
-      "id": 2039888502,
-      "productId": 3718827712,
-      "name": "Captain Random",
-      "isForSale": true,
-      "price": 500,
-      "userBasePriceInRobux": 500,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3735330,
-        "name": "Dogs Studios: South",
-        "deprecatedId": 480113614
-      },
-      "displayName": "Captain Random",
-      "displayDescription": "Every time you die with this character, it rolls a new character for you.\r\n",
-      "displayIconImageAssetId": 136556837074071,
-      "created": "2026-10-15T20:38:39.552Z",
-      "updated": "2026-11-28T20:56:48.811Z"
-    },
-    {
       "id": 1875650265,
       "productId": 3608629859,
       "name": "JJK PASS",
@@ -203,6 +182,27 @@
       "displayIconImageAssetId": 71075663980283,
       "created": "2026-06-11T22:15:47.67Z",
       "updated": "2026-11-28T20:56:51.786Z"
+    },
+    {
+      "id": 2039888502,
+      "productId": 3718827712,
+      "name": "Captain Random",
+      "isForSale": true,
+      "price": 500,
+      "userBasePriceInRobux": 500,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3735330,
+        "name": "Dogs Studios: South",
+        "deprecatedId": 480113614
+      },
+      "displayName": "Captain Random",
+      "displayDescription": "Every time you die with this character, it rolls a new character for you.\r\n",
+      "displayIconImageAssetId": 136556837074071,
+      "created": "2026-10-15T20:38:39.552Z",
+      "updated": "2026-11-28T20:56:48.811Z"
     },
     {
       "id": 5320039,
@@ -331,27 +331,6 @@
       "updated": "2026-11-28T20:57:15.324Z"
     },
     {
-      "id": 6791426,
-      "productId": 613625952,
-      "name": "Extra Gold",
-      "isForSale": true,
-      "price": 200,
-      "userBasePriceInRobux": 200,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3735330,
-        "name": "Dogs Studios: South",
-        "deprecatedId": 480113614
-      },
-      "displayName": "Extra Gold",
-      "displayDescription": "+15% Gold Per Match",
-      "displayIconImageAssetId": 3473620940,
-      "created": "2019-07-15T08:52:17.373Z",
-      "updated": "2026-11-28T20:57:02.866Z"
-    },
-    {
       "id": 6530549,
       "productId": 565675260,
       "name": "Private Servers",
@@ -371,6 +350,27 @@
       "displayIconImageAssetId": 3260883331,
       "created": "2019-06-05T06:56:56.733Z",
       "updated": "2026-11-28T20:57:10.037Z"
+    },
+    {
+      "id": 6791426,
+      "productId": 613625952,
+      "name": "Extra Gold",
+      "isForSale": true,
+      "price": 200,
+      "userBasePriceInRobux": 200,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3735330,
+        "name": "Dogs Studios: South",
+        "deprecatedId": 480113614
+      },
+      "displayName": "Extra Gold",
+      "displayDescription": "+15% Gold Per Match",
+      "displayIconImageAssetId": 3473620940,
+      "created": "2019-07-15T08:52:17.373Z",
+      "updated": "2026-11-28T20:57:02.866Z"
     },
     {
       "id": 1054681756,
@@ -436,27 +436,6 @@
       "updated": "2026-11-28T20:56:54.725Z"
     },
     {
-      "id": 6791416,
-      "productId": 1170840686,
-      "name": "Custom Win Theme",
-      "isForSale": true,
-      "price": 750,
-      "userBasePriceInRobux": 750,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3735330,
-        "name": "Dogs Studios: South",
-        "deprecatedId": 480113614
-      },
-      "displayName": "Custom Win Theme",
-      "displayDescription": "Warning: Most songs won't work unless they're uploaded by Roblox. You can find these in the Creator Marketplace under Audio.\r\nhttps://create.roblox.com/marketplace/soundeffects",
-      "displayIconImageAssetId": 3473616734,
-      "created": "2019-07-15T08:50:43.75Z",
-      "updated": "2026-11-28T20:57:04.784Z"
-    },
-    {
       "id": 6622609,
       "productId": 577663101,
       "name": "Toxic Emotes Pack",
@@ -476,6 +455,27 @@
       "displayIconImageAssetId": 3341521890,
       "created": "2019-06-21T08:38:21.18Z",
       "updated": "2026-11-28T20:57:08.223Z"
+    },
+    {
+      "id": 6791416,
+      "productId": 1170840686,
+      "name": "Custom Win Theme",
+      "isForSale": true,
+      "price": 750,
+      "userBasePriceInRobux": 750,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3735330,
+        "name": "Dogs Studios: South",
+        "deprecatedId": 480113614
+      },
+      "displayName": "Custom Win Theme",
+      "displayDescription": "Warning: Most songs won't work unless they're uploaded by Roblox. You can find these in the Creator Marketplace under Audio.\r\nhttps://create.roblox.com/marketplace/soundeffects",
+      "displayIconImageAssetId": 3473616734,
+      "created": "2019-07-15T08:50:43.75Z",
+      "updated": "2026-11-28T20:57:04.784Z"
     },
     {
       "id": 676457784,
@@ -566,27 +566,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2039888502,
-        "productId": 3718827712,
-        "name": "Captain Random",
-        "isForSale": true,
-        "price": 500,
-        "userBasePriceInRobux": 500,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3735330,
-          "name": "Dogs Studios: South",
-          "deprecatedId": 480113614
-        },
-        "displayName": "Captain Random",
-        "displayDescription": "Every time you die with this character, it rolls a new character for you.\r\n",
-        "displayIconImageAssetId": 136556837074071,
-        "created": "2026-10-15T20:38:39.552Z",
-        "updated": "2026-11-28T20:56:48.811Z"
-      },
-      {
         "id": 1875650265,
         "productId": 3608629859,
         "name": "JJK PASS",
@@ -606,6 +585,27 @@
         "displayIconImageAssetId": 71075663980283,
         "created": "2026-06-11T22:15:47.67Z",
         "updated": "2026-11-28T20:56:51.786Z"
+      },
+      {
+        "id": 2039888502,
+        "productId": 3718827712,
+        "name": "Captain Random",
+        "isForSale": true,
+        "price": 500,
+        "userBasePriceInRobux": 500,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3735330,
+          "name": "Dogs Studios: South",
+          "deprecatedId": 480113614
+        },
+        "displayName": "Captain Random",
+        "displayDescription": "Every time you die with this character, it rolls a new character for you.\r\n",
+        "displayIconImageAssetId": 136556837074071,
+        "created": "2026-10-15T20:38:39.552Z",
+        "updated": "2026-11-28T20:56:48.811Z"
       },
       {
         "id": 5320039,
@@ -734,27 +734,6 @@
         "updated": "2026-11-28T20:57:15.324Z"
       },
       {
-        "id": 6791426,
-        "productId": 613625952,
-        "name": "Extra Gold",
-        "isForSale": true,
-        "price": 200,
-        "userBasePriceInRobux": 200,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3735330,
-          "name": "Dogs Studios: South",
-          "deprecatedId": 480113614
-        },
-        "displayName": "Extra Gold",
-        "displayDescription": "+15% Gold Per Match",
-        "displayIconImageAssetId": 3473620940,
-        "created": "2019-07-15T08:52:17.373Z",
-        "updated": "2026-11-28T20:57:02.866Z"
-      },
-      {
         "id": 6530549,
         "productId": 565675260,
         "name": "Private Servers",
@@ -774,6 +753,27 @@
         "displayIconImageAssetId": 3260883331,
         "created": "2019-06-05T06:56:56.733Z",
         "updated": "2026-11-28T20:57:10.037Z"
+      },
+      {
+        "id": 6791426,
+        "productId": 613625952,
+        "name": "Extra Gold",
+        "isForSale": true,
+        "price": 200,
+        "userBasePriceInRobux": 200,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3735330,
+          "name": "Dogs Studios: South",
+          "deprecatedId": 480113614
+        },
+        "displayName": "Extra Gold",
+        "displayDescription": "+15% Gold Per Match",
+        "displayIconImageAssetId": 3473620940,
+        "created": "2019-07-15T08:52:17.373Z",
+        "updated": "2026-11-28T20:57:02.866Z"
       },
       {
         "id": 1054681756,
@@ -839,27 +839,6 @@
         "updated": "2026-11-28T20:56:54.725Z"
       },
       {
-        "id": 6791416,
-        "productId": 1170840686,
-        "name": "Custom Win Theme",
-        "isForSale": true,
-        "price": 750,
-        "userBasePriceInRobux": 750,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3735330,
-          "name": "Dogs Studios: South",
-          "deprecatedId": 480113614
-        },
-        "displayName": "Custom Win Theme",
-        "displayDescription": "Warning: Most songs won't work unless they're uploaded by Roblox. You can find these in the Creator Marketplace under Audio.\r\nhttps://create.roblox.com/marketplace/soundeffects",
-        "displayIconImageAssetId": 3473616734,
-        "created": "2019-07-15T08:50:43.75Z",
-        "updated": "2026-11-28T20:57:04.784Z"
-      },
-      {
         "id": 6622609,
         "productId": 577663101,
         "name": "Toxic Emotes Pack",
@@ -879,6 +858,27 @@
         "displayIconImageAssetId": 3341521890,
         "created": "2019-06-21T08:38:21.18Z",
         "updated": "2026-11-28T20:57:08.223Z"
+      },
+      {
+        "id": 6791416,
+        "productId": 1170840686,
+        "name": "Custom Win Theme",
+        "isForSale": true,
+        "price": 750,
+        "userBasePriceInRobux": 750,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3735330,
+          "name": "Dogs Studios: South",
+          "deprecatedId": 480113614
+        },
+        "displayName": "Custom Win Theme",
+        "displayDescription": "Warning: Most songs won't work unless they're uploaded by Roblox. You can find these in the Creator Marketplace under Audio.\r\nhttps://create.roblox.com/marketplace/soundeffects",
+        "displayIconImageAssetId": 3473616734,
+        "created": "2019-07-15T08:50:43.75Z",
+        "updated": "2026-11-28T20:57:04.784Z"
       },
       {
         "id": 676457784,

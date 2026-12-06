@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10775250107,
-  "checked_at": "2026-12-06T13:31:55Z",
+  "checked_at": "2026-12-06T15:14:05Z",
   "chart_entry": {
     "universe_id": 10775250107,
     "name": "[UPDATES!] Ability Ragdoll Testground",
-    "playing": 5717,
+    "playing": 6159,
     "root_place_id": 89185229284747,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 43
+    "rank_change": -2,
+    "rank": 45
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-08T00:09:25.82Z",
-      "updated": "2026-12-06T13:19:02.133Z",
-      "playing": 5840,
-      "visits": 4695975,
-      "favorites": 13611,
-      "likes": 3547,
-      "dislikes": 572,
+      "updated": "2026-12-06T13:52:07.202Z",
+      "playing": 6131,
+      "visits": 4777398,
+      "favorites": 13785,
+      "likes": 3600,
+      "dislikes": 582,
       "likeRatio": 86.1,
       "peak": 6898,
       "peakAt": 1796482800,
@@ -44,7 +44,7 @@
         "lowUsd": 9873,
         "highUsd": 61703,
         "monthlyRobux": 6495091,
-        "avgPlaying": 5314,
+        "avgPlaying": 5278,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        6286,
-        6699,
-        6898,
         6574,
         6652,
         6017,
@@ -112,18 +109,21 @@
         4428,
         4553,
         5118,
-        5840
+        5840,
+        5947,
+        6103,
+        6066
       ],
       "url": "https://www.roblox.com/games/89185229284747",
-      "change1h": 28.3,
-      "change24h": 3.7,
+      "change1h": 2.4,
+      "change24h": -9.6,
       "updates": [
         {
           "ts": 1796560200,
           "playing": 4553,
           "before": 4166,
-          "after": 5314,
-          "pct": 27.5
+          "after": 5753,
+          "pct": 38.1
         },
         {
           "ts": 1796532300,
@@ -340,27 +340,6 @@
       "updated": "2026-11-16T12:05:55.299Z"
     },
     {
-      "id": 2081438335,
-      "productId": 3730529077,
-      "name": "Explosives Pack",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 593538671,
-        "name": "Dice's DEV Team",
-        "deprecatedId": 10902265421
-      },
-      "displayName": "Explosives Pack",
-      "displayDescription": "Three explosives you can only get here: the Frag Grenade, the Landmine and the Sticky Charge (stick it to anything - or anyone - and set it off).",
-      "displayIconImageAssetId": 132073903210691,
-      "created": "2026-11-12T00:48:13.32Z",
-      "updated": "2026-11-16T12:07:40.964Z"
-    },
-    {
       "id": 2074271073,
       "productId": 3730259215,
       "name": "2x Coins",
@@ -380,6 +359,27 @@
       "displayIconImageAssetId": 137585815670253,
       "created": "2026-11-10T21:14:21.158Z",
       "updated": "2026-11-16T12:07:08.681Z"
+    },
+    {
+      "id": 2081438335,
+      "productId": 3730529077,
+      "name": "Explosives Pack",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "Explosives Pack",
+      "displayDescription": "Three explosives you can only get here: the Frag Grenade, the Landmine and the Sticky Charge (stick it to anything - or anyone - and set it off).",
+      "displayIconImageAssetId": 132073903210691,
+      "created": "2026-11-12T00:48:13.32Z",
+      "updated": "2026-11-16T12:07:40.964Z"
     }
   ],
   "errors": [],
@@ -533,27 +533,6 @@
         "updated": "2026-11-16T12:05:55.299Z"
       },
       {
-        "id": 2081438335,
-        "productId": 3730529077,
-        "name": "Explosives Pack",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 593538671,
-          "name": "Dice's DEV Team",
-          "deprecatedId": 10902265421
-        },
-        "displayName": "Explosives Pack",
-        "displayDescription": "Three explosives you can only get here: the Frag Grenade, the Landmine and the Sticky Charge (stick it to anything - or anyone - and set it off).",
-        "displayIconImageAssetId": 132073903210691,
-        "created": "2026-11-12T00:48:13.32Z",
-        "updated": "2026-11-16T12:07:40.964Z"
-      },
-      {
         "id": 2074271073,
         "productId": 3730259215,
         "name": "2x Coins",
@@ -573,6 +552,27 @@
         "displayIconImageAssetId": 137585815670253,
         "created": "2026-11-10T21:14:21.158Z",
         "updated": "2026-11-16T12:07:08.681Z"
+      },
+      {
+        "id": 2081438335,
+        "productId": 3730529077,
+        "name": "Explosives Pack",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "Explosives Pack",
+        "displayDescription": "Three explosives you can only get here: the Frag Grenade, the Landmine and the Sticky Charge (stick it to anything - or anyone - and set it off).",
+        "displayIconImageAssetId": 132073903210691,
+        "created": "2026-11-12T00:48:13.32Z",
+        "updated": "2026-11-16T12:07:40.964Z"
       }
     ],
     "nextPageToken": ""
