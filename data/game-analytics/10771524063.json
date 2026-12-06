@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10771524063,
-  "checked_at": "2026-12-06T06:21:59Z",
+  "checked_at": "2026-12-06T07:46:07Z",
   "chart_entry": {
     "universe_id": 10771524063,
     "name": "Shadow Legends [Beta]",
-    "playing": 10862,
+    "playing": 10543,
     "root_place_id": 129347988554907,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-646edc7c647e0515b14d08aa70a90116/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 52
+    "rank_change": -1,
+    "rank": 53
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-646edc7c647e0515b14d08aa70a90116/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-17T15:53:50.168Z",
-      "updated": "2026-12-05T22:02:57.879Z",
-      "playing": 10814,
-      "visits": 5317656,
-      "favorites": 45032,
-      "likes": 39180,
-      "dislikes": 2827,
+      "updated": "2026-12-06T07:27:14.014Z",
+      "playing": 10559,
+      "visits": 5378066,
+      "favorites": 45433,
+      "likes": 39647,
+      "dislikes": 2855,
       "likeRatio": 93.3,
       "peak": 15591,
       "peakAt": 1796390100,
@@ -44,7 +44,7 @@
         "lowUsd": 9873,
         "highUsd": 61703,
         "monthlyRobux": 6495091,
-        "avgPlaying": 10549,
+        "avgPlaying": 10540,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        10814,
-        10740,
-        10719,
         10614,
         10728,
         10902,
@@ -112,12 +109,22 @@
         11289,
         10920,
         10936,
-        10883
+        10883,
+        10650,
+        10574,
+        10559
       ],
       "url": "https://www.roblox.com/games/129347988554907",
-      "change1h": -1,
-      "change24h": -1.1,
+      "change1h": -0.9,
+      "change24h": -1.5,
       "updates": [
+        {
+          "ts": 1796542200,
+          "playing": 10445,
+          "before": 10908,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796486400,
           "playing": 12682,
@@ -180,13 +187,6 @@
           "before": 6583,
           "after": 7284,
           "pct": 10.6
-        },
-        {
-          "ts": 1796334300,
-          "playing": 6033,
-          "before": 6141,
-          "after": 6583,
-          "pct": 7.2
         }
       ]
     }
