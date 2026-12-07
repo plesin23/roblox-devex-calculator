@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775250107,
-  "checked_at": "2026-12-07T15:37:17Z",
+  "checked_at": "2026-12-07T17:31:14Z",
   "chart_entry": {
     "universe_id": 10775250107,
     "name": "[UPDATES!] Ability Ragdoll Testground",
-    "playing": 5380,
+    "playing": 5241,
     "root_place_id": 89185229284747,
     "creator": "",
     "visits": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-08T00:09:25.82Z",
-      "updated": "2026-12-07T15:33:01.789Z",
-      "playing": 5342,
-      "visits": 5658653,
-      "favorites": 15815,
-      "likes": 4339,
-      "dislikes": 674,
+      "updated": "2026-12-07T17:26:43.74Z",
+      "playing": 5287,
+      "visits": 5741178,
+      "favorites": 15969,
+      "likes": 4405,
+      "dislikes": 681,
       "likeRatio": 86.6,
       "peak": 6898,
       "peakAt": 1796482800,
       "trackedSince": 1795732371,
       "estRevenue": {
-        "monthlyUsd": 24968,
-        "lowUsd": 9987,
-        "highUsd": 62420,
-        "monthlyRobux": 6570555,
-        "avgPlaying": 4540,
+        "monthlyUsd": 24910,
+        "lowUsd": 9964,
+        "highUsd": 62276,
+        "monthlyRobux": 6555328,
+        "avgPlaying": 4476,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9987,
-            "robux": 2628222,
+            "usd": 9964,
+            "robux": 2622131,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24968,
-            "robux": 6570555,
+            "usd": 24910,
+            "robux": 6555328,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62420,
-            "robux": 16426388,
+            "usd": 62276,
+            "robux": 16388320,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        6116,
-        6052,
-        6181,
-        5873,
         5651,
         5444,
         5951,
@@ -112,18 +108,29 @@
         5729,
         5645,
         5397,
-        5380
+        5380,
+        5189,
+        5230,
+        5226,
+        5287
       ],
       "url": "https://www.roblox.com/games/89185229284747",
-      "change1h": -5.4,
-      "change24h": -11.7,
+      "change1h": 1.1,
+      "change24h": -10,
       "updates": [
+        {
+          "ts": 1796661000,
+          "playing": 5230,
+          "before": 5465,
+          "after": 5237,
+          "pct": -4.2
+        },
         {
           "ts": 1796649300,
           "playing": 5189,
           "before": 3978,
-          "after": 5533,
-          "pct": 39.1
+          "after": 5465,
+          "pct": 37.4
         },
         {
           "ts": 1796637600,
@@ -180,13 +187,6 @@
           "before": 6238,
           "after": 6200,
           "pct": -0.6
-        },
-        {
-          "ts": 1796463900,
-          "playing": 3827,
-          "before": 3602,
-          "after": 4368,
-          "pct": 21.3
         }
       ]
     }

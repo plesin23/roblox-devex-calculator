@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 9691177336,
-  "checked_at": "2026-12-07T15:38:12Z",
+  "checked_at": "2026-12-07T17:32:05Z",
   "chart_entry": {
     "universe_id": 9691177336,
     "name": "Taxi Sim Berlin",
-    "playing": 2655,
+    "playing": 2738,
     "root_place_id": 85295821955250,
     "creator": "",
     "visits": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9244ceb97e6cae8ae2cc12b91fcad02f/150/150/Image/Png/noFilter",
       "maxPlayers": 21,
       "created": "2026-02-07T20:43:42.9Z",
-      "updated": "2026-12-06T23:21:06.208Z",
-      "playing": 2661,
-      "visits": 1807570,
-      "favorites": 35669,
-      "likes": 2938,
-      "dislikes": 1021,
-      "likeRatio": 74.2,
+      "updated": "2026-12-07T17:18:56.338Z",
+      "playing": 2842,
+      "visits": 1831388,
+      "favorites": 36026,
+      "likes": 2966,
+      "dislikes": 1035,
+      "likeRatio": 74.1,
       "peak": 4206,
       "peakAt": 1796478300,
       "trackedSince": 1795838400,
       "estRevenue": {
-        "monthlyUsd": 15246,
-        "lowUsd": 6098,
-        "highUsd": 38115,
-        "monthlyRobux": 4012106,
-        "avgPlaying": 1658,
+        "monthlyUsd": 14616,
+        "lowUsd": 5846,
+        "highUsd": 36540,
+        "monthlyRobux": 3846336,
+        "avgPlaying": 1589,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 6098,
-            "robux": 1604842,
+            "usd": 5846,
+            "robux": 1538534,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 15246,
-            "robux": 4012106,
+            "usd": 14616,
+            "robux": 3846336,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 38115,
-            "robux": 10030266,
+            "usd": 36540,
+            "robux": 9615840,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3667,
-        3723,
-        3626,
-        3597,
         3498,
         3287,
         3302,
@@ -112,12 +108,23 @@
         2338,
         2437,
         2542,
-        2672
+        2672,
+        2751,
+        2869,
+        2804,
+        2842
       ],
       "url": "https://www.roblox.com/games/85295821955250",
-      "change1h": 6.2,
-      "change24h": -26.4,
+      "change1h": -0.9,
+      "change24h": -21,
       "updates": [
+        {
+          "ts": 1796662800,
+          "playing": 2804,
+          "before": 2619,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796592600,
           "playing": 1864,
@@ -180,13 +187,6 @@
           "before": 2853,
           "after": 1645,
           "pct": -42.4
-        },
-        {
-          "ts": 1796137200,
-          "playing": 2448,
-          "before": 1585,
-          "after": 2936,
-          "pct": 85.2
         }
       ]
     }

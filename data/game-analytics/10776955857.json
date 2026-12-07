@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776955857,
-  "checked_at": "2026-12-07T15:37:53Z",
+  "checked_at": "2026-12-07T17:31:46Z",
   "chart_entry": {
     "universe_id": 10776955857,
     "name": "[UPD 1.7] Chess Battlegrounds",
-    "playing": 1713,
+    "playing": 1621,
     "root_place_id": 99178169007202,
     "creator": "",
     "visits": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-a70c3d7f526b5f526443f750661d4010/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2026-11-15T18:23:40.064Z",
-      "updated": "2026-12-07T14:37:11.637Z",
-      "playing": 1733,
-      "visits": 1161211,
-      "favorites": 94665,
-      "likes": 4955,
-      "dislikes": 2179,
-      "likeRatio": 69.5,
+      "updated": "2026-12-07T17:27:08.924Z",
+      "playing": 1635,
+      "visits": 1176844,
+      "favorites": 95928,
+      "likes": 4981,
+      "dislikes": 2201,
+      "likeRatio": 69.4,
       "peak": 2757,
       "peakAt": 1796564700,
       "trackedSince": 1796164200,
       "estRevenue": {
-        "monthlyUsd": 16298,
-        "lowUsd": 6519,
-        "highUsd": 40745,
-        "monthlyRobux": 4288909,
-        "avgPlaying": 1772,
+        "monthlyUsd": 15752,
+        "lowUsd": 6301,
+        "highUsd": 39380,
+        "monthlyRobux": 4145283,
+        "avgPlaying": 1713,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 6519,
-            "robux": 1715564,
+            "usd": 6301,
+            "robux": 1658113,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 16298,
-            "robux": 4288909,
+            "usd": 15752,
+            "robux": 4145283,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 40745,
-            "robux": 10722273,
+            "usd": 39380,
+            "robux": 10363208,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2430,
-        2519,
-        2488,
-        2417,
         2362,
         2326,
         2262,
@@ -112,12 +108,23 @@
         1968,
         1920,
         1877,
-        1736
+        1736,
+        1819,
+        1710,
+        1678,
+        1635
       ],
       "url": "https://www.roblox.com/games/99178169007202",
-      "change1h": -10.1,
-      "change24h": -31.2,
+      "change1h": -4.4,
+      "change24h": -32.4,
       "updates": [
+        {
+          "ts": 1796658300,
+          "playing": 1752,
+          "before": 1858,
+          "after": 1715,
+          "pct": -7.7
+        },
         {
           "ts": 1796644800,
           "playing": 1557,
@@ -180,13 +187,6 @@
           "before": 2282,
           "after": 2313,
           "pct": 1.4
-        },
-        {
-          "ts": 1796499000,
-          "playing": 1967,
-          "before": 1943,
-          "after": 2282,
-          "pct": 17.4
         }
       ]
     }
