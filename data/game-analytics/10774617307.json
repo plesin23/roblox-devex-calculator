@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774617307,
-  "checked_at": "2026-12-07T17:29:26Z",
+  "checked_at": "2026-12-07T19:56:39Z",
   "chart_entry": {
     "universe_id": 10774617307,
     "name": "[🚂] Hideout",
-    "playing": 18014,
+    "playing": 15498,
     "root_place_id": 126585979330205,
     "creator": "SleepyGiant Games",
-    "visits": 4673321,
+    "visits": 4814648,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0830dc3013ce473605248bfb317bff8e/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 79
+    "rank_change": -2,
+    "rank": 81
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0830dc3013ce473605248bfb317bff8e/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-04T06:17:34.495Z",
-      "updated": "2026-12-07T17:23:00.596Z",
-      "playing": 17992,
-      "visits": 4675750,
-      "favorites": 31127,
-      "likes": 2220,
-      "dislikes": 377,
-      "likeRatio": 85.5,
+      "updated": "2026-12-07T19:24:23.155Z",
+      "playing": 15396,
+      "visits": 4817392,
+      "favorites": 32733,
+      "likes": 2367,
+      "dislikes": 397,
+      "likeRatio": 85.6,
       "peak": 21637,
       "peakAt": 1796572800,
       "trackedSince": 1796274900,
@@ -44,7 +44,7 @@
         "lowUsd": 9964,
         "highUsd": 62276,
         "monthlyRobux": 6555328,
-        "avgPlaying": 14024,
+        "avgPlaying": 13746,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        20562,
-        20382,
-        20087,
-        19388,
-        18443,
         17431,
         16310,
         15551,
@@ -112,18 +107,30 @@
         17637,
         17793,
         18284,
-        17902
+        17902,
+        17938,
+        17392,
+        17053,
+        16118,
+        15888
       ],
       "url": "https://www.roblox.com/games/126585979330205",
-      "change1h": -0.8,
-      "change24h": -14.5,
+      "change1h": -8.1,
+      "change24h": -15.1,
       "updates": [
+        {
+          "ts": 1796668200,
+          "playing": 17243,
+          "before": 17914,
+          "after": 16232,
+          "pct": -9.4
+        },
         {
           "ts": 1796656500,
           "playing": 17496,
           "before": 15915,
-          "after": 17974,
-          "pct": 12.9
+          "after": 17914,
+          "pct": 12.6
         },
         {
           "ts": 1796607000,
@@ -180,13 +187,6 @@
           "before": 6902,
           "after": 10118,
           "pct": 46.6
-        },
-        {
-          "ts": 1796427900,
-          "playing": 4616,
-          "before": null,
-          "after": 6787,
-          "pct": null
         }
       ]
     }
@@ -338,6 +338,27 @@
       "displayIconImageAssetId": 125178084494261,
       "created": "2026-11-13T08:38:56.05Z",
       "updated": "2026-12-06T20:12:30.283Z"
+    },
+    {
+      "id": 2110660332,
+      "productId": 3741263541,
+      "name": "Winter Chalet Hideout",
+      "isForSale": true,
+      "price": 1000,
+      "userBasePriceInRobux": 1000,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Winter Chalet Hideout",
+      "displayDescription": "Every run, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
+      "displayIconImageAssetId": 102100799224090,
+      "created": "2026-12-07T18:33:00.263Z",
+      "updated": "2026-12-07T18:33:03.995Z"
     }
   ],
   "errors": [],
@@ -489,6 +510,27 @@
         "displayIconImageAssetId": 125178084494261,
         "created": "2026-11-13T08:38:56.05Z",
         "updated": "2026-12-06T20:12:30.283Z"
+      },
+      {
+        "id": 2110660332,
+        "productId": 3741263541,
+        "name": "Winter Chalet Hideout",
+        "isForSale": true,
+        "price": 1000,
+        "userBasePriceInRobux": 1000,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Winter Chalet Hideout",
+        "displayDescription": "Every run, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
+        "displayIconImageAssetId": 102100799224090,
+        "created": "2026-12-07T18:33:00.263Z",
+        "updated": "2026-12-07T18:33:03.995Z"
       }
     ],
     "nextPageToken": ""
