@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774087375,
-  "checked_at": "2026-12-07T21:29:22Z",
+  "checked_at": "2026-12-07T23:29:49Z",
   "chart_entry": {
     "universe_id": 10774087375,
     "name": "Realistic Climbing Game: Testing",
-    "playing": 10591,
+    "playing": 11289,
     "root_place_id": 87056435925124,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-67bfae5f08ee0138c892032e0aac7321/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 43
+    "rank_change": -5,
+    "rank": 48
   },
   "robloxGame": null,
   "secondary": {
@@ -30,45 +30,41 @@
       "maxPlayers": 16,
       "created": "2026-10-31T23:44:23.855Z",
       "updated": "2026-12-07T18:35:21.428Z",
-      "playing": 10554,
-      "visits": 19567691,
-      "favorites": 94932,
-      "likes": 38386,
-      "dislikes": 3446,
-      "likeRatio": 91.8,
+      "playing": 11618,
+      "visits": 19716408,
+      "favorites": 95518,
+      "likes": 38554,
+      "dislikes": 3471,
+      "likeRatio": 91.7,
       "peak": 23629,
       "peakAt": 1795977000,
       "trackedSince": 1795767300,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 9964,
-        "highUsd": 62276,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 10121,
+        "monthlyUsd": 24968,
+        "lowUsd": 9987,
+        "highUsd": 62420,
+        "monthlyRobux": 6570555,
+        "avgPlaying": 9974,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9964,
-            "robux": 2622131,
+            "usd": 9987,
+            "robux": 2628222,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328,
+            "usd": 24968,
+            "robux": 6570555,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62276,
-            "robux": 16388320,
+            "usd": 62420,
+            "robux": 16426388,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        13400,
-        12874,
-        12207,
-        11629,
         12379,
         10537,
         9903,
@@ -112,18 +108,22 @@
         11164,
         10620,
         10523,
-        10533
+        10533,
+        10680,
+        10880,
+        10958,
+        11152
       ],
       "url": "https://www.roblox.com/games/87056435925124",
-      "change1h": -0.8,
-      "change24h": -24,
+      "change1h": 7.4,
+      "change24h": -3.5,
       "updates": [
         {
           "ts": 1796669100,
           "playing": 11524,
           "before": 11904,
-          "after": 10803,
-          "pct": -9.3
+          "after": 10776,
+          "pct": -9.5
         },
         {
           "ts": 1796502600,
@@ -277,6 +277,27 @@
       "updated": "2026-12-05T12:16:08.197Z"
     },
     {
+      "id": 2104856588,
+      "productId": 3740068256,
+      "name": "Skill Slot 2",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 112212173,
+        "name": "Climber Games",
+        "deprecatedId": 12036635423
+      },
+      "displayName": "Skill Slot 2",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-05T10:30:27.14Z",
+      "updated": "2026-12-05T10:30:48.434Z"
+    },
+    {
       "id": 2092710435,
       "productId": 3734809865,
       "name": "VIP",
@@ -338,27 +359,6 @@
       "displayIconImageAssetId": 137716139569716,
       "created": "2026-11-15T13:57:06.91Z",
       "updated": "2026-11-28T21:31:27.237Z"
-    },
-    {
-      "id": 2104856588,
-      "productId": 3740068256,
-      "name": "Skill Slot 2",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 112212173,
-        "name": "Climber Games",
-        "deprecatedId": 12036635423
-      },
-      "displayName": "Skill Slot 2",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-05T10:30:27.14Z",
-      "updated": "2026-12-05T10:30:48.434Z"
     },
     {
       "id": 2092608536,
@@ -554,6 +554,27 @@
         "updated": "2026-12-05T12:16:08.197Z"
       },
       {
+        "id": 2104856588,
+        "productId": 3740068256,
+        "name": "Skill Slot 2",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 112212173,
+          "name": "Climber Games",
+          "deprecatedId": 12036635423
+        },
+        "displayName": "Skill Slot 2",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-05T10:30:27.14Z",
+        "updated": "2026-12-05T10:30:48.434Z"
+      },
+      {
         "id": 2092710435,
         "productId": 3734809865,
         "name": "VIP",
@@ -615,27 +636,6 @@
         "displayIconImageAssetId": 137716139569716,
         "created": "2026-11-15T13:57:06.91Z",
         "updated": "2026-11-28T21:31:27.237Z"
-      },
-      {
-        "id": 2104856588,
-        "productId": 3740068256,
-        "name": "Skill Slot 2",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 112212173,
-          "name": "Climber Games",
-          "deprecatedId": 12036635423
-        },
-        "displayName": "Skill Slot 2",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-05T10:30:27.14Z",
-        "updated": "2026-12-05T10:30:48.434Z"
       },
       {
         "id": 2092608536,

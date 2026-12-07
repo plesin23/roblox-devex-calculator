@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10771620506,
-  "checked_at": "2026-12-07T21:29:48Z",
+  "checked_at": "2026-12-07T23:30:02Z",
   "chart_entry": {
     "universe_id": 10771620506,
     "name": "[🔨 UPD] Build a Bank",
-    "playing": 6674,
+    "playing": 5579,
     "root_place_id": 76827275723724,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4c8f58a58c82b3300293b3b0c9764a62/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 62
+    "rank_change": 4,
+    "rank": 58
   },
   "robloxGame": null,
   "secondary": {
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4c8f58a58c82b3300293b3b0c9764a62/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-18T02:05:40.154Z",
-      "updated": "2026-12-07T21:23:33.527Z",
-      "playing": 6687,
-      "visits": 3327707,
-      "favorites": 37702,
-      "likes": 10796,
-      "dislikes": 1622,
-      "likeRatio": 86.9,
+      "updated": "2026-12-07T21:31:40.592Z",
+      "playing": 5491,
+      "visits": 3349961,
+      "favorites": 37863,
+      "likes": 10888,
+      "dislikes": 1628,
+      "likeRatio": 87,
       "peak": 10590,
       "peakAt": 1796580000,
       "trackedSince": 1795743900,
       "estRevenue": {
-        "monthlyUsd": 57572,
-        "lowUsd": 34543,
-        "highUsd": 92115,
-        "monthlyRobux": 15150521,
-        "avgPlaying": 6555,
+        "monthlyUsd": 60285,
+        "lowUsd": 36171,
+        "highUsd": 96456,
+        "monthlyRobux": 15864429,
+        "avgPlaying": 6394,
         "basis": "Top Earning chart",
-        "earningRank": 217,
+        "earningRank": 208,
         "tiers": {
           "low": {
-            "usd": 34543,
-            "robux": 9090313
+            "usd": 36171,
+            "robux": 9518658
           },
           "typical": {
-            "usd": 57572,
-            "robux": 15150521
+            "usd": 60285,
+            "robux": 15864429
           },
           "high": {
-            "usd": 92115,
-            "robux": 24240834
+            "usd": 96456,
+            "robux": 25383087
           }
         }
       },
       "spark": [
-        8580,
-        8124,
-        7727,
-        7118,
         6535,
         6566,
         6608,
@@ -110,12 +106,23 @@
         7292,
         7186,
         6996,
-        6737
+        6737,
+        6623,
+        6288,
+        6059,
+        5674
       ],
       "url": "https://www.roblox.com/games/76827275723724",
-      "change1h": -6.5,
-      "change24h": -23.8,
+      "change1h": -10.7,
+      "change24h": -18.9,
       "updates": [
+        {
+          "ts": 1796679900,
+          "playing": 6623,
+          "before": 7192,
+          "after": 5990,
+          "pct": -16.7
+        },
         {
           "ts": 1796666400,
           "playing": 8056,
@@ -178,13 +185,6 @@
           "before": 6010,
           "after": 5135,
           "pct": -14.6
-        },
-        {
-          "ts": 1796274000,
-          "playing": 4841,
-          "before": 4997,
-          "after": 4617,
-          "pct": -7.6
         }
       ]
     }
@@ -212,27 +212,6 @@
       "updated": "2026-11-28T20:59:24.728Z"
     },
     {
-      "id": 2076196528,
-      "productId": 3729939469,
-      "name": "Founders' Plaque",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 11744696719,
-        "name": "AverageDevStudios",
-        "deprecatedId": 11744696719
-      },
-      "displayName": "Founders' Plaque",
-      "displayDescription": "Your name and your bank, cast in bronze on the Founders' Wall at the Harbor City plaza - seen by every player in every server, forever.\n\n30 DAYS ONLY. When the window closes the wall is sealed and this pass is never sold again. Founders also get a gold Founders tag in the Shop.\n\nLimited time. Never re-released.",
-      "displayIconImageAssetId": 92456923006989,
-      "created": "2026-11-09T09:22:53.879Z",
-      "updated": "2026-11-15T07:41:44.302Z"
-    },
-    {
       "id": 2076082032,
       "productId": 3729591295,
       "name": "Luxury Style Pack",
@@ -254,12 +233,12 @@
       "updated": "2026-11-22T00:54:53.391Z"
     },
     {
-      "id": 2099017974,
-      "productId": 3737386550,
-      "name": "Company Bear",
+      "id": 2076196528,
+      "productId": 3729939469,
+      "name": "Founders' Plaque",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 999,
+      "userBasePriceInRobux": 999,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -268,11 +247,11 @@
         "name": "AverageDevStudios",
         "deprecatedId": 11744696719
       },
-      "displayName": "Company Bear",
-      "displayDescription": "A bear cub for your bank. It pads round the lobby, sits, naps and stands up on its hind legs, and wears a collar in your bank's colour, numbered 1 to 250. Pick from 6 coats. +60 appeal. Only 250 ever made.",
-      "displayIconImageAssetId": 118472075771984,
-      "created": "2026-11-28T20:39:15.842Z",
-      "updated": "2026-11-28T20:59:24.054Z"
+      "displayName": "Founders' Plaque",
+      "displayDescription": "Your name and your bank, cast in bronze on the Founders' Wall at the Harbor City plaza - seen by every player in every server, forever.\n\n30 DAYS ONLY. When the window closes the wall is sealed and this pass is never sold again. Founders also get a gold Founders tag in the Shop.\n\nLimited time. Never re-released.",
+      "displayIconImageAssetId": 92456923006989,
+      "created": "2026-11-09T09:22:53.879Z",
+      "updated": "2026-11-15T07:41:44.302Z"
     },
     {
       "id": 2101735116,
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 130401175188778,
       "created": "2026-11-28T20:39:14.136Z",
       "updated": "2026-11-28T20:59:23.403Z"
+    },
+    {
+      "id": 2099017974,
+      "productId": 3737386550,
+      "name": "Company Bear",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 11744696719,
+        "name": "AverageDevStudios",
+        "deprecatedId": 11744696719
+      },
+      "displayName": "Company Bear",
+      "displayDescription": "A bear cub for your bank. It pads round the lobby, sits, naps and stands up on its hind legs, and wears a collar in your bank's colour, numbered 1 to 250. Pick from 6 coats. +60 appeal. Only 250 ever made.",
+      "displayIconImageAssetId": 118472075771984,
+      "created": "2026-11-28T20:39:15.842Z",
+      "updated": "2026-11-28T20:59:24.054Z"
     },
     {
       "id": 2093588460,
@@ -615,27 +615,6 @@
         "updated": "2026-11-28T20:59:24.728Z"
       },
       {
-        "id": 2076196528,
-        "productId": 3729939469,
-        "name": "Founders' Plaque",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 11744696719,
-          "name": "AverageDevStudios",
-          "deprecatedId": 11744696719
-        },
-        "displayName": "Founders' Plaque",
-        "displayDescription": "Your name and your bank, cast in bronze on the Founders' Wall at the Harbor City plaza - seen by every player in every server, forever.\n\n30 DAYS ONLY. When the window closes the wall is sealed and this pass is never sold again. Founders also get a gold Founders tag in the Shop.\n\nLimited time. Never re-released.",
-        "displayIconImageAssetId": 92456923006989,
-        "created": "2026-11-09T09:22:53.879Z",
-        "updated": "2026-11-15T07:41:44.302Z"
-      },
-      {
         "id": 2076082032,
         "productId": 3729591295,
         "name": "Luxury Style Pack",
@@ -657,12 +636,12 @@
         "updated": "2026-11-22T00:54:53.391Z"
       },
       {
-        "id": 2099017974,
-        "productId": 3737386550,
-        "name": "Company Bear",
+        "id": 2076196528,
+        "productId": 3729939469,
+        "name": "Founders' Plaque",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 999,
+        "userBasePriceInRobux": 999,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -671,11 +650,11 @@
           "name": "AverageDevStudios",
           "deprecatedId": 11744696719
         },
-        "displayName": "Company Bear",
-        "displayDescription": "A bear cub for your bank. It pads round the lobby, sits, naps and stands up on its hind legs, and wears a collar in your bank's colour, numbered 1 to 250. Pick from 6 coats. +60 appeal. Only 250 ever made.",
-        "displayIconImageAssetId": 118472075771984,
-        "created": "2026-11-28T20:39:15.842Z",
-        "updated": "2026-11-28T20:59:24.054Z"
+        "displayName": "Founders' Plaque",
+        "displayDescription": "Your name and your bank, cast in bronze on the Founders' Wall at the Harbor City plaza - seen by every player in every server, forever.\n\n30 DAYS ONLY. When the window closes the wall is sealed and this pass is never sold again. Founders also get a gold Founders tag in the Shop.\n\nLimited time. Never re-released.",
+        "displayIconImageAssetId": 92456923006989,
+        "created": "2026-11-09T09:22:53.879Z",
+        "updated": "2026-11-15T07:41:44.302Z"
       },
       {
         "id": 2101735116,
@@ -697,6 +676,27 @@
         "displayIconImageAssetId": 130401175188778,
         "created": "2026-11-28T20:39:14.136Z",
         "updated": "2026-11-28T20:59:23.403Z"
+      },
+      {
+        "id": 2099017974,
+        "productId": 3737386550,
+        "name": "Company Bear",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 11744696719,
+          "name": "AverageDevStudios",
+          "deprecatedId": 11744696719
+        },
+        "displayName": "Company Bear",
+        "displayDescription": "A bear cub for your bank. It pads round the lobby, sits, naps and stands up on its hind legs, and wears a collar in your bank's colour, numbered 1 to 250. Pick from 6 coats. +60 appeal. Only 250 ever made.",
+        "displayIconImageAssetId": 118472075771984,
+        "created": "2026-11-28T20:39:15.842Z",
+        "updated": "2026-11-28T20:59:24.054Z"
       },
       {
         "id": 2093588460,

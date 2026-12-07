@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774649708,
-  "checked_at": "2026-12-07T21:27:24Z",
+  "checked_at": "2026-12-07T23:28:00Z",
   "chart_entry": {
     "universe_id": 10774649708,
     "name": "[🎄UPD] Chop a Tree and Grow an Egg",
-    "playing": 15398,
+    "playing": 15698,
     "root_place_id": 86473586185495,
-    "creator": "CloudyHouse Studio",
-    "visits": 3677417,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-19e443b64fdf7e1a1f0b9e1b4c75a2c2/150/150/Image/Png/noFilter",
     "rank_change": null,
-    "rank": 76
+    "rank": 85
   },
   "robloxGame": null,
   "secondary": {
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-19e443b64fdf7e1a1f0b9e1b4c75a2c2/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-04T12:34:04.761Z",
-      "updated": "2026-12-07T15:58:43.437Z",
-      "playing": 15373,
-      "visits": 3679630,
-      "favorites": 45821,
-      "likes": 38958,
-      "dislikes": 1197,
+      "updated": "2026-12-07T23:24:54.126Z",
+      "playing": 15689,
+      "visits": 3780765,
+      "favorites": 46702,
+      "likes": 39715,
+      "dislikes": 1210,
       "likeRatio": 97,
-      "peak": 15495,
-      "peakAt": 1796678100,
+      "peak": 15776,
+      "peakAt": 1796684400,
       "trackedSince": 1796382000,
       "estRevenue": {
-        "monthlyUsd": 48516,
-        "lowUsd": 29110,
-        "highUsd": 77626,
-        "monthlyRobux": 12767476,
-        "avgPlaying": 12805,
+        "monthlyUsd": 113731,
+        "lowUsd": 68238,
+        "highUsd": 181969,
+        "monthlyRobux": 29929087,
+        "avgPlaying": 12921,
         "basis": "Top Earning chart",
-        "earningRank": 254,
+        "earningRank": 116,
         "tiers": {
           "low": {
-            "usd": 29110,
-            "robux": 7660486
+            "usd": 68238,
+            "robux": 17957452
           },
           "typical": {
-            "usd": 48516,
-            "robux": 12767476
+            "usd": 113731,
+            "robux": 29929087
           },
           "high": {
-            "usd": 77626,
-            "robux": 20427962
+            "usd": 181969,
+            "robux": 47886539
           }
         }
       },
       "spark": [
-        7371,
-        7454,
-        7463,
-        7512,
         7567,
         7443,
         7411,
@@ -110,11 +106,15 @@
         14824,
         15236,
         15429,
-        15495
+        15495,
+        15376,
+        15452,
+        15764,
+        15746
       ],
       "url": "https://www.roblox.com/games/86473586185495",
-      "change1h": 0.8,
-      "change24h": 16.7,
+      "change1h": 1.3,
+      "change24h": 34.9,
       "updates": [
         {
           "ts": 1796659200,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 2101884638,
-      "productId": 3736970630,
-      "name": "Infernal Dragon",
-      "isForSale": true,
-      "price": 1999,
-      "userBasePriceInRobux": 1999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 53272871,
-        "name": "CloudyHouse Studio",
-        "deprecatedId": 11924000725
-      },
-      "displayName": "Infernal Dragon",
-      "displayDescription": "Ride the Infernal Dragon: x100 Strength while you ride it. Yours forever.",
-      "displayIconImageAssetId": 127318108258161,
-      "created": "2026-11-27T12:05:38.224Z",
-      "updated": "2026-11-29T12:11:22.209Z"
-    },
-    {
       "id": 2099239378,
       "productId": 3736970618,
       "name": "Shadow Wyvern",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 97675969303800,
       "created": "2026-11-27T12:05:36.12Z",
       "updated": "2026-11-29T12:11:18.999Z"
+    },
+    {
+      "id": 2101884638,
+      "productId": 3736970630,
+      "name": "Infernal Dragon",
+      "isForSale": true,
+      "price": 1999,
+      "userBasePriceInRobux": 1999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 53272871,
+        "name": "CloudyHouse Studio",
+        "deprecatedId": 11924000725
+      },
+      "displayName": "Infernal Dragon",
+      "displayDescription": "Ride the Infernal Dragon: x100 Strength while you ride it. Yours forever.",
+      "displayIconImageAssetId": 127318108258161,
+      "created": "2026-11-27T12:05:38.224Z",
+      "updated": "2026-11-29T12:11:22.209Z"
     },
     {
       "id": 2102244515,
@@ -384,27 +384,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2101884638,
-        "productId": 3736970630,
-        "name": "Infernal Dragon",
-        "isForSale": true,
-        "price": 1999,
-        "userBasePriceInRobux": 1999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 53272871,
-          "name": "CloudyHouse Studio",
-          "deprecatedId": 11924000725
-        },
-        "displayName": "Infernal Dragon",
-        "displayDescription": "Ride the Infernal Dragon: x100 Strength while you ride it. Yours forever.",
-        "displayIconImageAssetId": 127318108258161,
-        "created": "2026-11-27T12:05:38.224Z",
-        "updated": "2026-11-29T12:11:22.209Z"
-      },
-      {
         "id": 2099239378,
         "productId": 3736970618,
         "name": "Shadow Wyvern",
@@ -424,6 +403,27 @@
         "displayIconImageAssetId": 97675969303800,
         "created": "2026-11-27T12:05:36.12Z",
         "updated": "2026-11-29T12:11:18.999Z"
+      },
+      {
+        "id": 2101884638,
+        "productId": 3736970630,
+        "name": "Infernal Dragon",
+        "isForSale": true,
+        "price": 1999,
+        "userBasePriceInRobux": 1999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 53272871,
+          "name": "CloudyHouse Studio",
+          "deprecatedId": 11924000725
+        },
+        "displayName": "Infernal Dragon",
+        "displayDescription": "Ride the Infernal Dragon: x100 Strength while you ride it. Yours forever.",
+        "displayIconImageAssetId": 127318108258161,
+        "created": "2026-11-27T12:05:38.224Z",
+        "updated": "2026-11-29T12:11:22.209Z"
       },
       {
         "id": 2102244515,

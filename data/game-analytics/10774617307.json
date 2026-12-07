@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774617307,
-  "checked_at": "2026-12-07T21:27:58Z",
+  "checked_at": "2026-12-07T23:28:10Z",
   "chart_entry": {
     "universe_id": 10774617307,
     "name": "[🚂] Hideout",
-    "playing": 13336,
+    "playing": 15227,
     "root_place_id": 126585979330205,
     "creator": "SleepyGiant Games",
-    "visits": 4887181,
+    "visits": 4984970,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0830dc3013ce473605248bfb317bff8e/150/150/Image/Png/noFilter",
-    "rank_change": -14,
-    "rank": 95
+    "rank_change": 7,
+    "rank": 88
   },
   "robloxGame": null,
   "secondary": {
@@ -30,45 +30,41 @@
       "maxPlayers": 25,
       "created": "2026-11-04T06:17:34.495Z",
       "updated": "2026-12-07T21:01:04.174Z",
-      "playing": 13225,
-      "visits": 4889708,
-      "favorites": 33771,
-      "likes": 2455,
-      "dislikes": 409,
-      "likeRatio": 85.7,
+      "playing": 15214,
+      "visits": 4987136,
+      "favorites": 35430,
+      "likes": 2560,
+      "dislikes": 424,
+      "likeRatio": 85.8,
       "peak": 21637,
       "peakAt": 1796572800,
       "trackedSince": 1796274900,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 9964,
-        "highUsd": 62276,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 13598,
+        "monthlyUsd": 24968,
+        "lowUsd": 9987,
+        "highUsd": 62420,
+        "monthlyRobux": 6570555,
+        "avgPlaying": 13458,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9964,
-            "robux": 2622131,
+            "usd": 9987,
+            "robux": 2628222,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328,
+            "usd": 24968,
+            "robux": 6570555,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62276,
-            "robux": 16388320,
+            "usd": 62420,
+            "robux": 16426388,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        14715,
-        14304,
-        15513,
-        17589,
         15370,
         13873,
         12362,
@@ -112,18 +108,22 @@
         15888,
         14972,
         14080,
-        13410
+        13410,
+        13164,
+        13590,
+        14439,
+        15300
       ],
       "url": "https://www.roblox.com/games/126585979330205",
-      "change1h": -9.3,
-      "change24h": -12.6,
+      "change1h": 7.8,
+      "change24h": -10.6,
       "updates": [
         {
           "ts": 1796668200,
           "playing": 17243,
           "before": 17914,
-          "after": 15131,
-          "pct": -15.5
+          "after": 14983,
+          "pct": -16.4
         },
         {
           "ts": 1796656500,
@@ -214,27 +214,6 @@
       "updated": "2026-12-07T01:46:43.229Z"
     },
     {
-      "id": 2101723103,
-      "productId": 3737310466,
-      "name": "Neon Arcade Hideout",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Neon Arcade Hideout",
-      "displayDescription": "Every run, your Living car starts dressed as a Neon Arcade: arcade cabinet, gamer couch, neon wall clock and 9 more pieces. For the whole crew.",
-      "displayIconImageAssetId": 132954590337772,
-      "created": "2026-11-28T14:21:15.442Z",
-      "updated": "2026-12-06T20:12:26.63Z"
-    },
-    {
       "id": 2099749841,
       "productId": 3737310436,
       "name": "Winter Lodge Hideout",
@@ -254,6 +233,27 @@
       "displayIconImageAssetId": 76683747605738,
       "created": "2026-11-28T14:21:07.537Z",
       "updated": "2026-12-06T20:12:25.33Z"
+    },
+    {
+      "id": 2101723103,
+      "productId": 3737310466,
+      "name": "Neon Arcade Hideout",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Neon Arcade Hideout",
+      "displayDescription": "Every run, your Living car starts dressed as a Neon Arcade: arcade cabinet, gamer couch, neon wall clock and 9 more pieces. For the whole crew.",
+      "displayIconImageAssetId": 132954590337772,
+      "created": "2026-11-28T14:21:15.442Z",
+      "updated": "2026-12-06T20:12:26.63Z"
     },
     {
       "id": 2074510028,
@@ -386,27 +386,6 @@
         "updated": "2026-12-07T01:46:43.229Z"
       },
       {
-        "id": 2101723103,
-        "productId": 3737310466,
-        "name": "Neon Arcade Hideout",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Neon Arcade Hideout",
-        "displayDescription": "Every run, your Living car starts dressed as a Neon Arcade: arcade cabinet, gamer couch, neon wall clock and 9 more pieces. For the whole crew.",
-        "displayIconImageAssetId": 132954590337772,
-        "created": "2026-11-28T14:21:15.442Z",
-        "updated": "2026-12-06T20:12:26.63Z"
-      },
-      {
         "id": 2099749841,
         "productId": 3737310436,
         "name": "Winter Lodge Hideout",
@@ -426,6 +405,27 @@
         "displayIconImageAssetId": 76683747605738,
         "created": "2026-11-28T14:21:07.537Z",
         "updated": "2026-12-06T20:12:25.33Z"
+      },
+      {
+        "id": 2101723103,
+        "productId": 3737310466,
+        "name": "Neon Arcade Hideout",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Neon Arcade Hideout",
+        "displayDescription": "Every run, your Living car starts dressed as a Neon Arcade: arcade cabinet, gamer couch, neon wall clock and 9 more pieces. For the whole crew.",
+        "displayIconImageAssetId": 132954590337772,
+        "created": "2026-11-28T14:21:15.442Z",
+        "updated": "2026-12-06T20:12:26.63Z"
       },
       {
         "id": 2074510028,

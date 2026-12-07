@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10775092853,
-  "checked_at": "2026-12-07T21:30:37Z",
+  "checked_at": "2026-12-07T23:30:44Z",
   "chart_entry": {
     "universe_id": 10775092853,
     "name": "PRIMAL: Evolved (BETA 1.01)",
-    "playing": 7227,
+    "playing": 7337,
     "root_place_id": 125688046049749,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-39aaf397fcfb2a69293763035a133da6/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 87
+    "rank_change": 5,
+    "rank": 82
   },
   "robloxGame": null,
   "secondary": {
@@ -30,45 +30,41 @@
       "maxPlayers": 50,
       "created": "2026-11-07T07:51:01.19Z",
       "updated": "2026-12-07T03:34:13.667Z",
-      "playing": 7215,
-      "visits": 3209212,
-      "favorites": 24984,
-      "likes": 7430,
-      "dislikes": 554,
-      "likeRatio": 93.1,
+      "playing": 7357,
+      "visits": 3241438,
+      "favorites": 25150,
+      "likes": 7466,
+      "dislikes": 562,
+      "likeRatio": 93,
       "peak": 9389,
       "peakAt": 1796500800,
       "trackedSince": 1795788000,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 9964,
-        "highUsd": 62276,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 6214,
+        "monthlyUsd": 24968,
+        "lowUsd": 9987,
+        "highUsd": 62420,
+        "monthlyRobux": 6570555,
+        "avgPlaying": 6083,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9964,
-            "robux": 2622131,
+            "usd": 9987,
+            "robux": 2628222,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328,
+            "usd": 24968,
+            "robux": 6570555,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62276,
-            "robux": 16388320,
+            "usd": 62420,
+            "robux": 16426388,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        9228,
-        9184,
-        8956,
-        8692,
         8534,
         8447,
         8602,
@@ -112,11 +108,15 @@
         6927,
         7105,
         7140,
-        7215
+        7215,
+        7182,
+        7434,
+        7475,
+        7357
       ],
       "url": "https://www.roblox.com/games/125688046049749",
-      "change1h": 1.5,
-      "change24h": -21.5,
+      "change1h": -1,
+      "change24h": -15.4,
       "updates": [
         {
           "ts": 1796598000,
@@ -697,27 +697,6 @@
       "updated": "2026-11-30T05:04:58.624Z"
     },
     {
-      "id": 2099828058,
-      "productId": 3737450508,
-      "name": "Obsidian Melee Set",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 738939315,
-        "name": "Bad Wave Studios",
-        "deprecatedId": 11796409392
-      },
-      "displayName": "Obsidian Melee Set",
-      "displayDescription": "Liquid dark-matter glass that flows and glows on your Sword, Pike, Club, Hatchets and Picks (stone and metal). Cosmetic only.",
-      "displayIconImageAssetId": 122639300941775,
-      "created": "2026-11-29T02:29:35.146Z",
-      "updated": "2026-11-29T02:29:35.146Z"
-    },
-    {
       "id": 2088603291,
       "productId": 3731337659,
       "name": "Quetzal Tech Skin",
@@ -737,6 +716,27 @@
       "displayIconImageAssetId": 131466961245921,
       "created": "2026-11-14T18:10:45.783Z",
       "updated": "2026-11-24T14:55:41.233Z"
+    },
+    {
+      "id": 2099828058,
+      "productId": 3737450508,
+      "name": "Obsidian Melee Set",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 738939315,
+        "name": "Bad Wave Studios",
+        "deprecatedId": 11796409392
+      },
+      "displayName": "Obsidian Melee Set",
+      "displayDescription": "Liquid dark-matter glass that flows and glows on your Sword, Pike, Club, Hatchets and Picks (stone and metal). Cosmetic only.",
+      "displayIconImageAssetId": 122639300941775,
+      "created": "2026-11-29T02:29:35.146Z",
+      "updated": "2026-11-29T02:29:35.146Z"
     },
     {
       "id": 2099576384,
@@ -781,27 +781,6 @@
       "updated": "2026-11-25T01:41:51.672Z"
     },
     {
-      "id": 2088399250,
-      "productId": 3731336989,
-      "name": "Rex Skeleton Skin",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 738939315,
-        "name": "Bad Wave Studios",
-        "deprecatedId": 11796409392
-      },
-      "displayName": "Rex Skeleton Skin",
-      "displayDescription": "Turns your Rex into an ivory skeleton. Cosmetic only. Apply it to a Rex Saddle.",
-      "displayIconImageAssetId": 115046079236206,
-      "created": "2026-11-14T18:09:24.997Z",
-      "updated": "2026-11-24T14:54:47.458Z"
-    },
-    {
       "id": 2088069301,
       "productId": 3731337025,
       "name": "Trike Skeleton Skin",
@@ -844,6 +823,27 @@
       "updated": "2026-11-24T14:55:44.282Z"
     },
     {
+      "id": 2088399250,
+      "productId": 3731336989,
+      "name": "Rex Skeleton Skin",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 738939315,
+        "name": "Bad Wave Studios",
+        "deprecatedId": 11796409392
+      },
+      "displayName": "Rex Skeleton Skin",
+      "displayDescription": "Turns your Rex into an ivory skeleton. Cosmetic only. Apply it to a Rex Saddle.",
+      "displayIconImageAssetId": 115046079236206,
+      "created": "2026-11-14T18:09:24.997Z",
+      "updated": "2026-11-24T14:54:47.458Z"
+    },
+    {
       "id": 2099780281,
       "productId": 3737732041,
       "name": "Element Ranged Set",
@@ -865,27 +865,6 @@
       "updated": "2026-11-30T05:04:56.448Z"
     },
     {
-      "id": 2100269327,
-      "productId": 3735952521,
-      "name": "Gold Melee Set",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 738939315,
-        "name": "Bad Wave Studios",
-        "deprecatedId": 11796409392
-      },
-      "displayName": "Gold Melee Set",
-      "displayDescription": "Real gold skins with a soft glow for your Sword, Pike, Hatchet, Pickaxe and Club (stone and metal hatchets and picks). Everyone sees it. Cosmetic only: no stat change. Turn it off or on in Settings > Inventory.",
-      "displayIconImageAssetId": 77076694845949,
-      "created": "2026-11-25T01:29:24.746Z",
-      "updated": "2026-11-25T01:41:52.558Z"
-    },
-    {
       "id": 2088135228,
       "productId": 3731337443,
       "name": "Parasaur Tech Skin",
@@ -905,6 +884,27 @@
       "displayIconImageAssetId": 93517944979783,
       "created": "2026-11-14T18:10:20.743Z",
       "updated": "2026-11-24T14:55:39.277Z"
+    },
+    {
+      "id": 2100269327,
+      "productId": 3735952521,
+      "name": "Gold Melee Set",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 738939315,
+        "name": "Bad Wave Studios",
+        "deprecatedId": 11796409392
+      },
+      "displayName": "Gold Melee Set",
+      "displayDescription": "Real gold skins with a soft glow for your Sword, Pike, Hatchet, Pickaxe and Club (stone and metal hatchets and picks). Everyone sees it. Cosmetic only: no stat change. Turn it off or on in Settings > Inventory.",
+      "displayIconImageAssetId": 77076694845949,
+      "created": "2026-11-25T01:29:24.746Z",
+      "updated": "2026-11-25T01:41:52.558Z"
     },
     {
       "id": 2101879571,
@@ -1625,27 +1625,6 @@
         "updated": "2026-11-30T05:04:58.624Z"
       },
       {
-        "id": 2099828058,
-        "productId": 3737450508,
-        "name": "Obsidian Melee Set",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 738939315,
-          "name": "Bad Wave Studios",
-          "deprecatedId": 11796409392
-        },
-        "displayName": "Obsidian Melee Set",
-        "displayDescription": "Liquid dark-matter glass that flows and glows on your Sword, Pike, Club, Hatchets and Picks (stone and metal). Cosmetic only.",
-        "displayIconImageAssetId": 122639300941775,
-        "created": "2026-11-29T02:29:35.146Z",
-        "updated": "2026-11-29T02:29:35.146Z"
-      },
-      {
         "id": 2088603291,
         "productId": 3731337659,
         "name": "Quetzal Tech Skin",
@@ -1665,6 +1644,27 @@
         "displayIconImageAssetId": 131466961245921,
         "created": "2026-11-14T18:10:45.783Z",
         "updated": "2026-11-24T14:55:41.233Z"
+      },
+      {
+        "id": 2099828058,
+        "productId": 3737450508,
+        "name": "Obsidian Melee Set",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 738939315,
+          "name": "Bad Wave Studios",
+          "deprecatedId": 11796409392
+        },
+        "displayName": "Obsidian Melee Set",
+        "displayDescription": "Liquid dark-matter glass that flows and glows on your Sword, Pike, Club, Hatchets and Picks (stone and metal). Cosmetic only.",
+        "displayIconImageAssetId": 122639300941775,
+        "created": "2026-11-29T02:29:35.146Z",
+        "updated": "2026-11-29T02:29:35.146Z"
       },
       {
         "id": 2099576384,
@@ -1709,27 +1709,6 @@
         "updated": "2026-11-25T01:41:51.672Z"
       },
       {
-        "id": 2088399250,
-        "productId": 3731336989,
-        "name": "Rex Skeleton Skin",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 738939315,
-          "name": "Bad Wave Studios",
-          "deprecatedId": 11796409392
-        },
-        "displayName": "Rex Skeleton Skin",
-        "displayDescription": "Turns your Rex into an ivory skeleton. Cosmetic only. Apply it to a Rex Saddle.",
-        "displayIconImageAssetId": 115046079236206,
-        "created": "2026-11-14T18:09:24.997Z",
-        "updated": "2026-11-24T14:54:47.458Z"
-      },
-      {
         "id": 2088069301,
         "productId": 3731337025,
         "name": "Trike Skeleton Skin",
@@ -1772,6 +1751,27 @@
         "updated": "2026-11-24T14:55:44.282Z"
       },
       {
+        "id": 2088399250,
+        "productId": 3731336989,
+        "name": "Rex Skeleton Skin",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 738939315,
+          "name": "Bad Wave Studios",
+          "deprecatedId": 11796409392
+        },
+        "displayName": "Rex Skeleton Skin",
+        "displayDescription": "Turns your Rex into an ivory skeleton. Cosmetic only. Apply it to a Rex Saddle.",
+        "displayIconImageAssetId": 115046079236206,
+        "created": "2026-11-14T18:09:24.997Z",
+        "updated": "2026-11-24T14:54:47.458Z"
+      },
+      {
         "id": 2099780281,
         "productId": 3737732041,
         "name": "Element Ranged Set",
@@ -1793,27 +1793,6 @@
         "updated": "2026-11-30T05:04:56.448Z"
       },
       {
-        "id": 2100269327,
-        "productId": 3735952521,
-        "name": "Gold Melee Set",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 738939315,
-          "name": "Bad Wave Studios",
-          "deprecatedId": 11796409392
-        },
-        "displayName": "Gold Melee Set",
-        "displayDescription": "Real gold skins with a soft glow for your Sword, Pike, Hatchet, Pickaxe and Club (stone and metal hatchets and picks). Everyone sees it. Cosmetic only: no stat change. Turn it off or on in Settings > Inventory.",
-        "displayIconImageAssetId": 77076694845949,
-        "created": "2026-11-25T01:29:24.746Z",
-        "updated": "2026-11-25T01:41:52.558Z"
-      },
-      {
         "id": 2088135228,
         "productId": 3731337443,
         "name": "Parasaur Tech Skin",
@@ -1833,6 +1812,27 @@
         "displayIconImageAssetId": 93517944979783,
         "created": "2026-11-14T18:10:20.743Z",
         "updated": "2026-11-24T14:55:39.277Z"
+      },
+      {
+        "id": 2100269327,
+        "productId": 3735952521,
+        "name": "Gold Melee Set",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 738939315,
+          "name": "Bad Wave Studios",
+          "deprecatedId": 11796409392
+        },
+        "displayName": "Gold Melee Set",
+        "displayDescription": "Real gold skins with a soft glow for your Sword, Pike, Hatchet, Pickaxe and Club (stone and metal hatchets and picks). Everyone sees it. Cosmetic only: no stat change. Turn it off or on in Settings > Inventory.",
+        "displayIconImageAssetId": 77076694845949,
+        "created": "2026-11-25T01:29:24.746Z",
+        "updated": "2026-11-25T01:41:52.558Z"
       },
       {
         "id": 2101879571,

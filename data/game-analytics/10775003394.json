@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10775003394,
-  "checked_at": "2026-12-07T21:29:15Z",
+  "checked_at": "2026-12-07T23:29:34Z",
   "chart_entry": {
     "universe_id": 10775003394,
     "name": "[BETA!] Bed Brawl  🛌",
-    "playing": 4924,
+    "playing": 4955,
     "root_place_id": 88731063470782,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-54951f0bb2f36cde4abfa8f1acb2df41/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 39
+    "rank_change": 3,
+    "rank": 36
   },
   "robloxGame": null,
   "secondary": {
@@ -30,45 +30,41 @@
       "maxPlayers": 50,
       "created": "2026-11-06T19:46:16.827Z",
       "updated": "2026-12-07T20:40:22.081Z",
-      "playing": 4832,
-      "visits": 7085661,
-      "favorites": 69075,
-      "likes": 2960,
-      "dislikes": 477,
+      "playing": 5073,
+      "visits": 7249511,
+      "favorites": 70322,
+      "likes": 3039,
+      "dislikes": 490,
       "likeRatio": 86.1,
       "peak": 8648,
       "peakAt": 1796569200,
       "trackedSince": 1796241600,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 9964,
-        "highUsd": 62276,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 4996,
+        "monthlyUsd": 24968,
+        "lowUsd": 9987,
+        "highUsd": 62420,
+        "monthlyRobux": 6570555,
+        "avgPlaying": 4988,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9964,
-            "robux": 2622131,
+            "usd": 9987,
+            "robux": 2628222,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328,
+            "usd": 24968,
+            "robux": 6570555,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62276,
-            "robux": 16388320,
+            "usd": 62420,
+            "robux": 16426388,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        4613,
-        4781,
-        4880,
-        4922,
         5435,
         4648,
         4276,
@@ -112,18 +108,22 @@
         6527,
         5913,
         5469,
-        4911
+        4911,
+        4839,
+        4664,
+        4520,
+        4704
       ],
       "url": "https://www.roblox.com/games/88731063470782",
-      "change1h": -16.2,
-      "change24h": -1,
+      "change1h": 10.9,
+      "change24h": 2.4,
       "updates": [
         {
           "ts": 1796675400,
           "playing": 5769,
           "before": 7076,
-          "after": null,
-          "pct": null
+          "after": 4830,
+          "pct": -31.7
         },
         {
           "ts": 1796617800,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2102101712,
-      "productId": 3737873930,
-      "name": "MVP",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 36061010,
-        "name": "Starium Games",
-        "deprecatedId": 8593526552
-      },
-      "displayName": "MVP",
-      "displayDescription": "Everything in VIP plus [MVP] cyan tag, 2.5x Coins (5x with 2x Coins), +25% Pass XP, +30% AFK bonus, Royal Crown & Rainbow Trail.",
-      "displayIconImageAssetId": 94828932807518,
-      "created": "2026-11-30T20:33:57.143Z",
-      "updated": "2026-11-30T20:33:57.143Z"
-    },
-    {
       "id": 2074084264,
       "productId": 3729738827,
       "name": "VIP",
@@ -233,6 +212,48 @@
       "displayIconImageAssetId": 109850719607833,
       "created": "2026-11-08T17:47:49.959Z",
       "updated": "2026-11-08T18:34:09.83Z"
+    },
+    {
+      "id": 2074576303,
+      "productId": 3729738824,
+      "name": "Premium Season Pass",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 36061010,
+        "name": "Starium Games",
+        "deprecatedId": 8593526552
+      },
+      "displayName": "Premium Season Pass",
+      "displayDescription": "Unlocks the premium track of the Season Pass: a premium reward at every tier.",
+      "displayIconImageAssetId": 98681808227226,
+      "created": "2026-11-08T17:47:48.857Z",
+      "updated": "2026-11-08T17:47:48.857Z"
+    },
+    {
+      "id": 2102101712,
+      "productId": 3737873930,
+      "name": "MVP",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 36061010,
+        "name": "Starium Games",
+        "deprecatedId": 8593526552
+      },
+      "displayName": "MVP",
+      "displayDescription": "Everything in VIP plus [MVP] cyan tag, 2.5x Coins (5x with 2x Coins), +25% Pass XP, +30% AFK bonus, Royal Crown & Rainbow Trail.",
+      "displayIconImageAssetId": 94828932807518,
+      "created": "2026-11-30T20:33:57.143Z",
+      "updated": "2026-11-30T20:33:57.143Z"
     },
     {
       "id": 2099036457,
@@ -275,53 +296,11 @@
       "displayIconImageAssetId": 138661992361810,
       "created": "2026-11-08T18:33:31.739Z",
       "updated": "2026-11-08T18:33:31.739Z"
-    },
-    {
-      "id": 2074576303,
-      "productId": 3729738824,
-      "name": "Premium Season Pass",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 36061010,
-        "name": "Starium Games",
-        "deprecatedId": 8593526552
-      },
-      "displayName": "Premium Season Pass",
-      "displayDescription": "Unlocks the premium track of the Season Pass: a premium reward at every tier.",
-      "displayIconImageAssetId": 98681808227226,
-      "created": "2026-11-08T17:47:48.857Z",
-      "updated": "2026-11-08T17:47:48.857Z"
     }
   ],
   "errors": [],
   "passes_response": {
     "gamePasses": [
-      {
-        "id": 2102101712,
-        "productId": 3737873930,
-        "name": "MVP",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 36061010,
-          "name": "Starium Games",
-          "deprecatedId": 8593526552
-        },
-        "displayName": "MVP",
-        "displayDescription": "Everything in VIP plus [MVP] cyan tag, 2.5x Coins (5x with 2x Coins), +25% Pass XP, +30% AFK bonus, Royal Crown & Rainbow Trail.",
-        "displayIconImageAssetId": 94828932807518,
-        "created": "2026-11-30T20:33:57.143Z",
-        "updated": "2026-11-30T20:33:57.143Z"
-      },
       {
         "id": 2074084264,
         "productId": 3729738827,
@@ -342,6 +321,48 @@
         "displayIconImageAssetId": 109850719607833,
         "created": "2026-11-08T17:47:49.959Z",
         "updated": "2026-11-08T18:34:09.83Z"
+      },
+      {
+        "id": 2074576303,
+        "productId": 3729738824,
+        "name": "Premium Season Pass",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 36061010,
+          "name": "Starium Games",
+          "deprecatedId": 8593526552
+        },
+        "displayName": "Premium Season Pass",
+        "displayDescription": "Unlocks the premium track of the Season Pass: a premium reward at every tier.",
+        "displayIconImageAssetId": 98681808227226,
+        "created": "2026-11-08T17:47:48.857Z",
+        "updated": "2026-11-08T17:47:48.857Z"
+      },
+      {
+        "id": 2102101712,
+        "productId": 3737873930,
+        "name": "MVP",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 36061010,
+          "name": "Starium Games",
+          "deprecatedId": 8593526552
+        },
+        "displayName": "MVP",
+        "displayDescription": "Everything in VIP plus [MVP] cyan tag, 2.5x Coins (5x with 2x Coins), +25% Pass XP, +30% AFK bonus, Royal Crown & Rainbow Trail.",
+        "displayIconImageAssetId": 94828932807518,
+        "created": "2026-11-30T20:33:57.143Z",
+        "updated": "2026-11-30T20:33:57.143Z"
       },
       {
         "id": 2099036457,
@@ -384,27 +405,6 @@
         "displayIconImageAssetId": 138661992361810,
         "created": "2026-11-08T18:33:31.739Z",
         "updated": "2026-11-08T18:33:31.739Z"
-      },
-      {
-        "id": 2074576303,
-        "productId": 3729738824,
-        "name": "Premium Season Pass",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 36061010,
-          "name": "Starium Games",
-          "deprecatedId": 8593526552
-        },
-        "displayName": "Premium Season Pass",
-        "displayDescription": "Unlocks the premium track of the Season Pass: a premium reward at every tier.",
-        "displayIconImageAssetId": 98681808227226,
-        "created": "2026-11-08T17:47:48.857Z",
-        "updated": "2026-11-08T17:47:48.857Z"
       }
     ],
     "nextPageToken": ""

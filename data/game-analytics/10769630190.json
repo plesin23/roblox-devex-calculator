@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10769630190,
-  "checked_at": "2026-12-07T21:29:21Z",
+  "checked_at": "2026-12-07T23:29:41Z",
   "chart_entry": {
     "universe_id": 10769630190,
     "name": "[UPD3] Create Swords!",
-    "playing": 6611,
+    "playing": 6072,
     "root_place_id": 93453899201090,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f1855c7a876bd5ab34757a1d348b162d/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 42
+    "rank_change": 1,
+    "rank": 41
   },
   "robloxGame": null,
   "secondary": {
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-f1855c7a876bd5ab34757a1d348b162d/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-06T15:43:08.464Z",
-      "updated": "2026-12-07T21:21:04.057Z",
-      "playing": 6627,
-      "visits": 3357477,
-      "favorites": 278234,
-      "likes": 6393,
-      "dislikes": 1276,
+      "updated": "2026-12-07T23:25:15.119Z",
+      "playing": 5853,
+      "visits": 3389178,
+      "favorites": 280209,
+      "likes": 6448,
+      "dislikes": 1283,
       "likeRatio": 83.4,
       "peak": 12689,
       "peakAt": 1796485500,
       "trackedSince": 1796061600,
       "estRevenue": {
-        "monthlyUsd": 65028,
-        "lowUsd": 39017,
-        "highUsd": 104045,
-        "monthlyRobux": 17112711,
-        "avgPlaying": 5888,
+        "monthlyUsd": 83581,
+        "lowUsd": 50149,
+        "highUsd": 133730,
+        "monthlyRobux": 21995016,
+        "avgPlaying": 5681,
         "basis": "Top Earning chart",
-        "earningRank": 194,
+        "earningRank": 154,
         "tiers": {
           "low": {
-            "usd": 39017,
-            "robux": 10267627
+            "usd": 50149,
+            "robux": 13197010
           },
           "typical": {
-            "usd": 65028,
-            "robux": 17112711
+            "usd": 83581,
+            "robux": 21995016
           },
           "high": {
-            "usd": 104045,
-            "robux": 27380338
+            "usd": 133730,
+            "robux": 35192025
           }
         }
       },
       "spark": [
-        9503,
-        8953,
-        8678,
-        8235,
         7270,
         6638,
         6420,
@@ -110,18 +106,29 @@
         6256,
         6251,
         6365,
-        6582
+        6582,
+        6737,
+        6753,
+        6632,
+        6261
       ],
       "url": "https://www.roblox.com/games/93453899201090",
-      "change1h": 4.2,
-      "change24h": -30.6,
+      "change1h": -13.1,
+      "change24h": -23.4,
       "updates": [
+        {
+          "ts": 1796683500,
+          "playing": 6632,
+          "before": 6500,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796671800,
           "playing": 6283,
           "before": 6472,
-          "after": 6384,
-          "pct": -1.4
+          "after": 6500,
+          "pct": 0.4
         },
         {
           "ts": 1796654700,
@@ -178,13 +185,6 @@
           "before": 7495,
           "after": 7633,
           "pct": 1.8
-        },
-        {
-          "ts": 1796514300,
-          "playing": 8774,
-          "before": 10986,
-          "after": 7495,
-          "pct": -31.8
         }
       ]
     }
@@ -296,27 +296,6 @@
       "updated": "2026-12-03T16:50:33.508Z"
     },
     {
-      "id": 2074438497,
-      "productId": 3729904171,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 336242048,
-        "name": "ADEM Games",
-        "deprecatedId": 11781787583
-      },
-      "displayName": "VIP",
-      "displayDescription": "Every shop theme free, a VIP Daily Rewards calendar (Rewards -> VIP tab: coin boosts, a coin chest, gems, and a free pass of your pick on Day 7 every 7 claimed days — passes up to 99 R$ only; excludes Auto-Store to Rack, 2x Coins, 2x Gems & bundles), 2x VIP customers, +10% coins on every sale, a gold anvil, and a gold [VIP] chat tag.",
-      "displayIconImageAssetId": 108315922311724,
-      "created": "2026-11-09T04:15:48.882Z",
-      "updated": "2026-12-03T01:20:56.586Z"
-    },
-    {
       "id": 2076118417,
       "productId": 3729904106,
       "name": "Automation Pack",
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 138269981182283,
       "created": "2026-11-09T04:15:21.874Z",
       "updated": "2026-12-03T16:47:46.404Z"
+    },
+    {
+      "id": 2074438497,
+      "productId": 3729904171,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 336242048,
+        "name": "ADEM Games",
+        "deprecatedId": 11781787583
+      },
+      "displayName": "VIP",
+      "displayDescription": "Every shop theme free, a VIP Daily Rewards calendar (Rewards -> VIP tab: coin boosts, a coin chest, gems, and a free pass of your pick on Day 7 every 7 claimed days — passes up to 99 R$ only; excludes Auto-Store to Rack, 2x Coins, 2x Gems & bundles), 2x VIP customers, +10% coins on every sale, a gold anvil, and a gold [VIP] chat tag.",
+      "displayIconImageAssetId": 108315922311724,
+      "created": "2026-11-09T04:15:48.882Z",
+      "updated": "2026-12-03T01:20:56.586Z"
     },
     {
       "id": 2078408322,
@@ -1266,27 +1266,6 @@
         "updated": "2026-12-03T16:50:33.508Z"
       },
       {
-        "id": 2074438497,
-        "productId": 3729904171,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 336242048,
-          "name": "ADEM Games",
-          "deprecatedId": 11781787583
-        },
-        "displayName": "VIP",
-        "displayDescription": "Every shop theme free, a VIP Daily Rewards calendar (Rewards -> VIP tab: coin boosts, a coin chest, gems, and a free pass of your pick on Day 7 every 7 claimed days — passes up to 99 R$ only; excludes Auto-Store to Rack, 2x Coins, 2x Gems & bundles), 2x VIP customers, +10% coins on every sale, a gold anvil, and a gold [VIP] chat tag.",
-        "displayIconImageAssetId": 108315922311724,
-        "created": "2026-11-09T04:15:48.882Z",
-        "updated": "2026-12-03T01:20:56.586Z"
-      },
-      {
         "id": 2076118417,
         "productId": 3729904106,
         "name": "Automation Pack",
@@ -1306,6 +1285,27 @@
         "displayIconImageAssetId": 138269981182283,
         "created": "2026-11-09T04:15:21.874Z",
         "updated": "2026-12-03T16:47:46.404Z"
+      },
+      {
+        "id": 2074438497,
+        "productId": 3729904171,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 336242048,
+          "name": "ADEM Games",
+          "deprecatedId": 11781787583
+        },
+        "displayName": "VIP",
+        "displayDescription": "Every shop theme free, a VIP Daily Rewards calendar (Rewards -> VIP tab: coin boosts, a coin chest, gems, and a free pass of your pick on Day 7 every 7 claimed days — passes up to 99 R$ only; excludes Auto-Store to Rack, 2x Coins, 2x Gems & bundles), 2x VIP customers, +10% coins on every sale, a gold anvil, and a gold [VIP] chat tag.",
+        "displayIconImageAssetId": 108315922311724,
+        "created": "2026-11-09T04:15:48.882Z",
+        "updated": "2026-12-03T01:20:56.586Z"
       },
       {
         "id": 2078408322,

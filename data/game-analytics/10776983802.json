@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776983802,
-  "checked_at": "2026-12-07T21:30:19Z",
+  "checked_at": "2026-12-07T23:30:20Z",
   "chart_entry": {
     "universe_id": 10776983802,
     "name": "Extreme Realistic Ragdoll",
-    "playing": 5602,
+    "playing": 5721,
     "root_place_id": 107485171358860,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-624c74947f2cadc33c2a71e2fe22bdfb/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 81
+    "rank_change": 12,
+    "rank": 69
   },
   "robloxGame": null,
   "secondary": {
@@ -30,45 +30,41 @@
       "maxPlayers": 1,
       "created": "2026-11-15T20:27:31.009Z",
       "updated": "2026-12-04T20:27:00.349Z",
-      "playing": 5624,
-      "visits": 2398552,
-      "favorites": 9881,
-      "likes": 1458,
-      "dislikes": 645,
-      "likeRatio": 69.3,
+      "playing": 5721,
+      "visits": 2488758,
+      "favorites": 10171,
+      "likes": 1513,
+      "dislikes": 678,
+      "likeRatio": 69.1,
       "peak": 6742,
       "peakAt": 1796662800,
       "trackedSince": 1795939200,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 9964,
-        "highUsd": 62276,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 3601,
+        "monthlyUsd": 24968,
+        "lowUsd": 9987,
+        "highUsd": 62420,
+        "monthlyRobux": 6570555,
+        "avgPlaying": 3876,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9964,
-            "robux": 2622131,
+            "usd": 9987,
+            "robux": 2628222,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328,
+            "usd": 24968,
+            "robux": 6570555,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62276,
-            "robux": 16388320,
+            "usd": 62420,
+            "robux": 16426388,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2497,
-        2456,
-        2431,
-        2520,
         2382,
         2172,
         2166,
@@ -112,11 +108,15 @@
         6127,
         5844,
         5479,
-        5538
+        5538,
+        5524,
+        5477,
+        5421,
+        5687
       ],
       "url": "https://www.roblox.com/games/107485171358860",
-      "change1h": -1.2,
-      "change24h": 118.3,
+      "change1h": 4.8,
+      "change24h": 135.9,
       "updates": [
         {
           "ts": 1796416200,
@@ -193,27 +193,6 @@
       "updated": "2026-11-18T05:23:58.579Z"
     },
     {
-      "id": 2093997024,
-      "productId": 3732984745,
-      "name": "Lightsaber",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 551586536,
-        "name": "ez Bonka",
-        "deprecatedId": 12005347861
-      },
-      "displayName": "Lightsaber",
-      "displayDescription": "The Lightsaber",
-      "displayIconImageAssetId": 116094084370072,
-      "created": "2026-11-18T05:23:57.773Z",
-      "updated": "2026-11-18T05:23:57.773Z"
-    },
-    {
       "id": 2092239034,
       "productId": 3732984756,
       "name": "Black Hole Gun",
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 104296636816118,
       "created": "2026-11-18T05:24:00.983Z",
       "updated": "2026-11-18T05:24:00.983Z"
+    },
+    {
+      "id": 2093997024,
+      "productId": 3732984745,
+      "name": "Lightsaber",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 551586536,
+        "name": "ez Bonka",
+        "deprecatedId": 12005347861
+      },
+      "displayName": "Lightsaber",
+      "displayDescription": "The Lightsaber",
+      "displayIconImageAssetId": 116094084370072,
+      "created": "2026-11-18T05:23:57.773Z",
+      "updated": "2026-11-18T05:23:57.773Z"
     },
     {
       "id": 2093084999,
@@ -319,12 +319,12 @@
       "updated": "2026-11-18T05:24:00.092Z"
     },
     {
-      "id": 2094530978,
-      "productId": 3732984785,
-      "name": "Event Key",
+      "id": 2094585049,
+      "productId": 3732984780,
+      "name": "Power Pack",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 129,
+      "userBasePriceInRobux": 129,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -333,11 +333,11 @@
         "name": "ez Bonka",
         "deprecatedId": 12005347861
       },
-      "displayName": "Event Key",
-      "displayDescription": "Any event, any time, 30 s apart",
-      "displayIconImageAssetId": 132966810019792,
-      "created": "2026-11-18T05:24:08.288Z",
-      "updated": "2026-11-18T05:24:08.288Z"
+      "displayName": "Power Pack",
+      "displayDescription": "Every power tool on the track, now",
+      "displayIconImageAssetId": 127099198343346,
+      "created": "2026-11-18T05:24:06.562Z",
+      "updated": "2026-11-18T05:24:06.562Z"
     },
     {
       "id": 2091825108,
@@ -361,12 +361,12 @@
       "updated": "2026-11-18T05:24:05.004Z"
     },
     {
-      "id": 2094585049,
-      "productId": 3732984780,
-      "name": "Power Pack",
+      "id": 2094530978,
+      "productId": 3732984785,
+      "name": "Event Key",
       "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -375,11 +375,11 @@
         "name": "ez Bonka",
         "deprecatedId": 12005347861
       },
-      "displayName": "Power Pack",
-      "displayDescription": "Every power tool on the track, now",
-      "displayIconImageAssetId": 127099198343346,
-      "created": "2026-11-18T05:24:06.562Z",
-      "updated": "2026-11-18T05:24:06.562Z"
+      "displayName": "Event Key",
+      "displayDescription": "Any event, any time, 30 s apart",
+      "displayIconImageAssetId": 132966810019792,
+      "created": "2026-11-18T05:24:08.288Z",
+      "updated": "2026-11-18T05:24:08.288Z"
     },
     {
       "id": 2093804990,
@@ -512,27 +512,6 @@
         "updated": "2026-11-18T05:23:58.579Z"
       },
       {
-        "id": 2093997024,
-        "productId": 3732984745,
-        "name": "Lightsaber",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 551586536,
-          "name": "ez Bonka",
-          "deprecatedId": 12005347861
-        },
-        "displayName": "Lightsaber",
-        "displayDescription": "The Lightsaber",
-        "displayIconImageAssetId": 116094084370072,
-        "created": "2026-11-18T05:23:57.773Z",
-        "updated": "2026-11-18T05:23:57.773Z"
-      },
-      {
         "id": 2092239034,
         "productId": 3732984756,
         "name": "Black Hole Gun",
@@ -552,6 +531,27 @@
         "displayIconImageAssetId": 104296636816118,
         "created": "2026-11-18T05:24:00.983Z",
         "updated": "2026-11-18T05:24:00.983Z"
+      },
+      {
+        "id": 2093997024,
+        "productId": 3732984745,
+        "name": "Lightsaber",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 551586536,
+          "name": "ez Bonka",
+          "deprecatedId": 12005347861
+        },
+        "displayName": "Lightsaber",
+        "displayDescription": "The Lightsaber",
+        "displayIconImageAssetId": 116094084370072,
+        "created": "2026-11-18T05:23:57.773Z",
+        "updated": "2026-11-18T05:23:57.773Z"
       },
       {
         "id": 2093084999,
@@ -638,12 +638,12 @@
         "updated": "2026-11-18T05:24:00.092Z"
       },
       {
-        "id": 2094530978,
-        "productId": 3732984785,
-        "name": "Event Key",
+        "id": 2094585049,
+        "productId": 3732984780,
+        "name": "Power Pack",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 129,
+        "userBasePriceInRobux": 129,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -652,11 +652,11 @@
           "name": "ez Bonka",
           "deprecatedId": 12005347861
         },
-        "displayName": "Event Key",
-        "displayDescription": "Any event, any time, 30 s apart",
-        "displayIconImageAssetId": 132966810019792,
-        "created": "2026-11-18T05:24:08.288Z",
-        "updated": "2026-11-18T05:24:08.288Z"
+        "displayName": "Power Pack",
+        "displayDescription": "Every power tool on the track, now",
+        "displayIconImageAssetId": 127099198343346,
+        "created": "2026-11-18T05:24:06.562Z",
+        "updated": "2026-11-18T05:24:06.562Z"
       },
       {
         "id": 2091825108,
@@ -680,12 +680,12 @@
         "updated": "2026-11-18T05:24:05.004Z"
       },
       {
-        "id": 2094585049,
-        "productId": 3732984780,
-        "name": "Power Pack",
+        "id": 2094530978,
+        "productId": 3732984785,
+        "name": "Event Key",
         "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -694,11 +694,11 @@
           "name": "ez Bonka",
           "deprecatedId": 12005347861
         },
-        "displayName": "Power Pack",
-        "displayDescription": "Every power tool on the track, now",
-        "displayIconImageAssetId": 127099198343346,
-        "created": "2026-11-18T05:24:06.562Z",
-        "updated": "2026-11-18T05:24:06.562Z"
+        "displayName": "Event Key",
+        "displayDescription": "Any event, any time, 30 s apart",
+        "displayIconImageAssetId": 132966810019792,
+        "created": "2026-11-18T05:24:08.288Z",
+        "updated": "2026-11-18T05:24:08.288Z"
       },
       {
         "id": 2093804990,

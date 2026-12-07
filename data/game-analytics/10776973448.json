@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776973448,
-  "checked_at": "2026-12-07T21:30:08Z",
+  "checked_at": "2026-12-07T23:30:12Z",
   "chart_entry": {
     "universe_id": 10776973448,
     "name": "Burn Every Pixel 🔥",
-    "playing": 8488,
+    "playing": 8395,
     "root_place_id": 80334177393114,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-caca4861cac7d0e7d174df9483b40f46/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 75
+    "rank_change": 11,
+    "rank": 64
   },
   "robloxGame": null,
   "secondary": {
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-caca4861cac7d0e7d174df9483b40f46/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-15T19:40:39.729Z",
-      "updated": "2026-12-07T21:26:29.229Z",
-      "playing": 8548,
-      "visits": 777751,
-      "favorites": 7004,
-      "likes": 4108,
-      "dislikes": 360,
+      "updated": "2026-12-07T22:55:39.536Z",
+      "playing": 8071,
+      "visits": 827920,
+      "favorites": 7661,
+      "likes": 4386,
+      "dislikes": 385,
       "likeRatio": 91.9,
-      "peak": 8548,
-      "peakAt": 1796679008,
+      "peak": 8829,
+      "peakAt": 1796684400,
       "trackedSince": 1796254200,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 9964,
-        "highUsd": 62276,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 4309,
+        "monthlyUsd": 24968,
+        "lowUsd": 9987,
+        "highUsd": 62420,
+        "monthlyRobux": 6570555,
+        "avgPlaying": 4764,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9964,
-            "robux": 2622131,
+            "usd": 9987,
+            "robux": 2628222,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328,
+            "usd": 24968,
+            "robux": 6570555,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62276,
-            "robux": 16388320,
+            "usd": 62420,
+            "robux": 16426388,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3634,
-        3398,
-        3609,
-        3791,
         3519,
         3744,
         3962,
@@ -112,18 +108,29 @@
         7646,
         8236,
         8264,
-        8403
+        8403,
+        8612,
+        8741,
+        8756,
+        8736
       ],
       "url": "https://www.roblox.com/games/80334177393114",
-      "change1h": 3.2,
-      "change24h": 136.2,
+      "change1h": -7.6,
+      "change24h": 117,
       "updates": [
+        {
+          "ts": 1796683500,
+          "playing": 8756,
+          "before": 8375,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796671800,
           "playing": 7764,
           "before": 6702,
-          "after": 8217,
-          "pct": 22.6
+          "after": 8375,
+          "pct": 25
         },
         {
           "ts": 1796647500,
@@ -180,13 +187,6 @@
           "before": 2704,
           "after": 2859,
           "pct": 5.7
-        },
-        {
-          "ts": 1796464800,
-          "playing": 1558,
-          "before": 1393,
-          "after": 1754,
-          "pct": 25.9
         }
       ]
     }
@@ -212,6 +212,27 @@
       "displayIconImageAssetId": 134659167249079,
       "created": "2026-12-04T20:14:20.564Z",
       "updated": "2026-12-04T20:14:46.778Z"
+    },
+    {
+      "id": 2093813162,
+      "productId": 3734172733,
+      "name": "2x Coins Forever",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 703846173,
+        "name": "StudioMade",
+        "deprecatedId": 12005301883
+      },
+      "displayName": "2x Coins Forever",
+      "displayDescription": "Every coin you earn counts double, in every save, forever. Stacks with coin boosts.",
+      "displayIconImageAssetId": 126593659870791,
+      "created": "2026-11-21T15:49:31.139Z",
+      "updated": "2026-11-21T19:45:50.303Z"
     },
     {
       "id": 2108952409,
@@ -275,27 +296,6 @@
       "displayIconImageAssetId": 125537279433000,
       "created": "2026-11-21T15:49:51.588Z",
       "updated": "2026-11-26T14:01:33.575Z"
-    },
-    {
-      "id": 2093813162,
-      "productId": 3734172733,
-      "name": "2x Coins Forever",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 703846173,
-        "name": "StudioMade",
-        "deprecatedId": 12005301883
-      },
-      "displayName": "2x Coins Forever",
-      "displayDescription": "Every coin you earn counts double, in every save, forever. Stacks with coin boosts.",
-      "displayIconImageAssetId": 126593659870791,
-      "created": "2026-11-21T15:49:31.139Z",
-      "updated": "2026-11-21T19:45:50.303Z"
     },
     {
       "id": 2093459134,
@@ -470,6 +470,27 @@
         "updated": "2026-12-04T20:14:46.778Z"
       },
       {
+        "id": 2093813162,
+        "productId": 3734172733,
+        "name": "2x Coins Forever",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 703846173,
+          "name": "StudioMade",
+          "deprecatedId": 12005301883
+        },
+        "displayName": "2x Coins Forever",
+        "displayDescription": "Every coin you earn counts double, in every save, forever. Stacks with coin boosts.",
+        "displayIconImageAssetId": 126593659870791,
+        "created": "2026-11-21T15:49:31.139Z",
+        "updated": "2026-11-21T19:45:50.303Z"
+      },
+      {
         "id": 2108952409,
         "productId": 3739714613,
         "name": "360 FLAMETHROWER",
@@ -531,27 +552,6 @@
         "displayIconImageAssetId": 125537279433000,
         "created": "2026-11-21T15:49:51.588Z",
         "updated": "2026-11-26T14:01:33.575Z"
-      },
-      {
-        "id": 2093813162,
-        "productId": 3734172733,
-        "name": "2x Coins Forever",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 703846173,
-          "name": "StudioMade",
-          "deprecatedId": 12005301883
-        },
-        "displayName": "2x Coins Forever",
-        "displayDescription": "Every coin you earn counts double, in every save, forever. Stacks with coin boosts.",
-        "displayIconImageAssetId": 126593659870791,
-        "created": "2026-11-21T15:49:31.139Z",
-        "updated": "2026-11-21T19:45:50.303Z"
       },
       {
         "id": 2093459134,
