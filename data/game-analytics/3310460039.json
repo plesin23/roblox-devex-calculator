@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 3310460039,
-  "checked_at": "2026-12-06T13:30:13Z",
+  "checked_at": "2026-12-07T09:50:50Z",
   "chart_entry": {
     "universe_id": 3310460039,
     "name": "🚨BARRY'S PRISON RUN! (OBBY)",
-    "playing": 20858,
+    "playing": 11188,
     "root_place_id": 8712817601,
     "creator": "PlatinumFalls",
-    "visits": 4834583207,
+    "visits": 4836212239,
     "icon_url": "https://tr.rbxcdn.com/180DAY-a9a88dd3aa64379495cb5b18a8e62850/150/150/Image/Png/noFilter",
-    "rank_change": -2,
-    "rank": 92
+    "rank_change": null,
+    "rank": 94
   },
   "robloxGame": null,
   "secondary": {
@@ -30,47 +30,41 @@
       "maxPlayers": 12,
       "created": "2022-02-02T19:57:39.97Z",
       "updated": "2026-10-14T09:24:58.905Z",
-      "playing": 20858,
-      "visits": 4834589520,
-      "favorites": 105314997,
-      "likes": 416014,
-      "dislikes": 266859,
+      "playing": 11096,
+      "visits": 4836215458,
+      "favorites": 105316074,
+      "likes": 416228,
+      "dislikes": 266914,
       "likeRatio": 60.9,
       "peak": 21947,
       "peakAt": 1795965300,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24681,
-        "lowUsd": 9873,
-        "highUsd": 61703,
-        "monthlyRobux": 6495091,
-        "avgPlaying": 18572,
+        "monthlyUsd": 24568,
+        "lowUsd": 9827,
+        "highUsd": 61421,
+        "monthlyRobux": 6465369,
+        "avgPlaying": 19340,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9873,
-            "robux": 2598036,
+            "usd": 9827,
+            "robux": 2586148,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24681,
-            "robux": 6495091,
+            "usd": 24568,
+            "robux": 6465369,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61703,
-            "robux": 16237728,
+            "usd": 61421,
+            "robux": 16163424,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        13495,
-        12894,
-        9934,
-        10344,
-        10587,
-        11247,
         12070,
         12436,
         12850,
@@ -112,11 +106,17 @@
         18709,
         19452,
         20027,
-        20610
+        20610,
+        20763,
+        20827,
+        21556,
+        21504,
+        21577,
+        11045
       ],
       "url": "https://www.roblox.com/games/8712817601",
-      "change1h": 6.3,
-      "change24h": 0.6,
+      "change1h": null,
+      "change24h": -39.1,
       "updates": []
     }
   },
@@ -164,27 +164,6 @@
       "updated": "2026-08-05T04:05:55.098Z"
     },
     {
-      "id": 1604331342,
-      "productId": 3487268184,
-      "name": "MINI GUN!",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "MINI GUN!",
-      "displayDescription": "I'll be back!",
-      "displayIconImageAssetId": 129594032040595,
-      "created": "2025-11-28T15:40:31.011Z",
-      "updated": "2026-08-10T02:05:21.642Z"
-    },
-    {
       "id": 31046237,
       "productId": 1242687541,
       "name": "GOD BLASTER!",
@@ -227,6 +206,27 @@
       "updated": "2026-08-09T21:51:37.244Z"
     },
     {
+      "id": 1604331342,
+      "productId": 3487268184,
+      "name": "MINI GUN!",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "MINI GUN!",
+      "displayDescription": "I'll be back!",
+      "displayIconImageAssetId": 129594032040595,
+      "created": "2025-11-28T15:40:31.011Z",
+      "updated": "2026-08-10T02:05:21.642Z"
+    },
+    {
       "id": 1546879196,
       "productId": 3487266143,
       "name": "PLAYER VACUUM!",
@@ -248,27 +248,6 @@
       "updated": "2026-08-09T21:47:51.554Z"
     },
     {
-      "id": 1546491113,
-      "productId": 3487266861,
-      "name": "FLYING CARPET!",
-      "isForSale": true,
-      "price": 100,
-      "userBasePriceInRobux": 100,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "FLYING CARPET!",
-      "displayDescription": "Fly around with a friend with the Flying Carpet!",
-      "displayIconImageAssetId": 118673407842817,
-      "created": "2025-10-23T13:30:44.604Z",
-      "updated": "2026-08-09T21:45:37.226Z"
-    },
-    {
       "id": 31045758,
       "productId": 1242686652,
       "name": "JET PACK!",
@@ -288,6 +267,69 @@
       "displayIconImageAssetId": 82537239251799,
       "created": "2022-03-01T16:48:24.43Z",
       "updated": "2026-08-05T04:05:54.199Z"
+    },
+    {
+      "id": 31047138,
+      "productId": 1242688915,
+      "name": "GOD MODE!",
+      "isForSale": true,
+      "price": 170,
+      "userBasePriceInRobux": 170,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "GOD MODE!",
+      "displayDescription": "God Mode makes you Invincible to Guards and traps, Also Jump much higher and run much faster.",
+      "displayIconImageAssetId": 118800481808074,
+      "created": "2022-03-01T16:54:21.013Z",
+      "updated": "2026-08-05T04:05:54.92Z"
+    },
+    {
+      "id": 1549217267,
+      "productId": 3487267753,
+      "name": "BLACK HOLE!",
+      "isForSale": true,
+      "price": 500,
+      "userBasePriceInRobux": 500,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "BLACK HOLE!",
+      "displayDescription": "SCIENCE!",
+      "displayIconImageAssetId": 117051945671345,
+      "created": "2025-10-23T13:45:34.488Z",
+      "updated": "2026-08-09T22:00:37.237Z"
+    },
+    {
+      "id": 1546491113,
+      "productId": 3487266861,
+      "name": "FLYING CARPET!",
+      "isForSale": true,
+      "price": 100,
+      "userBasePriceInRobux": 100,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "FLYING CARPET!",
+      "displayDescription": "Fly around with a friend with the Flying Carpet!",
+      "displayIconImageAssetId": 118673407842817,
+      "created": "2025-10-23T13:30:44.604Z",
+      "updated": "2026-08-09T21:45:37.226Z"
     },
     {
       "id": 31046880,
@@ -332,12 +374,12 @@
       "updated": "2026-08-10T04:32:12.295Z"
     },
     {
-      "id": 31047138,
-      "productId": 1242688915,
-      "name": "GOD MODE!",
+      "id": 1549347238,
+      "productId": 3488040556,
+      "name": "SUPER FOOD ZOOKA!",
       "isForSale": true,
-      "price": 170,
-      "userBasePriceInRobux": 170,
+      "price": 100,
+      "userBasePriceInRobux": 100,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -346,11 +388,11 @@
         "name": "PlatinumFalls",
         "deprecatedId": 68816760
       },
-      "displayName": "GOD MODE!",
-      "displayDescription": "God Mode makes you Invincible to Guards and traps, Also Jump much higher and run much faster.",
-      "displayIconImageAssetId": 118800481808074,
-      "created": "2022-03-01T16:54:21.013Z",
-      "updated": "2026-08-05T04:05:54.92Z"
+      "displayName": "SUPER FOOD ZOOKA!",
+      "displayDescription": "FOOOOD!",
+      "displayIconImageAssetId": 77603300134647,
+      "created": "2025-10-23T13:26:03.186Z",
+      "updated": "2026-08-09T22:01:25.532Z"
     },
     {
       "id": 1546299162,
@@ -374,12 +416,12 @@
       "updated": "2026-08-09T21:44:40.097Z"
     },
     {
-      "id": 1549217267,
-      "productId": 3487267753,
-      "name": "BLACK HOLE!",
+      "id": 210303942,
+      "productId": 1584453682,
+      "name": "SKI BARRY!",
       "isForSale": true,
-      "price": 500,
-      "userBasePriceInRobux": 500,
+      "price": 50,
+      "userBasePriceInRobux": 50,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -388,11 +430,11 @@
         "name": "PlatinumFalls",
         "deprecatedId": 68816760
       },
-      "displayName": "BLACK HOLE!",
-      "displayDescription": "SCIENCE!",
-      "displayIconImageAssetId": 117051945671345,
-      "created": "2025-10-23T13:45:34.488Z",
-      "updated": "2026-08-09T22:00:37.237Z"
+      "displayName": "SKI BARRY!",
+      "displayDescription": "Become Ski Barry!",
+      "displayIconImageAssetId": 122905031093485,
+      "created": "2023-07-19T13:24:28.73Z",
+      "updated": "2026-08-06T06:48:49.029Z"
     },
     {
       "id": 675704565,
@@ -416,48 +458,6 @@
       "updated": "2026-08-06T19:47:24.271Z"
     },
     {
-      "id": 1549347238,
-      "productId": 3488040556,
-      "name": "SUPER FOOD ZOOKA!",
-      "isForSale": true,
-      "price": 100,
-      "userBasePriceInRobux": 100,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "SUPER FOOD ZOOKA!",
-      "displayDescription": "FOOOOD!",
-      "displayIconImageAssetId": 77603300134647,
-      "created": "2025-10-23T13:26:03.186Z",
-      "updated": "2026-08-09T22:01:25.532Z"
-    },
-    {
-      "id": 210303942,
-      "productId": 1584453682,
-      "name": "SKI BARRY!",
-      "isForSale": true,
-      "price": 50,
-      "userBasePriceInRobux": 50,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "SKI BARRY!",
-      "displayDescription": "Become Ski Barry!",
-      "displayIconImageAssetId": 122905031093485,
-      "created": "2023-07-19T13:24:28.73Z",
-      "updated": "2026-08-06T06:48:49.029Z"
-    },
-    {
       "id": 1545287355,
       "productId": 3487267343,
       "name": "OFFICER NUGGET!",
@@ -477,48 +477,6 @@
       "displayIconImageAssetId": 130191868197398,
       "created": "2025-10-23T13:36:47.22Z",
       "updated": "2026-08-09T21:39:39.299Z"
-    },
-    {
-      "id": 31045033,
-      "productId": 1242685568,
-      "name": "SPEED COLA!",
-      "isForSale": true,
-      "price": 50,
-      "userBasePriceInRobux": 50,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "SPEED COLA!",
-      "displayDescription": "Use this Power to run really fast.",
-      "displayIconImageAssetId": 122091519209192,
-      "created": "2022-03-01T16:45:16.98Z",
-      "updated": "2026-08-05T04:05:53.688Z"
-    },
-    {
-      "id": 1548321513,
-      "productId": 3487265356,
-      "name": "SUPER PUNCH 2000!",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "SUPER PUNCH 2000!",
-      "displayDescription": "Use this to blast away anyone who gets in your way!",
-      "displayIconImageAssetId": 84178673908695,
-      "created": "2025-10-23T13:11:02.9Z",
-      "updated": "2026-08-09T21:54:41.836Z"
     },
     {
       "id": 1548447557,
@@ -542,27 +500,6 @@
       "updated": "2026-08-09T21:55:38.815Z"
     },
     {
-      "id": 31045985,
-      "productId": 1242687076,
-      "name": "GRAPPLE GUN!",
-      "isForSale": true,
-      "price": 100,
-      "userBasePriceInRobux": 100,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "GRAPPLE GUN!",
-      "displayDescription": "Use the grapple gun to attach onto anything you click or tap towards.",
-      "displayIconImageAssetId": 117992138395189,
-      "created": "2022-03-01T16:49:22.897Z",
-      "updated": "2026-08-05T04:05:54.322Z"
-    },
-    {
       "id": 1548851436,
       "productId": 3487267532,
       "name": "MONSTER TROLLEY!",
@@ -584,6 +521,27 @@
       "updated": "2026-08-09T21:58:12.139Z"
     },
     {
+      "id": 31045033,
+      "productId": 1242685568,
+      "name": "SPEED COLA!",
+      "isForSale": true,
+      "price": 50,
+      "userBasePriceInRobux": 50,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "SPEED COLA!",
+      "displayDescription": "Use this Power to run really fast.",
+      "displayIconImageAssetId": 122091519209192,
+      "created": "2022-03-01T16:45:16.98Z",
+      "updated": "2026-08-05T04:05:53.688Z"
+    },
+    {
       "id": 31046530,
       "productId": 1242687951,
       "name": "TASER!",
@@ -603,6 +561,48 @@
       "displayIconImageAssetId": 126633949507254,
       "created": "2022-03-01T16:51:38.333Z",
       "updated": "2026-08-05T04:05:54.594Z"
+    },
+    {
+      "id": 31045985,
+      "productId": 1242687076,
+      "name": "GRAPPLE GUN!",
+      "isForSale": true,
+      "price": 100,
+      "userBasePriceInRobux": 100,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "GRAPPLE GUN!",
+      "displayDescription": "Use the grapple gun to attach onto anything you click or tap towards.",
+      "displayIconImageAssetId": 117992138395189,
+      "created": "2022-03-01T16:49:22.897Z",
+      "updated": "2026-08-05T04:05:54.322Z"
+    },
+    {
+      "id": 1548321513,
+      "productId": 3487265356,
+      "name": "SUPER PUNCH 2000!",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "SUPER PUNCH 2000!",
+      "displayDescription": "Use this to blast away anyone who gets in your way!",
+      "displayIconImageAssetId": 84178673908695,
+      "created": "2025-10-23T13:11:02.9Z",
+      "updated": "2026-08-09T21:54:41.836Z"
     },
     {
       "id": 31045381,
@@ -966,27 +966,6 @@
         "updated": "2026-08-05T04:05:55.098Z"
       },
       {
-        "id": 1604331342,
-        "productId": 3487268184,
-        "name": "MINI GUN!",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "MINI GUN!",
-        "displayDescription": "I'll be back!",
-        "displayIconImageAssetId": 129594032040595,
-        "created": "2025-11-28T15:40:31.011Z",
-        "updated": "2026-08-10T02:05:21.642Z"
-      },
-      {
         "id": 31046237,
         "productId": 1242687541,
         "name": "GOD BLASTER!",
@@ -1029,6 +1008,27 @@
         "updated": "2026-08-09T21:51:37.244Z"
       },
       {
+        "id": 1604331342,
+        "productId": 3487268184,
+        "name": "MINI GUN!",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "MINI GUN!",
+        "displayDescription": "I'll be back!",
+        "displayIconImageAssetId": 129594032040595,
+        "created": "2025-11-28T15:40:31.011Z",
+        "updated": "2026-08-10T02:05:21.642Z"
+      },
+      {
         "id": 1546879196,
         "productId": 3487266143,
         "name": "PLAYER VACUUM!",
@@ -1050,27 +1050,6 @@
         "updated": "2026-08-09T21:47:51.554Z"
       },
       {
-        "id": 1546491113,
-        "productId": 3487266861,
-        "name": "FLYING CARPET!",
-        "isForSale": true,
-        "price": 100,
-        "userBasePriceInRobux": 100,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "FLYING CARPET!",
-        "displayDescription": "Fly around with a friend with the Flying Carpet!",
-        "displayIconImageAssetId": 118673407842817,
-        "created": "2025-10-23T13:30:44.604Z",
-        "updated": "2026-08-09T21:45:37.226Z"
-      },
-      {
         "id": 31045758,
         "productId": 1242686652,
         "name": "JET PACK!",
@@ -1090,6 +1069,69 @@
         "displayIconImageAssetId": 82537239251799,
         "created": "2022-03-01T16:48:24.43Z",
         "updated": "2026-08-05T04:05:54.199Z"
+      },
+      {
+        "id": 31047138,
+        "productId": 1242688915,
+        "name": "GOD MODE!",
+        "isForSale": true,
+        "price": 170,
+        "userBasePriceInRobux": 170,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "GOD MODE!",
+        "displayDescription": "God Mode makes you Invincible to Guards and traps, Also Jump much higher and run much faster.",
+        "displayIconImageAssetId": 118800481808074,
+        "created": "2022-03-01T16:54:21.013Z",
+        "updated": "2026-08-05T04:05:54.92Z"
+      },
+      {
+        "id": 1549217267,
+        "productId": 3487267753,
+        "name": "BLACK HOLE!",
+        "isForSale": true,
+        "price": 500,
+        "userBasePriceInRobux": 500,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "BLACK HOLE!",
+        "displayDescription": "SCIENCE!",
+        "displayIconImageAssetId": 117051945671345,
+        "created": "2025-10-23T13:45:34.488Z",
+        "updated": "2026-08-09T22:00:37.237Z"
+      },
+      {
+        "id": 1546491113,
+        "productId": 3487266861,
+        "name": "FLYING CARPET!",
+        "isForSale": true,
+        "price": 100,
+        "userBasePriceInRobux": 100,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "FLYING CARPET!",
+        "displayDescription": "Fly around with a friend with the Flying Carpet!",
+        "displayIconImageAssetId": 118673407842817,
+        "created": "2025-10-23T13:30:44.604Z",
+        "updated": "2026-08-09T21:45:37.226Z"
       },
       {
         "id": 31046880,
@@ -1134,12 +1176,12 @@
         "updated": "2026-08-10T04:32:12.295Z"
       },
       {
-        "id": 31047138,
-        "productId": 1242688915,
-        "name": "GOD MODE!",
+        "id": 1549347238,
+        "productId": 3488040556,
+        "name": "SUPER FOOD ZOOKA!",
         "isForSale": true,
-        "price": 170,
-        "userBasePriceInRobux": 170,
+        "price": 100,
+        "userBasePriceInRobux": 100,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1148,11 +1190,11 @@
           "name": "PlatinumFalls",
           "deprecatedId": 68816760
         },
-        "displayName": "GOD MODE!",
-        "displayDescription": "God Mode makes you Invincible to Guards and traps, Also Jump much higher and run much faster.",
-        "displayIconImageAssetId": 118800481808074,
-        "created": "2022-03-01T16:54:21.013Z",
-        "updated": "2026-08-05T04:05:54.92Z"
+        "displayName": "SUPER FOOD ZOOKA!",
+        "displayDescription": "FOOOOD!",
+        "displayIconImageAssetId": 77603300134647,
+        "created": "2025-10-23T13:26:03.186Z",
+        "updated": "2026-08-09T22:01:25.532Z"
       },
       {
         "id": 1546299162,
@@ -1176,12 +1218,12 @@
         "updated": "2026-08-09T21:44:40.097Z"
       },
       {
-        "id": 1549217267,
-        "productId": 3487267753,
-        "name": "BLACK HOLE!",
+        "id": 210303942,
+        "productId": 1584453682,
+        "name": "SKI BARRY!",
         "isForSale": true,
-        "price": 500,
-        "userBasePriceInRobux": 500,
+        "price": 50,
+        "userBasePriceInRobux": 50,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1190,11 +1232,11 @@
           "name": "PlatinumFalls",
           "deprecatedId": 68816760
         },
-        "displayName": "BLACK HOLE!",
-        "displayDescription": "SCIENCE!",
-        "displayIconImageAssetId": 117051945671345,
-        "created": "2025-10-23T13:45:34.488Z",
-        "updated": "2026-08-09T22:00:37.237Z"
+        "displayName": "SKI BARRY!",
+        "displayDescription": "Become Ski Barry!",
+        "displayIconImageAssetId": 122905031093485,
+        "created": "2023-07-19T13:24:28.73Z",
+        "updated": "2026-08-06T06:48:49.029Z"
       },
       {
         "id": 675704565,
@@ -1218,48 +1260,6 @@
         "updated": "2026-08-06T19:47:24.271Z"
       },
       {
-        "id": 1549347238,
-        "productId": 3488040556,
-        "name": "SUPER FOOD ZOOKA!",
-        "isForSale": true,
-        "price": 100,
-        "userBasePriceInRobux": 100,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "SUPER FOOD ZOOKA!",
-        "displayDescription": "FOOOOD!",
-        "displayIconImageAssetId": 77603300134647,
-        "created": "2025-10-23T13:26:03.186Z",
-        "updated": "2026-08-09T22:01:25.532Z"
-      },
-      {
-        "id": 210303942,
-        "productId": 1584453682,
-        "name": "SKI BARRY!",
-        "isForSale": true,
-        "price": 50,
-        "userBasePriceInRobux": 50,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "SKI BARRY!",
-        "displayDescription": "Become Ski Barry!",
-        "displayIconImageAssetId": 122905031093485,
-        "created": "2023-07-19T13:24:28.73Z",
-        "updated": "2026-08-06T06:48:49.029Z"
-      },
-      {
         "id": 1545287355,
         "productId": 3487267343,
         "name": "OFFICER NUGGET!",
@@ -1279,48 +1279,6 @@
         "displayIconImageAssetId": 130191868197398,
         "created": "2025-10-23T13:36:47.22Z",
         "updated": "2026-08-09T21:39:39.299Z"
-      },
-      {
-        "id": 31045033,
-        "productId": 1242685568,
-        "name": "SPEED COLA!",
-        "isForSale": true,
-        "price": 50,
-        "userBasePriceInRobux": 50,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "SPEED COLA!",
-        "displayDescription": "Use this Power to run really fast.",
-        "displayIconImageAssetId": 122091519209192,
-        "created": "2022-03-01T16:45:16.98Z",
-        "updated": "2026-08-05T04:05:53.688Z"
-      },
-      {
-        "id": 1548321513,
-        "productId": 3487265356,
-        "name": "SUPER PUNCH 2000!",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "SUPER PUNCH 2000!",
-        "displayDescription": "Use this to blast away anyone who gets in your way!",
-        "displayIconImageAssetId": 84178673908695,
-        "created": "2025-10-23T13:11:02.9Z",
-        "updated": "2026-08-09T21:54:41.836Z"
       },
       {
         "id": 1548447557,
@@ -1344,27 +1302,6 @@
         "updated": "2026-08-09T21:55:38.815Z"
       },
       {
-        "id": 31045985,
-        "productId": 1242687076,
-        "name": "GRAPPLE GUN!",
-        "isForSale": true,
-        "price": 100,
-        "userBasePriceInRobux": 100,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "GRAPPLE GUN!",
-        "displayDescription": "Use the grapple gun to attach onto anything you click or tap towards.",
-        "displayIconImageAssetId": 117992138395189,
-        "created": "2022-03-01T16:49:22.897Z",
-        "updated": "2026-08-05T04:05:54.322Z"
-      },
-      {
         "id": 1548851436,
         "productId": 3487267532,
         "name": "MONSTER TROLLEY!",
@@ -1386,6 +1323,27 @@
         "updated": "2026-08-09T21:58:12.139Z"
       },
       {
+        "id": 31045033,
+        "productId": 1242685568,
+        "name": "SPEED COLA!",
+        "isForSale": true,
+        "price": 50,
+        "userBasePriceInRobux": 50,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "SPEED COLA!",
+        "displayDescription": "Use this Power to run really fast.",
+        "displayIconImageAssetId": 122091519209192,
+        "created": "2022-03-01T16:45:16.98Z",
+        "updated": "2026-08-05T04:05:53.688Z"
+      },
+      {
         "id": 31046530,
         "productId": 1242687951,
         "name": "TASER!",
@@ -1405,6 +1363,48 @@
         "displayIconImageAssetId": 126633949507254,
         "created": "2022-03-01T16:51:38.333Z",
         "updated": "2026-08-05T04:05:54.594Z"
+      },
+      {
+        "id": 31045985,
+        "productId": 1242687076,
+        "name": "GRAPPLE GUN!",
+        "isForSale": true,
+        "price": 100,
+        "userBasePriceInRobux": 100,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "GRAPPLE GUN!",
+        "displayDescription": "Use the grapple gun to attach onto anything you click or tap towards.",
+        "displayIconImageAssetId": 117992138395189,
+        "created": "2022-03-01T16:49:22.897Z",
+        "updated": "2026-08-05T04:05:54.322Z"
+      },
+      {
+        "id": 1548321513,
+        "productId": 3487265356,
+        "name": "SUPER PUNCH 2000!",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "SUPER PUNCH 2000!",
+        "displayDescription": "Use this to blast away anyone who gets in your way!",
+        "displayIconImageAssetId": 84178673908695,
+        "created": "2025-10-23T13:11:02.9Z",
+        "updated": "2026-08-09T21:54:41.836Z"
       },
       {
         "id": 31045381,
