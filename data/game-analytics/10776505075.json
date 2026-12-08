@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10776505075,
-  "checked_at": "2026-12-08T17:30:03Z",
+  "checked_at": "2026-12-08T19:29:59Z",
   "chart_entry": {
     "universe_id": 10776505075,
     "name": "Build an AI",
-    "playing": 30932,
+    "playing": 29621,
     "root_place_id": 125668991074299,
-    "creator": "dog go brrrrr",
-    "visits": 2828982,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cebde174f8b990c8b18995450fc47b24/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 14
@@ -29,22 +29,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cebde174f8b990c8b18995450fc47b24/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-14T03:20:32.835Z",
-      "updated": "2026-12-08T15:36:38.055Z",
-      "playing": 30927,
-      "visits": 2830486,
-      "favorites": 22561,
-      "likes": 6310,
-      "dislikes": 881,
-      "likeRatio": 87.7,
-      "peak": 31000,
-      "peakAt": 1796748300,
+      "updated": "2026-12-08T18:01:27.268Z",
+      "playing": 29663,
+      "visits": 2957846,
+      "favorites": 23485,
+      "likes": 6539,
+      "dislikes": 924,
+      "likeRatio": 87.6,
+      "peak": 31003,
+      "peakAt": 1796751900,
       "trackedSince": 1796499900,
       "estRevenue": {
         "monthlyUsd": 24910,
         "lowUsd": 9964,
         "highUsd": 62276,
         "monthlyRobux": 6555328,
-        "avgPlaying": 19043,
+        "avgPlaying": 19913,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        22627,
-        22502,
-        22257,
-        21775,
         21160,
         20219,
         19597,
@@ -112,18 +108,29 @@
         29795,
         30262,
         31000,
-        30950
+        30950,
+        31003,
+        30895,
+        30522,
+        29925
       ],
       "url": "https://www.roblox.com/games/125668991074299",
-      "change1h": 0.7,
+      "change1h": -3.4,
       "change24h": 37.1,
       "updates": [
+        {
+          "ts": 1796752800,
+          "playing": 30970,
+          "before": 30203,
+          "after": 30387,
+          "pct": 0.6
+        },
         {
           "ts": 1796741100,
           "playing": 28491,
           "before": 24910,
-          "after": 30076,
-          "pct": 20.7
+          "after": 30203,
+          "pct": 21.2
         },
         {
           "ts": 1796728500,
@@ -180,13 +187,6 @@
           "before": 24455,
           "after": 20801,
           "pct": -14.9
-        },
-        {
-          "ts": 1796574600,
-          "playing": 23917,
-          "before": 21928,
-          "after": 24412,
-          "pct": 11.3
         }
       ]
     }

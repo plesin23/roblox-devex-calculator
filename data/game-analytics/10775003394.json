@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10775003394,
-  "checked_at": "2026-12-08T17:32:38Z",
+  "checked_at": "2026-12-08T19:32:47Z",
   "chart_entry": {
     "universe_id": 10775003394,
     "name": "[BETA!] Bed Brawl  🛌",
-    "playing": 7729,
+    "playing": 6624,
     "root_place_id": 88731063470782,
-    "creator": "Starium Games",
-    "visits": 8807391,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-54951f0bb2f36cde4abfa8f1acb2df41/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 36
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-54951f0bb2f36cde4abfa8f1acb2df41/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-06T19:46:16.827Z",
-      "updated": "2026-12-08T11:29:32.816Z",
-      "playing": 7816,
-      "visits": 8816138,
-      "favorites": 82352,
-      "likes": 3671,
-      "dislikes": 570,
-      "likeRatio": 86.6,
+      "updated": "2026-12-08T19:08:33.712Z",
+      "playing": 6430,
+      "visits": 9069006,
+      "favorites": 84082,
+      "likes": 3790,
+      "dislikes": 583,
+      "likeRatio": 86.7,
       "peak": 8648,
       "peakAt": 1796569200,
       "trackedSince": 1796241600,
@@ -44,7 +44,7 @@
         "lowUsd": 9964,
         "highUsd": 62276,
         "monthlyRobux": 6555328,
-        "avgPlaying": 5327,
+        "avgPlaying": 5319,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        7724,
-        7509,
-        7233,
-        6700,
         6307,
         5769,
         5087,
@@ -112,12 +108,23 @@
         7764,
         7800,
         7895,
-        7794
+        7794,
+        7761,
+        7504,
+        7113,
+        6560
       ],
       "url": "https://www.roblox.com/games/88731063470782",
-      "change1h": 0.2,
-      "change24h": -0.5,
+      "change1h": -14.3,
+      "change24h": -4,
       "updates": [
+        {
+          "ts": 1796757300,
+          "playing": 6739,
+          "before": 7680,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796730300,
           "playing": 5851,
@@ -180,13 +187,6 @@
           "before": 4611,
           "after": 4025,
           "pct": -12.7
-        },
-        {
-          "ts": 1796509800,
-          "playing": 5210,
-          "before": 5586,
-          "after": 4890,
-          "pct": -12.5
         }
       ]
     }
@@ -218,8 +218,8 @@
       "productId": 3729738827,
       "name": "VIP",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -232,7 +232,7 @@
       "displayDescription": "A [VIP] tag in chat, the Gold Trail, 1.5x coins from every reward and +15% coins and pass XP while AFK.",
       "displayIconImageAssetId": 109850719607833,
       "created": "2026-11-08T17:47:49.959Z",
-      "updated": "2026-11-08T18:34:09.83Z"
+      "updated": "2026-12-08T19:11:27.919Z"
     },
     {
       "id": 2074576303,
@@ -256,27 +256,6 @@
       "updated": "2026-11-08T17:47:48.857Z"
     },
     {
-      "id": 2099036457,
-      "productId": 3737874041,
-      "name": "+100 Starter Gold",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 36061010,
-        "name": "Starium Games",
-        "deprecatedId": 8593526552
-      },
-      "displayName": "+100 Starter Gold",
-      "displayDescription": "Start every solo bot match with 100 Gold for instant rush builds! Solo bot matches only (never active vs real players).",
-      "displayIconImageAssetId": 97168268290844,
-      "created": "2026-11-30T20:34:30.05Z",
-      "updated": "2026-11-30T20:34:30.05Z"
-    },
-    {
       "id": 2076094281,
       "productId": 3729751220,
       "name": "2x Coins",
@@ -296,6 +275,27 @@
       "displayIconImageAssetId": 138661992361810,
       "created": "2026-11-08T18:33:31.739Z",
       "updated": "2026-11-08T18:33:31.739Z"
+    },
+    {
+      "id": 2099036457,
+      "productId": 3737874041,
+      "name": "+100 Starter Gold",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 36061010,
+        "name": "Starium Games",
+        "deprecatedId": 8593526552
+      },
+      "displayName": "+100 Starter Gold",
+      "displayDescription": "Start every solo bot match with 100 Gold for instant rush builds! Solo bot matches only (never active vs real players).",
+      "displayIconImageAssetId": 97168268290844,
+      "created": "2026-11-30T20:34:30.05Z",
+      "updated": "2026-12-08T19:11:27.608Z"
     }
   ],
   "errors": [],
@@ -327,8 +327,8 @@
         "productId": 3729738827,
         "name": "VIP",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -341,7 +341,7 @@
         "displayDescription": "A [VIP] tag in chat, the Gold Trail, 1.5x coins from every reward and +15% coins and pass XP while AFK.",
         "displayIconImageAssetId": 109850719607833,
         "created": "2026-11-08T17:47:49.959Z",
-        "updated": "2026-11-08T18:34:09.83Z"
+        "updated": "2026-12-08T19:11:27.919Z"
       },
       {
         "id": 2074576303,
@@ -365,27 +365,6 @@
         "updated": "2026-11-08T17:47:48.857Z"
       },
       {
-        "id": 2099036457,
-        "productId": 3737874041,
-        "name": "+100 Starter Gold",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 36061010,
-          "name": "Starium Games",
-          "deprecatedId": 8593526552
-        },
-        "displayName": "+100 Starter Gold",
-        "displayDescription": "Start every solo bot match with 100 Gold for instant rush builds! Solo bot matches only (never active vs real players).",
-        "displayIconImageAssetId": 97168268290844,
-        "created": "2026-11-30T20:34:30.05Z",
-        "updated": "2026-11-30T20:34:30.05Z"
-      },
-      {
         "id": 2076094281,
         "productId": 3729751220,
         "name": "2x Coins",
@@ -405,6 +384,27 @@
         "displayIconImageAssetId": 138661992361810,
         "created": "2026-11-08T18:33:31.739Z",
         "updated": "2026-11-08T18:33:31.739Z"
+      },
+      {
+        "id": 2099036457,
+        "productId": 3737874041,
+        "name": "+100 Starter Gold",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 36061010,
+          "name": "Starium Games",
+          "deprecatedId": 8593526552
+        },
+        "displayName": "+100 Starter Gold",
+        "displayDescription": "Start every solo bot match with 100 Gold for instant rush builds! Solo bot matches only (never active vs real players).",
+        "displayIconImageAssetId": 97168268290844,
+        "created": "2026-11-30T20:34:30.05Z",
+        "updated": "2026-12-08T19:11:27.608Z"
       }
     ],
     "nextPageToken": ""

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10090256806,
-  "checked_at": "2026-12-08T17:31:36Z",
+  "checked_at": "2026-12-08T19:31:39Z",
   "chart_entry": {
     "universe_id": 10090256806,
     "name": "TTK Testing [INFECTED]",
-    "playing": 5113,
+    "playing": 4708,
     "root_place_id": 120189115846709,
-    "creator": "Sable Digital",
-    "visits": 89903140,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-36e65fe1867b614faf7b507c2dfbe3ff/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 7
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-36e65fe1867b614faf7b507c2dfbe3ff/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-04-27T03:09:10.77Z",
-      "updated": "2026-12-08T14:31:12.847Z",
-      "playing": 5153,
-      "visits": 89903986,
-      "favorites": 969228,
-      "likes": 269603,
-      "dislikes": 27721,
+      "updated": "2026-12-08T19:29:03.112Z",
+      "playing": 4648,
+      "visits": 89966629,
+      "favorites": 969530,
+      "likes": 269698,
+      "dislikes": 27733,
       "likeRatio": 90.7,
       "peak": 13062,
       "peakAt": 1796430074,
@@ -44,7 +44,7 @@
         "lowUsd": 9964,
         "highUsd": 62276,
         "monthlyRobux": 6555328,
-        "avgPlaying": 4698,
+        "avgPlaying": 4382,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        10560,
-        10687,
-        10297,
-        10261,
         10072,
         7334,
         5659,
@@ -112,18 +108,29 @@
         5265,
         5197,
         5293,
-        5153
+        5153,
+        5120,
+        4979,
+        4950,
+        4648
       ],
       "url": "https://www.roblox.com/games/120189115846709",
-      "change1h": -0.8,
-      "change24h": -50,
+      "change1h": -6.6,
+      "change24h": -17.9,
       "updates": [
+        {
+          "ts": 1796758200,
+          "playing": 4648,
+          "before": 5092,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796741100,
           "playing": 5235,
           "before": 4811,
-          "after": 5182,
-          "pct": 7.7
+          "after": 5185,
+          "pct": 7.8
         },
         {
           "ts": 1796702400,
@@ -180,13 +187,6 @@
           "before": 3640,
           "after": 3414,
           "pct": -6.2
-        },
-        {
-          "ts": 1796400900,
-          "playing": 3580,
-          "before": 3290,
-          "after": 3640,
-          "pct": 10.7
         }
       ]
     }
