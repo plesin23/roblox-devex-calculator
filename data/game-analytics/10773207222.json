@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10773207222,
-  "checked_at": "2026-12-08T22:26:08Z",
+  "checked_at": "2026-12-08T23:31:27Z",
   "chart_entry": {
     "universe_id": 10773207222,
     "name": "[RP/AI] Fallujah, Iraq 2028",
-    "playing": 1560,
+    "playing": 1526,
     "root_place_id": 102766198473796,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-701d6e7f5b38e74ea3ca3d5f978ae3b1/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 60
+    "rank_change": 1,
+    "rank": 59
   },
   "robloxGame": null,
   "secondary": {
@@ -29,99 +29,79 @@
       "icon": "https://tr.rbxcdn.com/180DAY-701d6e7f5b38e74ea3ca3d5f978ae3b1/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-27T00:21:41.08Z",
-      "updated": "2026-12-08T22:24:47.524Z",
-      "playing": 1507,
-      "visits": 748888,
-      "favorites": 13582,
-      "likes": 2658,
-      "dislikes": 767,
-      "likeRatio": 77.6,
+      "updated": "2026-12-08T23:22:37.316Z",
+      "playing": 1611,
+      "visits": 756462,
+      "favorites": 13770,
+      "likes": 2689,
+      "dislikes": 780,
+      "likeRatio": 77.5,
       "peak": 1703,
       "peakAt": 1796747400,
       "trackedSince": 1796722200,
       "estRevenue": {
-        "monthlyUsd": 13909,
-        "lowUsd": 5564,
-        "highUsd": 34773,
-        "monthlyRobux": 3660340,
-        "avgPlaying": 1512,
+        "monthlyUsd": 13870,
+        "lowUsd": 5548,
+        "highUsd": 34674,
+        "monthlyRobux": 3649880,
+        "avgPlaying": 1508,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 5564,
-            "robux": 1464136,
+            "usd": 5548,
+            "robux": 1459952,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 13909,
-            "robux": 3660340,
+            "usd": 13870,
+            "robux": 3649880,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 34773,
-            "robux": 9150850,
+            "usd": 34674,
+            "robux": 9124699,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
         1234,
-        1097,
         1218,
-        1286,
         1237,
-        1366,
         1403,
-        1428,
         1330,
-        1526,
         1551,
-        1598,
         1378,
-        1592,
         1643,
-        1652,
         1467,
-        1564,
         1618,
-        1684,
         1563,
-        1587,
         1703,
-        1679,
         1526,
-        1651,
         1689,
-        1683,
         1533,
-        1606,
         1632,
-        1621,
         1482,
-        1648,
         1626,
-        1627,
         1442,
-        1544,
         1574,
-        1548,
         1396,
-        1590,
         1576,
-        1527,
         1414,
-        1522
+        1487,
+        1348,
+        1611
       ],
       "url": "https://www.roblox.com/games/102766198473796",
-      "change1h": -4.4,
+      "change1h": 8.3,
       "change24h": null,
       "updates": [
         {
           "ts": 1796761800,
           "playing": 1574,
           "before": 1594,
-          "after": 1510,
-          "pct": -5.3
+          "after": 1493,
+          "pct": -6.3
         },
         {
           "ts": 1796750100,
@@ -170,27 +150,6 @@
       "updated": "2026-12-04T09:58:48.454Z"
     },
     {
-      "id": 2074719933,
-      "productId": 3729459349,
-      "name": "75th Ranger Regiment",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 551630942,
-        "name": "Blackout Interactive (BLKT)",
-        "deprecatedId": 12015880174
-      },
-      "displayName": "75th Ranger Regiment",
-      "displayDescription": "Rangers Lead the Way. Unlocks the 75th Ranger Regiment: Ranger, Ranger Medic, automatic rifleman, marksman, team leader, AT-4 and Javelin gunners and the JTAC forward observer.",
-      "displayIconImageAssetId": 121364083516061,
-      "created": "2026-11-07T19:43:53.478Z",
-      "updated": "2026-12-04T09:58:46.813Z"
-    },
-    {
       "id": 2075325807,
       "productId": 3729459007,
       "name": "Armored (1-64 Armor)",
@@ -210,6 +169,27 @@
       "displayIconImageAssetId": 78481454565934,
       "created": "2026-11-07T19:42:50.682Z",
       "updated": "2026-12-04T09:58:50.098Z"
+    },
+    {
+      "id": 2074719933,
+      "productId": 3729459349,
+      "name": "75th Ranger Regiment",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 551630942,
+        "name": "Blackout Interactive (BLKT)",
+        "deprecatedId": 12015880174
+      },
+      "displayName": "75th Ranger Regiment",
+      "displayDescription": "Rangers Lead the Way. Unlocks the 75th Ranger Regiment: Ranger, Ranger Medic, automatic rifleman, marksman, team leader, AT-4 and Javelin gunners and the JTAC forward observer.",
+      "displayIconImageAssetId": 121364083516061,
+      "created": "2026-11-07T19:43:53.478Z",
+      "updated": "2026-12-04T09:58:46.813Z"
     },
     {
       "id": 2074743852,
@@ -342,27 +322,6 @@
         "updated": "2026-12-04T09:58:48.454Z"
       },
       {
-        "id": 2074719933,
-        "productId": 3729459349,
-        "name": "75th Ranger Regiment",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 551630942,
-          "name": "Blackout Interactive (BLKT)",
-          "deprecatedId": 12015880174
-        },
-        "displayName": "75th Ranger Regiment",
-        "displayDescription": "Rangers Lead the Way. Unlocks the 75th Ranger Regiment: Ranger, Ranger Medic, automatic rifleman, marksman, team leader, AT-4 and Javelin gunners and the JTAC forward observer.",
-        "displayIconImageAssetId": 121364083516061,
-        "created": "2026-11-07T19:43:53.478Z",
-        "updated": "2026-12-04T09:58:46.813Z"
-      },
-      {
         "id": 2075325807,
         "productId": 3729459007,
         "name": "Armored (1-64 Armor)",
@@ -382,6 +341,27 @@
         "displayIconImageAssetId": 78481454565934,
         "created": "2026-11-07T19:42:50.682Z",
         "updated": "2026-12-04T09:58:50.098Z"
+      },
+      {
+        "id": 2074719933,
+        "productId": 3729459349,
+        "name": "75th Ranger Regiment",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 551630942,
+          "name": "Blackout Interactive (BLKT)",
+          "deprecatedId": 12015880174
+        },
+        "displayName": "75th Ranger Regiment",
+        "displayDescription": "Rangers Lead the Way. Unlocks the 75th Ranger Regiment: Ranger, Ranger Medic, automatic rifleman, marksman, team leader, AT-4 and Javelin gunners and the JTAC forward observer.",
+        "displayIconImageAssetId": 121364083516061,
+        "created": "2026-11-07T19:43:53.478Z",
+        "updated": "2026-12-04T09:58:46.813Z"
       },
       {
         "id": 2074743852,

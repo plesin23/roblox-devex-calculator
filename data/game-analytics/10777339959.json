@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10777339959,
-  "checked_at": "2026-12-08T22:23:59Z",
+  "checked_at": "2026-12-08T23:28:52Z",
   "chart_entry": {
     "universe_id": 10777339959,
     "name": "🌳 Build Outdoor Houses!",
-    "playing": 15406,
+    "playing": 18428,
     "root_place_id": 132267442422228,
-    "creator": "Looping Rooms LLC",
-    "visits": 32385033,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-b878ab06f4adc72f0187e288492031c5/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 23
@@ -30,41 +30,39 @@
       "maxPlayers": 12,
       "created": "2026-11-17T13:05:55.2Z",
       "updated": "2026-12-06T14:26:03.301Z",
-      "playing": 15456,
-      "visits": 32389659,
-      "favorites": 47282,
-      "likes": 5203,
-      "dislikes": 1830,
-      "likeRatio": 74,
+      "playing": 18231,
+      "visits": 32581661,
+      "favorites": 47767,
+      "likes": 5262,
+      "dislikes": 1844,
+      "likeRatio": 74.1,
       "peak": 52341,
       "peakAt": 1796481900,
       "trackedSince": 1796114700,
       "estRevenue": {
-        "monthlyUsd": 28453,
-        "lowUsd": 17072,
-        "highUsd": 45524,
-        "monthlyRobux": 7487572,
-        "avgPlaying": 15491,
+        "monthlyUsd": 28603,
+        "lowUsd": 17162,
+        "highUsd": 45764,
+        "monthlyRobux": 7526994,
+        "avgPlaying": 15367,
         "basis": "Top Earning chart",
-        "earningRank": 415,
+        "earningRank": 413,
         "tiers": {
           "low": {
-            "usd": 17072,
-            "robux": 4492543
+            "usd": 17162,
+            "robux": 4516197
           },
           "typical": {
-            "usd": 28453,
-            "robux": 7487572
+            "usd": 28603,
+            "robux": 7526994
           },
           "high": {
-            "usd": 45524,
-            "robux": 11980115
+            "usd": 45764,
+            "robux": 12043191
           }
         }
       },
       "spark": [
-        17802,
-        21345,
         19597,
         13621,
         11804,
@@ -110,11 +108,13 @@
         16011,
         15226,
         14866,
-        15128
+        15128,
+        16061,
+        18419
       ],
       "url": "https://www.roblox.com/games/132267442422228",
-      "change1h": 1.1,
-      "change24h": -9.6,
+      "change1h": 17.3,
+      "change24h": -15.5,
       "updates": [
         {
           "ts": 1796567400,
@@ -189,8 +189,516 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: <urlopen error [Errno 104] Connection reset by peer>"
-  ]
+  "passes": [
+    {
+      "id": 2099437998,
+      "productId": 3737297662,
+      "name": "Infinite Storage",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "Infinite Storage",
+      "displayDescription": "Grab everything from the pile in one go - no more trips back!",
+      "displayIconImageAssetId": 89260882859183,
+      "created": "2026-11-28T13:14:38.011Z",
+      "updated": "2026-12-01T17:37:08.677Z"
+    },
+    {
+      "id": 2099125976,
+      "productId": 3737297640,
+      "name": "OP Drill",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "OP Drill",
+      "displayDescription": "Your drill digs 3x more and 50% wider - and glows gold! Yours forever, on every house.",
+      "displayIconImageAssetId": 108355048807794,
+      "created": "2026-11-28T13:14:31.34Z",
+      "updated": "2026-12-03T18:51:29.254Z"
+    },
+    {
+      "id": 2111094764,
+      "productId": 3739491897,
+      "name": "Capybara Pet ",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "Capybara Pet ",
+      "displayDescription": "",
+      "displayIconImageAssetId": 93565105195818,
+      "created": "2026-12-04T11:58:03.82Z",
+      "updated": "2026-12-04T11:58:18.555Z"
+    },
+    {
+      "id": 2099653832,
+      "productId": 3737297644,
+      "name": "OP Tools",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "OP Tools",
+      "displayDescription": "Your trowel, pickaxe and chisel work 3x faster and 50% wider - and glow gold!",
+      "displayIconImageAssetId": 121414918230610,
+      "created": "2026-11-28T13:14:33.002Z",
+      "updated": "2026-12-04T12:24:16.098Z"
+    },
+    {
+      "id": 2104372669,
+      "productId": 3738138904,
+      "name": "Builder Pack",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "Builder Pack",
+      "displayDescription": "Infinite Storage + OP Drill + OP Trowel in one pack - the three best time-savers for less!",
+      "displayIconImageAssetId": 126947230372346,
+      "created": "2026-12-01T17:06:04.615Z",
+      "updated": "2026-12-03T17:29:37.171Z"
+    },
+    {
+      "id": 2101901751,
+      "productId": 3736584284,
+      "name": "Fast Builder",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "Fast Builder",
+      "displayDescription": "Dig, chop and paint 25% faster on every house you build.",
+      "displayIconImageAssetId": 75198939376801,
+      "created": "2026-11-26T15:37:00.392Z",
+      "updated": "2026-12-01T17:37:04.634Z"
+    },
+    {
+      "id": 2098543898,
+      "productId": 3737297650,
+      "name": "OP Roller",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "OP Roller",
+      "displayDescription": "Your paint roller and brush paint 3x faster and 50% wider - and glow gold!",
+      "displayIconImageAssetId": 112413155257967,
+      "created": "2026-11-28T13:14:34.676Z",
+      "updated": "2026-12-01T17:37:07.049Z"
+    },
+    {
+      "id": 2100078699,
+      "productId": 3736584256,
+      "name": "2x Cash",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "2x Cash",
+      "displayDescription": "Earn DOUBLE cash from everything you dig, chop, paint and build - forever!",
+      "displayIconImageAssetId": 106520434640686,
+      "created": "2026-11-26T15:36:56.87Z",
+      "updated": "2026-12-01T17:37:02.924Z"
+    },
+    {
+      "id": 2098980505,
+      "productId": 3736584269,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "VIP",
+      "displayDescription": "A shiny gold VIP tag over your head, plus 20% extra cash from everything you build.",
+      "displayIconImageAssetId": 110535604446517,
+      "created": "2026-11-26T15:36:58.633Z",
+      "updated": "2026-12-01T17:37:03.811Z"
+    },
+    {
+      "id": 2102143018,
+      "productId": 3737297654,
+      "name": "OP Axe",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "OP Axe",
+      "displayDescription": "Your axe and drawknife chop 3x faster - and glow gold!",
+      "displayIconImageAssetId": 130652352647775,
+      "created": "2026-11-28T13:14:36.348Z",
+      "updated": "2026-12-01T17:37:07.877Z"
+    },
+    {
+      "id": 2099893902,
+      "productId": 3737297677,
+      "name": "Speed Runner",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "Speed Runner",
+      "displayDescription": "Run 35% faster everywhere, forever.",
+      "displayIconImageAssetId": 100683131457066,
+      "created": "2026-11-28T13:14:41.35Z",
+      "updated": "2026-12-01T17:37:10.276Z"
+    },
+    {
+      "id": 2102190962,
+      "productId": 3737297670,
+      "name": "Lucky Finder",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "Lucky Finder",
+      "displayDescription": "3x the chance of lucky finds and golden pieces while you build. Lucky find, each hit: digging 2.5% to 7.5%, chopping 1.5% to 4.5%. A lucky find is an Old Coin 50%, Arrowhead 26%, Amber Stone 14%, Gold Nugget 7% or Ancient Relic 3%. Golden piece, each piece you place: 2-3% to 6-9%. Rainbow piece: 0-0.8% to 0-2.4% (it depends on the step).",
+      "displayIconImageAssetId": 120583541233323,
+      "created": "2026-11-28T13:14:39.701Z",
+      "updated": "2026-12-02T13:59:16.873Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2099437998,
+        "productId": 3737297662,
+        "name": "Infinite Storage",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "Infinite Storage",
+        "displayDescription": "Grab everything from the pile in one go - no more trips back!",
+        "displayIconImageAssetId": 89260882859183,
+        "created": "2026-11-28T13:14:38.011Z",
+        "updated": "2026-12-01T17:37:08.677Z"
+      },
+      {
+        "id": 2099125976,
+        "productId": 3737297640,
+        "name": "OP Drill",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "OP Drill",
+        "displayDescription": "Your drill digs 3x more and 50% wider - and glows gold! Yours forever, on every house.",
+        "displayIconImageAssetId": 108355048807794,
+        "created": "2026-11-28T13:14:31.34Z",
+        "updated": "2026-12-03T18:51:29.254Z"
+      },
+      {
+        "id": 2111094764,
+        "productId": 3739491897,
+        "name": "Capybara Pet ",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "Capybara Pet ",
+        "displayDescription": "",
+        "displayIconImageAssetId": 93565105195818,
+        "created": "2026-12-04T11:58:03.82Z",
+        "updated": "2026-12-04T11:58:18.555Z"
+      },
+      {
+        "id": 2099653832,
+        "productId": 3737297644,
+        "name": "OP Tools",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "OP Tools",
+        "displayDescription": "Your trowel, pickaxe and chisel work 3x faster and 50% wider - and glow gold!",
+        "displayIconImageAssetId": 121414918230610,
+        "created": "2026-11-28T13:14:33.002Z",
+        "updated": "2026-12-04T12:24:16.098Z"
+      },
+      {
+        "id": 2104372669,
+        "productId": 3738138904,
+        "name": "Builder Pack",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "Builder Pack",
+        "displayDescription": "Infinite Storage + OP Drill + OP Trowel in one pack - the three best time-savers for less!",
+        "displayIconImageAssetId": 126947230372346,
+        "created": "2026-12-01T17:06:04.615Z",
+        "updated": "2026-12-03T17:29:37.171Z"
+      },
+      {
+        "id": 2101901751,
+        "productId": 3736584284,
+        "name": "Fast Builder",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "Fast Builder",
+        "displayDescription": "Dig, chop and paint 25% faster on every house you build.",
+        "displayIconImageAssetId": 75198939376801,
+        "created": "2026-11-26T15:37:00.392Z",
+        "updated": "2026-12-01T17:37:04.634Z"
+      },
+      {
+        "id": 2098543898,
+        "productId": 3737297650,
+        "name": "OP Roller",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "OP Roller",
+        "displayDescription": "Your paint roller and brush paint 3x faster and 50% wider - and glow gold!",
+        "displayIconImageAssetId": 112413155257967,
+        "created": "2026-11-28T13:14:34.676Z",
+        "updated": "2026-12-01T17:37:07.049Z"
+      },
+      {
+        "id": 2100078699,
+        "productId": 3736584256,
+        "name": "2x Cash",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "2x Cash",
+        "displayDescription": "Earn DOUBLE cash from everything you dig, chop, paint and build - forever!",
+        "displayIconImageAssetId": 106520434640686,
+        "created": "2026-11-26T15:36:56.87Z",
+        "updated": "2026-12-01T17:37:02.924Z"
+      },
+      {
+        "id": 2098980505,
+        "productId": 3736584269,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "VIP",
+        "displayDescription": "A shiny gold VIP tag over your head, plus 20% extra cash from everything you build.",
+        "displayIconImageAssetId": 110535604446517,
+        "created": "2026-11-26T15:36:58.633Z",
+        "updated": "2026-12-01T17:37:03.811Z"
+      },
+      {
+        "id": 2102143018,
+        "productId": 3737297654,
+        "name": "OP Axe",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "OP Axe",
+        "displayDescription": "Your axe and drawknife chop 3x faster - and glow gold!",
+        "displayIconImageAssetId": 130652352647775,
+        "created": "2026-11-28T13:14:36.348Z",
+        "updated": "2026-12-01T17:37:07.877Z"
+      },
+      {
+        "id": 2099893902,
+        "productId": 3737297677,
+        "name": "Speed Runner",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "Speed Runner",
+        "displayDescription": "Run 35% faster everywhere, forever.",
+        "displayIconImageAssetId": 100683131457066,
+        "created": "2026-11-28T13:14:41.35Z",
+        "updated": "2026-12-01T17:37:10.276Z"
+      },
+      {
+        "id": 2102190962,
+        "productId": 3737297670,
+        "name": "Lucky Finder",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "Lucky Finder",
+        "displayDescription": "3x the chance of lucky finds and golden pieces while you build. Lucky find, each hit: digging 2.5% to 7.5%, chopping 1.5% to 4.5%. A lucky find is an Old Coin 50%, Arrowhead 26%, Amber Stone 14%, Gold Nugget 7% or Ancient Relic 3%. Golden piece, each piece you place: 2-3% to 6-9%. Rainbow piece: 0-0.8% to 0-2.4% (it depends on the step).",
+        "displayIconImageAssetId": 120583541233323,
+        "created": "2026-11-28T13:14:39.701Z",
+        "updated": "2026-12-02T13:59:16.873Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

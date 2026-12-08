@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 2619619496,
-  "checked_at": "2026-12-08T22:24:18Z",
+  "checked_at": "2026-12-08T23:29:07Z",
   "chart_entry": {
     "universe_id": 2619619496,
     "name": "[❄️ ADVENT] BedWars",
-    "playing": 14796,
+    "playing": 16442,
     "root_place_id": 6872265039,
-    "creator": "Easy.gg",
-    "visits": 11893828224,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-85567a32cd6d86a9e5fcfe602317ff45/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 38
@@ -30,41 +30,39 @@
       "maxPlayers": 40,
       "created": "2021-05-27T15:14:38.887Z",
       "updated": "2026-12-07T20:07:49.548Z",
-      "playing": 14959,
-      "visits": 11893830923,
-      "favorites": 4682094,
-      "likes": 2503641,
-      "dislikes": 537807,
+      "playing": 16451,
+      "visits": 11893915584,
+      "favorites": 4682153,
+      "likes": 2503656,
+      "dislikes": 537813,
       "likeRatio": 82.3,
       "peak": 36275,
       "peakAt": 1795921200,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 193921,
-        "lowUsd": 116353,
-        "highUsd": 310274,
-        "monthlyRobux": 51031869,
-        "avgPlaying": 14774,
+        "monthlyUsd": 196934,
+        "lowUsd": 118161,
+        "highUsd": 315095,
+        "monthlyRobux": 51824812,
+        "avgPlaying": 14693,
         "basis": "Top Earning chart",
-        "earningRank": 71,
+        "earningRank": 70,
         "tiers": {
           "low": {
-            "usd": 116353,
-            "robux": 30619122
+            "usd": 118161,
+            "robux": 31094887
           },
           "typical": {
-            "usd": 193921,
-            "robux": 51031869
+            "usd": 196934,
+            "robux": 51824812
           },
           "high": {
-            "usd": 310274,
-            "robux": 81650991
+            "usd": 315095,
+            "robux": 82919699
           }
         }
       },
       "spark": [
-        16860,
-        17967,
         18671,
         19554,
         20412,
@@ -110,11 +108,13 @@
         12978,
         13539,
         13833,
-        14578
+        14578,
+        15319,
+        16184
       ],
       "url": "https://www.roblox.com/games/6872265039",
-      "change1h": 10.5,
-      "change24h": -7.4,
+      "change1h": 9.3,
+      "change24h": -10.7,
       "updates": [
         {
           "ts": 1796669100,
@@ -317,27 +317,6 @@
       "updated": "2026-11-13T17:31:29.54Z"
     },
     {
-      "id": 72590411,
-      "productId": 1298651285,
-      "name": "Evelynn",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Evelynn",
-      "displayDescription": "Evelynn Kit\r\nDamage enemies to attract nearby spirits. Consume spirits to instantly teleport and gain an attack buff for a short duration.",
-      "displayIconImageAssetId": 10571973600,
-      "created": "2022-08-12T17:53:44.277Z",
-      "updated": "2026-11-13T17:31:31.54Z"
-    },
-    {
       "id": 20872871,
       "productId": 1195704582,
       "name": "Grim Reaper",
@@ -357,6 +336,27 @@
       "displayIconImageAssetId": 7229401042,
       "created": "2021-08-07T17:31:30.667Z",
       "updated": "2026-11-13T17:31:24.542Z"
+    },
+    {
+      "id": 72590411,
+      "productId": 1298651285,
+      "name": "Evelynn",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Evelynn",
+      "displayDescription": "Evelynn Kit\r\nDamage enemies to attract nearby spirits. Consume spirits to instantly teleport and gain an attack buff for a short duration.",
+      "displayIconImageAssetId": 10571973600,
+      "created": "2022-08-12T17:53:44.277Z",
+      "updated": "2026-11-13T17:31:31.54Z"
     },
     {
       "id": 111620008,
@@ -380,27 +380,6 @@
       "updated": "2026-11-13T17:29:53.544Z"
     },
     {
-      "id": 20645574,
-      "productId": 1194043859,
-      "name": "Lassy",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Lassy",
-      "displayDescription": "Wrangle enemies towards you using a lasso.",
-      "displayIconImageAssetId": 7193215236,
-      "created": "2021-08-02T18:22:35.227Z",
-      "updated": "2026-11-13T17:31:24.542Z"
-    },
-    {
       "id": 20245233,
       "productId": 1192567189,
       "name": "Eldertree",
@@ -420,6 +399,27 @@
       "displayIconImageAssetId": 7157181618,
       "created": "2021-07-24T20:19:44.647Z",
       "updated": "2026-11-13T17:31:06.543Z"
+    },
+    {
+      "id": 20645574,
+      "productId": 1194043859,
+      "name": "Lassy",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Lassy",
+      "displayDescription": "Wrangle enemies towards you using a lasso.",
+      "displayIconImageAssetId": 7193215236,
+      "created": "2021-08-02T18:22:35.227Z",
+      "updated": "2026-11-13T17:31:24.542Z"
     },
     {
       "id": 18876495,
@@ -590,9 +590,9 @@
       "updated": "2026-11-13T17:31:34.548Z"
     },
     {
-      "id": 893892894,
-      "productId": 1910069744,
-      "name": "Silas Kit",
+      "id": 97149830,
+      "productId": 1329091495,
+      "name": "Crypt",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -604,11 +604,11 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Silas Kit",
-      "displayDescription": "🎴 Silas, the Rebellion Leader - The leader of the citizens’ rebellion, who encourages and buffs his allies with healing and damage auras!",
-      "displayIconImageAssetId": 124280190051918,
-      "created": "2024-08-16T04:28:13.316Z",
-      "updated": "2026-11-13T17:31:35.54Z"
+      "displayName": "Crypt",
+      "displayDescription": "Claim souls to build your undead army!\n\nHalloween Event 2022:\nYou can unlock the Crypt Kit for FREE by completing Crypt's Trials!",
+      "displayIconImageAssetId": 11346679335,
+      "created": "2022-10-22T13:59:14.977Z",
+      "updated": "2026-11-13T17:31:38.543Z"
     },
     {
       "id": 42490369,
@@ -632,9 +632,9 @@
       "updated": "2026-11-13T17:31:27.551Z"
     },
     {
-      "id": 97149830,
-      "productId": 1329091495,
-      "name": "Crypt",
+      "id": 893892894,
+      "productId": 1910069744,
+      "name": "Silas Kit",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -646,11 +646,11 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Crypt",
-      "displayDescription": "Claim souls to build your undead army!\n\nHalloween Event 2022:\nYou can unlock the Crypt Kit for FREE by completing Crypt's Trials!",
-      "displayIconImageAssetId": 11346679335,
-      "created": "2022-10-22T13:59:14.977Z",
-      "updated": "2026-11-13T17:31:38.543Z"
+      "displayName": "Silas Kit",
+      "displayDescription": "🎴 Silas, the Rebellion Leader - The leader of the citizens’ rebellion, who encourages and buffs his allies with healing and damage auras!",
+      "displayIconImageAssetId": 124280190051918,
+      "created": "2024-08-16T04:28:13.316Z",
+      "updated": "2026-11-13T17:31:35.54Z"
     },
     {
       "id": 20030035,
@@ -737,27 +737,6 @@
       "updated": "2026-11-13T17:31:35.54Z"
     },
     {
-      "id": 21421966,
-      "productId": 1198209190,
-      "name": "Vulcan",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Vulcan",
-      "displayDescription": "Use a high tech tablet to control camera turrets across the map.",
-      "displayIconImageAssetId": 7291011528,
-      "created": "2021-08-20T18:48:48.243Z",
-      "updated": "2026-09-01T16:54:07.883Z"
-    },
-    {
       "id": 1027096064,
       "productId": 2696097775,
       "name": "Skoll Kit",
@@ -777,6 +756,27 @@
       "displayIconImageAssetId": 94878046864832,
       "created": "2025-01-10T22:17:19.498Z",
       "updated": "2026-11-13T17:29:51.544Z"
+    },
+    {
+      "id": 21421966,
+      "productId": 1198209190,
+      "name": "Vulcan",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Vulcan",
+      "displayDescription": "Use a high tech tablet to control camera turrets across the map.",
+      "displayIconImageAssetId": 7291011528,
+      "created": "2021-08-20T18:48:48.243Z",
+      "updated": "2026-09-01T16:54:07.883Z"
     },
     {
       "id": 24393543,
@@ -800,9 +800,9 @@
       "updated": "2026-11-13T17:31:25.547Z"
     },
     {
-      "id": 893913917,
-      "productId": 1910069890,
-      "name": "Nazar Kit",
+      "id": 719110861,
+      "productId": 1758774566,
+      "name": "Lian",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -814,11 +814,11 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Nazar Kit",
-      "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
-      "displayIconImageAssetId": 127892255975516,
-      "created": "2024-08-16T04:27:53.058Z",
-      "updated": "2026-11-13T17:31:35.54Z"
+      "displayName": "Lian",
+      "displayDescription": "Unlocks the Lian Kit",
+      "displayIconImageAssetId": 16443534348,
+      "created": "2024-02-19T23:22:52.13Z",
+      "updated": "2026-11-13T17:31:31.54Z"
     },
     {
       "id": 21261740,
@@ -842,9 +842,9 @@
       "updated": "2026-11-13T17:31:24.542Z"
     },
     {
-      "id": 719110861,
-      "productId": 1758774566,
-      "name": "Lian",
+      "id": 893913917,
+      "productId": 1910069890,
+      "name": "Nazar Kit",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -856,11 +856,32 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Lian",
-      "displayDescription": "Unlocks the Lian Kit",
-      "displayIconImageAssetId": 16443534348,
-      "created": "2024-02-19T23:22:52.13Z",
-      "updated": "2026-11-13T17:31:31.54Z"
+      "displayName": "Nazar Kit",
+      "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
+      "displayIconImageAssetId": 127892255975516,
+      "created": "2024-08-16T04:27:53.058Z",
+      "updated": "2026-11-13T17:31:35.54Z"
+    },
+    {
+      "id": 32610830,
+      "productId": 1245732222,
+      "name": "Clan Pass",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Clan Pass",
+      "displayDescription": "Purchase the clan pass to gain access to clan creates.\r\n\r\n⚠️ All clan leaders before the clan wipe will not need to buy this and will be able to create clans for free ⚠️",
+      "displayIconImageAssetId": 9041601159,
+      "created": "2022-03-06T23:16:19.207Z",
+      "updated": "2026-11-13T17:31:27.551Z"
     },
     {
       "id": 850765902,
@@ -882,6 +903,27 @@
       "displayIconImageAssetId": 18351684726,
       "created": "2024-07-05T22:35:59.728Z",
       "updated": "2026-11-13T17:31:34.548Z"
+    },
+    {
+      "id": 169772861,
+      "productId": 1529546887,
+      "name": "Lyla",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Lyla",
+      "displayDescription": "",
+      "displayIconImageAssetId": 13280254694,
+      "created": "2023-04-28T21:53:42.333Z",
+      "updated": "2026-11-13T17:30:06.544Z"
     },
     {
       "id": 1004227635,
@@ -926,48 +968,6 @@
       "updated": "2026-11-13T17:30:42.544Z"
     },
     {
-      "id": 32610830,
-      "productId": 1245732222,
-      "name": "Clan Pass",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Clan Pass",
-      "displayDescription": "Purchase the clan pass to gain access to clan creates.\r\n\r\n⚠️ All clan leaders before the clan wipe will not need to buy this and will be able to create clans for free ⚠️",
-      "displayIconImageAssetId": 9041601159,
-      "created": "2022-03-06T23:16:19.207Z",
-      "updated": "2026-11-13T17:31:27.551Z"
-    },
-    {
-      "id": 169772861,
-      "productId": 1529546887,
-      "name": "Lyla",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Lyla",
-      "displayDescription": "",
-      "displayIconImageAssetId": 13280254694,
-      "created": "2023-04-28T21:53:42.333Z",
-      "updated": "2026-11-13T17:30:06.544Z"
-    },
-    {
       "id": 952119163,
       "productId": 2382655205,
       "name": "Arachne Kit",
@@ -1010,27 +1010,6 @@
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
-      "id": 1003015617,
-      "productId": 2673708845,
-      "name": "Agni Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Agni Kit",
-      "displayDescription": "Unlocks the Agni Kit",
-      "displayIconImageAssetId": 92526653045581,
-      "created": "2024-12-13T04:28:51.285Z",
-      "updated": "2026-11-13T17:27:50.004Z"
-    },
-    {
       "id": 893960773,
       "productId": 1910069521,
       "name": "Death Adder Kit",
@@ -1050,6 +1029,27 @@
       "displayIconImageAssetId": 117766782799793,
       "created": "2024-08-16T04:28:49.732Z",
       "updated": "2026-11-13T17:31:35.54Z"
+    },
+    {
+      "id": 1003015617,
+      "productId": 2673708845,
+      "name": "Agni Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Agni Kit",
+      "displayDescription": "Unlocks the Agni Kit",
+      "displayIconImageAssetId": 92526653045581,
+      "created": "2024-12-13T04:28:51.285Z",
+      "updated": "2026-11-13T17:27:50.004Z"
     },
     {
       "id": 19086951,
@@ -1136,48 +1136,6 @@
       "updated": "2026-11-13T17:30:25.543Z"
     },
     {
-      "id": 19546564,
-      "productId": 1187931917,
-      "name": "Infernal Shielder",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Infernal Shielder",
-      "displayDescription": "Spawn with a massive shield that can deflect damage + projectile knockback.",
-      "displayIconImageAssetId": 7308063695,
-      "created": "2021-07-05T17:16:44.41Z",
-      "updated": "2026-11-13T17:30:36.544Z"
-    },
-    {
-      "id": 1002745620,
-      "productId": 2673708637,
-      "name": "Nyoka Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Nyoka Kit",
-      "displayDescription": "Unlocks the Nyoka kit",
-      "displayIconImageAssetId": 92329024487687,
-      "created": "2024-12-13T04:29:54.757Z",
-      "updated": "2026-11-13T17:27:50.004Z"
-    },
-    {
       "id": 104797973,
       "productId": 1338298268,
       "name": "Zenith",
@@ -1199,6 +1157,27 @@
       "updated": "2026-11-13T17:29:51.544Z"
     },
     {
+      "id": 19546564,
+      "productId": 1187931917,
+      "name": "Infernal Shielder",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Infernal Shielder",
+      "displayDescription": "Spawn with a massive shield that can deflect damage + projectile knockback.",
+      "displayIconImageAssetId": 7308063695,
+      "created": "2021-07-05T17:16:44.41Z",
+      "updated": "2026-11-13T17:30:36.544Z"
+    },
+    {
       "id": 1004335582,
       "productId": 2673708490,
       "name": "Styx Kit",
@@ -1217,6 +1196,27 @@
       "displayDescription": "Unlocks the Styx kit",
       "displayIconImageAssetId": 70965022556769,
       "created": "2024-12-13T04:29:20.739Z",
+      "updated": "2026-11-13T17:27:50.004Z"
+    },
+    {
+      "id": 1002745620,
+      "productId": 2673708637,
+      "name": "Nyoka Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Nyoka Kit",
+      "displayDescription": "Unlocks the Nyoka kit",
+      "displayIconImageAssetId": 92329024487687,
+      "created": "2024-12-13T04:29:54.757Z",
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
@@ -2043,27 +2043,6 @@
         "updated": "2026-11-13T17:31:29.54Z"
       },
       {
-        "id": 72590411,
-        "productId": 1298651285,
-        "name": "Evelynn",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Evelynn",
-        "displayDescription": "Evelynn Kit\r\nDamage enemies to attract nearby spirits. Consume spirits to instantly teleport and gain an attack buff for a short duration.",
-        "displayIconImageAssetId": 10571973600,
-        "created": "2022-08-12T17:53:44.277Z",
-        "updated": "2026-11-13T17:31:31.54Z"
-      },
-      {
         "id": 20872871,
         "productId": 1195704582,
         "name": "Grim Reaper",
@@ -2083,6 +2062,27 @@
         "displayIconImageAssetId": 7229401042,
         "created": "2021-08-07T17:31:30.667Z",
         "updated": "2026-11-13T17:31:24.542Z"
+      },
+      {
+        "id": 72590411,
+        "productId": 1298651285,
+        "name": "Evelynn",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Evelynn",
+        "displayDescription": "Evelynn Kit\r\nDamage enemies to attract nearby spirits. Consume spirits to instantly teleport and gain an attack buff for a short duration.",
+        "displayIconImageAssetId": 10571973600,
+        "created": "2022-08-12T17:53:44.277Z",
+        "updated": "2026-11-13T17:31:31.54Z"
       },
       {
         "id": 111620008,
@@ -2106,27 +2106,6 @@
         "updated": "2026-11-13T17:29:53.544Z"
       },
       {
-        "id": 20645574,
-        "productId": 1194043859,
-        "name": "Lassy",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Lassy",
-        "displayDescription": "Wrangle enemies towards you using a lasso.",
-        "displayIconImageAssetId": 7193215236,
-        "created": "2021-08-02T18:22:35.227Z",
-        "updated": "2026-11-13T17:31:24.542Z"
-      },
-      {
         "id": 20245233,
         "productId": 1192567189,
         "name": "Eldertree",
@@ -2146,6 +2125,27 @@
         "displayIconImageAssetId": 7157181618,
         "created": "2021-07-24T20:19:44.647Z",
         "updated": "2026-11-13T17:31:06.543Z"
+      },
+      {
+        "id": 20645574,
+        "productId": 1194043859,
+        "name": "Lassy",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Lassy",
+        "displayDescription": "Wrangle enemies towards you using a lasso.",
+        "displayIconImageAssetId": 7193215236,
+        "created": "2021-08-02T18:22:35.227Z",
+        "updated": "2026-11-13T17:31:24.542Z"
       },
       {
         "id": 18876495,
@@ -2316,9 +2316,9 @@
         "updated": "2026-11-13T17:31:34.548Z"
       },
       {
-        "id": 893892894,
-        "productId": 1910069744,
-        "name": "Silas Kit",
+        "id": 97149830,
+        "productId": 1329091495,
+        "name": "Crypt",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2330,11 +2330,11 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Silas Kit",
-        "displayDescription": "🎴 Silas, the Rebellion Leader - The leader of the citizens’ rebellion, who encourages and buffs his allies with healing and damage auras!",
-        "displayIconImageAssetId": 124280190051918,
-        "created": "2024-08-16T04:28:13.316Z",
-        "updated": "2026-11-13T17:31:35.54Z"
+        "displayName": "Crypt",
+        "displayDescription": "Claim souls to build your undead army!\n\nHalloween Event 2022:\nYou can unlock the Crypt Kit for FREE by completing Crypt's Trials!",
+        "displayIconImageAssetId": 11346679335,
+        "created": "2022-10-22T13:59:14.977Z",
+        "updated": "2026-11-13T17:31:38.543Z"
       },
       {
         "id": 42490369,
@@ -2358,9 +2358,9 @@
         "updated": "2026-11-13T17:31:27.551Z"
       },
       {
-        "id": 97149830,
-        "productId": 1329091495,
-        "name": "Crypt",
+        "id": 893892894,
+        "productId": 1910069744,
+        "name": "Silas Kit",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2372,11 +2372,11 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Crypt",
-        "displayDescription": "Claim souls to build your undead army!\n\nHalloween Event 2022:\nYou can unlock the Crypt Kit for FREE by completing Crypt's Trials!",
-        "displayIconImageAssetId": 11346679335,
-        "created": "2022-10-22T13:59:14.977Z",
-        "updated": "2026-11-13T17:31:38.543Z"
+        "displayName": "Silas Kit",
+        "displayDescription": "🎴 Silas, the Rebellion Leader - The leader of the citizens’ rebellion, who encourages and buffs his allies with healing and damage auras!",
+        "displayIconImageAssetId": 124280190051918,
+        "created": "2024-08-16T04:28:13.316Z",
+        "updated": "2026-11-13T17:31:35.54Z"
       },
       {
         "id": 20030035,
@@ -2463,27 +2463,6 @@
         "updated": "2026-11-13T17:31:35.54Z"
       },
       {
-        "id": 21421966,
-        "productId": 1198209190,
-        "name": "Vulcan",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Vulcan",
-        "displayDescription": "Use a high tech tablet to control camera turrets across the map.",
-        "displayIconImageAssetId": 7291011528,
-        "created": "2021-08-20T18:48:48.243Z",
-        "updated": "2026-09-01T16:54:07.883Z"
-      },
-      {
         "id": 1027096064,
         "productId": 2696097775,
         "name": "Skoll Kit",
@@ -2503,6 +2482,27 @@
         "displayIconImageAssetId": 94878046864832,
         "created": "2025-01-10T22:17:19.498Z",
         "updated": "2026-11-13T17:29:51.544Z"
+      },
+      {
+        "id": 21421966,
+        "productId": 1198209190,
+        "name": "Vulcan",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Vulcan",
+        "displayDescription": "Use a high tech tablet to control camera turrets across the map.",
+        "displayIconImageAssetId": 7291011528,
+        "created": "2021-08-20T18:48:48.243Z",
+        "updated": "2026-09-01T16:54:07.883Z"
       },
       {
         "id": 24393543,
@@ -2526,9 +2526,9 @@
         "updated": "2026-11-13T17:31:25.547Z"
       },
       {
-        "id": 893913917,
-        "productId": 1910069890,
-        "name": "Nazar Kit",
+        "id": 719110861,
+        "productId": 1758774566,
+        "name": "Lian",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2540,11 +2540,11 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Nazar Kit",
-        "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
-        "displayIconImageAssetId": 127892255975516,
-        "created": "2024-08-16T04:27:53.058Z",
-        "updated": "2026-11-13T17:31:35.54Z"
+        "displayName": "Lian",
+        "displayDescription": "Unlocks the Lian Kit",
+        "displayIconImageAssetId": 16443534348,
+        "created": "2024-02-19T23:22:52.13Z",
+        "updated": "2026-11-13T17:31:31.54Z"
       },
       {
         "id": 21261740,
@@ -2568,9 +2568,9 @@
         "updated": "2026-11-13T17:31:24.542Z"
       },
       {
-        "id": 719110861,
-        "productId": 1758774566,
-        "name": "Lian",
+        "id": 893913917,
+        "productId": 1910069890,
+        "name": "Nazar Kit",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2582,11 +2582,32 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Lian",
-        "displayDescription": "Unlocks the Lian Kit",
-        "displayIconImageAssetId": 16443534348,
-        "created": "2024-02-19T23:22:52.13Z",
-        "updated": "2026-11-13T17:31:31.54Z"
+        "displayName": "Nazar Kit",
+        "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
+        "displayIconImageAssetId": 127892255975516,
+        "created": "2024-08-16T04:27:53.058Z",
+        "updated": "2026-11-13T17:31:35.54Z"
+      },
+      {
+        "id": 32610830,
+        "productId": 1245732222,
+        "name": "Clan Pass",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Clan Pass",
+        "displayDescription": "Purchase the clan pass to gain access to clan creates.\r\n\r\n⚠️ All clan leaders before the clan wipe will not need to buy this and will be able to create clans for free ⚠️",
+        "displayIconImageAssetId": 9041601159,
+        "created": "2022-03-06T23:16:19.207Z",
+        "updated": "2026-11-13T17:31:27.551Z"
       },
       {
         "id": 850765902,
@@ -2608,6 +2629,27 @@
         "displayIconImageAssetId": 18351684726,
         "created": "2024-07-05T22:35:59.728Z",
         "updated": "2026-11-13T17:31:34.548Z"
+      },
+      {
+        "id": 169772861,
+        "productId": 1529546887,
+        "name": "Lyla",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Lyla",
+        "displayDescription": "",
+        "displayIconImageAssetId": 13280254694,
+        "created": "2023-04-28T21:53:42.333Z",
+        "updated": "2026-11-13T17:30:06.544Z"
       },
       {
         "id": 1004227635,
@@ -2652,48 +2694,6 @@
         "updated": "2026-11-13T17:30:42.544Z"
       },
       {
-        "id": 32610830,
-        "productId": 1245732222,
-        "name": "Clan Pass",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Clan Pass",
-        "displayDescription": "Purchase the clan pass to gain access to clan creates.\r\n\r\n⚠️ All clan leaders before the clan wipe will not need to buy this and will be able to create clans for free ⚠️",
-        "displayIconImageAssetId": 9041601159,
-        "created": "2022-03-06T23:16:19.207Z",
-        "updated": "2026-11-13T17:31:27.551Z"
-      },
-      {
-        "id": 169772861,
-        "productId": 1529546887,
-        "name": "Lyla",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Lyla",
-        "displayDescription": "",
-        "displayIconImageAssetId": 13280254694,
-        "created": "2023-04-28T21:53:42.333Z",
-        "updated": "2026-11-13T17:30:06.544Z"
-      },
-      {
         "id": 952119163,
         "productId": 2382655205,
         "name": "Arachne Kit",
@@ -2736,27 +2736,6 @@
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {
-        "id": 1003015617,
-        "productId": 2673708845,
-        "name": "Agni Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Agni Kit",
-        "displayDescription": "Unlocks the Agni Kit",
-        "displayIconImageAssetId": 92526653045581,
-        "created": "2024-12-13T04:28:51.285Z",
-        "updated": "2026-11-13T17:27:50.004Z"
-      },
-      {
         "id": 893960773,
         "productId": 1910069521,
         "name": "Death Adder Kit",
@@ -2776,6 +2755,27 @@
         "displayIconImageAssetId": 117766782799793,
         "created": "2024-08-16T04:28:49.732Z",
         "updated": "2026-11-13T17:31:35.54Z"
+      },
+      {
+        "id": 1003015617,
+        "productId": 2673708845,
+        "name": "Agni Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Agni Kit",
+        "displayDescription": "Unlocks the Agni Kit",
+        "displayIconImageAssetId": 92526653045581,
+        "created": "2024-12-13T04:28:51.285Z",
+        "updated": "2026-11-13T17:27:50.004Z"
       },
       {
         "id": 19086951,
@@ -2862,48 +2862,6 @@
         "updated": "2026-11-13T17:30:25.543Z"
       },
       {
-        "id": 19546564,
-        "productId": 1187931917,
-        "name": "Infernal Shielder",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Infernal Shielder",
-        "displayDescription": "Spawn with a massive shield that can deflect damage + projectile knockback.",
-        "displayIconImageAssetId": 7308063695,
-        "created": "2021-07-05T17:16:44.41Z",
-        "updated": "2026-11-13T17:30:36.544Z"
-      },
-      {
-        "id": 1002745620,
-        "productId": 2673708637,
-        "name": "Nyoka Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Nyoka Kit",
-        "displayDescription": "Unlocks the Nyoka kit",
-        "displayIconImageAssetId": 92329024487687,
-        "created": "2024-12-13T04:29:54.757Z",
-        "updated": "2026-11-13T17:27:50.004Z"
-      },
-      {
         "id": 104797973,
         "productId": 1338298268,
         "name": "Zenith",
@@ -2925,6 +2883,27 @@
         "updated": "2026-11-13T17:29:51.544Z"
       },
       {
+        "id": 19546564,
+        "productId": 1187931917,
+        "name": "Infernal Shielder",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Infernal Shielder",
+        "displayDescription": "Spawn with a massive shield that can deflect damage + projectile knockback.",
+        "displayIconImageAssetId": 7308063695,
+        "created": "2021-07-05T17:16:44.41Z",
+        "updated": "2026-11-13T17:30:36.544Z"
+      },
+      {
         "id": 1004335582,
         "productId": 2673708490,
         "name": "Styx Kit",
@@ -2943,6 +2922,27 @@
         "displayDescription": "Unlocks the Styx kit",
         "displayIconImageAssetId": 70965022556769,
         "created": "2024-12-13T04:29:20.739Z",
+        "updated": "2026-11-13T17:27:50.004Z"
+      },
+      {
+        "id": 1002745620,
+        "productId": 2673708637,
+        "name": "Nyoka Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Nyoka Kit",
+        "displayDescription": "Unlocks the Nyoka kit",
+        "displayIconImageAssetId": 92329024487687,
+        "created": "2024-12-13T04:29:54.757Z",
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {

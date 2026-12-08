@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 5203828273,
-  "checked_at": "2026-12-08T22:22:38Z",
+  "checked_at": "2026-12-08T23:27:57Z",
   "chart_entry": {
     "universe_id": 5203828273,
     "name": "Dress To Impress ⭐",
-    "playing": 40980,
+    "playing": 40421,
     "root_place_id": 15101393044,
-    "creator": "Dress To Impress Group",
-    "visits": 11458837629,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-daa1d38bb3d80b8712b78b236f194b3d/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 27
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-daa1d38bb3d80b8712b78b236f194b3d/150/150/Image/Png/noFilter",
       "maxPlayers": 13,
       "created": "2023-10-18T09:11:36.563Z",
-      "updated": "2026-12-07T00:35:18.518Z",
-      "playing": 40980,
-      "visits": 11458839437,
-      "favorites": 7902590,
-      "likes": 4116313,
-      "dislikes": 430342,
+      "updated": "2026-12-08T22:27:49.994Z",
+      "playing": 40457,
+      "visits": 11459016354,
+      "favorites": 7902862,
+      "likes": 4116387,
+      "dislikes": 430351,
       "likeRatio": 90.5,
       "peak": 162613,
       "peakAt": 1795623300,
@@ -44,7 +44,7 @@
         "lowUsd": 517146,
         "highUsd": 1379055,
         "monthlyRobux": 226818300,
-        "avgPlaying": 38976,
+        "avgPlaying": 38858,
         "basis": "Top Earning chart",
         "earningRank": 18,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        43210,
-        43375,
         43542,
         45031,
         45835,
@@ -110,12 +108,21 @@
         45078,
         42263,
         42220,
-        41440
+        41440,
+        41193,
+        40445
       ],
       "url": "https://www.roblox.com/games/15101393044",
-      "change1h": -3.1,
-      "change24h": -4.9,
+      "change1h": -1.4,
+      "change24h": -6.3,
       "updates": [
+        {
+          "ts": 1796769000,
+          "playing": 41034,
+          "before": 44960,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796604300,
           "playing": 53386,
@@ -178,13 +185,6 @@
           "before": 46572,
           "after": 43635,
           "pct": -6.3
-        },
-        {
-          "ts": 1796077800,
-          "playing": 46228,
-          "before": 49204,
-          "after": 49012,
-          "pct": -0.4
         }
       ]
     }
@@ -254,27 +254,6 @@
       "updated": "2026-11-25T15:02:27.078Z"
     },
     {
-      "id": 1526122083,
-      "productId": 3431711771,
-      "name": "Haunting Beauty",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17264167,
-        "name": "Dress To Impress Group",
-        "deprecatedId": 4452561620
-      },
-      "displayName": "Haunting Beauty",
-      "displayDescription": "Unlock the Haunting Beauty! ",
-      "displayIconImageAssetId": 87851907265854,
-      "created": "2025-10-09T22:32:58.018Z",
-      "updated": "2026-12-01T17:14:06.716Z"
-    },
-    {
       "id": 662806020,
       "productId": 1694147847,
       "name": "Run Faster",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 138197004077732,
       "created": "2023-11-24T13:32:46.822Z",
       "updated": "2026-11-25T15:02:27.078Z"
+    },
+    {
+      "id": 1526122083,
+      "productId": 3431711771,
+      "name": "Haunting Beauty",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17264167,
+        "name": "Dress To Impress Group",
+        "deprecatedId": 4452561620
+      },
+      "displayName": "Haunting Beauty",
+      "displayDescription": "Unlock the Haunting Beauty! ",
+      "displayIconImageAssetId": 87851907265854,
+      "created": "2025-10-09T22:32:58.018Z",
+      "updated": "2026-12-01T17:14:06.716Z"
     },
     {
       "id": 1781260068,
@@ -380,6 +380,27 @@
       "updated": "2026-12-01T17:13:12.998Z"
     },
     {
+      "id": 934358381,
+      "productId": 2315024276,
+      "name": "Increased Item Limit",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17264167,
+        "name": "Dress To Impress Group",
+        "deprecatedId": 4452561620
+      },
+      "displayName": "Increased Item Limit",
+      "displayDescription": "",
+      "displayIconImageAssetId": 87425833629081,
+      "created": "2024-09-28T22:28:58.42Z",
+      "updated": "2026-11-25T15:02:26.966Z"
+    },
+    {
       "id": 665604712,
       "productId": 1698179848,
       "name": "French Luxury Set",
@@ -399,6 +420,27 @@
       "displayIconImageAssetId": 76037383252362,
       "created": "2023-12-02T15:47:49.409Z",
       "updated": "2026-12-01T17:13:02.772Z"
+    },
+    {
+      "id": 886484135,
+      "productId": 2315017041,
+      "name": "x2 Money",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17264167,
+        "name": "Dress To Impress Group",
+        "deprecatedId": 4452561620
+      },
+      "displayName": "x2 Money",
+      "displayDescription": "",
+      "displayIconImageAssetId": 130992684654727,
+      "created": "2024-08-07T22:19:32.438Z",
+      "updated": "2026-11-25T15:02:27.078Z"
     },
     {
       "id": 690730133,
@@ -441,48 +483,6 @@
       "displayIconImageAssetId": 116517219039959,
       "created": "2023-12-16T11:48:01.862Z",
       "updated": "2026-12-01T17:12:39.861Z"
-    },
-    {
-      "id": 886484135,
-      "productId": 2315017041,
-      "name": "x2 Money",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17264167,
-        "name": "Dress To Impress Group",
-        "deprecatedId": 4452561620
-      },
-      "displayName": "x2 Money",
-      "displayDescription": "",
-      "displayIconImageAssetId": 130992684654727,
-      "created": "2024-08-07T22:19:32.438Z",
-      "updated": "2026-11-25T15:02:27.078Z"
-    },
-    {
-      "id": 934358381,
-      "productId": 2315024276,
-      "name": "Increased Item Limit",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17264167,
-        "name": "Dress To Impress Group",
-        "deprecatedId": 4452561620
-      },
-      "displayName": "Increased Item Limit",
-      "displayDescription": "",
-      "displayIconImageAssetId": 87425833629081,
-      "created": "2024-09-28T22:28:58.42Z",
-      "updated": "2026-11-25T15:02:26.966Z"
     },
     {
       "id": 662838771,
@@ -573,27 +573,6 @@
         "updated": "2026-11-25T15:02:27.078Z"
       },
       {
-        "id": 1526122083,
-        "productId": 3431711771,
-        "name": "Haunting Beauty",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17264167,
-          "name": "Dress To Impress Group",
-          "deprecatedId": 4452561620
-        },
-        "displayName": "Haunting Beauty",
-        "displayDescription": "Unlock the Haunting Beauty! ",
-        "displayIconImageAssetId": 87851907265854,
-        "created": "2025-10-09T22:32:58.018Z",
-        "updated": "2026-12-01T17:14:06.716Z"
-      },
-      {
         "id": 662806020,
         "productId": 1694147847,
         "name": "Run Faster",
@@ -613,6 +592,27 @@
         "displayIconImageAssetId": 138197004077732,
         "created": "2023-11-24T13:32:46.822Z",
         "updated": "2026-11-25T15:02:27.078Z"
+      },
+      {
+        "id": 1526122083,
+        "productId": 3431711771,
+        "name": "Haunting Beauty",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17264167,
+          "name": "Dress To Impress Group",
+          "deprecatedId": 4452561620
+        },
+        "displayName": "Haunting Beauty",
+        "displayDescription": "Unlock the Haunting Beauty! ",
+        "displayIconImageAssetId": 87851907265854,
+        "created": "2025-10-09T22:32:58.018Z",
+        "updated": "2026-12-01T17:14:06.716Z"
       },
       {
         "id": 1781260068,
@@ -699,6 +699,27 @@
         "updated": "2026-12-01T17:13:12.998Z"
       },
       {
+        "id": 934358381,
+        "productId": 2315024276,
+        "name": "Increased Item Limit",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17264167,
+          "name": "Dress To Impress Group",
+          "deprecatedId": 4452561620
+        },
+        "displayName": "Increased Item Limit",
+        "displayDescription": "",
+        "displayIconImageAssetId": 87425833629081,
+        "created": "2024-09-28T22:28:58.42Z",
+        "updated": "2026-11-25T15:02:26.966Z"
+      },
+      {
         "id": 665604712,
         "productId": 1698179848,
         "name": "French Luxury Set",
@@ -718,6 +739,27 @@
         "displayIconImageAssetId": 76037383252362,
         "created": "2023-12-02T15:47:49.409Z",
         "updated": "2026-12-01T17:13:02.772Z"
+      },
+      {
+        "id": 886484135,
+        "productId": 2315017041,
+        "name": "x2 Money",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17264167,
+          "name": "Dress To Impress Group",
+          "deprecatedId": 4452561620
+        },
+        "displayName": "x2 Money",
+        "displayDescription": "",
+        "displayIconImageAssetId": 130992684654727,
+        "created": "2024-08-07T22:19:32.438Z",
+        "updated": "2026-11-25T15:02:27.078Z"
       },
       {
         "id": 690730133,
@@ -760,48 +802,6 @@
         "displayIconImageAssetId": 116517219039959,
         "created": "2023-12-16T11:48:01.862Z",
         "updated": "2026-12-01T17:12:39.861Z"
-      },
-      {
-        "id": 886484135,
-        "productId": 2315017041,
-        "name": "x2 Money",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17264167,
-          "name": "Dress To Impress Group",
-          "deprecatedId": 4452561620
-        },
-        "displayName": "x2 Money",
-        "displayDescription": "",
-        "displayIconImageAssetId": 130992684654727,
-        "created": "2024-08-07T22:19:32.438Z",
-        "updated": "2026-11-25T15:02:27.078Z"
-      },
-      {
-        "id": 934358381,
-        "productId": 2315024276,
-        "name": "Increased Item Limit",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17264167,
-          "name": "Dress To Impress Group",
-          "deprecatedId": 4452561620
-        },
-        "displayName": "Increased Item Limit",
-        "displayDescription": "",
-        "displayIconImageAssetId": 87425833629081,
-        "created": "2024-09-28T22:28:58.42Z",
-        "updated": "2026-11-25T15:02:26.966Z"
       },
       {
         "id": 662838771,

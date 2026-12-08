@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774945867,
-  "checked_at": "2026-12-08T22:24:22Z",
+  "checked_at": "2026-12-08T23:29:19Z",
   "chart_entry": {
     "universe_id": 10774945867,
     "name": "[🐶PETS] Flood a House",
-    "playing": 12574,
+    "playing": 15481,
     "root_place_id": 137903283126131,
     "creator": "",
     "visits": null,
@@ -30,43 +30,41 @@
       "maxPlayers": 16,
       "created": "2026-11-06T12:52:49.925Z",
       "updated": "2026-12-05T19:14:12.097Z",
-      "playing": 12481,
-      "visits": 7972730,
-      "favorites": 115871,
-      "likes": 18948,
-      "dislikes": 804,
+      "playing": 15414,
+      "visits": 8056823,
+      "favorites": 117484,
+      "likes": 19145,
+      "dislikes": 815,
       "likeRatio": 95.9,
       "peak": 22438,
       "peakAt": 1796493600,
       "trackedSince": 1796391000,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 9964,
-        "highUsd": 62276,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 14378,
+        "monthlyUsd": 25026,
+        "lowUsd": 10010,
+        "highUsd": 62566,
+        "monthlyRobux": 6585850,
+        "avgPlaying": 14327,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9964,
-            "robux": 2622131,
+            "usd": 10010,
+            "robux": 2634340,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328,
+            "usd": 25026,
+            "robux": 6585850,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62276,
-            "robux": 16388320,
+            "usd": 62566,
+            "robux": 16464626,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        14204,
-        15671,
         16030,
         13166,
         12074,
@@ -112,11 +110,13 @@
         14165,
         13109,
         12764,
-        12502
+        12502,
+        12855,
+        14866
       ],
       "url": "https://www.roblox.com/games/137903283126131",
-      "change1h": -2.1,
-      "change24h": -10.8,
+      "change1h": 21.2,
+      "change24h": -5.1,
       "updates": [
         {
           "ts": 1796492700,
@@ -128,8 +128,432 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 2092946943,
+      "productId": 3732889783,
+      "name": "Water Minigun (Forever)",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "Water Minigun (Forever)",
+      "displayDescription": "Unlocks the Water minigun Forever!",
+      "displayIconImageAssetId": 88448750641238,
+      "created": "2026-11-17T19:15:17.855Z",
+      "updated": "2026-12-02T01:41:24.03Z"
+    },
+    {
+      "id": 2092376915,
+      "productId": 3732878028,
+      "name": "Dual Water Guns (Forever)",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "Dual Water Guns (Forever)",
+      "displayDescription": "Unlocks the Dual water guns Forever!",
+      "displayIconImageAssetId": 79980982813810,
+      "created": "2026-11-17T18:09:29.416Z",
+      "updated": "2026-12-02T01:41:18.503Z"
+    },
+    {
+      "id": 2091824983,
+      "productId": 3732878071,
+      "name": "Infinite Water Capacity",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "Infinite Water Capacity",
+      "displayDescription": "Never run out of Water!",
+      "displayIconImageAssetId": 119448354495612,
+      "created": "2026-11-17T18:09:49.594Z",
+      "updated": "2026-12-08T18:45:18.713Z"
+    },
+    {
+      "id": 2094050867,
+      "productId": 3732877661,
+      "name": "x2 Cash",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "x2 Cash",
+      "displayDescription": "Twice the amount of Cash!",
+      "displayIconImageAssetId": 133907322578925,
+      "created": "2026-11-17T18:07:11.359Z",
+      "updated": "2026-12-01T02:56:31.8Z"
+    },
+    {
+      "id": 2093126990,
+      "productId": 3732877612,
+      "name": "x2 Gems",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "x2 Gems",
+      "displayDescription": "Twice the amount of Gems!",
+      "displayIconImageAssetId": 126284159384251,
+      "created": "2026-11-17T18:06:54.71Z",
+      "updated": "2026-12-01T02:56:36.725Z"
+    },
+    {
+      "id": 2093252948,
+      "productId": 3732877970,
+      "name": "Fast Rolls",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "Fast Rolls",
+      "displayDescription": "Roll a Class twice as Fast!",
+      "displayIconImageAssetId": 84084337463269,
+      "created": "2026-11-17T18:09:06.299Z",
+      "updated": "2026-12-01T02:56:26.608Z"
+    },
+    {
+      "id": 2093444957,
+      "productId": 3732877780,
+      "name": "Sprint",
+      "isForSale": true,
+      "price": 9,
+      "userBasePriceInRobux": 9,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "Sprint",
+      "displayDescription": "Go much faster!",
+      "displayIconImageAssetId": 128504869594879,
+      "created": "2026-11-17T18:07:55.18Z",
+      "updated": "2026-11-20T13:16:17.539Z"
+    },
+    {
+      "id": 2108225209,
+      "productId": 3738681137,
+      "name": "Instant Hatch",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "Instant Hatch",
+      "displayDescription": "Eggs instantly hatch",
+      "displayIconImageAssetId": 103940088115844,
+      "created": "2026-12-02T20:04:04.815Z",
+      "updated": "2026-12-08T18:45:38.26Z"
+    },
+    {
+      "id": 2108938390,
+      "productId": 3738681288,
+      "name": "Lucky Eggs",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "Lucky Eggs",
+      "displayDescription": "Eggs are more lucky",
+      "displayIconImageAssetId": 115866697659606,
+      "created": "2026-12-02T20:04:28.512Z",
+      "updated": "2026-12-08T18:45:42.674Z"
+    },
+    {
+      "id": 2114808902,
+      "productId": 3741597354,
+      "name": "VIP",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "VIP",
+      "displayDescription": "👑 Become a VIP, flood like royalty:\r\n 💰 x1.5 Cash\r\n 💎 x1.5 Gems\r\n 🎁 250 Gems\r\n 🔱 Trident\r\n 🏷️ VIP Tag",
+      "displayIconImageAssetId": 71976593372186,
+      "created": "2026-12-08T11:28:23.565Z",
+      "updated": "2026-12-08T11:28:23.565Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2092946943,
+        "productId": 3732889783,
+        "name": "Water Minigun (Forever)",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "Water Minigun (Forever)",
+        "displayDescription": "Unlocks the Water minigun Forever!",
+        "displayIconImageAssetId": 88448750641238,
+        "created": "2026-11-17T19:15:17.855Z",
+        "updated": "2026-12-02T01:41:24.03Z"
+      },
+      {
+        "id": 2092376915,
+        "productId": 3732878028,
+        "name": "Dual Water Guns (Forever)",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "Dual Water Guns (Forever)",
+        "displayDescription": "Unlocks the Dual water guns Forever!",
+        "displayIconImageAssetId": 79980982813810,
+        "created": "2026-11-17T18:09:29.416Z",
+        "updated": "2026-12-02T01:41:18.503Z"
+      },
+      {
+        "id": 2091824983,
+        "productId": 3732878071,
+        "name": "Infinite Water Capacity",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "Infinite Water Capacity",
+        "displayDescription": "Never run out of Water!",
+        "displayIconImageAssetId": 119448354495612,
+        "created": "2026-11-17T18:09:49.594Z",
+        "updated": "2026-12-08T18:45:18.713Z"
+      },
+      {
+        "id": 2094050867,
+        "productId": 3732877661,
+        "name": "x2 Cash",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "x2 Cash",
+        "displayDescription": "Twice the amount of Cash!",
+        "displayIconImageAssetId": 133907322578925,
+        "created": "2026-11-17T18:07:11.359Z",
+        "updated": "2026-12-01T02:56:31.8Z"
+      },
+      {
+        "id": 2093126990,
+        "productId": 3732877612,
+        "name": "x2 Gems",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "x2 Gems",
+        "displayDescription": "Twice the amount of Gems!",
+        "displayIconImageAssetId": 126284159384251,
+        "created": "2026-11-17T18:06:54.71Z",
+        "updated": "2026-12-01T02:56:36.725Z"
+      },
+      {
+        "id": 2093252948,
+        "productId": 3732877970,
+        "name": "Fast Rolls",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "Fast Rolls",
+        "displayDescription": "Roll a Class twice as Fast!",
+        "displayIconImageAssetId": 84084337463269,
+        "created": "2026-11-17T18:09:06.299Z",
+        "updated": "2026-12-01T02:56:26.608Z"
+      },
+      {
+        "id": 2093444957,
+        "productId": 3732877780,
+        "name": "Sprint",
+        "isForSale": true,
+        "price": 9,
+        "userBasePriceInRobux": 9,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "Sprint",
+        "displayDescription": "Go much faster!",
+        "displayIconImageAssetId": 128504869594879,
+        "created": "2026-11-17T18:07:55.18Z",
+        "updated": "2026-11-20T13:16:17.539Z"
+      },
+      {
+        "id": 2108225209,
+        "productId": 3738681137,
+        "name": "Instant Hatch",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "Instant Hatch",
+        "displayDescription": "Eggs instantly hatch",
+        "displayIconImageAssetId": 103940088115844,
+        "created": "2026-12-02T20:04:04.815Z",
+        "updated": "2026-12-08T18:45:38.26Z"
+      },
+      {
+        "id": 2108938390,
+        "productId": 3738681288,
+        "name": "Lucky Eggs",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "Lucky Eggs",
+        "displayDescription": "Eggs are more lucky",
+        "displayIconImageAssetId": 115866697659606,
+        "created": "2026-12-02T20:04:28.512Z",
+        "updated": "2026-12-08T18:45:42.674Z"
+      },
+      {
+        "id": 2114808902,
+        "productId": 3741597354,
+        "name": "VIP",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "VIP",
+        "displayDescription": "👑 Become a VIP, flood like royalty:\r\n 💰 x1.5 Cash\r\n 💎 x1.5 Gems\r\n 🎁 250 Gems\r\n 🔱 Trident\r\n 🏷️ VIP Tag",
+        "displayIconImageAssetId": 71976593372186,
+        "created": "2026-12-08T11:28:23.565Z",
+        "updated": "2026-12-08T11:28:23.565Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 4778845442,
-  "checked_at": "2026-12-08T22:22:32Z",
+  "checked_at": "2026-12-08T23:27:47Z",
   "chart_entry": {
     "universe_id": 4778845442,
     "name": "[🎄XMAS] Toilet Tower Defense",
-    "playing": 49586,
+    "playing": 48723,
     "root_place_id": 13775256536,
-    "creator": "Telanthric Development",
-    "visits": 6318386773,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3be176c652831ed56fdb06338c377cde/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 26
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2023-06-17T07:34:01.93Z",
       "updated": "2026-12-07T02:35:36.643Z",
-      "playing": 49586,
-      "visits": 6318388970,
-      "favorites": 2281745,
-      "likes": 1457744,
-      "dislikes": 224777,
+      "playing": 48578,
+      "visits": 6318619764,
+      "favorites": 2282654,
+      "likes": 1457889,
+      "dislikes": 224772,
       "likeRatio": 86.6,
       "peak": 192035,
       "peakAt": 1796581800,
@@ -44,7 +44,7 @@
         "lowUsd": 2081200,
         "highUsd": 5549866,
         "monthlyRobux": 912806888,
-        "avgPlaying": 59943,
+        "avgPlaying": 59842,
         "basis": "Top Earning chart",
         "earningRank": 5,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        51400,
-        51216,
         50520,
         50705,
         50950,
@@ -110,11 +108,13 @@
         51218,
         50274,
         49369,
-        49505
+        49505,
+        49709,
+        48786
       ],
       "url": "https://www.roblox.com/games/13775256536",
-      "change1h": 0.3,
-      "change24h": -3,
+      "change1h": -2,
+      "change24h": -4.6,
       "updates": [
         {
           "ts": 1796611500,
@@ -212,12 +212,12 @@
       "updated": "2026-11-25T23:24:37.739Z"
     },
     {
-      "id": 208620375,
-      "productId": 1582432303,
-      "name": "Double Coins",
+      "id": 257410325,
+      "productId": 1647146248,
+      "name": "VIP",
       "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
+      "price": 229,
+      "userBasePriceInRobux": 229,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -226,11 +226,11 @@
         "name": "Telanthric Development",
         "deprecatedId": 3600111123
       },
-      "displayName": "Double Coins",
-      "displayDescription": "Permanently earn double the coins from matches!",
-      "displayIconImageAssetId": 17235294880,
-      "created": "2023-07-17T01:44:58.367Z",
-      "updated": "2026-08-06T06:33:54.982Z"
+      "displayName": "VIP",
+      "displayDescription": "Perks:\r\n- 1 Random Boost & 20 Gems every 4 hours available to claim in the Lobby!\r\n- VIP Nametag in chat!\r\n- +1 coins every minute in AFK Area!\r\n- +5 selling slots in the Marketplace",
+      "displayIconImageAssetId": 17235296311,
+      "created": "2023-09-18T11:49:30.057Z",
+      "updated": "2026-08-06T13:52:08.769Z"
     },
     {
       "id": 208619622,
@@ -254,12 +254,12 @@
       "updated": "2026-08-06T06:33:54.583Z"
     },
     {
-      "id": 257410325,
-      "productId": 1647146248,
-      "name": "VIP",
+      "id": 208620375,
+      "productId": 1582432303,
+      "name": "Double Coins",
       "isForSale": true,
-      "price": 229,
-      "userBasePriceInRobux": 229,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -268,11 +268,11 @@
         "name": "Telanthric Development",
         "deprecatedId": 3600111123
       },
-      "displayName": "VIP",
-      "displayDescription": "Perks:\r\n- 1 Random Boost & 20 Gems every 4 hours available to claim in the Lobby!\r\n- VIP Nametag in chat!\r\n- +1 coins every minute in AFK Area!\r\n- +5 selling slots in the Marketplace",
-      "displayIconImageAssetId": 17235296311,
-      "created": "2023-09-18T11:49:30.057Z",
-      "updated": "2026-08-06T13:52:08.769Z"
+      "displayName": "Double Coins",
+      "displayDescription": "Permanently earn double the coins from matches!",
+      "displayIconImageAssetId": 17235294880,
+      "created": "2023-07-17T01:44:58.367Z",
+      "updated": "2026-08-06T06:33:54.982Z"
     },
     {
       "id": 2098194008,
@@ -489,12 +489,12 @@
         "updated": "2026-11-25T23:24:37.739Z"
       },
       {
-        "id": 208620375,
-        "productId": 1582432303,
-        "name": "Double Coins",
+        "id": 257410325,
+        "productId": 1647146248,
+        "name": "VIP",
         "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
+        "price": 229,
+        "userBasePriceInRobux": 229,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -503,11 +503,11 @@
           "name": "Telanthric Development",
           "deprecatedId": 3600111123
         },
-        "displayName": "Double Coins",
-        "displayDescription": "Permanently earn double the coins from matches!",
-        "displayIconImageAssetId": 17235294880,
-        "created": "2023-07-17T01:44:58.367Z",
-        "updated": "2026-08-06T06:33:54.982Z"
+        "displayName": "VIP",
+        "displayDescription": "Perks:\r\n- 1 Random Boost & 20 Gems every 4 hours available to claim in the Lobby!\r\n- VIP Nametag in chat!\r\n- +1 coins every minute in AFK Area!\r\n- +5 selling slots in the Marketplace",
+        "displayIconImageAssetId": 17235296311,
+        "created": "2023-09-18T11:49:30.057Z",
+        "updated": "2026-08-06T13:52:08.769Z"
       },
       {
         "id": 208619622,
@@ -531,12 +531,12 @@
         "updated": "2026-08-06T06:33:54.583Z"
       },
       {
-        "id": 257410325,
-        "productId": 1647146248,
-        "name": "VIP",
+        "id": 208620375,
+        "productId": 1582432303,
+        "name": "Double Coins",
         "isForSale": true,
-        "price": 229,
-        "userBasePriceInRobux": 229,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -545,11 +545,11 @@
           "name": "Telanthric Development",
           "deprecatedId": 3600111123
         },
-        "displayName": "VIP",
-        "displayDescription": "Perks:\r\n- 1 Random Boost & 20 Gems every 4 hours available to claim in the Lobby!\r\n- VIP Nametag in chat!\r\n- +1 coins every minute in AFK Area!\r\n- +5 selling slots in the Marketplace",
-        "displayIconImageAssetId": 17235296311,
-        "created": "2023-09-18T11:49:30.057Z",
-        "updated": "2026-08-06T13:52:08.769Z"
+        "displayName": "Double Coins",
+        "displayDescription": "Permanently earn double the coins from matches!",
+        "displayIconImageAssetId": 17235294880,
+        "created": "2023-07-17T01:44:58.367Z",
+        "updated": "2026-08-06T06:33:54.982Z"
       },
       {
         "id": 2098194008,

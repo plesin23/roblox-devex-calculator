@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10769419495,
-  "checked_at": "2026-12-08T22:23:52Z",
+  "checked_at": "2026-12-08T23:28:46Z",
   "chart_entry": {
     "universe_id": 10769419495,
     "name": "[💥RIVALS] Ability Craft",
-    "playing": 19372,
+    "playing": 19673,
     "root_place_id": 100528969248837,
-    "creator": "hella aura",
-    "visits": 7280102,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cc298e44cfc9390e6f813e254f481244/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 34
@@ -29,44 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cc298e44cfc9390e6f813e254f481244/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-10-04T23:01:34.927Z",
-      "updated": "2026-12-08T22:20:20.525Z",
-      "playing": 19449,
-      "visits": 7283250,
-      "favorites": 17192,
-      "likes": 3231,
-      "dislikes": 1201,
+      "updated": "2026-12-08T23:25:05.953Z",
+      "playing": 19383,
+      "visits": 7363421,
+      "favorites": 17410,
+      "likes": 3276,
+      "dislikes": 1219,
       "likeRatio": 72.9,
       "peak": 28756,
       "peakAt": 1796736600,
       "trackedSince": 1796274000,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 9964,
-        "highUsd": 62276,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 19722,
+        "monthlyUsd": 25026,
+        "lowUsd": 10010,
+        "highUsd": 62566,
+        "monthlyRobux": 6585850,
+        "avgPlaying": 19721,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9964,
-            "robux": 2622131,
+            "usd": 10010,
+            "robux": 2634340,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328,
+            "usd": 25026,
+            "robux": 6585850,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62276,
-            "robux": 16388320,
+            "usd": 62566,
+            "robux": 16464626,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        19614,
-        20122,
         18394,
         17760,
         17574,
@@ -112,18 +110,27 @@
         17118,
         17211,
         18118,
-        18955
+        18955,
+        19997,
+        19765
       ],
       "url": "https://www.roblox.com/games/100528969248837",
-      "change1h": 9.4,
-      "change24h": 1.1,
+      "change1h": -1,
+      "change24h": -0.2,
       "updates": [
+        {
+          "ts": 1796771700,
+          "playing": 19765,
+          "before": 18214,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796760000,
           "playing": 17627,
           "before": 18877,
-          "after": 17668,
-          "pct": -6.4
+          "after": 18214,
+          "pct": -3.5
         },
         {
           "ts": 1796748300,
@@ -180,13 +187,6 @@
           "before": 17660,
           "after": 17626,
           "pct": -0.2
-        },
-        {
-          "ts": 1796598900,
-          "playing": 20170,
-          "before": 18876,
-          "after": 17660,
-          "pct": -6.4
         }
       ]
     }

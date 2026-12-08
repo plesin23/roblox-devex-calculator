@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10778750266,
-  "checked_at": "2026-12-08T22:24:35Z",
+  "checked_at": "2026-12-08T23:29:24Z",
   "chart_entry": {
     "universe_id": 10778750266,
     "name": "Jupiter Incident: 2011",
-    "playing": 13260,
+    "playing": 14837,
     "root_place_id": 71816964379167,
-    "creator": "Motor64D Games",
-    "visits": 12853736,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-923de9ef9008fef7e56809441938a984/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 19
@@ -30,41 +30,39 @@
       "maxPlayers": 50,
       "created": "2026-11-23T23:50:56.043Z",
       "updated": "2026-12-08T16:14:52.241Z",
-      "playing": 13275,
-      "visits": 12856573,
-      "favorites": 63422,
-      "likes": 12984,
-      "dislikes": 2286,
-      "likeRatio": 85,
+      "playing": 14884,
+      "visits": 12935406,
+      "favorites": 63829,
+      "likes": 13063,
+      "dislikes": 2293,
+      "likeRatio": 85.1,
       "peak": 32883,
       "peakAt": 1796517000,
       "trackedSince": 1795838400,
       "estRevenue": {
-        "monthlyUsd": 40782,
-        "lowUsd": 24469,
-        "highUsd": 65251,
-        "monthlyRobux": 10732137,
-        "avgPlaying": 12634,
+        "monthlyUsd": 41082,
+        "lowUsd": 24649,
+        "highUsd": 65731,
+        "monthlyRobux": 10810984,
+        "avgPlaying": 12607,
         "basis": "Top Earning chart",
-        "earningRank": 298,
+        "earningRank": 296,
         "tiers": {
           "low": {
-            "usd": 24469,
-            "robux": 6439282
+            "usd": 24649,
+            "robux": 6486590
           },
           "typical": {
-            "usd": 40782,
-            "robux": 10732137
+            "usd": 41082,
+            "robux": 10810984
           },
           "high": {
-            "usd": 65251,
-            "robux": 17171420
+            "usd": 65731,
+            "robux": 17297574
           }
         }
       },
       "spark": [
-        14441,
-        15211,
         15505,
         16162,
         17478,
@@ -110,11 +108,13 @@
         12225,
         12452,
         12683,
-        13060
+        13060,
+        13982,
+        14451
       ],
       "url": "https://www.roblox.com/games/71816964379167",
-      "change1h": 5.2,
-      "change24h": -3.9,
+      "change1h": 11.4,
+      "change24h": -4.5,
       "updates": [
         {
           "ts": 1796746500,
@@ -189,8 +189,180 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 2099526798,
+      "productId": 3736733072,
+      "name": "Heavy Class",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 49247869,
+        "name": "Motor64D Games",
+        "deprecatedId": 11988871678
+      },
+      "displayName": "Heavy Class",
+      "displayDescription": "Unlocks the HEAVY class. A 200-round minigun waits for you in the supply bay, and your Thick Suit takes 4 bites to bring you down instead of 3.",
+      "displayIconImageAssetId": 113002722984982,
+      "created": "2026-11-27T00:57:53.538Z",
+      "updated": "2026-11-28T16:19:05.888Z"
+    },
+    {
+      "id": 2109079928,
+      "productId": 3740444686,
+      "name": "EXO-11 Class",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 49247869,
+        "name": "Motor64D Games",
+        "deprecatedId": 11988871678
+      },
+      "displayName": "EXO-11 Class",
+      "displayDescription": "Unlocks the EXO-11 class. A prototype exoskeleton with twin machine pistols: taller, faster, it cannot be pinned, and it carries power cells at full speed.",
+      "displayIconImageAssetId": 121070235137520,
+      "created": "2026-12-06T00:00:01.517Z",
+      "updated": "2026-12-06T00:07:05.891Z"
+    },
+    {
+      "id": 2102052024,
+      "productId": 3736733083,
+      "name": "Commando Class",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 49247869,
+        "name": "Motor64D Games",
+        "deprecatedId": 11988871678
+      },
+      "displayName": "Commando Class",
+      "displayDescription": "Unlocks the COMMANDO class. A full-auto battle rifle waits for you in the supply bay, and you can sprint while carrying heavy things.",
+      "displayIconImageAssetId": 137758579490738,
+      "created": "2026-11-27T00:57:54.378Z",
+      "updated": "2026-11-27T13:49:54.031Z"
+    },
+    {
+      "id": 2109247885,
+      "productId": 3740444696,
+      "name": "Pulse Operator Class",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 49247869,
+        "name": "Motor64D Games",
+        "deprecatedId": 11988871678
+      },
+      "displayName": "Pulse Operator Class",
+      "displayDescription": "Unlocks the PULSE OPERATOR class. A pulse rifle that never reloads: it builds heat instead, its bolts pierce through Kies and light the dark, and Overclock fires full auto.",
+      "displayIconImageAssetId": 133896012581101,
+      "created": "2026-12-06T00:00:03.139Z",
+      "updated": "2026-12-06T00:07:07.06Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2099526798,
+        "productId": 3736733072,
+        "name": "Heavy Class",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 49247869,
+          "name": "Motor64D Games",
+          "deprecatedId": 11988871678
+        },
+        "displayName": "Heavy Class",
+        "displayDescription": "Unlocks the HEAVY class. A 200-round minigun waits for you in the supply bay, and your Thick Suit takes 4 bites to bring you down instead of 3.",
+        "displayIconImageAssetId": 113002722984982,
+        "created": "2026-11-27T00:57:53.538Z",
+        "updated": "2026-11-28T16:19:05.888Z"
+      },
+      {
+        "id": 2109079928,
+        "productId": 3740444686,
+        "name": "EXO-11 Class",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 49247869,
+          "name": "Motor64D Games",
+          "deprecatedId": 11988871678
+        },
+        "displayName": "EXO-11 Class",
+        "displayDescription": "Unlocks the EXO-11 class. A prototype exoskeleton with twin machine pistols: taller, faster, it cannot be pinned, and it carries power cells at full speed.",
+        "displayIconImageAssetId": 121070235137520,
+        "created": "2026-12-06T00:00:01.517Z",
+        "updated": "2026-12-06T00:07:05.891Z"
+      },
+      {
+        "id": 2102052024,
+        "productId": 3736733083,
+        "name": "Commando Class",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 49247869,
+          "name": "Motor64D Games",
+          "deprecatedId": 11988871678
+        },
+        "displayName": "Commando Class",
+        "displayDescription": "Unlocks the COMMANDO class. A full-auto battle rifle waits for you in the supply bay, and you can sprint while carrying heavy things.",
+        "displayIconImageAssetId": 137758579490738,
+        "created": "2026-11-27T00:57:54.378Z",
+        "updated": "2026-11-27T13:49:54.031Z"
+      },
+      {
+        "id": 2109247885,
+        "productId": 3740444696,
+        "name": "Pulse Operator Class",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 49247869,
+          "name": "Motor64D Games",
+          "deprecatedId": 11988871678
+        },
+        "displayName": "Pulse Operator Class",
+        "displayDescription": "Unlocks the PULSE OPERATOR class. A pulse rifle that never reloads: it builds heat instead, its bolts pierce through Kies and light the dark, and Overclock fires full auto.",
+        "displayIconImageAssetId": 133896012581101,
+        "created": "2026-12-06T00:00:03.139Z",
+        "updated": "2026-12-06T00:07:07.06Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

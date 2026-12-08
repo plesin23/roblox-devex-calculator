@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 4658598196,
-  "checked_at": "2026-12-08T22:22:57Z",
+  "checked_at": "2026-12-08T23:28:12Z",
   "chart_entry": {
     "universe_id": 4658598196,
     "name": "Attack on Titan Revolution",
-    "playing": 28557,
+    "playing": 28007,
     "root_place_id": 13379208636,
-    "creator": "AoTR [PI]",
-    "visits": 1282907894,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-71892f9fe174d45e8cd4a297144113ff/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 67
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2023-05-07T20:08:19.05Z",
       "updated": "2026-12-08T19:49:07.446Z",
-      "playing": 28476,
-      "visits": 1282909905,
-      "favorites": 1625333,
-      "likes": 1499460,
-      "dislikes": 64141,
+      "playing": 28076,
+      "visits": 1283040922,
+      "favorites": 1625371,
+      "likes": 1499512,
+      "dislikes": 64149,
       "likeRatio": 95.9,
       "peak": 50631,
       "peakAt": 1795975692,
@@ -44,7 +44,7 @@
         "lowUsd": 332814,
         "highUsd": 887504,
         "monthlyRobux": 145971104,
-        "avgPlaying": 31759,
+        "avgPlaying": 31522,
         "basis": "Top Earning chart",
         "earningRank": 27,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        33077,
-        32872,
         32602,
         32428,
         32374,
@@ -110,18 +108,20 @@
         30136,
         29004,
         28867,
-        28774
+        28774,
+        28196,
+        28014
       ],
       "url": "https://www.roblox.com/games/13379208636",
-      "change1h": -1.2,
+      "change1h": -1.1,
       "change24h": -14.2,
       "updates": [
         {
           "ts": 1796760000,
           "playing": 32644,
           "before": 34028,
-          "after": 29625,
-          "pct": -12.9
+          "after": 29254,
+          "pct": -14
         },
         {
           "ts": 1796657400,
@@ -359,27 +359,6 @@
       "updated": "2026-12-08T13:00:55.181Z"
     },
     {
-      "id": 268079222,
-      "productId": 1662824496,
-      "name": "Serum Bag",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17347863,
-        "name": "AoTR [PI]",
-        "deprecatedId": 4489947817
-      },
-      "displayName": "Serum Bag",
-      "displayDescription": "Increase the maximum amount of serums that you can hold by 7",
-      "displayIconImageAssetId": 17305183952,
-      "created": "2023-10-08T03:19:42.13Z",
-      "updated": "2026-12-08T13:00:55.052Z"
-    },
-    {
       "id": 268078317,
       "productId": 1662825609,
       "name": "Skip Roll",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 17305155588,
       "created": "2023-10-08T03:17:51.91Z",
       "updated": "2026-12-08T13:00:55.843Z"
+    },
+    {
+      "id": 268079222,
+      "productId": 1662824496,
+      "name": "Serum Bag",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17347863,
+        "name": "AoTR [PI]",
+        "deprecatedId": 4489947817
+      },
+      "displayName": "Serum Bag",
+      "displayDescription": "Increase the maximum amount of serums that you can hold by 7",
+      "displayIconImageAssetId": 17305183952,
+      "created": "2023-10-08T03:19:42.13Z",
+      "updated": "2026-12-08T13:00:55.052Z"
     },
     {
       "id": 766879271,
@@ -615,27 +615,6 @@
         "updated": "2026-12-08T13:00:55.181Z"
       },
       {
-        "id": 268079222,
-        "productId": 1662824496,
-        "name": "Serum Bag",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17347863,
-          "name": "AoTR [PI]",
-          "deprecatedId": 4489947817
-        },
-        "displayName": "Serum Bag",
-        "displayDescription": "Increase the maximum amount of serums that you can hold by 7",
-        "displayIconImageAssetId": 17305183952,
-        "created": "2023-10-08T03:19:42.13Z",
-        "updated": "2026-12-08T13:00:55.052Z"
-      },
-      {
         "id": 268078317,
         "productId": 1662825609,
         "name": "Skip Roll",
@@ -655,6 +634,27 @@
         "displayIconImageAssetId": 17305155588,
         "created": "2023-10-08T03:17:51.91Z",
         "updated": "2026-12-08T13:00:55.843Z"
+      },
+      {
+        "id": 268079222,
+        "productId": 1662824496,
+        "name": "Serum Bag",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17347863,
+          "name": "AoTR [PI]",
+          "deprecatedId": 4489947817
+        },
+        "displayName": "Serum Bag",
+        "displayDescription": "Increase the maximum amount of serums that you can hold by 7",
+        "displayIconImageAssetId": 17305183952,
+        "created": "2023-10-08T03:19:42.13Z",
+        "updated": "2026-12-08T13:00:55.052Z"
       },
       {
         "id": 766879271,
