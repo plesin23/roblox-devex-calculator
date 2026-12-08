@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10770730129,
-  "checked_at": "2026-12-08T15:28:54Z",
+  "checked_at": "2026-12-08T17:29:39Z",
   "chart_entry": {
     "universe_id": 10770730129,
     "name": "Ragdoll Soccer",
-    "playing": 36390,
+    "playing": 45089,
     "root_place_id": 106931373443671,
-    "creator": "",
-    "visits": null,
+    "creator": "Ragdoll Athletics",
+    "visits": 139084874,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4798af331cc87a809121ebaa681d8681/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 47
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4798af331cc87a809121ebaa681d8681/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-13T22:05:15.803Z",
-      "updated": "2026-12-08T11:49:11.885Z",
-      "playing": 36520,
-      "visits": 138526246,
-      "favorites": 147338,
-      "likes": 66397,
-      "dislikes": 18666,
+      "updated": "2026-12-08T17:19:18.456Z",
+      "playing": 45089,
+      "visits": 139089326,
+      "favorites": 147597,
+      "likes": 66596,
+      "dislikes": 18690,
       "likeRatio": 78.1,
       "peak": 81116,
       "peakAt": 1795374000,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 54044,
-        "lowUsd": 32426,
-        "highUsd": 86470,
-        "monthlyRobux": 14222015,
-        "avgPlaying": 31930,
+        "monthlyUsd": 53789,
+        "lowUsd": 32274,
+        "highUsd": 86063,
+        "monthlyRobux": 14155105,
+        "avgPlaying": 31938,
         "basis": "Top Earning chart",
-        "earningRank": 230,
+        "earningRank": 231,
         "tiers": {
           "low": {
-            "usd": 32426,
-            "robux": 8533209
+            "usd": 32274,
+            "robux": 8493063
           },
           "typical": {
-            "usd": 54044,
-            "robux": 14222015
+            "usd": 53789,
+            "robux": 14155105
           },
           "high": {
-            "usd": 86470,
-            "robux": 22755225
+            "usd": 86063,
+            "robux": 22648167
           }
         }
       },
       "spark": [
-        37057,
-        40673,
-        43262,
-        44977,
         46177,
         46816,
         47522,
@@ -110,12 +106,23 @@
         32777,
         34401,
         35910,
-        35942
+        35942,
+        37475,
+        40772,
+        43462,
+        44117
       ],
       "url": "https://www.roblox.com/games/106931373443671",
-      "change1h": 2.4,
-      "change24h": 0.8,
+      "change1h": 7.1,
+      "change24h": -1.4,
       "updates": [
+        {
+          "ts": 1796745600,
+          "playing": 39131,
+          "before": 34395,
+          "after": 43272,
+          "pct": 25.8
+        },
         {
           "ts": 1796731200,
           "playing": 24160,
@@ -178,13 +185,6 @@
           "before": 44118,
           "after": 36491,
           "pct": -17.3
-        },
-        {
-          "ts": 1796590800,
-          "playing": 55356,
-          "before": 61710,
-          "after": 46272,
-          "pct": -25
         }
       ]
     }
