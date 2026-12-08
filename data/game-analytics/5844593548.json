@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 5844593548,
-  "checked_at": "2026-12-08T21:21:11Z",
+  "checked_at": "2026-12-08T22:27:09Z",
   "chart_entry": {
     "universe_id": 5844593548,
     "name": "Anime Reborn [🔥RELEASE]",
-    "playing": 9807,
+    "playing": 9903,
     "root_place_id": 17046374415,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-70f494ee19f1192f7d45148cf5d462bf/150/150/Image/Png/noFilter",
-    "rank_change": -4,
+    "rank_change": 0,
     "rank": 96
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-70f494ee19f1192f7d45148cf5d462bf/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2024-04-07T03:48:09.227Z",
-      "updated": "2026-12-08T21:08:47.372Z",
-      "playing": 9802,
-      "visits": 156427130,
-      "favorites": 379978,
-      "likes": 350270,
-      "dislikes": 11910,
+      "updated": "2026-12-08T21:41:17.513Z",
+      "playing": 9896,
+      "visits": 156446891,
+      "favorites": 379991,
+      "likes": 350280,
+      "dislikes": 11911,
       "likeRatio": 96.7,
       "peak": 12971,
       "peakAt": 1796654700,
@@ -44,7 +44,7 @@
         "lowUsd": 58812,
         "highUsd": 156833,
         "monthlyRobux": 25794824,
-        "avgPlaying": 10133,
+        "avgPlaying": 10113,
         "basis": "Top Earning chart",
         "earningRank": 133,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        11757,
-        11940,
         11976,
         12080,
         12329,
@@ -110,12 +108,21 @@
         10052,
         9956,
         9879,
-        9796
+        9796,
+        9781,
+        9828
       ],
       "url": "https://www.roblox.com/games/17046374415",
-      "change1h": -1.5,
+      "change1h": 0.7,
       "change24h": null,
       "updates": [
+        {
+          "ts": 1796766300,
+          "playing": 9781,
+          "before": 9997,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796753700,
           "playing": 10319,
@@ -168,8 +175,180 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: <urlopen error [Errno 104] Connection reset by peer>"
-  ]
+  "passes": [
+    {
+      "id": 931598388,
+      "productId": 1942495789,
+      "name": "Shiny Hunter",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33820338,
+        "name": "AnimeReborn",
+        "deprecatedId": 5529500621
+      },
+      "displayName": "Shiny Hunter",
+      "displayDescription": "Increases your chances of getting a shiny version when summoning units!",
+      "displayIconImageAssetId": 83086033394494,
+      "created": "2024-09-27T00:12:48.433Z",
+      "updated": "2026-08-07T21:04:44.6Z"
+    },
+    {
+      "id": 887686872,
+      "productId": 1904327759,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33820338,
+        "name": "AnimeReborn",
+        "deprecatedId": 5529500621
+      },
+      "displayName": "VIP",
+      "displayDescription": "Enjoy exclusive benefits and rewards! Benefits include:\r\n- 20% summoning discount\r\n- 2x AFK Chamber gems\r\n- 2x AFK Chamber trait rerolls\r\n- +10% EXP earned!\r\n- Rainbow VIP nametag",
+      "displayIconImageAssetId": 115614893578529,
+      "created": "2024-08-09T14:47:50.623Z",
+      "updated": "2026-08-07T16:02:25.562Z"
+    },
+    {
+      "id": 931258600,
+      "productId": 1942495857,
+      "name": "Extra 50 Storage",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33820338,
+        "name": "AnimeReborn",
+        "deprecatedId": 5529500621
+      },
+      "displayName": "Extra 50 Storage",
+      "displayDescription": "Increases the Unit Inventory Storage by 50 slots!",
+      "displayIconImageAssetId": 97841210389107,
+      "created": "2024-09-27T00:14:50.882Z",
+      "updated": "2026-08-07T21:01:54.895Z"
+    },
+    {
+      "id": 931436143,
+      "productId": 1942495918,
+      "name": "Display All Units",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33820338,
+        "name": "AnimeReborn",
+        "deprecatedId": 5529500621
+      },
+      "displayName": "Display All Units",
+      "displayDescription": "Display all 6 units in the lobby",
+      "displayIconImageAssetId": 132006407860356,
+      "created": "2024-09-27T00:26:03.445Z",
+      "updated": "2026-08-07T21:03:25.296Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 931598388,
+        "productId": 1942495789,
+        "name": "Shiny Hunter",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33820338,
+          "name": "AnimeReborn",
+          "deprecatedId": 5529500621
+        },
+        "displayName": "Shiny Hunter",
+        "displayDescription": "Increases your chances of getting a shiny version when summoning units!",
+        "displayIconImageAssetId": 83086033394494,
+        "created": "2024-09-27T00:12:48.433Z",
+        "updated": "2026-08-07T21:04:44.6Z"
+      },
+      {
+        "id": 887686872,
+        "productId": 1904327759,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33820338,
+          "name": "AnimeReborn",
+          "deprecatedId": 5529500621
+        },
+        "displayName": "VIP",
+        "displayDescription": "Enjoy exclusive benefits and rewards! Benefits include:\r\n- 20% summoning discount\r\n- 2x AFK Chamber gems\r\n- 2x AFK Chamber trait rerolls\r\n- +10% EXP earned!\r\n- Rainbow VIP nametag",
+        "displayIconImageAssetId": 115614893578529,
+        "created": "2024-08-09T14:47:50.623Z",
+        "updated": "2026-08-07T16:02:25.562Z"
+      },
+      {
+        "id": 931258600,
+        "productId": 1942495857,
+        "name": "Extra 50 Storage",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33820338,
+          "name": "AnimeReborn",
+          "deprecatedId": 5529500621
+        },
+        "displayName": "Extra 50 Storage",
+        "displayDescription": "Increases the Unit Inventory Storage by 50 slots!",
+        "displayIconImageAssetId": 97841210389107,
+        "created": "2024-09-27T00:14:50.882Z",
+        "updated": "2026-08-07T21:01:54.895Z"
+      },
+      {
+        "id": 931436143,
+        "productId": 1942495918,
+        "name": "Display All Units",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33820338,
+          "name": "AnimeReborn",
+          "deprecatedId": 5529500621
+        },
+        "displayName": "Display All Units",
+        "displayDescription": "Display all 6 units in the lobby",
+        "displayIconImageAssetId": 132006407860356,
+        "created": "2024-09-27T00:26:03.445Z",
+        "updated": "2026-08-07T21:03:25.296Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }
