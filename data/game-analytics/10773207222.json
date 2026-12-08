@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10773207222,
-  "checked_at": "2026-12-08T11:27:55Z",
+  "checked_at": "2026-12-08T13:48:52Z",
   "chart_entry": {
     "universe_id": 10773207222,
     "name": "[RP/AI] Fallujah, Iraq 2028",
-    "playing": 1206,
+    "playing": 1611,
     "root_place_id": 102766198473796,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-701d6e7f5b38e74ea3ca3d5f978ae3b1/150/150/Image/Png/noFilter",
-    "rank_change": null,
-    "rank": 66
+    "rank_change": 1,
+    "rank": 65
   },
   "robloxGame": null,
   "secondary": {
@@ -29,55 +29,72 @@
       "icon": "https://tr.rbxcdn.com/180DAY-701d6e7f5b38e74ea3ca3d5f978ae3b1/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-27T00:21:41.08Z",
-      "updated": "2026-12-08T10:45:13.633Z",
-      "playing": 1218,
-      "visits": 660307,
-      "favorites": 11907,
-      "likes": 2359,
-      "dislikes": 652,
-      "likeRatio": 78.3,
-      "peak": 1234,
-      "peakAt": 1796722200,
+      "updated": "2026-12-08T13:47:02.225Z",
+      "playing": 1559,
+      "visits": 677755,
+      "favorites": 12189,
+      "likes": 2408,
+      "dislikes": 676,
+      "likeRatio": 78.1,
+      "peak": 1598,
+      "peakAt": 1796737500,
       "trackedSince": 1796722200,
       "estRevenue": {
-        "monthlyUsd": 11203,
-        "lowUsd": 4481,
-        "highUsd": 28008,
-        "monthlyRobux": 2948201,
-        "avgPlaying": 1218,
-        "basis": "now",
+        "monthlyUsd": 12376,
+        "lowUsd": 4951,
+        "highUsd": 30941,
+        "monthlyRobux": 3256911,
+        "avgPlaying": 1346,
+        "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 4481,
-            "robux": 1179280,
+            "usd": 4951,
+            "robux": 1302765,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 11203,
-            "robux": 2948201,
+            "usd": 12376,
+            "robux": 3256911,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 28008,
-            "robux": 7370503,
+            "usd": 30941,
+            "robux": 8142278,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
         1234,
-        1097
+        1097,
+        1218,
+        1286,
+        1237,
+        1366,
+        1403,
+        1428,
+        1330,
+        1526,
+        1551,
+        1598
       ],
       "url": "https://www.roblox.com/games/102766198473796",
-      "change1h": null,
+      "change1h": 9.2,
       "change24h": null,
       "updates": [
+        {
+          "ts": 1796737500,
+          "playing": 1598,
+          "before": 1356,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796724000,
           "playing": 1097,
           "before": 1234,
-          "after": 1218,
-          "pct": -1.3
+          "after": 1311,
+          "pct": 6.2
         }
       ]
     }
