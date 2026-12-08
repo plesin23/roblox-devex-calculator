@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10770473856,
-  "checked_at": "2026-12-07T23:29:26Z",
+  "checked_at": "2026-12-08T01:50:14Z",
   "chart_entry": {
     "universe_id": 10770473856,
     "name": "BIG BAD WOLF [HORROR]",
-    "playing": 4784,
+    "playing": 5246,
     "root_place_id": 94118575561931,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3e9a320384ee8448b28568603b4a475c/150/150/Image/Png/noFilter",
-    "rank_change": 3,
+    "rank_change": 0,
     "rank": 25
   },
   "robloxGame": null,
@@ -18,7 +18,7 @@
     "game": {
       "universeId": 10770473856,
       "placeId": 94118575561931,
-      "name": "BIG BAD WOLF [HORROR]",
+      "name": "[CHAPTER 2] BIG BAD WOLF [HORROR]",
       "creator": {
         "id": 362009621,
         "name": "BIGGEST BADDEST WOLF",
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3e9a320384ee8448b28568603b4a475c/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-10-12T03:07:31.488Z",
-      "updated": "2026-12-07T23:24:41.362Z",
-      "playing": 4682,
-      "visits": 9945417,
-      "favorites": 79377,
-      "likes": 4677,
-      "dislikes": 1679,
+      "updated": "2026-12-08T01:43:56.63Z",
+      "playing": 5330,
+      "visits": 10052880,
+      "favorites": 79938,
+      "likes": 4729,
+      "dislikes": 1693,
       "likeRatio": 73.6,
       "peak": 8028,
       "peakAt": 1796585213,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 4539,
+        "avgPlaying": 4378,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        6667,
-        6463,
-        6520,
-        6259,
-        6287,
         6199,
         6156,
         5796,
@@ -112,12 +107,24 @@
         5041,
         4701,
         4666,
-        4720
+        4720,
+        4895,
+        4942,
+        4912,
+        5185,
+        5225
       ],
       "url": "https://www.roblox.com/games/94118575561931",
-      "change1h": 0.9,
-      "change24h": -24.6,
+      "change1h": 8.5,
+      "change24h": -15.2,
       "updates": [
+        {
+          "ts": 1796694300,
+          "playing": 5225,
+          "before": 4855,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796655600,
           "playing": 4856,
@@ -160,9 +167,93 @@
       },
       "displayName": "Push",
       "displayDescription": "Shove another player. They stumble, slow down and make noise... and he can hear it. Aim at someone nearby and press 1 (L1 on controller, tap the card on mobile). Short cooldown. Works every night, forever.",
-      "displayIconImageAssetId": 73950327054461,
+      "displayIconImageAssetId": 86235752568517,
       "created": "2026-10-22T01:18:26.896Z",
-      "updated": "2026-10-22T03:58:17.445Z"
+      "updated": "2026-12-07T23:34:10.168Z"
+    },
+    {
+      "id": 2114242412,
+      "productId": 3741368988,
+      "name": "Prepper Kit",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 362009621,
+        "name": "BIGGEST BADDEST WOLF",
+        "deprecatedId": 11931784303
+      },
+      "displayName": "Prepper Kit",
+      "displayDescription": "Start every night with a spare flashlight battery, plus 2 planks on nights that use planks. One-time purchase, works in every chapter.\r\n\r\n\r\n",
+      "displayIconImageAssetId": 106871744354718,
+      "created": "2026-12-07T23:34:01.586Z",
+      "updated": "2026-12-07T23:34:26.895Z"
+    },
+    {
+      "id": 2114248406,
+      "productId": 3741368881,
+      "name": "Wolf Tracker ",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 362009621,
+        "name": "BIGGEST BADDEST WOLF",
+        "deprecatedId": 11931784303
+      },
+      "displayName": "Wolf Tracker ",
+      "displayDescription": "A small compass on your screen always points toward the wolf. One-time purchase, works in every chapter.\r\n\r\n\r\n",
+      "displayIconImageAssetId": 125321642794824,
+      "created": "2026-12-07T23:33:38.534Z",
+      "updated": "2026-12-07T23:34:38.542Z"
+    },
+    {
+      "id": 2113352407,
+      "productId": 3741368767,
+      "name": "Night Vision",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 362009621,
+        "name": "BIGGEST BADDEST WOLF",
+        "deprecatedId": 11931784303
+      },
+      "displayName": "Night Vision",
+      "displayDescription": "Turn green night vision on or off at any time during a night. It lights up the dark, with a slight grain. One-time purchase, works in every chapter.\r\n\r\n\r\n",
+      "displayIconImageAssetId": 75572736588866,
+      "created": "2026-12-07T23:33:17.253Z",
+      "updated": "2026-12-07T23:34:57.195Z"
+    },
+    {
+      "id": 2114290439,
+      "productId": 3741368609,
+      "name": "Unlimited Batteries",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 362009621,
+        "name": "BIGGEST BADDEST WOLF",
+        "deprecatedId": 11931784303
+      },
+      "displayName": "Unlimited Batteries",
+      "displayDescription": "Your flashlight never runs out of battery, in every night of every chapter. One-time purchase.\r\n\r\n\r\n",
+      "displayIconImageAssetId": 133752570012329,
+      "created": "2026-12-07T23:32:51.416Z",
+      "updated": "2026-12-07T23:35:06.561Z"
     }
   ],
   "errors": [],
@@ -185,9 +276,93 @@
         },
         "displayName": "Push",
         "displayDescription": "Shove another player. They stumble, slow down and make noise... and he can hear it. Aim at someone nearby and press 1 (L1 on controller, tap the card on mobile). Short cooldown. Works every night, forever.",
-        "displayIconImageAssetId": 73950327054461,
+        "displayIconImageAssetId": 86235752568517,
         "created": "2026-10-22T01:18:26.896Z",
-        "updated": "2026-10-22T03:58:17.445Z"
+        "updated": "2026-12-07T23:34:10.168Z"
+      },
+      {
+        "id": 2114242412,
+        "productId": 3741368988,
+        "name": "Prepper Kit",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 362009621,
+          "name": "BIGGEST BADDEST WOLF",
+          "deprecatedId": 11931784303
+        },
+        "displayName": "Prepper Kit",
+        "displayDescription": "Start every night with a spare flashlight battery, plus 2 planks on nights that use planks. One-time purchase, works in every chapter.\r\n\r\n\r\n",
+        "displayIconImageAssetId": 106871744354718,
+        "created": "2026-12-07T23:34:01.586Z",
+        "updated": "2026-12-07T23:34:26.895Z"
+      },
+      {
+        "id": 2114248406,
+        "productId": 3741368881,
+        "name": "Wolf Tracker ",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 362009621,
+          "name": "BIGGEST BADDEST WOLF",
+          "deprecatedId": 11931784303
+        },
+        "displayName": "Wolf Tracker ",
+        "displayDescription": "A small compass on your screen always points toward the wolf. One-time purchase, works in every chapter.\r\n\r\n\r\n",
+        "displayIconImageAssetId": 125321642794824,
+        "created": "2026-12-07T23:33:38.534Z",
+        "updated": "2026-12-07T23:34:38.542Z"
+      },
+      {
+        "id": 2113352407,
+        "productId": 3741368767,
+        "name": "Night Vision",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 362009621,
+          "name": "BIGGEST BADDEST WOLF",
+          "deprecatedId": 11931784303
+        },
+        "displayName": "Night Vision",
+        "displayDescription": "Turn green night vision on or off at any time during a night. It lights up the dark, with a slight grain. One-time purchase, works in every chapter.\r\n\r\n\r\n",
+        "displayIconImageAssetId": 75572736588866,
+        "created": "2026-12-07T23:33:17.253Z",
+        "updated": "2026-12-07T23:34:57.195Z"
+      },
+      {
+        "id": 2114290439,
+        "productId": 3741368609,
+        "name": "Unlimited Batteries",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 362009621,
+          "name": "BIGGEST BADDEST WOLF",
+          "deprecatedId": 11931784303
+        },
+        "displayName": "Unlimited Batteries",
+        "displayDescription": "Your flashlight never runs out of battery, in every night of every chapter. One-time purchase.\r\n\r\n\r\n",
+        "displayIconImageAssetId": 133752570012329,
+        "created": "2026-12-07T23:32:51.416Z",
+        "updated": "2026-12-07T23:35:06.561Z"
       }
     ],
     "nextPageToken": ""

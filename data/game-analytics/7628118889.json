@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 7628118889,
-  "checked_at": "2026-12-07T23:27:12Z",
+  "checked_at": "2026-12-08T01:47:49Z",
   "chart_entry": {
     "universe_id": 7628118889,
     "name": "Draw Me! 🎨",
-    "playing": 22992,
+    "playing": 28926,
     "root_place_id": 80898524797320,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-16a7432390fd43a938acea762dc094e8/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 6
   },
   "robloxGame": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2025-05-01T18:47:11.23Z",
       "updated": "2026-12-07T21:50:18.494Z",
-      "playing": 23239,
-      "visits": 322653218,
-      "favorites": 1156868,
-      "likes": 144885,
-      "dislikes": 22144,
+      "playing": 28934,
+      "visits": 322921783,
+      "favorites": 1166358,
+      "likes": 145058,
+      "dislikes": 22175,
       "likeRatio": 86.7,
       "peak": 74330,
       "peakAt": 1796512014,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 28277,
+        "avgPlaying": 27601,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        32731,
-        33113,
-        34197,
-        34608,
-        35483,
         34150,
         33407,
         30771,
@@ -112,18 +107,23 @@
         22428,
         22224,
         21707,
-        21583
+        21583,
+        25440,
+        27036,
+        27721,
+        28151,
+        28959
       ],
       "url": "https://www.roblox.com/games/80898524797320",
-      "change1h": 2.1,
-      "change24h": -29,
+      "change1h": 4.4,
+      "change24h": -18.5,
       "updates": [
         {
           "ts": 1796680800,
           "playing": 22162,
           "before": 24760,
-          "after": 21563,
-          "pct": -12.9
+          "after": 24143,
+          "pct": -2.5
         },
         {
           "ts": 1796629500,
@@ -158,27 +158,6 @@
   },
   "passes": [
     {
-      "id": 1236691843,
-      "productId": 3295268728,
-      "name": "Tools Plus",
-      "isForSale": true,
-      "price": 329,
-      "userBasePriceInRobux": 329,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12793998,
-        "name": "DuoBlock",
-        "deprecatedId": 3033377844
-      },
-      "displayName": "Tools Plus",
-      "displayDescription": "Gives you access to the Mirror and Move tools!",
-      "displayIconImageAssetId": 70480840212052,
-      "created": "2025-05-29T16:45:42.754Z",
-      "updated": "2026-08-08T22:46:06.83Z"
-    },
-    {
       "id": 1525416287,
       "productId": 3460488230,
       "name": "Palettes+",
@@ -198,6 +177,27 @@
       "displayIconImageAssetId": 78205637355207,
       "created": "2025-10-07T23:51:26.452Z",
       "updated": "2026-08-09T19:40:55.22Z"
+    },
+    {
+      "id": 1236691843,
+      "productId": 3295268728,
+      "name": "Tools Plus",
+      "isForSale": true,
+      "price": 329,
+      "userBasePriceInRobux": 329,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12793998,
+        "name": "DuoBlock",
+        "deprecatedId": 3033377844
+      },
+      "displayName": "Tools Plus",
+      "displayDescription": "Gives you access to the Mirror and Move tools!",
+      "displayIconImageAssetId": 70480840212052,
+      "created": "2025-05-29T16:45:42.754Z",
+      "updated": "2026-08-08T22:46:06.83Z"
     },
     {
       "id": 1239618277,
@@ -414,27 +414,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 1236691843,
-        "productId": 3295268728,
-        "name": "Tools Plus",
-        "isForSale": true,
-        "price": 329,
-        "userBasePriceInRobux": 329,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12793998,
-          "name": "DuoBlock",
-          "deprecatedId": 3033377844
-        },
-        "displayName": "Tools Plus",
-        "displayDescription": "Gives you access to the Mirror and Move tools!",
-        "displayIconImageAssetId": 70480840212052,
-        "created": "2025-05-29T16:45:42.754Z",
-        "updated": "2026-08-08T22:46:06.83Z"
-      },
-      {
         "id": 1525416287,
         "productId": 3460488230,
         "name": "Palettes+",
@@ -454,6 +433,27 @@
         "displayIconImageAssetId": 78205637355207,
         "created": "2025-10-07T23:51:26.452Z",
         "updated": "2026-08-09T19:40:55.22Z"
+      },
+      {
+        "id": 1236691843,
+        "productId": 3295268728,
+        "name": "Tools Plus",
+        "isForSale": true,
+        "price": 329,
+        "userBasePriceInRobux": 329,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12793998,
+          "name": "DuoBlock",
+          "deprecatedId": 3033377844
+        },
+        "displayName": "Tools Plus",
+        "displayDescription": "Gives you access to the Mirror and Move tools!",
+        "displayIconImageAssetId": 70480840212052,
+        "created": "2025-05-29T16:45:42.754Z",
+        "updated": "2026-08-08T22:46:06.83Z"
       },
       {
         "id": 1239618277,

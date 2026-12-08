@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777337522,
-  "checked_at": "2026-12-07T23:27:44Z",
+  "checked_at": "2026-12-08T01:48:41Z",
   "chart_entry": {
     "universe_id": 10777337522,
     "name": "[🌎] Crash Engine",
-    "playing": 17437,
+    "playing": 17744,
     "root_place_id": 81268852194868,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 24,
       "created": "2026-11-17T12:46:58.036Z",
       "updated": "2026-12-07T02:54:33.958Z",
-      "playing": 17371,
-      "visits": 43080096,
-      "favorites": 92208,
-      "likes": 18762,
-      "dislikes": 3431,
+      "playing": 17771,
+      "visits": 43298275,
+      "favorites": 92554,
+      "likes": 18869,
+      "dislikes": 3452,
       "likeRatio": 84.5,
       "peak": 65368,
       "peakAt": 1795884963,
@@ -44,7 +44,7 @@
         "lowUsd": 44191,
         "highUsd": 117844,
         "monthlyRobux": 19382205,
-        "avgPlaying": 25239,
+        "avgPlaying": 24968,
         "basis": "Top Earning chart",
         "earningRank": 173,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        19666,
-        21491,
-        21677,
-        21209,
-        20719,
         19512,
         18824,
         18156,
@@ -110,11 +105,16 @@
         18278,
         17656,
         17179,
-        17053
+        17053,
+        17654,
+        18814,
+        18451,
+        18128,
+        17704
       ],
       "url": "https://www.roblox.com/games/81268852194868",
-      "change1h": -1,
-      "change24h": -12.6,
+      "change1h": -3.7,
+      "change24h": -14.2,
       "updates": [
         {
           "ts": 1796604300,
@@ -191,6 +191,27 @@
   },
   "passes": [
     {
+      "id": 2111456094,
+      "productId": 3740160062,
+      "name": "World Pass",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 756343468,
+        "name": "Softbody Games",
+        "deprecatedId": 11801808900
+      },
+      "displayName": "World Pass",
+      "displayDescription": "",
+      "displayIconImageAssetId": 93144549699865,
+      "created": "2026-12-05T14:36:37.59Z",
+      "updated": "2026-12-07T19:19:43.996Z"
+    },
+    {
       "id": 2100577959,
       "productId": 3737373315,
       "name": "Big Pack [Umbra, Giant Cyclops, 250k Coins]",
@@ -212,12 +233,12 @@
       "updated": "2026-11-28T20:11:30.502Z"
     },
     {
-      "id": 2111456094,
-      "productId": 3740160062,
-      "name": "World Pass",
+      "id": 2109103355,
+      "productId": 3740160028,
+      "name": "Kestrel",
       "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
+      "price": 799,
+      "userBasePriceInRobux": 799,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -226,11 +247,11 @@
         "name": "Softbody Games",
         "deprecatedId": 11801808900
       },
-      "displayName": "World Pass",
+      "displayName": "Kestrel",
       "displayDescription": "",
-      "displayIconImageAssetId": 93144549699865,
-      "created": "2026-12-05T14:36:37.59Z",
-      "updated": "2026-12-07T19:19:43.996Z"
+      "displayIconImageAssetId": 133817320188182,
+      "created": "2026-12-05T14:36:31.473Z",
+      "updated": "2026-12-05T15:58:15.208Z"
     },
     {
       "id": 2094254788,
@@ -273,27 +294,6 @@
       "displayIconImageAssetId": 98798450718782,
       "created": "2026-11-27T17:59:42.44Z",
       "updated": "2026-11-27T20:58:57.707Z"
-    },
-    {
-      "id": 2109103355,
-      "productId": 3740160028,
-      "name": "Kestrel",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 756343468,
-        "name": "Softbody Games",
-        "deprecatedId": 11801808900
-      },
-      "displayName": "Kestrel",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133817320188182,
-      "created": "2026-12-05T14:36:31.473Z",
-      "updated": "2026-12-05T15:58:15.208Z"
     },
     {
       "id": 2092694829,
@@ -468,6 +468,27 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2111456094,
+        "productId": 3740160062,
+        "name": "World Pass",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 756343468,
+          "name": "Softbody Games",
+          "deprecatedId": 11801808900
+        },
+        "displayName": "World Pass",
+        "displayDescription": "",
+        "displayIconImageAssetId": 93144549699865,
+        "created": "2026-12-05T14:36:37.59Z",
+        "updated": "2026-12-07T19:19:43.996Z"
+      },
+      {
         "id": 2100577959,
         "productId": 3737373315,
         "name": "Big Pack [Umbra, Giant Cyclops, 250k Coins]",
@@ -489,12 +510,12 @@
         "updated": "2026-11-28T20:11:30.502Z"
       },
       {
-        "id": 2111456094,
-        "productId": 3740160062,
-        "name": "World Pass",
+        "id": 2109103355,
+        "productId": 3740160028,
+        "name": "Kestrel",
         "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
+        "price": 799,
+        "userBasePriceInRobux": 799,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -503,11 +524,11 @@
           "name": "Softbody Games",
           "deprecatedId": 11801808900
         },
-        "displayName": "World Pass",
+        "displayName": "Kestrel",
         "displayDescription": "",
-        "displayIconImageAssetId": 93144549699865,
-        "created": "2026-12-05T14:36:37.59Z",
-        "updated": "2026-12-07T19:19:43.996Z"
+        "displayIconImageAssetId": 133817320188182,
+        "created": "2026-12-05T14:36:31.473Z",
+        "updated": "2026-12-05T15:58:15.208Z"
       },
       {
         "id": 2094254788,
@@ -550,27 +571,6 @@
         "displayIconImageAssetId": 98798450718782,
         "created": "2026-11-27T17:59:42.44Z",
         "updated": "2026-11-27T20:58:57.707Z"
-      },
-      {
-        "id": 2109103355,
-        "productId": 3740160028,
-        "name": "Kestrel",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 756343468,
-          "name": "Softbody Games",
-          "deprecatedId": 11801808900
-        },
-        "displayName": "Kestrel",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133817320188182,
-        "created": "2026-12-05T14:36:31.473Z",
-        "updated": "2026-12-05T15:58:15.208Z"
       },
       {
         "id": 2092694829,

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10774649708,
-  "checked_at": "2026-12-07T23:28:00Z",
+  "checked_at": "2026-12-08T01:48:44Z",
   "chart_entry": {
     "universe_id": 10774649708,
     "name": "[🎄UPD] Chop a Tree and Grow an Egg",
-    "playing": 15698,
+    "playing": 17625,
     "root_place_id": 86473586185495,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-19e443b64fdf7e1a1f0b9e1b4c75a2c2/150/150/Image/Png/noFilter",
-    "rank_change": null,
+    "rank_change": 0,
     "rank": 85
   },
   "robloxGame": null,
@@ -30,21 +30,21 @@
       "maxPlayers": 8,
       "created": "2026-11-04T12:34:04.761Z",
       "updated": "2026-12-07T23:24:54.126Z",
-      "playing": 15689,
-      "visits": 3780765,
-      "favorites": 46702,
-      "likes": 39715,
-      "dislikes": 1210,
+      "playing": 17717,
+      "visits": 3917798,
+      "favorites": 48010,
+      "likes": 40836,
+      "dislikes": 1243,
       "likeRatio": 97,
-      "peak": 15776,
-      "peakAt": 1796684400,
+      "peak": 17717,
+      "peakAt": 1796694524,
       "trackedSince": 1796382000,
       "estRevenue": {
         "monthlyUsd": 113731,
         "lowUsd": 68238,
         "highUsd": 181969,
         "monthlyRobux": 29929087,
-        "avgPlaying": 12921,
+        "avgPlaying": 13387,
         "basis": "Top Earning chart",
         "earningRank": 116,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        7567,
-        7443,
-        7411,
-        7275,
-        7110,
         15328,
         15019,
         14481,
@@ -110,11 +105,16 @@
         15376,
         15452,
         15764,
-        15746
+        15746,
+        15831,
+        15472,
+        16481,
+        17284,
+        17654
       ],
       "url": "https://www.roblox.com/games/86473586185495",
-      "change1h": 1.3,
-      "change24h": 34.9,
+      "change1h": 7.5,
+      "change24h": 40.7,
       "updates": [
         {
           "ts": 1796659200,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 2099239378,
-      "productId": 3736970618,
-      "name": "Shadow Wyvern",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 53272871,
-        "name": "CloudyHouse Studio",
-        "deprecatedId": 11924000725
-      },
-      "displayName": "Shadow Wyvern",
-      "displayDescription": "Ride the Shadow Wyvern: x50 Strength while you ride it. Yours forever.",
-      "displayIconImageAssetId": 97675969303800,
-      "created": "2026-11-27T12:05:36.12Z",
-      "updated": "2026-11-29T12:11:18.999Z"
-    },
-    {
       "id": 2101884638,
       "productId": 3736970630,
       "name": "Infernal Dragon",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 127318108258161,
       "created": "2026-11-27T12:05:38.224Z",
       "updated": "2026-11-29T12:11:22.209Z"
+    },
+    {
+      "id": 2099239378,
+      "productId": 3736970618,
+      "name": "Shadow Wyvern",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 53272871,
+        "name": "CloudyHouse Studio",
+        "deprecatedId": 11924000725
+      },
+      "displayName": "Shadow Wyvern",
+      "displayDescription": "Ride the Shadow Wyvern: x50 Strength while you ride it. Yours forever.",
+      "displayIconImageAssetId": 97675969303800,
+      "created": "2026-11-27T12:05:36.12Z",
+      "updated": "2026-11-29T12:11:18.999Z"
     },
     {
       "id": 2102244515,
@@ -275,12 +275,12 @@
       "updated": "2026-11-29T12:12:20.253Z"
     },
     {
-      "id": 2098981284,
-      "productId": 3736970452,
-      "name": "Storm Raptor",
+      "id": 2075132356,
+      "productId": 3728731271,
+      "name": "Double Income",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -289,11 +289,11 @@
         "name": "CloudyHouse Studio",
         "deprecatedId": 11924000725
       },
-      "displayName": "Storm Raptor",
-      "displayDescription": "Ride the Storm Raptor: x5 Strength while you ride it. Yours forever.",
-      "displayIconImageAssetId": 93639674148979,
-      "created": "2026-11-27T12:05:12.573Z",
-      "updated": "2026-11-29T12:10:46.368Z"
+      "displayName": "Double Income",
+      "displayDescription": "Your pets make x2 cash, forever!",
+      "displayIconImageAssetId": 73684816040104,
+      "created": "2026-11-06T05:34:29.488Z",
+      "updated": "2026-11-06T05:34:29.488Z"
     },
     {
       "id": 2099881330,
@@ -317,12 +317,12 @@
       "updated": "2026-11-29T12:11:12.58Z"
     },
     {
-      "id": 2075132356,
-      "productId": 3728731271,
-      "name": "Double Income",
+      "id": 2098981284,
+      "productId": 3736970452,
+      "name": "Storm Raptor",
       "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -331,11 +331,11 @@
         "name": "CloudyHouse Studio",
         "deprecatedId": 11924000725
       },
-      "displayName": "Double Income",
-      "displayDescription": "Your pets make x2 cash, forever!",
-      "displayIconImageAssetId": 73684816040104,
-      "created": "2026-11-06T05:34:29.488Z",
-      "updated": "2026-11-06T05:34:29.488Z"
+      "displayName": "Storm Raptor",
+      "displayDescription": "Ride the Storm Raptor: x5 Strength while you ride it. Yours forever.",
+      "displayIconImageAssetId": 93639674148979,
+      "created": "2026-11-27T12:05:12.573Z",
+      "updated": "2026-11-29T12:10:46.368Z"
     },
     {
       "id": 2075558346,
@@ -384,27 +384,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2099239378,
-        "productId": 3736970618,
-        "name": "Shadow Wyvern",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 53272871,
-          "name": "CloudyHouse Studio",
-          "deprecatedId": 11924000725
-        },
-        "displayName": "Shadow Wyvern",
-        "displayDescription": "Ride the Shadow Wyvern: x50 Strength while you ride it. Yours forever.",
-        "displayIconImageAssetId": 97675969303800,
-        "created": "2026-11-27T12:05:36.12Z",
-        "updated": "2026-11-29T12:11:18.999Z"
-      },
-      {
         "id": 2101884638,
         "productId": 3736970630,
         "name": "Infernal Dragon",
@@ -424,6 +403,27 @@
         "displayIconImageAssetId": 127318108258161,
         "created": "2026-11-27T12:05:38.224Z",
         "updated": "2026-11-29T12:11:22.209Z"
+      },
+      {
+        "id": 2099239378,
+        "productId": 3736970618,
+        "name": "Shadow Wyvern",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 53272871,
+          "name": "CloudyHouse Studio",
+          "deprecatedId": 11924000725
+        },
+        "displayName": "Shadow Wyvern",
+        "displayDescription": "Ride the Shadow Wyvern: x50 Strength while you ride it. Yours forever.",
+        "displayIconImageAssetId": 97675969303800,
+        "created": "2026-11-27T12:05:36.12Z",
+        "updated": "2026-11-29T12:11:18.999Z"
       },
       {
         "id": 2102244515,
@@ -468,12 +468,12 @@
         "updated": "2026-11-29T12:12:20.253Z"
       },
       {
-        "id": 2098981284,
-        "productId": 3736970452,
-        "name": "Storm Raptor",
+        "id": 2075132356,
+        "productId": 3728731271,
+        "name": "Double Income",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -482,11 +482,11 @@
           "name": "CloudyHouse Studio",
           "deprecatedId": 11924000725
         },
-        "displayName": "Storm Raptor",
-        "displayDescription": "Ride the Storm Raptor: x5 Strength while you ride it. Yours forever.",
-        "displayIconImageAssetId": 93639674148979,
-        "created": "2026-11-27T12:05:12.573Z",
-        "updated": "2026-11-29T12:10:46.368Z"
+        "displayName": "Double Income",
+        "displayDescription": "Your pets make x2 cash, forever!",
+        "displayIconImageAssetId": 73684816040104,
+        "created": "2026-11-06T05:34:29.488Z",
+        "updated": "2026-11-06T05:34:29.488Z"
       },
       {
         "id": 2099881330,
@@ -510,12 +510,12 @@
         "updated": "2026-11-29T12:11:12.58Z"
       },
       {
-        "id": 2075132356,
-        "productId": 3728731271,
-        "name": "Double Income",
+        "id": 2098981284,
+        "productId": 3736970452,
+        "name": "Storm Raptor",
         "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -524,11 +524,11 @@
           "name": "CloudyHouse Studio",
           "deprecatedId": 11924000725
         },
-        "displayName": "Double Income",
-        "displayDescription": "Your pets make x2 cash, forever!",
-        "displayIconImageAssetId": 73684816040104,
-        "created": "2026-11-06T05:34:29.488Z",
-        "updated": "2026-11-06T05:34:29.488Z"
+        "displayName": "Storm Raptor",
+        "displayDescription": "Ride the Storm Raptor: x5 Strength while you ride it. Yours forever.",
+        "displayIconImageAssetId": 93639674148979,
+        "created": "2026-11-27T12:05:12.573Z",
+        "updated": "2026-11-29T12:10:46.368Z"
       },
       {
         "id": 2075558346,

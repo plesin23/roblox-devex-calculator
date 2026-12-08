@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10778709503,
-  "checked_at": "2026-12-07T23:30:00Z",
+  "checked_at": "2026-12-08T01:50:46Z",
   "chart_entry": {
     "universe_id": 10778709503,
-    "name": "The Hob🎄(CHRISTMAS UPDATE)",
-    "playing": 2101,
+    "name": "The Hob🎄(UPDATE)",
+    "playing": 2217,
     "root_place_id": 117715242418080,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-a6fc8e7bee73746961cf82c0e0c22219/150/150/Image/Png/noFilter",
-    "rank_change": 8,
+    "rank_change": 0,
     "rank": 57
   },
   "robloxGame": null,
@@ -18,7 +18,7 @@
     "game": {
       "universeId": 10778709503,
       "placeId": 117715242418080,
-      "name": "The Hob🎄(CHRISTMAS UPDATE)",
+      "name": "The Hob🎄(UPDATE)",
       "creator": {
         "id": 583771105,
         "name": "luii studio",
@@ -29,47 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-a6fc8e7bee73746961cf82c0e0c22219/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2026-11-23T18:48:52.017Z",
-      "updated": "2026-12-07T23:19:59.428Z",
-      "playing": 2138,
-      "visits": 2795844,
-      "favorites": 89638,
-      "likes": 6217,
-      "dislikes": 521,
-      "likeRatio": 92.3,
+      "updated": "2026-12-08T00:27:12.57Z",
+      "playing": 2297,
+      "visits": 2837886,
+      "favorites": 91622,
+      "likes": 6406,
+      "dislikes": 524,
+      "likeRatio": 92.4,
       "peak": 5016,
       "peakAt": 1796577300,
       "trackedSince": 1795935600,
       "estRevenue": {
-        "monthlyUsd": 23877,
-        "lowUsd": 9551,
-        "highUsd": 59693,
-        "monthlyRobux": 6283495,
-        "avgPlaying": 2596,
+        "monthlyUsd": 22321,
+        "lowUsd": 8928,
+        "highUsd": 55803,
+        "monthlyRobux": 5874006,
+        "avgPlaying": 2427,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9551,
-            "robux": 2513398,
+            "usd": 8928,
+            "robux": 2349602,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 23877,
-            "robux": 6283495,
+            "usd": 22321,
+            "robux": 5874006,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 59693,
-            "robux": 15708736,
+            "usd": 55803,
+            "robux": 14685015,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3662,
-        3660,
-        3680,
-        3891,
-        4007,
         3853,
         3709,
         3529,
@@ -112,18 +107,30 @@
         2260,
         1914,
         1969,
-        2001
+        2001,
+        2155,
+        2100,
+        2135,
+        2266,
+        2252
       ],
       "url": "https://www.roblox.com/games/117715242418080",
-      "change1h": 13.1,
-      "change24h": -37.1,
+      "change1h": 7.6,
+      "change24h": -42.7,
       "updates": [
+        {
+          "ts": 1796689800,
+          "playing": 2025,
+          "before": 2092,
+          "after": 2199,
+          "pct": 5.1
+        },
         {
           "ts": 1796678100,
           "playing": 2155,
           "before": 2335,
-          "after": 2086,
-          "pct": -10.7
+          "after": 2102,
+          "pct": -10
         },
         {
           "ts": 1796666400,
@@ -186,27 +193,6 @@
       "updated": "2026-11-24T16:24:12.233Z"
     },
     {
-      "id": 2098319293,
-      "productId": 3735921753,
-      "name": "Push",
-      "isForSale": true,
-      "price": 75,
-      "userBasePriceInRobux": 75,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 583771105,
-        "name": "luii studio",
-        "deprecatedId": 12055234738
-      },
-      "displayName": "Push",
-      "displayDescription": "pushes the player foward , great for trolling your friends",
-      "displayIconImageAssetId": 75143913751679,
-      "created": "2026-11-24T23:51:52.389Z",
-      "updated": "2026-11-24T23:52:09.495Z"
-    },
-    {
       "id": 2099876234,
       "productId": 3737648922,
       "name": "Fake Jumpscare",
@@ -247,6 +233,27 @@
       "displayIconImageAssetId": 125614069133546,
       "created": "2026-11-29T21:03:56.859Z",
       "updated": "2026-11-30T16:46:27.407Z"
+    },
+    {
+      "id": 2098319293,
+      "productId": 3735921753,
+      "name": "Push",
+      "isForSale": true,
+      "price": 75,
+      "userBasePriceInRobux": 75,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 583771105,
+        "name": "luii studio",
+        "deprecatedId": 12055234738
+      },
+      "displayName": "Push",
+      "displayDescription": "pushes the player foward , great for trolling your friends",
+      "displayIconImageAssetId": 75143913751679,
+      "created": "2026-11-24T23:51:52.389Z",
+      "updated": "2026-11-24T23:52:09.495Z"
     },
     {
       "id": 2100062268,
@@ -379,27 +386,6 @@
         "updated": "2026-11-24T16:24:12.233Z"
       },
       {
-        "id": 2098319293,
-        "productId": 3735921753,
-        "name": "Push",
-        "isForSale": true,
-        "price": 75,
-        "userBasePriceInRobux": 75,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 583771105,
-          "name": "luii studio",
-          "deprecatedId": 12055234738
-        },
-        "displayName": "Push",
-        "displayDescription": "pushes the player foward , great for trolling your friends",
-        "displayIconImageAssetId": 75143913751679,
-        "created": "2026-11-24T23:51:52.389Z",
-        "updated": "2026-11-24T23:52:09.495Z"
-      },
-      {
         "id": 2099876234,
         "productId": 3737648922,
         "name": "Fake Jumpscare",
@@ -440,6 +426,27 @@
         "displayIconImageAssetId": 125614069133546,
         "created": "2026-11-29T21:03:56.859Z",
         "updated": "2026-11-30T16:46:27.407Z"
+      },
+      {
+        "id": 2098319293,
+        "productId": 3735921753,
+        "name": "Push",
+        "isForSale": true,
+        "price": 75,
+        "userBasePriceInRobux": 75,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 583771105,
+          "name": "luii studio",
+          "deprecatedId": 12055234738
+        },
+        "displayName": "Push",
+        "displayDescription": "pushes the player foward , great for trolling your friends",
+        "displayIconImageAssetId": 75143913751679,
+        "created": "2026-11-24T23:51:52.389Z",
+        "updated": "2026-11-24T23:52:09.495Z"
       },
       {
         "id": 2100062268,

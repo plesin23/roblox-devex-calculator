@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10768372261,
-  "checked_at": "2026-12-07T23:27:06Z",
+  "checked_at": "2026-12-08T01:48:08Z",
   "chart_entry": {
     "universe_id": 10768372261,
     "name": "Patrol Sim 🚓",
-    "playing": 23704,
+    "playing": 24878,
     "root_place_id": 99890824883215,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-37f19c79a9001585e4cbeab2528db282/150/150/Image/Png/noFilter",
-    "rank_change": 5,
+    "rank_change": 0,
     "rank": 51
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-37f19c79a9001585e4cbeab2528db282/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-09-27T20:19:28.75Z",
-      "updated": "2026-12-07T23:20:36.455Z",
-      "playing": 23605,
-      "visits": 4680926,
-      "favorites": 21715,
-      "likes": 7310,
-      "dislikes": 454,
+      "updated": "2026-12-08T01:46:31.372Z",
+      "playing": 24757,
+      "visits": 4897686,
+      "favorites": 22935,
+      "likes": 7667,
+      "dislikes": 470,
       "likeRatio": 94.2,
       "peak": 30898,
       "peakAt": 1796664600,
@@ -44,7 +44,7 @@
         "lowUsd": 20737,
         "highUsd": 55300,
         "monthlyRobux": 9095387,
-        "avgPlaying": 15713,
+        "avgPlaying": 17542,
         "basis": "Top Earning chart",
         "earningRank": 347,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        9515,
-        9860,
-        10321,
-        10359,
-        10377,
         9772,
         9051,
         8322,
@@ -110,18 +105,30 @@
         24054,
         23887,
         23730,
-        23682
+        23682,
+        23305,
+        23603,
+        25106,
+        24594,
+        24863
       ],
       "url": "https://www.roblox.com/games/99890824883215",
-      "change1h": -0.4,
-      "change24h": 145.6,
+      "change1h": -1.4,
+      "change24h": 138.6,
       "updates": [
+        {
+          "ts": 1796688000,
+          "playing": 23122,
+          "before": 23871,
+          "after": 24756,
+          "pct": 3.7
+        },
         {
           "ts": 1796675400,
           "playing": 25252,
           "before": 28636,
-          "after": 24014,
-          "pct": -16.1
+          "after": 23983,
+          "pct": -16.2
         },
         {
           "ts": 1796663700,
@@ -178,13 +185,6 @@
           "before": 13054,
           "after": 10329,
           "pct": -20.9
-        },
-        {
-          "ts": 1796493600,
-          "playing": 13207,
-          "before": 12316,
-          "after": 13054,
-          "pct": 6
         }
       ]
     }
@@ -212,27 +212,6 @@
       "updated": "2026-11-30T05:44:10.029Z"
     },
     {
-      "id": 2099065961,
-      "productId": 3737452957,
-      "name": "Custom Server+",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 481869461,
-        "name": "Blackbox Express",
-        "deprecatedId": 11706385650
-      },
-      "displayName": "Custom Server+",
-      "displayDescription": "Control your custom server: calls, call rate, traffic, weather, time, department names, a welcome message, plus the Livery Editor.",
-      "displayIconImageAssetId": 106220452557092,
-      "created": "2026-11-29T02:46:09.812Z",
-      "updated": "2026-11-30T05:44:10.029Z"
-    },
-    {
       "id": 2111202419,
       "productId": 3740244048,
       "name": "K9 Unit",
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 126208294301846,
       "created": "2026-12-05T18:03:11.144Z",
       "updated": "2026-12-05T18:05:32.514Z"
+    },
+    {
+      "id": 2099065961,
+      "productId": 3737452957,
+      "name": "Custom Server+",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 481869461,
+        "name": "Blackbox Express",
+        "deprecatedId": 11706385650
+      },
+      "displayName": "Custom Server+",
+      "displayDescription": "Control your custom server: calls, call rate, traffic, weather, time, department names, a welcome message, plus the Livery Editor.",
+      "displayIconImageAssetId": 106220452557092,
+      "created": "2026-11-29T02:46:09.812Z",
+      "updated": "2026-11-30T05:44:10.029Z"
     },
     {
       "id": 2100052299,
@@ -300,27 +300,6 @@
         "updated": "2026-11-30T05:44:10.029Z"
       },
       {
-        "id": 2099065961,
-        "productId": 3737452957,
-        "name": "Custom Server+",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 481869461,
-          "name": "Blackbox Express",
-          "deprecatedId": 11706385650
-        },
-        "displayName": "Custom Server+",
-        "displayDescription": "Control your custom server: calls, call rate, traffic, weather, time, department names, a welcome message, plus the Livery Editor.",
-        "displayIconImageAssetId": 106220452557092,
-        "created": "2026-11-29T02:46:09.812Z",
-        "updated": "2026-11-30T05:44:10.029Z"
-      },
-      {
         "id": 2111202419,
         "productId": 3740244048,
         "name": "K9 Unit",
@@ -340,6 +319,27 @@
         "displayIconImageAssetId": 126208294301846,
         "created": "2026-12-05T18:03:11.144Z",
         "updated": "2026-12-05T18:05:32.514Z"
+      },
+      {
+        "id": 2099065961,
+        "productId": 3737452957,
+        "name": "Custom Server+",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 481869461,
+          "name": "Blackbox Express",
+          "deprecatedId": 11706385650
+        },
+        "displayName": "Custom Server+",
+        "displayDescription": "Control your custom server: calls, call rate, traffic, weather, time, department names, a welcome message, plus the Livery Editor.",
+        "displayIconImageAssetId": 106220452557092,
+        "created": "2026-11-29T02:46:09.812Z",
+        "updated": "2026-11-30T05:44:10.029Z"
       },
       {
         "id": 2100052299,

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10775003394,
-  "checked_at": "2026-12-07T23:29:34Z",
+  "checked_at": "2026-12-08T01:50:21Z",
   "chart_entry": {
     "universe_id": 10775003394,
     "name": "[BETA!] Bed Brawl  🛌",
-    "playing": 4955,
+    "playing": 4143,
     "root_place_id": 88731063470782,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-54951f0bb2f36cde4abfa8f1acb2df41/150/150/Image/Png/noFilter",
-    "rank_change": 3,
+    "rank_change": 0,
     "rank": 36
   },
   "robloxGame": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-54951f0bb2f36cde4abfa8f1acb2df41/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-06T19:46:16.827Z",
-      "updated": "2026-12-07T20:40:22.081Z",
-      "playing": 5073,
-      "visits": 7249511,
-      "favorites": 70322,
-      "likes": 3039,
-      "dislikes": 490,
-      "likeRatio": 86.1,
+      "updated": "2026-12-08T00:34:54.851Z",
+      "playing": 4176,
+      "visits": 7431259,
+      "favorites": 71700,
+      "likes": 3152,
+      "dislikes": 512,
+      "likeRatio": 86,
       "peak": 8648,
       "peakAt": 1796569200,
       "trackedSince": 1796241600,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 4988,
+        "avgPlaying": 5002,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        5435,
-        4648,
-        4276,
-        3996,
-        3807,
         3644,
         3299,
         3098,
@@ -112,18 +107,30 @@
         4839,
         4664,
         4520,
-        4704
+        4704,
+        5359,
+        4648,
+        4294,
+        4284,
+        4196
       ],
       "url": "https://www.roblox.com/games/88731063470782",
-      "change1h": 10.9,
-      "change24h": 2.4,
+      "change1h": -2.7,
+      "change24h": 9.7,
       "updates": [
+        {
+          "ts": 1796690700,
+          "playing": 4294,
+          "before": 4808,
+          "after": 4294,
+          "pct": -10.7
+        },
         {
           "ts": 1796675400,
           "playing": 5769,
           "before": 7076,
-          "after": 4830,
-          "pct": -31.7
+          "after": 4848,
+          "pct": -31.5
         },
         {
           "ts": 1796617800,
@@ -180,18 +187,32 @@
           "before": 6290,
           "after": 5918,
           "pct": -5.9
-        },
-        {
-          "ts": 1796437800,
-          "playing": 1489,
-          "before": 1599,
-          "after": 1414,
-          "pct": -11.6
         }
       ]
     }
   },
   "passes": [
+    {
+      "id": 2102101712,
+      "productId": 3737873930,
+      "name": "MVP",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 36061010,
+        "name": "Starium Games",
+        "deprecatedId": 8593526552
+      },
+      "displayName": "MVP",
+      "displayDescription": "Everything in VIP plus [MVP] cyan tag, 2.5x Coins (5x with 2x Coins), +25% Pass XP, +30% AFK bonus, Royal Crown & Rainbow Trail.",
+      "displayIconImageAssetId": 94828932807518,
+      "created": "2026-11-30T20:33:57.143Z",
+      "updated": "2026-11-30T20:33:57.143Z"
+    },
     {
       "id": 2074084264,
       "productId": 3729738827,
@@ -233,27 +254,6 @@
       "displayIconImageAssetId": 98681808227226,
       "created": "2026-11-08T17:47:48.857Z",
       "updated": "2026-11-08T17:47:48.857Z"
-    },
-    {
-      "id": 2102101712,
-      "productId": 3737873930,
-      "name": "MVP",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 36061010,
-        "name": "Starium Games",
-        "deprecatedId": 8593526552
-      },
-      "displayName": "MVP",
-      "displayDescription": "Everything in VIP plus [MVP] cyan tag, 2.5x Coins (5x with 2x Coins), +25% Pass XP, +30% AFK bonus, Royal Crown & Rainbow Trail.",
-      "displayIconImageAssetId": 94828932807518,
-      "created": "2026-11-30T20:33:57.143Z",
-      "updated": "2026-11-30T20:33:57.143Z"
     },
     {
       "id": 2099036457,
@@ -302,6 +302,27 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2102101712,
+        "productId": 3737873930,
+        "name": "MVP",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 36061010,
+          "name": "Starium Games",
+          "deprecatedId": 8593526552
+        },
+        "displayName": "MVP",
+        "displayDescription": "Everything in VIP plus [MVP] cyan tag, 2.5x Coins (5x with 2x Coins), +25% Pass XP, +30% AFK bonus, Royal Crown & Rainbow Trail.",
+        "displayIconImageAssetId": 94828932807518,
+        "created": "2026-11-30T20:33:57.143Z",
+        "updated": "2026-11-30T20:33:57.143Z"
+      },
+      {
         "id": 2074084264,
         "productId": 3729738827,
         "name": "VIP",
@@ -342,27 +363,6 @@
         "displayIconImageAssetId": 98681808227226,
         "created": "2026-11-08T17:47:48.857Z",
         "updated": "2026-11-08T17:47:48.857Z"
-      },
-      {
-        "id": 2102101712,
-        "productId": 3737873930,
-        "name": "MVP",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 36061010,
-          "name": "Starium Games",
-          "deprecatedId": 8593526552
-        },
-        "displayName": "MVP",
-        "displayDescription": "Everything in VIP plus [MVP] cyan tag, 2.5x Coins (5x with 2x Coins), +25% Pass XP, +30% AFK bonus, Royal Crown & Rainbow Trail.",
-        "displayIconImageAssetId": 94828932807518,
-        "created": "2026-11-30T20:33:57.143Z",
-        "updated": "2026-11-30T20:33:57.143Z"
       },
       {
         "id": 2099036457,

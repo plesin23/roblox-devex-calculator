@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774617307,
-  "checked_at": "2026-12-07T23:28:10Z",
+  "checked_at": "2026-12-08T01:49:12Z",
   "chart_entry": {
     "universe_id": 10774617307,
     "name": "[🚂] Hideout",
-    "playing": 15227,
+    "playing": 14132,
     "root_place_id": 126585979330205,
     "creator": "SleepyGiant Games",
-    "visits": 4984970,
+    "visits": 5089559,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0830dc3013ce473605248bfb317bff8e/150/150/Image/Png/noFilter",
-    "rank_change": 7,
-    "rank": 88
+    "rank_change": -7,
+    "rank": 95
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0830dc3013ce473605248bfb317bff8e/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-04T06:17:34.495Z",
-      "updated": "2026-12-07T21:01:04.174Z",
-      "playing": 15214,
-      "visits": 4987136,
-      "favorites": 35430,
-      "likes": 2560,
-      "dislikes": 424,
-      "likeRatio": 85.8,
+      "updated": "2026-12-08T01:39:05.16Z",
+      "playing": 14156,
+      "visits": 5091406,
+      "favorites": 36975,
+      "likes": 2702,
+      "dislikes": 437,
+      "likeRatio": 86.1,
       "peak": 21637,
       "peakAt": 1796572800,
       "trackedSince": 1796274900,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 13458,
+        "avgPlaying": 13519,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        15370,
-        13873,
-        12362,
-        11707,
-        11275,
         11042,
         10901,
         10585,
@@ -112,12 +107,24 @@
         13164,
         13590,
         14439,
-        15300
+        15300,
+        13942,
+        13289,
+        13468,
+        13726,
+        14132
       ],
       "url": "https://www.roblox.com/games/126585979330205",
-      "change1h": 7.8,
-      "change24h": -10.6,
+      "change1h": 5.1,
+      "change24h": 25.6,
       "updates": [
+        {
+          "ts": 1796694300,
+          "playing": 14132,
+          "before": 14191,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796668200,
           "playing": 17243,
@@ -180,13 +187,6 @@
           "before": 10175,
           "after": 11328,
           "pct": 11.3
-        },
-        {
-          "ts": 1796460300,
-          "playing": 10019,
-          "before": 6902,
-          "after": 10118,
-          "pct": 46.6
         }
       ]
     }
@@ -214,27 +214,6 @@
       "updated": "2026-12-07T01:46:43.229Z"
     },
     {
-      "id": 2099749841,
-      "productId": 3737310436,
-      "name": "Winter Lodge Hideout",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Winter Lodge Hideout",
-      "displayDescription": "Every run, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
-      "displayIconImageAssetId": 76683747605738,
-      "created": "2026-11-28T14:21:07.537Z",
-      "updated": "2026-12-06T20:12:25.33Z"
-    },
-    {
       "id": 2101723103,
       "productId": 3737310466,
       "name": "Neon Arcade Hideout",
@@ -254,6 +233,27 @@
       "displayIconImageAssetId": 132954590337772,
       "created": "2026-11-28T14:21:15.442Z",
       "updated": "2026-12-06T20:12:26.63Z"
+    },
+    {
+      "id": 2099749841,
+      "productId": 3737310436,
+      "name": "Winter Lodge Hideout",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Winter Lodge Hideout",
+      "displayDescription": "Every run, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
+      "displayIconImageAssetId": 76683747605738,
+      "created": "2026-11-28T14:21:07.537Z",
+      "updated": "2026-12-06T20:12:25.33Z"
     },
     {
       "id": 2074510028,
@@ -386,27 +386,6 @@
         "updated": "2026-12-07T01:46:43.229Z"
       },
       {
-        "id": 2099749841,
-        "productId": 3737310436,
-        "name": "Winter Lodge Hideout",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Winter Lodge Hideout",
-        "displayDescription": "Every run, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
-        "displayIconImageAssetId": 76683747605738,
-        "created": "2026-11-28T14:21:07.537Z",
-        "updated": "2026-12-06T20:12:25.33Z"
-      },
-      {
         "id": 2101723103,
         "productId": 3737310466,
         "name": "Neon Arcade Hideout",
@@ -426,6 +405,27 @@
         "displayIconImageAssetId": 132954590337772,
         "created": "2026-11-28T14:21:15.442Z",
         "updated": "2026-12-06T20:12:26.63Z"
+      },
+      {
+        "id": 2099749841,
+        "productId": 3737310436,
+        "name": "Winter Lodge Hideout",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Winter Lodge Hideout",
+        "displayDescription": "Every run, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
+        "displayIconImageAssetId": 76683747605738,
+        "created": "2026-11-28T14:21:07.537Z",
+        "updated": "2026-12-06T20:12:25.33Z"
       },
       {
         "id": 2074510028,

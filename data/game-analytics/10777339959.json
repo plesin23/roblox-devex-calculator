@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10777339959,
-  "checked_at": "2026-12-07T23:27:17Z",
+  "checked_at": "2026-12-08T01:49:27Z",
   "chart_entry": {
     "universe_id": 10777339959,
     "name": "🌳 Build Outdoor Houses!",
-    "playing": 22055,
+    "playing": 11605,
     "root_place_id": 132267442422228,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-b878ab06f4adc72f0187e288492031c5/150/150/Image/Png/noFilter",
-    "rank_change": -2,
+    "rank_change": 0,
     "rank": 19
   },
   "robloxGame": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-11-17T13:05:55.2Z",
       "updated": "2026-12-06T14:26:03.301Z",
-      "playing": 21907,
-      "visits": 28671564,
-      "favorites": 41569,
-      "likes": 4513,
-      "dislikes": 1608,
+      "playing": 11777,
+      "visits": 29014186,
+      "favorites": 42214,
+      "likes": 4601,
+      "dislikes": 1640,
       "likeRatio": 73.7,
       "peak": 52341,
       "peakAt": 1796481900,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 14426,
+        "avgPlaying": 14402,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        17886,
-        14364,
-        12637,
-        12369,
-        12340,
         12185,
         11842,
         11632,
@@ -112,11 +107,16 @@
         16272,
         16448,
         17802,
-        21345
+        21345,
+        19597,
+        13621,
+        11804,
+        11411,
+        11647
       ],
       "url": "https://www.roblox.com/games/132267442422228",
-      "change1h": 28.1,
-      "change24h": 6,
+      "change1h": -0.2,
+      "change24h": -4.6,
       "updates": [
         {
           "ts": 1796567400,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2099125976,
-      "productId": 3737297640,
-      "name": "OP Drill",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 937151137,
-        "name": "Looping Rooms LLC",
-        "deprecatedId": 12010454617
-      },
-      "displayName": "OP Drill",
-      "displayDescription": "Your drill digs 3x more and 50% wider - and glows gold! Yours forever, on every house.",
-      "displayIconImageAssetId": 108355048807794,
-      "created": "2026-11-28T13:14:31.34Z",
-      "updated": "2026-12-03T18:51:29.254Z"
-    },
-    {
       "id": 2099437998,
       "productId": 3737297662,
       "name": "Infinite Storage",
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 89260882859183,
       "created": "2026-11-28T13:14:38.011Z",
       "updated": "2026-12-01T17:37:08.677Z"
+    },
+    {
+      "id": 2099125976,
+      "productId": 3737297640,
+      "name": "OP Drill",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "OP Drill",
+      "displayDescription": "Your drill digs 3x more and 50% wider - and glows gold! Yours forever, on every house.",
+      "displayIconImageAssetId": 108355048807794,
+      "created": "2026-11-28T13:14:31.34Z",
+      "updated": "2026-12-03T18:51:29.254Z"
     },
     {
       "id": 2111094764,
@@ -340,27 +340,6 @@
       "updated": "2026-12-01T17:37:07.049Z"
     },
     {
-      "id": 2098980505,
-      "productId": 3736584269,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 937151137,
-        "name": "Looping Rooms LLC",
-        "deprecatedId": 12010454617
-      },
-      "displayName": "VIP",
-      "displayDescription": "A shiny gold VIP tag over your head, plus 20% extra cash from everything you build.",
-      "displayIconImageAssetId": 110535604446517,
-      "created": "2026-11-26T15:36:58.633Z",
-      "updated": "2026-12-01T17:37:03.811Z"
-    },
-    {
       "id": 2100078699,
       "productId": 3736584256,
       "name": "2x Cash",
@@ -380,6 +359,27 @@
       "displayIconImageAssetId": 106520434640686,
       "created": "2026-11-26T15:36:56.87Z",
       "updated": "2026-12-01T17:37:02.924Z"
+    },
+    {
+      "id": 2098980505,
+      "productId": 3736584269,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "VIP",
+      "displayDescription": "A shiny gold VIP tag over your head, plus 20% extra cash from everything you build.",
+      "displayIconImageAssetId": 110535604446517,
+      "created": "2026-11-26T15:36:58.633Z",
+      "updated": "2026-12-01T17:37:03.811Z"
     },
     {
       "id": 2102143018,
@@ -449,27 +449,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2099125976,
-        "productId": 3737297640,
-        "name": "OP Drill",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 937151137,
-          "name": "Looping Rooms LLC",
-          "deprecatedId": 12010454617
-        },
-        "displayName": "OP Drill",
-        "displayDescription": "Your drill digs 3x more and 50% wider - and glows gold! Yours forever, on every house.",
-        "displayIconImageAssetId": 108355048807794,
-        "created": "2026-11-28T13:14:31.34Z",
-        "updated": "2026-12-03T18:51:29.254Z"
-      },
-      {
         "id": 2099437998,
         "productId": 3737297662,
         "name": "Infinite Storage",
@@ -489,6 +468,27 @@
         "displayIconImageAssetId": 89260882859183,
         "created": "2026-11-28T13:14:38.011Z",
         "updated": "2026-12-01T17:37:08.677Z"
+      },
+      {
+        "id": 2099125976,
+        "productId": 3737297640,
+        "name": "OP Drill",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "OP Drill",
+        "displayDescription": "Your drill digs 3x more and 50% wider - and glows gold! Yours forever, on every house.",
+        "displayIconImageAssetId": 108355048807794,
+        "created": "2026-11-28T13:14:31.34Z",
+        "updated": "2026-12-03T18:51:29.254Z"
       },
       {
         "id": 2111094764,
@@ -596,27 +596,6 @@
         "updated": "2026-12-01T17:37:07.049Z"
       },
       {
-        "id": 2098980505,
-        "productId": 3736584269,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 937151137,
-          "name": "Looping Rooms LLC",
-          "deprecatedId": 12010454617
-        },
-        "displayName": "VIP",
-        "displayDescription": "A shiny gold VIP tag over your head, plus 20% extra cash from everything you build.",
-        "displayIconImageAssetId": 110535604446517,
-        "created": "2026-11-26T15:36:58.633Z",
-        "updated": "2026-12-01T17:37:03.811Z"
-      },
-      {
         "id": 2100078699,
         "productId": 3736584256,
         "name": "2x Cash",
@@ -636,6 +615,27 @@
         "displayIconImageAssetId": 106520434640686,
         "created": "2026-11-26T15:36:56.87Z",
         "updated": "2026-12-01T17:37:02.924Z"
+      },
+      {
+        "id": 2098980505,
+        "productId": 3736584269,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "VIP",
+        "displayDescription": "A shiny gold VIP tag over your head, plus 20% extra cash from everything you build.",
+        "displayIconImageAssetId": 110535604446517,
+        "created": "2026-11-26T15:36:58.633Z",
+        "updated": "2026-12-01T17:37:03.811Z"
       },
       {
         "id": 2102143018,

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10776189082,
-  "checked_at": "2026-12-07T23:29:47Z",
+  "checked_at": "2026-12-08T01:50:34Z",
   "chart_entry": {
     "universe_id": 10776189082,
-    "name": "[UPD] Ragdoll Streets",
-    "playing": 6228,
+    "name": "[2X] Ragdoll Streets",
+    "playing": 7450,
     "root_place_id": 138682348616613,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
-    "rank_change": 2,
+    "rank_change": 0,
     "rank": 47
   },
   "robloxGame": null,
@@ -18,7 +18,7 @@
     "game": {
       "universeId": 10776189082,
       "placeId": 138682348616613,
-      "name": "[UPD] Ragdoll Streets",
+      "name": "[2X] Ragdoll Streets",
       "creator": {
         "id": 464168286,
         "name": "MVP concepts",
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-12T18:01:17.595Z",
-      "updated": "2026-12-07T22:15:27.163Z",
-      "playing": 6175,
-      "visits": 4729128,
-      "favorites": 131144,
-      "likes": 2860,
-      "dislikes": 2334,
-      "likeRatio": 55.1,
+      "updated": "2026-12-08T01:35:32.065Z",
+      "playing": 7432,
+      "visits": 4836273,
+      "favorites": 133856,
+      "likes": 2932,
+      "dislikes": 2382,
+      "likeRatio": 55.2,
       "peak": 9682,
       "peakAt": 1796576400,
       "trackedSince": 1795732406,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 5688,
+        "avgPlaying": 5817,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        5740,
-        5615,
-        5549,
-        5639,
-        5683,
         5540,
         5295,
         4812,
@@ -112,18 +107,30 @@
         5752,
         5693,
         5904,
-        6159
+        6159,
+        6226,
+        6659,
+        7420,
+        7362,
+        7458
       ],
       "url": "https://www.roblox.com/games/138682348616613",
-      "change1h": 7.1,
-      "change24h": 5.3,
+      "change1h": 0.2,
+      "change24h": 30.8,
       "updates": [
+        {
+          "ts": 1796694300,
+          "playing": 7458,
+          "before": 6648,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796682600,
           "playing": 5763,
           "before": 6180,
-          "after": null,
-          "pct": null
+          "after": 6648,
+          "pct": 7.6
         },
         {
           "ts": 1796635800,
@@ -180,13 +187,6 @@
           "before": 5784,
           "after": 8236,
           "pct": 42.4
-        },
-        {
-          "ts": 1796460300,
-          "playing": 5182,
-          "before": 4611,
-          "after": 5699,
-          "pct": 23.6
         }
       ]
     }
@@ -256,27 +256,6 @@
       "updated": "2026-11-21T10:32:47.245Z"
     },
     {
-      "id": 2094482946,
-      "productId": 3732942401,
-      "name": "Crew Founder",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 464168286,
-        "name": "MVP concepts",
-        "deprecatedId": 11748399549
-      },
-      "displayName": "Crew Founder",
-      "displayDescription": "Make your own crew without the $10,000 cash price: a name, a colour and a tag. Members join free.",
-      "displayIconImageAssetId": 86141910417059,
-      "created": "2026-11-17T23:59:43.54Z",
-      "updated": "2026-11-21T10:32:47.245Z"
-    },
-    {
       "id": 2105658402,
       "productId": 3739010002,
       "name": "Armoured",
@@ -317,6 +296,27 @@
       "displayIconImageAssetId": 74868506758585,
       "created": "2026-12-03T10:40:31.869Z",
       "updated": "2026-12-05T12:01:31.979Z"
+    },
+    {
+      "id": 2094482946,
+      "productId": 3732942401,
+      "name": "Crew Founder",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "Crew Founder",
+      "displayDescription": "Make your own crew without the $10,000 cash price: a name, a colour and a tag. Members join free.",
+      "displayIconImageAssetId": 86141910417059,
+      "created": "2026-11-17T23:59:43.54Z",
+      "updated": "2026-11-21T10:32:47.245Z"
     },
     {
       "id": 2108981090,
@@ -428,27 +428,6 @@
         "updated": "2026-11-21T10:32:47.245Z"
       },
       {
-        "id": 2094482946,
-        "productId": 3732942401,
-        "name": "Crew Founder",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 464168286,
-          "name": "MVP concepts",
-          "deprecatedId": 11748399549
-        },
-        "displayName": "Crew Founder",
-        "displayDescription": "Make your own crew without the $10,000 cash price: a name, a colour and a tag. Members join free.",
-        "displayIconImageAssetId": 86141910417059,
-        "created": "2026-11-17T23:59:43.54Z",
-        "updated": "2026-11-21T10:32:47.245Z"
-      },
-      {
         "id": 2105658402,
         "productId": 3739010002,
         "name": "Armoured",
@@ -489,6 +468,27 @@
         "displayIconImageAssetId": 74868506758585,
         "created": "2026-12-03T10:40:31.869Z",
         "updated": "2026-12-05T12:01:31.979Z"
+      },
+      {
+        "id": 2094482946,
+        "productId": 3732942401,
+        "name": "Crew Founder",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "Crew Founder",
+        "displayDescription": "Make your own crew without the $10,000 cash price: a name, a colour and a tag. Members join free.",
+        "displayIconImageAssetId": 86141910417059,
+        "created": "2026-11-17T23:59:43.54Z",
+        "updated": "2026-11-21T10:32:47.245Z"
       },
       {
         "id": 2108981090,

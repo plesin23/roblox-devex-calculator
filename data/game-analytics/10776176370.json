@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776176370,
-  "checked_at": "2026-12-07T23:28:54Z",
+  "checked_at": "2026-12-08T01:49:41Z",
   "chart_entry": {
     "universe_id": 10776176370,
     "name": " RO-CAM [10 MILLION VISITS]",
-    "playing": 3275,
+    "playing": 3862,
     "root_place_id": 72746154142907,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 16,
       "created": "2026-11-12T16:42:49.204Z",
       "updated": "2026-12-07T22:56:51.837Z",
-      "playing": 3252,
-      "visits": 10037059,
-      "favorites": 70134,
-      "likes": 22429,
-      "dislikes": 5886,
+      "playing": 3934,
+      "visits": 10089815,
+      "favorites": 70412,
+      "likes": 22570,
+      "dislikes": 5912,
       "likeRatio": 79.2,
       "peak": 10406,
       "peakAt": 1795881600,
@@ -44,7 +44,7 @@
         "lowUsd": 19005,
         "highUsd": 50680,
         "monthlyRobux": 8335470,
-        "avgPlaying": 3568,
+        "avgPlaying": 3489,
         "basis": "Top Earning chart",
         "earningRank": 376,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        4175,
-        4243,
-        4464,
-        4306,
-        4474,
         4212,
         3962,
         3962,
@@ -110,18 +105,23 @@
         3328,
         3230,
         3270,
-        3174
+        3174,
+        3295,
+        3511,
+        3653,
+        3734,
+        3906
       ],
       "url": "https://www.roblox.com/games/72746154142907",
-      "change1h": -1.4,
-      "change24h": -21.5,
+      "change1h": 7.7,
+      "change24h": -12.1,
       "updates": [
         {
           "ts": 1796678100,
           "playing": 3284,
           "before": 3764,
-          "after": 3264,
-          "pct": -13.3
+          "after": 3291,
+          "pct": -12.6
         },
         {
           "ts": 1796665500,
@@ -338,27 +338,6 @@
       "updated": "2026-11-30T01:23:24.649Z"
     },
     {
-      "id": 2099863449,
-      "productId": 3737033969,
-      "name": "Shotguns",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 453426621,
-        "name": "shlop games",
-        "deprecatedId": 11371994238
-      },
-      "displayName": "Shotguns",
-      "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
-      "displayIconImageAssetId": 93676099162045,
-      "created": "2026-11-27T17:20:34.289Z",
-      "updated": "2026-11-30T01:23:24.841Z"
-    },
-    {
       "id": 2097125826,
       "productId": 3734617473,
       "name": "JBL Speaker",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 82697051190020,
       "created": "2026-11-27T17:20:13.516Z",
       "updated": "2026-11-30T01:23:24.442Z"
+    },
+    {
+      "id": 2099863449,
+      "productId": 3737033969,
+      "name": "Shotguns",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 453426621,
+        "name": "shlop games",
+        "deprecatedId": 11371994238
+      },
+      "displayName": "Shotguns",
+      "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
+      "displayIconImageAssetId": 93676099162045,
+      "created": "2026-11-27T17:20:34.289Z",
+      "updated": "2026-11-30T01:23:24.841Z"
     },
     {
       "id": 2100427442,
@@ -615,27 +615,6 @@
         "updated": "2026-11-30T01:23:24.649Z"
       },
       {
-        "id": 2099863449,
-        "productId": 3737033969,
-        "name": "Shotguns",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 453426621,
-          "name": "shlop games",
-          "deprecatedId": 11371994238
-        },
-        "displayName": "Shotguns",
-        "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
-        "displayIconImageAssetId": 93676099162045,
-        "created": "2026-11-27T17:20:34.289Z",
-        "updated": "2026-11-30T01:23:24.841Z"
-      },
-      {
         "id": 2097125826,
         "productId": 3734617473,
         "name": "JBL Speaker",
@@ -676,6 +655,27 @@
         "displayIconImageAssetId": 82697051190020,
         "created": "2026-11-27T17:20:13.516Z",
         "updated": "2026-11-30T01:23:24.442Z"
+      },
+      {
+        "id": 2099863449,
+        "productId": 3737033969,
+        "name": "Shotguns",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 453426621,
+          "name": "shlop games",
+          "deprecatedId": 11371994238
+        },
+        "displayName": "Shotguns",
+        "displayDescription": "Unlocks these 3 shotguns: Mossberg 590, SPAS-12, Saiga-12. Guns added later are not included.\nGuns from this pass you already own are refunded at their full Marks value.",
+        "displayIconImageAssetId": 93676099162045,
+        "created": "2026-11-27T17:20:34.289Z",
+        "updated": "2026-11-30T01:23:24.841Z"
       },
       {
         "id": 2100427442,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 2619619496,
-  "checked_at": "2026-12-07T23:27:36Z",
+  "checked_at": "2026-12-08T01:48:21Z",
   "chart_entry": {
     "universe_id": 2619619496,
     "name": "[❄️ ADVENT] BedWars",
-    "playing": 18249,
+    "playing": 20857,
     "root_place_id": 6872265039,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 40,
       "created": "2021-05-27T15:14:38.887Z",
       "updated": "2026-12-07T20:07:49.548Z",
-      "playing": 18274,
-      "visits": 11892306702,
-      "favorites": 4681427,
-      "likes": 2503331,
-      "dislikes": 537717,
+      "playing": 20851,
+      "visits": 11892523916,
+      "favorites": 4681489,
+      "likes": 2503373,
+      "dislikes": 537730,
       "likeRatio": 82.3,
       "peak": 36275,
       "peakAt": 1795921200,
@@ -44,7 +44,7 @@
         "lowUsd": 114597,
         "highUsd": 305592,
         "monthlyRobux": 50261897,
-        "avgPlaying": 15842,
+        "avgPlaying": 15373,
         "basis": "Top Earning chart",
         "earningRank": 72,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        24634,
-        25043,
-        25191,
-        24701,
-        24422,
         23108,
         21600,
         19608,
@@ -110,11 +105,16 @@
         15239,
         15724,
         16860,
-        17967
+        17967,
+        18671,
+        19554,
+        20412,
+        20964,
+        20949
       ],
       "url": "https://www.roblox.com/games/6872265039",
-      "change1h": 13.1,
-      "change24h": -25.1,
+      "change1h": 2.2,
+      "change24h": -14.6,
       "updates": [
         {
           "ts": 1796669100,
@@ -317,27 +317,6 @@
       "updated": "2026-11-13T17:31:29.54Z"
     },
     {
-      "id": 20872871,
-      "productId": 1195704582,
-      "name": "Grim Reaper",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Grim Reaper",
-      "displayDescription": "Consuming enemy souls grants health regen, movespeed and invulnerability for 2.5s. Combat is disabled while consuming.",
-      "displayIconImageAssetId": 7229401042,
-      "created": "2021-08-07T17:31:30.667Z",
-      "updated": "2026-11-13T17:31:24.542Z"
-    },
-    {
       "id": 72590411,
       "productId": 1298651285,
       "name": "Evelynn",
@@ -359,9 +338,9 @@
       "updated": "2026-11-13T17:31:31.54Z"
     },
     {
-      "id": 20245233,
-      "productId": 1192567189,
-      "name": "Eldertree",
+      "id": 20872871,
+      "productId": 1195704582,
+      "name": "Grim Reaper",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -373,11 +352,11 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Eldertree",
-      "displayDescription": "Collect tree orbs around the map to increase size and max HP. Cannot buy armor.",
-      "displayIconImageAssetId": 7157181618,
-      "created": "2021-07-24T20:19:44.647Z",
-      "updated": "2026-11-13T17:31:06.543Z"
+      "displayName": "Grim Reaper",
+      "displayDescription": "Consuming enemy souls grants health regen, movespeed and invulnerability for 2.5s. Combat is disabled while consuming.",
+      "displayIconImageAssetId": 7229401042,
+      "created": "2021-08-07T17:31:30.667Z",
+      "updated": "2026-11-13T17:31:24.542Z"
     },
     {
       "id": 111620008,
@@ -420,6 +399,27 @@
       "displayIconImageAssetId": 7193215236,
       "created": "2021-08-02T18:22:35.227Z",
       "updated": "2026-11-13T17:31:24.542Z"
+    },
+    {
+      "id": 20245233,
+      "productId": 1192567189,
+      "name": "Eldertree",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Eldertree",
+      "displayDescription": "Collect tree orbs around the map to increase size and max HP. Cannot buy armor.",
+      "displayIconImageAssetId": 7157181618,
+      "created": "2021-07-24T20:19:44.647Z",
+      "updated": "2026-11-13T17:31:06.543Z"
     },
     {
       "id": 18876495,
@@ -548,48 +548,6 @@
       "updated": "2026-11-13T17:31:26.55Z"
     },
     {
-      "id": 845519348,
-      "productId": 1860991518,
-      "name": "Triton",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Triton",
-      "displayDescription": "Hurl your trident toward a wall, or your opponents, to quickly travel and dominate the battlefield.",
-      "displayIconImageAssetId": 18251550181,
-      "created": "2024-06-28T22:14:20.415Z",
-      "updated": "2026-11-13T17:31:34.548Z"
-    },
-    {
-      "id": 42490369,
-      "productId": 1260956569,
-      "name": "Cyber Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Cyber Kit",
-      "displayDescription": "Deploy and control drones to pickup resources from around the map. Drones can also airdrop primed TNT.",
-      "displayIconImageAssetId": 9507139003,
-      "created": "2022-04-30T15:25:08.23Z",
-      "updated": "2026-11-13T17:31:27.551Z"
-    },
-    {
       "id": 255781462,
       "productId": 1644316096,
       "name": "Milo",
@@ -609,6 +567,27 @@
       "displayIconImageAssetId": 14784482351,
       "created": "2023-09-16T02:19:07.613Z",
       "updated": "2026-11-13T17:31:26.55Z"
+    },
+    {
+      "id": 845519348,
+      "productId": 1860991518,
+      "name": "Triton",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Triton",
+      "displayDescription": "Hurl your trident toward a wall, or your opponents, to quickly travel and dominate the battlefield.",
+      "displayIconImageAssetId": 18251550181,
+      "created": "2024-06-28T22:14:20.415Z",
+      "updated": "2026-11-13T17:31:34.548Z"
     },
     {
       "id": 893892894,
@@ -632,6 +611,27 @@
       "updated": "2026-11-13T17:31:35.54Z"
     },
     {
+      "id": 42490369,
+      "productId": 1260956569,
+      "name": "Cyber Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Cyber Kit",
+      "displayDescription": "Deploy and control drones to pickup resources from around the map. Drones can also airdrop primed TNT.",
+      "displayIconImageAssetId": 9507139003,
+      "created": "2022-04-30T15:25:08.23Z",
+      "updated": "2026-11-13T17:31:27.551Z"
+    },
+    {
       "id": 97149830,
       "productId": 1329091495,
       "name": "Crypt",
@@ -651,48 +651,6 @@
       "displayIconImageAssetId": 11346679335,
       "created": "2022-10-22T13:59:14.977Z",
       "updated": "2026-11-13T17:31:38.543Z"
-    },
-    {
-      "id": 19275795,
-      "productId": 1186222724,
-      "name": "Archer",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Archer",
-      "displayDescription": "+20% projectile damage and access to the Tactical Crossbow in Item Shop.",
-      "displayIconImageAssetId": 7308602163,
-      "created": "2021-06-27T18:09:48.653Z",
-      "updated": "2026-11-13T17:30:27.549Z"
-    },
-    {
-      "id": 893937811,
-      "productId": 1910069645,
-      "name": "Kaida Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Kaida Kit",
-      "displayDescription": "🐲 Kaida, the Dragon Summoner - Utilize her pact with a Void dragon to summon a claw to swipe multiple enemies at once, or summon the dragon’s head through a portal at your feet to damage all surrounding enemies in a large area.",
-      "displayIconImageAssetId": 112131182548100,
-      "created": "2024-08-16T04:28:33.777Z",
-      "updated": "2026-11-13T17:31:35.54Z"
     },
     {
       "id": 20030035,
@@ -716,6 +674,27 @@
       "updated": "2026-11-13T17:30:55.54Z"
     },
     {
+      "id": 19275795,
+      "productId": 1186222724,
+      "name": "Archer",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Archer",
+      "displayDescription": "+20% projectile damage and access to the Tactical Crossbow in Item Shop.",
+      "displayIconImageAssetId": 7308602163,
+      "created": "2021-06-27T18:09:48.653Z",
+      "updated": "2026-11-13T17:30:27.549Z"
+    },
+    {
       "id": 24913310,
       "productId": 1221272434,
       "name": "Vanessa",
@@ -735,6 +714,27 @@
       "displayIconImageAssetId": 7987731372,
       "created": "2021-11-13T17:02:50.513Z",
       "updated": "2026-11-13T17:31:26.55Z"
+    },
+    {
+      "id": 893937811,
+      "productId": 1910069645,
+      "name": "Kaida Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Kaida Kit",
+      "displayDescription": "🐲 Kaida, the Dragon Summoner - Utilize her pact with a Void dragon to summon a claw to swipe multiple enemies at once, or summon the dragon’s head through a portal at your feet to damage all surrounding enemies in a large area.",
+      "displayIconImageAssetId": 112131182548100,
+      "created": "2024-08-16T04:28:33.777Z",
+      "updated": "2026-11-13T17:31:35.54Z"
     },
     {
       "id": 21421966,
@@ -779,27 +779,6 @@
       "updated": "2026-11-13T17:29:51.544Z"
     },
     {
-      "id": 893913917,
-      "productId": 1910069890,
-      "name": "Nazar Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Nazar Kit",
-      "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
-      "displayIconImageAssetId": 127892255975516,
-      "created": "2024-08-16T04:27:53.058Z",
-      "updated": "2026-11-13T17:31:35.54Z"
-    },
-    {
       "id": 24393543,
       "productId": 1217030295,
       "name": "Axolotl Amy",
@@ -819,6 +798,27 @@
       "displayIconImageAssetId": 7873479307,
       "created": "2021-11-01T20:38:13.267Z",
       "updated": "2026-11-13T17:31:25.547Z"
+    },
+    {
+      "id": 893913917,
+      "productId": 1910069890,
+      "name": "Nazar Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Nazar Kit",
+      "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
+      "displayIconImageAssetId": 127892255975516,
+      "created": "2024-08-16T04:27:53.058Z",
+      "updated": "2026-11-13T17:31:35.54Z"
     },
     {
       "id": 21261740,
@@ -842,9 +842,9 @@
       "updated": "2026-11-13T17:31:24.542Z"
     },
     {
-      "id": 19722364,
-      "productId": 1189444392,
-      "name": "Melody",
+      "id": 719110861,
+      "productId": 1758774566,
+      "name": "Lian",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -856,11 +856,11 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Melody",
-      "displayDescription": "Melody spawns with a guitar that can heal nearby teammates.",
-      "displayIconImageAssetId": 7308735973,
-      "created": "2021-07-10T16:54:23.797Z",
-      "updated": "2026-11-13T17:30:42.544Z"
+      "displayName": "Lian",
+      "displayDescription": "Unlocks the Lian Kit",
+      "displayIconImageAssetId": 16443534348,
+      "created": "2024-02-19T23:22:52.13Z",
+      "updated": "2026-11-13T17:31:31.54Z"
     },
     {
       "id": 850765902,
@@ -905,9 +905,9 @@
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
-      "id": 719110861,
-      "productId": 1758774566,
-      "name": "Lian",
+      "id": 19722364,
+      "productId": 1189444392,
+      "name": "Melody",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -919,11 +919,11 @@
         "name": "Easy.gg",
         "deprecatedId": 1511970384
       },
-      "displayName": "Lian",
-      "displayDescription": "Unlocks the Lian Kit",
-      "displayIconImageAssetId": 16443534348,
-      "created": "2024-02-19T23:22:52.13Z",
-      "updated": "2026-11-13T17:31:31.54Z"
+      "displayName": "Melody",
+      "displayDescription": "Melody spawns with a guitar that can heal nearby teammates.",
+      "displayIconImageAssetId": 7308735973,
+      "created": "2021-07-10T16:54:23.797Z",
+      "updated": "2026-11-13T17:30:42.544Z"
     },
     {
       "id": 32610830,
@@ -945,6 +945,27 @@
       "displayIconImageAssetId": 9041601159,
       "created": "2022-03-06T23:16:19.207Z",
       "updated": "2026-11-13T17:31:27.551Z"
+    },
+    {
+      "id": 169772861,
+      "productId": 1529546887,
+      "name": "Lyla",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Lyla",
+      "displayDescription": "",
+      "displayIconImageAssetId": 13280254694,
+      "created": "2023-04-28T21:53:42.333Z",
+      "updated": "2026-11-13T17:30:06.544Z"
     },
     {
       "id": 952119163,
@@ -989,27 +1010,6 @@
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
-      "id": 169772861,
-      "productId": 1529546887,
-      "name": "Lyla",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Lyla",
-      "displayDescription": "",
-      "displayIconImageAssetId": 13280254694,
-      "created": "2023-04-28T21:53:42.333Z",
-      "updated": "2026-11-13T17:30:06.544Z"
-    },
-    {
       "id": 1003015617,
       "productId": 2673708845,
       "name": "Agni Kit",
@@ -1052,27 +1052,6 @@
       "updated": "2026-11-13T17:31:35.54Z"
     },
     {
-      "id": 893911891,
-      "productId": 1910069973,
-      "name": "Wren Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Wren Kit",
-      "displayDescription": "🗝️ Wren, the Black Market Trader - Summon a secret black market offering powerful potions and random deals. Earn a cut from every sale, and use Shadow Coins gathered from fallen players to upgrade your shop.",
-      "displayIconImageAssetId": 134357838145462,
-      "created": "2024-08-16T04:27:23.291Z",
-      "updated": "2026-11-13T17:31:35.54Z"
-    },
-    {
       "id": 19086951,
       "productId": 1184636099,
       "name": "Baker",
@@ -1092,6 +1071,27 @@
       "displayIconImageAssetId": 7309448943,
       "created": "2021-06-21T20:00:31.667Z",
       "updated": "2026-11-13T17:30:25.543Z"
+    },
+    {
+      "id": 893911891,
+      "productId": 1910069973,
+      "name": "Wren Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Wren Kit",
+      "displayDescription": "🗝️ Wren, the Black Market Trader - Summon a secret black market offering powerful potions and random deals. Earn a cut from every sale, and use Shadow Coins gathered from fallen players to upgrade your shop.",
+      "displayIconImageAssetId": 134357838145462,
+      "created": "2024-08-16T04:27:23.291Z",
+      "updated": "2026-11-13T17:31:35.54Z"
     },
     {
       "id": 1003729549,
@@ -1178,27 +1178,6 @@
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
-      "id": 1004335582,
-      "productId": 2673708490,
-      "name": "Styx Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "Easy.gg",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Styx Kit",
-      "displayDescription": "Unlocks the Styx kit",
-      "displayIconImageAssetId": 70965022556769,
-      "created": "2024-12-13T04:29:20.739Z",
-      "updated": "2026-11-13T17:27:50.004Z"
-    },
-    {
       "id": 104797973,
       "productId": 1338298268,
       "name": "Zenith",
@@ -1218,6 +1197,27 @@
       "displayIconImageAssetId": 11598087823,
       "created": "2022-11-18T20:13:52.44Z",
       "updated": "2026-11-13T17:29:51.544Z"
+    },
+    {
+      "id": 1004335582,
+      "productId": 2673708490,
+      "name": "Styx Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "Easy.gg",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Styx Kit",
+      "displayDescription": "Unlocks the Styx kit",
+      "displayIconImageAssetId": 70965022556769,
+      "created": "2024-12-13T04:29:20.739Z",
+      "updated": "2026-11-13T17:27:50.004Z"
     },
     {
       "id": 2055377109,
@@ -2043,27 +2043,6 @@
         "updated": "2026-11-13T17:31:29.54Z"
       },
       {
-        "id": 20872871,
-        "productId": 1195704582,
-        "name": "Grim Reaper",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Grim Reaper",
-        "displayDescription": "Consuming enemy souls grants health regen, movespeed and invulnerability for 2.5s. Combat is disabled while consuming.",
-        "displayIconImageAssetId": 7229401042,
-        "created": "2021-08-07T17:31:30.667Z",
-        "updated": "2026-11-13T17:31:24.542Z"
-      },
-      {
         "id": 72590411,
         "productId": 1298651285,
         "name": "Evelynn",
@@ -2085,9 +2064,9 @@
         "updated": "2026-11-13T17:31:31.54Z"
       },
       {
-        "id": 20245233,
-        "productId": 1192567189,
-        "name": "Eldertree",
+        "id": 20872871,
+        "productId": 1195704582,
+        "name": "Grim Reaper",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2099,11 +2078,11 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Eldertree",
-        "displayDescription": "Collect tree orbs around the map to increase size and max HP. Cannot buy armor.",
-        "displayIconImageAssetId": 7157181618,
-        "created": "2021-07-24T20:19:44.647Z",
-        "updated": "2026-11-13T17:31:06.543Z"
+        "displayName": "Grim Reaper",
+        "displayDescription": "Consuming enemy souls grants health regen, movespeed and invulnerability for 2.5s. Combat is disabled while consuming.",
+        "displayIconImageAssetId": 7229401042,
+        "created": "2021-08-07T17:31:30.667Z",
+        "updated": "2026-11-13T17:31:24.542Z"
       },
       {
         "id": 111620008,
@@ -2146,6 +2125,27 @@
         "displayIconImageAssetId": 7193215236,
         "created": "2021-08-02T18:22:35.227Z",
         "updated": "2026-11-13T17:31:24.542Z"
+      },
+      {
+        "id": 20245233,
+        "productId": 1192567189,
+        "name": "Eldertree",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Eldertree",
+        "displayDescription": "Collect tree orbs around the map to increase size and max HP. Cannot buy armor.",
+        "displayIconImageAssetId": 7157181618,
+        "created": "2021-07-24T20:19:44.647Z",
+        "updated": "2026-11-13T17:31:06.543Z"
       },
       {
         "id": 18876495,
@@ -2274,48 +2274,6 @@
         "updated": "2026-11-13T17:31:26.55Z"
       },
       {
-        "id": 845519348,
-        "productId": 1860991518,
-        "name": "Triton",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Triton",
-        "displayDescription": "Hurl your trident toward a wall, or your opponents, to quickly travel and dominate the battlefield.",
-        "displayIconImageAssetId": 18251550181,
-        "created": "2024-06-28T22:14:20.415Z",
-        "updated": "2026-11-13T17:31:34.548Z"
-      },
-      {
-        "id": 42490369,
-        "productId": 1260956569,
-        "name": "Cyber Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Cyber Kit",
-        "displayDescription": "Deploy and control drones to pickup resources from around the map. Drones can also airdrop primed TNT.",
-        "displayIconImageAssetId": 9507139003,
-        "created": "2022-04-30T15:25:08.23Z",
-        "updated": "2026-11-13T17:31:27.551Z"
-      },
-      {
         "id": 255781462,
         "productId": 1644316096,
         "name": "Milo",
@@ -2335,6 +2293,27 @@
         "displayIconImageAssetId": 14784482351,
         "created": "2023-09-16T02:19:07.613Z",
         "updated": "2026-11-13T17:31:26.55Z"
+      },
+      {
+        "id": 845519348,
+        "productId": 1860991518,
+        "name": "Triton",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Triton",
+        "displayDescription": "Hurl your trident toward a wall, or your opponents, to quickly travel and dominate the battlefield.",
+        "displayIconImageAssetId": 18251550181,
+        "created": "2024-06-28T22:14:20.415Z",
+        "updated": "2026-11-13T17:31:34.548Z"
       },
       {
         "id": 893892894,
@@ -2358,6 +2337,27 @@
         "updated": "2026-11-13T17:31:35.54Z"
       },
       {
+        "id": 42490369,
+        "productId": 1260956569,
+        "name": "Cyber Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Cyber Kit",
+        "displayDescription": "Deploy and control drones to pickup resources from around the map. Drones can also airdrop primed TNT.",
+        "displayIconImageAssetId": 9507139003,
+        "created": "2022-04-30T15:25:08.23Z",
+        "updated": "2026-11-13T17:31:27.551Z"
+      },
+      {
         "id": 97149830,
         "productId": 1329091495,
         "name": "Crypt",
@@ -2377,48 +2377,6 @@
         "displayIconImageAssetId": 11346679335,
         "created": "2022-10-22T13:59:14.977Z",
         "updated": "2026-11-13T17:31:38.543Z"
-      },
-      {
-        "id": 19275795,
-        "productId": 1186222724,
-        "name": "Archer",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Archer",
-        "displayDescription": "+20% projectile damage and access to the Tactical Crossbow in Item Shop.",
-        "displayIconImageAssetId": 7308602163,
-        "created": "2021-06-27T18:09:48.653Z",
-        "updated": "2026-11-13T17:30:27.549Z"
-      },
-      {
-        "id": 893937811,
-        "productId": 1910069645,
-        "name": "Kaida Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Kaida Kit",
-        "displayDescription": "🐲 Kaida, the Dragon Summoner - Utilize her pact with a Void dragon to summon a claw to swipe multiple enemies at once, or summon the dragon’s head through a portal at your feet to damage all surrounding enemies in a large area.",
-        "displayIconImageAssetId": 112131182548100,
-        "created": "2024-08-16T04:28:33.777Z",
-        "updated": "2026-11-13T17:31:35.54Z"
       },
       {
         "id": 20030035,
@@ -2442,6 +2400,27 @@
         "updated": "2026-11-13T17:30:55.54Z"
       },
       {
+        "id": 19275795,
+        "productId": 1186222724,
+        "name": "Archer",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Archer",
+        "displayDescription": "+20% projectile damage and access to the Tactical Crossbow in Item Shop.",
+        "displayIconImageAssetId": 7308602163,
+        "created": "2021-06-27T18:09:48.653Z",
+        "updated": "2026-11-13T17:30:27.549Z"
+      },
+      {
         "id": 24913310,
         "productId": 1221272434,
         "name": "Vanessa",
@@ -2461,6 +2440,27 @@
         "displayIconImageAssetId": 7987731372,
         "created": "2021-11-13T17:02:50.513Z",
         "updated": "2026-11-13T17:31:26.55Z"
+      },
+      {
+        "id": 893937811,
+        "productId": 1910069645,
+        "name": "Kaida Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Kaida Kit",
+        "displayDescription": "🐲 Kaida, the Dragon Summoner - Utilize her pact with a Void dragon to summon a claw to swipe multiple enemies at once, or summon the dragon’s head through a portal at your feet to damage all surrounding enemies in a large area.",
+        "displayIconImageAssetId": 112131182548100,
+        "created": "2024-08-16T04:28:33.777Z",
+        "updated": "2026-11-13T17:31:35.54Z"
       },
       {
         "id": 21421966,
@@ -2505,27 +2505,6 @@
         "updated": "2026-11-13T17:29:51.544Z"
       },
       {
-        "id": 893913917,
-        "productId": 1910069890,
-        "name": "Nazar Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Nazar Kit",
-        "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
-        "displayIconImageAssetId": 127892255975516,
-        "created": "2024-08-16T04:27:53.058Z",
-        "updated": "2026-11-13T17:31:35.54Z"
-      },
-      {
         "id": 24393543,
         "productId": 1217030295,
         "name": "Axolotl Amy",
@@ -2545,6 +2524,27 @@
         "displayIconImageAssetId": 7873479307,
         "created": "2021-11-01T20:38:13.267Z",
         "updated": "2026-11-13T17:31:25.547Z"
+      },
+      {
+        "id": 893913917,
+        "productId": 1910069890,
+        "name": "Nazar Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Nazar Kit",
+        "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
+        "displayIconImageAssetId": 127892255975516,
+        "created": "2024-08-16T04:27:53.058Z",
+        "updated": "2026-11-13T17:31:35.54Z"
       },
       {
         "id": 21261740,
@@ -2568,9 +2568,9 @@
         "updated": "2026-11-13T17:31:24.542Z"
       },
       {
-        "id": 19722364,
-        "productId": 1189444392,
-        "name": "Melody",
+        "id": 719110861,
+        "productId": 1758774566,
+        "name": "Lian",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2582,11 +2582,11 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Melody",
-        "displayDescription": "Melody spawns with a guitar that can heal nearby teammates.",
-        "displayIconImageAssetId": 7308735973,
-        "created": "2021-07-10T16:54:23.797Z",
-        "updated": "2026-11-13T17:30:42.544Z"
+        "displayName": "Lian",
+        "displayDescription": "Unlocks the Lian Kit",
+        "displayIconImageAssetId": 16443534348,
+        "created": "2024-02-19T23:22:52.13Z",
+        "updated": "2026-11-13T17:31:31.54Z"
       },
       {
         "id": 850765902,
@@ -2631,9 +2631,9 @@
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {
-        "id": 719110861,
-        "productId": 1758774566,
-        "name": "Lian",
+        "id": 19722364,
+        "productId": 1189444392,
+        "name": "Melody",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2645,11 +2645,11 @@
           "name": "Easy.gg",
           "deprecatedId": 1511970384
         },
-        "displayName": "Lian",
-        "displayDescription": "Unlocks the Lian Kit",
-        "displayIconImageAssetId": 16443534348,
-        "created": "2024-02-19T23:22:52.13Z",
-        "updated": "2026-11-13T17:31:31.54Z"
+        "displayName": "Melody",
+        "displayDescription": "Melody spawns with a guitar that can heal nearby teammates.",
+        "displayIconImageAssetId": 7308735973,
+        "created": "2021-07-10T16:54:23.797Z",
+        "updated": "2026-11-13T17:30:42.544Z"
       },
       {
         "id": 32610830,
@@ -2671,6 +2671,27 @@
         "displayIconImageAssetId": 9041601159,
         "created": "2022-03-06T23:16:19.207Z",
         "updated": "2026-11-13T17:31:27.551Z"
+      },
+      {
+        "id": 169772861,
+        "productId": 1529546887,
+        "name": "Lyla",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Lyla",
+        "displayDescription": "",
+        "displayIconImageAssetId": 13280254694,
+        "created": "2023-04-28T21:53:42.333Z",
+        "updated": "2026-11-13T17:30:06.544Z"
       },
       {
         "id": 952119163,
@@ -2715,27 +2736,6 @@
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {
-        "id": 169772861,
-        "productId": 1529546887,
-        "name": "Lyla",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Lyla",
-        "displayDescription": "",
-        "displayIconImageAssetId": 13280254694,
-        "created": "2023-04-28T21:53:42.333Z",
-        "updated": "2026-11-13T17:30:06.544Z"
-      },
-      {
         "id": 1003015617,
         "productId": 2673708845,
         "name": "Agni Kit",
@@ -2778,27 +2778,6 @@
         "updated": "2026-11-13T17:31:35.54Z"
       },
       {
-        "id": 893911891,
-        "productId": 1910069973,
-        "name": "Wren Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Wren Kit",
-        "displayDescription": "🗝️ Wren, the Black Market Trader - Summon a secret black market offering powerful potions and random deals. Earn a cut from every sale, and use Shadow Coins gathered from fallen players to upgrade your shop.",
-        "displayIconImageAssetId": 134357838145462,
-        "created": "2024-08-16T04:27:23.291Z",
-        "updated": "2026-11-13T17:31:35.54Z"
-      },
-      {
         "id": 19086951,
         "productId": 1184636099,
         "name": "Baker",
@@ -2818,6 +2797,27 @@
         "displayIconImageAssetId": 7309448943,
         "created": "2021-06-21T20:00:31.667Z",
         "updated": "2026-11-13T17:30:25.543Z"
+      },
+      {
+        "id": 893911891,
+        "productId": 1910069973,
+        "name": "Wren Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Wren Kit",
+        "displayDescription": "🗝️ Wren, the Black Market Trader - Summon a secret black market offering powerful potions and random deals. Earn a cut from every sale, and use Shadow Coins gathered from fallen players to upgrade your shop.",
+        "displayIconImageAssetId": 134357838145462,
+        "created": "2024-08-16T04:27:23.291Z",
+        "updated": "2026-11-13T17:31:35.54Z"
       },
       {
         "id": 1003729549,
@@ -2904,27 +2904,6 @@
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {
-        "id": 1004335582,
-        "productId": 2673708490,
-        "name": "Styx Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "Easy.gg",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Styx Kit",
-        "displayDescription": "Unlocks the Styx kit",
-        "displayIconImageAssetId": 70965022556769,
-        "created": "2024-12-13T04:29:20.739Z",
-        "updated": "2026-11-13T17:27:50.004Z"
-      },
-      {
         "id": 104797973,
         "productId": 1338298268,
         "name": "Zenith",
@@ -2944,6 +2923,27 @@
         "displayIconImageAssetId": 11598087823,
         "created": "2022-11-18T20:13:52.44Z",
         "updated": "2026-11-13T17:29:51.544Z"
+      },
+      {
+        "id": 1004335582,
+        "productId": 2673708490,
+        "name": "Styx Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "Easy.gg",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Styx Kit",
+        "displayDescription": "Unlocks the Styx kit",
+        "displayIconImageAssetId": 70965022556769,
+        "created": "2024-12-13T04:29:20.739Z",
+        "updated": "2026-11-13T17:27:50.004Z"
       },
       {
         "id": 2055377109,

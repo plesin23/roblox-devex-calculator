@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10777464027,
-  "checked_at": "2026-12-07T23:29:10Z",
+  "checked_at": "2026-12-08T01:49:57Z",
   "chart_entry": {
     "universe_id": 10777464027,
     "name": "[Data Fix] Jujutsu Ragdoll Sandbox",
-    "playing": 5191,
+    "playing": 4978,
     "root_place_id": 86120014865160,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-fd78f713e38a60c709c395e2accf8348/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 24
   },
   "robloxGame": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-fd78f713e38a60c709c395e2accf8348/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-11-18T04:10:20.372Z",
-      "updated": "2026-12-07T23:17:47.662Z",
-      "playing": 5205,
-      "visits": 7012127,
-      "favorites": 428497,
-      "likes": 31340,
-      "dislikes": 1456,
-      "likeRatio": 95.6,
+      "updated": "2026-12-08T00:48:58.39Z",
+      "playing": 4979,
+      "visits": 7076903,
+      "favorites": 431077,
+      "likes": 31503,
+      "dislikes": 1472,
+      "likeRatio": 95.5,
       "peak": 14609,
       "peakAt": 1796499900,
       "trackedSince": 1795732356,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 5269,
+        "avgPlaying": 5166,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        6538,
-        6092,
-        6151,
-        5783,
-        6094,
         5852,
         5587,
         5257,
@@ -112,18 +107,30 @@
         4897,
         4957,
         5140,
-        5045
+        5045,
+        5437,
+        5360,
+        5257,
+        5129,
+        5011
       ],
       "url": "https://www.roblox.com/games/86120014865160",
-      "change1h": 2.9,
-      "change24h": -20.4,
+      "change1h": -5.3,
+      "change24h": -18.3,
       "updates": [
+        {
+          "ts": 1796690700,
+          "playing": 5257,
+          "before": 5144,
+          "after": 5105,
+          "pct": -0.7
+        },
         {
           "ts": 1796676300,
           "playing": 4635,
           "before": 5102,
-          "after": 4963,
-          "pct": -2.7
+          "after": 5015,
+          "pct": -1.7
         },
         {
           "ts": 1796601600,
@@ -180,13 +187,6 @@
           "before": 7071,
           "after": 7735,
           "pct": 9.4
-        },
-        {
-          "ts": 1796363100,
-          "playing": 4040,
-          "before": 4493,
-          "after": 4189,
-          "pct": -6.8
         }
       ]
     }
@@ -214,27 +214,6 @@
       "updated": "2026-11-27T04:41:44.321Z"
     },
     {
-      "id": 2098698936,
-      "productId": 3736794874,
-      "name": "ALL CHARACTERS",
-      "isForSale": true,
-      "price": 1000,
-      "userBasePriceInRobux": 1000,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 238524032,
-        "name": "Infinite Void Interactive",
-        "deprecatedId": 11892683843
-      },
-      "displayName": "ALL CHARACTERS",
-      "displayDescription": "GIVES YOU ALL THE CHARACTERS (FUTURE ONES TOO)",
-      "displayIconImageAssetId": 126489069635043,
-      "created": "2026-11-27T04:44:23.847Z",
-      "updated": "2026-11-29T07:32:27.219Z"
-    },
-    {
       "id": 2092875174,
       "productId": 3733106545,
       "name": "Sandbox Tools",
@@ -254,6 +233,27 @@
       "displayIconImageAssetId": 116139417587548,
       "created": "2026-11-18T18:19:14.65Z",
       "updated": "2026-11-19T22:18:34.65Z"
+    },
+    {
+      "id": 2098698936,
+      "productId": 3736794874,
+      "name": "ALL CHARACTERS",
+      "isForSale": true,
+      "price": 1000,
+      "userBasePriceInRobux": 1000,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 238524032,
+        "name": "Infinite Void Interactive",
+        "deprecatedId": 11892683843
+      },
+      "displayName": "ALL CHARACTERS",
+      "displayDescription": "GIVES YOU ALL THE CHARACTERS (FUTURE ONES TOO)",
+      "displayIconImageAssetId": 126489069635043,
+      "created": "2026-11-27T04:44:23.847Z",
+      "updated": "2026-11-29T07:32:27.219Z"
     },
     {
       "id": 2107789173,
@@ -403,27 +403,6 @@
       "updated": "2026-11-18T19:35:59.386Z"
     },
     {
-      "id": 2099904921,
-      "productId": 3736796745,
-      "name": "medium donation",
-      "isForSale": true,
-      "price": 100,
-      "userBasePriceInRobux": 100,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 238524032,
-        "name": "Infinite Void Interactive",
-        "deprecatedId": 11892683843
-      },
-      "displayName": "medium donation",
-      "displayDescription": "",
-      "displayIconImageAssetId": 78011234479725,
-      "created": "2026-11-27T04:48:51.527Z",
-      "updated": "2026-11-27T04:49:57.113Z"
-    },
-    {
       "id": 2099868937,
       "productId": 3736796830,
       "name": "large donation",
@@ -443,6 +422,27 @@
       "displayIconImageAssetId": 71956819315731,
       "created": "2026-11-27T04:49:04.107Z",
       "updated": "2026-11-27T04:50:11.365Z"
+    },
+    {
+      "id": 2099904921,
+      "productId": 3736796745,
+      "name": "medium donation",
+      "isForSale": true,
+      "price": 100,
+      "userBasePriceInRobux": 100,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 238524032,
+        "name": "Infinite Void Interactive",
+        "deprecatedId": 11892683843
+      },
+      "displayName": "medium donation",
+      "displayDescription": "",
+      "displayIconImageAssetId": 78011234479725,
+      "created": "2026-11-27T04:48:51.527Z",
+      "updated": "2026-11-27T04:49:57.113Z"
     },
     {
       "id": 2099802926,
@@ -512,27 +512,6 @@
         "updated": "2026-11-27T04:41:44.321Z"
       },
       {
-        "id": 2098698936,
-        "productId": 3736794874,
-        "name": "ALL CHARACTERS",
-        "isForSale": true,
-        "price": 1000,
-        "userBasePriceInRobux": 1000,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 238524032,
-          "name": "Infinite Void Interactive",
-          "deprecatedId": 11892683843
-        },
-        "displayName": "ALL CHARACTERS",
-        "displayDescription": "GIVES YOU ALL THE CHARACTERS (FUTURE ONES TOO)",
-        "displayIconImageAssetId": 126489069635043,
-        "created": "2026-11-27T04:44:23.847Z",
-        "updated": "2026-11-29T07:32:27.219Z"
-      },
-      {
         "id": 2092875174,
         "productId": 3733106545,
         "name": "Sandbox Tools",
@@ -552,6 +531,27 @@
         "displayIconImageAssetId": 116139417587548,
         "created": "2026-11-18T18:19:14.65Z",
         "updated": "2026-11-19T22:18:34.65Z"
+      },
+      {
+        "id": 2098698936,
+        "productId": 3736794874,
+        "name": "ALL CHARACTERS",
+        "isForSale": true,
+        "price": 1000,
+        "userBasePriceInRobux": 1000,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 238524032,
+          "name": "Infinite Void Interactive",
+          "deprecatedId": 11892683843
+        },
+        "displayName": "ALL CHARACTERS",
+        "displayDescription": "GIVES YOU ALL THE CHARACTERS (FUTURE ONES TOO)",
+        "displayIconImageAssetId": 126489069635043,
+        "created": "2026-11-27T04:44:23.847Z",
+        "updated": "2026-11-29T07:32:27.219Z"
       },
       {
         "id": 2107789173,
@@ -701,27 +701,6 @@
         "updated": "2026-11-18T19:35:59.386Z"
       },
       {
-        "id": 2099904921,
-        "productId": 3736796745,
-        "name": "medium donation",
-        "isForSale": true,
-        "price": 100,
-        "userBasePriceInRobux": 100,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 238524032,
-          "name": "Infinite Void Interactive",
-          "deprecatedId": 11892683843
-        },
-        "displayName": "medium donation",
-        "displayDescription": "",
-        "displayIconImageAssetId": 78011234479725,
-        "created": "2026-11-27T04:48:51.527Z",
-        "updated": "2026-11-27T04:49:57.113Z"
-      },
-      {
         "id": 2099868937,
         "productId": 3736796830,
         "name": "large donation",
@@ -741,6 +720,27 @@
         "displayIconImageAssetId": 71956819315731,
         "created": "2026-11-27T04:49:04.107Z",
         "updated": "2026-11-27T04:50:11.365Z"
+      },
+      {
+        "id": 2099904921,
+        "productId": 3736796745,
+        "name": "medium donation",
+        "isForSale": true,
+        "price": 100,
+        "userBasePriceInRobux": 100,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 238524032,
+          "name": "Infinite Void Interactive",
+          "deprecatedId": 11892683843
+        },
+        "displayName": "medium donation",
+        "displayDescription": "",
+        "displayIconImageAssetId": 78011234479725,
+        "created": "2026-11-27T04:48:51.527Z",
+        "updated": "2026-11-27T04:49:57.113Z"
       },
       {
         "id": 2099802926,

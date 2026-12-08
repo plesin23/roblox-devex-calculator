@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10777186015,
-  "checked_at": "2026-12-07T23:28:52Z",
+  "checked_at": "2026-12-08T01:49:39Z",
   "chart_entry": {
     "universe_id": 10777186015,
     "name": "Block PVP",
-    "playing": 7911,
+    "playing": 8862,
     "root_place_id": 104293512812895,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3a227d3ec81bafc3bb46d68bd88a4a7d/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 20
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3a227d3ec81bafc3bb46d68bd88a4a7d/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-16T20:00:42.512Z",
-      "updated": "2026-12-03T05:32:05.748Z",
-      "playing": 7953,
-      "visits": 9789155,
-      "favorites": 21303,
-      "likes": 11823,
-      "dislikes": 1056,
+      "updated": "2026-12-08T01:45:42.086Z",
+      "playing": 8874,
+      "visits": 9871101,
+      "favorites": 21475,
+      "likes": 11915,
+      "dislikes": 1065,
       "likeRatio": 91.8,
       "peak": 22356,
       "peakAt": 1796487300,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 10916,
+        "avgPlaying": 10892,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        8246,
-        8814,
-        9240,
-        9267,
-        9125,
         8996,
         8747,
         8228,
@@ -112,12 +107,24 @@
         7866,
         7644,
         7802,
-        7938
+        7938,
+        7716,
+        8253,
+        8634,
+        8961,
+        8890
       ],
       "url": "https://www.roblox.com/games/104293512812895",
-      "change1h": 2.7,
-      "change24h": -5.4,
+      "change1h": 2.8,
+      "change24h": -2.8,
       "updates": [
+        {
+          "ts": 1796692500,
+          "playing": 8961,
+          "before": 8050,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796271300,
           "playing": 7560,
@@ -193,27 +200,6 @@
       "updated": "2026-11-23T13:09:23.555Z"
     },
     {
-      "id": 2099730747,
-      "productId": 3736676708,
-      "name": "Infinite Potions",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 539264663,
-        "name": "ShiroVerse",
-        "deprecatedId": 9817560833
-      },
-      "displayName": "Infinite Potions",
-      "displayDescription": "Spawn with Strength II and Speed II every life. They last until you die, and the pass is yours for good.",
-      "displayIconImageAssetId": 92589476675076,
-      "created": "2026-11-26T21:29:57.225Z",
-      "updated": "2026-11-26T23:02:31.252Z"
-    },
-    {
       "id": 2100330895,
       "productId": 3736734526,
       "name": "Armor Trims",
@@ -233,6 +219,27 @@
       "displayIconImageAssetId": 84334312274716,
       "created": "2026-11-27T01:02:57.71Z",
       "updated": "2026-11-27T03:04:20.372Z"
+    },
+    {
+      "id": 2099730747,
+      "productId": 3736676708,
+      "name": "Infinite Potions",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 539264663,
+        "name": "ShiroVerse",
+        "deprecatedId": 9817560833
+      },
+      "displayName": "Infinite Potions",
+      "displayDescription": "Spawn with Strength II and Speed II every life. They last until you die, and the pass is yours for good.",
+      "displayIconImageAssetId": 92589476675076,
+      "created": "2026-11-26T21:29:57.225Z",
+      "updated": "2026-11-26T23:02:31.252Z"
     },
     {
       "id": 2098662805,
@@ -302,27 +309,6 @@
         "updated": "2026-11-23T13:09:23.555Z"
       },
       {
-        "id": 2099730747,
-        "productId": 3736676708,
-        "name": "Infinite Potions",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 539264663,
-          "name": "ShiroVerse",
-          "deprecatedId": 9817560833
-        },
-        "displayName": "Infinite Potions",
-        "displayDescription": "Spawn with Strength II and Speed II every life. They last until you die, and the pass is yours for good.",
-        "displayIconImageAssetId": 92589476675076,
-        "created": "2026-11-26T21:29:57.225Z",
-        "updated": "2026-11-26T23:02:31.252Z"
-      },
-      {
         "id": 2100330895,
         "productId": 3736734526,
         "name": "Armor Trims",
@@ -342,6 +328,27 @@
         "displayIconImageAssetId": 84334312274716,
         "created": "2026-11-27T01:02:57.71Z",
         "updated": "2026-11-27T03:04:20.372Z"
+      },
+      {
+        "id": 2099730747,
+        "productId": 3736676708,
+        "name": "Infinite Potions",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 539264663,
+          "name": "ShiroVerse",
+          "deprecatedId": 9817560833
+        },
+        "displayName": "Infinite Potions",
+        "displayDescription": "Spawn with Strength II and Speed II every life. They last until you die, and the pass is yours for good.",
+        "displayIconImageAssetId": 92589476675076,
+        "created": "2026-11-26T21:29:57.225Z",
+        "updated": "2026-11-26T23:02:31.252Z"
       },
       {
         "id": 2098662805,

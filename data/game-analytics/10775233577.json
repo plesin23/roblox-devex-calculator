@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10775233577,
-  "checked_at": "2026-12-07T23:26:57Z",
+  "checked_at": "2026-12-08T01:47:55Z",
   "chart_entry": {
     "universe_id": 10775233577,
     "name": "Grow Wings!",
-    "playing": 26252,
+    "playing": 27223,
     "root_place_id": 135213262003668,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cdd0c4005dca6e2e064f547f1594f9d1/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 7
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cdd0c4005dca6e2e064f547f1594f9d1/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-07T22:03:09.51Z",
-      "updated": "2026-12-07T22:56:14.86Z",
-      "playing": 26288,
-      "visits": 10040481,
-      "favorites": 426274,
-      "likes": 65298,
-      "dislikes": 2445,
+      "updated": "2026-12-08T01:46:10.535Z",
+      "playing": 27042,
+      "visits": 10224601,
+      "favorites": 432502,
+      "likes": 66287,
+      "dislikes": 2479,
       "likeRatio": 96.4,
       "peak": 67536,
       "peakAt": 1796521432,
@@ -44,7 +44,7 @@
         "lowUsd": 70891,
         "highUsd": 189044,
         "monthlyRobux": 31092763,
-        "avgPlaying": 27689,
+        "avgPlaying": 27705,
         "basis": "Top Earning chart",
         "earningRank": 112,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        25954,
-        25145,
-        25673,
-        25744,
-        25969,
         25962,
         26242,
         25926,
@@ -110,18 +105,30 @@
         23042,
         23744,
         24975,
-        26082
+        26082,
+        26203,
+        25350,
+        25639,
+        26072,
+        27155
       ],
       "url": "https://www.roblox.com/games/135213262003668",
-      "change1h": 8.4,
-      "change24h": -0.2,
+      "change1h": 5.5,
+      "change24h": 4.1,
       "updates": [
+        {
+          "ts": 1796692500,
+          "playing": 26072,
+          "before": 25513,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796680800,
           "playing": 23336,
           "before": 23428,
-          "after": 25139,
-          "pct": 7.3
+          "after": 25513,
+          "pct": 8.9
         },
         {
           "ts": 1796643900,
@@ -178,13 +185,6 @@
           "before": 47690,
           "after": 35499,
           "pct": -25.6
-        },
-        {
-          "ts": 1796509800,
-          "playing": 29273,
-          "before": 29960,
-          "after": 38814,
-          "pct": 29.6
         }
       ]
     }
@@ -212,27 +212,6 @@
       "updated": "2026-12-01T09:59:54.909Z"
     },
     {
-      "id": 2088609776,
-      "productId": 3731578065,
-      "name": "2x Cash",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 887447000,
-        "name": "Scute Studios",
-        "deprecatedId": 9059711136
-      },
-      "displayName": "2x Cash",
-      "displayDescription": "Permanently double pen income.",
-      "displayIconImageAssetId": 76989777216994,
-      "created": "2026-11-15T03:03:10.122Z",
-      "updated": "2026-12-01T09:55:21.119Z"
-    },
-    {
       "id": 2088261736,
       "productId": 3731578195,
       "name": "Lucky Wings",
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 101221635494749,
       "created": "2026-11-15T03:03:28.903Z",
       "updated": "2026-12-01T10:00:00.64Z"
+    },
+    {
+      "id": 2088609776,
+      "productId": 3731578065,
+      "name": "2x Cash",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 887447000,
+        "name": "Scute Studios",
+        "deprecatedId": 9059711136
+      },
+      "displayName": "2x Cash",
+      "displayDescription": "Permanently double pen income.",
+      "displayIconImageAssetId": 76989777216994,
+      "created": "2026-11-15T03:03:10.122Z",
+      "updated": "2026-12-01T09:55:21.119Z"
     },
     {
       "id": 2089725723,
@@ -300,27 +300,6 @@
         "updated": "2026-12-01T09:59:54.909Z"
       },
       {
-        "id": 2088609776,
-        "productId": 3731578065,
-        "name": "2x Cash",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 887447000,
-          "name": "Scute Studios",
-          "deprecatedId": 9059711136
-        },
-        "displayName": "2x Cash",
-        "displayDescription": "Permanently double pen income.",
-        "displayIconImageAssetId": 76989777216994,
-        "created": "2026-11-15T03:03:10.122Z",
-        "updated": "2026-12-01T09:55:21.119Z"
-      },
-      {
         "id": 2088261736,
         "productId": 3731578195,
         "name": "Lucky Wings",
@@ -340,6 +319,27 @@
         "displayIconImageAssetId": 101221635494749,
         "created": "2026-11-15T03:03:28.903Z",
         "updated": "2026-12-01T10:00:00.64Z"
+      },
+      {
+        "id": 2088609776,
+        "productId": 3731578065,
+        "name": "2x Cash",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 887447000,
+          "name": "Scute Studios",
+          "deprecatedId": 9059711136
+        },
+        "displayName": "2x Cash",
+        "displayDescription": "Permanently double pen income.",
+        "displayIconImageAssetId": 76989777216994,
+        "created": "2026-11-15T03:03:10.122Z",
+        "updated": "2026-12-01T09:55:21.119Z"
       },
       {
         "id": 2089725723,

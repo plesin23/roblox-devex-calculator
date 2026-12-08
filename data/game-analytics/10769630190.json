@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10769630190,
-  "checked_at": "2026-12-07T23:29:41Z",
+  "checked_at": "2026-12-08T01:50:28Z",
   "chart_entry": {
     "universe_id": 10769630190,
     "name": "[UPD3] Create Swords!",
-    "playing": 6072,
+    "playing": 4709,
     "root_place_id": 93453899201090,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f1855c7a876bd5ab34757a1d348b162d/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 41
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-f1855c7a876bd5ab34757a1d348b162d/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-06T15:43:08.464Z",
-      "updated": "2026-12-07T23:25:15.119Z",
-      "playing": 5853,
-      "visits": 3389178,
-      "favorites": 280209,
-      "likes": 6448,
-      "dislikes": 1283,
+      "updated": "2026-12-08T01:47:56.602Z",
+      "playing": 4712,
+      "visits": 3416715,
+      "favorites": 281624,
+      "likes": 6502,
+      "dislikes": 1290,
       "likeRatio": 83.4,
       "peak": 12689,
       "peakAt": 1796485500,
@@ -44,7 +44,7 @@
         "lowUsd": 50149,
         "highUsd": 133730,
         "monthlyRobux": 21995016,
-        "avgPlaying": 5681,
+        "avgPlaying": 5518,
         "basis": "Top Earning chart",
         "earningRank": 154,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        7270,
-        6638,
-        6420,
-        6230,
-        5874,
         5956,
         5757,
         5597,
@@ -110,18 +105,23 @@
         6737,
         6753,
         6632,
-        6261
+        6261,
+        5482,
+        5141,
+        4934,
+        4770,
+        4684
       ],
       "url": "https://www.roblox.com/games/93453899201090",
-      "change1h": -13.1,
-      "change24h": -23.4,
+      "change1h": -4.5,
+      "change24h": -19.8,
       "updates": [
         {
           "ts": 1796683500,
           "playing": 6632,
           "before": 6500,
-          "after": null,
-          "pct": null
+          "after": 5330,
+          "pct": -18
         },
         {
           "ts": 1796671800,
@@ -359,12 +359,12 @@
       "updated": "2026-11-22T16:53:37.623Z"
     },
     {
-      "id": 2100114159,
-      "productId": 3736375384,
-      "name": "Furnace Space",
+      "id": 2108393576,
+      "productId": 3738873525,
+      "name": "Auto-Train",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 1299,
+      "userBasePriceInRobux": 1299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -373,11 +373,11 @@
         "name": "ADEM Games",
         "deprecatedId": 11781787583
       },
-      "displayName": "Furnace Space",
-      "displayDescription": "Every furnace heats 2 ingots at once.",
-      "displayIconImageAssetId": 132998669997514,
-      "created": "2026-11-26T04:07:12.58Z",
-      "updated": "2026-11-26T04:41:27.716Z"
+      "displayName": "Auto-Train",
+      "displayDescription": "Hands-free Masterworks training! Auto-slices rounds at max score, auto-loops rounds, and optionally auto-feeds your chosen Infusion until 5 stars or out of energy.",
+      "displayIconImageAssetId": 125497764883858,
+      "created": "2026-12-03T03:53:38.974Z",
+      "updated": "2026-12-04T22:20:48.887Z"
     },
     {
       "id": 2074216539,
@@ -401,12 +401,12 @@
       "updated": "2026-11-26T07:25:39.288Z"
     },
     {
-      "id": 2108393576,
-      "productId": 3738873525,
-      "name": "Auto-Train",
+      "id": 2100114159,
+      "productId": 3736375384,
+      "name": "Furnace Space",
       "isForSale": true,
-      "price": 1299,
-      "userBasePriceInRobux": 1299,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -415,11 +415,11 @@
         "name": "ADEM Games",
         "deprecatedId": 11781787583
       },
-      "displayName": "Auto-Train",
-      "displayDescription": "Hands-free Masterworks training! Auto-slices rounds at max score, auto-loops rounds, and optionally auto-feeds your chosen Infusion until 5 stars or out of energy.",
-      "displayIconImageAssetId": 125497764883858,
-      "created": "2026-12-03T03:53:38.974Z",
-      "updated": "2026-12-04T22:20:48.887Z"
+      "displayName": "Furnace Space",
+      "displayDescription": "Every furnace heats 2 ingots at once.",
+      "displayIconImageAssetId": 132998669997514,
+      "created": "2026-11-26T04:07:12.58Z",
+      "updated": "2026-11-26T04:41:27.716Z"
     },
     {
       "id": 2074450621,
@@ -485,48 +485,6 @@
       "updated": "2026-11-24T06:01:58.256Z"
     },
     {
-      "id": 2074456550,
-      "productId": 3729904168,
-      "name": "Swift Boots",
-      "isForSale": true,
-      "price": 29,
-      "userBasePriceInRobux": 29,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 336242048,
-        "name": "ADEM Games",
-        "deprecatedId": 11781787583
-      },
-      "displayName": "Swift Boots",
-      "displayDescription": "Walk 50% faster.",
-      "displayIconImageAssetId": 117495662813819,
-      "created": "2026-11-09T04:15:47.161Z",
-      "updated": "2026-11-26T04:06:42.496Z"
-    },
-    {
-      "id": 2075410974,
-      "productId": 3730265863,
-      "name": "Bigger Bag",
-      "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 336242048,
-        "name": "ADEM Games",
-        "deprecatedId": 11781787583
-      },
-      "displayName": "Bigger Bag",
-      "displayDescription": "Carry twice as much: your bag holds 60 swords and ingots instead of 30.",
-      "displayIconImageAssetId": 117395900764884,
-      "created": "2026-11-10T21:56:57.219Z",
-      "updated": "2026-11-17T20:23:57.213Z"
-    },
-    {
       "id": 2109442600,
       "productId": 3738873477,
       "name": "2x Mastery XP",
@@ -567,6 +525,48 @@
       "displayIconImageAssetId": 120840116011001,
       "created": "2026-12-03T03:53:25.841Z",
       "updated": "2026-12-04T22:20:49.937Z"
+    },
+    {
+      "id": 2074456550,
+      "productId": 3729904168,
+      "name": "Swift Boots",
+      "isForSale": true,
+      "price": 29,
+      "userBasePriceInRobux": 29,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 336242048,
+        "name": "ADEM Games",
+        "deprecatedId": 11781787583
+      },
+      "displayName": "Swift Boots",
+      "displayDescription": "Walk 50% faster.",
+      "displayIconImageAssetId": 117495662813819,
+      "created": "2026-11-09T04:15:47.161Z",
+      "updated": "2026-11-26T04:06:42.496Z"
+    },
+    {
+      "id": 2075410974,
+      "productId": 3730265863,
+      "name": "Bigger Bag",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 336242048,
+        "name": "ADEM Games",
+        "deprecatedId": 11781787583
+      },
+      "displayName": "Bigger Bag",
+      "displayDescription": "Carry twice as much: your bag holds 60 swords and ingots instead of 30.",
+      "displayIconImageAssetId": 117395900764884,
+      "created": "2026-11-10T21:56:57.219Z",
+      "updated": "2026-11-17T20:23:57.213Z"
     },
     {
       "id": 2107805746,
@@ -1329,12 +1329,12 @@
         "updated": "2026-11-22T16:53:37.623Z"
       },
       {
-        "id": 2100114159,
-        "productId": 3736375384,
-        "name": "Furnace Space",
+        "id": 2108393576,
+        "productId": 3738873525,
+        "name": "Auto-Train",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 1299,
+        "userBasePriceInRobux": 1299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1343,11 +1343,11 @@
           "name": "ADEM Games",
           "deprecatedId": 11781787583
         },
-        "displayName": "Furnace Space",
-        "displayDescription": "Every furnace heats 2 ingots at once.",
-        "displayIconImageAssetId": 132998669997514,
-        "created": "2026-11-26T04:07:12.58Z",
-        "updated": "2026-11-26T04:41:27.716Z"
+        "displayName": "Auto-Train",
+        "displayDescription": "Hands-free Masterworks training! Auto-slices rounds at max score, auto-loops rounds, and optionally auto-feeds your chosen Infusion until 5 stars or out of energy.",
+        "displayIconImageAssetId": 125497764883858,
+        "created": "2026-12-03T03:53:38.974Z",
+        "updated": "2026-12-04T22:20:48.887Z"
       },
       {
         "id": 2074216539,
@@ -1371,12 +1371,12 @@
         "updated": "2026-11-26T07:25:39.288Z"
       },
       {
-        "id": 2108393576,
-        "productId": 3738873525,
-        "name": "Auto-Train",
+        "id": 2100114159,
+        "productId": 3736375384,
+        "name": "Furnace Space",
         "isForSale": true,
-        "price": 1299,
-        "userBasePriceInRobux": 1299,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1385,11 +1385,11 @@
           "name": "ADEM Games",
           "deprecatedId": 11781787583
         },
-        "displayName": "Auto-Train",
-        "displayDescription": "Hands-free Masterworks training! Auto-slices rounds at max score, auto-loops rounds, and optionally auto-feeds your chosen Infusion until 5 stars or out of energy.",
-        "displayIconImageAssetId": 125497764883858,
-        "created": "2026-12-03T03:53:38.974Z",
-        "updated": "2026-12-04T22:20:48.887Z"
+        "displayName": "Furnace Space",
+        "displayDescription": "Every furnace heats 2 ingots at once.",
+        "displayIconImageAssetId": 132998669997514,
+        "created": "2026-11-26T04:07:12.58Z",
+        "updated": "2026-11-26T04:41:27.716Z"
       },
       {
         "id": 2074450621,
@@ -1455,48 +1455,6 @@
         "updated": "2026-11-24T06:01:58.256Z"
       },
       {
-        "id": 2074456550,
-        "productId": 3729904168,
-        "name": "Swift Boots",
-        "isForSale": true,
-        "price": 29,
-        "userBasePriceInRobux": 29,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 336242048,
-          "name": "ADEM Games",
-          "deprecatedId": 11781787583
-        },
-        "displayName": "Swift Boots",
-        "displayDescription": "Walk 50% faster.",
-        "displayIconImageAssetId": 117495662813819,
-        "created": "2026-11-09T04:15:47.161Z",
-        "updated": "2026-11-26T04:06:42.496Z"
-      },
-      {
-        "id": 2075410974,
-        "productId": 3730265863,
-        "name": "Bigger Bag",
-        "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 336242048,
-          "name": "ADEM Games",
-          "deprecatedId": 11781787583
-        },
-        "displayName": "Bigger Bag",
-        "displayDescription": "Carry twice as much: your bag holds 60 swords and ingots instead of 30.",
-        "displayIconImageAssetId": 117395900764884,
-        "created": "2026-11-10T21:56:57.219Z",
-        "updated": "2026-11-17T20:23:57.213Z"
-      },
-      {
         "id": 2109442600,
         "productId": 3738873477,
         "name": "2x Mastery XP",
@@ -1537,6 +1495,48 @@
         "displayIconImageAssetId": 120840116011001,
         "created": "2026-12-03T03:53:25.841Z",
         "updated": "2026-12-04T22:20:49.937Z"
+      },
+      {
+        "id": 2074456550,
+        "productId": 3729904168,
+        "name": "Swift Boots",
+        "isForSale": true,
+        "price": 29,
+        "userBasePriceInRobux": 29,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 336242048,
+          "name": "ADEM Games",
+          "deprecatedId": 11781787583
+        },
+        "displayName": "Swift Boots",
+        "displayDescription": "Walk 50% faster.",
+        "displayIconImageAssetId": 117495662813819,
+        "created": "2026-11-09T04:15:47.161Z",
+        "updated": "2026-11-26T04:06:42.496Z"
+      },
+      {
+        "id": 2075410974,
+        "productId": 3730265863,
+        "name": "Bigger Bag",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 336242048,
+          "name": "ADEM Games",
+          "deprecatedId": 11781787583
+        },
+        "displayName": "Bigger Bag",
+        "displayDescription": "Carry twice as much: your bag holds 60 swords and ingots instead of 30.",
+        "displayIconImageAssetId": 117395900764884,
+        "created": "2026-11-10T21:56:57.219Z",
+        "updated": "2026-11-17T20:23:57.213Z"
       },
       {
         "id": 2107805746,

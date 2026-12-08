@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10778887318,
-  "checked_at": "2026-12-07T23:27:58Z",
+  "checked_at": "2026-12-08T01:48:38Z",
   "chart_entry": {
     "universe_id": 10778887318,
     "name": "Realistic Bike Crashes",
-    "playing": 15860,
+    "playing": 18093,
     "root_place_id": 86643068378208,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-68fff4298ed77205ef44f3dff70cbb54/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 33
   },
   "robloxGame": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-68fff4298ed77205ef44f3dff70cbb54/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-24T19:18:17.192Z",
-      "updated": "2026-12-07T23:26:59.923Z",
-      "playing": 15938,
-      "visits": 6936680,
-      "favorites": 15302,
-      "likes": 2539,
-      "dislikes": 836,
-      "likeRatio": 75.2,
+      "updated": "2026-12-08T01:30:00.445Z",
+      "playing": 18208,
+      "visits": 7147639,
+      "favorites": 15833,
+      "likes": 2651,
+      "dislikes": 860,
+      "likeRatio": 75.5,
       "peak": 19338,
       "peakAt": 1796481000,
       "trackedSince": 1796170641,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 13770,
+        "avgPlaying": 14205,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        13744,
-        12680,
-        12110,
-        12139,
-        12156,
         11659,
         11726,
         11387,
@@ -112,18 +107,23 @@
         14512,
         14690,
         15126,
-        15471
+        15471,
+        16048,
+        16252,
+        17188,
+        17564,
+        18166
       ],
       "url": "https://www.roblox.com/games/86643068378208",
-      "change1h": 6.4,
-      "change24h": 15,
+      "change1h": 5.9,
+      "change24h": 49.8,
       "updates": [
         {
           "ts": 1796684400,
           "playing": 15323,
           "before": 14811,
-          "after": null,
-          "pct": null
+          "after": 16758,
+          "pct": 13.1
         },
         {
           "ts": 1796669100,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2099189161,
-      "productId": 3735823901,
-      "name": "Apex Pack",
-      "isForSale": true,
-      "price": 899,
-      "userBasePriceInRobux": 899,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Apex Pack",
-      "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
-      "displayIconImageAssetId": 121907793127622,
-      "created": "2026-11-24T19:24:21.449Z",
-      "updated": "2026-12-05T14:51:13.555Z"
-    },
-    {
       "id": 2100227115,
       "productId": 3735824082,
       "name": "Vellora Corsa GP",
@@ -235,27 +214,6 @@
       "updated": "2026-11-24T19:24:46.552Z"
     },
     {
-      "id": 2098937128,
-      "productId": 3735824090,
-      "name": "Starter Pack",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Starter Pack",
-      "displayDescription": "For new riders: the Volt MX electric dirt bike, $25,000 cash and 1 hour of 2X Cash.",
-      "displayIconImageAssetId": 84794402852507,
-      "created": "2026-11-24T19:24:47.747Z",
-      "updated": "2026-12-02T00:36:54.44Z"
-    },
-    {
       "id": 2102188276,
       "productId": 3735824076,
       "name": "Tyrant Mk II",
@@ -275,6 +233,48 @@
       "displayIconImageAssetId": 124268794993093,
       "created": "2026-11-24T19:24:45.259Z",
       "updated": "2026-11-24T19:24:45.259Z"
+    },
+    {
+      "id": 2099189161,
+      "productId": 3735823901,
+      "name": "Apex Pack",
+      "isForSale": true,
+      "price": 899,
+      "userBasePriceInRobux": 899,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "Apex Pack",
+      "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
+      "displayIconImageAssetId": 121907793127622,
+      "created": "2026-11-24T19:24:21.449Z",
+      "updated": "2026-12-05T14:51:13.555Z"
+    },
+    {
+      "id": 2098937128,
+      "productId": 3735824090,
+      "name": "Starter Pack",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "Starter Pack",
+      "displayDescription": "For new riders: the Volt MX electric dirt bike, $25,000 cash and 1 hour of 2X Cash.",
+      "displayIconImageAssetId": 84794402852507,
+      "created": "2026-11-24T19:24:47.747Z",
+      "updated": "2026-12-02T00:36:54.44Z"
     },
     {
       "id": 2098349123,
@@ -386,27 +386,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2099189161,
-        "productId": 3735823901,
-        "name": "Apex Pack",
-        "isForSale": true,
-        "price": 899,
-        "userBasePriceInRobux": 899,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Apex Pack",
-        "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
-        "displayIconImageAssetId": 121907793127622,
-        "created": "2026-11-24T19:24:21.449Z",
-        "updated": "2026-12-05T14:51:13.555Z"
-      },
-      {
         "id": 2100227115,
         "productId": 3735824082,
         "name": "Vellora Corsa GP",
@@ -428,27 +407,6 @@
         "updated": "2026-11-24T19:24:46.552Z"
       },
       {
-        "id": 2098937128,
-        "productId": 3735824090,
-        "name": "Starter Pack",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Starter Pack",
-        "displayDescription": "For new riders: the Volt MX electric dirt bike, $25,000 cash and 1 hour of 2X Cash.",
-        "displayIconImageAssetId": 84794402852507,
-        "created": "2026-11-24T19:24:47.747Z",
-        "updated": "2026-12-02T00:36:54.44Z"
-      },
-      {
         "id": 2102188276,
         "productId": 3735824076,
         "name": "Tyrant Mk II",
@@ -468,6 +426,48 @@
         "displayIconImageAssetId": 124268794993093,
         "created": "2026-11-24T19:24:45.259Z",
         "updated": "2026-11-24T19:24:45.259Z"
+      },
+      {
+        "id": 2099189161,
+        "productId": 3735823901,
+        "name": "Apex Pack",
+        "isForSale": true,
+        "price": 899,
+        "userBasePriceInRobux": 899,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "Apex Pack",
+        "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
+        "displayIconImageAssetId": 121907793127622,
+        "created": "2026-11-24T19:24:21.449Z",
+        "updated": "2026-12-05T14:51:13.555Z"
+      },
+      {
+        "id": 2098937128,
+        "productId": 3735824090,
+        "name": "Starter Pack",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "Starter Pack",
+        "displayDescription": "For new riders: the Volt MX electric dirt bike, $25,000 cash and 1 hour of 2X Cash.",
+        "displayIconImageAssetId": 84794402852507,
+        "created": "2026-11-24T19:24:47.747Z",
+        "updated": "2026-12-02T00:36:54.44Z"
       },
       {
         "id": 2098349123,
