@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776816185,
-  "checked_at": "2026-12-08T03:27:36Z",
+  "checked_at": "2026-12-08T05:29:34Z",
   "chart_entry": {
     "universe_id": 10776816185,
     "name": "Road to Area 51",
-    "playing": 33961,
+    "playing": 27833,
     "root_place_id": 115862955981341,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 50,
       "created": "2026-11-15T05:36:08.169Z",
       "updated": "2026-12-07T08:01:37.478Z",
-      "playing": 33943,
-      "visits": 9277449,
-      "favorites": 34642,
-      "likes": 5583,
-      "dislikes": 411,
-      "likeRatio": 93.1,
+      "playing": 27863,
+      "visits": 9561133,
+      "favorites": 36188,
+      "likes": 5859,
+      "dislikes": 426,
+      "likeRatio": 93.2,
       "peak": 37269,
       "peakAt": 1796695200,
       "trackedSince": 1796236200,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 24446,
+        "avgPlaying": 25437,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        20443,
-        19223,
-        18262,
-        17276,
         16642,
         15641,
         15524,
@@ -112,11 +108,15 @@
         37106,
         36883,
         36297,
-        34626
+        34626,
+        33236,
+        31041,
+        29672,
+        28144
       ],
       "url": "https://www.roblox.com/games/115862955981341",
-      "change1h": -7.3,
-      "change24h": 60.6,
+      "change1h": -8.3,
+      "change24h": 63.2,
       "updates": [
         {
           "ts": 1796617800,
@@ -235,6 +235,27 @@
       "updated": "2026-12-01T04:24:25.984Z"
     },
     {
+      "id": 2093021861,
+      "productId": 3734514358,
+      "name": "2x Health",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 51718762,
+        "name": "Road to Area 51",
+        "deprecatedId": 11980955093
+      },
+      "displayName": "2x Health",
+      "displayDescription": "Double max health on every run. Yours forever.",
+      "displayIconImageAssetId": 76161356538742,
+      "created": "2026-11-22T07:29:34.78Z",
+      "updated": "2026-12-08T04:52:54.031Z"
+    },
+    {
       "id": 2110960524,
       "productId": 3740282681,
       "name": "VIP",
@@ -253,7 +274,49 @@
       "displayDescription": "Gold name and VIP tag in the lobby and chat, a shiny gold truck and trailer, a gold crown flag for your hand and your truck, gold starter gear and 10% more stamps from every run.",
       "displayIconImageAssetId": 98550476734202,
       "created": "2026-12-05T19:12:37.232Z",
-      "updated": "2026-12-06T21:07:05.22Z"
+      "updated": "2026-12-08T04:59:31.572Z"
+    },
+    {
+      "id": 2094371886,
+      "productId": 3734514343,
+      "name": "2x Money",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 51718762,
+        "name": "Road to Area 51",
+        "deprecatedId": 11980955093
+      },
+      "displayName": "2x Money",
+      "displayDescription": "You earn 2x cash on every run. Yours forever.",
+      "displayIconImageAssetId": 117535286747836,
+      "created": "2026-11-22T07:29:32.638Z",
+      "updated": "2026-12-08T04:52:46.011Z"
+    },
+    {
+      "id": 2094455879,
+      "productId": 3734514320,
+      "name": "Supply Pass",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 51718762,
+        "name": "Road to Area 51",
+        "deprecatedId": 11980955093
+      },
+      "displayName": "Supply Pass",
+      "displayDescription": "Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "displayIconImageAssetId": 127775377244332,
+      "created": "2026-11-22T07:29:29.044Z",
+      "updated": "2026-12-08T04:59:04.248Z"
     },
     {
       "id": 2098559428,
@@ -296,69 +359,6 @@
       "displayIconImageAssetId": 91357360853627,
       "created": "2026-12-01T22:06:25.836Z",
       "updated": "2026-12-05T21:17:36.046Z"
-    },
-    {
-      "id": 2093021861,
-      "productId": 3734514358,
-      "name": "2x Health",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 51718762,
-        "name": "Road to Area 51",
-        "deprecatedId": 11980955093
-      },
-      "displayName": "2x Health",
-      "displayDescription": "Double max health on every run. Yours forever.",
-      "displayIconImageAssetId": 76161356538742,
-      "created": "2026-11-22T07:29:34.78Z",
-      "updated": "2026-12-07T21:59:06.201Z"
-    },
-    {
-      "id": 2094371886,
-      "productId": 3734514343,
-      "name": "2x Money",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 51718762,
-        "name": "Road to Area 51",
-        "deprecatedId": 11980955093
-      },
-      "displayName": "2x Money",
-      "displayDescription": "You earn 2x cash on every run. Yours forever.",
-      "displayIconImageAssetId": 117535286747836,
-      "created": "2026-11-22T07:29:32.638Z",
-      "updated": "2026-12-07T21:59:20.389Z"
-    },
-    {
-      "id": 2094455879,
-      "productId": 3734514320,
-      "name": "Supply Pass",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 51718762,
-        "name": "Road to Area 51",
-        "deprecatedId": 11980955093
-      },
-      "displayName": "Supply Pass",
-      "displayDescription": "Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
-      "displayIconImageAssetId": 127775377244332,
-      "created": "2026-11-22T07:29:29.044Z",
-      "updated": "2026-12-07T21:58:47.773Z"
     }
   ],
   "errors": [],
@@ -407,6 +407,27 @@
         "updated": "2026-12-01T04:24:25.984Z"
       },
       {
+        "id": 2093021861,
+        "productId": 3734514358,
+        "name": "2x Health",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 51718762,
+          "name": "Road to Area 51",
+          "deprecatedId": 11980955093
+        },
+        "displayName": "2x Health",
+        "displayDescription": "Double max health on every run. Yours forever.",
+        "displayIconImageAssetId": 76161356538742,
+        "created": "2026-11-22T07:29:34.78Z",
+        "updated": "2026-12-08T04:52:54.031Z"
+      },
+      {
         "id": 2110960524,
         "productId": 3740282681,
         "name": "VIP",
@@ -425,7 +446,49 @@
         "displayDescription": "Gold name and VIP tag in the lobby and chat, a shiny gold truck and trailer, a gold crown flag for your hand and your truck, gold starter gear and 10% more stamps from every run.",
         "displayIconImageAssetId": 98550476734202,
         "created": "2026-12-05T19:12:37.232Z",
-        "updated": "2026-12-06T21:07:05.22Z"
+        "updated": "2026-12-08T04:59:31.572Z"
+      },
+      {
+        "id": 2094371886,
+        "productId": 3734514343,
+        "name": "2x Money",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 51718762,
+          "name": "Road to Area 51",
+          "deprecatedId": 11980955093
+        },
+        "displayName": "2x Money",
+        "displayDescription": "You earn 2x cash on every run. Yours forever.",
+        "displayIconImageAssetId": 117535286747836,
+        "created": "2026-11-22T07:29:32.638Z",
+        "updated": "2026-12-08T04:52:46.011Z"
+      },
+      {
+        "id": 2094455879,
+        "productId": 3734514320,
+        "name": "Supply Pass",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 51718762,
+          "name": "Road to Area 51",
+          "deprecatedId": 11980955093
+        },
+        "displayName": "Supply Pass",
+        "displayDescription": "Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+        "displayIconImageAssetId": 127775377244332,
+        "created": "2026-11-22T07:29:29.044Z",
+        "updated": "2026-12-08T04:59:04.248Z"
       },
       {
         "id": 2098559428,
@@ -468,69 +531,6 @@
         "displayIconImageAssetId": 91357360853627,
         "created": "2026-12-01T22:06:25.836Z",
         "updated": "2026-12-05T21:17:36.046Z"
-      },
-      {
-        "id": 2093021861,
-        "productId": 3734514358,
-        "name": "2x Health",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 51718762,
-          "name": "Road to Area 51",
-          "deprecatedId": 11980955093
-        },
-        "displayName": "2x Health",
-        "displayDescription": "Double max health on every run. Yours forever.",
-        "displayIconImageAssetId": 76161356538742,
-        "created": "2026-11-22T07:29:34.78Z",
-        "updated": "2026-12-07T21:59:06.201Z"
-      },
-      {
-        "id": 2094371886,
-        "productId": 3734514343,
-        "name": "2x Money",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 51718762,
-          "name": "Road to Area 51",
-          "deprecatedId": 11980955093
-        },
-        "displayName": "2x Money",
-        "displayDescription": "You earn 2x cash on every run. Yours forever.",
-        "displayIconImageAssetId": 117535286747836,
-        "created": "2026-11-22T07:29:32.638Z",
-        "updated": "2026-12-07T21:59:20.389Z"
-      },
-      {
-        "id": 2094455879,
-        "productId": 3734514320,
-        "name": "Supply Pass",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 51718762,
-          "name": "Road to Area 51",
-          "deprecatedId": 11980955093
-        },
-        "displayName": "Supply Pass",
-        "displayDescription": "Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
-        "displayIconImageAssetId": 127775377244332,
-        "created": "2026-11-22T07:29:29.044Z",
-        "updated": "2026-12-07T21:58:47.773Z"
       }
     ],
     "nextPageToken": ""
