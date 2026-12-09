@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "universe_id": 10772946647,
-  "checked_at": "2026-12-09T15:13:44Z",
+  "checked_at": "2026-12-09T17:03:43Z",
   "chart_entry": {
     "universe_id": 10772946647,
     "name": "Do Not Stop.",
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2026-10-25T14:06:37.909Z",
       "updated": "2026-12-07T12:11:18.381Z",
-      "playing": 5000,
-      "visits": 79984992,
-      "favorites": 608610,
-      "likes": 85491,
-      "dislikes": 12448,
+      "playing": 4576,
+      "visits": 80075054,
+      "favorites": 608978,
+      "likes": 85536,
+      "dislikes": 12455,
       "likeRatio": 87.3,
       "peak": 24476,
       "peakAt": 1795315500,
@@ -44,7 +44,7 @@
         "lowUsd": 18163,
         "highUsd": 48435,
         "monthlyRobux": 7966313,
-        "avgPlaying": 4259,
+        "avgPlaying": 4208,
         "basis": "Top Earning chart",
         "earningRank": 392,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        5377,
-        5014,
         5000,
         5152,
         5290,
@@ -110,11 +108,13 @@
         3628,
         4001,
         4783,
-        5164
+        5164,
+        4913,
+        5026
       ],
       "url": "https://www.roblox.com/games/116779912472448",
-      "change1h": null,
-      "change24h": -4.7,
+      "change1h": -9,
+      "change24h": null,
       "updates": [
         {
           "ts": 1796645700,
@@ -189,54 +189,8 @@
       ]
     }
   },
-  "passes": [
-    {
-      "id": 2068291118,
-      "productId": 3727731141,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 82011245,
-        "name": "make sure to drive fast",
-        "deprecatedId": 11856832274
-      },
-      "displayName": "VIP",
-      "displayDescription": "Double credits from every run, for good.",
-      "displayIconImageAssetId": 76144822116317,
-      "created": "2026-11-03T05:28:47.802Z",
-      "updated": "2026-11-04T15:27:17.493Z"
-    }
-  ],
-  "errors": [],
-  "passes_response": {
-    "gamePasses": [
-      {
-        "id": 2068291118,
-        "productId": 3727731141,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 82011245,
-          "name": "make sure to drive fast",
-          "deprecatedId": 11856832274
-        },
-        "displayName": "VIP",
-        "displayDescription": "Double credits from every run, for good.",
-        "displayIconImageAssetId": 76144822116317,
-        "created": "2026-11-03T05:28:47.802Z",
-        "updated": "2026-11-04T15:27:17.493Z"
-      }
-    ],
-    "nextPageToken": ""
-  }
+  "passes": [],
+  "errors": [
+    "Game Passes: HTTP Error 503: Service Unavailable"
+  ]
 }
