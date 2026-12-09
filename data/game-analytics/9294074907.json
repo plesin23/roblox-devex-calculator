@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 9294074907,
-  "checked_at": "2026-12-08T19:31:34Z",
+  "checked_at": "2026-12-09T06:02:38Z",
   "chart_entry": {
     "universe_id": 9294074907,
     "name": "[FPS] One Tap",
-    "playing": 12798,
+    "playing": 11540,
     "root_place_id": 90568084448279,
     "creator": "Stringless Banjo",
-    "visits": 735205354,
+    "visits": 735968848,
     "icon_url": "https://tr.rbxcdn.com/180DAY-00155b28dc7219013f3365f5def385ef/150/150/Image/Png/noFilter",
-    "rank_change": -5,
-    "rank": 96
+    "rank_change": null,
+    "rank": 88
   },
   "robloxGame": null,
   "secondary": {
@@ -29,63 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-00155b28dc7219013f3365f5def385ef/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2025-12-04T00:44:19.27Z",
-      "updated": "2026-12-04T23:51:33.39Z",
-      "playing": 12708,
-      "visits": 735207752,
-      "favorites": 827905,
-      "likes": 256503,
-      "dislikes": 35065,
+      "updated": "2026-12-08T21:21:14.55Z",
+      "playing": 11471,
+      "visits": 735972307,
+      "favorites": 828857,
+      "likes": 256697,
+      "dislikes": 35084,
       "likeRatio": 88,
       "peak": 24424,
       "peakAt": 1796477400,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 9964,
-        "highUsd": 62276,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 14129,
+        "monthlyUsd": 24968,
+        "lowUsd": 9987,
+        "highUsd": 62420,
+        "monthlyRobux": 6570555,
+        "avgPlaying": 13931,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9964,
-            "robux": 2622131,
+            "usd": 9987,
+            "robux": 2628222,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328,
+            "usd": 24968,
+            "robux": 6570555,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 62276,
-            "robux": 16388320,
+            "usd": 62420,
+            "robux": 16426388,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        12103,
-        11349,
-        10843,
-        10198,
-        10107,
-        10356,
-        10999,
-        11167,
-        12506,
-        12416,
-        12604,
-        12570,
-        12676,
-        12761,
-        12897,
-        12840,
-        13334,
-        12978,
-        12395,
-        12230,
-        12104,
         11938,
         11817,
         12004,
@@ -112,12 +91,40 @@
         15649,
         14893,
         13672,
-        12708
+        12708,
+        11910,
+        10823,
+        10090,
+        9779,
+        9674,
+        9867,
+        9952,
+        10489,
+        11172,
+        12116,
+        12151,
+        12197,
+        12382,
+        12327,
+        12179,
+        12371,
+        12644,
+        12517,
+        12231,
+        11948,
+        11540
       ],
       "url": "https://www.roblox.com/games/90568084448279",
-      "change1h": -14.7,
-      "change24h": -3.7,
+      "change1h": -6.2,
+      "change24h": -5.2,
       "updates": [
+        {
+          "ts": 1796765400,
+          "playing": 9779,
+          "before": 12153,
+          "after": 10391,
+          "pct": -14.5
+        },
         {
           "ts": 1796428800,
           "playing": 13651,
@@ -180,13 +187,6 @@
           "before": 9311,
           "after": 9515,
           "pct": 2.2
-        },
-        {
-          "ts": 1796184000,
-          "playing": 9495,
-          "before": 9559,
-          "after": 9390,
-          "pct": -1.8
         }
       ]
     }
@@ -214,27 +214,6 @@
       "updated": "2026-08-10T06:16:40.024Z"
     },
     {
-      "id": 1647434885,
-      "productId": 3493641144,
-      "name": "2x Case Luck",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1047647644,
-        "name": "Stringless Banjo",
-        "deprecatedId": 10035775015
-      },
-      "displayName": "2x Case Luck",
-      "displayDescription": "",
-      "displayIconImageAssetId": 128625042989986,
-      "created": "2025-12-29T02:50:22.866Z",
-      "updated": "2026-08-10T06:16:53.031Z"
-    },
-    {
       "id": 1647856647,
       "productId": 3493640979,
       "name": "2x Level XP",
@@ -254,6 +233,27 @@
       "displayIconImageAssetId": 126925465702985,
       "created": "2025-12-29T02:50:42.932Z",
       "updated": "2026-08-10T06:20:40.206Z"
+    },
+    {
+      "id": 1647434885,
+      "productId": 3493641144,
+      "name": "2x Case Luck",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1047647644,
+        "name": "Stringless Banjo",
+        "deprecatedId": 10035775015
+      },
+      "displayName": "2x Case Luck",
+      "displayDescription": "",
+      "displayIconImageAssetId": 128625042989986,
+      "created": "2025-12-29T02:50:22.866Z",
+      "updated": "2026-08-10T06:16:53.031Z"
     },
     {
       "id": 1647434878,
@@ -302,27 +302,6 @@
         "updated": "2026-08-10T06:16:40.024Z"
       },
       {
-        "id": 1647434885,
-        "productId": 3493641144,
-        "name": "2x Case Luck",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1047647644,
-          "name": "Stringless Banjo",
-          "deprecatedId": 10035775015
-        },
-        "displayName": "2x Case Luck",
-        "displayDescription": "",
-        "displayIconImageAssetId": 128625042989986,
-        "created": "2025-12-29T02:50:22.866Z",
-        "updated": "2026-08-10T06:16:53.031Z"
-      },
-      {
         "id": 1647856647,
         "productId": 3493640979,
         "name": "2x Level XP",
@@ -342,6 +321,27 @@
         "displayIconImageAssetId": 126925465702985,
         "created": "2025-12-29T02:50:42.932Z",
         "updated": "2026-08-10T06:20:40.206Z"
+      },
+      {
+        "id": 1647434885,
+        "productId": 3493641144,
+        "name": "2x Case Luck",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1047647644,
+          "name": "Stringless Banjo",
+          "deprecatedId": 10035775015
+        },
+        "displayName": "2x Case Luck",
+        "displayDescription": "",
+        "displayIconImageAssetId": 128625042989986,
+        "created": "2025-12-29T02:50:22.866Z",
+        "updated": "2026-08-10T06:16:53.031Z"
       },
       {
         "id": 1647434878,
