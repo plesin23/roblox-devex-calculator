@@ -1,16 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777975337,
-  "checked_at": "2026-12-09T17:03:10Z",
+  "checked_at": "2026-12-09T20:43:11Z",
   "chart_entry": {
     "universe_id": 10777975337,
     "name": "Cross Country 🚗 [Road Trip]",
-    "playing": 16095,
+    "playing": 12361,
     "root_place_id": 89144409092527,
     "creator": "Albie's Arcade",
-    "visits": 3042636,
-    "rank_change": 1,
-    "rank": 89
+    "visits": 3314421,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-69274b88bc11f52096f73d68d69bae04/150/150/Image/Png/noFilter",
+    "rank_change": null,
+    "rank": 96
   },
   "robloxGame": null,
   "secondary": {
@@ -28,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-69274b88bc11f52096f73d68d69bae04/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-20T08:36:24.416Z",
-      "updated": "2026-12-09T00:34:52.823Z",
-      "playing": 16160,
-      "visits": 3045912,
-      "favorites": 10769,
-      "likes": 664,
-      "dislikes": 153,
-      "likeRatio": 81.3,
+      "updated": "2026-12-09T20:42:10.34Z",
+      "playing": 12210,
+      "visits": 3317883,
+      "favorites": 11688,
+      "likes": 724,
+      "dislikes": 161,
+      "likeRatio": 81.8,
       "peak": 16490,
       "peakAt": 1796834700,
       "trackedSince": 1796481900,
@@ -43,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 8713,
+        "avgPlaying": 9486,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -64,13 +65,6 @@
         }
       },
       "spark": [
-        10275,
-        10020,
-        9643,
-        9191,
-        8799,
-        8191,
-        7997,
         7645,
         7276,
         7050,
@@ -111,12 +105,26 @@
         15990,
         16266,
         16465,
-        16095
+        16095,
+        15915,
+        15469,
+        15033,
+        14458,
+        13804,
+        12899,
+        12397
       ],
       "url": "https://www.roblox.com/games/89144409092527",
-      "change1h": -0.7,
-      "change24h": 52.4,
+      "change1h": -9.9,
+      "change24h": 58.1,
       "updates": [
+        {
+          "ts": 1796848200,
+          "playing": 12397,
+          "before": 14434,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796768100,
           "playing": 6969,
@@ -196,8 +204,8 @@
       "productId": 3739104742,
       "name": "Double Barrel",
       "isForSale": true,
-      "price": 119,
-      "userBasePriceInRobux": 119,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -210,7 +218,7 @@
       "displayDescription": "Always spawn with a sawed-off double barrel shotgun and a full box of shells, every run.",
       "displayIconImageAssetId": 112389164663187,
       "created": "2026-12-03T15:30:51.038Z",
-      "updated": "2026-12-07T16:43:27.295Z"
+      "updated": "2026-12-09T19:53:42.714Z"
     },
     {
       "id": 2099152601,
@@ -234,6 +242,27 @@
       "updated": "2026-12-07T16:43:46.861Z"
     },
     {
+      "id": 2105262564,
+      "productId": 3739104782,
+      "name": "Duffel Bag",
+      "isForSale": true,
+      "price": 59,
+      "userBasePriceInRobux": 59,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5630835,
+        "name": "Albie's Arcade",
+        "deprecatedId": 1456857057
+      },
+      "displayName": "Duffel Bag",
+      "displayDescription": "Always spawn with a duffel bag in its own hotbar slot. Store up to 6 items in it and drop them back out.",
+      "displayIconImageAssetId": 98986894531392,
+      "created": "2026-12-03T15:30:57.342Z",
+      "updated": "2026-12-07T16:43:24.842Z"
+    },
+    {
       "id": 2098180628,
       "productId": 3735576327,
       "name": "Trucker Class",
@@ -255,12 +284,12 @@
       "updated": "2026-12-07T16:43:41.914Z"
     },
     {
-      "id": 2105262564,
-      "productId": 3739104782,
-      "name": "Duffel Bag",
+      "id": 2098432608,
+      "productId": 3735576500,
+      "name": "2x Cash",
       "isForSale": true,
-      "price": 59,
-      "userBasePriceInRobux": 59,
+      "price": 119,
+      "userBasePriceInRobux": 119,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -269,11 +298,11 @@
         "name": "Albie's Arcade",
         "deprecatedId": 1456857057
       },
-      "displayName": "Duffel Bag",
-      "displayDescription": "Always spawn with a duffel bag in its own hotbar slot. Store up to 6 items in it and drop them back out.",
-      "displayIconImageAssetId": 98986894531392,
-      "created": "2026-12-03T15:30:57.342Z",
-      "updated": "2026-12-07T16:43:24.842Z"
+      "displayName": "2x Cash",
+      "displayDescription": "Double cash from every cash pickup.",
+      "displayIconImageAssetId": 137371383590403,
+      "created": "2026-11-24T07:21:49.504Z",
+      "updated": "2026-12-07T16:43:32.151Z"
     },
     {
       "id": 2100094570,
@@ -339,27 +368,6 @@
       "updated": "2026-12-07T16:43:37.037Z"
     },
     {
-      "id": 2098432608,
-      "productId": 3735576500,
-      "name": "2x Cash",
-      "isForSale": true,
-      "price": 119,
-      "userBasePriceInRobux": 119,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5630835,
-        "name": "Albie's Arcade",
-        "deprecatedId": 1456857057
-      },
-      "displayName": "2x Cash",
-      "displayDescription": "Double cash from every cash pickup.",
-      "displayIconImageAssetId": 137371383590403,
-      "created": "2026-11-24T07:21:49.504Z",
-      "updated": "2026-12-07T16:43:32.151Z"
-    },
-    {
       "id": 2098294590,
       "productId": 3735576285,
       "name": "Doctor Class",
@@ -379,6 +387,27 @@
       "displayIconImageAssetId": 91456465695028,
       "created": "2026-11-24T07:21:11.153Z",
       "updated": "2026-12-07T16:43:44.343Z"
+    },
+    {
+      "id": 2113887874,
+      "productId": 3742118596,
+      "name": "Katana",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5630835,
+        "name": "Albie's Arcade",
+        "deprecatedId": 1456857057
+      },
+      "displayName": "Katana",
+      "displayDescription": "Limited: only 500 ever made. A katana that is yours forever: it sits in your loadout every run and is never used up. Comes with 3 looks, and 6 more unlock with katana kills.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-09T19:12:15.693Z",
+      "updated": "2026-12-09T19:12:17.413Z"
     },
     {
       "id": 2099308578,
@@ -431,8 +460,8 @@
         "productId": 3739104742,
         "name": "Double Barrel",
         "isForSale": true,
-        "price": 119,
-        "userBasePriceInRobux": 119,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -445,7 +474,7 @@
         "displayDescription": "Always spawn with a sawed-off double barrel shotgun and a full box of shells, every run.",
         "displayIconImageAssetId": 112389164663187,
         "created": "2026-12-03T15:30:51.038Z",
-        "updated": "2026-12-07T16:43:27.295Z"
+        "updated": "2026-12-09T19:53:42.714Z"
       },
       {
         "id": 2099152601,
@@ -469,6 +498,27 @@
         "updated": "2026-12-07T16:43:46.861Z"
       },
       {
+        "id": 2105262564,
+        "productId": 3739104782,
+        "name": "Duffel Bag",
+        "isForSale": true,
+        "price": 59,
+        "userBasePriceInRobux": 59,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5630835,
+          "name": "Albie's Arcade",
+          "deprecatedId": 1456857057
+        },
+        "displayName": "Duffel Bag",
+        "displayDescription": "Always spawn with a duffel bag in its own hotbar slot. Store up to 6 items in it and drop them back out.",
+        "displayIconImageAssetId": 98986894531392,
+        "created": "2026-12-03T15:30:57.342Z",
+        "updated": "2026-12-07T16:43:24.842Z"
+      },
+      {
         "id": 2098180628,
         "productId": 3735576327,
         "name": "Trucker Class",
@@ -490,12 +540,12 @@
         "updated": "2026-12-07T16:43:41.914Z"
       },
       {
-        "id": 2105262564,
-        "productId": 3739104782,
-        "name": "Duffel Bag",
+        "id": 2098432608,
+        "productId": 3735576500,
+        "name": "2x Cash",
         "isForSale": true,
-        "price": 59,
-        "userBasePriceInRobux": 59,
+        "price": 119,
+        "userBasePriceInRobux": 119,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -504,11 +554,11 @@
           "name": "Albie's Arcade",
           "deprecatedId": 1456857057
         },
-        "displayName": "Duffel Bag",
-        "displayDescription": "Always spawn with a duffel bag in its own hotbar slot. Store up to 6 items in it and drop them back out.",
-        "displayIconImageAssetId": 98986894531392,
-        "created": "2026-12-03T15:30:57.342Z",
-        "updated": "2026-12-07T16:43:24.842Z"
+        "displayName": "2x Cash",
+        "displayDescription": "Double cash from every cash pickup.",
+        "displayIconImageAssetId": 137371383590403,
+        "created": "2026-11-24T07:21:49.504Z",
+        "updated": "2026-12-07T16:43:32.151Z"
       },
       {
         "id": 2100094570,
@@ -574,27 +624,6 @@
         "updated": "2026-12-07T16:43:37.037Z"
       },
       {
-        "id": 2098432608,
-        "productId": 3735576500,
-        "name": "2x Cash",
-        "isForSale": true,
-        "price": 119,
-        "userBasePriceInRobux": 119,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5630835,
-          "name": "Albie's Arcade",
-          "deprecatedId": 1456857057
-        },
-        "displayName": "2x Cash",
-        "displayDescription": "Double cash from every cash pickup.",
-        "displayIconImageAssetId": 137371383590403,
-        "created": "2026-11-24T07:21:49.504Z",
-        "updated": "2026-12-07T16:43:32.151Z"
-      },
-      {
         "id": 2098294590,
         "productId": 3735576285,
         "name": "Doctor Class",
@@ -614,6 +643,27 @@
         "displayIconImageAssetId": 91456465695028,
         "created": "2026-11-24T07:21:11.153Z",
         "updated": "2026-12-07T16:43:44.343Z"
+      },
+      {
+        "id": 2113887874,
+        "productId": 3742118596,
+        "name": "Katana",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5630835,
+          "name": "Albie's Arcade",
+          "deprecatedId": 1456857057
+        },
+        "displayName": "Katana",
+        "displayDescription": "Limited: only 500 ever made. A katana that is yours forever: it sits in your loadout every run and is never used up. Comes with 3 looks, and 6 more unlock with katana kills.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-09T19:12:15.693Z",
+        "updated": "2026-12-09T19:12:17.413Z"
       },
       {
         "id": 2099308578,
