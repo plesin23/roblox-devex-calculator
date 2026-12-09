@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 6331902150,
-  "checked_at": "2026-12-09T01:47:59Z",
+  "checked_at": "2026-12-09T03:47:28Z",
   "chart_entry": {
     "universe_id": 6331902150,
     "name": "Forsaken",
-    "playing": 37940,
+    "playing": 29902,
     "root_place_id": 18687417158,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-612bff2d8e5d47bcea9e8bacbde8e45b/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 30
+    "rank_change": 3,
+    "rank": 27
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 9,
       "created": "2024-07-28T02:20:42.22Z",
       "updated": "2026-12-04T10:44:17.07Z",
-      "playing": 37957,
-      "visits": 6026720295,
-      "favorites": 3337130,
-      "likes": 2447694,
-      "dislikes": 454298,
+      "playing": 29906,
+      "visits": 6026935034,
+      "favorites": 3337246,
+      "likes": 2447740,
+      "dislikes": 454307,
       "likeRatio": 84.3,
       "peak": 107373,
       "peakAt": 1795828500,
@@ -44,7 +44,7 @@
         "lowUsd": 307941,
         "highUsd": 821176,
         "monthlyRobux": 135061846,
-        "avgPlaying": 31757,
+        "avgPlaying": 31606,
         "basis": "Top Earning chart",
         "earningRank": 29,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        38447,
-        36530,
-        33588,
-        31634,
         29819,
         28302,
         26395,
@@ -110,11 +106,15 @@
         37848,
         38550,
         38196,
-        38024
+        38024,
+        36476,
+        34697,
+        32159,
+        29915
       ],
       "url": "https://www.roblox.com/games/18687417158",
-      "change1h": -1.5,
-      "change24h": -4.9,
+      "change1h": -13.8,
+      "change24h": -5.5,
       "updates": [
         {
           "ts": 1796381100,
@@ -183,27 +183,6 @@
     }
   },
   "passes": [
-    {
-      "id": 2099527405,
-      "productId": 3737073910,
-      "name": "Thanksgiving Bundle",
-      "isForSale": true,
-      "price": 500,
-      "userBasePriceInRobux": 500,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 33548380,
-        "name": "Forsaken Dev Team",
-        "deprecatedId": 5364050999
-      },
-      "displayName": "Thanksgiving Bundle",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133084040417788,
-      "created": "2026-11-27T20:53:24.282Z",
-      "updated": "2026-11-27T23:52:44.803Z"
-    },
     {
       "id": 1724751585,
       "productId": 3698006134,
@@ -287,6 +266,27 @@
       "displayIconImageAssetId": 77883577278506,
       "created": "2025-04-16T12:20:39.63Z",
       "updated": "2026-12-01T09:27:12.594Z"
+    },
+    {
+      "id": 2099527405,
+      "productId": 3737073910,
+      "name": "Thanksgiving Bundle",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33548380,
+        "name": "Forsaken Dev Team",
+        "deprecatedId": 5364050999
+      },
+      "displayName": "Thanksgiving Bundle",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133084040417788,
+      "created": "2026-11-27T20:53:24.282Z",
+      "updated": "2026-12-09T02:17:19.185Z"
     },
     {
       "id": 2099017524,
@@ -461,27 +461,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2099527405,
-        "productId": 3737073910,
-        "name": "Thanksgiving Bundle",
-        "isForSale": true,
-        "price": 500,
-        "userBasePriceInRobux": 500,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 33548380,
-          "name": "Forsaken Dev Team",
-          "deprecatedId": 5364050999
-        },
-        "displayName": "Thanksgiving Bundle",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133084040417788,
-        "created": "2026-11-27T20:53:24.282Z",
-        "updated": "2026-11-27T23:52:44.803Z"
-      },
-      {
         "id": 1724751585,
         "productId": 3698006134,
         "name": "Skin Pack #4",
@@ -564,6 +543,27 @@
         "displayIconImageAssetId": 77883577278506,
         "created": "2025-04-16T12:20:39.63Z",
         "updated": "2026-12-01T09:27:12.594Z"
+      },
+      {
+        "id": 2099527405,
+        "productId": 3737073910,
+        "name": "Thanksgiving Bundle",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33548380,
+          "name": "Forsaken Dev Team",
+          "deprecatedId": 5364050999
+        },
+        "displayName": "Thanksgiving Bundle",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133084040417788,
+        "created": "2026-11-27T20:53:24.282Z",
+        "updated": "2026-12-09T02:17:19.185Z"
       },
       {
         "id": 2099017524,
