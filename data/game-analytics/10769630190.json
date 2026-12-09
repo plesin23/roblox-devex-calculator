@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10769630190,
-  "checked_at": "2026-12-09T17:05:10Z",
+  "checked_at": "2026-12-09T18:39:42Z",
   "chart_entry": {
     "universe_id": 10769630190,
     "name": "Create Swords!",
-    "playing": 4368,
+    "playing": 4094,
     "root_place_id": 93453899201090,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f1855c7a876bd5ab34757a1d348b162d/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 68
+    "rank_change": -1,
+    "rank": 69
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 6,
       "created": "2026-10-06T15:43:08.464Z",
       "updated": "2026-12-08T10:12:05.079Z",
-      "playing": 4382,
-      "visits": 3790258,
-      "favorites": 300614,
-      "likes": 7082,
-      "dislikes": 1347,
+      "playing": 4053,
+      "visits": 3806467,
+      "favorites": 301431,
+      "likes": 7104,
+      "dislikes": 1350,
       "likeRatio": 84,
       "peak": 12689,
       "peakAt": 1796485500,
@@ -44,7 +44,7 @@
         "lowUsd": 60797,
         "highUsd": 162126,
         "monthlyRobux": 26665411,
-        "avgPlaying": 3835,
+        "avgPlaying": 3781,
         "basis": "Top Earning chart",
         "earningRank": 129,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        5329,
-        5132,
-        5081,
         4919,
         4900,
         4796,
@@ -110,11 +107,14 @@
         4170,
         4366,
         4326,
-        4402
+        4402,
+        4313,
+        4273,
+        4144
       ],
       "url": "https://www.roblox.com/games/93453899201090",
-      "change1h": 0.4,
-      "change24h": -17.6,
+      "change1h": -5.6,
+      "change24h": -18.2,
       "updates": [
         {
           "ts": 1796724900,
@@ -296,27 +296,6 @@
       "updated": "2026-12-03T16:50:33.508Z"
     },
     {
-      "id": 2076118417,
-      "productId": 3729904106,
-      "name": "Automation Pack",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 336242048,
-        "name": "ADEM Games",
-        "deprecatedId": 11781787583
-      },
-      "displayName": "Automation Pack",
-      "displayDescription": "Auto Ore Roller, Auto Anvil, Auto Etch and Auto Polish together, for less than the four apart.",
-      "displayIconImageAssetId": 138269981182283,
-      "created": "2026-11-09T04:15:21.874Z",
-      "updated": "2026-12-03T16:47:46.404Z"
-    },
-    {
       "id": 2108393576,
       "productId": 3738873525,
       "name": "Auto-Train",
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 125497764883858,
       "created": "2026-12-03T03:53:38.974Z",
       "updated": "2026-12-04T22:20:48.887Z"
+    },
+    {
+      "id": 2076118417,
+      "productId": 3729904106,
+      "name": "Automation Pack",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 336242048,
+        "name": "ADEM Games",
+        "deprecatedId": 11781787583
+      },
+      "displayName": "Automation Pack",
+      "displayDescription": "Auto Ore Roller, Auto Anvil, Auto Etch and Auto Polish together, for less than the four apart.",
+      "displayIconImageAssetId": 138269981182283,
+      "created": "2026-11-09T04:15:21.874Z",
+      "updated": "2026-12-03T16:47:46.404Z"
     },
     {
       "id": 2074438497,
@@ -1266,27 +1266,6 @@
         "updated": "2026-12-03T16:50:33.508Z"
       },
       {
-        "id": 2076118417,
-        "productId": 3729904106,
-        "name": "Automation Pack",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 336242048,
-          "name": "ADEM Games",
-          "deprecatedId": 11781787583
-        },
-        "displayName": "Automation Pack",
-        "displayDescription": "Auto Ore Roller, Auto Anvil, Auto Etch and Auto Polish together, for less than the four apart.",
-        "displayIconImageAssetId": 138269981182283,
-        "created": "2026-11-09T04:15:21.874Z",
-        "updated": "2026-12-03T16:47:46.404Z"
-      },
-      {
         "id": 2108393576,
         "productId": 3738873525,
         "name": "Auto-Train",
@@ -1306,6 +1285,27 @@
         "displayIconImageAssetId": 125497764883858,
         "created": "2026-12-03T03:53:38.974Z",
         "updated": "2026-12-04T22:20:48.887Z"
+      },
+      {
+        "id": 2076118417,
+        "productId": 3729904106,
+        "name": "Automation Pack",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 336242048,
+          "name": "ADEM Games",
+          "deprecatedId": 11781787583
+        },
+        "displayName": "Automation Pack",
+        "displayDescription": "Auto Ore Roller, Auto Anvil, Auto Etch and Auto Polish together, for less than the four apart.",
+        "displayIconImageAssetId": 138269981182283,
+        "created": "2026-11-09T04:15:21.874Z",
+        "updated": "2026-12-03T16:47:46.404Z"
       },
       {
         "id": 2074438497,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 3808081382,
-  "checked_at": "2026-12-09T17:01:23Z",
+  "checked_at": "2026-12-09T18:36:09Z",
   "chart_entry": {
     "universe_id": 3808081382,
     "name": "The Strongest Battlegrounds",
-    "playing": 54296,
+    "playing": 47958,
     "root_place_id": 10449761463,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 15,
       "created": "2022-08-02T09:26:24.09Z",
       "updated": "2026-12-07T16:19:36.197Z",
-      "playing": 50939,
-      "visits": 19786534129,
-      "favorites": 7886632,
-      "likes": 5399500,
-      "dislikes": 1050156,
+      "playing": 48041,
+      "visits": 19786951665,
+      "favorites": 7886808,
+      "likes": 5399579,
+      "dislikes": 1050196,
       "likeRatio": 83.7,
       "peak": 74215,
       "peakAt": 1796478300,
@@ -44,7 +44,7 @@
         "lowUsd": 267590,
         "highUsd": 713573,
         "monthlyRobux": 117363932,
-        "avgPlaying": 45751,
+        "avgPlaying": 45763,
         "basis": "Top Earning chart",
         "earningRank": 33,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        49357,
-        48700,
-        47412,
         46434,
         44849,
         43838,
@@ -110,11 +107,14 @@
         53225,
         52402,
         51522,
-        50939
+        50939,
+        50127,
+        49389,
+        48425
       ],
       "url": "https://www.roblox.com/games/10449761463",
-      "change1h": -2.8,
-      "change24h": 0.7,
+      "change1h": -4.2,
+      "change24h": 1.3,
       "updates": [
         {
           "ts": 1796657400,
@@ -189,8 +189,348 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 128278127,
+      "productId": 1366560117,
+      "name": "Early Access",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12013007,
+        "name": "Yielding Arts",
+        "deprecatedId": 2836717944
+      },
+      "displayName": "Early Access",
+      "displayDescription": "Early access to ALL current & future work-in-progress character skill set(s). Keep in mind that these skill set(s) may not be complete and that they will release eventually once complete.",
+      "displayIconImageAssetId": 13107696249,
+      "created": "2023-01-27T08:28:56.697Z",
+      "updated": "2026-11-18T16:32:37.587Z"
+    },
+    {
+      "id": 136459121,
+      "productId": 1376020584,
+      "name": "Private Servers+",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12013007,
+        "name": "Yielding Arts",
+        "deprecatedId": 2836717944
+      },
+      "displayName": "Private Servers+",
+      "displayDescription": "Allows you to change core parts of the game IN YOUR PRIVATE SERVER. To use this game pass, open the settings(top right corner next to the character selection)\r\n\r\nThis will give you multiple customization options that will change gameplay. It will also give you special abilities.",
+      "displayIconImageAssetId": 12468579127,
+      "created": "2023-02-12T06:49:54.37Z",
+      "updated": "2026-08-05T19:38:59.576Z"
+    },
+    {
+      "id": 267162259,
+      "productId": 1661808980,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12013007,
+        "name": "Yielding Arts",
+        "deprecatedId": 2836717944
+      },
+      "displayName": "VIP",
+      "displayDescription": "+ VIP Chat tag\r\n+ Hide kills\r\n+ Hide kill streak\r\n+ Customizable cape (color & image)\r\n+ Your arrival is announced\r\nCape customization can be located in settings.",
+      "displayIconImageAssetId": 14983939711,
+      "created": "2023-10-06T23:28:03.483Z",
+      "updated": "2026-11-18T16:32:37.587Z"
+    },
+    {
+      "id": 267169928,
+      "productId": 1661808920,
+      "name": "Kill Sound",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12013007,
+        "name": "Yielding Arts",
+        "deprecatedId": 2836717944
+      },
+      "displayName": "Kill Sound",
+      "displayDescription": "Enemies you kill will play a sound effect of your choice!\r\nYou will also have a death sound effect of your choice.\r\nChange the sound effects in settings.",
+      "displayIconImageAssetId": 14984068375,
+      "created": "2023-10-06T23:42:25.147Z",
+      "updated": "2026-08-06T15:20:46.403Z"
+    },
+    {
+      "id": 229966673,
+      "productId": 1609890076,
+      "name": "Extra Emote Slots",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12013007,
+        "name": "Yielding Arts",
+        "deprecatedId": 2836717944
+      },
+      "displayName": "Extra Emote Slots",
+      "displayDescription": "This will give you eight emote slots instead of the default four.",
+      "displayIconImageAssetId": 14404603033,
+      "created": "2023-08-11T13:42:13.947Z",
+      "updated": "2026-08-06T09:45:37.695Z"
+    },
+    {
+      "id": 810906533,
+      "productId": 1827352810,
+      "name": "Awakening Outfit",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12013007,
+        "name": "Yielding Arts",
+        "deprecatedId": 2836717944
+      },
+      "displayName": "Awakening Outfit",
+      "displayDescription": "Upon awakening, your avatar will change to one of your saved outfits. You can pick by opening settings and clicking 'Customize Awakening Outfit'",
+      "displayIconImageAssetId": 17467621378,
+      "created": "2024-05-12T06:23:20.69Z",
+      "updated": "2026-08-07T06:40:14.878Z"
+    },
+    {
+      "id": 793925178,
+      "productId": 1817309950,
+      "name": "Emote Second Page",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12013007,
+        "name": "Yielding Arts",
+        "deprecatedId": 2836717944
+      },
+      "displayName": "Emote Second Page",
+      "displayDescription": "Gives you another page where you can set emotes",
+      "displayIconImageAssetId": 17452454550,
+      "created": "2024-04-26T17:56:01.289Z",
+      "updated": "2026-08-07T05:25:40.953Z"
+    },
+    {
+      "id": 128671417,
+      "productId": 1367125791,
+      "name": "Special Cosmetics",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12013007,
+        "name": "Yielding Arts",
+        "deprecatedId": 2836717944
+      },
+      "displayName": "Special Cosmetics",
+      "displayDescription": "Buying this game pass will give you instant access to wearing special cosmetics.",
+      "displayIconImageAssetId": 14403288788,
+      "created": "2023-01-28T01:42:44.337Z",
+      "updated": "2026-08-05T18:28:09.123Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 128278127,
+        "productId": 1366560117,
+        "name": "Early Access",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12013007,
+          "name": "Yielding Arts",
+          "deprecatedId": 2836717944
+        },
+        "displayName": "Early Access",
+        "displayDescription": "Early access to ALL current & future work-in-progress character skill set(s). Keep in mind that these skill set(s) may not be complete and that they will release eventually once complete.",
+        "displayIconImageAssetId": 13107696249,
+        "created": "2023-01-27T08:28:56.697Z",
+        "updated": "2026-11-18T16:32:37.587Z"
+      },
+      {
+        "id": 136459121,
+        "productId": 1376020584,
+        "name": "Private Servers+",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12013007,
+          "name": "Yielding Arts",
+          "deprecatedId": 2836717944
+        },
+        "displayName": "Private Servers+",
+        "displayDescription": "Allows you to change core parts of the game IN YOUR PRIVATE SERVER. To use this game pass, open the settings(top right corner next to the character selection)\r\n\r\nThis will give you multiple customization options that will change gameplay. It will also give you special abilities.",
+        "displayIconImageAssetId": 12468579127,
+        "created": "2023-02-12T06:49:54.37Z",
+        "updated": "2026-08-05T19:38:59.576Z"
+      },
+      {
+        "id": 267162259,
+        "productId": 1661808980,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12013007,
+          "name": "Yielding Arts",
+          "deprecatedId": 2836717944
+        },
+        "displayName": "VIP",
+        "displayDescription": "+ VIP Chat tag\r\n+ Hide kills\r\n+ Hide kill streak\r\n+ Customizable cape (color & image)\r\n+ Your arrival is announced\r\nCape customization can be located in settings.",
+        "displayIconImageAssetId": 14983939711,
+        "created": "2023-10-06T23:28:03.483Z",
+        "updated": "2026-11-18T16:32:37.587Z"
+      },
+      {
+        "id": 267169928,
+        "productId": 1661808920,
+        "name": "Kill Sound",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12013007,
+          "name": "Yielding Arts",
+          "deprecatedId": 2836717944
+        },
+        "displayName": "Kill Sound",
+        "displayDescription": "Enemies you kill will play a sound effect of your choice!\r\nYou will also have a death sound effect of your choice.\r\nChange the sound effects in settings.",
+        "displayIconImageAssetId": 14984068375,
+        "created": "2023-10-06T23:42:25.147Z",
+        "updated": "2026-08-06T15:20:46.403Z"
+      },
+      {
+        "id": 229966673,
+        "productId": 1609890076,
+        "name": "Extra Emote Slots",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12013007,
+          "name": "Yielding Arts",
+          "deprecatedId": 2836717944
+        },
+        "displayName": "Extra Emote Slots",
+        "displayDescription": "This will give you eight emote slots instead of the default four.",
+        "displayIconImageAssetId": 14404603033,
+        "created": "2023-08-11T13:42:13.947Z",
+        "updated": "2026-08-06T09:45:37.695Z"
+      },
+      {
+        "id": 810906533,
+        "productId": 1827352810,
+        "name": "Awakening Outfit",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12013007,
+          "name": "Yielding Arts",
+          "deprecatedId": 2836717944
+        },
+        "displayName": "Awakening Outfit",
+        "displayDescription": "Upon awakening, your avatar will change to one of your saved outfits. You can pick by opening settings and clicking 'Customize Awakening Outfit'",
+        "displayIconImageAssetId": 17467621378,
+        "created": "2024-05-12T06:23:20.69Z",
+        "updated": "2026-08-07T06:40:14.878Z"
+      },
+      {
+        "id": 793925178,
+        "productId": 1817309950,
+        "name": "Emote Second Page",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12013007,
+          "name": "Yielding Arts",
+          "deprecatedId": 2836717944
+        },
+        "displayName": "Emote Second Page",
+        "displayDescription": "Gives you another page where you can set emotes",
+        "displayIconImageAssetId": 17452454550,
+        "created": "2024-04-26T17:56:01.289Z",
+        "updated": "2026-08-07T05:25:40.953Z"
+      },
+      {
+        "id": 128671417,
+        "productId": 1367125791,
+        "name": "Special Cosmetics",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12013007,
+          "name": "Yielding Arts",
+          "deprecatedId": 2836717944
+        },
+        "displayName": "Special Cosmetics",
+        "displayDescription": "Buying this game pass will give you instant access to wearing special cosmetics.",
+        "displayIconImageAssetId": 14403288788,
+        "created": "2023-01-28T01:42:44.337Z",
+        "updated": "2026-08-05T18:28:09.123Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

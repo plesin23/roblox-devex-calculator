@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774046818,
-  "checked_at": "2026-12-09T17:03:49Z",
+  "checked_at": "2026-12-09T18:38:23Z",
   "chart_entry": {
     "universe_id": 10774046818,
     "name": "[❄️3 DAYS] Operation Z-Day",
-    "playing": 14559,
+    "playing": 12550,
     "root_place_id": 137591092988284,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-09cb800bad983b8db6078936235d0b5d/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 18
+    "rank_change": -1,
+    "rank": 19
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2026-10-31T18:21:25.099Z",
       "updated": "2026-12-09T07:42:35.308Z",
-      "playing": 14495,
-      "visits": 16251939,
-      "favorites": 695546,
-      "likes": 18522,
-      "dislikes": 1125,
+      "playing": 12540,
+      "visits": 16355299,
+      "favorites": 698780,
+      "likes": 18616,
+      "dislikes": 1130,
       "likeRatio": 94.3,
       "peak": 20061,
       "peakAt": 1796565600,
@@ -44,7 +44,7 @@
         "lowUsd": 319914,
         "highUsd": 853104,
         "monthlyRobux": 140313198,
-        "avgPlaying": 13041,
+        "avgPlaying": 13013,
         "basis": "Top Earning chart",
         "earningRank": 28,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        14201,
-        13761,
-        13173,
         12760,
         12467,
         11978,
@@ -110,11 +107,14 @@
         15776,
         15603,
         14731,
-        14497
+        14497,
+        13878,
+        13297,
+        12617
       ],
       "url": "https://www.roblox.com/games/137591092988284",
-      "change1h": -7.1,
-      "change24h": -2.5,
+      "change1h": -7.7,
+      "change24h": -2.9,
       "updates": [
         {
           "ts": 1796802300,
@@ -191,6 +191,27 @@
   },
   "passes": [
     {
+      "id": 2111455175,
+      "productId": 3739722931,
+      "name": "AUTO REBIRTH",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 485391865,
+        "name": "jCaffie",
+        "deprecatedId": 485391865
+      },
+      "displayName": "AUTO REBIRTH",
+      "displayDescription": "Rebirth the moment your strength is maxed, without pressing a thing, so your training never stalls. Turn it on and off from its button beside the training panel. Yours for good.",
+      "displayIconImageAssetId": 131538652885714,
+      "created": "2026-12-04T20:34:16.17Z",
+      "updated": "2026-12-05T08:04:00.008Z"
+    },
+    {
       "id": 2092456486,
       "productId": 3733733985,
       "name": "HEAVY WEIGHTS",
@@ -231,27 +252,6 @@
       "displayIconImageAssetId": 95537622660142,
       "created": "2026-11-20T00:52:36.889Z",
       "updated": "2026-11-23T02:39:49.877Z"
-    },
-    {
-      "id": 2111455175,
-      "productId": 3739722931,
-      "name": "AUTO REBIRTH",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 485391865,
-        "name": "jCaffie",
-        "deprecatedId": 485391865
-      },
-      "displayName": "AUTO REBIRTH",
-      "displayDescription": "Rebirth the moment your strength is maxed, without pressing a thing, so your training never stalls. Turn it on and off from its button beside the training panel. Yours for good.",
-      "displayIconImageAssetId": 131538652885714,
-      "created": "2026-12-04T20:34:16.17Z",
-      "updated": "2026-12-05T08:04:00.008Z"
     },
     {
       "id": 2081348438,
@@ -321,6 +321,27 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2111455175,
+        "productId": 3739722931,
+        "name": "AUTO REBIRTH",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 485391865,
+          "name": "jCaffie",
+          "deprecatedId": 485391865
+        },
+        "displayName": "AUTO REBIRTH",
+        "displayDescription": "Rebirth the moment your strength is maxed, without pressing a thing, so your training never stalls. Turn it on and off from its button beside the training panel. Yours for good.",
+        "displayIconImageAssetId": 131538652885714,
+        "created": "2026-12-04T20:34:16.17Z",
+        "updated": "2026-12-05T08:04:00.008Z"
+      },
+      {
         "id": 2092456486,
         "productId": 3733733985,
         "name": "HEAVY WEIGHTS",
@@ -361,27 +382,6 @@
         "displayIconImageAssetId": 95537622660142,
         "created": "2026-11-20T00:52:36.889Z",
         "updated": "2026-11-23T02:39:49.877Z"
-      },
-      {
-        "id": 2111455175,
-        "productId": 3739722931,
-        "name": "AUTO REBIRTH",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 485391865,
-          "name": "jCaffie",
-          "deprecatedId": 485391865
-        },
-        "displayName": "AUTO REBIRTH",
-        "displayDescription": "Rebirth the moment your strength is maxed, without pressing a thing, so your training never stalls. Turn it on and off from its button beside the training panel. Yours for good.",
-        "displayIconImageAssetId": 131538652885714,
-        "created": "2026-12-04T20:34:16.17Z",
-        "updated": "2026-12-05T08:04:00.008Z"
       },
       {
         "id": 2081348438,

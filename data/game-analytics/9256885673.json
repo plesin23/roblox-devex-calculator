@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 9256885673,
-  "checked_at": "2026-12-09T17:05:43Z",
+  "checked_at": "2026-12-09T18:40:17Z",
   "chart_entry": {
     "universe_id": 9256885673,
     "name": "[⚖️ TRADE] Eldforge",
-    "playing": 2954,
+    "playing": 2645,
     "root_place_id": 102667004801396,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-01e058ad53b00c90c25d3405d11abdf4/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 88
+    "rank_change": -3,
+    "rank": 91
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-01e058ad53b00c90c25d3405d11abdf4/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2025-11-28T05:25:07.89Z",
-      "updated": "2026-12-09T16:00:00.19Z",
-      "playing": 2907,
-      "visits": 2022067,
-      "favorites": 30028,
-      "likes": 9484,
-      "dislikes": 2196,
+      "updated": "2026-12-09T18:32:06.979Z",
+      "playing": 2632,
+      "visits": 2033675,
+      "favorites": 30152,
+      "likes": 9522,
+      "dislikes": 2211,
       "likeRatio": 81.2,
       "peak": 5631,
       "peakAt": 1796481900,
@@ -44,7 +44,7 @@
         "lowUsd": 30960,
         "highUsd": 82561,
         "monthlyRobux": 13579059,
-        "avgPlaying": 2601,
+        "avgPlaying": 2588,
         "basis": "Top Earning chart",
         "earningRank": 240,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        3101,
-        2939,
-        2856,
         2811,
         2795,
         2716,
@@ -110,18 +107,21 @@
         3073,
         2936,
         2901,
-        2944
+        2944,
+        2882,
+        2773,
+        2656
       ],
       "url": "https://www.roblox.com/games/102667004801396",
-      "change1h": -1,
-      "change24h": -10.2,
+      "change1h": -5.7,
+      "change24h": -8.4,
       "updates": [
         {
           "ts": 1796830200,
           "playing": 3073,
           "before": 2961,
-          "after": 2944,
-          "pct": -0.6
+          "after": 2860,
+          "pct": -3.4
         },
         {
           "ts": 1796813100,
@@ -189,8 +189,306 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 2093398741,
+      "productId": 3733852605,
+      "name": "Private Server",
+      "isForSale": true,
+      "price": 899,
+      "userBasePriceInRobux": 899,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 739905547,
+        "name": "Eldforge Game",
+        "deprecatedId": 10037172887
+      },
+      "displayName": "Private Server",
+      "displayDescription": "Create your own server with a code your friends can join (Main menu > Private Server). Joining with a code is free.",
+      "displayIconImageAssetId": 101513896659635,
+      "created": "2026-11-20T06:31:55.923Z",
+      "updated": "2026-11-20T07:12:09.466Z"
+    },
+    {
+      "id": 2091832781,
+      "productId": 3733852568,
+      "name": "Set Spawn Anywhere",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 739905547,
+        "name": "Eldforge Game",
+        "deprecatedId": 10037172887
+      },
+      "displayName": "Set Spawn Anywhere",
+      "displayDescription": "Set your respawn point anywhere in the world (Menu M > Spawn Point).",
+      "displayIconImageAssetId": 71334433140275,
+      "created": "2026-11-20T06:31:38.684Z",
+      "updated": "2026-11-20T07:12:08.351Z"
+    },
+    {
+      "id": 2097016574,
+      "productId": 3733852608,
+      "name": "Boss Notifier",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 739905547,
+        "name": "Eldforge Game",
+        "deprecatedId": 10037172887
+      },
+      "displayName": "Boss Notifier",
+      "displayDescription": "See when and where world bosses spawn and who slays them, on the Events board.",
+      "displayIconImageAssetId": 73002521628193,
+      "created": "2026-11-20T06:31:57.368Z",
+      "updated": "2026-11-20T07:12:10.66Z"
+    },
+    {
+      "id": 2094469392,
+      "productId": 3735300369,
+      "name": "Campfire Anywhere",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 739905547,
+        "name": "Eldforge Game",
+        "deprecatedId": 10037172887
+      },
+      "displayName": "Campfire Anywhere",
+      "displayDescription": "Place a campfire anywhere in the world and cook your food on it (Menu M > Campfire). It goes out 5 minutes after you walk away.",
+      "displayIconImageAssetId": 113986657222703,
+      "created": "2026-11-23T18:16:58.549Z",
+      "updated": "2026-11-23T18:16:58.549Z"
+    },
+    {
+      "id": 2091820702,
+      "productId": 3733852611,
+      "name": "Accessory Builder",
+      "isForSale": true,
+      "price": 800,
+      "userBasePriceInRobux": 800,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 739905547,
+        "name": "Eldforge Game",
+        "deprecatedId": 10037172887
+      },
+      "displayName": "Accessory Builder",
+      "displayDescription": "Design, save and wear your own accessories in the Accessory Builder.",
+      "displayIconImageAssetId": 82433930035337,
+      "created": "2026-11-20T06:31:58.578Z",
+      "updated": "2026-11-20T07:12:11.892Z"
+    },
+    {
+      "id": 2093818736,
+      "productId": 3733852613,
+      "name": "Island Shaper",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 739905547,
+        "name": "Eldforge Game",
+        "deprecatedId": 10037172887
+      },
+      "displayName": "Island Shaper",
+      "displayDescription": "Sculpt, paint and flood the terrain of your own island home.",
+      "displayIconImageAssetId": 83069057440059,
+      "created": "2026-11-20T06:31:59.758Z",
+      "updated": "2026-11-20T07:12:13.045Z"
+    },
+    {
+      "id": 2102232574,
+      "productId": 3737029976,
+      "name": "Reset Class",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 739905547,
+        "name": "Eldforge Game",
+        "deprecatedId": 10037172887
+      },
+      "displayName": "Reset Class",
+      "displayDescription": "Change your class any time from Sutz's shop or the Store (Menu M). Your level, items and progress stay the same, and each class keeps its own subclass.",
+      "displayIconImageAssetId": 92704234926348,
+      "created": "2026-11-27T16:59:02.942Z",
+      "updated": "2026-11-28T18:21:02.157Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2093398741,
+        "productId": 3733852605,
+        "name": "Private Server",
+        "isForSale": true,
+        "price": 899,
+        "userBasePriceInRobux": 899,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 739905547,
+          "name": "Eldforge Game",
+          "deprecatedId": 10037172887
+        },
+        "displayName": "Private Server",
+        "displayDescription": "Create your own server with a code your friends can join (Main menu > Private Server). Joining with a code is free.",
+        "displayIconImageAssetId": 101513896659635,
+        "created": "2026-11-20T06:31:55.923Z",
+        "updated": "2026-11-20T07:12:09.466Z"
+      },
+      {
+        "id": 2091832781,
+        "productId": 3733852568,
+        "name": "Set Spawn Anywhere",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 739905547,
+          "name": "Eldforge Game",
+          "deprecatedId": 10037172887
+        },
+        "displayName": "Set Spawn Anywhere",
+        "displayDescription": "Set your respawn point anywhere in the world (Menu M > Spawn Point).",
+        "displayIconImageAssetId": 71334433140275,
+        "created": "2026-11-20T06:31:38.684Z",
+        "updated": "2026-11-20T07:12:08.351Z"
+      },
+      {
+        "id": 2097016574,
+        "productId": 3733852608,
+        "name": "Boss Notifier",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 739905547,
+          "name": "Eldforge Game",
+          "deprecatedId": 10037172887
+        },
+        "displayName": "Boss Notifier",
+        "displayDescription": "See when and where world bosses spawn and who slays them, on the Events board.",
+        "displayIconImageAssetId": 73002521628193,
+        "created": "2026-11-20T06:31:57.368Z",
+        "updated": "2026-11-20T07:12:10.66Z"
+      },
+      {
+        "id": 2094469392,
+        "productId": 3735300369,
+        "name": "Campfire Anywhere",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 739905547,
+          "name": "Eldforge Game",
+          "deprecatedId": 10037172887
+        },
+        "displayName": "Campfire Anywhere",
+        "displayDescription": "Place a campfire anywhere in the world and cook your food on it (Menu M > Campfire). It goes out 5 minutes after you walk away.",
+        "displayIconImageAssetId": 113986657222703,
+        "created": "2026-11-23T18:16:58.549Z",
+        "updated": "2026-11-23T18:16:58.549Z"
+      },
+      {
+        "id": 2091820702,
+        "productId": 3733852611,
+        "name": "Accessory Builder",
+        "isForSale": true,
+        "price": 800,
+        "userBasePriceInRobux": 800,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 739905547,
+          "name": "Eldforge Game",
+          "deprecatedId": 10037172887
+        },
+        "displayName": "Accessory Builder",
+        "displayDescription": "Design, save and wear your own accessories in the Accessory Builder.",
+        "displayIconImageAssetId": 82433930035337,
+        "created": "2026-11-20T06:31:58.578Z",
+        "updated": "2026-11-20T07:12:11.892Z"
+      },
+      {
+        "id": 2093818736,
+        "productId": 3733852613,
+        "name": "Island Shaper",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 739905547,
+          "name": "Eldforge Game",
+          "deprecatedId": 10037172887
+        },
+        "displayName": "Island Shaper",
+        "displayDescription": "Sculpt, paint and flood the terrain of your own island home.",
+        "displayIconImageAssetId": 83069057440059,
+        "created": "2026-11-20T06:31:59.758Z",
+        "updated": "2026-11-20T07:12:13.045Z"
+      },
+      {
+        "id": 2102232574,
+        "productId": 3737029976,
+        "name": "Reset Class",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 739905547,
+          "name": "Eldforge Game",
+          "deprecatedId": 10037172887
+        },
+        "displayName": "Reset Class",
+        "displayDescription": "Change your class any time from Sutz's shop or the Store (Menu M). Your level, items and progress stay the same, and each class keeps its own subclass.",
+        "displayIconImageAssetId": 92704234926348,
+        "created": "2026-11-27T16:59:02.942Z",
+        "updated": "2026-11-28T18:21:02.157Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

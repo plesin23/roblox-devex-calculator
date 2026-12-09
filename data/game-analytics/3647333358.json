@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 3647333358,
-  "checked_at": "2026-12-09T17:01:38Z",
+  "checked_at": "2026-12-09T18:36:17Z",
   "chart_entry": {
     "universe_id": 3647333358,
     "name": "Evade",
-    "playing": 44127,
+    "playing": 35178,
     "root_place_id": 9872472334,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 15,
       "created": "2022-06-10T19:20:37.097Z",
       "updated": "2026-12-08T03:21:27.025Z",
-      "playing": 39798,
-      "visits": 9595768190,
-      "favorites": 9346589,
-      "likes": 3339154,
-      "dislikes": 216572,
+      "playing": 35033,
+      "visits": 9596095403,
+      "favorites": 9347765,
+      "likes": 3339277,
+      "dislikes": 216578,
       "likeRatio": 93.9,
       "peak": 65619,
       "peakAt": 1796478300,
@@ -44,7 +44,7 @@
         "lowUsd": 200685,
         "highUsd": 535159,
         "monthlyRobux": 88019540,
-        "avgPlaying": 35719,
+        "avgPlaying": 35621,
         "basis": "Top Earning chart",
         "earningRank": 43,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        39630,
-        38301,
-        36923,
         35042,
         32458,
         30499,
@@ -110,11 +107,14 @@
         42982,
         42057,
         40736,
-        39798
+        39798,
+        38496,
+        37863,
+        35298
       ],
       "url": "https://www.roblox.com/games/9872472334",
-      "change1h": -5.4,
-      "change24h": -2.2,
+      "change1h": -9,
+      "change24h": -5.1,
       "updates": [
         {
           "ts": 1796699700,
@@ -240,27 +240,6 @@
       "updated": "2026-12-01T23:31:37.882Z"
     },
     {
-      "id": 1288863306,
-      "productId": 3325521548,
-      "name": "Animal Set",
-      "isForSale": true,
-      "price": 500,
-      "userBasePriceInRobux": 500,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5693735,
-        "name": "Hexagon Development Community",
-        "deprecatedId": 1481173079
-      },
-      "displayName": "Animal Set",
-      "displayDescription": "Community-created set of unique deployable, utility, and cosmetic skins.\r\nIncludes 10+ cosmetics, 3 emotes, 1 carry animation, and 3 nametags\r\n\r\n[ PERMANENTLY ON-SALE ]",
-      "displayIconImageAssetId": 125573206523519,
-      "created": "2025-06-30T03:41:34.748Z",
-      "updated": "2026-12-01T23:37:30.25Z"
-    },
-    {
       "id": 1861289435,
       "productId": 3602166364,
       "name": "RELICS Boombox",
@@ -280,6 +259,27 @@
       "displayIconImageAssetId": 134515047431353,
       "created": "2026-05-29T23:24:15.534Z",
       "updated": "2026-12-01T23:31:59.368Z"
+    },
+    {
+      "id": 1288863306,
+      "productId": 3325521548,
+      "name": "Animal Set",
+      "isForSale": true,
+      "price": 500,
+      "userBasePriceInRobux": 500,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5693735,
+        "name": "Hexagon Development Community",
+        "deprecatedId": 1481173079
+      },
+      "displayName": "Animal Set",
+      "displayDescription": "Community-created set of unique deployable, utility, and cosmetic skins.\r\nIncludes 10+ cosmetics, 3 emotes, 1 carry animation, and 3 nametags\r\n\r\n[ PERMANENTLY ON-SALE ]",
+      "displayIconImageAssetId": 125573206523519,
+      "created": "2025-06-30T03:41:34.748Z",
+      "updated": "2026-12-01T23:37:30.25Z"
     },
     {
       "id": 1419753648,
@@ -534,27 +534,6 @@
       "updated": "2026-12-01T23:35:15.198Z"
     },
     {
-      "id": 1862983830,
-      "productId": 3602166885,
-      "name": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
-      "isForSale": true,
-      "price": 200,
-      "userBasePriceInRobux": 200,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5693735,
-        "name": "Hexagon Development Community",
-        "deprecatedId": 1481173079
-      },
-      "displayName": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
-      "displayDescription": "Requires RELICS Boombox to use.",
-      "displayIconImageAssetId": 132947309671897,
-      "created": "2026-05-29T20:12:55.72Z",
-      "updated": "2026-12-01T23:36:36.046Z"
-    },
-    {
       "id": 81645030,
       "productId": 1310125897,
       "name": "Worlds Collide Set",
@@ -574,6 +553,27 @@
       "displayIconImageAssetId": 10813331084,
       "created": "2022-09-03T21:00:56.403Z",
       "updated": "2026-12-01T23:39:44.692Z"
+    },
+    {
+      "id": 1862983830,
+      "productId": 3602166885,
+      "name": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
+      "isForSale": true,
+      "price": 200,
+      "userBasePriceInRobux": 200,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5693735,
+        "name": "Hexagon Development Community",
+        "deprecatedId": 1481173079
+      },
+      "displayName": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
+      "displayDescription": "Requires RELICS Boombox to use.",
+      "displayIconImageAssetId": 132947309671897,
+      "created": "2026-05-29T20:12:55.72Z",
+      "updated": "2026-12-01T23:36:36.046Z"
     },
     {
       "id": 103715947,
@@ -1189,27 +1189,6 @@
         "updated": "2026-12-01T23:31:37.882Z"
       },
       {
-        "id": 1288863306,
-        "productId": 3325521548,
-        "name": "Animal Set",
-        "isForSale": true,
-        "price": 500,
-        "userBasePriceInRobux": 500,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5693735,
-          "name": "Hexagon Development Community",
-          "deprecatedId": 1481173079
-        },
-        "displayName": "Animal Set",
-        "displayDescription": "Community-created set of unique deployable, utility, and cosmetic skins.\r\nIncludes 10+ cosmetics, 3 emotes, 1 carry animation, and 3 nametags\r\n\r\n[ PERMANENTLY ON-SALE ]",
-        "displayIconImageAssetId": 125573206523519,
-        "created": "2025-06-30T03:41:34.748Z",
-        "updated": "2026-12-01T23:37:30.25Z"
-      },
-      {
         "id": 1861289435,
         "productId": 3602166364,
         "name": "RELICS Boombox",
@@ -1229,6 +1208,27 @@
         "displayIconImageAssetId": 134515047431353,
         "created": "2026-05-29T23:24:15.534Z",
         "updated": "2026-12-01T23:31:59.368Z"
+      },
+      {
+        "id": 1288863306,
+        "productId": 3325521548,
+        "name": "Animal Set",
+        "isForSale": true,
+        "price": 500,
+        "userBasePriceInRobux": 500,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5693735,
+          "name": "Hexagon Development Community",
+          "deprecatedId": 1481173079
+        },
+        "displayName": "Animal Set",
+        "displayDescription": "Community-created set of unique deployable, utility, and cosmetic skins.\r\nIncludes 10+ cosmetics, 3 emotes, 1 carry animation, and 3 nametags\r\n\r\n[ PERMANENTLY ON-SALE ]",
+        "displayIconImageAssetId": 125573206523519,
+        "created": "2025-06-30T03:41:34.748Z",
+        "updated": "2026-12-01T23:37:30.25Z"
       },
       {
         "id": 1419753648,
@@ -1483,27 +1483,6 @@
         "updated": "2026-12-01T23:35:15.198Z"
       },
       {
-        "id": 1862983830,
-        "productId": 3602166885,
-        "name": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
-        "isForSale": true,
-        "price": 200,
-        "userBasePriceInRobux": 200,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5693735,
-          "name": "Hexagon Development Community",
-          "deprecatedId": 1481173079
-        },
-        "displayName": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
-        "displayDescription": "Requires RELICS Boombox to use.",
-        "displayIconImageAssetId": 132947309671897,
-        "created": "2026-05-29T20:12:55.72Z",
-        "updated": "2026-12-01T23:36:36.046Z"
-      },
-      {
         "id": 81645030,
         "productId": 1310125897,
         "name": "Worlds Collide Set",
@@ -1523,6 +1502,27 @@
         "displayIconImageAssetId": 10813331084,
         "created": "2022-09-03T21:00:56.403Z",
         "updated": "2026-12-01T23:39:44.692Z"
+      },
+      {
+        "id": 1862983830,
+        "productId": 3602166885,
+        "name": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
+        "isForSale": true,
+        "price": 200,
+        "userBasePriceInRobux": 200,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5693735,
+          "name": "Hexagon Development Community",
+          "deprecatedId": 1481173079
+        },
+        "displayName": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
+        "displayDescription": "Requires RELICS Boombox to use.",
+        "displayIconImageAssetId": 132947309671897,
+        "created": "2026-05-29T20:12:55.72Z",
+        "updated": "2026-12-01T23:36:36.046Z"
       },
       {
         "id": 103715947,

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10770526777,
-  "checked_at": "2026-12-09T17:01:43Z",
+  "checked_at": "2026-12-09T18:36:26Z",
   "chart_entry": {
     "universe_id": 10770526777,
     "name": "[🎄] 100 Miles Down the River",
-    "playing": 33043,
+    "playing": 33610,
     "root_place_id": 95105291546154,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0c26a9d602766bae53256c86888d15a2/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 91
   },
   "robloxGame": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2026-10-12T14:18:44.284Z",
       "updated": "2026-12-08T20:25:27.539Z",
-      "playing": 36036,
-      "visits": 68504510,
-      "favorites": 1392050,
-      "likes": 126141,
-      "dislikes": 5987,
+      "playing": 33701,
+      "visits": 68709844,
+      "favorites": 1395494,
+      "likes": 126251,
+      "dislikes": 5998,
       "likeRatio": 95.5,
       "peak": 89279,
       "peakAt": 1795883400,
@@ -44,7 +44,7 @@
         "lowUsd": 108056,
         "highUsd": 288150,
         "monthlyRobux": 47393079,
-        "avgPlaying": 27571,
+        "avgPlaying": 27063,
         "basis": "Top Earning chart",
         "earningRank": 76,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        42599,
-        40961,
-        39622,
         38185,
         35714,
         33634,
@@ -110,11 +107,14 @@
         32940,
         34050,
         35408,
-        36036
+        36036,
+        35788,
+        35156,
+        33941
       ],
       "url": "https://www.roblox.com/games/95105291546154",
-      "change1h": 5.8,
-      "change24h": -15.8,
+      "change1h": -5.8,
+      "change24h": -14.9,
       "updates": [
         {
           "ts": 1796761800,
@@ -189,8 +189,264 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 2096986825,
+      "productId": 3734051450,
+      "name": "Animal Rescuer",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1084602234,
+        "name": "goin with the flow",
+        "deprecatedId": 11801075626
+      },
+      "displayName": "Animal Rescuer",
+      "displayDescription": "Rescue up to 3 baby animals every run instead of 1. They all follow you for the rest of the run.",
+      "displayIconImageAssetId": 134239539582020,
+      "created": "2026-11-21T02:05:33.935Z",
+      "updated": "2026-12-08T03:27:38.423Z"
+    },
+    {
+      "id": 2099238691,
+      "productId": 3736640992,
+      "name": "+1 Pet Slot",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1084602234,
+        "name": "goin with the flow",
+        "deprecatedId": 11801075626
+      },
+      "displayName": "+1 Pet Slot",
+      "displayDescription": "Take a second pet with you everywhere. Both pets bond with you and help chop trees.",
+      "displayIconImageAssetId": 98807289221907,
+      "created": "2026-11-26T19:17:08.998Z",
+      "updated": "2026-12-08T03:27:38.579Z"
+    },
+    {
+      "id": 2099479607,
+      "productId": 3737144138,
+      "name": "2x Embers",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1084602234,
+        "name": "goin with the flow",
+        "deprecatedId": 11801075626
+      },
+      "displayName": "2x Embers",
+      "displayDescription": "Double every Ember you earn, forever. Bought at the end of a run, that run's Embers double too.",
+      "displayIconImageAssetId": 128787259352302,
+      "created": "2026-11-28T03:19:52.255Z",
+      "updated": "2026-12-08T03:27:38.249Z"
+    },
+    {
+      "id": 2115031042,
+      "productId": 3741714729,
+      "name": "Dragonfire Engine",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1084602234,
+        "name": "goin with the flow",
+        "deprecatedId": 11801075626
+      },
+      "displayName": "Dragonfire Engine",
+      "displayDescription": "A fire-breathing dragon engine on your raft from Mile 0 of every run. Runs on wood. Yours forever.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-08T16:54:18.948Z",
+      "updated": "2026-12-08T16:54:18.948Z"
+    },
+    {
+      "id": 2115025080,
+      "productId": 3741714719,
+      "name": "VIP",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1084602234,
+        "name": "goin with the flow",
+        "deprecatedId": 11801075626
+      },
+      "displayName": "VIP",
+      "displayDescription": "25% off everything that costs Embers, paddle 30% harder, class stars 50% faster, the Ember Phoenix pet, a daily VIP gift and a gold VIP tag. Yours forever.",
+      "displayIconImageAssetId": 74000490886813,
+      "created": "2026-12-08T16:54:18.245Z",
+      "updated": "2026-12-08T17:35:36.142Z"
+    },
+    {
+      "id": 2092983007,
+      "productId": 3732962355,
+      "name": "Starter Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1084602234,
+        "name": "goin with the flow",
+        "deprecatedId": 11801075626
+      },
+      "displayName": "Starter Pack",
+      "displayDescription": "A puppy pet that rides your raft, the Stormwood oar finish, and a head-start kit for one run: Flare Gun, Iron Bumper and Carved Oar.",
+      "displayIconImageAssetId": 121733622337797,
+      "created": "2026-11-18T02:11:48.109Z",
+      "updated": "2026-11-18T22:54:29.687Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2096986825,
+        "productId": 3734051450,
+        "name": "Animal Rescuer",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1084602234,
+          "name": "goin with the flow",
+          "deprecatedId": 11801075626
+        },
+        "displayName": "Animal Rescuer",
+        "displayDescription": "Rescue up to 3 baby animals every run instead of 1. They all follow you for the rest of the run.",
+        "displayIconImageAssetId": 134239539582020,
+        "created": "2026-11-21T02:05:33.935Z",
+        "updated": "2026-12-08T03:27:38.423Z"
+      },
+      {
+        "id": 2099238691,
+        "productId": 3736640992,
+        "name": "+1 Pet Slot",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1084602234,
+          "name": "goin with the flow",
+          "deprecatedId": 11801075626
+        },
+        "displayName": "+1 Pet Slot",
+        "displayDescription": "Take a second pet with you everywhere. Both pets bond with you and help chop trees.",
+        "displayIconImageAssetId": 98807289221907,
+        "created": "2026-11-26T19:17:08.998Z",
+        "updated": "2026-12-08T03:27:38.579Z"
+      },
+      {
+        "id": 2099479607,
+        "productId": 3737144138,
+        "name": "2x Embers",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1084602234,
+          "name": "goin with the flow",
+          "deprecatedId": 11801075626
+        },
+        "displayName": "2x Embers",
+        "displayDescription": "Double every Ember you earn, forever. Bought at the end of a run, that run's Embers double too.",
+        "displayIconImageAssetId": 128787259352302,
+        "created": "2026-11-28T03:19:52.255Z",
+        "updated": "2026-12-08T03:27:38.249Z"
+      },
+      {
+        "id": 2115031042,
+        "productId": 3741714729,
+        "name": "Dragonfire Engine",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1084602234,
+          "name": "goin with the flow",
+          "deprecatedId": 11801075626
+        },
+        "displayName": "Dragonfire Engine",
+        "displayDescription": "A fire-breathing dragon engine on your raft from Mile 0 of every run. Runs on wood. Yours forever.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-08T16:54:18.948Z",
+        "updated": "2026-12-08T16:54:18.948Z"
+      },
+      {
+        "id": 2115025080,
+        "productId": 3741714719,
+        "name": "VIP",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1084602234,
+          "name": "goin with the flow",
+          "deprecatedId": 11801075626
+        },
+        "displayName": "VIP",
+        "displayDescription": "25% off everything that costs Embers, paddle 30% harder, class stars 50% faster, the Ember Phoenix pet, a daily VIP gift and a gold VIP tag. Yours forever.",
+        "displayIconImageAssetId": 74000490886813,
+        "created": "2026-12-08T16:54:18.245Z",
+        "updated": "2026-12-08T17:35:36.142Z"
+      },
+      {
+        "id": 2092983007,
+        "productId": 3732962355,
+        "name": "Starter Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1084602234,
+          "name": "goin with the flow",
+          "deprecatedId": 11801075626
+        },
+        "displayName": "Starter Pack",
+        "displayDescription": "A puppy pet that rides your raft, the Stormwood oar finish, and a head-start kit for one run: Flare Gun, Iron Bumper and Carved Oar.",
+        "displayIconImageAssetId": 121733622337797,
+        "created": "2026-11-18T02:11:48.109Z",
+        "updated": "2026-11-18T22:54:29.687Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

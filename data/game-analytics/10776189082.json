@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776189082,
-  "checked_at": "2026-12-09T17:04:32Z",
+  "checked_at": "2026-12-09T18:39:02Z",
   "chart_entry": {
     "universe_id": 10776189082,
     "name": "Ragdoll Streets",
-    "playing": 9535,
+    "playing": 9248,
     "root_place_id": 138682348616613,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 34
+    "rank_change": 2,
+    "rank": 32
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 12,
       "created": "2026-11-12T18:01:17.595Z",
       "updated": "2026-12-09T10:06:29.623Z",
-      "playing": 9458,
-      "visits": 6736667,
-      "favorites": 177620,
-      "likes": 3881,
-      "dislikes": 3075,
-      "likeRatio": 55.8,
+      "playing": 9121,
+      "visits": 6830783,
+      "favorites": 179605,
+      "likes": 3950,
+      "dislikes": 3106,
+      "likeRatio": 56,
       "peak": 11431,
       "peakAt": 1796823000,
       "trackedSince": 1795732406,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 7939,
+        "avgPlaying": 7946,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        9353,
-        9083,
-        9070,
         9016,
         8553,
         8082,
@@ -112,11 +109,14 @@
         9587,
         9428,
         9632,
-        9543
+        9543,
+        9259,
+        9314,
+        9245
       ],
       "url": "https://www.roblox.com/games/138682348616613",
-      "change1h": 0.3,
-      "change24h": 0.2,
+      "change1h": -2.4,
+      "change24h": 0.1,
       "updates": [
         {
           "ts": 1796804100,
@@ -191,8 +191,348 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 2096744537,
+      "productId": 3734878018,
+      "name": "Everything Pass",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "Everything Pass",
+      "displayDescription": "Own every gun, melee weapon, throwable and tool in the WEAPONS menu at once: the minigun and the rocket launcher too. Yours for good, in every server. Weapons added later are yours as well.",
+      "displayIconImageAssetId": 79698703112288,
+      "created": "2026-11-22T21:39:55.405Z",
+      "updated": "2026-11-30T18:14:08.228Z"
+    },
+    {
+      "id": 2105658402,
+      "productId": 3739010002,
+      "name": "Armoured",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "Armoured",
+      "displayDescription": "Heavy armour goes on every time you spawn or revive. Pistols, buckshot and rifles on the chest only bruise you. The .50s go through, your head is open, and you move a little slower. For good, in every server.",
+      "displayIconImageAssetId": 105186025835106,
+      "created": "2026-12-03T10:40:10.001Z",
+      "updated": "2026-12-05T12:01:20.399Z"
+    },
+    {
+      "id": 2093667017,
+      "productId": 3732942345,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "VIP",
+      "displayDescription": "1.5x money from robberies, delivery jobs and paychecks, a gold VIP tag over your head, and [VIP] before your name in chat.",
+      "displayIconImageAssetId": 137209494934697,
+      "created": "2026-11-17T23:59:28.449Z",
+      "updated": "2026-11-21T10:32:47.245Z"
+    },
+    {
+      "id": 2092472946,
+      "productId": 3732942393,
+      "name": "2x Money",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "2x Money",
+      "displayDescription": "2x money from robberies, delivery jobs and paychecks, for good, in every server. With VIP: 3x.",
+      "displayIconImageAssetId": 126753602576762,
+      "created": "2026-11-17T23:59:42.299Z",
+      "updated": "2026-11-21T10:32:47.245Z"
+    },
+    {
+      "id": 2105142349,
+      "productId": 3739010132,
+      "name": "Second Gun Slot",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "Second Gun Slot",
+      "displayDescription": "A second main gun slot on your hotbar, key 2: carry two main guns at once. Equip a new main gun and your last one moves to slot 2. For good, in every server.",
+      "displayIconImageAssetId": 74868506758585,
+      "created": "2026-12-03T10:40:31.869Z",
+      "updated": "2026-12-05T12:01:31.979Z"
+    },
+    {
+      "id": 2094482946,
+      "productId": 3732942401,
+      "name": "Crew Founder",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "Crew Founder",
+      "displayDescription": "Make your own crew without the $10,000 cash price: a name, a colour and a tag. Members join free.",
+      "displayIconImageAssetId": 86141910417059,
+      "created": "2026-11-17T23:59:43.54Z",
+      "updated": "2026-11-21T10:32:47.245Z"
+    },
+    {
+      "id": 2108981090,
+      "productId": 3739010124,
+      "name": "Insured Bag",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "Insured Bag",
+      "displayDescription": "Go down with a heist bag and half of it is paid to you at once. The other half drops as before. The small bank, the jeweller and the Borough Reserve. For good, in every server.",
+      "displayIconImageAssetId": 80316722704457,
+      "created": "2026-12-03T10:40:30.663Z",
+      "updated": "2026-12-05T12:01:31.534Z"
+    },
+    {
+      "id": 2107901954,
+      "productId": 3739010116,
+      "name": "Medic",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "Medic",
+      "displayDescription": "Every life starts with 6 bandages, not 3. Putting one on takes half the time, and so does reviving another player. For good, in every server.",
+      "displayIconImageAssetId": 131628516070856,
+      "created": "2026-12-03T10:40:29.45Z",
+      "updated": "2026-12-05T12:01:31.033Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2096744537,
+        "productId": 3734878018,
+        "name": "Everything Pass",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "Everything Pass",
+        "displayDescription": "Own every gun, melee weapon, throwable and tool in the WEAPONS menu at once: the minigun and the rocket launcher too. Yours for good, in every server. Weapons added later are yours as well.",
+        "displayIconImageAssetId": 79698703112288,
+        "created": "2026-11-22T21:39:55.405Z",
+        "updated": "2026-11-30T18:14:08.228Z"
+      },
+      {
+        "id": 2105658402,
+        "productId": 3739010002,
+        "name": "Armoured",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "Armoured",
+        "displayDescription": "Heavy armour goes on every time you spawn or revive. Pistols, buckshot and rifles on the chest only bruise you. The .50s go through, your head is open, and you move a little slower. For good, in every server.",
+        "displayIconImageAssetId": 105186025835106,
+        "created": "2026-12-03T10:40:10.001Z",
+        "updated": "2026-12-05T12:01:20.399Z"
+      },
+      {
+        "id": 2093667017,
+        "productId": 3732942345,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "VIP",
+        "displayDescription": "1.5x money from robberies, delivery jobs and paychecks, a gold VIP tag over your head, and [VIP] before your name in chat.",
+        "displayIconImageAssetId": 137209494934697,
+        "created": "2026-11-17T23:59:28.449Z",
+        "updated": "2026-11-21T10:32:47.245Z"
+      },
+      {
+        "id": 2092472946,
+        "productId": 3732942393,
+        "name": "2x Money",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "2x Money",
+        "displayDescription": "2x money from robberies, delivery jobs and paychecks, for good, in every server. With VIP: 3x.",
+        "displayIconImageAssetId": 126753602576762,
+        "created": "2026-11-17T23:59:42.299Z",
+        "updated": "2026-11-21T10:32:47.245Z"
+      },
+      {
+        "id": 2105142349,
+        "productId": 3739010132,
+        "name": "Second Gun Slot",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "Second Gun Slot",
+        "displayDescription": "A second main gun slot on your hotbar, key 2: carry two main guns at once. Equip a new main gun and your last one moves to slot 2. For good, in every server.",
+        "displayIconImageAssetId": 74868506758585,
+        "created": "2026-12-03T10:40:31.869Z",
+        "updated": "2026-12-05T12:01:31.979Z"
+      },
+      {
+        "id": 2094482946,
+        "productId": 3732942401,
+        "name": "Crew Founder",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "Crew Founder",
+        "displayDescription": "Make your own crew without the $10,000 cash price: a name, a colour and a tag. Members join free.",
+        "displayIconImageAssetId": 86141910417059,
+        "created": "2026-11-17T23:59:43.54Z",
+        "updated": "2026-11-21T10:32:47.245Z"
+      },
+      {
+        "id": 2108981090,
+        "productId": 3739010124,
+        "name": "Insured Bag",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "Insured Bag",
+        "displayDescription": "Go down with a heist bag and half of it is paid to you at once. The other half drops as before. The small bank, the jeweller and the Borough Reserve. For good, in every server.",
+        "displayIconImageAssetId": 80316722704457,
+        "created": "2026-12-03T10:40:30.663Z",
+        "updated": "2026-12-05T12:01:31.534Z"
+      },
+      {
+        "id": 2107901954,
+        "productId": 3739010116,
+        "name": "Medic",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "Medic",
+        "displayDescription": "Every life starts with 6 bandages, not 3. Putting one on takes half the time, and so does reviving another player. For good, in every server.",
+        "displayIconImageAssetId": 131628516070856,
+        "created": "2026-12-03T10:40:29.45Z",
+        "updated": "2026-12-05T12:01:31.033Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

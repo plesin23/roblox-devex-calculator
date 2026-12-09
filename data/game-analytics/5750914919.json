@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 5750914919,
-  "checked_at": "2026-12-09T17:01:06Z",
+  "checked_at": "2026-12-09T18:35:42Z",
   "chart_entry": {
     "universe_id": 5750914919,
     "name": "Fisch ❄️ [NORTHSTAR CRASH]",
-    "playing": 97541,
+    "playing": 82393,
     "root_place_id": 16732694052,
     "creator": "",
     "visits": null,
@@ -30,10 +30,10 @@
       "maxPlayers": 20,
       "created": "2024-03-13T15:03:39.63Z",
       "updated": "2026-12-07T04:39:16.803Z",
-      "playing": 90969,
-      "visits": 5237295980,
-      "favorites": 3790611,
-      "likes": 3143074,
+      "playing": 82376,
+      "visits": 5237614115,
+      "favorites": 3791110,
+      "likes": 3143246,
       "dislikes": 314037,
       "likeRatio": 90.9,
       "peak": 409540,
@@ -44,7 +44,7 @@
         "lowUsd": 1707040,
         "highUsd": 4552107,
         "monthlyRobux": 748701829,
-        "avgPlaying": 79339,
+        "avgPlaying": 79313,
         "basis": "Top Earning chart",
         "earningRank": 6,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        86885,
-        84364,
-        82320,
         79679,
         77151,
         74740,
@@ -110,11 +107,14 @@
         95166,
         92951,
         91658,
-        90969
+        90969,
+        88193,
+        85560,
+        82627
       ],
       "url": "https://www.roblox.com/games/16732694052",
-      "change1h": -2.1,
-      "change24h": 1.1,
+      "change1h": -6.6,
+      "change24h": 0.1,
       "updates": [
         {
           "ts": 1796617800,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 1359918468,
-      "productId": 3355463556,
-      "name": "Enchant Anywhere",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 7381705,
-        "name": "Fisching",
-        "deprecatedId": 1815459992
-      },
-      "displayName": "Enchant Anywhere",
-      "displayDescription": "> Gain the ability to Enchant your Rod in your inventory! (Must be still holding an Enchant Relic)",
-      "displayIconImageAssetId": 134815704710577,
-      "created": "2025-07-30T02:28:35.415Z",
-      "updated": "2026-11-18T12:22:41.338Z"
-    },
-    {
       "id": 837360470,
       "productId": 1851520581,
       "name": "Double XP",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 18282723485,
       "created": "2024-06-17T01:53:22.625Z",
       "updated": "2026-11-18T12:22:41.13Z"
+    },
+    {
+      "id": 1359918468,
+      "productId": 3355463556,
+      "name": "Enchant Anywhere",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 7381705,
+        "name": "Fisching",
+        "deprecatedId": 1815459992
+      },
+      "displayName": "Enchant Anywhere",
+      "displayDescription": "> Gain the ability to Enchant your Rod in your inventory! (Must be still holding an Enchant Relic)",
+      "displayIconImageAssetId": 134815704710577,
+      "created": "2025-07-30T02:28:35.415Z",
+      "updated": "2026-11-18T12:22:41.338Z"
     },
     {
       "id": 837478377,
@@ -426,27 +426,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 1359918468,
-        "productId": 3355463556,
-        "name": "Enchant Anywhere",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 7381705,
-          "name": "Fisching",
-          "deprecatedId": 1815459992
-        },
-        "displayName": "Enchant Anywhere",
-        "displayDescription": "> Gain the ability to Enchant your Rod in your inventory! (Must be still holding an Enchant Relic)",
-        "displayIconImageAssetId": 134815704710577,
-        "created": "2025-07-30T02:28:35.415Z",
-        "updated": "2026-11-18T12:22:41.338Z"
-      },
-      {
         "id": 837360470,
         "productId": 1851520581,
         "name": "Double XP",
@@ -466,6 +445,27 @@
         "displayIconImageAssetId": 18282723485,
         "created": "2024-06-17T01:53:22.625Z",
         "updated": "2026-11-18T12:22:41.13Z"
+      },
+      {
+        "id": 1359918468,
+        "productId": 3355463556,
+        "name": "Enchant Anywhere",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 7381705,
+          "name": "Fisching",
+          "deprecatedId": 1815459992
+        },
+        "displayName": "Enchant Anywhere",
+        "displayDescription": "> Gain the ability to Enchant your Rod in your inventory! (Must be still holding an Enchant Relic)",
+        "displayIconImageAssetId": 134815704710577,
+        "created": "2025-07-30T02:28:35.415Z",
+        "updated": "2026-11-18T12:22:41.338Z"
       },
       {
         "id": 837478377,

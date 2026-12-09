@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775250107,
-  "checked_at": "2026-12-09T17:04:35Z",
+  "checked_at": "2026-12-09T18:39:05Z",
   "chart_entry": {
     "universe_id": 10775250107,
     "name": "[UPDATES!] Ability Ragdoll Testground",
-    "playing": 4799,
+    "playing": 4382,
     "root_place_id": 89185229284747,
     "creator": "",
     "visits": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-08T00:09:25.82Z",
-      "updated": "2026-12-09T16:58:32.93Z",
-      "playing": 4729,
-      "visits": 7656578,
-      "favorites": 19942,
-      "likes": 5783,
-      "dislikes": 899,
-      "likeRatio": 86.5,
+      "updated": "2026-12-09T18:26:11.645Z",
+      "playing": 4281,
+      "visits": 7712595,
+      "favorites": 20035,
+      "likes": 5820,
+      "dislikes": 902,
+      "likeRatio": 86.6,
       "peak": 6898,
       "peakAt": 1796482800,
       "trackedSince": 1795732371,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 4763,
+        "avgPlaying": 4698,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        5805,
-        5655,
-        5562,
         5476,
         5330,
         5326,
@@ -112,18 +109,21 @@
         4974,
         4906,
         4780,
-        4823
+        4823,
+        4745,
+        4581,
+        4375
       ],
       "url": "https://www.roblox.com/games/89185229284747",
-      "change1h": -3.6,
-      "change24h": -19.7,
+      "change1h": -9.6,
+      "change24h": -23.4,
       "updates": [
         {
           "ts": 1796832000,
           "playing": 4906,
           "before": 5543,
-          "after": 4824,
-          "pct": -13
+          "after": 4682,
+          "pct": -15.5
         },
         {
           "ts": 1796820300,
@@ -319,27 +319,6 @@
       "updated": "2026-11-16T12:07:23.125Z"
     },
     {
-      "id": 2081540338,
-      "productId": 3730529005,
-      "name": "Super Strength",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 593538671,
-        "name": "Dice's DEV Team",
-        "deprecatedId": 10902265421
-      },
-      "displayName": "Super Strength",
-      "displayDescription": "Grab from farther, hold longer and throw much harder - and pick up the crates, oil drums, benches and vending machines of the map and hurl them at people.",
-      "displayIconImageAssetId": 128805631076547,
-      "created": "2026-11-12T00:47:55.266Z",
-      "updated": "2026-11-16T12:05:55.299Z"
-    },
-    {
       "id": 2074271073,
       "productId": 3730259215,
       "name": "2x Coins",
@@ -359,6 +338,27 @@
       "displayIconImageAssetId": 137585815670253,
       "created": "2026-11-10T21:14:21.158Z",
       "updated": "2026-11-16T12:07:08.681Z"
+    },
+    {
+      "id": 2081540338,
+      "productId": 3730529005,
+      "name": "Super Strength",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "Super Strength",
+      "displayDescription": "Grab from farther, hold longer and throw much harder - and pick up the crates, oil drums, benches and vending machines of the map and hurl them at people.",
+      "displayIconImageAssetId": 128805631076547,
+      "created": "2026-11-12T00:47:55.266Z",
+      "updated": "2026-11-16T12:05:55.299Z"
     },
     {
       "id": 2081438335,
@@ -848,27 +848,6 @@
         "updated": "2026-11-16T12:07:23.125Z"
       },
       {
-        "id": 2081540338,
-        "productId": 3730529005,
-        "name": "Super Strength",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 593538671,
-          "name": "Dice's DEV Team",
-          "deprecatedId": 10902265421
-        },
-        "displayName": "Super Strength",
-        "displayDescription": "Grab from farther, hold longer and throw much harder - and pick up the crates, oil drums, benches and vending machines of the map and hurl them at people.",
-        "displayIconImageAssetId": 128805631076547,
-        "created": "2026-11-12T00:47:55.266Z",
-        "updated": "2026-11-16T12:05:55.299Z"
-      },
-      {
         "id": 2074271073,
         "productId": 3730259215,
         "name": "2x Coins",
@@ -888,6 +867,27 @@
         "displayIconImageAssetId": 137585815670253,
         "created": "2026-11-10T21:14:21.158Z",
         "updated": "2026-11-16T12:07:08.681Z"
+      },
+      {
+        "id": 2081540338,
+        "productId": 3730529005,
+        "name": "Super Strength",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "Super Strength",
+        "displayDescription": "Grab from farther, hold longer and throw much harder - and pick up the crates, oil drums, benches and vending machines of the map and hurl them at people.",
+        "displayIconImageAssetId": 128805631076547,
+        "created": "2026-11-12T00:47:55.266Z",
+        "updated": "2026-11-16T12:05:55.299Z"
       },
       {
         "id": 2081438335,

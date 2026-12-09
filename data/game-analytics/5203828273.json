@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 5203828273,
-  "checked_at": "2026-12-09T17:01:25Z",
+  "checked_at": "2026-12-09T18:36:00Z",
   "chart_entry": {
     "universe_id": 5203828273,
     "name": "Dress To Impress ⭐",
-    "playing": 43910,
+    "playing": 50645,
     "root_place_id": 15101393044,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 13,
       "created": "2023-10-18T09:11:36.563Z",
       "updated": "2026-12-08T22:27:49.994Z",
-      "playing": 50627,
-      "visits": 11461417801,
-      "favorites": 7906594,
-      "likes": 4117129,
-      "dislikes": 430399,
+      "playing": 50717,
+      "visits": 11461738551,
+      "favorites": 7906888,
+      "likes": 4117207,
+      "dislikes": 430403,
       "likeRatio": 90.5,
       "peak": 162613,
       "peakAt": 1795623300,
@@ -44,7 +44,7 @@
         "lowUsd": 487628,
         "highUsd": 1300342,
         "monthlyRobux": 213872103,
-        "avgPlaying": 38074,
+        "avgPlaying": 37878,
         "basis": "Top Earning chart",
         "earningRank": 19,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        51528,
-        52209,
-        51961,
         51539,
         49968,
         47914,
@@ -110,11 +107,14 @@
         44547,
         47653,
         49578,
-        50627
+        50627,
+        51041,
+        50889,
+        50745
       ],
       "url": "https://www.roblox.com/games/15101393044",
-      "change1h": 6.2,
-      "change24h": -1.1,
+      "change1h": -0.6,
+      "change24h": -2.4,
       "updates": [
         {
           "ts": 1796769000,
@@ -338,6 +338,48 @@
       "updated": "2026-12-01T17:13:42.898Z"
     },
     {
+      "id": 934358381,
+      "productId": 2315024276,
+      "name": "Increased Item Limit",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17264167,
+        "name": "Dress To Impress Group",
+        "deprecatedId": 4452561620
+      },
+      "displayName": "Increased Item Limit",
+      "displayDescription": "",
+      "displayIconImageAssetId": 87425833629081,
+      "created": "2024-09-28T22:28:58.42Z",
+      "updated": "2026-11-25T15:02:26.966Z"
+    },
+    {
+      "id": 886484135,
+      "productId": 2315017041,
+      "name": "x2 Money",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17264167,
+        "name": "Dress To Impress Group",
+        "deprecatedId": 4452561620
+      },
+      "displayName": "x2 Money",
+      "displayDescription": "",
+      "displayIconImageAssetId": 130992684654727,
+      "created": "2024-08-07T22:19:32.438Z",
+      "updated": "2026-11-25T15:02:27.078Z"
+    },
+    {
       "id": 659850359,
       "productId": 1690657037,
       "name": "Moonlight Butterfly",
@@ -380,27 +422,6 @@
       "updated": "2026-12-01T17:13:12.998Z"
     },
     {
-      "id": 934358381,
-      "productId": 2315024276,
-      "name": "Increased Item Limit",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17264167,
-        "name": "Dress To Impress Group",
-        "deprecatedId": 4452561620
-      },
-      "displayName": "Increased Item Limit",
-      "displayDescription": "",
-      "displayIconImageAssetId": 87425833629081,
-      "created": "2024-09-28T22:28:58.42Z",
-      "updated": "2026-11-25T15:02:26.966Z"
-    },
-    {
       "id": 665604712,
       "productId": 1698179848,
       "name": "French Luxury Set",
@@ -420,27 +441,6 @@
       "displayIconImageAssetId": 76037383252362,
       "created": "2023-12-02T15:47:49.409Z",
       "updated": "2026-12-01T17:13:02.772Z"
-    },
-    {
-      "id": 886484135,
-      "productId": 2315017041,
-      "name": "x2 Money",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17264167,
-        "name": "Dress To Impress Group",
-        "deprecatedId": 4452561620
-      },
-      "displayName": "x2 Money",
-      "displayDescription": "",
-      "displayIconImageAssetId": 130992684654727,
-      "created": "2024-08-07T22:19:32.438Z",
-      "updated": "2026-11-25T15:02:27.078Z"
     },
     {
       "id": 690730133,
@@ -657,6 +657,48 @@
         "updated": "2026-12-01T17:13:42.898Z"
       },
       {
+        "id": 934358381,
+        "productId": 2315024276,
+        "name": "Increased Item Limit",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17264167,
+          "name": "Dress To Impress Group",
+          "deprecatedId": 4452561620
+        },
+        "displayName": "Increased Item Limit",
+        "displayDescription": "",
+        "displayIconImageAssetId": 87425833629081,
+        "created": "2024-09-28T22:28:58.42Z",
+        "updated": "2026-11-25T15:02:26.966Z"
+      },
+      {
+        "id": 886484135,
+        "productId": 2315017041,
+        "name": "x2 Money",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17264167,
+          "name": "Dress To Impress Group",
+          "deprecatedId": 4452561620
+        },
+        "displayName": "x2 Money",
+        "displayDescription": "",
+        "displayIconImageAssetId": 130992684654727,
+        "created": "2024-08-07T22:19:32.438Z",
+        "updated": "2026-11-25T15:02:27.078Z"
+      },
+      {
         "id": 659850359,
         "productId": 1690657037,
         "name": "Moonlight Butterfly",
@@ -699,27 +741,6 @@
         "updated": "2026-12-01T17:13:12.998Z"
       },
       {
-        "id": 934358381,
-        "productId": 2315024276,
-        "name": "Increased Item Limit",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17264167,
-          "name": "Dress To Impress Group",
-          "deprecatedId": 4452561620
-        },
-        "displayName": "Increased Item Limit",
-        "displayDescription": "",
-        "displayIconImageAssetId": 87425833629081,
-        "created": "2024-09-28T22:28:58.42Z",
-        "updated": "2026-11-25T15:02:26.966Z"
-      },
-      {
         "id": 665604712,
         "productId": 1698179848,
         "name": "French Luxury Set",
@@ -739,27 +760,6 @@
         "displayIconImageAssetId": 76037383252362,
         "created": "2023-12-02T15:47:49.409Z",
         "updated": "2026-12-01T17:13:02.772Z"
-      },
-      {
-        "id": 886484135,
-        "productId": 2315017041,
-        "name": "x2 Money",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17264167,
-          "name": "Dress To Impress Group",
-          "deprecatedId": 4452561620
-        },
-        "displayName": "x2 Money",
-        "displayDescription": "",
-        "displayIconImageAssetId": 130992684654727,
-        "created": "2024-08-07T22:19:32.438Z",
-        "updated": "2026-11-25T15:02:27.078Z"
       },
       {
         "id": 690730133,

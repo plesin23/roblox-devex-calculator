@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 1769712451,
-  "checked_at": "2026-12-09T17:04:38Z",
+  "checked_at": "2026-12-09T18:39:12Z",
   "chart_entry": {
     "universe_id": 1769712451,
     "name": "[REVAMP!] Southwest Florida",
-    "playing": 5369,
+    "playing": 5911,
     "root_place_id": 5104202731,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d1e4ea76373e60e2c536c0ae3a354713/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 39
+    "rank_change": -5,
+    "rank": 44
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d1e4ea76373e60e2c536c0ae3a354713/150/150/Image/Png/noFilter",
       "maxPlayers": 40,
       "created": "2020-05-28T23:02:14.1Z",
-      "updated": "2026-12-09T07:07:44.871Z",
-      "playing": 5419,
-      "visits": 787751352,
-      "favorites": 1782642,
-      "likes": 749514,
-      "dislikes": 83259,
+      "updated": "2026-12-09T18:34:08.085Z",
+      "playing": 5941,
+      "visits": 787771084,
+      "favorites": 1782709,
+      "likes": 749539,
+      "dislikes": 83269,
       "likeRatio": 90,
       "peak": 15130,
       "peakAt": 1796257800,
@@ -44,7 +44,7 @@
         "lowUsd": 150596,
         "highUsd": 401590,
         "monthlyRobux": 66050927,
-        "avgPlaying": 5611,
+        "avgPlaying": 5571,
         "basis": "Top Earning chart",
         "earningRank": 56,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        6466,
-        6391,
-        6438,
         6489,
         6472,
         6520,
@@ -110,11 +107,14 @@
         5321,
         5265,
         5480,
-        5372
+        5372,
+        5766,
+        5733,
+        5906
       ],
       "url": "https://www.roblox.com/games/5104202731",
-      "change1h": 2.9,
-      "change24h": -15.7,
+      "change1h": 2.6,
+      "change24h": -7.1,
       "updates": [
         {
           "ts": 1796799600,
@@ -296,27 +296,6 @@
       "updated": "2026-12-06T20:21:58.603Z"
     },
     {
-      "id": 11473262,
-      "productId": 1083747897,
-      "name": "Garage Pro",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 6464780,
-        "name": "Strigid",
-        "deprecatedId": 1656293378
-      },
-      "displayName": "Garage Pro",
-      "displayDescription": "Increases the number of cars you can own from 50 to 100. Boats and trailers do not count towards inventory slots.",
-      "displayIconImageAssetId": 129435632194656,
-      "created": "2020-08-27T14:49:36.33Z",
-      "updated": "2026-11-30T23:04:09.144Z"
-    },
-    {
       "id": 13411377,
       "productId": 1130806139,
       "name": "Firearms Pro",
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 98851272735030,
       "created": "2020-12-17T21:13:40.847Z",
       "updated": "2026-11-30T23:04:35.45Z"
+    },
+    {
+      "id": 11473262,
+      "productId": 1083747897,
+      "name": "Garage Pro",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 6464780,
+        "name": "Strigid",
+        "deprecatedId": 1656293378
+      },
+      "displayName": "Garage Pro",
+      "displayDescription": "Increases the number of cars you can own from 50 to 100. Boats and trailers do not count towards inventory slots.",
+      "displayIconImageAssetId": 129435632194656,
+      "created": "2020-08-27T14:49:36.33Z",
+      "updated": "2026-11-30T23:04:09.144Z"
     },
     {
       "id": 14961255,
@@ -615,27 +615,6 @@
         "updated": "2026-12-06T20:21:58.603Z"
       },
       {
-        "id": 11473262,
-        "productId": 1083747897,
-        "name": "Garage Pro",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 6464780,
-          "name": "Strigid",
-          "deprecatedId": 1656293378
-        },
-        "displayName": "Garage Pro",
-        "displayDescription": "Increases the number of cars you can own from 50 to 100. Boats and trailers do not count towards inventory slots.",
-        "displayIconImageAssetId": 129435632194656,
-        "created": "2020-08-27T14:49:36.33Z",
-        "updated": "2026-11-30T23:04:09.144Z"
-      },
-      {
         "id": 13411377,
         "productId": 1130806139,
         "name": "Firearms Pro",
@@ -655,6 +634,27 @@
         "displayIconImageAssetId": 98851272735030,
         "created": "2020-12-17T21:13:40.847Z",
         "updated": "2026-11-30T23:04:35.45Z"
+      },
+      {
+        "id": 11473262,
+        "productId": 1083747897,
+        "name": "Garage Pro",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 6464780,
+          "name": "Strigid",
+          "deprecatedId": 1656293378
+        },
+        "displayName": "Garage Pro",
+        "displayDescription": "Increases the number of cars you can own from 50 to 100. Boats and trailers do not count towards inventory slots.",
+        "displayIconImageAssetId": 129435632194656,
+        "created": "2020-08-27T14:49:36.33Z",
+        "updated": "2026-11-30T23:04:09.144Z"
       },
       {
         "id": 14961255,

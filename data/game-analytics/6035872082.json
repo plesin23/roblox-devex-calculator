@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 6035872082,
-  "checked_at": "2026-12-09T17:01:01Z",
+  "checked_at": "2026-12-09T18:35:35Z",
   "chart_entry": {
     "universe_id": 6035872082,
     "name": "RIVALS",
-    "playing": 142626,
+    "playing": 124537,
     "root_place_id": 17625359962,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 40,
       "created": "2024-05-26T16:47:48.617Z",
       "updated": "2026-12-04T01:07:57.615Z",
-      "playing": 141626,
-      "visits": 19702096498,
-      "favorites": 99408609,
-      "likes": 11122770,
-      "dislikes": 765254,
+      "playing": 124669,
+      "visits": 19703176718,
+      "favorites": 99414463,
+      "likes": 11123221,
+      "dislikes": 765276,
       "likeRatio": 93.6,
       "peak": 267973,
       "peakAt": 1795227300,
@@ -44,7 +44,7 @@
         "lowUsd": 5634749,
         "highUsd": 15025996,
         "monthlyRobux": 2471380969,
-        "avgPlaying": 114613,
+        "avgPlaying": 114686,
         "basis": "Top Earning chart",
         "earningRank": 2,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        138576,
-        133589,
-        132063,
         126781,
         116131,
         105755,
@@ -110,11 +107,14 @@
         144880,
         148151,
         146677,
-        141626
+        141626,
+        141877,
+        136745,
+        127709
       ],
       "url": "https://www.roblox.com/games/17625359962",
-      "change1h": -4.4,
-      "change24h": -1.3,
+      "change1h": -12.1,
+      "change24h": -5.6,
       "updates": [
         {
           "ts": 1796346900,
@@ -182,8 +182,390 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 977061826,
+      "productId": 2665227281,
+      "name": "Energy Bundle!",
+      "isForSale": true,
+      "price": 975,
+      "userBasePriceInRobux": 975,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3461453,
+        "name": "Nosniy Games",
+        "deprecatedId": 385855003
+      },
+      "displayName": "Energy Bundle!",
+      "displayDescription": "Gives the following:\r\n• Energy Rifle!\r\n• Energy Pistols!\r\n• Exclusive Apex Rifle Skin for the Energy Rifle!\r\n• Exclusive Apex Pistols Skin for the Energy Pistols!\r\n• Exclusive Energy Cell Charm for all weapons!\r\n• Exclusive .dll Wrap for all weapons!\r\n• Exclusive Beacon Finisher for all weapons!",
+      "displayIconImageAssetId": 139871476431649,
+      "created": "2024-11-21T09:04:22.452Z",
+      "updated": "2026-11-25T04:48:48.501Z"
+    },
+    {
+      "id": 838198043,
+      "productId": 1852252823,
+      "name": "Heavy Duty Bundle!",
+      "isForSale": true,
+      "price": 1425,
+      "userBasePriceInRobux": 1425,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3461453,
+        "name": "Nosniy Games",
+        "deprecatedId": 385855003
+      },
+      "displayName": "Heavy Duty Bundle!",
+      "displayDescription": "Gives the following:\r\n• Grenade Launcher!\r\n• Minigun!\r\n• Flamethrower!\r\n• Exclusive Explosion Charm for all weapons!\r\n• Exclusive Magma Wrap for all weapons!\r\n• Exclusive Ignite Finisher for all weapons!\r\n• x10 Wrap Boxes!\r\n• x20 Charm Capsules!\r\n• x40 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes & Charm Capsules from this offer.",
+      "displayIconImageAssetId": 18241420237,
+      "created": "2024-06-17T23:52:41.977Z",
+      "updated": "2026-11-25T04:48:48.858Z"
+    },
+    {
+      "id": 838087219,
+      "productId": 1852252798,
+      "name": "Exogun Bundle!",
+      "isForSale": true,
+      "price": 649,
+      "userBasePriceInRobux": 649,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3461453,
+        "name": "Nosniy Games",
+        "deprecatedId": 385855003
+      },
+      "displayName": "Exogun Bundle!",
+      "displayDescription": "Gives the following:\r\n• Exogun!\r\n• Exclusive Wondergun Skin for the Exogun!\r\n• Exclusive Alien Head Charm for all weapons!\r\n• Exclusive Nebula Wrap for all weapons!\r\n• Exclusive Low Gravity Finisher for all weapons!\r\n• x15 Wrap Boxes!\r\n• x20 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes from this offer.",
+      "displayIconImageAssetId": 18241422217,
+      "created": "2024-06-17T23:50:09.625Z",
+      "updated": "2026-12-01T08:31:07.989Z"
+    },
+    {
+      "id": 838160059,
+      "productId": 1852252806,
+      "name": "Classic Bundle!",
+      "isForSale": true,
+      "price": 865,
+      "userBasePriceInRobux": 865,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3461453,
+        "name": "Nosniy Games",
+        "deprecatedId": 385855003
+      },
+      "displayName": "Classic Bundle!",
+      "displayDescription": "Gives the following:\r\n• Paintball Gun!\r\n• Slingshot!\r\n• Trowel!\r\n• Subspace Tripmine!\r\n• Exclusive Mini Ban Hammer Charm for all weapons!\r\n• Exclusive Classic Wrap for all weapons!\r\n• Exclusive OOF Finisher for all weapons!\r\n• x10 Wrap Boxes!\r\n• x20 Charm Capsules!\r\n• x40 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes & Charm Capsules from this offer.",
+      "displayIconImageAssetId": 18241421533,
+      "created": "2024-06-17T23:51:23.104Z",
+      "updated": "2026-11-25T04:48:49.089Z"
+    },
+    {
+      "id": 838203071,
+      "productId": 1852252831,
+      "name": "Standard Weapons Bundle!",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3461453,
+        "name": "Nosniy Games",
+        "deprecatedId": 385855003
+      },
+      "displayName": "Standard Weapons Bundle!",
+      "displayDescription": "Gives the following:\r\n• Every current and future standard weapons!\r\n• Key refunds for every standard weapon you've purchased!\r\n• Exclusive Mini Disco Ball Charm for all weapons!\r\n• Exclusive Disco Wrap for all weapons!\r\n• Exclusive Boogie Finisher for all weapons!\r\n• x5 Wrap Boxes!\r\n• x10 Charm Capsules!\r\n• x15 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes & Charm Capsules from this offer.",
+      "displayIconImageAssetId": 18241467419,
+      "created": "2024-06-17T23:54:47.331Z",
+      "updated": "2026-12-01T08:32:41.727Z"
+    },
+    {
+      "id": 837904767,
+      "productId": 1852252787,
+      "name": "Medkit Bundle!",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3461453,
+        "name": "Nosniy Games",
+        "deprecatedId": 385855003
+      },
+      "displayName": "Medkit Bundle!",
+      "displayDescription": "Gives the following:\r\n• Medkit!\r\n• Exclusive Briefcase Skin for the Medkit!\r\n• Exclusive First Aid Charm for all weapons!\r\n• Exclusive Aurum Wrap for all weapons!\r\n• Exclusive Heartbeat Finisher for all weapons!\r\n• x15 Wrap Boxes!\r\n• x20 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes from this offer.",
+      "displayIconImageAssetId": 18241422835,
+      "created": "2024-06-17T23:48:39.679Z",
+      "updated": "2026-12-01T08:30:36.43Z"
+    },
+    {
+      "id": 1162134376,
+      "productId": 3278171763,
+      "name": "RPG Bundle!",
+      "isForSale": true,
+      "price": 95,
+      "userBasePriceInRobux": 95,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3461453,
+        "name": "Nosniy Games",
+        "deprecatedId": 385855003
+      },
+      "displayName": "RPG Bundle!",
+      "displayDescription": "Gives the following:\r\n• RPG!\r\n• Exclusive Pencil Launcher Skin for the RPG!\r\n• Exclusive Emoji: Nerd Charm for all weapons!\r\n• Exclusive Cardboard Wrap for all weapons!\r\n• Exclusive Erased Finisher for all weapons!\r\n• x5 Keys!",
+      "displayIconImageAssetId": 130520530370187,
+      "created": "2025-04-14T20:02:56.287Z",
+      "updated": "2026-11-25T04:48:48.62Z"
+    },
+    {
+      "id": 839491390,
+      "productId": 1854670171,
+      "name": "Starter Bundle!",
+      "isForSale": true,
+      "price": 59,
+      "userBasePriceInRobux": 59,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3461453,
+        "name": "Nosniy Games",
+        "deprecatedId": 385855003
+      },
+      "displayName": "Starter Bundle!",
+      "displayDescription": "Gives the following:\r\n• x1 Standard Weapon Crate!\r\n• Shorty!\r\n• Exclusive Too Shorty Skin for the Shorty!\r\n• Exclusive Emoji: Nauseated Charm for all weapons!\r\n• Exclusive Paint Wrap for all weapons!\r\n• Exclusive Stiff Finisher for all weapons!\r\n• x10 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Standard Weapon Crates from this offer.",
+      "displayIconImageAssetId": 18241423546,
+      "created": "2024-06-20T08:21:58.207Z",
+      "updated": "2026-11-25T04:48:49.31Z"
+    },
+    {
+      "id": 938353691,
+      "productId": 2146791802,
+      "name": "Pixel Bundle!",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3461453,
+        "name": "Nosniy Games",
+        "deprecatedId": 385855003
+      },
+      "displayName": "Pixel Bundle!",
+      "displayDescription": "Gives the following:\r\n• Pixel Burst Skin for the Burst Rifle!\r\n• Pixel Handgun Skin for the Handgun!\r\n• Pixel Katana Skin for the Katana!\r\n• Pixel Flashbang Skin for the Flashbang!\r\n• Exclusive EZ Charm for all weapons!\r\n• Exclusive Geometric Wrap for all weapons!\r\n• Exclusive Pixel Coins Finisher for all weapons!\r\n• x8 Finisher Packs!\r\n• x8 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Finisher Packs from this offer.",
+      "displayIconImageAssetId": 83461605610565,
+      "created": "2024-10-03T22:30:03.366Z",
+      "updated": "2026-08-07T21:34:47.1Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 977061826,
+        "productId": 2665227281,
+        "name": "Energy Bundle!",
+        "isForSale": true,
+        "price": 975,
+        "userBasePriceInRobux": 975,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3461453,
+          "name": "Nosniy Games",
+          "deprecatedId": 385855003
+        },
+        "displayName": "Energy Bundle!",
+        "displayDescription": "Gives the following:\r\n• Energy Rifle!\r\n• Energy Pistols!\r\n• Exclusive Apex Rifle Skin for the Energy Rifle!\r\n• Exclusive Apex Pistols Skin for the Energy Pistols!\r\n• Exclusive Energy Cell Charm for all weapons!\r\n• Exclusive .dll Wrap for all weapons!\r\n• Exclusive Beacon Finisher for all weapons!",
+        "displayIconImageAssetId": 139871476431649,
+        "created": "2024-11-21T09:04:22.452Z",
+        "updated": "2026-11-25T04:48:48.501Z"
+      },
+      {
+        "id": 838198043,
+        "productId": 1852252823,
+        "name": "Heavy Duty Bundle!",
+        "isForSale": true,
+        "price": 1425,
+        "userBasePriceInRobux": 1425,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3461453,
+          "name": "Nosniy Games",
+          "deprecatedId": 385855003
+        },
+        "displayName": "Heavy Duty Bundle!",
+        "displayDescription": "Gives the following:\r\n• Grenade Launcher!\r\n• Minigun!\r\n• Flamethrower!\r\n• Exclusive Explosion Charm for all weapons!\r\n• Exclusive Magma Wrap for all weapons!\r\n• Exclusive Ignite Finisher for all weapons!\r\n• x10 Wrap Boxes!\r\n• x20 Charm Capsules!\r\n• x40 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes & Charm Capsules from this offer.",
+        "displayIconImageAssetId": 18241420237,
+        "created": "2024-06-17T23:52:41.977Z",
+        "updated": "2026-11-25T04:48:48.858Z"
+      },
+      {
+        "id": 838087219,
+        "productId": 1852252798,
+        "name": "Exogun Bundle!",
+        "isForSale": true,
+        "price": 649,
+        "userBasePriceInRobux": 649,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3461453,
+          "name": "Nosniy Games",
+          "deprecatedId": 385855003
+        },
+        "displayName": "Exogun Bundle!",
+        "displayDescription": "Gives the following:\r\n• Exogun!\r\n• Exclusive Wondergun Skin for the Exogun!\r\n• Exclusive Alien Head Charm for all weapons!\r\n• Exclusive Nebula Wrap for all weapons!\r\n• Exclusive Low Gravity Finisher for all weapons!\r\n• x15 Wrap Boxes!\r\n• x20 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes from this offer.",
+        "displayIconImageAssetId": 18241422217,
+        "created": "2024-06-17T23:50:09.625Z",
+        "updated": "2026-12-01T08:31:07.989Z"
+      },
+      {
+        "id": 838160059,
+        "productId": 1852252806,
+        "name": "Classic Bundle!",
+        "isForSale": true,
+        "price": 865,
+        "userBasePriceInRobux": 865,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3461453,
+          "name": "Nosniy Games",
+          "deprecatedId": 385855003
+        },
+        "displayName": "Classic Bundle!",
+        "displayDescription": "Gives the following:\r\n• Paintball Gun!\r\n• Slingshot!\r\n• Trowel!\r\n• Subspace Tripmine!\r\n• Exclusive Mini Ban Hammer Charm for all weapons!\r\n• Exclusive Classic Wrap for all weapons!\r\n• Exclusive OOF Finisher for all weapons!\r\n• x10 Wrap Boxes!\r\n• x20 Charm Capsules!\r\n• x40 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes & Charm Capsules from this offer.",
+        "displayIconImageAssetId": 18241421533,
+        "created": "2024-06-17T23:51:23.104Z",
+        "updated": "2026-11-25T04:48:49.089Z"
+      },
+      {
+        "id": 838203071,
+        "productId": 1852252831,
+        "name": "Standard Weapons Bundle!",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3461453,
+          "name": "Nosniy Games",
+          "deprecatedId": 385855003
+        },
+        "displayName": "Standard Weapons Bundle!",
+        "displayDescription": "Gives the following:\r\n• Every current and future standard weapons!\r\n• Key refunds for every standard weapon you've purchased!\r\n• Exclusive Mini Disco Ball Charm for all weapons!\r\n• Exclusive Disco Wrap for all weapons!\r\n• Exclusive Boogie Finisher for all weapons!\r\n• x5 Wrap Boxes!\r\n• x10 Charm Capsules!\r\n• x15 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes & Charm Capsules from this offer.",
+        "displayIconImageAssetId": 18241467419,
+        "created": "2024-06-17T23:54:47.331Z",
+        "updated": "2026-12-01T08:32:41.727Z"
+      },
+      {
+        "id": 837904767,
+        "productId": 1852252787,
+        "name": "Medkit Bundle!",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3461453,
+          "name": "Nosniy Games",
+          "deprecatedId": 385855003
+        },
+        "displayName": "Medkit Bundle!",
+        "displayDescription": "Gives the following:\r\n• Medkit!\r\n• Exclusive Briefcase Skin for the Medkit!\r\n• Exclusive First Aid Charm for all weapons!\r\n• Exclusive Aurum Wrap for all weapons!\r\n• Exclusive Heartbeat Finisher for all weapons!\r\n• x15 Wrap Boxes!\r\n• x20 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Wrap Boxes from this offer.",
+        "displayIconImageAssetId": 18241422835,
+        "created": "2024-06-17T23:48:39.679Z",
+        "updated": "2026-12-01T08:30:36.43Z"
+      },
+      {
+        "id": 1162134376,
+        "productId": 3278171763,
+        "name": "RPG Bundle!",
+        "isForSale": true,
+        "price": 95,
+        "userBasePriceInRobux": 95,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3461453,
+          "name": "Nosniy Games",
+          "deprecatedId": 385855003
+        },
+        "displayName": "RPG Bundle!",
+        "displayDescription": "Gives the following:\r\n• RPG!\r\n• Exclusive Pencil Launcher Skin for the RPG!\r\n• Exclusive Emoji: Nerd Charm for all weapons!\r\n• Exclusive Cardboard Wrap for all weapons!\r\n• Exclusive Erased Finisher for all weapons!\r\n• x5 Keys!",
+        "displayIconImageAssetId": 130520530370187,
+        "created": "2025-04-14T20:02:56.287Z",
+        "updated": "2026-11-25T04:48:48.62Z"
+      },
+      {
+        "id": 839491390,
+        "productId": 1854670171,
+        "name": "Starter Bundle!",
+        "isForSale": true,
+        "price": 59,
+        "userBasePriceInRobux": 59,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3461453,
+          "name": "Nosniy Games",
+          "deprecatedId": 385855003
+        },
+        "displayName": "Starter Bundle!",
+        "displayDescription": "Gives the following:\r\n• x1 Standard Weapon Crate!\r\n• Shorty!\r\n• Exclusive Too Shorty Skin for the Shorty!\r\n• Exclusive Emoji: Nauseated Charm for all weapons!\r\n• Exclusive Paint Wrap for all weapons!\r\n• Exclusive Stiff Finisher for all weapons!\r\n• x10 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Standard Weapon Crates from this offer.",
+        "displayIconImageAssetId": 18241423546,
+        "created": "2024-06-20T08:21:58.207Z",
+        "updated": "2026-11-25T04:48:49.31Z"
+      },
+      {
+        "id": 938353691,
+        "productId": 2146791802,
+        "name": "Pixel Bundle!",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3461453,
+          "name": "Nosniy Games",
+          "deprecatedId": 385855003
+        },
+        "displayName": "Pixel Bundle!",
+        "displayDescription": "Gives the following:\r\n• Pixel Burst Skin for the Burst Rifle!\r\n• Pixel Handgun Skin for the Handgun!\r\n• Pixel Katana Skin for the Katana!\r\n• Pixel Flashbang Skin for the Flashbang!\r\n• Exclusive EZ Charm for all weapons!\r\n• Exclusive Geometric Wrap for all weapons!\r\n• Exclusive Pixel Coins Finisher for all weapons!\r\n• x8 Finisher Packs!\r\n• x8 Keys!\r\n\r\nNote: Depending on your region, you may not be allowed to receive Finisher Packs from this offer.",
+        "displayIconImageAssetId": 83461605610565,
+        "created": "2024-10-03T22:30:03.366Z",
+        "updated": "2026-08-07T21:34:47.1Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

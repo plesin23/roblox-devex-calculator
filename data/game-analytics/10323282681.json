@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10323282681,
-  "checked_at": "2026-12-09T17:01:48Z",
+  "checked_at": "2026-12-09T18:36:29Z",
   "chart_entry": {
     "universe_id": 10323282681,
     "name": "[⛄] Roburbia [WINTER UPDATE]",
-    "playing": 34402,
+    "playing": 29629,
     "root_place_id": 88188124447968,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 8,
       "created": "2026-06-14T01:20:15.988Z",
       "updated": "2026-12-09T16:28:53.184Z",
-      "playing": 34391,
-      "visits": 28705077,
-      "favorites": 356250,
-      "likes": 43674,
-      "dislikes": 5144,
+      "playing": 29475,
+      "visits": 28826321,
+      "favorites": 357362,
+      "likes": 43829,
+      "dislikes": 5151,
       "likeRatio": 89.5,
       "peak": 42055,
       "peakAt": 1796569881,
@@ -44,7 +44,7 @@
         "lowUsd": 130250,
         "highUsd": 347332,
         "monthlyRobux": 57127033,
-        "avgPlaying": 31310,
+        "avgPlaying": 31328,
         "basis": "Top Earning chart",
         "earningRank": 64,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        32005,
-        30410,
-        29319,
         27948,
         27172,
         26820,
@@ -110,18 +107,21 @@
         38136,
         37708,
         36029,
-        34391
+        34391,
+        32352,
+        30850,
+        29781
       ],
       "url": "https://www.roblox.com/games/88188124447968",
-      "change1h": -8.8,
-      "change24h": 2,
+      "change1h": -8.9,
+      "change24h": 0.5,
       "updates": [
         {
           "ts": 1796833800,
           "playing": 36029,
           "before": 38985,
-          "after": null,
-          "pct": null
+          "after": 32223,
+          "pct": -17.3
         },
         {
           "ts": 1796810400,
@@ -317,27 +317,6 @@
       "updated": "2026-10-30T13:40:49.514Z"
     },
     {
-      "id": 2052647446,
-      "productId": 3721906889,
-      "name": "DECALS",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 332868682,
-        "name": "Lúmen Studio",
-        "deprecatedId": 11729913748
-      },
-      "displayName": "DECALS",
-      "displayDescription": "Put your own pictures in your home!\r\nUse any Roblox decal or image: just paste its ID.\r\nHang it on a wall, lay it on the floor or stand it up on its own.\r\nStretch it to any size and make it see-through.",
-      "displayIconImageAssetId": 98385001916000,
-      "created": "2026-10-24T14:45:13.591Z",
-      "updated": "2026-11-05T12:15:07.233Z"
-    },
-    {
       "id": 2052209487,
       "productId": 3721903305,
       "name": "ARCHITECT",
@@ -357,6 +336,27 @@
       "displayIconImageAssetId": 114708826104447,
       "created": "2026-10-24T14:24:23.556Z",
       "updated": "2026-11-05T12:12:22.25Z"
+    },
+    {
+      "id": 2052647446,
+      "productId": 3721906889,
+      "name": "DECALS",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 332868682,
+        "name": "Lúmen Studio",
+        "deprecatedId": 11729913748
+      },
+      "displayName": "DECALS",
+      "displayDescription": "Put your own pictures in your home!\r\nUse any Roblox decal or image: just paste its ID.\r\nHang it on a wall, lay it on the floor or stand it up on its own.\r\nStretch it to any size and make it see-through.",
+      "displayIconImageAssetId": 98385001916000,
+      "created": "2026-10-24T14:45:13.591Z",
+      "updated": "2026-11-05T12:15:07.233Z"
     },
     {
       "id": 2055533404,
@@ -510,27 +510,6 @@
         "updated": "2026-10-30T13:40:49.514Z"
       },
       {
-        "id": 2052647446,
-        "productId": 3721906889,
-        "name": "DECALS",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 332868682,
-          "name": "Lúmen Studio",
-          "deprecatedId": 11729913748
-        },
-        "displayName": "DECALS",
-        "displayDescription": "Put your own pictures in your home!\r\nUse any Roblox decal or image: just paste its ID.\r\nHang it on a wall, lay it on the floor or stand it up on its own.\r\nStretch it to any size and make it see-through.",
-        "displayIconImageAssetId": 98385001916000,
-        "created": "2026-10-24T14:45:13.591Z",
-        "updated": "2026-11-05T12:15:07.233Z"
-      },
-      {
         "id": 2052209487,
         "productId": 3721903305,
         "name": "ARCHITECT",
@@ -550,6 +529,27 @@
         "displayIconImageAssetId": 114708826104447,
         "created": "2026-10-24T14:24:23.556Z",
         "updated": "2026-11-05T12:12:22.25Z"
+      },
+      {
+        "id": 2052647446,
+        "productId": 3721906889,
+        "name": "DECALS",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 332868682,
+          "name": "Lúmen Studio",
+          "deprecatedId": 11729913748
+        },
+        "displayName": "DECALS",
+        "displayDescription": "Put your own pictures in your home!\r\nUse any Roblox decal or image: just paste its ID.\r\nHang it on a wall, lay it on the floor or stand it up on its own.\r\nStretch it to any size and make it see-through.",
+        "displayIconImageAssetId": 98385001916000,
+        "created": "2026-10-24T14:45:13.591Z",
+        "updated": "2026-11-05T12:15:07.233Z"
       },
       {
         "id": 2055533404,

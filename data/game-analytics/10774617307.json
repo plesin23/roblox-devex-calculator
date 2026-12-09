@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774617307,
-  "checked_at": "2026-12-09T17:02:19Z",
+  "checked_at": "2026-12-09T18:37:07Z",
   "chart_entry": {
     "universe_id": 10774617307,
     "name": "[🚂] Hideout",
-    "playing": 22189,
+    "playing": 21043,
     "root_place_id": 126585979330205,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0830dc3013ce473605248bfb317bff8e/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 22
+    "rank_change": -1,
+    "rank": 23
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0830dc3013ce473605248bfb317bff8e/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-04T06:17:34.495Z",
-      "updated": "2026-12-09T16:37:22.559Z",
-      "playing": 22195,
-      "visits": 7204535,
-      "favorites": 62582,
-      "likes": 4968,
-      "dislikes": 785,
+      "updated": "2026-12-09T18:26:24.235Z",
+      "playing": 20997,
+      "visits": 7318779,
+      "favorites": 63805,
+      "likes": 5086,
+      "dislikes": 799,
       "likeRatio": 86.4,
       "peak": 23475,
       "peakAt": 1796749200,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 15671,
+        "avgPlaying": 15622,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        22687,
-        22669,
-        22052,
         21033,
         19450,
         17978,
@@ -112,18 +109,21 @@
         21333,
         22194,
         22211,
-        22195
+        22195,
+        22276,
+        21650,
+        21114
       ],
       "url": "https://www.roblox.com/games/126585979330205",
-      "change1h": 0,
-      "change24h": -5.5,
+      "change1h": -5.7,
+      "change24h": -4.8,
       "updates": [
         {
           "ts": 1796831100,
           "playing": 21668,
           "before": 19877,
-          "after": 22209,
-          "pct": 11.7
+          "after": 21974,
+          "pct": 10.6
         },
         {
           "ts": 1796818500,
@@ -235,27 +235,6 @@
       "updated": "2026-12-06T20:12:26.63Z"
     },
     {
-      "id": 2099749841,
-      "productId": 3737310436,
-      "name": "Winter Lodge Hideout",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Winter Lodge Hideout",
-      "displayDescription": "Every run, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
-      "displayIconImageAssetId": 76683747605738,
-      "created": "2026-11-28T14:21:07.537Z",
-      "updated": "2026-12-06T20:12:25.33Z"
-    },
-    {
       "id": 2074510028,
       "productId": 3729570133,
       "name": "Bigger Sack",
@@ -277,6 +256,48 @@
       "updated": "2026-12-06T20:12:31.444Z"
     },
     {
+      "id": 2110660332,
+      "productId": 3741263541,
+      "name": "Winter Chalet Hideout",
+      "isForSale": true,
+      "price": 1000,
+      "userBasePriceInRobux": 1000,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Winter Chalet Hideout",
+      "displayDescription": "Every run, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
+      "displayIconImageAssetId": 102100799224090,
+      "created": "2026-12-07T18:33:00.263Z",
+      "updated": "2026-12-07T18:33:03.995Z"
+    },
+    {
+      "id": 2099749841,
+      "productId": 3737310436,
+      "name": "Winter Lodge Hideout",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Winter Lodge Hideout",
+      "displayDescription": "Every run, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
+      "displayIconImageAssetId": 76683747605738,
+      "created": "2026-11-28T14:21:07.537Z",
+      "updated": "2026-12-06T20:12:25.33Z"
+    },
+    {
       "id": 2089433240,
       "productId": 3732291871,
       "name": "VIP",
@@ -296,6 +317,27 @@
       "displayIconImageAssetId": 113658668964705,
       "created": "2026-11-16T11:30:39.429Z",
       "updated": "2026-12-06T20:12:27.838Z"
+    },
+    {
+      "id": 2114778636,
+      "productId": 3741506871,
+      "name": "Patron of the Line",
+      "isForSale": true,
+      "price": 3000,
+      "userBasePriceInRobux": 3000,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Patron of the Line",
+      "displayDescription": "The line's finest supporter: every Hideout set now and later, Patron Gold train paint, the Patron of the Line title with a gold glow, gold party pad lights when you host, and a free daily Ember treat for everyone in your Lobby server. Permanent.",
+      "displayIconImageAssetId": 84211338631381,
+      "created": "2026-12-08T06:54:47.613Z",
+      "updated": "2026-12-08T06:54:53.352Z"
     },
     {
       "id": 2088554413,
@@ -340,12 +382,12 @@
       "updated": "2026-12-06T20:12:30.283Z"
     },
     {
-      "id": 2110660332,
-      "productId": 3741263541,
-      "name": "Winter Chalet Hideout",
+      "id": 2113444761,
+      "productId": 3741506884,
+      "name": "Pastel Sweets Hideout",
       "isForSale": true,
-      "price": 1000,
-      "userBasePriceInRobux": 1000,
+      "price": 300,
+      "userBasePriceInRobux": 300,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -354,32 +396,11 @@
         "name": "SleepyGiant Games",
         "deprecatedId": 11778121582
       },
-      "displayName": "Winter Chalet Hideout",
-      "displayDescription": "Every run, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
-      "displayIconImageAssetId": 102100799224090,
-      "created": "2026-12-07T18:33:00.263Z",
-      "updated": "2026-12-07T18:33:03.995Z"
-    },
-    {
-      "id": 2114219065,
-      "productId": 3741713070,
-      "name": "Observation Lounge",
-      "isForSale": true,
-      "price": 1000,
-      "userBasePriceInRobux": 1000,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Observation Lounge",
-      "displayDescription": "A lounge car for the whole crew. The first spare passenger car your crew couples becomes a lounge: a skylight, sofas, a telescope and a record player. Comfort only.",
-      "displayIconImageAssetId": 79548709830862,
-      "created": "2026-12-08T16:50:05.034Z",
-      "updated": "2026-12-09T00:02:00.176Z"
+      "displayName": "Pastel Sweets Hideout",
+      "displayDescription": "Every run, your train's Living car starts dressed as a sweet shop: waffle loveseat, ice cream lamp, cupcake chair and 9 more exclusive pastel pieces, plus strawberry milk paint. For the whole crew. Permanent.",
+      "displayIconImageAssetId": 87302502275825,
+      "created": "2026-12-08T06:54:50.349Z",
+      "updated": "2026-12-08T06:54:54.729Z"
     },
     {
       "id": 2114266698,
@@ -403,12 +424,12 @@
       "updated": "2026-12-08T07:57:18.906Z"
     },
     {
-      "id": 2113444761,
-      "productId": 3741506884,
-      "name": "Pastel Sweets Hideout",
+      "id": 2114219065,
+      "productId": 3741713070,
+      "name": "Observation Lounge",
       "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
+      "price": 1000,
+      "userBasePriceInRobux": 1000,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -417,32 +438,11 @@
         "name": "SleepyGiant Games",
         "deprecatedId": 11778121582
       },
-      "displayName": "Pastel Sweets Hideout",
-      "displayDescription": "Every run, your train's Living car starts dressed as a sweet shop: waffle loveseat, ice cream lamp, cupcake chair and 9 more exclusive pastel pieces, plus strawberry milk paint. For the whole crew. Permanent.",
-      "displayIconImageAssetId": 87302502275825,
-      "created": "2026-12-08T06:54:50.349Z",
-      "updated": "2026-12-08T06:54:54.729Z"
-    },
-    {
-      "id": 2114778636,
-      "productId": 3741506871,
-      "name": "Patron of the Line",
-      "isForSale": true,
-      "price": 3000,
-      "userBasePriceInRobux": 3000,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Patron of the Line",
-      "displayDescription": "The line's finest supporter: every Hideout set now and later, Patron Gold train paint, the Patron of the Line title with a gold glow, gold party pad lights when you host, and a free daily Ember treat for everyone in your Lobby server. Permanent.",
-      "displayIconImageAssetId": 84211338631381,
-      "created": "2026-12-08T06:54:47.613Z",
-      "updated": "2026-12-08T06:54:53.352Z"
+      "displayName": "Observation Lounge",
+      "displayDescription": "A lounge car for the whole crew. The first spare passenger car your crew couples becomes a lounge: a skylight, sofas, a telescope and a record player. Comfort only.",
+      "displayIconImageAssetId": 79548709830862,
+      "created": "2026-12-08T16:50:05.034Z",
+      "updated": "2026-12-09T00:02:00.176Z"
     }
   ],
   "errors": [],
@@ -491,27 +491,6 @@
         "updated": "2026-12-06T20:12:26.63Z"
       },
       {
-        "id": 2099749841,
-        "productId": 3737310436,
-        "name": "Winter Lodge Hideout",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Winter Lodge Hideout",
-        "displayDescription": "Every run, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
-        "displayIconImageAssetId": 76683747605738,
-        "created": "2026-11-28T14:21:07.537Z",
-        "updated": "2026-12-06T20:12:25.33Z"
-      },
-      {
         "id": 2074510028,
         "productId": 3729570133,
         "name": "Bigger Sack",
@@ -533,6 +512,48 @@
         "updated": "2026-12-06T20:12:31.444Z"
       },
       {
+        "id": 2110660332,
+        "productId": 3741263541,
+        "name": "Winter Chalet Hideout",
+        "isForSale": true,
+        "price": 1000,
+        "userBasePriceInRobux": 1000,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Winter Chalet Hideout",
+        "displayDescription": "Every run, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
+        "displayIconImageAssetId": 102100799224090,
+        "created": "2026-12-07T18:33:00.263Z",
+        "updated": "2026-12-07T18:33:03.995Z"
+      },
+      {
+        "id": 2099749841,
+        "productId": 3737310436,
+        "name": "Winter Lodge Hideout",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Winter Lodge Hideout",
+        "displayDescription": "Every run, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
+        "displayIconImageAssetId": 76683747605738,
+        "created": "2026-11-28T14:21:07.537Z",
+        "updated": "2026-12-06T20:12:25.33Z"
+      },
+      {
         "id": 2089433240,
         "productId": 3732291871,
         "name": "VIP",
@@ -552,6 +573,27 @@
         "displayIconImageAssetId": 113658668964705,
         "created": "2026-11-16T11:30:39.429Z",
         "updated": "2026-12-06T20:12:27.838Z"
+      },
+      {
+        "id": 2114778636,
+        "productId": 3741506871,
+        "name": "Patron of the Line",
+        "isForSale": true,
+        "price": 3000,
+        "userBasePriceInRobux": 3000,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Patron of the Line",
+        "displayDescription": "The line's finest supporter: every Hideout set now and later, Patron Gold train paint, the Patron of the Line title with a gold glow, gold party pad lights when you host, and a free daily Ember treat for everyone in your Lobby server. Permanent.",
+        "displayIconImageAssetId": 84211338631381,
+        "created": "2026-12-08T06:54:47.613Z",
+        "updated": "2026-12-08T06:54:53.352Z"
       },
       {
         "id": 2088554413,
@@ -596,12 +638,12 @@
         "updated": "2026-12-06T20:12:30.283Z"
       },
       {
-        "id": 2110660332,
-        "productId": 3741263541,
-        "name": "Winter Chalet Hideout",
+        "id": 2113444761,
+        "productId": 3741506884,
+        "name": "Pastel Sweets Hideout",
         "isForSale": true,
-        "price": 1000,
-        "userBasePriceInRobux": 1000,
+        "price": 300,
+        "userBasePriceInRobux": 300,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -610,32 +652,11 @@
           "name": "SleepyGiant Games",
           "deprecatedId": 11778121582
         },
-        "displayName": "Winter Chalet Hideout",
-        "displayDescription": "Every run, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
-        "displayIconImageAssetId": 102100799224090,
-        "created": "2026-12-07T18:33:00.263Z",
-        "updated": "2026-12-07T18:33:03.995Z"
-      },
-      {
-        "id": 2114219065,
-        "productId": 3741713070,
-        "name": "Observation Lounge",
-        "isForSale": true,
-        "price": 1000,
-        "userBasePriceInRobux": 1000,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Observation Lounge",
-        "displayDescription": "A lounge car for the whole crew. The first spare passenger car your crew couples becomes a lounge: a skylight, sofas, a telescope and a record player. Comfort only.",
-        "displayIconImageAssetId": 79548709830862,
-        "created": "2026-12-08T16:50:05.034Z",
-        "updated": "2026-12-09T00:02:00.176Z"
+        "displayName": "Pastel Sweets Hideout",
+        "displayDescription": "Every run, your train's Living car starts dressed as a sweet shop: waffle loveseat, ice cream lamp, cupcake chair and 9 more exclusive pastel pieces, plus strawberry milk paint. For the whole crew. Permanent.",
+        "displayIconImageAssetId": 87302502275825,
+        "created": "2026-12-08T06:54:50.349Z",
+        "updated": "2026-12-08T06:54:54.729Z"
       },
       {
         "id": 2114266698,
@@ -659,12 +680,12 @@
         "updated": "2026-12-08T07:57:18.906Z"
       },
       {
-        "id": 2113444761,
-        "productId": 3741506884,
-        "name": "Pastel Sweets Hideout",
+        "id": 2114219065,
+        "productId": 3741713070,
+        "name": "Observation Lounge",
         "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
+        "price": 1000,
+        "userBasePriceInRobux": 1000,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -673,32 +694,11 @@
           "name": "SleepyGiant Games",
           "deprecatedId": 11778121582
         },
-        "displayName": "Pastel Sweets Hideout",
-        "displayDescription": "Every run, your train's Living car starts dressed as a sweet shop: waffle loveseat, ice cream lamp, cupcake chair and 9 more exclusive pastel pieces, plus strawberry milk paint. For the whole crew. Permanent.",
-        "displayIconImageAssetId": 87302502275825,
-        "created": "2026-12-08T06:54:50.349Z",
-        "updated": "2026-12-08T06:54:54.729Z"
-      },
-      {
-        "id": 2114778636,
-        "productId": 3741506871,
-        "name": "Patron of the Line",
-        "isForSale": true,
-        "price": 3000,
-        "userBasePriceInRobux": 3000,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Patron of the Line",
-        "displayDescription": "The line's finest supporter: every Hideout set now and later, Patron Gold train paint, the Patron of the Line title with a gold glow, gold party pad lights when you host, and a free daily Ember treat for everyone in your Lobby server. Permanent.",
-        "displayIconImageAssetId": 84211338631381,
-        "created": "2026-12-08T06:54:47.613Z",
-        "updated": "2026-12-08T06:54:53.352Z"
+        "displayName": "Observation Lounge",
+        "displayDescription": "A lounge car for the whole crew. The first spare passenger car your crew couples becomes a lounge: a skylight, sofas, a telescope and a record player. Comfort only.",
+        "displayIconImageAssetId": 79548709830862,
+        "created": "2026-12-08T16:50:05.034Z",
+        "updated": "2026-12-09T00:02:00.176Z"
       }
     ],
     "nextPageToken": ""

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10772740216,
-  "checked_at": "2026-12-09T17:03:11Z",
+  "checked_at": "2026-12-09T18:38:57Z",
   "chart_entry": {
     "universe_id": 10772740216,
     "name": "[🎄] Hide & Block⛏️",
-    "playing": 15575,
+    "playing": 15153,
     "root_place_id": 79899177267858,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-596b9d8b1453fa74af8d8d31e8c79ff5/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-10-24T13:13:03.301Z",
-      "updated": "2026-12-09T16:13:44.236Z",
-      "playing": 15504,
-      "visits": 15670502,
-      "favorites": 40691,
-      "likes": 8109,
-      "dislikes": 8285,
+      "updated": "2026-12-09T17:46:49.208Z",
+      "playing": 15064,
+      "visits": 15787127,
+      "favorites": 40884,
+      "likes": 8159,
+      "dislikes": 8315,
       "likeRatio": 49.5,
       "peak": 23517,
       "peakAt": 1796439600,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 13607,
+        "avgPlaying": 13556,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        16696,
-        16776,
-        16412,
         16231,
         15458,
         14401,
@@ -112,18 +109,21 @@
         15332,
         15425,
         15417,
-        15536
+        15536,
+        15825,
+        15968,
+        15229
       ],
       "url": "https://www.roblox.com/games/79899177267858",
-      "change1h": 0.5,
-      "change24h": -6.7,
+      "change1h": -5.8,
+      "change24h": -7.8,
       "updates": [
         {
           "ts": 1796831100,
           "playing": 15275,
           "before": 16134,
-          "after": 15480,
-          "pct": -4.1
+          "after": 15615,
+          "pct": -3.2
         },
         {
           "ts": 1796815800,
@@ -191,8 +191,222 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 2099815946,
+      "productId": 3737353213,
+      "name": "Admin Panel",
+      "isForSale": true,
+      "price": 2999,
+      "userBasePriceInRobux": 2999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 402826117,
+        "name": "Hide & Block",
+        "deprecatedId": 12080062703
+      },
+      "displayName": "Admin Panel",
+      "displayDescription": "Get an admin panel to use every round! Permanent, and can use it in both teams. Use commands to help yourself and your teammates, or troll other players.",
+      "displayIconImageAssetId": 116535484376233,
+      "created": "2026-11-28T17:50:15.6Z",
+      "updated": "2026-11-29T15:33:07.516Z"
+    },
+    {
+      "id": 2092354026,
+      "productId": 3733513417,
+      "name": "Extra Utility Slot",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 402826117,
+        "name": "Hide & Block",
+        "deprecatedId": 12080062703
+      },
+      "displayName": "Extra Utility Slot",
+      "displayDescription": "Allows to use 2 utilities in round at once",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-19T14:54:56.24Z",
+      "updated": "2026-12-02T18:11:13.11Z"
+    },
+    {
+      "id": 2075230136,
+      "productId": 3729642009,
+      "name": "Better Tools",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 402826117,
+        "name": "Hide & Block",
+        "deprecatedId": 12080062703
+      },
+      "displayName": "Better Tools",
+      "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
+      "displayIconImageAssetId": 106223585102551,
+      "created": "2026-11-08T10:00:00.745Z",
+      "updated": "2026-12-06T20:22:54.368Z"
+    },
+    {
+      "id": 2074498146,
+      "productId": 3729641759,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 402826117,
+        "name": "Hide & Block",
+        "deprecatedId": 12080062703
+      },
+      "displayName": "VIP",
+      "displayDescription": "Stand out and earn double coins! Get a gold [VIP] tag in chat and above your name, and earn x2 coins from playing",
+      "displayIconImageAssetId": 92090958430494,
+      "created": "2026-11-08T09:58:34.285Z",
+      "updated": "2026-11-29T12:17:57.637Z"
+    },
+    {
+      "id": 2098538253,
+      "productId": 3737576153,
+      "name": "Private Server Panel",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 402826117,
+        "name": "Hide & Block",
+        "deprecatedId": 12080062703
+      },
+      "displayName": "Private Server Panel",
+      "displayDescription": "Allows to configure some things in private servers like give items, set maps and gamemodes, and other things.",
+      "displayIconImageAssetId": 90568115099171,
+      "created": "2026-11-29T15:32:45.618Z",
+      "updated": "2026-11-29T15:32:54.856Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2099815946,
+        "productId": 3737353213,
+        "name": "Admin Panel",
+        "isForSale": true,
+        "price": 2999,
+        "userBasePriceInRobux": 2999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 402826117,
+          "name": "Hide & Block",
+          "deprecatedId": 12080062703
+        },
+        "displayName": "Admin Panel",
+        "displayDescription": "Get an admin panel to use every round! Permanent, and can use it in both teams. Use commands to help yourself and your teammates, or troll other players.",
+        "displayIconImageAssetId": 116535484376233,
+        "created": "2026-11-28T17:50:15.6Z",
+        "updated": "2026-11-29T15:33:07.516Z"
+      },
+      {
+        "id": 2092354026,
+        "productId": 3733513417,
+        "name": "Extra Utility Slot",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 402826117,
+          "name": "Hide & Block",
+          "deprecatedId": 12080062703
+        },
+        "displayName": "Extra Utility Slot",
+        "displayDescription": "Allows to use 2 utilities in round at once",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-19T14:54:56.24Z",
+        "updated": "2026-12-02T18:11:13.11Z"
+      },
+      {
+        "id": 2075230136,
+        "productId": 3729642009,
+        "name": "Better Tools",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 402826117,
+          "name": "Hide & Block",
+          "deprecatedId": 12080062703
+        },
+        "displayName": "Better Tools",
+        "displayDescription": "Stronger tools every round! Hiders get iron tools instead of wooden, and seekers get diamond tools instead of iron",
+        "displayIconImageAssetId": 106223585102551,
+        "created": "2026-11-08T10:00:00.745Z",
+        "updated": "2026-12-06T20:22:54.368Z"
+      },
+      {
+        "id": 2074498146,
+        "productId": 3729641759,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 402826117,
+          "name": "Hide & Block",
+          "deprecatedId": 12080062703
+        },
+        "displayName": "VIP",
+        "displayDescription": "Stand out and earn double coins! Get a gold [VIP] tag in chat and above your name, and earn x2 coins from playing",
+        "displayIconImageAssetId": 92090958430494,
+        "created": "2026-11-08T09:58:34.285Z",
+        "updated": "2026-11-29T12:17:57.637Z"
+      },
+      {
+        "id": 2098538253,
+        "productId": 3737576153,
+        "name": "Private Server Panel",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 402826117,
+          "name": "Hide & Block",
+          "deprecatedId": 12080062703
+        },
+        "displayName": "Private Server Panel",
+        "displayDescription": "Allows to configure some things in private servers like give items, set maps and gamemodes, and other things.",
+        "displayIconImageAssetId": 90568115099171,
+        "created": "2026-11-29T15:32:45.618Z",
+        "updated": "2026-11-29T15:32:54.856Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

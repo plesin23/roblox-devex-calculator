@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10773741560,
-  "checked_at": "2026-12-09T17:05:32Z",
+  "checked_at": "2026-12-09T18:40:03Z",
   "chart_entry": {
     "universe_id": 10773741560,
     "name": "The Survival Games  [POISON PARADISE🌻]",
-    "playing": 2151,
+    "playing": 2437,
     "root_place_id": 72106829458460,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6cfa53b2ccf309e9e9512a45b8bce14a/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 81
+    "rank_change": -1,
+    "rank": 82
   },
   "robloxGame": null,
   "secondary": {
@@ -30,44 +30,41 @@
       "maxPlayers": 30,
       "created": "2026-10-30T01:12:59.648Z",
       "updated": "2026-12-09T15:30:21.444Z",
-      "playing": 2210,
-      "visits": 6628423,
-      "favorites": 38069,
-      "likes": 5639,
-      "dislikes": 1320,
-      "likeRatio": 81,
+      "playing": 2450,
+      "visits": 6678297,
+      "favorites": 38307,
+      "likes": 5666,
+      "dislikes": 1324,
+      "likeRatio": 81.1,
       "peak": 6306,
       "peakAt": 1796588100,
       "trackedSince": 1796061600,
       "estRevenue": {
-        "monthlyUsd": 19644,
-        "lowUsd": 7858,
-        "highUsd": 49110,
-        "monthlyRobux": 5169461,
-        "avgPlaying": 2136,
+        "monthlyUsd": 19673,
+        "lowUsd": 7869,
+        "highUsd": 49183,
+        "monthlyRobux": 5177133,
+        "avgPlaying": 2139,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 7858,
-            "robux": 2067784,
+            "usd": 7869,
+            "robux": 2070853,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 19644,
-            "robux": 5169461,
+            "usd": 19673,
+            "robux": 5177133,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 49110,
-            "robux": 12923653,
+            "usd": 49183,
+            "robux": 12942834,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2169,
-        2280,
-        2406,
         2551,
         2676,
         2641,
@@ -112,18 +109,21 @@
         1754,
         1784,
         2067,
-        2170
+        2170,
+        2137,
+        2187,
+        2405
       ],
       "url": "https://www.roblox.com/games/72106829458460",
-      "change1h": 23.9,
-      "change24h": 4.1,
+      "change1h": 10.4,
+      "change24h": 0.5,
       "updates": [
         {
           "ts": 1796829300,
           "playing": 1637,
           "before": 1354,
-          "after": 1920,
-          "pct": 41.8
+          "after": 2055,
+          "pct": 51.8
         },
         {
           "ts": 1796791500,
@@ -277,27 +277,6 @@
       "updated": "2026-11-20T17:51:32.002Z"
     },
     {
-      "id": 2098916364,
-      "productId": 3737643177,
-      "name": "Custom Hair Color Selector!",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34444780,
-        "name": "Appleseed Studios",
-        "deprecatedId": 6142563587
-      },
-      "displayName": "Custom Hair Color Selector!",
-      "displayDescription": "Be able to choose what (REALISTIC) hair color you want!",
-      "displayIconImageAssetId": 136227643882763,
-      "created": "2026-11-29T20:36:42.676Z",
-      "updated": "2026-11-30T08:56:18.574Z"
-    },
-    {
       "id": 2099812470,
       "productId": 3735527503,
       "name": "Private Server Game Pass",
@@ -317,6 +296,27 @@
       "displayIconImageAssetId": 138795471906094,
       "created": "2026-11-24T05:05:15.19Z",
       "updated": "2026-12-01T07:51:29.845Z"
+    },
+    {
+      "id": 2098916364,
+      "productId": 3737643177,
+      "name": "Custom Hair Color Selector!",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34444780,
+        "name": "Appleseed Studios",
+        "deprecatedId": 6142563587
+      },
+      "displayName": "Custom Hair Color Selector!",
+      "displayDescription": "Be able to choose what (REALISTIC) hair color you want!",
+      "displayIconImageAssetId": 136227643882763,
+      "created": "2026-11-29T20:36:42.676Z",
+      "updated": "2026-11-30T08:56:18.574Z"
     },
     {
       "id": 2100114204,
@@ -491,27 +491,6 @@
         "updated": "2026-11-20T17:51:32.002Z"
       },
       {
-        "id": 2098916364,
-        "productId": 3737643177,
-        "name": "Custom Hair Color Selector!",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34444780,
-          "name": "Appleseed Studios",
-          "deprecatedId": 6142563587
-        },
-        "displayName": "Custom Hair Color Selector!",
-        "displayDescription": "Be able to choose what (REALISTIC) hair color you want!",
-        "displayIconImageAssetId": 136227643882763,
-        "created": "2026-11-29T20:36:42.676Z",
-        "updated": "2026-11-30T08:56:18.574Z"
-      },
-      {
         "id": 2099812470,
         "productId": 3735527503,
         "name": "Private Server Game Pass",
@@ -531,6 +510,27 @@
         "displayIconImageAssetId": 138795471906094,
         "created": "2026-11-24T05:05:15.19Z",
         "updated": "2026-12-01T07:51:29.845Z"
+      },
+      {
+        "id": 2098916364,
+        "productId": 3737643177,
+        "name": "Custom Hair Color Selector!",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34444780,
+          "name": "Appleseed Studios",
+          "deprecatedId": 6142563587
+        },
+        "displayName": "Custom Hair Color Selector!",
+        "displayDescription": "Be able to choose what (REALISTIC) hair color you want!",
+        "displayIconImageAssetId": 136227643882763,
+        "created": "2026-11-29T20:36:42.676Z",
+        "updated": "2026-11-30T08:56:18.574Z"
       },
       {
         "id": 2100114204,

@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "universe_id": 10777830035,
-  "checked_at": "2026-12-09T17:04:55Z",
+  "checked_at": "2026-12-09T18:39:23Z",
   "chart_entry": {
     "universe_id": 10777830035,
-    "name": "[UPDATE❄️] BALLISTIC BREACH: Physics Simulator",
-    "playing": 3017,
+    "name": "[CRATES❄️] BALLISTIC BREACH: Physics Simulator",
+    "playing": 2933,
     "root_place_id": 97920148708469,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-fbc1f30b1eeb825e9f29a3f2a3e71b93/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 57
+    "rank_change": 1,
+    "rank": 56
   },
   "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10777830035,
       "placeId": 97920148708469,
-      "name": "[UPDATE❄️] BALLISTIC BREACH: Physics Simulator",
+      "name": "[CRATES❄️] BALLISTIC BREACH: Physics Simulator",
       "creator": {
         "id": 1013549389,
         "name": "Royal Dynamics",
@@ -29,45 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-fbc1f30b1eeb825e9f29a3f2a3e71b93/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-19T11:25:51.361Z",
-      "updated": "2026-12-09T16:01:46.766Z",
-      "playing": 2934,
-      "visits": 2464547,
-      "favorites": 38180,
-      "likes": 3164,
-      "dislikes": 1468,
-      "likeRatio": 68.3,
+      "updated": "2026-12-09T17:48:56.362Z",
+      "playing": 2900,
+      "visits": 2488920,
+      "favorites": 38392,
+      "likes": 3181,
+      "dislikes": 1470,
+      "likeRatio": 68.4,
       "peak": 4381,
       "peakAt": 1796478300,
       "trackedSince": 1795937400,
       "estRevenue": {
-        "monthlyUsd": 19462,
-        "lowUsd": 7785,
-        "highUsd": 48655,
-        "monthlyRobux": 5121620,
-        "avgPlaying": 2116,
+        "monthlyUsd": 19243,
+        "lowUsd": 7697,
+        "highUsd": 48106,
+        "monthlyRobux": 5063836,
+        "avgPlaying": 2092,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 7785,
-            "robux": 2048648,
+            "usd": 7697,
+            "robux": 2025534,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 19462,
-            "robux": 5121620,
+            "usd": 19243,
+            "robux": 5063836,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 48655,
-            "robux": 12804050,
+            "usd": 48106,
+            "robux": 12659590,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3270,
-        3288,
-        3257,
         3254,
         3132,
         2873,
@@ -112,18 +109,28 @@
         2851,
         2866,
         2894,
-        2964
+        2964,
+        2485,
+        2973,
+        2977
       ],
       "url": "https://www.roblox.com/games/97920148708469",
-      "change1h": 2.4,
-      "change24h": -13.8,
+      "change1h": 0.5,
+      "change24h": -11,
       "updates": [
+        {
+          "ts": 1796839200,
+          "playing": 2973,
+          "before": 2870,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796827500,
           "playing": 2984,
           "before": 2691,
-          "after": 2904,
-          "pct": 7.9
+          "after": 2870,
+          "pct": 6.7
         },
         {
           "ts": 1796815800,
@@ -180,13 +187,6 @@
           "before": 1685,
           "after": 2599,
           "pct": 54.3
-        },
-        {
-          "ts": 1796627700,
-          "playing": 1496,
-          "before": 1522,
-          "after": 1685,
-          "pct": 10.7
         }
       ]
     }
@@ -235,27 +235,6 @@
       "updated": "2026-12-06T13:19:17.167Z"
     },
     {
-      "id": 2092726966,
-      "productId": 3733966233,
-      "name": "Tank Creator",
-      "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1013549389,
-        "name": "Royal Dynamics",
-        "deprecatedId": 9462377274
-      },
-      "displayName": "Tank Creator",
-      "displayDescription": "",
-      "displayIconImageAssetId": 125727683921196,
-      "created": "2026-11-20T17:50:22.513Z",
-      "updated": "2026-12-06T13:19:27.883Z"
-    },
-    {
       "id": 2104822964,
       "productId": 3738276645,
       "name": "Hyper Weapons",
@@ -281,8 +260,8 @@
       "productId": 3739637861,
       "name": "VIP",
       "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -295,7 +274,28 @@
       "displayDescription": "",
       "displayIconImageAssetId": 72351885793991,
       "created": "2026-12-04T17:35:49.606Z",
-      "updated": "2026-12-06T13:19:35.376Z"
+      "updated": "2026-12-09T17:22:35.807Z"
+    },
+    {
+      "id": 2092726966,
+      "productId": 3733966233,
+      "name": "Tank Creator",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1013549389,
+        "name": "Royal Dynamics",
+        "deprecatedId": 9462377274
+      },
+      "displayName": "Tank Creator",
+      "displayDescription": "",
+      "displayIconImageAssetId": 125727683921196,
+      "created": "2026-11-20T17:50:22.513Z",
+      "updated": "2026-12-09T17:22:28.011Z"
     },
     {
       "id": 2094382210,
@@ -386,27 +386,6 @@
         "updated": "2026-12-06T13:19:17.167Z"
       },
       {
-        "id": 2092726966,
-        "productId": 3733966233,
-        "name": "Tank Creator",
-        "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1013549389,
-          "name": "Royal Dynamics",
-          "deprecatedId": 9462377274
-        },
-        "displayName": "Tank Creator",
-        "displayDescription": "",
-        "displayIconImageAssetId": 125727683921196,
-        "created": "2026-11-20T17:50:22.513Z",
-        "updated": "2026-12-06T13:19:27.883Z"
-      },
-      {
         "id": 2104822964,
         "productId": 3738276645,
         "name": "Hyper Weapons",
@@ -432,8 +411,8 @@
         "productId": 3739637861,
         "name": "VIP",
         "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -446,7 +425,28 @@
         "displayDescription": "",
         "displayIconImageAssetId": 72351885793991,
         "created": "2026-12-04T17:35:49.606Z",
-        "updated": "2026-12-06T13:19:35.376Z"
+        "updated": "2026-12-09T17:22:35.807Z"
+      },
+      {
+        "id": 2092726966,
+        "productId": 3733966233,
+        "name": "Tank Creator",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1013549389,
+          "name": "Royal Dynamics",
+          "deprecatedId": 9462377274
+        },
+        "displayName": "Tank Creator",
+        "displayDescription": "",
+        "displayIconImageAssetId": 125727683921196,
+        "created": "2026-11-20T17:50:22.513Z",
+        "updated": "2026-12-09T17:22:28.011Z"
       },
       {
         "id": 2094382210,

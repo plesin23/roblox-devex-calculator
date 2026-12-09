@@ -1,16 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778033190,
-  "checked_at": "2026-12-09T17:02:46Z",
+  "checked_at": "2026-12-09T18:37:30Z",
   "chart_entry": {
     "universe_id": 10778033190,
     "name": "Anime Champions X [UPDATE]",
-    "playing": 18513,
+    "playing": 17963,
     "root_place_id": 78266264678775,
     "creator": "Anime Champions X",
-    "visits": 18094709,
-    "rank_change": 1,
-    "rank": 75
+    "visits": 18188646,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-b30a8ba2626d497ef3d3ceaabe20c9d5/150/150/Image/Png/noFilter",
+    "rank_change": -4,
+    "rank": 79
   },
   "robloxGame": null,
   "secondary": {
@@ -29,11 +30,11 @@
       "maxPlayers": 16,
       "created": "2026-11-20T16:18:48.146Z",
       "updated": "2026-12-07T23:31:11.289Z",
-      "playing": 18452,
-      "visits": 18097180,
-      "favorites": 19217,
-      "likes": 15594,
-      "dislikes": 870,
+      "playing": 17885,
+      "visits": 18190978,
+      "favorites": 19307,
+      "likes": 15650,
+      "dislikes": 878,
       "likeRatio": 94.7,
       "peak": 29570,
       "peakAt": 1796481900,
@@ -43,7 +44,7 @@
         "lowUsd": 195732,
         "highUsd": 521951,
         "monthlyRobux": 85847222,
-        "avgPlaying": 18353,
+        "avgPlaying": 18215,
         "basis": "Top Earning chart",
         "earningRank": 44,
         "tiers": {
@@ -62,9 +63,6 @@
         }
       },
       "spark": [
-        20810,
-        20392,
-        20163,
         19855,
         19415,
         19107,
@@ -109,11 +107,14 @@
         18670,
         18547,
         18599,
-        18513
+        18513,
+        18362,
+        18151,
+        17987
       ],
       "url": "https://www.roblox.com/games/78266264678775",
-      "change1h": -0.5,
-      "change24h": -11.9,
+      "change1h": -2.6,
+      "change24h": -11.3,
       "updates": [
         {
           "ts": 1796687100,
@@ -295,27 +296,6 @@
       "updated": "2026-11-29T13:21:10.101Z"
     },
     {
-      "id": 2099417963,
-      "productId": 3736286991,
-      "name": "2x Battle XP",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 368198250,
-        "name": "Anime Champions X",
-        "deprecatedId": 10484426498
-      },
-      "displayName": "2x Battle XP",
-      "displayDescription": "Your champions earn 2x XP from defeated enemies.",
-      "displayIconImageAssetId": 137847565225688,
-      "created": "2026-11-26T00:02:15.629Z",
-      "updated": "2026-11-29T13:21:10.101Z"
-    },
-    {
       "id": 2101847155,
       "productId": 3736286976,
       "name": "Lucky",
@@ -334,6 +314,27 @@
       "displayDescription": "2x summon luck: Legendary, Mythic and Secret champions come twice as often.",
       "displayIconImageAssetId": 134714063945681,
       "created": "2026-11-26T00:02:11.959Z",
+      "updated": "2026-11-29T13:21:10.101Z"
+    },
+    {
+      "id": 2099417963,
+      "productId": 3736286991,
+      "name": "2x Battle XP",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 368198250,
+        "name": "Anime Champions X",
+        "deprecatedId": 10484426498
+      },
+      "displayName": "2x Battle XP",
+      "displayDescription": "Your champions earn 2x XP from defeated enemies.",
+      "displayIconImageAssetId": 137847565225688,
+      "created": "2026-11-26T00:02:15.629Z",
       "updated": "2026-11-29T13:21:10.101Z"
     },
     {
@@ -530,27 +531,6 @@
         "updated": "2026-11-29T13:21:10.101Z"
       },
       {
-        "id": 2099417963,
-        "productId": 3736286991,
-        "name": "2x Battle XP",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 368198250,
-          "name": "Anime Champions X",
-          "deprecatedId": 10484426498
-        },
-        "displayName": "2x Battle XP",
-        "displayDescription": "Your champions earn 2x XP from defeated enemies.",
-        "displayIconImageAssetId": 137847565225688,
-        "created": "2026-11-26T00:02:15.629Z",
-        "updated": "2026-11-29T13:21:10.101Z"
-      },
-      {
         "id": 2101847155,
         "productId": 3736286976,
         "name": "Lucky",
@@ -569,6 +549,27 @@
         "displayDescription": "2x summon luck: Legendary, Mythic and Secret champions come twice as often.",
         "displayIconImageAssetId": 134714063945681,
         "created": "2026-11-26T00:02:11.959Z",
+        "updated": "2026-11-29T13:21:10.101Z"
+      },
+      {
+        "id": 2099417963,
+        "productId": 3736286991,
+        "name": "2x Battle XP",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 368198250,
+          "name": "Anime Champions X",
+          "deprecatedId": 10484426498
+        },
+        "displayName": "2x Battle XP",
+        "displayDescription": "Your champions earn 2x XP from defeated enemies.",
+        "displayIconImageAssetId": 137847565225688,
+        "created": "2026-11-26T00:02:15.629Z",
         "updated": "2026-11-29T13:21:10.101Z"
       },
       {

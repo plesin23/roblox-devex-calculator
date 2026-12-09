@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777600356,
-  "checked_at": "2026-12-09T17:04:58Z",
+  "checked_at": "2026-12-09T18:39:31Z",
   "chart_entry": {
     "universe_id": 10777600356,
     "name": "Rideout Gang [TESTING]",
-    "playing": 11952,
+    "playing": 12085,
     "root_place_id": 119615142294173,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-eccd16d24bc7d0ce26449b43ae0a3faa/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 59
+    "rank_change": -2,
+    "rank": 61
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 10,
       "created": "2026-11-18T21:11:37.498Z",
       "updated": "2026-12-05T06:48:56.352Z",
-      "playing": 11907,
-      "visits": 14061228,
-      "favorites": 23739,
-      "likes": 7316,
-      "dislikes": 754,
-      "likeRatio": 90.7,
+      "playing": 12168,
+      "visits": 14170457,
+      "favorites": 23918,
+      "likes": 7368,
+      "dislikes": 763,
+      "likeRatio": 90.6,
       "peak": 24761,
       "peakAt": 1796500800,
       "trackedSince": 1795935600,
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        11932,
-        12016,
-        12240,
         12098,
         12207,
         11554,
@@ -110,11 +107,14 @@
         10886,
         11353,
         11557,
-        11974
+        11974,
+        12134,
+        12107,
+        11898
       ],
       "url": "https://www.roblox.com/games/119615142294173",
-      "change1h": 4.9,
-      "change24h": -1.1,
+      "change1h": 1.4,
+      "change24h": 0.1,
       "updates": [
         {
           "ts": 1796454000,
@@ -233,27 +233,6 @@
       "updated": "2026-12-03T09:30:55.146Z"
     },
     {
-      "id": 2094360600,
-      "productId": 3734856540,
-      "name": "Ride-out Host",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 267697712,
-        "name": "Cyclopes Studios",
-        "deprecatedId": 11590211567
-      },
-      "displayName": "Ride-out Host",
-      "displayDescription": "Host as many ride-outs as you like, with a gold RIDE-OUT HOST tag and double riding pay on the ride-outs you host.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-22T20:46:01.748Z",
-      "updated": "2026-12-05T01:24:02.611Z"
-    },
-    {
       "id": 2092260630,
       "productId": 3734856493,
       "name": "Rideout Pass",
@@ -273,6 +252,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-11-22T20:45:53.675Z",
       "updated": "2026-12-03T09:56:52.559Z"
+    },
+    {
+      "id": 2094360600,
+      "productId": 3734856540,
+      "name": "Ride-out Host",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 267697712,
+        "name": "Cyclopes Studios",
+        "deprecatedId": 11590211567
+      },
+      "displayName": "Ride-out Host",
+      "displayDescription": "Host as many ride-outs as you like, with a gold RIDE-OUT HOST tag and double riding pay on the ride-outs you host.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-22T20:46:01.748Z",
+      "updated": "2026-12-05T01:24:02.611Z"
     },
     {
       "id": 2096750412,
@@ -510,27 +510,6 @@
         "updated": "2026-12-03T09:30:55.146Z"
       },
       {
-        "id": 2094360600,
-        "productId": 3734856540,
-        "name": "Ride-out Host",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 267697712,
-          "name": "Cyclopes Studios",
-          "deprecatedId": 11590211567
-        },
-        "displayName": "Ride-out Host",
-        "displayDescription": "Host as many ride-outs as you like, with a gold RIDE-OUT HOST tag and double riding pay on the ride-outs you host.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-22T20:46:01.748Z",
-        "updated": "2026-12-05T01:24:02.611Z"
-      },
-      {
         "id": 2092260630,
         "productId": 3734856493,
         "name": "Rideout Pass",
@@ -550,6 +529,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-11-22T20:45:53.675Z",
         "updated": "2026-12-03T09:56:52.559Z"
+      },
+      {
+        "id": 2094360600,
+        "productId": 3734856540,
+        "name": "Ride-out Host",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 267697712,
+          "name": "Cyclopes Studios",
+          "deprecatedId": 11590211567
+        },
+        "displayName": "Ride-out Host",
+        "displayDescription": "Host as many ride-outs as you like, with a gold RIDE-OUT HOST tag and double riding pay on the ride-outs you host.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-22T20:46:01.748Z",
+        "updated": "2026-12-05T01:24:02.611Z"
       },
       {
         "id": 2096750412,

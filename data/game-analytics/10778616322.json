@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778616322,
-  "checked_at": "2026-12-09T17:05:26Z",
+  "checked_at": "2026-12-09T18:39:48Z",
   "chart_entry": {
     "universe_id": 10778616322,
     "name": "Skip School!",
-    "playing": 7503,
+    "playing": 8086,
     "root_place_id": 80093199878276,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-54eb6cc043a97d205d10b3d453283325/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 78
+    "rank_change": 5,
+    "rank": 73
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-54eb6cc043a97d205d10b3d453283325/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-23T05:08:53.1Z",
-      "updated": "2026-12-09T05:21:01.106Z",
-      "playing": 7477,
-      "visits": 3201955,
-      "favorites": 8811,
-      "likes": 2222,
-      "dislikes": 493,
-      "likeRatio": 81.8,
+      "updated": "2026-12-09T18:20:54.217Z",
+      "playing": 8209,
+      "visits": 3265611,
+      "favorites": 9031,
+      "likes": 2238,
+      "dislikes": 509,
+      "likeRatio": 81.5,
       "peak": 13325,
       "peakAt": 1796598900,
       "trackedSince": 1796466600,
@@ -44,7 +44,7 @@
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 4664,
+        "avgPlaying": 4706,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        6960,
-        7104,
-        7457,
         7589,
         7525,
         7302,
@@ -112,12 +109,22 @@
         5504,
         6253,
         7096,
-        7481
+        7481,
+        7634,
+        7913,
+        8138
       ],
       "url": "https://www.roblox.com/games/80093199878276",
-      "change1h": 19.6,
-      "change24h": 8.3,
+      "change1h": 6.6,
+      "change24h": 8.2,
       "updates": [
+        {
+          "ts": 1796841000,
+          "playing": 8138,
+          "before": 7069,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796787000,
           "playing": 3696,
@@ -180,13 +187,6 @@
           "before": null,
           "after": null,
           "pct": null
-        },
-        {
-          "ts": 1796484600,
-          "playing": 5287,
-          "before": 4118,
-          "after": 5472,
-          "pct": 32.9
         }
       ]
     }
@@ -256,27 +256,6 @@
       "updated": "2026-11-27T19:39:03.909Z"
     },
     {
-      "id": 2099106020,
-      "productId": 3736314402,
-      "name": "Prank Master",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1007061750,
-        "name": "s00n Studios",
-        "deprecatedId": 10777028187
-      },
-      "displayName": "Prank Master",
-      "displayDescription": "Unlimited FAKE SPIDERS and WHOOPEE CUSHIONS (one every 45 seconds). Kids scream, teachers jump on desks... and yes, grown-ups can still catch you doing it.",
-      "displayIconImageAssetId": 121984273822251,
-      "created": "2026-11-26T01:24:18.596Z",
-      "updated": "2026-11-27T19:39:03.909Z"
-    },
-    {
       "id": 2100336055,
       "productId": 3736314234,
       "name": "Emote Pack",
@@ -298,12 +277,12 @@
       "updated": "2026-11-27T19:39:03.909Z"
     },
     {
-      "id": 2098888911,
-      "productId": 3735730989,
-      "name": "Skeleton Key",
+      "id": 2099106020,
+      "productId": 3736314402,
+      "name": "Prank Master",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 249,
+      "userBasePriceInRobux": 249,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -312,10 +291,10 @@
         "name": "s00n Studios",
         "deprecatedId": 10777028187
       },
-      "displayName": "Skeleton Key",
-      "displayDescription": "Start every school day with the school keys in your pocket. No janitor needed.",
-      "displayIconImageAssetId": 127860571816016,
-      "created": "2026-11-24T14:54:19.931Z",
+      "displayName": "Prank Master",
+      "displayDescription": "Unlimited FAKE SPIDERS and WHOOPEE CUSHIONS (one every 45 seconds). Kids scream, teachers jump on desks... and yes, grown-ups can still catch you doing it.",
+      "displayIconImageAssetId": 121984273822251,
+      "created": "2026-11-26T01:24:18.596Z",
       "updated": "2026-11-27T19:39:03.909Z"
     },
     {
@@ -340,6 +319,27 @@
       "updated": "2026-12-05T06:25:58.768Z"
     },
     {
+      "id": 2098888911,
+      "productId": 3735730989,
+      "name": "Skeleton Key",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1007061750,
+        "name": "s00n Studios",
+        "deprecatedId": 10777028187
+      },
+      "displayName": "Skeleton Key",
+      "displayDescription": "Start every school day with the school keys in your pocket. No janitor needed.",
+      "displayIconImageAssetId": 127860571816016,
+      "created": "2026-11-24T14:54:19.931Z",
+      "updated": "2026-11-27T19:39:03.909Z"
+    },
+    {
       "id": 2100064944,
       "productId": 3735740189,
       "name": "Teacher's Pet",
@@ -358,48 +358,6 @@
       "displayDescription": "Grown-ups are much more likely to believe your excuses.",
       "displayIconImageAssetId": 75902793253289,
       "created": "2026-11-24T15:23:11.235Z",
-      "updated": "2026-11-27T19:39:03.909Z"
-    },
-    {
-      "id": 2098889969,
-      "productId": 3736314410,
-      "name": "Troublemaker Bundle",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1007061750,
-        "name": "s00n Studios",
-        "deprecatedId": 10777028187
-      },
-      "displayName": "Troublemaker Bundle",
-      "displayDescription": "Emote Pack + Chalk Trails + Prank Master in one - R$497 of stuff for R$349 (save 30%). Already own one of them? You still get all three.",
-      "displayIconImageAssetId": 86330153218580,
-      "created": "2026-11-26T01:24:19.912Z",
-      "updated": "2026-11-27T19:39:03.909Z"
-    },
-    {
-      "id": 2100016962,
-      "productId": 3735730976,
-      "name": "Fast Sneakers",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1007061750,
-        "name": "s00n Studios",
-        "deprecatedId": 10777028187
-      },
-      "displayName": "Fast Sneakers",
-      "displayDescription": "Walk and sprint 25% faster. Outrun teachers, guards and the cops!",
-      "displayIconImageAssetId": 128305598176542,
-      "created": "2026-11-24T14:54:17.045Z",
       "updated": "2026-11-27T19:39:03.909Z"
     },
     {
@@ -424,12 +382,12 @@
       "updated": "2026-12-06T19:05:12.41Z"
     },
     {
-      "id": 2099356936,
-      "productId": 3735730969,
-      "name": "Sneaky Shoes",
+      "id": 2098889969,
+      "productId": 3736314410,
+      "name": "Troublemaker Bundle",
       "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
+      "price": 349,
+      "userBasePriceInRobux": 349,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -438,10 +396,10 @@
         "name": "s00n Studios",
         "deprecatedId": 10777028187
       },
-      "displayName": "Sneaky Shoes",
-      "displayDescription": "Grown-ups notice you 40% slower and nobody hears you run. The ultimate sneaking pass.",
-      "displayIconImageAssetId": 86952287205067,
-      "created": "2026-11-24T14:54:15.793Z",
+      "displayName": "Troublemaker Bundle",
+      "displayDescription": "Emote Pack + Chalk Trails + Prank Master in one - R$497 of stuff for R$349 (save 30%). Already own one of them? You still get all three.",
+      "displayIconImageAssetId": 86330153218580,
+      "created": "2026-11-26T01:24:19.912Z",
       "updated": "2026-11-27T19:39:03.909Z"
     },
     {
@@ -464,6 +422,69 @@
       "displayIconImageAssetId": 126560655726562,
       "created": "2026-12-06T17:29:35.145Z",
       "updated": "2026-12-06T17:29:35.145Z"
+    },
+    {
+      "id": 2100016962,
+      "productId": 3735730976,
+      "name": "Fast Sneakers",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1007061750,
+        "name": "s00n Studios",
+        "deprecatedId": 10777028187
+      },
+      "displayName": "Fast Sneakers",
+      "displayDescription": "Walk and sprint 25% faster. Outrun teachers, guards and the cops!",
+      "displayIconImageAssetId": 128305598176542,
+      "created": "2026-11-24T14:54:17.045Z",
+      "updated": "2026-11-27T19:39:03.909Z"
+    },
+    {
+      "id": 2099356936,
+      "productId": 3735730969,
+      "name": "Sneaky Shoes",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1007061750,
+        "name": "s00n Studios",
+        "deprecatedId": 10777028187
+      },
+      "displayName": "Sneaky Shoes",
+      "displayDescription": "Grown-ups notice you 40% slower and nobody hears you run. The ultimate sneaking pass.",
+      "displayIconImageAssetId": 86952287205067,
+      "created": "2026-11-24T14:54:15.793Z",
+      "updated": "2026-11-27T19:39:03.909Z"
+    },
+    {
+      "id": 2098546961,
+      "productId": 3735740211,
+      "name": "Disguise Kit",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1007061750,
+        "name": "s00n Studios",
+        "deprecatedId": 10777028187
+      },
+      "displayName": "Disguise Kit",
+      "displayDescription": "Glasses and a fake mustache: truancy officers have a hard time recognising you in town.",
+      "displayIconImageAssetId": 110821806418421,
+      "created": "2026-11-24T15:23:15.264Z",
+      "updated": "2026-11-27T19:39:03.909Z"
     },
     {
       "id": 2098561133,
@@ -508,12 +529,12 @@
       "updated": "2026-11-27T19:39:03.909Z"
     },
     {
-      "id": 2098546961,
-      "productId": 3735740211,
-      "name": "Disguise Kit",
+      "id": 2110432229,
+      "productId": 3741237971,
+      "name": "Smartphone",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 349,
+      "userBasePriceInRobux": 349,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -522,11 +543,11 @@
         "name": "s00n Studios",
         "deprecatedId": 10777028187
       },
-      "displayName": "Disguise Kit",
-      "displayDescription": "Glasses and a fake mustache: truancy officers have a hard time recognising you in town.",
-      "displayIconImageAssetId": 110821806418421,
-      "created": "2026-11-24T15:23:15.264Z",
-      "updated": "2026-11-27T19:39:03.909Z"
+      "displayName": "Smartphone",
+      "displayDescription": "Your own phone at school! Map home, text your friends, prank-call the teacher once a day so she won't see you leave class, and take selfies. Careful: if a grown-up sees it, it gets taken away! (Chapter 1)",
+      "displayIconImageAssetId": 140688070531990,
+      "created": "2026-12-07T17:11:32.463Z",
+      "updated": "2026-12-07T17:11:32.463Z"
     },
     {
       "id": 2100472923,
@@ -569,6 +590,48 @@
       "displayIconImageAssetId": 105386682901793,
       "created": "2026-12-06T17:59:18.366Z",
       "updated": "2026-12-06T17:59:18.366Z"
+    },
+    {
+      "id": 2109482321,
+      "productId": 3740773707,
+      "name": "Desk Pet",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1007061750,
+        "name": "s00n Studios",
+        "deprecatedId": 10777028187
+      },
+      "displayName": "Desk Pet",
+      "displayDescription": "A cute hamster sits on your class desk every day - the whole class sees it. It hops and squeaks when a grown-up gets suspicious of you. Just for fun.",
+      "displayIconImageAssetId": 78636766467347,
+      "created": "2026-12-06T19:05:55.449Z",
+      "updated": "2026-12-06T19:05:55.449Z"
+    },
+    {
+      "id": 2099106019,
+      "productId": 3736314390,
+      "name": "Chalk Trails",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1007061750,
+        "name": "s00n Studios",
+        "deprecatedId": 10777028187
+      },
+      "displayName": "Chalk Trails",
+      "displayDescription": "Leave a trail of colour wherever you run: Rainbow Chalk, Paper Confetti or Gold Glitter. Switch them in the EMOTES menu. Pure style - everyone sees it!",
+      "displayIconImageAssetId": 72500256483319,
+      "created": "2026-11-26T01:24:17.178Z",
+      "updated": "2026-11-27T19:39:03.909Z"
     },
     {
       "id": 2108865197,
@@ -634,69 +697,6 @@
       "updated": "2026-12-03T17:42:05.936Z"
     },
     {
-      "id": 2099106019,
-      "productId": 3736314390,
-      "name": "Chalk Trails",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1007061750,
-        "name": "s00n Studios",
-        "deprecatedId": 10777028187
-      },
-      "displayName": "Chalk Trails",
-      "displayDescription": "Leave a trail of colour wherever you run: Rainbow Chalk, Paper Confetti or Gold Glitter. Switch them in the EMOTES menu. Pure style - everyone sees it!",
-      "displayIconImageAssetId": 72500256483319,
-      "created": "2026-11-26T01:24:17.178Z",
-      "updated": "2026-11-27T19:39:03.909Z"
-    },
-    {
-      "id": 2110432229,
-      "productId": 3741237971,
-      "name": "Smartphone",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1007061750,
-        "name": "s00n Studios",
-        "deprecatedId": 10777028187
-      },
-      "displayName": "Smartphone",
-      "displayDescription": "Your own phone at school! Map home, text your friends, prank-call the teacher once a day so she won't see you leave class, and take selfies. Careful: if a grown-up sees it, it gets taken away! (Chapter 1)",
-      "displayIconImageAssetId": 140688070531990,
-      "created": "2026-12-07T17:11:32.463Z",
-      "updated": "2026-12-07T17:11:32.463Z"
-    },
-    {
-      "id": 2109482321,
-      "productId": 3740773707,
-      "name": "Desk Pet",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1007061750,
-        "name": "s00n Studios",
-        "deprecatedId": 10777028187
-      },
-      "displayName": "Desk Pet",
-      "displayDescription": "A cute hamster sits on your class desk every day - the whole class sees it. It hops and squeaks when a grown-up gets suspicious of you. Just for fun.",
-      "displayIconImageAssetId": 78636766467347,
-      "created": "2026-12-06T19:05:55.449Z",
-      "updated": "2026-12-06T19:05:55.449Z"
-    },
-    {
       "id": 2098276979,
       "productId": 3735730996,
       "name": "Rich Kid",
@@ -737,6 +737,27 @@
       "displayIconImageAssetId": 101317914501205,
       "created": "2026-12-06T19:05:54.293Z",
       "updated": "2026-12-06T19:05:54.293Z"
+    },
+    {
+      "id": 2110659313,
+      "productId": 3740743141,
+      "name": "Golden Desk",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1007061750,
+        "name": "s00n Studios",
+        "deprecatedId": 10777028187
+      },
+      "displayName": "Golden Desk",
+      "displayDescription": "Rule the classroom: a solid GOLD desk and a royal throne with a crown. The flex of the school. Includes Pick Your Desk.",
+      "displayIconImageAssetId": 96874368378538,
+      "created": "2026-12-06T17:59:19.724Z",
+      "updated": "2026-12-06T17:59:19.724Z"
     },
     {
       "id": 2100121060,
@@ -781,6 +802,27 @@
       "updated": "2026-11-27T19:39:03.909Z"
     },
     {
+      "id": 2111079321,
+      "productId": 3740791465,
+      "name": "Desk Cat",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1007061750,
+        "name": "s00n Studios",
+        "deprecatedId": 10777028187
+      },
+      "displayName": "Desk Cat",
+      "displayDescription": "A fluffy cat sits on your class desk - it stretches and hops when grown-ups get suspicious. Looks only, no gameplay advantage. Replaces the hamster if you have both.",
+      "displayIconImageAssetId": 110160076024368,
+      "created": "2026-12-06T19:42:13.4Z",
+      "updated": "2026-12-06T19:42:13.4Z"
+    },
+    {
       "id": 2099809075,
       "productId": 3736880095,
       "name": "Escape Artist Class",
@@ -802,12 +844,12 @@
       "updated": "2026-11-27T08:17:23.697Z"
     },
     {
-      "id": 2111079321,
-      "productId": 3740791465,
-      "name": "Desk Cat",
+      "id": 2104857948,
+      "productId": 3740791489,
+      "name": "Festive Pet Hat",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 49,
+      "userBasePriceInRobux": 49,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -816,11 +858,11 @@
         "name": "s00n Studios",
         "deprecatedId": 10777028187
       },
-      "displayName": "Desk Cat",
-      "displayDescription": "A fluffy cat sits on your class desk - it stretches and hops when grown-ups get suspicious. Looks only, no gameplay advantage. Replaces the hamster if you have both.",
-      "displayIconImageAssetId": 110160076024368,
-      "created": "2026-12-06T19:42:13.4Z",
-      "updated": "2026-12-06T19:42:13.4Z"
+      "displayName": "Festive Pet Hat",
+      "displayDescription": "CHRISTMAS ONLY! A Santa hat for your desk pet (hamster, cat or dragon) - forever. You need a desk pet to see it. Looks only.",
+      "displayIconImageAssetId": 107425248513400,
+      "created": "2026-12-06T19:42:16.302Z",
+      "updated": "2026-12-06T19:42:16.302Z"
     },
     {
       "id": 2105358700,
@@ -865,12 +907,12 @@
       "updated": "2026-12-06T19:42:14.884Z"
     },
     {
-      "id": 2110659313,
-      "productId": 3740743141,
-      "name": "Golden Desk",
+      "id": 2099089168,
+      "productId": 3736880080,
+      "name": "Class Clown Class",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -879,11 +921,11 @@
         "name": "s00n Studios",
         "deprecatedId": 10777028187
       },
-      "displayName": "Golden Desk",
-      "displayDescription": "Rule the classroom: a solid GOLD desk and a royal throne with a crown. The flex of the school. Includes Pick Your Desk.",
-      "displayIconImageAssetId": 96874368378538,
-      "created": "2026-12-06T17:59:19.724Z",
-      "updated": "2026-12-06T17:59:19.724Z"
+      "displayName": "Class Clown Class",
+      "displayDescription": "Unlock the CLASS CLOWN class forever: +20% bucket list points.",
+      "displayIconImageAssetId": 103862207430795,
+      "created": "2026-11-27T08:17:21.638Z",
+      "updated": "2026-11-27T08:17:21.638Z"
     },
     {
       "id": 2108975344,
@@ -928,27 +970,6 @@
       "updated": "2026-12-03T17:42:07.207Z"
     },
     {
-      "id": 2104857948,
-      "productId": 3740791489,
-      "name": "Festive Pet Hat",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1007061750,
-        "name": "s00n Studios",
-        "deprecatedId": 10777028187
-      },
-      "displayName": "Festive Pet Hat",
-      "displayDescription": "CHRISTMAS ONLY! A Santa hat for your desk pet (hamster, cat or dragon) - forever. You need a desk pet to see it. Looks only.",
-      "displayIconImageAssetId": 107425248513400,
-      "created": "2026-12-06T19:42:16.302Z",
-      "updated": "2026-12-06T19:42:16.302Z"
-    },
-    {
       "id": 2098854099,
       "productId": 3736372387,
       "name": "2x Cash",
@@ -991,9 +1012,30 @@
       "updated": "2026-11-27T19:39:03.909Z"
     },
     {
-      "id": 2099089168,
-      "productId": 3736880080,
-      "name": "Class Clown Class",
+      "id": 2114688299,
+      "productId": 3741309101,
+      "name": "Flip Phone",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1007061750,
+        "name": "s00n Studios",
+        "deprecatedId": 10777028187
+      },
+      "displayName": "Flip Phone",
+      "displayDescription": "A retro flip phone: map home, text friends, selfies. No prank calls (that's the Smartphone). Grown-ups who SEE it take it away!",
+      "displayIconImageAssetId": 123578776055835,
+      "created": "2026-12-07T20:54:47.003Z",
+      "updated": "2026-12-07T20:54:47.003Z"
+    },
+    {
+      "id": 2109093442,
+      "productId": 3741260672,
+      "name": "Quick Hide",
       "isForSale": true,
       "price": 79,
       "userBasePriceInRobux": 79,
@@ -1005,11 +1047,11 @@
         "name": "s00n Studios",
         "deprecatedId": 10777028187
       },
-      "displayName": "Class Clown Class",
-      "displayDescription": "Unlock the CLASS CLOWN class forever: +20% bucket list points.",
-      "displayIconImageAssetId": 103862207430795,
-      "created": "2026-11-27T08:17:21.638Z",
-      "updated": "2026-11-27T08:17:21.638Z"
+      "displayName": "Quick Hide",
+      "displayDescription": "Needs the Smartphone: grown-ups need twice as long to spot your phone, and it's back in 10 seconds after a bust.",
+      "displayIconImageAssetId": 84254388760722,
+      "created": "2026-12-07T18:23:55.105Z",
+      "updated": "2026-12-07T18:23:55.105Z"
     },
     {
       "id": 2107506337,
@@ -1096,27 +1138,6 @@
       "updated": "2026-12-07T21:29:50.206Z"
     },
     {
-      "id": 2114688299,
-      "productId": 3741309101,
-      "name": "Flip Phone",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1007061750,
-        "name": "s00n Studios",
-        "deprecatedId": 10777028187
-      },
-      "displayName": "Flip Phone",
-      "displayDescription": "A retro flip phone: map home, text friends, selfies. No prank calls (that's the Smartphone). Grown-ups who SEE it take it away!",
-      "displayIconImageAssetId": 123578776055835,
-      "created": "2026-12-07T20:54:47.003Z",
-      "updated": "2026-12-07T20:54:47.003Z"
-    },
-    {
       "id": 2113438295,
       "productId": 3741293193,
       "name": "Pro Phone",
@@ -1178,27 +1199,6 @@
       "displayIconImageAssetId": 132888128709720,
       "created": "2026-12-07T18:24:24.684Z",
       "updated": "2026-12-07T18:24:24.684Z"
-    },
-    {
-      "id": 2109093442,
-      "productId": 3741260672,
-      "name": "Quick Hide",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1007061750,
-        "name": "s00n Studios",
-        "deprecatedId": 10777028187
-      },
-      "displayName": "Quick Hide",
-      "displayDescription": "Needs the Smartphone: grown-ups need twice as long to spot your phone, and it's back in 10 seconds after a bust.",
-      "displayIconImageAssetId": 84254388760722,
-      "created": "2026-12-07T18:23:55.105Z",
-      "updated": "2026-12-07T18:23:55.105Z"
     },
     {
       "id": 2110134394,
@@ -1352,27 +1352,6 @@
         "updated": "2026-11-27T19:39:03.909Z"
       },
       {
-        "id": 2099106020,
-        "productId": 3736314402,
-        "name": "Prank Master",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1007061750,
-          "name": "s00n Studios",
-          "deprecatedId": 10777028187
-        },
-        "displayName": "Prank Master",
-        "displayDescription": "Unlimited FAKE SPIDERS and WHOOPEE CUSHIONS (one every 45 seconds). Kids scream, teachers jump on desks... and yes, grown-ups can still catch you doing it.",
-        "displayIconImageAssetId": 121984273822251,
-        "created": "2026-11-26T01:24:18.596Z",
-        "updated": "2026-11-27T19:39:03.909Z"
-      },
-      {
         "id": 2100336055,
         "productId": 3736314234,
         "name": "Emote Pack",
@@ -1394,12 +1373,12 @@
         "updated": "2026-11-27T19:39:03.909Z"
       },
       {
-        "id": 2098888911,
-        "productId": 3735730989,
-        "name": "Skeleton Key",
+        "id": 2099106020,
+        "productId": 3736314402,
+        "name": "Prank Master",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 249,
+        "userBasePriceInRobux": 249,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1408,10 +1387,10 @@
           "name": "s00n Studios",
           "deprecatedId": 10777028187
         },
-        "displayName": "Skeleton Key",
-        "displayDescription": "Start every school day with the school keys in your pocket. No janitor needed.",
-        "displayIconImageAssetId": 127860571816016,
-        "created": "2026-11-24T14:54:19.931Z",
+        "displayName": "Prank Master",
+        "displayDescription": "Unlimited FAKE SPIDERS and WHOOPEE CUSHIONS (one every 45 seconds). Kids scream, teachers jump on desks... and yes, grown-ups can still catch you doing it.",
+        "displayIconImageAssetId": 121984273822251,
+        "created": "2026-11-26T01:24:18.596Z",
         "updated": "2026-11-27T19:39:03.909Z"
       },
       {
@@ -1436,6 +1415,27 @@
         "updated": "2026-12-05T06:25:58.768Z"
       },
       {
+        "id": 2098888911,
+        "productId": 3735730989,
+        "name": "Skeleton Key",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1007061750,
+          "name": "s00n Studios",
+          "deprecatedId": 10777028187
+        },
+        "displayName": "Skeleton Key",
+        "displayDescription": "Start every school day with the school keys in your pocket. No janitor needed.",
+        "displayIconImageAssetId": 127860571816016,
+        "created": "2026-11-24T14:54:19.931Z",
+        "updated": "2026-11-27T19:39:03.909Z"
+      },
+      {
         "id": 2100064944,
         "productId": 3735740189,
         "name": "Teacher's Pet",
@@ -1454,48 +1454,6 @@
         "displayDescription": "Grown-ups are much more likely to believe your excuses.",
         "displayIconImageAssetId": 75902793253289,
         "created": "2026-11-24T15:23:11.235Z",
-        "updated": "2026-11-27T19:39:03.909Z"
-      },
-      {
-        "id": 2098889969,
-        "productId": 3736314410,
-        "name": "Troublemaker Bundle",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1007061750,
-          "name": "s00n Studios",
-          "deprecatedId": 10777028187
-        },
-        "displayName": "Troublemaker Bundle",
-        "displayDescription": "Emote Pack + Chalk Trails + Prank Master in one - R$497 of stuff for R$349 (save 30%). Already own one of them? You still get all three.",
-        "displayIconImageAssetId": 86330153218580,
-        "created": "2026-11-26T01:24:19.912Z",
-        "updated": "2026-11-27T19:39:03.909Z"
-      },
-      {
-        "id": 2100016962,
-        "productId": 3735730976,
-        "name": "Fast Sneakers",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1007061750,
-          "name": "s00n Studios",
-          "deprecatedId": 10777028187
-        },
-        "displayName": "Fast Sneakers",
-        "displayDescription": "Walk and sprint 25% faster. Outrun teachers, guards and the cops!",
-        "displayIconImageAssetId": 128305598176542,
-        "created": "2026-11-24T14:54:17.045Z",
         "updated": "2026-11-27T19:39:03.909Z"
       },
       {
@@ -1520,12 +1478,12 @@
         "updated": "2026-12-06T19:05:12.41Z"
       },
       {
-        "id": 2099356936,
-        "productId": 3735730969,
-        "name": "Sneaky Shoes",
+        "id": 2098889969,
+        "productId": 3736314410,
+        "name": "Troublemaker Bundle",
         "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
+        "price": 349,
+        "userBasePriceInRobux": 349,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1534,10 +1492,10 @@
           "name": "s00n Studios",
           "deprecatedId": 10777028187
         },
-        "displayName": "Sneaky Shoes",
-        "displayDescription": "Grown-ups notice you 40% slower and nobody hears you run. The ultimate sneaking pass.",
-        "displayIconImageAssetId": 86952287205067,
-        "created": "2026-11-24T14:54:15.793Z",
+        "displayName": "Troublemaker Bundle",
+        "displayDescription": "Emote Pack + Chalk Trails + Prank Master in one - R$497 of stuff for R$349 (save 30%). Already own one of them? You still get all three.",
+        "displayIconImageAssetId": 86330153218580,
+        "created": "2026-11-26T01:24:19.912Z",
         "updated": "2026-11-27T19:39:03.909Z"
       },
       {
@@ -1560,6 +1518,69 @@
         "displayIconImageAssetId": 126560655726562,
         "created": "2026-12-06T17:29:35.145Z",
         "updated": "2026-12-06T17:29:35.145Z"
+      },
+      {
+        "id": 2100016962,
+        "productId": 3735730976,
+        "name": "Fast Sneakers",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1007061750,
+          "name": "s00n Studios",
+          "deprecatedId": 10777028187
+        },
+        "displayName": "Fast Sneakers",
+        "displayDescription": "Walk and sprint 25% faster. Outrun teachers, guards and the cops!",
+        "displayIconImageAssetId": 128305598176542,
+        "created": "2026-11-24T14:54:17.045Z",
+        "updated": "2026-11-27T19:39:03.909Z"
+      },
+      {
+        "id": 2099356936,
+        "productId": 3735730969,
+        "name": "Sneaky Shoes",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1007061750,
+          "name": "s00n Studios",
+          "deprecatedId": 10777028187
+        },
+        "displayName": "Sneaky Shoes",
+        "displayDescription": "Grown-ups notice you 40% slower and nobody hears you run. The ultimate sneaking pass.",
+        "displayIconImageAssetId": 86952287205067,
+        "created": "2026-11-24T14:54:15.793Z",
+        "updated": "2026-11-27T19:39:03.909Z"
+      },
+      {
+        "id": 2098546961,
+        "productId": 3735740211,
+        "name": "Disguise Kit",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1007061750,
+          "name": "s00n Studios",
+          "deprecatedId": 10777028187
+        },
+        "displayName": "Disguise Kit",
+        "displayDescription": "Glasses and a fake mustache: truancy officers have a hard time recognising you in town.",
+        "displayIconImageAssetId": 110821806418421,
+        "created": "2026-11-24T15:23:15.264Z",
+        "updated": "2026-11-27T19:39:03.909Z"
       },
       {
         "id": 2098561133,
@@ -1604,12 +1625,12 @@
         "updated": "2026-11-27T19:39:03.909Z"
       },
       {
-        "id": 2098546961,
-        "productId": 3735740211,
-        "name": "Disguise Kit",
+        "id": 2110432229,
+        "productId": 3741237971,
+        "name": "Smartphone",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 349,
+        "userBasePriceInRobux": 349,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1618,11 +1639,11 @@
           "name": "s00n Studios",
           "deprecatedId": 10777028187
         },
-        "displayName": "Disguise Kit",
-        "displayDescription": "Glasses and a fake mustache: truancy officers have a hard time recognising you in town.",
-        "displayIconImageAssetId": 110821806418421,
-        "created": "2026-11-24T15:23:15.264Z",
-        "updated": "2026-11-27T19:39:03.909Z"
+        "displayName": "Smartphone",
+        "displayDescription": "Your own phone at school! Map home, text your friends, prank-call the teacher once a day so she won't see you leave class, and take selfies. Careful: if a grown-up sees it, it gets taken away! (Chapter 1)",
+        "displayIconImageAssetId": 140688070531990,
+        "created": "2026-12-07T17:11:32.463Z",
+        "updated": "2026-12-07T17:11:32.463Z"
       },
       {
         "id": 2100472923,
@@ -1665,6 +1686,48 @@
         "displayIconImageAssetId": 105386682901793,
         "created": "2026-12-06T17:59:18.366Z",
         "updated": "2026-12-06T17:59:18.366Z"
+      },
+      {
+        "id": 2109482321,
+        "productId": 3740773707,
+        "name": "Desk Pet",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1007061750,
+          "name": "s00n Studios",
+          "deprecatedId": 10777028187
+        },
+        "displayName": "Desk Pet",
+        "displayDescription": "A cute hamster sits on your class desk every day - the whole class sees it. It hops and squeaks when a grown-up gets suspicious of you. Just for fun.",
+        "displayIconImageAssetId": 78636766467347,
+        "created": "2026-12-06T19:05:55.449Z",
+        "updated": "2026-12-06T19:05:55.449Z"
+      },
+      {
+        "id": 2099106019,
+        "productId": 3736314390,
+        "name": "Chalk Trails",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1007061750,
+          "name": "s00n Studios",
+          "deprecatedId": 10777028187
+        },
+        "displayName": "Chalk Trails",
+        "displayDescription": "Leave a trail of colour wherever you run: Rainbow Chalk, Paper Confetti or Gold Glitter. Switch them in the EMOTES menu. Pure style - everyone sees it!",
+        "displayIconImageAssetId": 72500256483319,
+        "created": "2026-11-26T01:24:17.178Z",
+        "updated": "2026-11-27T19:39:03.909Z"
       },
       {
         "id": 2108865197,
@@ -1730,69 +1793,6 @@
         "updated": "2026-12-03T17:42:05.936Z"
       },
       {
-        "id": 2099106019,
-        "productId": 3736314390,
-        "name": "Chalk Trails",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1007061750,
-          "name": "s00n Studios",
-          "deprecatedId": 10777028187
-        },
-        "displayName": "Chalk Trails",
-        "displayDescription": "Leave a trail of colour wherever you run: Rainbow Chalk, Paper Confetti or Gold Glitter. Switch them in the EMOTES menu. Pure style - everyone sees it!",
-        "displayIconImageAssetId": 72500256483319,
-        "created": "2026-11-26T01:24:17.178Z",
-        "updated": "2026-11-27T19:39:03.909Z"
-      },
-      {
-        "id": 2110432229,
-        "productId": 3741237971,
-        "name": "Smartphone",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1007061750,
-          "name": "s00n Studios",
-          "deprecatedId": 10777028187
-        },
-        "displayName": "Smartphone",
-        "displayDescription": "Your own phone at school! Map home, text your friends, prank-call the teacher once a day so she won't see you leave class, and take selfies. Careful: if a grown-up sees it, it gets taken away! (Chapter 1)",
-        "displayIconImageAssetId": 140688070531990,
-        "created": "2026-12-07T17:11:32.463Z",
-        "updated": "2026-12-07T17:11:32.463Z"
-      },
-      {
-        "id": 2109482321,
-        "productId": 3740773707,
-        "name": "Desk Pet",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1007061750,
-          "name": "s00n Studios",
-          "deprecatedId": 10777028187
-        },
-        "displayName": "Desk Pet",
-        "displayDescription": "A cute hamster sits on your class desk every day - the whole class sees it. It hops and squeaks when a grown-up gets suspicious of you. Just for fun.",
-        "displayIconImageAssetId": 78636766467347,
-        "created": "2026-12-06T19:05:55.449Z",
-        "updated": "2026-12-06T19:05:55.449Z"
-      },
-      {
         "id": 2098276979,
         "productId": 3735730996,
         "name": "Rich Kid",
@@ -1833,6 +1833,27 @@
         "displayIconImageAssetId": 101317914501205,
         "created": "2026-12-06T19:05:54.293Z",
         "updated": "2026-12-06T19:05:54.293Z"
+      },
+      {
+        "id": 2110659313,
+        "productId": 3740743141,
+        "name": "Golden Desk",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1007061750,
+          "name": "s00n Studios",
+          "deprecatedId": 10777028187
+        },
+        "displayName": "Golden Desk",
+        "displayDescription": "Rule the classroom: a solid GOLD desk and a royal throne with a crown. The flex of the school. Includes Pick Your Desk.",
+        "displayIconImageAssetId": 96874368378538,
+        "created": "2026-12-06T17:59:19.724Z",
+        "updated": "2026-12-06T17:59:19.724Z"
       },
       {
         "id": 2100121060,
@@ -1877,6 +1898,27 @@
         "updated": "2026-11-27T19:39:03.909Z"
       },
       {
+        "id": 2111079321,
+        "productId": 3740791465,
+        "name": "Desk Cat",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1007061750,
+          "name": "s00n Studios",
+          "deprecatedId": 10777028187
+        },
+        "displayName": "Desk Cat",
+        "displayDescription": "A fluffy cat sits on your class desk - it stretches and hops when grown-ups get suspicious. Looks only, no gameplay advantage. Replaces the hamster if you have both.",
+        "displayIconImageAssetId": 110160076024368,
+        "created": "2026-12-06T19:42:13.4Z",
+        "updated": "2026-12-06T19:42:13.4Z"
+      },
+      {
         "id": 2099809075,
         "productId": 3736880095,
         "name": "Escape Artist Class",
@@ -1898,12 +1940,12 @@
         "updated": "2026-11-27T08:17:23.697Z"
       },
       {
-        "id": 2111079321,
-        "productId": 3740791465,
-        "name": "Desk Cat",
+        "id": 2104857948,
+        "productId": 3740791489,
+        "name": "Festive Pet Hat",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 49,
+        "userBasePriceInRobux": 49,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1912,11 +1954,11 @@
           "name": "s00n Studios",
           "deprecatedId": 10777028187
         },
-        "displayName": "Desk Cat",
-        "displayDescription": "A fluffy cat sits on your class desk - it stretches and hops when grown-ups get suspicious. Looks only, no gameplay advantage. Replaces the hamster if you have both.",
-        "displayIconImageAssetId": 110160076024368,
-        "created": "2026-12-06T19:42:13.4Z",
-        "updated": "2026-12-06T19:42:13.4Z"
+        "displayName": "Festive Pet Hat",
+        "displayDescription": "CHRISTMAS ONLY! A Santa hat for your desk pet (hamster, cat or dragon) - forever. You need a desk pet to see it. Looks only.",
+        "displayIconImageAssetId": 107425248513400,
+        "created": "2026-12-06T19:42:16.302Z",
+        "updated": "2026-12-06T19:42:16.302Z"
       },
       {
         "id": 2105358700,
@@ -1961,12 +2003,12 @@
         "updated": "2026-12-06T19:42:14.884Z"
       },
       {
-        "id": 2110659313,
-        "productId": 3740743141,
-        "name": "Golden Desk",
+        "id": 2099089168,
+        "productId": 3736880080,
+        "name": "Class Clown Class",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1975,11 +2017,11 @@
           "name": "s00n Studios",
           "deprecatedId": 10777028187
         },
-        "displayName": "Golden Desk",
-        "displayDescription": "Rule the classroom: a solid GOLD desk and a royal throne with a crown. The flex of the school. Includes Pick Your Desk.",
-        "displayIconImageAssetId": 96874368378538,
-        "created": "2026-12-06T17:59:19.724Z",
-        "updated": "2026-12-06T17:59:19.724Z"
+        "displayName": "Class Clown Class",
+        "displayDescription": "Unlock the CLASS CLOWN class forever: +20% bucket list points.",
+        "displayIconImageAssetId": 103862207430795,
+        "created": "2026-11-27T08:17:21.638Z",
+        "updated": "2026-11-27T08:17:21.638Z"
       },
       {
         "id": 2108975344,
@@ -2024,27 +2066,6 @@
         "updated": "2026-12-03T17:42:07.207Z"
       },
       {
-        "id": 2104857948,
-        "productId": 3740791489,
-        "name": "Festive Pet Hat",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1007061750,
-          "name": "s00n Studios",
-          "deprecatedId": 10777028187
-        },
-        "displayName": "Festive Pet Hat",
-        "displayDescription": "CHRISTMAS ONLY! A Santa hat for your desk pet (hamster, cat or dragon) - forever. You need a desk pet to see it. Looks only.",
-        "displayIconImageAssetId": 107425248513400,
-        "created": "2026-12-06T19:42:16.302Z",
-        "updated": "2026-12-06T19:42:16.302Z"
-      },
-      {
         "id": 2098854099,
         "productId": 3736372387,
         "name": "2x Cash",
@@ -2087,9 +2108,30 @@
         "updated": "2026-11-27T19:39:03.909Z"
       },
       {
-        "id": 2099089168,
-        "productId": 3736880080,
-        "name": "Class Clown Class",
+        "id": 2114688299,
+        "productId": 3741309101,
+        "name": "Flip Phone",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1007061750,
+          "name": "s00n Studios",
+          "deprecatedId": 10777028187
+        },
+        "displayName": "Flip Phone",
+        "displayDescription": "A retro flip phone: map home, text friends, selfies. No prank calls (that's the Smartphone). Grown-ups who SEE it take it away!",
+        "displayIconImageAssetId": 123578776055835,
+        "created": "2026-12-07T20:54:47.003Z",
+        "updated": "2026-12-07T20:54:47.003Z"
+      },
+      {
+        "id": 2109093442,
+        "productId": 3741260672,
+        "name": "Quick Hide",
         "isForSale": true,
         "price": 79,
         "userBasePriceInRobux": 79,
@@ -2101,11 +2143,11 @@
           "name": "s00n Studios",
           "deprecatedId": 10777028187
         },
-        "displayName": "Class Clown Class",
-        "displayDescription": "Unlock the CLASS CLOWN class forever: +20% bucket list points.",
-        "displayIconImageAssetId": 103862207430795,
-        "created": "2026-11-27T08:17:21.638Z",
-        "updated": "2026-11-27T08:17:21.638Z"
+        "displayName": "Quick Hide",
+        "displayDescription": "Needs the Smartphone: grown-ups need twice as long to spot your phone, and it's back in 10 seconds after a bust.",
+        "displayIconImageAssetId": 84254388760722,
+        "created": "2026-12-07T18:23:55.105Z",
+        "updated": "2026-12-07T18:23:55.105Z"
       },
       {
         "id": 2107506337,
@@ -2192,27 +2234,6 @@
         "updated": "2026-12-07T21:29:50.206Z"
       },
       {
-        "id": 2114688299,
-        "productId": 3741309101,
-        "name": "Flip Phone",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1007061750,
-          "name": "s00n Studios",
-          "deprecatedId": 10777028187
-        },
-        "displayName": "Flip Phone",
-        "displayDescription": "A retro flip phone: map home, text friends, selfies. No prank calls (that's the Smartphone). Grown-ups who SEE it take it away!",
-        "displayIconImageAssetId": 123578776055835,
-        "created": "2026-12-07T20:54:47.003Z",
-        "updated": "2026-12-07T20:54:47.003Z"
-      },
-      {
         "id": 2113438295,
         "productId": 3741293193,
         "name": "Pro Phone",
@@ -2274,27 +2295,6 @@
         "displayIconImageAssetId": 132888128709720,
         "created": "2026-12-07T18:24:24.684Z",
         "updated": "2026-12-07T18:24:24.684Z"
-      },
-      {
-        "id": 2109093442,
-        "productId": 3741260672,
-        "name": "Quick Hide",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1007061750,
-          "name": "s00n Studios",
-          "deprecatedId": 10777028187
-        },
-        "displayName": "Quick Hide",
-        "displayDescription": "Needs the Smartphone: grown-ups need twice as long to spot your phone, and it's back in 10 seconds after a bust.",
-        "displayIconImageAssetId": 84254388760722,
-        "created": "2026-12-07T18:23:55.105Z",
-        "updated": "2026-12-07T18:23:55.105Z"
       },
       {
         "id": 2110134394,

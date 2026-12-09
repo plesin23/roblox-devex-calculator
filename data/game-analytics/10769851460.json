@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10769851460,
-  "checked_at": "2026-12-09T17:01:58Z",
+  "checked_at": "2026-12-09T18:36:31Z",
   "chart_entry": {
     "universe_id": 10769851460,
     "name": "[❄️LABS] Criminal Simulator 💰",
-    "playing": 28907,
+    "playing": 29599,
     "root_place_id": 83048653078891,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 16,
       "created": "2026-10-08T11:17:45.729Z",
       "updated": "2026-12-09T08:41:10.369Z",
-      "playing": 29903,
-      "visits": 62043451,
-      "favorites": 747778,
-      "likes": 139425,
-      "dislikes": 9686,
+      "playing": 29354,
+      "visits": 62183531,
+      "favorites": 749028,
+      "likes": 139623,
+      "dislikes": 9702,
       "likeRatio": 93.5,
       "peak": 46201,
       "peakAt": 1796583600,
@@ -44,7 +44,7 @@
         "lowUsd": 120023,
         "highUsd": 320062,
         "monthlyRobux": 52641753,
-        "avgPlaying": 24898,
+        "avgPlaying": 24667,
         "basis": "Top Earning chart",
         "earningRank": 69,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        32669,
-        32706,
-        32649,
         32239,
         31242,
         30054,
@@ -110,11 +107,14 @@
         28719,
         29326,
         29562,
-        29903
+        29903,
+        30042,
+        30255,
+        29704
       ],
       "url": "https://www.roblox.com/games/83048653078891",
-      "change1h": 2,
-      "change24h": -8.6,
+      "change1h": -2.3,
+      "change24h": -10.1,
       "updates": [
         {
           "ts": 1796805900,
@@ -275,27 +275,6 @@
       "updated": "2026-12-04T02:01:22.652Z"
     },
     {
-      "id": 2025482766,
-      "productId": 3717879566,
-      "name": "Balance Checker",
-      "isForSale": true,
-      "price": 50,
-      "userBasePriceInRobux": 50,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 206554150,
-        "name": "Pigged Out Studios",
-        "deprecatedId": 11794503947
-      },
-      "displayName": "Balance Checker",
-      "displayDescription": "Adds a Card Balance checker to your Card Swiper!",
-      "displayIconImageAssetId": 119019293205598,
-      "created": "2026-10-11T08:29:53.922Z",
-      "updated": "2026-10-23T12:50:29.788Z"
-    },
-    {
       "id": 2079416315,
       "productId": 3730347226,
       "name": "Pistol",
@@ -315,6 +294,27 @@
       "displayIconImageAssetId": 134298533580302,
       "created": "2026-11-11T07:57:06.382Z",
       "updated": "2026-11-13T23:51:20.608Z"
+    },
+    {
+      "id": 2025482766,
+      "productId": 3717879566,
+      "name": "Balance Checker",
+      "isForSale": true,
+      "price": 50,
+      "userBasePriceInRobux": 50,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 206554150,
+        "name": "Pigged Out Studios",
+        "deprecatedId": 11794503947
+      },
+      "displayName": "Balance Checker",
+      "displayDescription": "Adds a Card Balance checker to your Card Swiper!",
+      "displayIconImageAssetId": 119019293205598,
+      "created": "2026-10-11T08:29:53.922Z",
+      "updated": "2026-10-23T12:50:29.788Z"
     },
     {
       "id": 2025111044,
@@ -527,27 +527,6 @@
       "updated": "2026-10-13T01:34:45.885Z"
     },
     {
-      "id": 2096760975,
-      "productId": 3734085155,
-      "name": "PvP AK-47",
-      "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 206554150,
-        "name": "Pigged Out Studios",
-        "deprecatedId": 11794503947
-      },
-      "displayName": "PvP AK-47",
-      "displayDescription": "Unlocks the AK-47 for the PvP zone",
-      "displayIconImageAssetId": 132398220038270,
-      "created": "2026-11-21T06:24:42.451Z",
-      "updated": "2026-11-21T07:34:23.18Z"
-    },
-    {
       "id": 2026983074,
       "productId": 3718069558,
       "name": "Eye Sight",
@@ -588,6 +567,27 @@
       "displayIconImageAssetId": 111649761398951,
       "created": "2026-10-15T05:30:54.355Z",
       "updated": "2026-12-04T02:00:35.852Z"
+    },
+    {
+      "id": 2096760975,
+      "productId": 3734085155,
+      "name": "PvP AK-47",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 206554150,
+        "name": "Pigged Out Studios",
+        "deprecatedId": 11794503947
+      },
+      "displayName": "PvP AK-47",
+      "displayDescription": "Unlocks the AK-47 for the PvP zone",
+      "displayIconImageAssetId": 132398220038270,
+      "created": "2026-11-21T06:24:42.451Z",
+      "updated": "2026-11-21T07:34:23.18Z"
     },
     {
       "id": 2079314326,
@@ -762,27 +762,6 @@
         "updated": "2026-12-04T02:01:22.652Z"
       },
       {
-        "id": 2025482766,
-        "productId": 3717879566,
-        "name": "Balance Checker",
-        "isForSale": true,
-        "price": 50,
-        "userBasePriceInRobux": 50,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 206554150,
-          "name": "Pigged Out Studios",
-          "deprecatedId": 11794503947
-        },
-        "displayName": "Balance Checker",
-        "displayDescription": "Adds a Card Balance checker to your Card Swiper!",
-        "displayIconImageAssetId": 119019293205598,
-        "created": "2026-10-11T08:29:53.922Z",
-        "updated": "2026-10-23T12:50:29.788Z"
-      },
-      {
         "id": 2079416315,
         "productId": 3730347226,
         "name": "Pistol",
@@ -802,6 +781,27 @@
         "displayIconImageAssetId": 134298533580302,
         "created": "2026-11-11T07:57:06.382Z",
         "updated": "2026-11-13T23:51:20.608Z"
+      },
+      {
+        "id": 2025482766,
+        "productId": 3717879566,
+        "name": "Balance Checker",
+        "isForSale": true,
+        "price": 50,
+        "userBasePriceInRobux": 50,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 206554150,
+          "name": "Pigged Out Studios",
+          "deprecatedId": 11794503947
+        },
+        "displayName": "Balance Checker",
+        "displayDescription": "Adds a Card Balance checker to your Card Swiper!",
+        "displayIconImageAssetId": 119019293205598,
+        "created": "2026-10-11T08:29:53.922Z",
+        "updated": "2026-10-23T12:50:29.788Z"
       },
       {
         "id": 2025111044,
@@ -1014,27 +1014,6 @@
         "updated": "2026-10-13T01:34:45.885Z"
       },
       {
-        "id": 2096760975,
-        "productId": 3734085155,
-        "name": "PvP AK-47",
-        "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 206554150,
-          "name": "Pigged Out Studios",
-          "deprecatedId": 11794503947
-        },
-        "displayName": "PvP AK-47",
-        "displayDescription": "Unlocks the AK-47 for the PvP zone",
-        "displayIconImageAssetId": 132398220038270,
-        "created": "2026-11-21T06:24:42.451Z",
-        "updated": "2026-11-21T07:34:23.18Z"
-      },
-      {
         "id": 2026983074,
         "productId": 3718069558,
         "name": "Eye Sight",
@@ -1075,6 +1054,27 @@
         "displayIconImageAssetId": 111649761398951,
         "created": "2026-10-15T05:30:54.355Z",
         "updated": "2026-12-04T02:00:35.852Z"
+      },
+      {
+        "id": 2096760975,
+        "productId": 3734085155,
+        "name": "PvP AK-47",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 206554150,
+          "name": "Pigged Out Studios",
+          "deprecatedId": 11794503947
+        },
+        "displayName": "PvP AK-47",
+        "displayDescription": "Unlocks the AK-47 for the PvP zone",
+        "displayIconImageAssetId": 132398220038270,
+        "created": "2026-11-21T06:24:42.451Z",
+        "updated": "2026-11-21T07:34:23.18Z"
       },
       {
         "id": 2079314326,

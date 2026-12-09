@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774789440,
-  "checked_at": "2026-12-09T17:05:21Z",
+  "checked_at": "2026-12-09T18:39:55Z",
   "chart_entry": {
     "universe_id": 10774789440,
     "name": "[🎄]Don't Let Sheldon Be Late",
-    "playing": 1258,
+    "playing": 1435,
     "root_place_id": 94479384469367,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6e5cf43895354d258716368dbfa16180/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 75
+    "rank_change": -2,
+    "rank": 77
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6e5cf43895354d258716368dbfa16180/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-05T11:23:58.919Z",
-      "updated": "2026-12-09T07:37:24.204Z",
-      "playing": 1291,
-      "visits": 3611280,
-      "favorites": 45825,
-      "likes": 50431,
-      "dislikes": 2799,
+      "updated": "2026-12-09T18:34:00.905Z",
+      "playing": 1462,
+      "visits": 3624654,
+      "favorites": 45969,
+      "likes": 50550,
+      "dislikes": 2807,
       "likeRatio": 94.7,
       "peak": 5737,
       "peakAt": 1796502127,
@@ -44,7 +44,7 @@
         "lowUsd": 22268,
         "highUsd": 59381,
         "monthlyRobux": 9766571,
-        "avgPlaying": 1672,
+        "avgPlaying": 1664,
         "basis": "Top Earning chart",
         "earningRank": 325,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        1468,
-        1512,
-        1538,
         1608,
         1785,
         1816,
@@ -110,12 +107,22 @@
         1042,
         1197,
         1204,
-        1260
+        1260,
+        1332,
+        1355,
+        1441
       ],
       "url": "https://www.roblox.com/games/94479384469367",
-      "change1h": 7.9,
-      "change24h": -9.4,
+      "change1h": 6.6,
+      "change24h": -4.3,
       "updates": [
+        {
+          "ts": 1796838300,
+          "playing": 1372,
+          "before": 1131,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796796000,
           "playing": 1642,
@@ -178,13 +185,6 @@
           "before": 3799,
           "after": 5079,
           "pct": 33.7
-        },
-        {
-          "ts": 1796537700,
-          "playing": 3282,
-          "before": 4355,
-          "after": 2260,
-          "pct": -48.1
         }
       ]
     }
@@ -443,27 +443,6 @@
       "updated": "2026-11-28T10:51:42.115Z"
     },
     {
-      "id": 2101879466,
-      "productId": 3737650561,
-      "name": "Indian Moped",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 5389771360,
-        "name": "Sipnwhat",
-        "deprecatedId": 5389771360
-      },
-      "displayName": "Indian Moped",
-      "displayDescription": "Unlock The Indian Moped",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-29T21:11:05.28Z",
-      "updated": "2026-11-29T21:54:46.512Z"
-    },
-    {
       "id": 2089438452,
       "productId": 3731938906,
       "name": "Go Kart",
@@ -485,9 +464,9 @@
       "updated": "2026-12-06T06:15:46.436Z"
     },
     {
-      "id": 2075272090,
-      "productId": 3729588258,
-      "name": "George's Truck",
+      "id": 2101879466,
+      "productId": 3737650561,
+      "name": "Indian Moped",
       "isForSale": true,
       "price": 19,
       "userBasePriceInRobux": 19,
@@ -499,11 +478,11 @@
         "name": "Sipnwhat",
         "deprecatedId": 5389771360
       },
-      "displayName": "George's Truck",
-      "displayDescription": "Unlock George's Truck!",
+      "displayName": "Indian Moped",
+      "displayDescription": "Unlock The Indian Moped",
       "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-08T04:02:02.287Z",
-      "updated": "2026-11-08T04:02:14.937Z"
+      "created": "2026-11-29T21:11:05.28Z",
+      "updated": "2026-11-29T21:54:46.512Z"
     },
     {
       "id": 2103994311,
@@ -525,6 +504,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-01T05:11:25.367Z",
       "updated": "2026-12-01T05:17:26.805Z"
+    },
+    {
+      "id": 2075272090,
+      "productId": 3729588258,
+      "name": "George's Truck",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 5389771360,
+        "name": "Sipnwhat",
+        "deprecatedId": 5389771360
+      },
+      "displayName": "George's Truck",
+      "displayDescription": "Unlock George's Truck!",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-08T04:02:02.287Z",
+      "updated": "2026-11-08T04:02:14.937Z"
     },
     {
       "id": 2089130626,
@@ -1014,27 +1014,6 @@
         "updated": "2026-11-28T10:51:42.115Z"
       },
       {
-        "id": 2101879466,
-        "productId": 3737650561,
-        "name": "Indian Moped",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 5389771360,
-          "name": "Sipnwhat",
-          "deprecatedId": 5389771360
-        },
-        "displayName": "Indian Moped",
-        "displayDescription": "Unlock The Indian Moped",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-29T21:11:05.28Z",
-        "updated": "2026-11-29T21:54:46.512Z"
-      },
-      {
         "id": 2089438452,
         "productId": 3731938906,
         "name": "Go Kart",
@@ -1056,9 +1035,9 @@
         "updated": "2026-12-06T06:15:46.436Z"
       },
       {
-        "id": 2075272090,
-        "productId": 3729588258,
-        "name": "George's Truck",
+        "id": 2101879466,
+        "productId": 3737650561,
+        "name": "Indian Moped",
         "isForSale": true,
         "price": 19,
         "userBasePriceInRobux": 19,
@@ -1070,11 +1049,11 @@
           "name": "Sipnwhat",
           "deprecatedId": 5389771360
         },
-        "displayName": "George's Truck",
-        "displayDescription": "Unlock George's Truck!",
+        "displayName": "Indian Moped",
+        "displayDescription": "Unlock The Indian Moped",
         "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-08T04:02:02.287Z",
-        "updated": "2026-11-08T04:02:14.937Z"
+        "created": "2026-11-29T21:11:05.28Z",
+        "updated": "2026-11-29T21:54:46.512Z"
       },
       {
         "id": 2103994311,
@@ -1096,6 +1075,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-01T05:11:25.367Z",
         "updated": "2026-12-01T05:17:26.805Z"
+      },
+      {
+        "id": 2075272090,
+        "productId": 3729588258,
+        "name": "George's Truck",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 5389771360,
+          "name": "Sipnwhat",
+          "deprecatedId": 5389771360
+        },
+        "displayName": "George's Truck",
+        "displayDescription": "Unlock George's Truck!",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-08T04:02:02.287Z",
+        "updated": "2026-11-08T04:02:14.937Z"
       },
       {
         "id": 2089130626,

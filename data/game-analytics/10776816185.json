@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776816185,
-  "checked_at": "2026-12-09T17:01:21Z",
+  "checked_at": "2026-12-09T18:35:54Z",
   "chart_entry": {
     "universe_id": 10776816185,
     "name": "Road to Area 51",
-    "playing": 55792,
+    "playing": 57506,
     "root_place_id": 115862955981341,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cc6a63fbeb0cc2a3462e2447b2e195e9/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 4
+    "rank_change": 1,
+    "rank": 3
   },
   "robloxGame": null,
   "secondary": {
@@ -30,21 +30,21 @@
       "maxPlayers": 50,
       "created": "2026-11-15T05:36:08.169Z",
       "updated": "2026-12-09T15:19:44.678Z",
-      "playing": 55835,
-      "visits": 15932493,
-      "favorites": 62877,
-      "likes": 10921,
-      "dislikes": 749,
-      "likeRatio": 93.6,
-      "peak": 55835,
-      "peakAt": 1796835600,
+      "playing": 57460,
+      "visits": 16369333,
+      "favorites": 64612,
+      "likes": 11292,
+      "dislikes": 783,
+      "likeRatio": 93.5,
+      "peak": 57691,
+      "peakAt": 1796840100,
       "trackedSince": 1796236200,
       "estRevenue": {
         "monthlyUsd": 24968,
         "lowUsd": 9987,
         "highUsd": 62420,
         "monthlyRobux": 6570555,
-        "avgPlaying": 39145,
+        "avgPlaying": 39551,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        49131,
-        49006,
-        48801,
         47484,
         45456,
         43806,
@@ -112,18 +109,21 @@
         50767,
         52590,
         54255,
-        55835
+        55835,
+        57251,
+        57435,
+        57622
       ],
       "url": "https://www.roblox.com/games/115862955981341",
-      "change1h": 6.2,
-      "change24h": 16,
+      "change1h": 0.4,
+      "change24h": 17.7,
       "updates": [
         {
           "ts": 1796827500,
           "playing": 50228,
           "before": 41729,
-          "after": 52493,
-          "pct": 25.8
+          "after": 53575,
+          "pct": 28.4
         },
         {
           "ts": 1796763600,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2096791743,
-      "productId": 3734514331,
-      "name": "Pro Pack",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 51718762,
-        "name": "Road to Area 51",
-        "deprecatedId": 11980955093
-      },
-      "displayName": "Pro Pack",
-      "displayDescription": "Start every run with +$500, a pump shotgun, 32 shells, 2 first aid kits, 2 gas cans and extra ammo. Yours forever.",
-      "displayIconImageAssetId": 72032202888906,
-      "created": "2026-11-22T07:29:30.821Z",
-      "updated": "2026-12-01T05:31:38.454Z"
-    },
-    {
       "id": 2110960524,
       "productId": 3740282681,
       "name": "VIP",
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 98550476734202,
       "created": "2026-12-05T19:12:37.232Z",
       "updated": "2026-12-08T04:59:31.572Z"
+    },
+    {
+      "id": 2096791743,
+      "productId": 3734514331,
+      "name": "Pro Pack",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 51718762,
+        "name": "Road to Area 51",
+        "deprecatedId": 11980955093
+      },
+      "displayName": "Pro Pack",
+      "displayDescription": "Start every run with +$500, a pump shotgun, 32 shells, 2 first aid kits, 2 gas cans and extra ammo. Yours forever.",
+      "displayIconImageAssetId": 72032202888906,
+      "created": "2026-11-22T07:29:30.821Z",
+      "updated": "2026-12-01T05:31:38.454Z"
     },
     {
       "id": 2094005756,
@@ -365,27 +365,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2096791743,
-        "productId": 3734514331,
-        "name": "Pro Pack",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 51718762,
-          "name": "Road to Area 51",
-          "deprecatedId": 11980955093
-        },
-        "displayName": "Pro Pack",
-        "displayDescription": "Start every run with +$500, a pump shotgun, 32 shells, 2 first aid kits, 2 gas cans and extra ammo. Yours forever.",
-        "displayIconImageAssetId": 72032202888906,
-        "created": "2026-11-22T07:29:30.821Z",
-        "updated": "2026-12-01T05:31:38.454Z"
-      },
-      {
         "id": 2110960524,
         "productId": 3740282681,
         "name": "VIP",
@@ -405,6 +384,27 @@
         "displayIconImageAssetId": 98550476734202,
         "created": "2026-12-05T19:12:37.232Z",
         "updated": "2026-12-08T04:59:31.572Z"
+      },
+      {
+        "id": 2096791743,
+        "productId": 3734514331,
+        "name": "Pro Pack",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 51718762,
+          "name": "Road to Area 51",
+          "deprecatedId": 11980955093
+        },
+        "displayName": "Pro Pack",
+        "displayDescription": "Start every run with +$500, a pump shotgun, 32 shells, 2 first aid kits, 2 gas cans and extra ammo. Yours forever.",
+        "displayIconImageAssetId": 72032202888906,
+        "created": "2026-11-22T07:29:30.821Z",
+        "updated": "2026-12-01T05:31:38.454Z"
       },
       {
         "id": 2094005756,

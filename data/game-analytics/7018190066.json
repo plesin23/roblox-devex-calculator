@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 7018190066,
-  "checked_at": "2026-12-09T17:02:05Z",
+  "checked_at": "2026-12-09T18:36:36Z",
   "chart_entry": {
     "universe_id": 7018190066,
     "name": "Dead Rails ",
-    "playing": 25582,
+    "playing": 28170,
     "root_place_id": 116495829188952,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-692c33a69a3a4b6a4a372ea763731a66/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 84
   },
   "robloxGame": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 16,
       "created": "2025-01-01T18:35:30.213Z",
       "updated": "2026-11-26T19:56:46.632Z",
-      "playing": 28089,
-      "visits": 6700562685,
-      "favorites": 6222766,
-      "likes": 3377355,
-      "dislikes": 272855,
+      "playing": 28153,
+      "visits": 6700710430,
+      "favorites": 6222883,
+      "likes": 3377415,
+      "dislikes": 272854,
       "likeRatio": 92.5,
       "peak": 36948,
       "peakAt": 1795887900,
@@ -44,7 +44,7 @@
         "lowUsd": 43643,
         "highUsd": 116381,
         "monthlyRobux": 19141543,
-        "avgPlaying": 22247,
+        "avgPlaying": 22184,
         "basis": "Top Earning chart",
         "earningRank": 175,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        28477,
-        28440,
-        28098,
         27470,
         26977,
         26654,
@@ -110,11 +107,14 @@
         26049,
         26970,
         27397,
-        28029
+        28029,
+        28524,
+        28374,
+        28347
       ],
       "url": "https://www.roblox.com/games/116495829188952",
-      "change1h": 4.1,
-      "change24h": -0.1,
+      "change1h": -1.3,
+      "change24h": 0.2,
       "updates": [
         {
           "ts": 1795723200,
@@ -133,8 +133,180 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 1654583610,
+      "productId": 3501256473,
+      "name": "Tommy Gun",
+      "isForSale": true,
+      "price": 175,
+      "userBasePriceInRobux": 175,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 11867394,
+        "name": "RCM Games",
+        "deprecatedId": 2803330802
+      },
+      "displayName": "Tommy Gun",
+      "displayDescription": "Will spawn a Tommy Gun + ammo for the player when they start.",
+      "displayIconImageAssetId": 98752438075172,
+      "created": "2026-01-03T18:06:14.452Z",
+      "updated": "2026-11-13T17:30:04.547Z"
+    },
+    {
+      "id": 1064366088,
+      "productId": 2968053494,
+      "name": "+5 Storage",
+      "isForSale": true,
+      "price": 95,
+      "userBasePriceInRobux": 95,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 11867394,
+        "name": "RCM Games",
+        "deprecatedId": 2803330802
+      },
+      "displayName": "+5 Storage",
+      "displayDescription": "Gives the player +5 storage slots in their sacks",
+      "displayIconImageAssetId": 131019860809551,
+      "created": "2025-02-13T21:24:25.171Z",
+      "updated": "2026-08-08T10:17:32.873Z"
+    },
+    {
+      "id": 1064413699,
+      "productId": 2968044605,
+      "name": "Mauser C96",
+      "isForSale": true,
+      "price": 148,
+      "userBasePriceInRobux": 148,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 11867394,
+        "name": "RCM Games",
+        "deprecatedId": 2803330802
+      },
+      "displayName": "Mauser C96",
+      "displayDescription": "Will spawn a Mauser C96 + ammo for the player when they start.",
+      "displayIconImageAssetId": 71534738006315,
+      "created": "2025-02-13T20:41:20.116Z",
+      "updated": "2026-11-13T17:29:52.539Z"
+    },
+    {
+      "id": 1046637936,
+      "productId": 2711316621,
+      "name": "Sawed-Off Shotgun",
+      "isForSale": true,
+      "price": 148,
+      "userBasePriceInRobux": 148,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 11867394,
+        "name": "RCM Games",
+        "deprecatedId": 2803330802
+      },
+      "displayName": "Sawed-Off Shotgun",
+      "displayDescription": "Will spawn a sawed-off shotgun + ammo for the player when they start.",
+      "displayIconImageAssetId": 97493285696722,
+      "created": "2025-01-28T16:42:57.655Z",
+      "updated": "2026-11-13T17:29:51.544Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 1654583610,
+        "productId": 3501256473,
+        "name": "Tommy Gun",
+        "isForSale": true,
+        "price": 175,
+        "userBasePriceInRobux": 175,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 11867394,
+          "name": "RCM Games",
+          "deprecatedId": 2803330802
+        },
+        "displayName": "Tommy Gun",
+        "displayDescription": "Will spawn a Tommy Gun + ammo for the player when they start.",
+        "displayIconImageAssetId": 98752438075172,
+        "created": "2026-01-03T18:06:14.452Z",
+        "updated": "2026-11-13T17:30:04.547Z"
+      },
+      {
+        "id": 1064366088,
+        "productId": 2968053494,
+        "name": "+5 Storage",
+        "isForSale": true,
+        "price": 95,
+        "userBasePriceInRobux": 95,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 11867394,
+          "name": "RCM Games",
+          "deprecatedId": 2803330802
+        },
+        "displayName": "+5 Storage",
+        "displayDescription": "Gives the player +5 storage slots in their sacks",
+        "displayIconImageAssetId": 131019860809551,
+        "created": "2025-02-13T21:24:25.171Z",
+        "updated": "2026-08-08T10:17:32.873Z"
+      },
+      {
+        "id": 1064413699,
+        "productId": 2968044605,
+        "name": "Mauser C96",
+        "isForSale": true,
+        "price": 148,
+        "userBasePriceInRobux": 148,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 11867394,
+          "name": "RCM Games",
+          "deprecatedId": 2803330802
+        },
+        "displayName": "Mauser C96",
+        "displayDescription": "Will spawn a Mauser C96 + ammo for the player when they start.",
+        "displayIconImageAssetId": 71534738006315,
+        "created": "2025-02-13T20:41:20.116Z",
+        "updated": "2026-11-13T17:29:52.539Z"
+      },
+      {
+        "id": 1046637936,
+        "productId": 2711316621,
+        "name": "Sawed-Off Shotgun",
+        "isForSale": true,
+        "price": 148,
+        "userBasePriceInRobux": 148,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 11867394,
+          "name": "RCM Games",
+          "deprecatedId": 2803330802
+        },
+        "displayName": "Sawed-Off Shotgun",
+        "displayDescription": "Will spawn a sawed-off shotgun + ammo for the player when they start.",
+        "displayIconImageAssetId": 97493285696722,
+        "created": "2025-01-28T16:42:57.655Z",
+        "updated": "2026-11-13T17:29:51.544Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }
