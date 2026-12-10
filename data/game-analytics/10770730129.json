@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10770730129,
-  "checked_at": "2026-12-10T00:30:47Z",
+  "checked_at": "2026-12-10T03:11:28Z",
   "chart_entry": {
     "universe_id": 10770730129,
     "name": "Ragdoll Soccer",
-    "playing": 41713,
+    "playing": 33057,
     "root_place_id": 106931373443671,
-    "creator": "",
-    "visits": null,
+    "creator": "Ragdoll Athletics",
+    "visits": 146613216,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4798af331cc87a809121ebaa681d8681/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 50
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4798af331cc87a809121ebaa681d8681/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-13T22:05:15.803Z",
-      "updated": "2026-12-10T00:20:55.984Z",
-      "playing": 41530,
-      "visits": 145841354,
-      "favorites": 150603,
-      "likes": 68921,
-      "dislikes": 19123,
+      "updated": "2026-12-10T03:07:05.379Z",
+      "playing": 32703,
+      "visits": 146616690,
+      "favorites": 150929,
+      "likes": 69145,
+      "dislikes": 19176,
       "likeRatio": 78.3,
       "peak": 81116,
       "peakAt": 1795374000,
@@ -44,7 +44,7 @@
         "lowUsd": 42327,
         "highUsd": 112871,
         "monthlyRobux": 18564279,
-        "avgPlaying": 30792,
+        "avgPlaying": 30824,
         "basis": "Top Earning chart",
         "earningRank": 180,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        42130,
-        41605,
-        40745,
-        37528,
-        34797,
         30273,
         26919,
         23305,
@@ -110,18 +105,30 @@
         38241,
         38688,
         40728,
-        41530
+        41530,
+        41942,
+        41749,
+        40825,
+        38535,
+        34568
       ],
       "url": "https://www.roblox.com/games/106931373443671",
-      "change1h": 7.3,
-      "change24h": 0.8,
+      "change1h": -17.7,
+      "change24h": 3.2,
       "updates": [
+        {
+          "ts": 1796866200,
+          "playing": 41749,
+          "before": 40061,
+          "after": 37697,
+          "pct": -5.9
+        },
         {
           "ts": 1796854500,
           "playing": 38307,
           "before": 42000,
-          "after": 39450,
-          "pct": -6.1
+          "after": 40061,
+          "pct": -4.6
         },
         {
           "ts": 1796835600,
@@ -178,13 +185,6 @@
           "before": 15234,
           "after": 15128,
           "pct": -0.7
-        },
-        {
-          "ts": 1796705100,
-          "playing": 22778,
-          "before": 33978,
-          "after": 15879,
-          "pct": -53.3
         }
       ]
     }
