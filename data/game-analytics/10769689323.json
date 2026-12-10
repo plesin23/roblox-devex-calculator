@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10769689323,
-  "checked_at": "2026-12-10T16:10:34Z",
+  "checked_at": "2026-12-10T18:02:27Z",
   "chart_entry": {
     "universe_id": 10769689323,
     "name": "[🎄 CHRISTMAS] Home Front: WW2 Army Tycoon",
-    "playing": 3340,
+    "playing": 3447,
     "root_place_id": 90629181124172,
-    "creator": "Beyond the Box Interactive",
-    "visits": 1343762,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-19e6209acb8ca8abf00c811fbe981fb2/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 96
+    "rank_change": 1,
+    "rank": 95
   },
   "robloxGame": null,
   "secondary": {
@@ -30,43 +30,39 @@
       "maxPlayers": 5,
       "created": "2026-10-07T01:38:51.676Z",
       "updated": "2026-12-09T04:05:24.563Z",
-      "playing": 3344,
-      "visits": 1344343,
-      "favorites": 17412,
-      "likes": 4250,
-      "dislikes": 873,
-      "likeRatio": 83,
+      "playing": 3403,
+      "visits": 1357192,
+      "favorites": 17525,
+      "likes": 4272,
+      "dislikes": 879,
+      "likeRatio": 82.9,
       "peak": 4393,
       "peakAt": 1796585400,
       "trackedSince": 1796382000,
       "estRevenue": {
-        "monthlyUsd": 67287,
-        "lowUsd": 40372,
-        "highUsd": 107660,
-        "monthlyRobux": 17707193,
-        "avgPlaying": 2950,
+        "monthlyUsd": 67679,
+        "lowUsd": 40607,
+        "highUsd": 108286,
+        "monthlyRobux": 17810146,
+        "avgPlaying": 2934,
         "basis": "Top Earning chart",
-        "earningRank": 188,
+        "earningRank": 187,
         "tiers": {
           "low": {
-            "usd": 40372,
-            "robux": 10624316
+            "usd": 40607,
+            "robux": 10686088
           },
           "typical": {
-            "usd": 67287,
-            "robux": 17707193
+            "usd": 67679,
+            "robux": 17810146
           },
           "high": {
-            "usd": 107660,
-            "robux": 28331509
+            "usd": 108286,
+            "robux": 28496233
           }
         }
       },
       "spark": [
-        3619,
-        3687,
-        3647,
-        3518,
         3559,
         3555,
         3540,
@@ -110,11 +106,15 @@
         3163,
         3210,
         3278,
-        3340
+        3340,
+        3376,
+        3420,
+        3453,
+        3433
       ],
       "url": "https://www.roblox.com/games/90629181124172",
-      "change1h": 3.3,
-      "change24h": -7.5,
+      "change1h": -0.5,
+      "change24h": -3.3,
       "updates": [
         {
           "ts": 1796797800,
@@ -422,6 +422,27 @@
       "updated": "2026-11-27T20:20:32.356Z"
     },
     {
+      "id": 2037716682,
+      "productId": 3718782155,
+      "name": "Executive Officer",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 502091935,
+        "name": "Beyond the Box Interactive",
+        "deprecatedId": 11908219495
+      },
+      "displayName": "Executive Officer",
+      "displayDescription": "Your Executive Officer runs your company while you are away. Training, supplies and the draft keep going for 10 hours instead of 2, so your men are ready for orders when you get back. Deployment always waits for you.",
+      "displayIconImageAssetId": 98312921049783,
+      "created": "2026-10-15T16:06:15.734Z",
+      "updated": "2026-12-10T16:57:21.892Z"
+    },
+    {
       "id": 2099070853,
       "productId": 3736717249,
       "name": "KP Detail",
@@ -483,27 +504,6 @@
       "displayIconImageAssetId": 122406350231604,
       "created": "2026-10-20T16:56:59.167Z",
       "updated": "2026-11-10T08:25:49.708Z"
-    },
-    {
-      "id": 2037716682,
-      "productId": 3718782155,
-      "name": "Executive Officer",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 502091935,
-        "name": "Beyond the Box Interactive",
-        "deprecatedId": 11908219495
-      },
-      "displayName": "Executive Officer",
-      "displayDescription": "Your Executive Officer runs your company while you are away. Training, supplies and the draft keep going for 10 hours instead of 2, so your men are ready for orders when you get back. Deployment always waits for you.",
-      "displayIconImageAssetId": 98312921049783,
-      "created": "2026-10-15T16:06:15.734Z",
-      "updated": "2026-12-10T02:27:30.202Z"
     }
   ],
   "errors": [],
@@ -783,6 +783,27 @@
         "updated": "2026-11-27T20:20:32.356Z"
       },
       {
+        "id": 2037716682,
+        "productId": 3718782155,
+        "name": "Executive Officer",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 502091935,
+          "name": "Beyond the Box Interactive",
+          "deprecatedId": 11908219495
+        },
+        "displayName": "Executive Officer",
+        "displayDescription": "Your Executive Officer runs your company while you are away. Training, supplies and the draft keep going for 10 hours instead of 2, so your men are ready for orders when you get back. Deployment always waits for you.",
+        "displayIconImageAssetId": 98312921049783,
+        "created": "2026-10-15T16:06:15.734Z",
+        "updated": "2026-12-10T16:57:21.892Z"
+      },
+      {
         "id": 2099070853,
         "productId": 3736717249,
         "name": "KP Detail",
@@ -844,27 +865,6 @@
         "displayIconImageAssetId": 122406350231604,
         "created": "2026-10-20T16:56:59.167Z",
         "updated": "2026-11-10T08:25:49.708Z"
-      },
-      {
-        "id": 2037716682,
-        "productId": 3718782155,
-        "name": "Executive Officer",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 502091935,
-          "name": "Beyond the Box Interactive",
-          "deprecatedId": 11908219495
-        },
-        "displayName": "Executive Officer",
-        "displayDescription": "Your Executive Officer runs your company while you are away. Training, supplies and the draft keep going for 10 hours instead of 2, so your men are ready for orders when you get back. Deployment always waits for you.",
-        "displayIconImageAssetId": 98312921049783,
-        "created": "2026-10-15T16:06:15.734Z",
-        "updated": "2026-12-10T02:27:30.202Z"
       }
     ],
     "nextPageToken": ""

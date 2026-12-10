@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10775250107,
-  "checked_at": "2026-12-10T16:08:57Z",
+  "checked_at": "2026-12-10T18:00:55Z",
   "chart_entry": {
     "universe_id": 10775250107,
     "name": "[UPDATES!] Ability Ragdoll Testground",
-    "playing": 4602,
+    "playing": 4449,
     "root_place_id": 89185229284747,
-    "creator": "Dice's DEV Team",
-    "visits": 8411042,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 42
+    "rank_change": 1,
+    "rank": 41
   },
   "robloxGame": null,
   "secondary": {
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-08T00:09:25.82Z",
-      "updated": "2026-12-10T12:56:22.992Z",
-      "playing": 4687,
-      "visits": 8413393,
-      "favorites": 21499,
-      "likes": 6248,
-      "dislikes": 966,
+      "updated": "2026-12-10T16:33:20.187Z",
+      "playing": 4423,
+      "visits": 8480252,
+      "favorites": 21625,
+      "likes": 6291,
+      "dislikes": 973,
       "likeRatio": 86.6,
       "peak": 6898,
       "peakAt": 1796482800,
       "trackedSince": 1795732371,
       "estRevenue": {
-        "monthlyUsd": 24568,
-        "lowUsd": 9827,
-        "highUsd": 61421,
-        "monthlyRobux": 6465369,
-        "avgPlaying": 4081,
+        "monthlyUsd": 24625,
+        "lowUsd": 9850,
+        "highUsd": 61562,
+        "monthlyRobux": 6480198,
+        "avgPlaying": 4067,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9827,
-            "robux": 2586148,
+            "usd": 9850,
+            "robux": 2592079,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24568,
-            "robux": 6465369,
+            "usd": 24625,
+            "robux": 6480198,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61421,
-            "robux": 16163424,
+            "usd": 61562,
+            "robux": 16200494,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        4780,
-        4823,
-        4745,
-        4581,
         4375,
         4334,
         4312,
@@ -112,12 +108,23 @@
         5017,
         4961,
         4817,
-        4654
+        4654,
+        4648,
+        4593,
+        4542,
+        4423
       ],
       "url": "https://www.roblox.com/games/89185229284747",
-      "change1h": -2.3,
-      "change24h": -3.5,
+      "change1h": -3.7,
+      "change24h": -3.4,
       "updates": [
+        {
+          "ts": 1796921100,
+          "playing": 4690,
+          "before": 4889,
+          "after": 4526,
+          "pct": -7.4
+        },
         {
           "ts": 1796905800,
           "playing": 4752,
@@ -180,13 +187,6 @@
           "before": 6015,
           "after": 5367,
           "pct": -10.8
-        },
-        {
-          "ts": 1796731200,
-          "playing": 5724,
-          "before": 4704,
-          "after": 6524,
-          "pct": 38.7
         }
       ]
     }
