@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10775060764,
-  "checked_at": "2026-12-09T22:37:18Z",
+  "checked_at": "2026-12-10T00:34:27Z",
   "chart_entry": {
     "universe_id": 10775060764,
     "name": "BODYWORN [ALPHA]",
-    "playing": 2060,
+    "playing": 2031,
     "root_place_id": 98178886298485,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f889e478260a648415508cece6067515/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 74
+    "rank_change": -1,
+    "rank": 75
   },
   "robloxGame": null,
   "secondary": {
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-f889e478260a648415508cece6067515/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-07T03:21:16.626Z",
-      "updated": "2026-12-09T22:35:43.312Z",
-      "playing": 2065,
-      "visits": 8071289,
-      "favorites": 479253,
-      "likes": 5795,
-      "dislikes": 1360,
+      "updated": "2026-12-10T00:29:11.183Z",
+      "playing": 1982,
+      "visits": 8124659,
+      "favorites": 479595,
+      "likes": 5847,
+      "dislikes": 1369,
       "likeRatio": 81,
       "peak": 5750,
       "peakAt": 1796499900,
       "trackedSince": 1796018400,
       "estRevenue": {
-        "monthlyUsd": 16750,
-        "lowUsd": 6700,
-        "highUsd": 41876,
-        "monthlyRobux": 4407994,
+        "monthlyUsd": 16752,
+        "lowUsd": 6701,
+        "highUsd": 41881,
+        "monthlyRobux": 4408521,
         "avgPlaying": 1821,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 6700,
-            "robux": 1763198,
+            "usd": 6701,
+            "robux": 1763409,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 16750,
-            "robux": 4407994,
+            "usd": 16752,
+            "robux": 4408521,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 41876,
-            "robux": 11019985,
+            "usd": 41881,
+            "robux": 11021303,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        1794,
-        2091,
-        2119,
-        2059,
         2074,
         2105,
         2149,
@@ -112,18 +108,29 @@
         2160,
         2077,
         2095,
-        2104
+        2104,
+        1970,
+        2046,
+        2042,
+        2039
       ],
       "url": "https://www.roblox.com/games/98178886298485",
-      "change1h": -0.6,
-      "change24h": 19.8,
+      "change1h": -3.1,
+      "change24h": -3.7,
       "updates": [
+        {
+          "ts": 1796862600,
+          "playing": 2039,
+          "before": 2036,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796850900,
           "playing": 2020,
           "before": 2339,
-          "after": 2071,
-          "pct": -11.4
+          "after": 2036,
+          "pct": -12.9
         },
         {
           "ts": 1796839200,
@@ -180,13 +187,6 @@
           "before": 2170,
           "after": 1805,
           "pct": -16.8
-        },
-        {
-          "ts": 1796666400,
-          "playing": 2397,
-          "before": 2213,
-          "after": 2170,
-          "pct": -1.9
         }
       ]
     }
