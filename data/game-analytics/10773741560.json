@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10773741560,
-  "checked_at": "2026-12-10T20:00:18Z",
+  "checked_at": "2026-12-10T21:47:56Z",
   "chart_entry": {
     "universe_id": 10773741560,
     "name": "The Survival Games  [BETA]",
-    "playing": 3135,
+    "playing": 3405,
     "root_place_id": 72106829458460,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6cfa53b2ccf309e9e9512a45b8bce14a/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 84
+    "rank_change": -1,
+    "rank": 85
   },
   "robloxGame": null,
   "secondary": {
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6cfa53b2ccf309e9e9512a45b8bce14a/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-30T01:12:59.648Z",
-      "updated": "2026-12-10T09:11:45.848Z",
-      "playing": 3172,
-      "visits": 7496671,
-      "favorites": 41494,
-      "likes": 6223,
-      "dislikes": 1442,
+      "updated": "2026-12-10T21:45:43.672Z",
+      "playing": 3410,
+      "visits": 7570695,
+      "favorites": 41792,
+      "likes": 6284,
+      "dislikes": 1451,
       "likeRatio": 81.2,
       "peak": 6306,
       "peakAt": 1796588100,
       "trackedSince": 1796061600,
       "estRevenue": {
-        "monthlyUsd": 21511,
-        "lowUsd": 8604,
-        "highUsd": 53777,
-        "monthlyRobux": 5660757,
-        "avgPlaying": 2339,
+        "monthlyUsd": 21958,
+        "lowUsd": 8783,
+        "highUsd": 54894,
+        "monthlyRobux": 5778324,
+        "avgPlaying": 2387,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 8604,
-            "robux": 2264303,
+            "usd": 8783,
+            "robux": 2311329,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 21511,
-            "robux": 5660757,
+            "usd": 21958,
+            "robux": 5778324,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 53777,
-            "robux": 14151892,
+            "usd": 54894,
+            "robux": 14445809,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2535,
-        2615,
-        2726,
-        2838,
         2843,
         2870,
         2929,
@@ -112,12 +108,23 @@
         2732,
         2760,
         2989,
-        3101
+        3101,
+        3230,
+        3367,
+        3330,
+        3370
       ],
       "url": "https://www.roblox.com/games/72106829458460",
-      "change1h": 11,
-      "change24h": 22,
+      "change1h": 1.3,
+      "change24h": 20.2,
       "updates": [
+        {
+          "ts": 1796937300,
+          "playing": 3330,
+          "before": 3057,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796892300,
           "playing": 1326,
@@ -180,13 +187,6 @@
           "before": 2721,
           "after": 2854,
           "pct": 4.9
-        },
-        {
-          "ts": 1796751000,
-          "playing": 2169,
-          "before": 1807,
-          "after": 2525,
-          "pct": 39.7
         }
       ]
     }
