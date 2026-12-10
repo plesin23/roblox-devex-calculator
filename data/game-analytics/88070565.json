@@ -1,24 +1,64 @@
 {
   "schema_version": 1,
   "universe_id": 88070565,
-  "checked_at": "2026-12-10T09:35:21Z",
+  "checked_at": "2026-12-10T12:03:52Z",
   "chart_entry": {
     "universe_id": 88070565,
-    "name": "[❄️] Welcome to Bloxburg ",
-    "playing": 7711,
+    "name": "[🛠️] Welcome to Bloxburg ",
+    "playing": 8157,
     "root_place_id": 185655149,
-    "creator": "",
-    "visits": null,
+    "creator": "Bloxburg Development",
+    "visits": 10190543001,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f5530c603bca45490eb6de1df8defce1/150/150/Image/Png/noFilter",
-    "rank_change": 3,
-    "rank": 77
+    "rank_change": 2,
+    "rank": 75
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 88070565,
+    "rootPlaceId": 185655149,
+    "name": "[🛠️] Welcome to Bloxburg ",
+    "description": "👋 Welcome to the town of Bloxburg, where you can be anything you want to be!\n\n🏡 Build and decorate, or buy the house or creation of your dreams!\n👕 Customize your character with outfits and roles!\n🎭 Roleplay with friends using interactive items and emotes! \n💼 Choose a job and earn money + rewards as you work!\n🚗 Select one of many vehicles and drive around town!\n🏆 Level up your skills, such as cooking, and unlock exciting content!\n\nThanks for playing! Make sure to follow us ⭐ and give the game a thumbs up! 👍 \n\nGenres: Roleplay, Building, Life Simulation, Hangout, Town & City, Driving",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 8505490,
+      "name": "Bloxburg Development",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "TownAndCity"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": true,
+    "copyingAllowed": false,
+    "playing": 8157,
+    "visits": 10190543001,
+    "maxPlayers": 12,
+    "created": "2014-11-04T03:31:28.28Z",
+    "updated": "2026-12-10T10:28:07.234Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "Town and City",
+    "genre_l1": "Roleplay & Avatar Sim",
+    "genre_l2": "Life",
+    "untranslated_genre_l1": "roleplay_and_avatar_sim",
+    "isAllGenre": false,
+    "isFavoritedByUser": false,
+    "favoritedCount": 14061231,
+    "canonicalUrlPath": "/games/185655149/Welcome-to-Bloxburg",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 88070565,
       "placeId": 185655149,
-      "name": "[❄️] Welcome to Bloxburg ",
+      "name": "[🛠️] Welcome to Bloxburg ",
       "creator": {
         "id": 8505490,
         "name": "Bloxburg Development",
@@ -29,45 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-f5530c603bca45490eb6de1df8defce1/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2014-11-04T03:31:28.28Z",
-      "updated": "2026-12-10T08:52:53.699Z",
-      "playing": 7518,
-      "visits": 10190490931,
-      "favorites": 14061077,
-      "likes": 5661554,
-      "dislikes": 734450,
+      "updated": "2026-12-10T10:28:07.234Z",
+      "playing": 8264,
+      "visits": 10190544377,
+      "favorites": 14061233,
+      "likes": 5661545,
+      "dislikes": 734503,
       "likeRatio": 88.5,
       "peak": 38965,
       "peakAt": 1795812300,
       "trackedSince": 1795204800,
       "estRevenue": {
-        "monthlyUsd": 494666,
-        "lowUsd": 296800,
-        "highUsd": 791466,
-        "monthlyRobux": 130175274,
-        "avgPlaying": 13476,
+        "monthlyUsd": 533190,
+        "lowUsd": 319914,
+        "highUsd": 853104,
+        "monthlyRobux": 140313198,
+        "avgPlaying": 13547,
         "basis": "Top Earning chart",
-        "earningRank": 30,
+        "earningRank": 28,
         "tiers": {
           "low": {
-            "usd": 296800,
-            "robux": 78105164
+            "usd": 319914,
+            "robux": 84187919
           },
           "typical": {
-            "usd": 494666,
-            "robux": 130175274
+            "usd": 533190,
+            "robux": 140313198
           },
           "high": {
-            "usd": 791466,
-            "robux": 208280438
+            "usd": 853104,
+            "robux": 224501117
           }
         }
       },
       "spark": [
-        7243,
-        7270,
-        7247,
-        7548,
-        7957,
         8661,
         9255,
         10159,
@@ -110,18 +145,23 @@
         8228,
         7860,
         6899,
-        7732
+        7732,
+        7432,
+        7276,
+        7345,
+        7612,
+        8176
       ],
       "url": "https://www.roblox.com/games/185655149",
-      "change1h": -4.4,
-      "change24h": 2.5,
+      "change1h": 12.5,
+      "change24h": 3.9,
       "updates": [
         {
           "ts": 1796893200,
           "playing": 6899,
           "before": 9254,
-          "after": null,
-          "pct": null
+          "after": 7587,
+          "pct": -18
         },
         {
           "ts": 1796302800,

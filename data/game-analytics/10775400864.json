@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10775400864,
-  "checked_at": "2026-12-10T09:32:57Z",
+  "checked_at": "2026-12-10T12:01:20Z",
   "chart_entry": {
     "universe_id": 10775400864,
     "name": "คนใต้เนทีฟ - Native Southerner ",
-    "playing": 44887,
+    "playing": 52100,
     "root_place_id": 129481103505596,
-    "creator": "",
-    "visits": null,
+    "creator": "Native Southerner",
+    "visits": 15612215,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2e67081812cccb5b2903f49c637501d1/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 70
+    "rank_change": 3,
+    "rank": 67
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10775400864,
+    "rootPlaceId": 129481103505596,
+    "name": "คนใต้เนทีฟ - Native Southerner ",
+    "description": "Fish, farm and trade in a Southern Thai sea village! Catch fish, grow durians, sell at the market and upgrade your raft into the biggest one on the sea. Explore islands, ride long-tail boats and make friends!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 33170107,
+      "name": "Native Southerner",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 52100,
+    "visits": 15612302,
+    "maxPlayers": 20,
+    "created": "2026-11-08T17:24:42.243Z",
+    "updated": "2026-12-10T07:30:06.961Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 158565,
+    "canonicalUrlPath": "/games/129481103505596/Native-Southerner",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10775400864,
@@ -30,44 +70,39 @@
       "maxPlayers": 20,
       "created": "2026-11-08T17:24:42.243Z",
       "updated": "2026-12-10T07:30:06.961Z",
-      "playing": 44808,
-      "visits": 15275060,
-      "favorites": 156114,
-      "likes": 11351,
-      "dislikes": 466,
-      "likeRatio": 96.1,
-      "peak": 48866,
-      "peakAt": 1796889600,
+      "playing": 52100,
+      "visits": 15610626,
+      "favorites": 158565,
+      "likes": 11469,
+      "dislikes": 475,
+      "likeRatio": 96,
+      "peak": 52100,
+      "peakAt": 1796904000,
       "trackedSince": 1795404600,
       "estRevenue": {
-        "monthlyUsd": 48935,
-        "lowUsd": 29361,
-        "highUsd": 78296,
-        "monthlyRobux": 12877659,
-        "avgPlaying": 30272,
+        "monthlyUsd": 49361,
+        "lowUsd": 29616,
+        "highUsd": 78977,
+        "monthlyRobux": 12989682,
+        "avgPlaying": 31985,
         "basis": "Top Earning chart",
-        "earningRank": 252,
+        "earningRank": 250,
         "tiers": {
           "low": {
-            "usd": 29361,
-            "robux": 7726595
+            "usd": 29616,
+            "robux": 7793809
           },
           "typical": {
-            "usd": 48935,
-            "robux": 12877659
+            "usd": 49361,
+            "robux": 12989682
           },
           "high": {
-            "usd": 78296,
-            "robux": 20604254
+            "usd": 78977,
+            "robux": 20783491
           }
         }
       },
       "spark": [
-        24840,
-        25871,
-        26801,
-        29893,
-        34267,
         38073,
         41213,
         43080,
@@ -110,18 +145,23 @@
         48866,
         48098,
         44478,
-        44940
+        44940,
+        43748,
+        42709,
+        43434,
+        46688,
+        52100
       ],
       "url": "https://www.roblox.com/games/129481103505596",
-      "change1h": -6.8,
-      "change24h": 88.2,
+      "change1h": 20,
+      "change24h": 52,
       "updates": [
         {
           "ts": 1796888700,
           "playing": 48619,
           "before": 44930,
-          "after": 46373,
-          "pct": 3.2
+          "after": 45129,
+          "pct": 0.4
         },
         {
           "ts": 1796875200,

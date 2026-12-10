@@ -1,24 +1,64 @@
 {
   "schema_version": 1,
   "universe_id": 7483817043,
-  "checked_at": "2026-12-10T09:35:38Z",
+  "checked_at": "2026-12-10T12:04:09Z",
   "chart_entry": {
     "universe_id": 7483817043,
-    "name": "[UPD] JoJo Shenanigans",
-    "playing": 1652,
+    "name": "[UI UPD] JoJo Shenanigans",
+    "playing": 2471,
     "root_place_id": 111858918922920,
-    "creator": "",
-    "visits": null,
+    "creator": "Okenku",
+    "visits": 3100309,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3c8ac2afde00aed294f84440a48ba574/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 48
+    "rank_change": 3,
+    "rank": 45
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 7483817043,
+    "rootPlaceId": 111858918922920,
+    "name": "[UI UPD] JoJo Shenanigans",
+    "description": "\"im playing jjs\"\n\"jujutsu shenanigans?\"\n\"no, jojo shenanigans\"\n\nnote from owner: jojo shenanigans just released, so please allow time for improvements. I made this mostly solo over 2 years (not vibe-coded), and 99% of the assets are mine or open source. UI was handmade, not stolen.\n\nM1 - melee combo\n1, 2, 3, 4 - skills\nQ - dash/burst (use in stun to escape)\nR - special/anti-run\nF - block\nW + W - sprint (enables parkour)\nG - awaken\n\ncombat is based on various battleground games, mainly jujutsu shenanigans and all star battle r",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 33978192,
+      "name": "Okenku",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 2459,
+    "visits": 3100309,
+    "maxPlayers": 20,
+    "created": "2025-04-04T02:07:26.32Z",
+    "updated": "2026-12-10T11:04:10.027Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 38170,
+    "canonicalUrlPath": "/games/111858918922920/JoJo-Shenanigans",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 7483817043,
       "placeId": 111858918922920,
-      "name": "[UPD] JoJo Shenanigans",
+      "name": "[UI UPD] JoJo Shenanigans",
       "creator": {
         "id": 33978192,
         "name": "Okenku",
@@ -29,45 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3c8ac2afde00aed294f84440a48ba574/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2025-04-04T02:07:26.32Z",
-      "updated": "2026-12-09T13:01:25.133Z",
-      "playing": 1690,
-      "visits": 3068534,
-      "favorites": 37984,
-      "likes": 29051,
-      "dislikes": 4395,
+      "updated": "2026-12-10T11:04:10.027Z",
+      "playing": 2507,
+      "visits": 3101011,
+      "favorites": 38175,
+      "likes": 29276,
+      "dislikes": 4426,
       "likeRatio": 86.9,
       "peak": 7170,
       "peakAt": 1796584500,
       "trackedSince": 1795937400,
       "estRevenue": {
-        "monthlyUsd": 42645,
-        "lowUsd": 25587,
-        "highUsd": 68233,
-        "monthlyRobux": 11222495,
-        "avgPlaying": 2802,
+        "monthlyUsd": 42972,
+        "lowUsd": 25783,
+        "highUsd": 68755,
+        "monthlyRobux": 11308429,
+        "avgPlaying": 2796,
         "basis": "Top Earning chart",
-        "earningRank": 286,
+        "earningRank": 284,
         "tiers": {
           "low": {
-            "usd": 25587,
-            "robux": 6733497
+            "usd": 25783,
+            "robux": 6785057
           },
           "typical": {
-            "usd": 42645,
-            "robux": 11222495
+            "usd": 42972,
+            "robux": 11308429
           },
           "high": {
-            "usd": 68233,
-            "robux": 17955992
+            "usd": 68755,
+            "robux": 18093486
           }
         }
       },
       "spark": [
-        1799,
-        1873,
-        2065,
-        2280,
-        2584,
         2703,
         2832,
         3279,
@@ -110,12 +145,24 @@
         1615,
         1606,
         1571,
-        1674
+        1674,
+        1654,
+        1745,
+        1990,
+        2180,
+        2459
       ],
       "url": "https://www.roblox.com/games/111858918922920",
-      "change1h": 5.2,
-      "change24h": 3.2,
+      "change1h": 26,
+      "change24h": -3,
       "updates": [
+        {
+          "ts": 1796895900,
+          "playing": 1664,
+          "before": 1634,
+          "after": 1976,
+          "pct": 20.9
+        },
         {
           "ts": 1796822100,
           "playing": 3047,
@@ -178,13 +225,6 @@
           "before": 4104,
           "after": 3829,
           "pct": -6.7
-        },
-        {
-          "ts": 1796463000,
-          "playing": 2148,
-          "before": 2025,
-          "after": 2499,
-          "pct": 23.4
         }
       ]
     }

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10773207222,
-  "checked_at": "2026-12-10T05:15:11Z",
+  "checked_at": "2026-12-10T12:05:46Z",
   "chart_entry": {
     "universe_id": 10773207222,
     "name": "[EVENT] Fallujah, Iraq 2028",
-    "playing": 881,
+    "playing": 592,
     "root_place_id": 102766198473796,
-    "creator": "",
-    "visits": null,
+    "creator": "Blackout Interactive (BLKT)",
+    "visits": 950591,
     "icon_url": "https://tr.rbxcdn.com/180DAY-e97c64546c6003772909efc932959f17/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 95
+    "rank_change": null,
+    "rank": 96
   },
   "robloxGame": {
     "id": 10773207222,
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 889,
-    "visits": 926200,
+    "playing": 592,
+    "visits": 950591,
     "maxPlayers": 30,
     "created": "2026-10-27T00:21:41.08Z",
-    "updated": "2026-12-10T05:07:32.044Z",
+    "updated": "2026-12-10T11:42:07.247Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "action",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 16675,
+    "favoritedCount": 16979,
     "canonicalUrlPath": "/games/102766198473796/Fallujah-Iraq-2028",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,48 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-e97c64546c6003772909efc932959f17/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-27T00:21:41.08Z",
-      "updated": "2026-12-10T05:11:43.187Z",
-      "playing": 882,
-      "visits": 926608,
-      "favorites": 16678,
-      "likes": 3218,
-      "dislikes": 970,
+      "updated": "2026-12-10T11:42:07.247Z",
+      "playing": 667,
+      "visits": 950919,
+      "favorites": 16982,
+      "likes": 3277,
+      "dislikes": 992,
       "likeRatio": 76.8,
       "peak": 1703,
       "peakAt": 1796747400,
       "trackedSince": 1796722200,
       "estRevenue": {
-        "monthlyUsd": 8855,
-        "lowUsd": 3542,
-        "highUsd": 22138,
-        "monthlyRobux": 2330344,
-        "avgPlaying": 963,
-        "basis": "24h average",
+        "monthlyUsd": 31767,
+        "lowUsd": 19060,
+        "highUsd": 50827,
+        "monthlyRobux": 8359635,
+        "avgPlaying": 985,
+        "basis": "Top Earning chart",
+        "earningRank": 375,
         "tiers": {
           "low": {
-            "usd": 3542,
-            "robux": 932137,
-            "robuxPerPlayerHour": 1.3
+            "usd": 19060,
+            "robux": 5015781
           },
           "typical": {
-            "usd": 8855,
-            "robux": 2330344,
-            "robuxPerPlayerHour": 3.3
+            "usd": 31767,
+            "robux": 8359635
           },
           "high": {
-            "usd": 22138,
-            "robux": 5825859,
-            "robuxPerPlayerHour": 8.3
+            "usd": 50827,
+            "robux": 13375416
           }
         }
       },
       "spark": [
-        981,
-        862,
-        864,
-        755,
-        778,
-        693,
         734,
         711,
         761,
@@ -152,12 +144,32 @@
         1164,
         1013,
         1001,
-        850
+        850,
+        811,
+        705,
+        586,
+        544,
+        648,
+        592
       ],
       "url": "https://www.roblox.com/games/102766198473796",
-      "change1h": -14.7,
-      "change24h": -11,
+      "change1h": 22.6,
+      "change24h": -10.6,
       "updates": [
+        {
+          "ts": 1796897700,
+          "playing": 603,
+          "before": null,
+          "after": 605,
+          "pct": null
+        },
+        {
+          "ts": 1796880600,
+          "playing": 811,
+          "before": 1038,
+          "after": 721,
+          "pct": -30.6
+        },
         {
           "ts": 1796866200,
           "playing": 1251,
@@ -213,20 +225,6 @@
           "before": 1493,
           "after": 1536,
           "pct": 2.8
-        },
-        {
-          "ts": 1796761800,
-          "playing": 1574,
-          "before": 1594,
-          "after": 1493,
-          "pct": -6.3
-        },
-        {
-          "ts": 1796750100,
-          "playing": 1651,
-          "before": 1607,
-          "after": 1594,
-          "pct": -0.8
         }
       ]
     }

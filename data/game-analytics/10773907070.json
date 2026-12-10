@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10773907070,
-  "checked_at": "2026-12-10T09:34:57Z",
+  "checked_at": "2026-12-10T12:03:25Z",
   "chart_entry": {
     "universe_id": 10773907070,
     "name": "RoChess!",
-    "playing": 6866,
+    "playing": 9013,
     "root_place_id": 130878180532794,
-    "creator": "",
-    "visits": null,
+    "creator": "1 Elo Chess",
+    "visits": 45454480,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4b6ef8506db705f63e3227ba4af0e962/150/150/Image/Png/noFilter",
-    "rank_change": 7,
-    "rank": 41
+    "rank_change": 2,
+    "rank": 39
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773907070,
+    "rootPlaceId": 130878180532794,
+    "name": "RoChess!",
+    "description": "♟️ RoChess! ♟️\nPlay fast, rated chess on Roblox against real people!\n\n♟️ Rated online games across 9 time controls\n🔍 Game Review with accuracy scores, see your excellent moves and blunders!\n🧩 20,000+ rated puzzles\n📊 Analysis Board with a live engine\n🤖 19 bots from Beginner to Master\n📖 3,800+ openings recognised as you play\n🏆 Leaderboards for Bullet, Blitz, Rapid and Puzzles\n\n💡 New to chess? Start with an easy bot and work your way up to master!\n\n👍 Like and ⭐ Favourite to get updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 991905923,
+      "name": "1 Elo Chess",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 9013,
+    "visits": 45454480,
+    "maxPlayers": 50,
+    "created": "2026-10-31T00:31:58.935Z",
+    "updated": "2026-12-10T11:29:22.985Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Strategy",
+    "genre_l2": "Board & Card Games",
+    "untranslated_genre_l1": "strategy",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 45987,
+    "canonicalUrlPath": "/games/130878180532794/RoChess",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773907070,
@@ -29,44 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4b6ef8506db705f63e3227ba4af0e962/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-10-31T00:31:58.935Z",
-      "updated": "2026-12-10T09:23:11.465Z",
-      "playing": 6787,
-      "visits": 45200660,
-      "favorites": 45788,
-      "likes": 16279,
-      "dislikes": 5593,
+      "updated": "2026-12-10T11:29:22.985Z",
+      "playing": 9017,
+      "visits": 45460369,
+      "favorites": 45989,
+      "likes": 16322,
+      "dislikes": 5605,
       "likeRatio": 74.4,
       "peak": 15601,
       "peakAt": 1796500800,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 8211,
+        "monthlyUsd": 24625,
+        "lowUsd": 9850,
+        "highUsd": 61562,
+        "monthlyRobux": 6480198,
+        "avgPlaying": 8266,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9850,
+            "robux": 2592079,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24625,
+            "robux": 6480198,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61562,
+            "robux": 16200494,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        6230,
-        6122,
         6140,
         6348,
         6061,
@@ -112,12 +150,21 @@
         6823,
         9187,
         7511,
-        6963
+        6963,
+        6970,
+        7537
       ],
       "url": "https://www.roblox.com/games/130878180532794",
       "change1h": null,
-      "change24h": 5.7,
+      "change24h": 11.4,
       "updates": [
+        {
+          "ts": 1796897700,
+          "playing": 7224,
+          "before": 6803,
+          "after": 8277,
+          "pct": 21.7
+        },
         {
           "ts": 1796872500,
           "playing": 9187,
@@ -180,13 +227,6 @@
           "before": 7735,
           "after": 6207,
           "pct": -19.7
-        },
-        {
-          "ts": 1796212800,
-          "playing": 6975,
-          "before": 5544,
-          "after": 7796,
-          "pct": 40.6
         }
       ]
     }

@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10776505075,
-  "checked_at": "2026-12-10T09:33:25Z",
+  "checked_at": "2026-12-10T12:01:44Z",
   "chart_entry": {
     "universe_id": 10776505075,
     "name": "Build an AI",
-    "playing": 24268,
+    "playing": 31960,
     "root_place_id": 125668991074299,
-    "creator": "",
-    "visits": null,
+    "creator": "dog go brrrrr",
+    "visits": 5255174,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cebde174f8b990c8b18995450fc47b24/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 6
+    "rank_change": 2,
+    "rank": 4
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10776505075,
+    "rootPlaceId": 125668991074299,
+    "name": "Build an AI",
+    "description": "Build a computer by hand in your garage, plug it in and train your very own AI. Then grow it into a whole data center!\n\n📦 Carry the boxes in and fit every part yourself: cards, chips, fans and power\n🔌 Plug in every cable, but don't trip the breaker or let the room overheat\n🤖 Watch your AI learn on screen, generation after generation, and earn cash from it\n🏆 Ace its tests for an S grade and climb the Top models board\n🏙️ Move from your garage to a city loft, then a brick warehouse full of server racks\n❄️ NEW: a giant data hall with liquid-cooled servers. Hook up the coolant and fill 60 racks!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 462910444,
+      "name": "dog go brrrrr",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 31960,
+    "visits": 5255174,
+    "maxPlayers": 6,
+    "created": "2026-11-14T03:20:32.835Z",
+    "updated": "2026-12-10T11:56:58.173Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 38314,
+    "canonicalUrlPath": "/games/125668991074299/Build-an-AI",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10776505075,
@@ -29,45 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cebde174f8b990c8b18995450fc47b24/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-14T03:20:32.835Z",
-      "updated": "2026-12-09T22:19:51.618Z",
-      "playing": 24342,
-      "visits": 5101048,
-      "favorites": 37671,
-      "likes": 10565,
-      "dislikes": 1515,
+      "updated": "2026-12-10T11:56:58.173Z",
+      "playing": 31960,
+      "visits": 5254392,
+      "favorites": 38314,
+      "likes": 10743,
+      "dislikes": 1538,
       "likeRatio": 87.5,
       "peak": 42904,
       "peakAt": 1796839200,
       "trackedSince": 1796499900,
       "estRevenue": {
-        "monthlyUsd": 49576,
-        "lowUsd": 29746,
-        "highUsd": 79322,
-        "monthlyRobux": 13046398,
-        "avgPlaying": 30298,
+        "monthlyUsd": 50013,
+        "lowUsd": 30008,
+        "highUsd": 80021,
+        "monthlyRobux": 13161267,
+        "avgPlaying": 30744,
         "basis": "Top Earning chart",
-        "earningRank": 249,
+        "earningRank": 247,
         "tiers": {
           "low": {
-            "usd": 29746,
-            "robux": 7827839
+            "usd": 30008,
+            "robux": 7896760
           },
           "typical": {
-            "usd": 49576,
-            "robux": 13046398
+            "usd": 50013,
+            "robux": 13161267
           },
           "high": {
-            "usd": 79322,
-            "robux": 20874236
+            "usd": 80021,
+            "robux": 21058028
           }
         }
       },
       "spark": [
-        21245,
-        22498,
-        23794,
-        25721,
-        28060,
         30395,
         32910,
         35155,
@@ -110,12 +145,24 @@
         23050,
         23005,
         23283,
-        24080
+        24080,
+        25002,
+        26360,
+        27684,
+        29437,
+        31960
       ],
       "url": "https://www.roblox.com/games/125668991074299",
-      "change1h": 5.8,
-      "change24h": 21.7,
+      "change1h": 15.4,
+      "change24h": 13.9,
       "updates": [
+        {
+          "ts": 1796899500,
+          "playing": 27088,
+          "before": 23974,
+          "after": 29665,
+          "pct": 23.7
+        },
         {
           "ts": 1796844600,
           "playing": 40791,
@@ -178,13 +225,6 @@
           "before": 17058,
           "after": 13357,
           "pct": -21.7
-        },
-        {
-          "ts": 1796675400,
-          "playing": 19888,
-          "before": 21821,
-          "after": 17058,
-          "pct": -21.8
         }
       ]
     }

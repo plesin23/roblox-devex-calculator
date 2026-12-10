@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10776955857,
-  "checked_at": "2026-12-10T09:36:42Z",
+  "checked_at": "2026-12-10T12:05:08Z",
   "chart_entry": {
     "universe_id": 10776955857,
     "name": "[STOCKFISH] Chess Battlegrounds",
-    "playing": 1418,
+    "playing": 1822,
     "root_place_id": 99178169007202,
-    "creator": "",
-    "visits": null,
+    "creator": "LocoStudios",
+    "visits": 1714376,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2782835ff2129b9fa1d33d2e07832c19/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 75
+    "rank_change": 4,
+    "rank": 71
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10776955857,
+    "rootPlaceId": 99178169007202,
+    "name": "[STOCKFISH] Chess Battlegrounds",
+    "description": "Yes, chess is that deep.\n\nShow everyone how brilliant you are!\nTHE ROOOOOOOOOOOK\n\n📱💻🎮 Dive into the world of Chess Battlegrounds, playable on all devices.\n(PC, CONSOLE, MOBILE)\n⭐ Please consider liking and favoriting the game for more updates.\n\n🖥️ Controls:\n\nLeft Click - Punch\nG - Ultimate Mode\nF - Block\nQ - Dash\nQ (while ragdolled) - Ragdoll Cancel/Evasive\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 527229344,
+      "name": "LocoStudios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 1822,
+    "visits": 1714376,
+    "maxPlayers": 15,
+    "created": "2026-11-15T18:23:40.064Z",
+    "updated": "2026-12-10T11:56:54.836Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 137421,
+    "canonicalUrlPath": "/games/99178169007202/Chess-Battlegrounds",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10776955857,
@@ -29,47 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-2782835ff2129b9fa1d33d2e07832c19/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2026-11-15T18:23:40.064Z",
-      "updated": "2026-12-10T00:43:24.658Z",
-      "playing": 1476,
-      "visits": 1696906,
-      "favorites": 136130,
-      "likes": 6811,
-      "dislikes": 2909,
-      "likeRatio": 70.1,
+      "updated": "2026-12-10T11:56:54.836Z",
+      "playing": 1801,
+      "visits": 1714997,
+      "favorites": 137465,
+      "likes": 6842,
+      "dislikes": 2926,
+      "likeRatio": 70,
       "peak": 2757,
       "peakAt": 1796564700,
       "trackedSince": 1796164200,
       "estRevenue": {
-        "monthlyUsd": 16039,
-        "lowUsd": 6416,
-        "highUsd": 40097,
-        "monthlyRobux": 4220746,
-        "avgPlaying": 1744,
+        "monthlyUsd": 16331,
+        "lowUsd": 6532,
+        "highUsd": 40827,
+        "monthlyRobux": 4297609,
+        "avgPlaying": 1775,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 6416,
-            "robux": 1688298,
+            "usd": 6532,
+            "robux": 1719044,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 16039,
-            "robux": 4220746,
+            "usd": 16331,
+            "robux": 4297609,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 40097,
-            "robux": 10551866,
+            "usd": 40827,
+            "robux": 10744023,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        1081,
-        1225,
-        1226,
-        1421,
-        1583,
         1614,
         1933,
         1992,
@@ -112,12 +147,24 @@
         1375,
         1298,
         1424,
-        1336
+        1336,
+        1543,
+        1498,
+        1546,
+        1607,
+        1814
       ],
       "url": "https://www.roblox.com/games/99178169007202",
-      "change1h": 13.7,
-      "change24h": 39.5,
+      "change1h": 16.5,
+      "change24h": 13.8,
       "updates": [
+        {
+          "ts": 1796904000,
+          "playing": 1814,
+          "before": 1504,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796863500,
           "playing": 2243,
@@ -180,13 +227,6 @@
           "before": 1944,
           "after": 1962,
           "pct": 0.9
-        },
-        {
-          "ts": 1796670900,
-          "playing": 1693,
-          "before": 1681,
-          "after": 1787,
-          "pct": 6.3
         }
       ]
     }
