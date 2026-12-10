@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776176370,
-  "checked_at": "2026-12-10T03:13:49Z",
+  "checked_at": "2026-12-10T05:13:17Z",
   "chart_entry": {
     "universe_id": 10776176370,
     "name": " RO-CAM [10 MILLION VISITS]",
-    "playing": 2919,
+    "playing": 2364,
     "root_place_id": 72746154142907,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 82
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10776176370,
+    "rootPlaceId": 72746154142907,
+    "name": " RO-CAM [10 MILLION VISITS]",
+    "description": "🔴 REC\n\nSoft launch, expect bugs - me the dev lol\n\nOne gun. One life. No crosshair.\n\nRO-CAM is an 8v8 shooter that plays like helmet-cam footage. The camera shakes, reloads take both hands, and to know how many rounds you have left, you pull the mag and look.\n\n▸ NEW: BOMB DEFUSAL on Gas Station. Plant or defuse the C4, buy your loadout with round cash, first to 7.\n▸ NEW: NIGHT VISION. Wear the goggles, press K to flip them down.\n▸ NEW ZOMBIES MAP: THE FOREST. Most squads don't make it out.\n▸ ELIMINATION: die and watch the rest through a teammate's camera.\n▸ TDM, FFA, GUN GAME for when you just want to shoot.\n▸ 30+ GUNS. Everyone starts with a Hi-Point. Earn the rest.\n▸ SQUAD UP in the lobby and land on the same team.\n▸ VOTE the map, and day or night. Night means flashlights.\n\n🎁 Join \"shlop games\" for +10% Marks (linked below)\n⭐ VIP: 2x Marks.\n\nBETA. Things will break. Tell us in the Feedback tab, we read all of it.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 453426621,
+      "name": "shlop games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 2361,
+    "visits": 11035422,
+    "maxPlayers": 16,
+    "created": "2026-11-12T16:42:49.204Z",
+    "updated": "2026-12-10T04:26:47.739Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 74716,
+    "canonicalUrlPath": "/games/72746154142907/RO-CAM",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10776176370,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-48be417c35e56dfd15e10ecc444e052d/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-12T16:42:49.204Z",
-      "updated": "2026-12-10T03:02:52.25Z",
-      "playing": 2914,
-      "visits": 11005438,
-      "favorites": 74563,
-      "likes": 24163,
-      "dislikes": 6388,
+      "updated": "2026-12-10T04:26:47.739Z",
+      "playing": 2368,
+      "visits": 11036230,
+      "favorites": 74717,
+      "likes": 24220,
+      "dislikes": 6403,
       "likeRatio": 79.1,
       "peak": 10406,
       "peakAt": 1795881600,
@@ -44,7 +84,7 @@
         "lowUsd": 15264,
         "highUsd": 40705,
         "monthlyRobux": 6694861,
-        "avgPlaying": 2811,
+        "avgPlaying": 2793,
         "basis": "Top Earning chart",
         "earningRank": 460,
         "tiers": {
@@ -63,10 +103,6 @@
         }
       },
       "spark": [
-        2969,
-        2879,
-        2850,
-        2592,
         2363,
         2237,
         2054,
@@ -110,18 +146,29 @@
         3252,
         3180,
         3193,
-        2999
+        2999,
+        2855,
+        2716,
+        2664,
+        2420
       ],
       "url": "https://www.roblox.com/games/72746154142907",
-      "change1h": -7.8,
-      "change24h": -7.4,
+      "change1h": -10.7,
+      "change24h": -3.7,
       "updates": [
+        {
+          "ts": 1796875200,
+          "playing": 2716,
+          "before": 3063,
+          "after": 2525,
+          "pct": -17.6
+        },
         {
           "ts": 1796863500,
           "playing": 3144,
           "before": 2813,
-          "after": 3130,
-          "pct": 11.3
+          "after": 3063,
+          "pct": 8.9
         },
         {
           "ts": 1796850900,
@@ -178,13 +225,6 @@
           "before": 3089,
           "after": 2214,
           "pct": -28.3
-        },
-        {
-          "ts": 1796697900,
-          "playing": 3580,
-          "before": 3632,
-          "after": 3089,
-          "pct": -14.9
         }
       ]
     }

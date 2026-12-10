@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775233577,
-  "checked_at": "2026-12-10T03:11:44Z",
+  "checked_at": "2026-12-10T05:11:13Z",
   "chart_entry": {
     "universe_id": 10775233577,
     "name": "Grow Wings!",
-    "playing": 25040,
+    "playing": 26867,
     "root_place_id": 135213262003668,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 9
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10775233577,
+    "rootPlaceId": 135213262003668,
+    "name": "Grow Wings!",
+    "description": "🪽 Start with tiny wings. Grow them HUGE!\n\nWelcome to Grow Wings! Bounce into the sky, catch amazing pets, and unlock their wings! From little birds to mighty dragons, what will YOU discover above the clouds?\n\n🐦 Catch flying pets and bring them home!\n🪶 Collect feathers to grow BIGGER wings!\n⚡ Unlock new wings and awesome abilities!\n☁️ Fly higher to explore floating islands!\n🐉 Discover sky whales, phoenixes, and rare dragons!\n🌪️ Barrel roll into rivals in mid-air!\n⛈️ Brave the storms to find secret pets!\n\nYour next amazing catch could be just above the clouds. How high can you fly? 🚀",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 887447000,
+      "name": "Scute Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 26945,
+    "visits": 14308678,
+    "maxPlayers": 8,
+    "created": "2026-11-07T22:03:09.51Z",
+    "updated": "2026-12-10T04:25:01.613Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 559894,
+    "canonicalUrlPath": "/games/135213262003668/Grow-Wings",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10775233577,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cdd0c4005dca6e2e064f547f1594f9d1/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-07T22:03:09.51Z",
-      "updated": "2026-12-10T01:40:36.994Z",
-      "playing": 24882,
-      "visits": 14167472,
-      "favorites": 555154,
-      "likes": 83758,
-      "dislikes": 3238,
+      "updated": "2026-12-10T04:25:01.613Z",
+      "playing": 26846,
+      "visits": 14310751,
+      "favorites": 559932,
+      "likes": 84402,
+      "dislikes": 3266,
       "likeRatio": 96.3,
       "peak": 67536,
       "peakAt": 1796521432,
@@ -44,7 +84,7 @@
         "lowUsd": 142291,
         "highUsd": 379443,
         "monthlyRobux": 62408417,
-        "avgPlaying": 26506,
+        "avgPlaying": 26651,
         "basis": "Top Earning chart",
         "earningRank": 59,
         "tiers": {
@@ -63,10 +103,6 @@
         }
       },
       "spark": [
-        24115,
-        23764,
-        23912,
-        24044,
         24576,
         24257,
         24038,
@@ -110,18 +146,29 @@
         25364,
         25884,
         25366,
-        25299
+        25299,
+        24921,
+        25435,
+        26299,
+        26762
       ],
       "url": "https://www.roblox.com/games/135213262003668",
-      "change1h": -3.6,
-      "change24h": 4.1,
+      "change1h": 5.6,
+      "change24h": 11.7,
       "updates": [
+        {
+          "ts": 1796875200,
+          "playing": 25435,
+          "before": 25199,
+          "after": 26371,
+          "pct": 4.7
+        },
         {
           "ts": 1796863500,
           "playing": 24019,
           "before": 23651,
-          "after": 25219,
-          "pct": 6.6
+          "after": 25199,
+          "pct": 6.5
         },
         {
           "ts": 1796817600,
@@ -178,13 +225,6 @@
           "before": 27025,
           "after": 25947,
           "pct": -4
-        },
-        {
-          "ts": 1796692500,
-          "playing": 26072,
-          "before": 25513,
-          "after": 27024,
-          "pct": 5.9
         }
       ]
     }

@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10773907070,
-  "checked_at": "2026-12-10T03:13:20Z",
+  "checked_at": "2026-12-10T05:12:52Z",
   "chart_entry": {
     "universe_id": 10773907070,
     "name": "RoChess!",
-    "playing": 9234,
+    "playing": 7474,
     "root_place_id": 130878180532794,
-    "creator": "1 Elo Chess",
-    "visits": 44608539,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4b6ef8506db705f63e3227ba4af0e962/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 48
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773907070,
+    "rootPlaceId": 130878180532794,
+    "name": "RoChess!",
+    "description": "♟️ RoChess! ♟️\nPlay fast, rated chess on Roblox against real people!\n\n♟️ Rated online games across 9 time controls\n🔍 Game Review with accuracy scores, see your excellent moves and blunders!\n🧩 20,000+ rated puzzles\n📊 Analysis Board with a live engine\n🤖 19 bots from Beginner to Master\n📖 3,800+ openings recognised as you play\n🏆 Leaderboards for Bullet, Blitz, Rapid and Puzzles\n\n💡 New to chess? Start with an easy bot and work your way up to master!\n\n👍 Like and ⭐ Favourite to get updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 991905923,
+      "name": "1 Elo Chess",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 7429,
+    "visits": 44824010,
+    "maxPlayers": 50,
+    "created": "2026-10-31T00:31:58.935Z",
+    "updated": "2026-12-10T04:43:47.875Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Strategy",
+    "genre_l2": "Board & Card Games",
+    "untranslated_genre_l1": "strategy",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 45592,
+    "canonicalUrlPath": "/games/130878180532794/RoChess",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773907070,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4b6ef8506db705f63e3227ba4af0e962/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-10-31T00:31:58.935Z",
-      "updated": "2026-12-10T02:08:08.861Z",
-      "playing": 9210,
-      "visits": 44614560,
-      "favorites": 45468,
-      "likes": 16131,
-      "dislikes": 5546,
+      "updated": "2026-12-10T04:43:47.875Z",
+      "playing": 7475,
+      "visits": 44828367,
+      "favorites": 45594,
+      "likes": 16195,
+      "dislikes": 5566,
       "likeRatio": 74.4,
       "peak": 15601,
       "peakAt": 1796500800,
@@ -44,7 +84,7 @@
         "lowUsd": 9941,
         "highUsd": 62132,
         "monthlyRobux": 6540168,
-        "avgPlaying": 7907,
+        "avgPlaying": 7997,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,7 +105,6 @@
         }
       },
       "spark": [
-        6937,
         6736,
         6394,
         6196,
@@ -112,12 +151,20 @@
         8071,
         7107,
         6846,
-        7065
+        7065,
+        8911
       ],
       "url": "https://www.roblox.com/games/130878180532794",
       "change1h": null,
-      "change24h": null,
+      "change24h": 7.3,
       "updates": [
+        {
+          "ts": 1796872500,
+          "playing": 9187,
+          "before": 9047,
+          "after": 8193,
+          "pct": -9.4
+        },
         {
           "ts": 1796627700,
           "playing": 6234,
@@ -180,13 +227,6 @@
           "before": 5544,
           "after": 7796,
           "pct": 40.6
-        },
-        {
-          "ts": 1796108400,
-          "playing": 4559,
-          "before": 4956,
-          "after": 4692,
-          "pct": -5.3
         }
       ]
     }

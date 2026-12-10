@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10774789440,
-  "checked_at": "2026-12-10T03:15:34Z",
+  "checked_at": "2026-12-10T05:14:54Z",
   "chart_entry": {
     "universe_id": 10774789440,
     "name": "[🎄]Don't Let Sheldon Be Late",
-    "playing": 2755,
+    "playing": 1821,
     "root_place_id": 94479384469367,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6e5cf43895354d258716368dbfa16180/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 84
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10774789440,
+    "rootPlaceId": 94479384469367,
+    "name": "[🎄]Don't Let Sheldon Be Late",
+    "description": "Don't Let Sheldon Be Late\n\nTry and get to school in one piece!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 5389771360,
+      "name": "Sipnwhat",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 1791,
+    "visits": 3763503,
+    "maxPlayers": 16,
+    "created": "2026-11-05T11:23:58.919Z",
+    "updated": "2026-12-10T03:47:47.538Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Vehicle Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 47257,
+    "canonicalUrlPath": "/games/94479384469367/Dont-Let-Sheldon-Be-Late",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10774789440,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6e5cf43895354d258716368dbfa16180/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-05T11:23:58.919Z",
-      "updated": "2026-12-10T01:47:07.668Z",
-      "playing": 2807,
-      "visits": 3735484,
-      "favorites": 47025,
-      "likes": 51759,
-      "dislikes": 2875,
+      "updated": "2026-12-10T03:47:47.538Z",
+      "playing": 1876,
+      "visits": 3764162,
+      "favorites": 47263,
+      "likes": 52060,
+      "dislikes": 2892,
       "likeRatio": 94.7,
       "peak": 5737,
       "peakAt": 1796502127,
@@ -44,7 +84,7 @@
         "lowUsd": 22120,
         "highUsd": 58986,
         "monthlyRobux": 9701657,
-        "avgPlaying": 1581,
+        "avgPlaying": 1585,
         "basis": "Top Earning chart",
         "earningRank": 327,
         "tiers": {
@@ -63,10 +103,6 @@
         }
       },
       "spark": [
-        2796,
-        2558,
-        2303,
-        2081,
         1858,
         1642,
         1391,
@@ -110,18 +146,29 @@
         2844,
         3026,
         2954,
-        2807
+        2807,
+        2642,
+        2370,
+        2062,
+        1884
       ],
       "url": "https://www.roblox.com/games/94479384469367",
-      "change1h": -7.6,
-      "change24h": -4.4,
+      "change1h": -18.4,
+      "change24h": -2.7,
       "updates": [
+        {
+          "ts": 1796873400,
+          "playing": 2642,
+          "before": 2851,
+          "after": 2144,
+          "pct": -24.8
+        },
         {
           "ts": 1796861700,
           "playing": 2486,
           "before": 2304,
-          "after": 2859,
-          "pct": 24.1
+          "after": 2851,
+          "pct": 23.8
         },
         {
           "ts": 1796850000,
@@ -178,13 +225,6 @@
           "before": 1375,
           "after": 854,
           "pct": -37.9
-        },
-        {
-          "ts": 1796622300,
-          "playing": 2211,
-          "before": 3321,
-          "after": 1375,
-          "pct": -58.6
         }
       ]
     }
@@ -698,9 +738,9 @@
       "id": 2114267703,
       "productId": 3742146650,
       "name": "Banana Mobile",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -713,15 +753,15 @@
       "displayDescription": "Unlock The Banana Mobile!",
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-09T20:49:43.029Z",
-      "updated": "2026-12-09T20:49:58.211Z"
+      "updated": "2026-12-10T04:01:00.96Z"
     },
     {
       "id": 2109860228,
       "productId": 3740781498,
       "name": "Prettifun Bundle",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -734,7 +774,7 @@
       "displayDescription": "Unlock The Prettifun Bundle!",
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-06T19:21:46.65Z",
-      "updated": "2026-12-06T19:22:00.11Z"
+      "updated": "2026-12-10T03:26:22.467Z"
     },
     {
       "id": 2100308202,
@@ -1290,9 +1330,9 @@
         "id": 2114267703,
         "productId": 3742146650,
         "name": "Banana Mobile",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1305,15 +1345,15 @@
         "displayDescription": "Unlock The Banana Mobile!",
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-09T20:49:43.029Z",
-        "updated": "2026-12-09T20:49:58.211Z"
+        "updated": "2026-12-10T04:01:00.96Z"
       },
       {
         "id": 2109860228,
         "productId": 3740781498,
         "name": "Prettifun Bundle",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1326,7 +1366,7 @@
         "displayDescription": "Unlock The Prettifun Bundle!",
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-06T19:21:46.65Z",
-        "updated": "2026-12-06T19:22:00.11Z"
+        "updated": "2026-12-10T03:26:22.467Z"
       },
       {
         "id": 2100308202,

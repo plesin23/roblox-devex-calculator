@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776189082,
-  "checked_at": "2026-12-10T03:14:20Z",
+  "checked_at": "2026-12-10T05:13:48Z",
   "chart_entry": {
     "universe_id": 10776189082,
     "name": "Ragdoll Streets",
-    "playing": 7350,
+    "playing": 6421,
     "root_place_id": 138682348616613,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 29
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10776189082,
+    "rootPlaceId": 138682348616613,
+    "name": "Ragdoll Streets",
+    "description": "Run the Ragdoll Streets!\n\n🥊 Fight players and bots with ragdoll physics!\n🔫 Gear up with guns, bats, explosives and more!\n🚗 Drive around the city and send ragdolls flying!\n🏠 Break into homes and stores, then make your escape!\n👥 Bring your friends or roam on your own!\n\nBIG updates coming soon!\n📱 Available on mobile, tablet, console, and PC!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 464168286,
+      "name": "MVP concepts",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 6393,
+    "visits": 7347089,
+    "maxPlayers": 12,
+    "created": "2026-11-12T18:01:17.595Z",
+    "updated": "2026-12-10T03:32:19.908Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Physics Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 191140,
+    "canonicalUrlPath": "/games/138682348616613/Ragdoll-Streets",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10776189082,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-12T18:01:17.595Z",
-      "updated": "2026-12-09T10:06:29.623Z",
-      "playing": 7266,
-      "visits": 7268370,
-      "favorites": 189411,
-      "likes": 4246,
-      "dislikes": 3300,
+      "updated": "2026-12-10T03:32:19.908Z",
+      "playing": 6458,
+      "visits": 7348845,
+      "favorites": 191208,
+      "likes": 4287,
+      "dislikes": 3326,
       "likeRatio": 56.3,
       "peak": 11431,
       "peakAt": 1796823000,
@@ -44,7 +84,7 @@
         "lowUsd": 9941,
         "highUsd": 62132,
         "monthlyRobux": 6540168,
-        "avgPlaying": 8056,
+        "avgPlaying": 8049,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +105,6 @@
         }
       },
       "spark": [
-        7015,
-        6741,
-        6528,
-        6776,
         6693,
         6509,
         6188,
@@ -112,12 +148,23 @@
         8259,
         8092,
         7749,
-        7709
+        7709,
+        7218,
+        6892,
+        6616,
+        6548
       ],
       "url": "https://www.roblox.com/games/138682348616613",
-      "change1h": -8.5,
-      "change24h": 3.4,
+      "change1h": -2.4,
+      "change24h": -3.2,
       "updates": [
+        {
+          "ts": 1796874300,
+          "playing": 7047,
+          "before": 7842,
+          "after": 6609,
+          "pct": -15.7
+        },
         {
           "ts": 1796804100,
           "playing": 6051,
@@ -180,13 +227,6 @@
           "before": 4761,
           "after": 3884,
           "pct": -18.4
-        },
-        {
-          "ts": 1796601600,
-          "playing": 5742,
-          "before": 6274,
-          "after": 5541,
-          "pct": -11.7
         }
       ]
     }

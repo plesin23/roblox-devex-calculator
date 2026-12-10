@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10778230069,
-  "checked_at": "2026-12-10T03:14:17Z",
+  "checked_at": "2026-12-10T05:13:45Z",
   "chart_entry": {
     "universe_id": 10778230069,
     "name": "ChessBox [VR]",
-    "playing": 4590,
+    "playing": 3729,
     "root_place_id": 80635699394381,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 21
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10778230069,
+    "rootPlaceId": 80635699394381,
+    "name": "ChessBox [VR]",
+    "description": "a pawn can be anything if it keeps pushing forward.\ncheating is not tolerated at all and you will be banned.\n\n\nCODES \nKRAMPUS\nMERRYXMAS\n5KCCU!\n1MVISITS!\nUPDATE2\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 636215702,
+      "name": "ChessBlox Offical",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3710,
+    "visits": 3699494,
+    "maxPlayers": 32,
+    "created": "2026-11-21T14:28:20.315Z",
+    "updated": "2026-12-10T03:20:08.854Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Strategy",
+    "genre_l2": "",
+    "untranslated_genre_l1": "strategy",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 18826,
+    "canonicalUrlPath": "/games/80635699394381/ChessBox",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10778230069,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-a38e3b4c753fcd4c795787afb52b262d/150/150/Image/Png/noFilter",
       "maxPlayers": 32,
       "created": "2026-11-21T14:28:20.315Z",
-      "updated": "2026-12-09T11:30:40.492Z",
-      "playing": 4601,
-      "visits": 3661557,
-      "favorites": 18610,
-      "likes": 6575,
-      "dislikes": 1487,
+      "updated": "2026-12-10T03:20:08.854Z",
+      "playing": 3727,
+      "visits": 3700682,
+      "favorites": 18832,
+      "likes": 6647,
+      "dislikes": 1499,
       "likeRatio": 81.6,
       "peak": 6355,
       "peakAt": 1796737500,
@@ -65,10 +105,6 @@
         }
       },
       "spark": [
-        4154,
-        3952,
-        3686,
-        4158,
         4180,
         3821,
         3624,
@@ -112,12 +148,23 @@
         4904,
         5031,
         5014,
-        4815
+        4815,
+        4303,
+        4127,
+        3970,
+        3836
       ],
       "url": "https://www.roblox.com/games/80635699394381",
-      "change1h": -7.2,
-      "change24h": 6.6,
+      "change1h": -6.1,
+      "change24h": -9.5,
       "updates": [
+        {
+          "ts": 1796873400,
+          "playing": 4303,
+          "before": 4802,
+          "after": 3949,
+          "pct": -17.8
+        },
         {
           "ts": 1796807700,
           "playing": 3654,
@@ -180,13 +227,6 @@
           "before": 3414,
           "after": 4518,
           "pct": 32.3
-        },
-        {
-          "ts": 1796530500,
-          "playing": 4224,
-          "before": 3988,
-          "after": 3761,
-          "pct": -5.7
         }
       ]
     }
