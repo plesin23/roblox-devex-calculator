@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10773001670,
-  "checked_at": "2026-12-10T18:00:34Z",
+  "checked_at": "2026-12-10T19:58:52Z",
   "chart_entry": {
     "universe_id": 10773001670,
     "name": "[RANKED] Towers of Fortune",
-    "playing": 8179,
+    "playing": 7154,
     "root_place_id": 108114331578868,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0ce2d50bb1cc40076a18b76838cf9655/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 83
+    "rank_change": -2,
+    "rank": 85
   },
   "robloxGame": null,
   "secondary": {
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0ce2d50bb1cc40076a18b76838cf9655/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-10-25T19:28:39.93Z",
-      "updated": "2026-12-10T16:13:18.41Z",
-      "playing": 8238,
-      "visits": 27210734,
-      "favorites": 66227,
-      "likes": 213093,
-      "dislikes": 8676,
+      "updated": "2026-12-10T19:58:20.476Z",
+      "playing": 7052,
+      "visits": 27332053,
+      "favorites": 66364,
+      "likes": 213606,
+      "dislikes": 8705,
       "likeRatio": 96.1,
       "peak": 18534,
       "peakAt": 1795369500,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 27238,
-        "lowUsd": 16343,
-        "highUsd": 43580,
-        "monthlyRobux": 7167843,
-        "avgPlaying": 5529,
+        "monthlyUsd": 27101,
+        "lowUsd": 16261,
+        "highUsd": 43362,
+        "monthlyRobux": 7131945,
+        "avgPlaying": 5549,
         "basis": "Top Earning chart",
-        "earningRank": 432,
+        "earningRank": 434,
         "tiers": {
           "low": {
-            "usd": 16343,
-            "robux": 4300706
+            "usd": 16261,
+            "robux": 4279167
           },
           "typical": {
-            "usd": 27238,
-            "robux": 7167843
+            "usd": 27101,
+            "robux": 7131945
           },
           "high": {
-            "usd": 43580,
-            "robux": 11468548
+            "usd": 43362,
+            "robux": 11411112
           }
         }
       },
       "spark": [
-        8562,
-        8349,
-        8039,
-        7771,
         6904,
         6489,
         5964,
@@ -110,18 +106,29 @@
         7878,
         8104,
         8221,
-        8238
+        8238,
+        8180,
+        8013,
+        7822,
+        7369
       ],
       "url": "https://www.roblox.com/games/108114331578868",
-      "change1h": 1.8,
-      "change24h": -6.2,
+      "change1h": -12.4,
+      "change24h": -2,
       "updates": [
+        {
+          "ts": 1796931000,
+          "playing": 7626,
+          "before": 8106,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796919300,
           "playing": 7878,
           "before": 7066,
-          "after": 8170,
-          "pct": 15.6
+          "after": 8106,
+          "pct": 14.7
         },
         {
           "ts": 1796886000,
@@ -178,13 +185,6 @@
           "before": 6974,
           "after": 6628,
           "pct": -5
-        },
-        {
-          "ts": 1796420700,
-          "playing": 7530,
-          "before": 9145,
-          "after": 6814,
-          "pct": -25.5
         }
       ]
     }
@@ -273,6 +273,174 @@
       "displayIconImageAssetId": 86694838232791,
       "created": "2026-11-13T23:57:00.115Z",
       "updated": "2026-11-13T23:58:44.551Z"
+    },
+    {
+      "id": 2118025113,
+      "productId": 3742630443,
+      "name": "Girl 2 Skin Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1078766618,
+        "name": "900 Pixels",
+        "deprecatedId": 11891153172
+      },
+      "displayName": "Girl 2 Skin Pack",
+      "displayDescription": "Unlocks the Girl 2 skin pack: 3 Minecraft skins - Pink Stripes, Red Top and White Dress.",
+      "displayIconImageAssetId": 84968945668439,
+      "created": "2026-12-10T18:34:04.373Z",
+      "updated": "2026-12-10T18:34:04.373Z"
+    },
+    {
+      "id": 2118217146,
+      "productId": 3742630388,
+      "name": "Girl Skin Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1078766618,
+        "name": "900 Pixels",
+        "deprecatedId": 11891153172
+      },
+      "displayName": "Girl Skin Pack",
+      "displayDescription": "Unlocks the Girl skin pack: 3 Minecraft skins - Black Jacket, Pink Bunny and Panda.",
+      "displayIconImageAssetId": 87059906697066,
+      "created": "2026-12-10T18:33:54.425Z",
+      "updated": "2026-12-10T18:33:54.425Z"
+    },
+    {
+      "id": 2118277209,
+      "productId": 3742630288,
+      "name": "Boy 2 Skin Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1078766618,
+        "name": "900 Pixels",
+        "deprecatedId": 11891153172
+      },
+      "displayName": "Boy 2 Skin Pack",
+      "displayDescription": "Unlocks the Boy 2 skin pack: 3 Minecraft skins - White Onesie, Red Shirt and Striped Sweater.",
+      "displayIconImageAssetId": 129336411175220,
+      "created": "2026-12-10T18:33:39.371Z",
+      "updated": "2026-12-10T18:33:39.371Z"
+    },
+    {
+      "id": 2117995084,
+      "productId": 3742630205,
+      "name": "Boy Skin Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1078766618,
+        "name": "900 Pixels",
+        "deprecatedId": 11891153172
+      },
+      "displayName": "Boy Skin Pack",
+      "displayDescription": "Unlocks the Boy skin pack: 3 Minecraft skins - Black Hoodie, Grey Sweater and All Black.",
+      "displayIconImageAssetId": 139237741338147,
+      "created": "2026-12-10T18:33:27.14Z",
+      "updated": "2026-12-10T18:33:27.14Z"
+    },
+    {
+      "id": 2116867210,
+      "productId": 3742630117,
+      "name": "Derp Skin Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1078766618,
+        "name": "900 Pixels",
+        "deprecatedId": 11891153172
+      },
+      "displayName": "Derp Skin Pack",
+      "displayDescription": "Unlocks the Derp skin pack: 3 fan-made Minecraft skins - Green Blob, Adventurer and Banana.",
+      "displayIconImageAssetId": 102109686508459,
+      "created": "2026-12-10T18:33:14.001Z",
+      "updated": "2026-12-10T18:33:14.001Z"
+    },
+    {
+      "id": 2116579243,
+      "productId": 3742629944,
+      "name": "Unstabl Skin Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1078766618,
+        "name": "900 Pixels",
+        "deprecatedId": 11891153172
+      },
+      "displayName": "Unstabl Skin Pack",
+      "displayDescription": "Unlocks the Unstabl skin pack: 3 fan-made Minecraft skins - Cyan Hoodie, Skull Mask and Purple Crown.",
+      "displayIconImageAssetId": 116603337450560,
+      "created": "2026-12-10T18:32:49.108Z",
+      "updated": "2026-12-10T18:32:49.108Z"
+    },
+    {
+      "id": 2117401206,
+      "productId": 3742629735,
+      "name": "Vocaloid Skin Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1078766618,
+        "name": "900 Pixels",
+        "deprecatedId": 11891153172
+      },
+      "displayName": "Vocaloid Skin Pack",
+      "displayDescription": "Unlocks the Vocaloid skin pack: 3 fan-made Minecraft skins - Yellow Bow, Red Drills and Teal Twintails.",
+      "displayIconImageAssetId": 74756720615617,
+      "created": "2026-12-10T18:32:24.268Z",
+      "updated": "2026-12-10T18:32:24.268Z"
+    },
+    {
+      "id": 2116891171,
+      "productId": 3742629548,
+      "name": "Youtube Legends Skin Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1078766618,
+        "name": "900 Pixels",
+        "deprecatedId": 11891153172
+      },
+      "displayName": "Youtube Legends Skin Pack",
+      "displayDescription": "Unlocks the Youtube Legends skin pack: 3 fan-made Minecraft skins - Pig King, Goggles and Orange Cat.",
+      "displayIconImageAssetId": 78672390453599,
+      "created": "2026-12-10T18:31:58.66Z",
+      "updated": "2026-12-10T18:31:58.66Z"
     }
   ],
   "errors": [],
@@ -361,6 +529,174 @@
         "displayIconImageAssetId": 86694838232791,
         "created": "2026-11-13T23:57:00.115Z",
         "updated": "2026-11-13T23:58:44.551Z"
+      },
+      {
+        "id": 2118025113,
+        "productId": 3742630443,
+        "name": "Girl 2 Skin Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1078766618,
+          "name": "900 Pixels",
+          "deprecatedId": 11891153172
+        },
+        "displayName": "Girl 2 Skin Pack",
+        "displayDescription": "Unlocks the Girl 2 skin pack: 3 Minecraft skins - Pink Stripes, Red Top and White Dress.",
+        "displayIconImageAssetId": 84968945668439,
+        "created": "2026-12-10T18:34:04.373Z",
+        "updated": "2026-12-10T18:34:04.373Z"
+      },
+      {
+        "id": 2118217146,
+        "productId": 3742630388,
+        "name": "Girl Skin Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1078766618,
+          "name": "900 Pixels",
+          "deprecatedId": 11891153172
+        },
+        "displayName": "Girl Skin Pack",
+        "displayDescription": "Unlocks the Girl skin pack: 3 Minecraft skins - Black Jacket, Pink Bunny and Panda.",
+        "displayIconImageAssetId": 87059906697066,
+        "created": "2026-12-10T18:33:54.425Z",
+        "updated": "2026-12-10T18:33:54.425Z"
+      },
+      {
+        "id": 2118277209,
+        "productId": 3742630288,
+        "name": "Boy 2 Skin Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1078766618,
+          "name": "900 Pixels",
+          "deprecatedId": 11891153172
+        },
+        "displayName": "Boy 2 Skin Pack",
+        "displayDescription": "Unlocks the Boy 2 skin pack: 3 Minecraft skins - White Onesie, Red Shirt and Striped Sweater.",
+        "displayIconImageAssetId": 129336411175220,
+        "created": "2026-12-10T18:33:39.371Z",
+        "updated": "2026-12-10T18:33:39.371Z"
+      },
+      {
+        "id": 2117995084,
+        "productId": 3742630205,
+        "name": "Boy Skin Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1078766618,
+          "name": "900 Pixels",
+          "deprecatedId": 11891153172
+        },
+        "displayName": "Boy Skin Pack",
+        "displayDescription": "Unlocks the Boy skin pack: 3 Minecraft skins - Black Hoodie, Grey Sweater and All Black.",
+        "displayIconImageAssetId": 139237741338147,
+        "created": "2026-12-10T18:33:27.14Z",
+        "updated": "2026-12-10T18:33:27.14Z"
+      },
+      {
+        "id": 2116867210,
+        "productId": 3742630117,
+        "name": "Derp Skin Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1078766618,
+          "name": "900 Pixels",
+          "deprecatedId": 11891153172
+        },
+        "displayName": "Derp Skin Pack",
+        "displayDescription": "Unlocks the Derp skin pack: 3 fan-made Minecraft skins - Green Blob, Adventurer and Banana.",
+        "displayIconImageAssetId": 102109686508459,
+        "created": "2026-12-10T18:33:14.001Z",
+        "updated": "2026-12-10T18:33:14.001Z"
+      },
+      {
+        "id": 2116579243,
+        "productId": 3742629944,
+        "name": "Unstabl Skin Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1078766618,
+          "name": "900 Pixels",
+          "deprecatedId": 11891153172
+        },
+        "displayName": "Unstabl Skin Pack",
+        "displayDescription": "Unlocks the Unstabl skin pack: 3 fan-made Minecraft skins - Cyan Hoodie, Skull Mask and Purple Crown.",
+        "displayIconImageAssetId": 116603337450560,
+        "created": "2026-12-10T18:32:49.108Z",
+        "updated": "2026-12-10T18:32:49.108Z"
+      },
+      {
+        "id": 2117401206,
+        "productId": 3742629735,
+        "name": "Vocaloid Skin Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1078766618,
+          "name": "900 Pixels",
+          "deprecatedId": 11891153172
+        },
+        "displayName": "Vocaloid Skin Pack",
+        "displayDescription": "Unlocks the Vocaloid skin pack: 3 fan-made Minecraft skins - Yellow Bow, Red Drills and Teal Twintails.",
+        "displayIconImageAssetId": 74756720615617,
+        "created": "2026-12-10T18:32:24.268Z",
+        "updated": "2026-12-10T18:32:24.268Z"
+      },
+      {
+        "id": 2116891171,
+        "productId": 3742629548,
+        "name": "Youtube Legends Skin Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1078766618,
+          "name": "900 Pixels",
+          "deprecatedId": 11891153172
+        },
+        "displayName": "Youtube Legends Skin Pack",
+        "displayDescription": "Unlocks the Youtube Legends skin pack: 3 fan-made Minecraft skins - Pig King, Goggles and Orange Cat.",
+        "displayIconImageAssetId": 78672390453599,
+        "created": "2026-12-10T18:31:58.66Z",
+        "updated": "2026-12-10T18:31:58.66Z"
       }
     ],
     "nextPageToken": ""
