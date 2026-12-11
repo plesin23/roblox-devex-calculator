@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10775250107,
-  "checked_at": "2026-12-10T23:46:23Z",
+  "checked_at": "2026-12-11T02:13:36Z",
   "chart_entry": {
     "universe_id": 10775250107,
     "name": "[UPDATES!] Ability Ragdoll Testground",
-    "playing": 4712,
+    "playing": 4121,
     "root_place_id": 89185229284747,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 44
   },
   "robloxGame": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-08T00:09:25.82Z",
-      "updated": "2026-12-10T23:36:16.8Z",
-      "playing": 4596,
-      "visits": 8677685,
-      "favorites": 22144,
-      "likes": 6418,
-      "dislikes": 1006,
-      "likeRatio": 86.4,
+      "updated": "2026-12-11T02:09:00.43Z",
+      "playing": 4155,
+      "visits": 8764402,
+      "favorites": 22342,
+      "likes": 6478,
+      "dislikes": 1013,
+      "likeRatio": 86.5,
       "peak": 6898,
       "peakAt": 1796482800,
       "trackedSince": 1795732371,
@@ -44,7 +44,7 @@
         "lowUsd": 9805,
         "highUsd": 61281,
         "monthlyRobux": 6450606,
-        "avgPlaying": 4058,
+        "avgPlaying": 4079,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,59 +65,66 @@
         }
       },
       "spark": [
-        4096,
-        4123,
-        4147,
-        3989,
-        3838,
-        3883,
-        3625,
-        3660,
-        3477,
-        3506,
-        3410,
-        3391,
-        3311,
-        3213,
-        3385,
-        3411,
-        3258,
-        3229,
-        3260,
-        3446,
-        3616,
-        3835,
-        3948,
-        4283,
-        4495,
-        4880,
-        5043,
-        5119,
-        5064,
-        5053,
-        4797,
-        4647,
-        4723,
-        4690,
-        4576,
-        4496,
-        4209,
-        4099,
-        3967,
-        3990,
-        4017,
-        4068,
-        3987,
-        4070,
-        4453,
-        4555,
-        4663,
-        4596
+        3782,
+        3729,
+        3606,
+        3542,
+        3497,
+        3405,
+        3439,
+        3372,
+        3292,
+        3279,
+        3399,
+        3328,
+        3214,
+        3251,
+        3315,
+        3476,
+        3791,
+        3875,
+        4117,
+        4465,
+        4752,
+        5006,
+        5076,
+        5166,
+        5017,
+        4961,
+        4817,
+        4654,
+        4648,
+        4593,
+        4542,
+        4423,
+        4161,
+        4088,
+        3966,
+        4027,
+        4118,
+        4011,
+        4075,
+        4282,
+        4476,
+        4673,
+        4698,
+        4676,
+        4374,
+        4121,
+        4320,
+        4146
       ],
       "url": "https://www.roblox.com/games/89185229284747",
-      "change1h": 0.9,
-      "change24h": 4.9,
+      "change1h": -1.5,
+      "change24h": 8.3,
       "updates": [
+        {
+          "ts": 1796948100,
+          "playing": 4450,
+          "before": 4434,
+          "after": 4215,
+          "pct": -4.9
+        },
         {
           "ts": 1796935500,
           "playing": 4068,
@@ -180,13 +187,6 @@
           "before": 5029,
           "after": 4125,
           "pct": -18
-        },
-        {
-          "ts": 1796767200,
-          "playing": 5250,
-          "before": 5250,
-          "after": 5168,
-          "pct": -1.6
         }
       ]
     }
@@ -385,9 +385,9 @@
       "id": 2114923564,
       "productId": 3742033216,
       "name": "Gorilla Arms",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -400,15 +400,15 @@
       "displayDescription": "The Cyberpunk ability Gorilla Arms on its own, yours forever. (The Cyberpunk Pack has all five.)",
       "displayIconImageAssetId": 105130041066215,
       "created": "2026-12-09T14:25:49.344Z",
-      "updated": "2026-12-10T00:13:15.906Z"
+      "updated": "2026-12-10T23:46:37.274Z"
     },
     {
       "id": 2114683717,
       "productId": 3742033210,
       "name": "System Crash",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -421,15 +421,15 @@
       "displayDescription": "The Cyberpunk ability System Crash on its own, yours forever. (The Cyberpunk Pack has all five.)",
       "displayIconImageAssetId": 97501067296304,
       "created": "2026-12-09T14:25:47.717Z",
-      "updated": "2026-12-10T00:13:09.122Z"
+      "updated": "2026-12-10T23:46:38.334Z"
     },
     {
       "id": 2113181710,
       "productId": 3742033203,
       "name": "Nanowire",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -442,15 +442,15 @@
       "displayDescription": "The Cyberpunk ability Nanowire on its own, yours forever. (The Cyberpunk Pack has all five.)",
       "displayIconImageAssetId": 138942183263905,
       "created": "2026-12-09T14:25:46.109Z",
-      "updated": "2026-12-10T00:13:02.423Z"
+      "updated": "2026-12-10T23:46:39.423Z"
     },
     {
       "id": 2113827671,
       "productId": 3742033194,
       "name": "Thermal Arm Blades",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -463,15 +463,15 @@
       "displayDescription": "The Cyberpunk ability Thermal Arm Blades on its own, yours forever. (The Cyberpunk Pack has all five.)",
       "displayIconImageAssetId": 128954953025373,
       "created": "2026-12-09T14:25:43.946Z",
-      "updated": "2026-12-10T00:12:54.664Z"
+      "updated": "2026-12-10T23:46:40.532Z"
     },
     {
       "id": 2114791667,
       "productId": 3742033183,
       "name": "Overclock",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -484,49 +484,7 @@
       "displayDescription": "The Cyberpunk ability Overclock on its own, yours forever. (The Cyberpunk Pack has all five.)",
       "displayIconImageAssetId": 86696316737431,
       "created": "2026-12-09T14:25:42.284Z",
-      "updated": "2026-12-10T00:12:47.984Z"
-    },
-    {
-      "id": 2113579672,
-      "productId": 3742032992,
-      "name": "Starter Pack",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 593538671,
-        "name": "Dice's DEV Team",
-        "deprecatedId": 10902265421
-      },
-      "displayName": "Starter Pack",
-      "displayDescription": "Pick any one Legendary and any one Mythic - both unlocked at full Mastery, every mode open. You choose them; nothing random.",
-      "displayIconImageAssetId": 84085118599123,
-      "created": "2026-12-09T14:24:57.537Z",
-      "updated": "2026-12-10T00:11:21.01Z"
-    },
-    {
-      "id": 2112905583,
-      "productId": 3742032979,
-      "name": "All Abilities",
-      "isForSale": true,
-      "price": 1999,
-      "userBasePriceInRobux": 1999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 593538671,
-        "name": "Dice's DEV Team",
-        "deprecatedId": 10902265421
-      },
-      "displayName": "All Abilities",
-      "displayDescription": "Every ability you can spin or buy, unlocked: every rarity, the Cyberpunk and Explosives packs, Blackwall Gateway and the Winter set - and each new one as it comes out. Kill-ladder and VIP rewards stay earned their own way; modes are awakened by Mastery.",
-      "displayIconImageAssetId": 78715443645796,
-      "created": "2026-12-09T14:24:55.671Z",
-      "updated": "2026-12-10T00:11:13.561Z"
+      "updated": "2026-12-10T23:46:41.713Z"
     },
     {
       "id": 2114069542,
@@ -674,6 +632,48 @@
       "displayIconImageAssetId": 125268851887023,
       "created": "2026-12-09T14:25:17.738Z",
       "updated": "2026-12-10T23:44:38.185Z"
+    },
+    {
+      "id": 2113579672,
+      "productId": 3742032992,
+      "name": "Starter Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "Starter Pack",
+      "displayDescription": "Pick any one Legendary and any one Mythic - both unlocked at full Mastery, every mode open. You choose them; nothing random.",
+      "displayIconImageAssetId": 84085118599123,
+      "created": "2026-12-09T14:24:57.537Z",
+      "updated": "2026-12-10T23:46:42.83Z"
+    },
+    {
+      "id": 2112905583,
+      "productId": 3742032979,
+      "name": "All Abilities",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "All Abilities",
+      "displayDescription": "Every ability you can spin or buy, unlocked: every rarity, the Cyberpunk and Explosives packs, Blackwall Gateway and the Winter set - and each new one as it comes out. Kill-ladder and VIP rewards stay earned their own way; modes are awakened by Mastery.",
+      "displayIconImageAssetId": 78715443645796,
+      "created": "2026-12-09T14:24:55.671Z",
+      "updated": "2026-12-10T23:46:43.928Z"
     },
     {
       "id": 2113451579,
@@ -914,9 +914,9 @@
         "id": 2114923564,
         "productId": 3742033216,
         "name": "Gorilla Arms",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -929,15 +929,15 @@
         "displayDescription": "The Cyberpunk ability Gorilla Arms on its own, yours forever. (The Cyberpunk Pack has all five.)",
         "displayIconImageAssetId": 105130041066215,
         "created": "2026-12-09T14:25:49.344Z",
-        "updated": "2026-12-10T00:13:15.906Z"
+        "updated": "2026-12-10T23:46:37.274Z"
       },
       {
         "id": 2114683717,
         "productId": 3742033210,
         "name": "System Crash",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -950,15 +950,15 @@
         "displayDescription": "The Cyberpunk ability System Crash on its own, yours forever. (The Cyberpunk Pack has all five.)",
         "displayIconImageAssetId": 97501067296304,
         "created": "2026-12-09T14:25:47.717Z",
-        "updated": "2026-12-10T00:13:09.122Z"
+        "updated": "2026-12-10T23:46:38.334Z"
       },
       {
         "id": 2113181710,
         "productId": 3742033203,
         "name": "Nanowire",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -971,15 +971,15 @@
         "displayDescription": "The Cyberpunk ability Nanowire on its own, yours forever. (The Cyberpunk Pack has all five.)",
         "displayIconImageAssetId": 138942183263905,
         "created": "2026-12-09T14:25:46.109Z",
-        "updated": "2026-12-10T00:13:02.423Z"
+        "updated": "2026-12-10T23:46:39.423Z"
       },
       {
         "id": 2113827671,
         "productId": 3742033194,
         "name": "Thermal Arm Blades",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -992,15 +992,15 @@
         "displayDescription": "The Cyberpunk ability Thermal Arm Blades on its own, yours forever. (The Cyberpunk Pack has all five.)",
         "displayIconImageAssetId": 128954953025373,
         "created": "2026-12-09T14:25:43.946Z",
-        "updated": "2026-12-10T00:12:54.664Z"
+        "updated": "2026-12-10T23:46:40.532Z"
       },
       {
         "id": 2114791667,
         "productId": 3742033183,
         "name": "Overclock",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1013,49 +1013,7 @@
         "displayDescription": "The Cyberpunk ability Overclock on its own, yours forever. (The Cyberpunk Pack has all five.)",
         "displayIconImageAssetId": 86696316737431,
         "created": "2026-12-09T14:25:42.284Z",
-        "updated": "2026-12-10T00:12:47.984Z"
-      },
-      {
-        "id": 2113579672,
-        "productId": 3742032992,
-        "name": "Starter Pack",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 593538671,
-          "name": "Dice's DEV Team",
-          "deprecatedId": 10902265421
-        },
-        "displayName": "Starter Pack",
-        "displayDescription": "Pick any one Legendary and any one Mythic - both unlocked at full Mastery, every mode open. You choose them; nothing random.",
-        "displayIconImageAssetId": 84085118599123,
-        "created": "2026-12-09T14:24:57.537Z",
-        "updated": "2026-12-10T00:11:21.01Z"
-      },
-      {
-        "id": 2112905583,
-        "productId": 3742032979,
-        "name": "All Abilities",
-        "isForSale": true,
-        "price": 1999,
-        "userBasePriceInRobux": 1999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 593538671,
-          "name": "Dice's DEV Team",
-          "deprecatedId": 10902265421
-        },
-        "displayName": "All Abilities",
-        "displayDescription": "Every ability you can spin or buy, unlocked: every rarity, the Cyberpunk and Explosives packs, Blackwall Gateway and the Winter set - and each new one as it comes out. Kill-ladder and VIP rewards stay earned their own way; modes are awakened by Mastery.",
-        "displayIconImageAssetId": 78715443645796,
-        "created": "2026-12-09T14:24:55.671Z",
-        "updated": "2026-12-10T00:11:13.561Z"
+        "updated": "2026-12-10T23:46:41.713Z"
       },
       {
         "id": 2114069542,
@@ -1203,6 +1161,48 @@
         "displayIconImageAssetId": 125268851887023,
         "created": "2026-12-09T14:25:17.738Z",
         "updated": "2026-12-10T23:44:38.185Z"
+      },
+      {
+        "id": 2113579672,
+        "productId": 3742032992,
+        "name": "Starter Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "Starter Pack",
+        "displayDescription": "Pick any one Legendary and any one Mythic - both unlocked at full Mastery, every mode open. You choose them; nothing random.",
+        "displayIconImageAssetId": 84085118599123,
+        "created": "2026-12-09T14:24:57.537Z",
+        "updated": "2026-12-10T23:46:42.83Z"
+      },
+      {
+        "id": 2112905583,
+        "productId": 3742032979,
+        "name": "All Abilities",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "All Abilities",
+        "displayDescription": "Every ability you can spin or buy, unlocked: every rarity, the Cyberpunk and Explosives packs, Blackwall Gateway and the Winter set - and each new one as it comes out. Kill-ladder and VIP rewards stay earned their own way; modes are awakened by Mastery.",
+        "displayIconImageAssetId": 78715443645796,
+        "created": "2026-12-09T14:24:55.671Z",
+        "updated": "2026-12-10T23:46:43.928Z"
       },
       {
         "id": 2113451579,
