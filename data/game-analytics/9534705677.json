@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 9534705677,
-  "checked_at": "2026-12-11T04:02:54Z",
+  "checked_at": "2026-12-11T06:03:43Z",
   "chart_entry": {
     "universe_id": 9534705677,
     "name": "[BLACK FRIDAY] Sniper Arena",
-    "playing": 5723,
+    "playing": 6312,
     "root_place_id": 122446657157717,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 40
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 9534705677,
+    "rootPlaceId": 122446657157717,
+    "name": "[BLACK FRIDAY] Sniper Arena",
+    "description": "Welcome to Sniper Arena — Fast-paced sniper battles. Play fair. Win with skill.\nSkins are cosmetic only — no stat boosts, no pay-to-win.\nJoin Ranked matches and defeat other players to earn awesome rewards!\nCheating results in a permanent ban. No second chances.\n\n🔫 Eliminate enemies with your sniper!\n🔑 Unlock more snipers!\n📦 Open crates to get more skins!\n🤑 Sell your skins on the market to earn CASH!\n💵 Use CASH to unlock premium skins!\n📈 Experience a real player-driven market — get awesome skins even without spending!\n\n🎮 Available on Desktop, Phones, Tablets, XBOX, & PlayStation 5!\n⭐ Premium players earn +20% in-match Credits!\n👥 Play with friends to earn +20% in-match Credits!\n\nControls:\n💻PC\nLMB: Shoot\nRMB: Aim\nV: Inspect\nCtrl / C: Crouch & Slide\n\n🎮Controller\nR2: Shoot\nL2: Aim\nY: Inspect\n\n📱Mobile\nSupports auto-lock\n\n🚫 Cheating will result in a permanent ban. There are no second chances!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 241962998,
+      "name": "9D GAME CLUB",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 6118,
+    "visits": 391786950,
+    "maxPlayers": 20,
+    "created": "2026-01-10T05:55:56.67Z",
+    "updated": "2026-12-11T06:00:12.658Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 4597883,
+    "canonicalUrlPath": "/games/122446657157717/Sniper-Arena",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 9534705677,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cff332daaa05381d086f7be6f9af9a24/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-01-10T05:55:56.67Z",
-      "updated": "2026-12-11T04:02:18.147Z",
-      "playing": 5671,
-      "visits": 391729470,
-      "favorites": 4596713,
-      "likes": 361484,
-      "dislikes": 32658,
+      "updated": "2026-12-11T06:00:12.658Z",
+      "playing": 6093,
+      "visits": 391788467,
+      "favorites": 4597899,
+      "likes": 361516,
+      "dislikes": 32661,
       "likeRatio": 91.7,
       "peak": 10011,
       "peakAt": 1795257900,
@@ -44,7 +84,7 @@
         "lowUsd": 163229,
         "highUsd": 435279,
         "monthlyRobux": 71591864,
-        "avgPlaying": 5569,
+        "avgPlaying": 5561,
         "basis": "Top Earning chart",
         "earningRank": 52,
         "tiers": {
@@ -63,10 +103,6 @@
         }
       },
       "spark": [
-        5823,
-        5943,
-        5938,
-        6011,
         6060,
         5988,
         6010,
@@ -110,18 +146,29 @@
         5510,
         5734,
         5659,
-        5676
+        5676,
+        5648,
+        5753,
+        5808,
+        6266
       ],
       "url": "https://www.roblox.com/games/122446657157717",
-      "change1h": -1.1,
-      "change24h": 0.7,
+      "change1h": 5.9,
+      "change24h": 1.4,
       "updates": [
+        {
+          "ts": 1796968800,
+          "playing": 6266,
+          "before": 5714,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796957100,
           "playing": 5571,
           "before": 4775,
-          "after": 5636,
-          "pct": 18
+          "after": 5714,
+          "pct": 19.7
         },
         {
           "ts": 1796894100,
@@ -178,13 +225,6 @@
           "before": 5675,
           "after": 6276,
           "pct": 10.6
-        },
-        {
-          "ts": 1796711400,
-          "playing": 5747,
-          "before": 5689,
-          "after": 5684,
-          "pct": -0.1
         }
       ]
     }

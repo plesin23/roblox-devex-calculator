@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10776189082,
-  "checked_at": "2026-12-11T04:03:54Z",
+  "checked_at": "2026-12-11T06:04:46Z",
   "chart_entry": {
     "universe_id": 10776189082,
     "name": "Ragdoll Streets",
-    "playing": 6461,
+    "playing": 5719,
     "root_place_id": 138682348616613,
-    "creator": "",
-    "visits": null,
+    "creator": "MVP concepts",
+    "visits": 8430795,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 40
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10776189082,
+    "rootPlaceId": 138682348616613,
+    "name": "Ragdoll Streets",
+    "description": "Run the Ragdoll Streets!\n\n🥊 Fight players and bots with ragdoll physics!\n🔫 Gear up with guns, bats, explosives and more!\n🚗 Drive around the city and send ragdolls flying!\n🏠 Break into homes and stores, then make your escape!\n👥 Bring your friends or roam on your own!\n\nBIG updates coming soon!\n📱 Available on mobile, tablet, console, and PC!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 464168286,
+      "name": "MVP concepts",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 5719,
+    "visits": 8430795,
+    "maxPlayers": 12,
+    "created": "2026-11-12T18:01:17.595Z",
+    "updated": "2026-12-11T01:36:33.438Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Physics Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 213350,
+    "canonicalUrlPath": "/games/138682348616613/Ragdoll-Streets",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10776189082,
@@ -30,45 +70,41 @@
       "maxPlayers": 12,
       "created": "2026-11-12T18:01:17.595Z",
       "updated": "2026-12-11T01:36:33.438Z",
-      "playing": 6400,
-      "visits": 8363700,
-      "favorites": 211948,
-      "likes": 4824,
-      "dislikes": 3640,
+      "playing": 5632,
+      "visits": 8432795,
+      "favorites": 213410,
+      "likes": 4850,
+      "dislikes": 3664,
       "likeRatio": 57,
       "peak": 11431,
       "peakAt": 1796823000,
       "trackedSince": 1795732406,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 7130,
+        "monthlyUsd": 24401,
+        "lowUsd": 9760,
+        "highUsd": 61002,
+        "monthlyRobux": 6421274,
+        "avgPlaying": 7086,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9760,
+            "robux": 2568509,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24401,
+            "robux": 6421274,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61002,
+            "robux": 16053184,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        6616,
-        6548,
-        6513,
-        6140,
         5986,
         5689,
         5715,
@@ -112,18 +148,22 @@
         7272,
         7310,
         6765,
-        6395
+        6395,
+        6141,
+        5727,
+        5637,
+        5719
       ],
       "url": "https://www.roblox.com/games/138682348616613",
-      "change1h": -12.4,
-      "change24h": -7.1,
+      "change1h": -1.7,
+      "change24h": -8.3,
       "updates": [
         {
           "ts": 1796953500,
           "playing": 7250,
           "before": 6977,
-          "after": 7064,
-          "pct": 1.2
+          "after": 6851,
+          "pct": -1.8
         },
         {
           "ts": 1796941800,

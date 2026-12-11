@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10780095983,
-  "checked_at": "2026-12-11T04:04:08Z",
+  "checked_at": "2026-12-11T06:04:58Z",
   "chart_entry": {
     "universe_id": 10780095983,
     "name": "Horror One Block [GUNS]",
-    "playing": 11169,
+    "playing": 10791,
     "root_place_id": 83267598392288,
-    "creator": "",
-    "visits": null,
+    "creator": "Splitting Point | Block Games",
+    "visits": 5615493,
     "icon_url": "https://tr.rbxcdn.com/180DAY-e279856bfd67ee0132d2152b2938f573/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 54
+    "rank_change": 3,
+    "rank": 51
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10780095983,
+    "rootPlaceId": 83267598392288,
+    "name": "Horror One Block [GUNS]",
+    "description": "Start on ONE block. Survive the NIGHT.\n\nMine your block to grow your island, find guns and craft gear. When night falls, the monsters come.\n\nPlayable on 🖥️ PC, 📱 mobile, and 🎮 console",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 126178198,
+      "name": "Splitting Point | Block Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 10791,
+    "visits": 5615493,
+    "maxPlayers": 25,
+    "created": "2026-11-30T21:18:42.549Z",
+    "updated": "2026-12-11T01:37:57.106Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 82218,
+    "canonicalUrlPath": "/games/83267598392288/Horror-One-Block",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10780095983,
@@ -30,45 +70,41 @@
       "maxPlayers": 25,
       "created": "2026-11-30T21:18:42.549Z",
       "updated": "2026-12-11T01:37:57.106Z",
-      "playing": 10865,
-      "visits": 5539148,
-      "favorites": 81179,
-      "likes": 4200,
-      "dislikes": 756,
-      "likeRatio": 84.7,
+      "playing": 10602,
+      "visits": 5617971,
+      "favorites": 82259,
+      "likes": 4250,
+      "dislikes": 764,
+      "likeRatio": 84.8,
       "peak": 18250,
       "peakAt": 1796666400,
       "trackedSince": 1796600700,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 12409,
+        "monthlyUsd": 24401,
+        "lowUsd": 9760,
+        "highUsd": 61002,
+        "monthlyRobux": 6421274,
+        "avgPlaying": 12303,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9760,
+            "robux": 2568509,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24401,
+            "robux": 6421274,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61002,
+            "robux": 16053184,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        12042,
-        11825,
-        11268,
-        11147,
         11201,
         10828,
         9359,
@@ -112,18 +148,22 @@
         12482,
         11982,
         11550,
-        11095
+        11095,
+        10165,
+        9934,
+        10134,
+        10791
       ],
       "url": "https://www.roblox.com/games/83267598392288",
-      "change1h": -9.3,
-      "change24h": -12.2,
+      "change1h": 6.7,
+      "change24h": -4.9,
       "updates": [
         {
           "ts": 1796951700,
           "playing": 13214,
           "before": 12563,
-          "after": 12305,
-          "pct": -2.1
+          "after": 12174,
+          "pct": -3.1
         },
         {
           "ts": 1796937300,

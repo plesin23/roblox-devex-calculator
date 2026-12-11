@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 2711375305,
-  "checked_at": "2026-12-11T04:00:48Z",
+  "checked_at": "2026-12-11T06:01:44Z",
   "chart_entry": {
     "universe_id": 2711375305,
     "name": "Catalog Avatar Creator",
-    "playing": 56771,
+    "playing": 44220,
     "root_place_id": 7041939546,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 8
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 2711375305,
+    "rootPlaceId": 7041939546,
+    "name": "Catalog Avatar Creator",
+    "description": "Catalog Avatar Creator allows you to try on many different avatar/catalog items for free. This includes accessories, hats, limiteds, hair combos, bundles, animation packs and more! You can also browse through an ever-growing collection of over 50M+ Community Created outfits, and save any avatars you have created in-experience! \n\n✅ All purchases made in-game will be available in your Roblox inventory & can be used in all games. \n\n✨ Join our Roblox Group here: https://www.roblox.com/groups/15102943 \n\n🏆 Winner of the \"Best Use of Fashion\" Roblox Innovation Award (2023 and 2024)",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 61648063,
+      "name": "Muneeb",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 44011,
+    "visits": 8476167148,
+    "maxPlayers": 24,
+    "created": "2021-07-03T18:17:43.59Z",
+    "updated": "2026-12-11T05:55:52.094Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "PlayerChoice",
+    "genre": "All",
+    "genre_l1": "Shopping",
+    "genre_l2": "Avatar Shopping",
+    "untranslated_genre_l1": "shopping",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 6307090,
+    "canonicalUrlPath": "/games/7041939546/Catalog-Avatar-Creator",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 2711375305,
@@ -29,46 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4091747afd807e31c643fac0b3ad3448/150/150/Image/Png/noFilter",
       "maxPlayers": 24,
       "created": "2021-07-03T18:17:43.59Z",
-      "updated": "2026-12-11T02:54:36.947Z",
-      "playing": 56827,
-      "visits": 8475720225,
-      "favorites": 6305979,
-      "likes": 3155688,
-      "dislikes": 214173,
+      "updated": "2026-12-11T05:55:52.094Z",
+      "playing": 44281,
+      "visits": 8476163449,
+      "favorites": 6307082,
+      "likes": 3155839,
+      "dislikes": 214184,
       "likeRatio": 93.6,
       "peak": 91594,
       "peakAt": 1795921200,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 50727,
+        "monthlyUsd": 24401,
+        "lowUsd": 9760,
+        "highUsd": 61002,
+        "monthlyRobux": 6421274,
+        "avgPlaying": 50764,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9760,
+            "robux": 2568509,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24401,
+            "robux": 6421274,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61002,
+            "robux": 16053184,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        52801,
-        49474,
-        46720,
-        43966,
         40731,
         38119,
         36561,
@@ -112,12 +148,23 @@
         63525,
         62147,
         59146,
-        56827
+        56827,
+        53146,
+        49707,
+        46588,
+        44281
       ],
       "url": "https://www.roblox.com/games/7041939546",
-      "change1h": -8.6,
-      "change24h": 0.8,
+      "change1h": -10.9,
+      "change24h": 0.7,
       "updates": [
+        {
+          "ts": 1796968800,
+          "playing": 44281,
+          "before": 53688,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796948100,
           "playing": 59729,
@@ -180,13 +227,6 @@
           "before": 84201,
           "after": 77649,
           "pct": -7.8
-        },
-        {
-          "ts": 1796497200,
-          "playing": 82110,
-          "before": 80480,
-          "after": 84464,
-          "pct": 5
         }
       ]
     }

@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10773741560,
-  "checked_at": "2026-12-11T04:04:57Z",
+  "checked_at": "2026-12-11T06:05:40Z",
   "chart_entry": {
     "universe_id": 10773741560,
     "name": "The Survival Games  [BETA]",
-    "playing": 3508,
+    "playing": 2488,
     "root_place_id": 72106829458460,
-    "creator": "",
-    "visits": null,
+    "creator": "Appleseed Studios",
+    "visits": 7980007,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6cfa53b2ccf309e9e9512a45b8bce14a/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 86
+    "rank_change": 7,
+    "rank": 79
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773741560,
+    "rootPlaceId": 72106829458460,
+    "name": "The Survival Games  [BETA]",
+    "description": "⚔️  CAN YOU SURVIVE THE GAMES?\n\nThe Survival Games tests one's strength, skills and intelligence, with many systems built to push your limits.\n\n🏆  PLAY NOW TO FIND OUT!\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n\n❗  BETA\nExpect bugs. Updates are released consistently, so join the server for more information.\n\n🔥  Good luck, and may the strongest prevail.\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n\nInspired by The Hunger Games by Suzanne Collins.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 34444780,
+      "name": "Appleseed Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 2488,
+    "visits": 7980007,
+    "maxPlayers": 30,
+    "created": "2026-10-30T01:12:59.648Z",
+    "updated": "2026-12-11T05:57:38.865Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 43086,
+    "canonicalUrlPath": "/games/72106829458460/The-Survival-Games",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773741560,
@@ -29,46 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6cfa53b2ccf309e9e9512a45b8bce14a/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-30T01:12:59.648Z",
-      "updated": "2026-12-10T23:51:42.492Z",
-      "playing": 3310,
-      "visits": 7906691,
-      "favorites": 42817,
-      "likes": 6486,
-      "dislikes": 1483,
-      "likeRatio": 81.4,
+      "updated": "2026-12-11T05:57:38.865Z",
+      "playing": 2304,
+      "visits": 7983021,
+      "favorites": 43092,
+      "likes": 6557,
+      "dislikes": 1491,
+      "likeRatio": 81.5,
       "peak": 6306,
       "peakAt": 1796588100,
       "trackedSince": 1796061600,
       "estRevenue": {
-        "monthlyUsd": 22751,
-        "lowUsd": 9100,
-        "highUsd": 56876,
-        "monthlyRobux": 5986982,
-        "avgPlaying": 2473,
+        "monthlyUsd": 22836,
+        "lowUsd": 9134,
+        "highUsd": 57089,
+        "monthlyRobux": 6009400,
+        "avgPlaying": 2483,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9100,
-            "robux": 2394793,
+            "usd": 9134,
+            "robux": 2403760,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 22751,
-            "robux": 5986982,
+            "usd": 22836,
+            "robux": 6009400,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 56876,
-            "robux": 14967455,
+            "usd": 57089,
+            "robux": 15023500,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3087,
-        2847,
-        2623,
-        2299,
         1881,
         1728,
         1606,
@@ -112,12 +148,23 @@
         3828,
         3655,
         3634,
-        3502
+        3502,
+        3132,
+        2993,
+        2752,
+        2488
       ],
       "url": "https://www.roblox.com/games/72106829458460",
-      "change1h": -9.4,
-      "change24h": 1.4,
+      "change1h": -23,
+      "change24h": 0.2,
       "updates": [
+        {
+          "ts": 1796966100,
+          "playing": 2822,
+          "before": 3495,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796937300,
           "playing": 3330,
@@ -180,13 +227,6 @@
           "before": 2854,
           "after": 2893,
           "pct": 1.4
-        },
-        {
-          "ts": 1796767200,
-          "playing": 2872,
-          "before": 2721,
-          "after": 2854,
-          "pct": 4.9
         }
       ]
     }

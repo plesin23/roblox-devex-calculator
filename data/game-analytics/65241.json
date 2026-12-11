@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 65241,
-  "checked_at": "2026-12-11T04:03:25Z",
+  "checked_at": "2026-12-11T06:04:15Z",
   "chart_entry": {
     "universe_id": 65241,
     "name": "Natural Disaster Survival",
-    "playing": 9672,
+    "playing": 7409,
     "root_place_id": 189707,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 84
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 65241,
+    "rootPlaceId": 189707,
+    "name": "Natural Disaster Survival",
+    "description": "Quickly, run around in circles! Your life depends on it!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 80254,
+      "name": "Stickmasterluke",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": true,
+    "copyingAllowed": false,
+    "playing": 7339,
+    "visits": 4583364986,
+    "maxPlayers": 30,
+    "created": "2008-03-28T21:33:42.623Z",
+    "updated": "2026-11-24T20:03:22.055Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 12012840,
+    "canonicalUrlPath": "/games/189707/Natural-Disaster-Survival",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 65241,
@@ -30,41 +70,39 @@
       "maxPlayers": 30,
       "created": "2008-03-28T21:33:42.623Z",
       "updated": "2026-11-24T20:03:22.055Z",
-      "playing": 9651,
-      "visits": 4583256670,
-      "favorites": 12012716,
-      "likes": 4450520,
-      "dislikes": 452181,
+      "playing": 7316,
+      "visits": 4583367422,
+      "favorites": 12012842,
+      "likes": 4450574,
+      "dislikes": 452187,
       "likeRatio": 90.8,
       "peak": 13779,
       "peakAt": 1796526000,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 53537,
-        "lowUsd": 32122,
-        "highUsd": 85660,
-        "monthlyRobux": 14088795,
-        "avgPlaying": 7731,
+        "monthlyUsd": 54820,
+        "lowUsd": 32892,
+        "highUsd": 87713,
+        "monthlyRobux": 14426441,
+        "avgPlaying": 7705,
         "basis": "Top Earning chart",
-        "earningRank": 232,
+        "earningRank": 227,
         "tiers": {
           "low": {
-            "usd": 32122,
-            "robux": 8453277
+            "usd": 32892,
+            "robux": 8655864
           },
           "typical": {
-            "usd": 53537,
-            "robux": 14088795
+            "usd": 54820,
+            "robux": 14426441
           },
           "high": {
-            "usd": 85660,
-            "robux": 22542073
+            "usd": 87713,
+            "robux": 23082305
           }
         }
       },
       "spark": [
-        10709,
-        9903,
         9357,
         9036,
         8559,
@@ -110,11 +148,13 @@
         10017,
         10675,
         10709,
-        10326
+        10326,
+        8973,
+        8370
       ],
       "url": "https://www.roblox.com/games/189707",
-      "change1h": -9.9,
-      "change24h": -0.6,
+      "change1h": -12.6,
+      "change24h": -2.4,
       "updates": [
         {
           "ts": 1795551300,

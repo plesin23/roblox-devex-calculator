@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10775233577,
-  "checked_at": "2026-12-11T04:01:23Z",
+  "checked_at": "2026-12-11T06:02:05Z",
   "chart_entry": {
     "universe_id": 10775233577,
     "name": "Grow Wings!",
-    "playing": 27266,
+    "playing": 26528,
     "root_place_id": 135213262003668,
-    "creator": "",
-    "visits": null,
+    "creator": "Scute Studios",
+    "visits": 16496004,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9329aaa5fe796d5e3ae3556457569829/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 9
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10775233577,
+    "rootPlaceId": 135213262003668,
+    "name": "Grow Wings!",
+    "description": "🪽 Start with tiny wings. Grow them HUGE!\n\nWelcome to Grow Wings! Bounce into the sky, catch amazing pets, and unlock their wings! From little birds to mighty dragons, what will YOU discover above the clouds?\n\n🐦 Catch flying pets and bring them home!\n🪶 Collect feathers to grow BIGGER wings!\n⚡ Unlock new wings and awesome abilities!\n☁️ Fly higher to explore floating islands!\n🐉 Discover sky whales, phoenixes, and rare dragons!\n🌪️ Barrel roll into rivals in mid-air!\n⛈️ Brave the storms to find secret pets!\n\nYour next amazing catch could be just above the clouds. How high can you fly? 🚀",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 887447000,
+      "name": "Scute Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 26528,
+    "visits": 16496004,
+    "maxPlayers": 8,
+    "created": "2026-11-07T22:03:09.51Z",
+    "updated": "2026-12-11T05:58:31.454Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 641463,
+    "canonicalUrlPath": "/games/135213262003668/Grow-Wings",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10775233577,
@@ -29,44 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9329aaa5fe796d5e3ae3556457569829/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-07T22:03:09.51Z",
-      "updated": "2026-12-11T01:52:43.891Z",
-      "playing": 27193,
-      "visits": 16345904,
-      "favorites": 636700,
-      "likes": 93750,
-      "dislikes": 3590,
+      "updated": "2026-12-11T05:58:31.454Z",
+      "playing": 26570,
+      "visits": 16496258,
+      "favorites": 641511,
+      "likes": 94290,
+      "dislikes": 3603,
       "likeRatio": 96.3,
       "peak": 67536,
       "peakAt": 1796521432,
       "trackedSince": 1796114700,
       "estRevenue": {
-        "monthlyUsd": 290202,
-        "lowUsd": 174121,
-        "highUsd": 464323,
-        "monthlyRobux": 76368835,
-        "avgPlaying": 30398,
+        "monthlyUsd": 303649,
+        "lowUsd": 182190,
+        "highUsd": 485839,
+        "monthlyRobux": 79907755,
+        "avgPlaying": 30433,
         "basis": "Top Earning chart",
-        "earningRank": 49,
+        "earningRank": 47,
         "tiers": {
           "low": {
-            "usd": 174121,
-            "robux": 45821301
+            "usd": 182190,
+            "robux": 47944653
           },
           "typical": {
-            "usd": 290202,
-            "robux": 76368835
+            "usd": 303649,
+            "robux": 79907755
           },
           "high": {
-            "usd": 464323,
-            "robux": 122190136
+            "usd": 485839,
+            "robux": 127852409
           }
         }
       },
       "spark": [
-        26299,
-        26762,
-        27063,
-        26892,
         27087,
         25726,
         25432,
@@ -110,12 +146,23 @@
         26621,
         27176,
         27399,
-        27193
+        27193,
+        26833,
+        26866,
+        26651,
+        26360
       ],
       "url": "https://www.roblox.com/games/135213262003668",
-      "change1h": 0.1,
-      "change24h": 6.9,
+      "change1h": -1.1,
+      "change24h": -1.2,
       "updates": [
+        {
+          "ts": 1796963400,
+          "playing": 26833,
+          "before": 26926,
+          "after": 26554,
+          "pct": -1.4
+        },
         {
           "ts": 1796949000,
           "playing": 25532,
@@ -178,13 +225,6 @@
           "before": 25737,
           "after": 33053,
           "pct": 28.4
-        },
-        {
-          "ts": 1796805000,
-          "playing": 22987,
-          "before": 23797,
-          "after": 25273,
-          "pct": 6.2
         }
       ]
     }
