@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 2729513759,
-  "checked_at": "2026-12-11T15:57:40Z",
+  "checked_at": "2026-12-11T17:57:38Z",
   "chart_entry": {
     "universe_id": 2729513759,
     "name": "Speed Draw!",
-    "playing": 21946,
+    "playing": 20525,
     "root_place_id": 7074772062,
     "creator": "",
     "visits": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-fdd1096fa197854ccfacf45dab991b9c/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2021-07-10T15:16:39.83Z",
-      "updated": "2026-12-08T23:00:18.414Z",
-      "playing": 21993,
-      "visits": 1738023103,
-      "favorites": 2403534,
-      "likes": 504692,
-      "dislikes": 78873,
+      "updated": "2026-12-11T17:13:40.871Z",
+      "playing": 20626,
+      "visits": 1738282996,
+      "favorites": 2404341,
+      "likes": 504770,
+      "dislikes": 78893,
       "likeRatio": 86.5,
       "peak": 39058,
       "peakAt": 1796591720,
       "trackedSince": 1796589900,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 14902,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 15140,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        17714,
-        18326,
-        19134,
-        19360,
         20511,
         21075,
         20625,
@@ -112,12 +108,23 @@
         19347,
         20312,
         20742,
-        21745
+        21745,
+        22337,
+        23743,
+        18595,
+        19496
       ],
       "url": "https://www.roblox.com/games/7074772062",
-      "change1h": 8,
-      "change24h": 24.3,
+      "change1h": -10.6,
+      "change24h": 2.5,
       "updates": [
+        {
+          "ts": 1797008400,
+          "playing": 23064,
+          "before": 21216,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796771700,
           "playing": 12802,
@@ -165,12 +172,12 @@
       "updated": "2026-12-10T19:27:21.304Z"
     },
     {
-      "id": 934883802,
-      "productId": 1945183583,
-      "name": "VIP Pro",
+      "id": 629329665,
+      "productId": 1681395477,
+      "name": "Pastel Palette",
       "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
+      "price": 200,
+      "userBasePriceInRobux": 200,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -179,11 +186,11 @@
         "name": "Studio Giraffe",
         "deprecatedId": 58098781
       },
-      "displayName": "VIP Pro",
-      "displayDescription": "As a Speed Draw! VIP Pro member, you get: \r\n\r\n-3,000 Coins\r\n-EXCLUSIVE Blue Dragon pet\r\n-EXCLUSIVE Red Dragon pet",
-      "displayIconImageAssetId": 117877696094133,
-      "created": "2024-09-30T19:07:40.047Z",
-      "updated": "2026-12-10T19:25:21.051Z"
+      "displayName": "Pastel Palette",
+      "displayDescription": "Transform your palette into pastel perfection! \r\n\r\nTo enable / disable in-game: Select \"Settings\", then turn \"Pastel Palette\" On/Off ",
+      "displayIconImageAssetId": 15126594814,
+      "created": "2023-10-21T08:01:30.167Z",
+      "updated": "2026-12-10T19:26:50.73Z"
     },
     {
       "id": 28737024,
@@ -207,12 +214,12 @@
       "updated": "2026-12-10T19:27:02.243Z"
     },
     {
-      "id": 629329665,
-      "productId": 1681395477,
-      "name": "Pastel Palette",
+      "id": 934883802,
+      "productId": 1945183583,
+      "name": "VIP Pro",
       "isForSale": true,
-      "price": 200,
-      "userBasePriceInRobux": 200,
+      "price": 999,
+      "userBasePriceInRobux": 999,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -221,32 +228,11 @@
         "name": "Studio Giraffe",
         "deprecatedId": 58098781
       },
-      "displayName": "Pastel Palette",
-      "displayDescription": "Transform your palette into pastel perfection! \r\n\r\nTo enable / disable in-game: Select \"Settings\", then turn \"Pastel Palette\" On/Off ",
-      "displayIconImageAssetId": 15126594814,
-      "created": "2023-10-21T08:01:30.167Z",
-      "updated": "2026-12-10T19:26:50.73Z"
-    },
-    {
-      "id": 757727099,
-      "productId": 1824411751,
-      "name": "Rainbow Palette",
-      "isForSale": true,
-      "price": 120,
-      "userBasePriceInRobux": 120,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1069882,
-        "name": "Studio Giraffe",
-        "deprecatedId": 58098781
-      },
-      "displayName": "Rainbow Palette",
-      "displayDescription": "Transform your palette into glossy rainbow!",
-      "displayIconImageAssetId": 16813245983,
-      "created": "2024-03-21T05:03:59.814Z",
-      "updated": "2026-12-10T19:26:39.007Z"
+      "displayName": "VIP Pro",
+      "displayDescription": "As a Speed Draw! VIP Pro member, you get: \r\n\r\n-3,000 Coins\r\n-EXCLUSIVE Blue Dragon pet\r\n-EXCLUSIVE Red Dragon pet",
+      "displayIconImageAssetId": 117877696094133,
+      "created": "2024-09-30T19:07:40.047Z",
+      "updated": "2026-12-10T19:25:21.051Z"
     },
     {
       "id": 675998841,
@@ -270,12 +256,12 @@
       "updated": "2026-12-10T19:26:44.585Z"
     },
     {
-      "id": 633173047,
-      "productId": 1681395339,
-      "name": "Pro Layers",
+      "id": 757727099,
+      "productId": 1824411751,
+      "name": "Rainbow Palette",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 120,
+      "userBasePriceInRobux": 120,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -284,11 +270,11 @@
         "name": "Studio Giraffe",
         "deprecatedId": 58098781
       },
-      "displayName": "Pro Layers",
-      "displayDescription": "Unlock 2 extra layers to perfect your drawings like a pro!",
-      "displayIconImageAssetId": 15126558456,
-      "created": "2023-10-21T07:56:49.341Z",
-      "updated": "2026-12-10T19:26:56.426Z"
+      "displayName": "Rainbow Palette",
+      "displayDescription": "Transform your palette into glossy rainbow!",
+      "displayIconImageAssetId": 16813245983,
+      "created": "2024-03-21T05:03:59.814Z",
+      "updated": "2026-12-10T19:26:39.007Z"
     },
     {
       "id": 19721817,
@@ -310,6 +296,27 @@
       "displayIconImageAssetId": 8875816665,
       "created": "2021-07-10T16:33:59.067Z",
       "updated": "2026-12-10T19:27:27.813Z"
+    },
+    {
+      "id": 633173047,
+      "productId": 1681395339,
+      "name": "Pro Layers",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1069882,
+        "name": "Studio Giraffe",
+        "deprecatedId": 58098781
+      },
+      "displayName": "Pro Layers",
+      "displayDescription": "Unlock 2 extra layers to perfect your drawings like a pro!",
+      "displayIconImageAssetId": 15126558456,
+      "created": "2023-10-21T07:56:49.341Z",
+      "updated": "2026-12-10T19:26:56.426Z"
     },
     {
       "id": 19721805,
@@ -547,12 +554,12 @@
         "updated": "2026-12-10T19:27:21.304Z"
       },
       {
-        "id": 934883802,
-        "productId": 1945183583,
-        "name": "VIP Pro",
+        "id": 629329665,
+        "productId": 1681395477,
+        "name": "Pastel Palette",
         "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
+        "price": 200,
+        "userBasePriceInRobux": 200,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -561,11 +568,11 @@
           "name": "Studio Giraffe",
           "deprecatedId": 58098781
         },
-        "displayName": "VIP Pro",
-        "displayDescription": "As a Speed Draw! VIP Pro member, you get: \r\n\r\n-3,000 Coins\r\n-EXCLUSIVE Blue Dragon pet\r\n-EXCLUSIVE Red Dragon pet",
-        "displayIconImageAssetId": 117877696094133,
-        "created": "2024-09-30T19:07:40.047Z",
-        "updated": "2026-12-10T19:25:21.051Z"
+        "displayName": "Pastel Palette",
+        "displayDescription": "Transform your palette into pastel perfection! \r\n\r\nTo enable / disable in-game: Select \"Settings\", then turn \"Pastel Palette\" On/Off ",
+        "displayIconImageAssetId": 15126594814,
+        "created": "2023-10-21T08:01:30.167Z",
+        "updated": "2026-12-10T19:26:50.73Z"
       },
       {
         "id": 28737024,
@@ -589,12 +596,12 @@
         "updated": "2026-12-10T19:27:02.243Z"
       },
       {
-        "id": 629329665,
-        "productId": 1681395477,
-        "name": "Pastel Palette",
+        "id": 934883802,
+        "productId": 1945183583,
+        "name": "VIP Pro",
         "isForSale": true,
-        "price": 200,
-        "userBasePriceInRobux": 200,
+        "price": 999,
+        "userBasePriceInRobux": 999,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -603,32 +610,11 @@
           "name": "Studio Giraffe",
           "deprecatedId": 58098781
         },
-        "displayName": "Pastel Palette",
-        "displayDescription": "Transform your palette into pastel perfection! \r\n\r\nTo enable / disable in-game: Select \"Settings\", then turn \"Pastel Palette\" On/Off ",
-        "displayIconImageAssetId": 15126594814,
-        "created": "2023-10-21T08:01:30.167Z",
-        "updated": "2026-12-10T19:26:50.73Z"
-      },
-      {
-        "id": 757727099,
-        "productId": 1824411751,
-        "name": "Rainbow Palette",
-        "isForSale": true,
-        "price": 120,
-        "userBasePriceInRobux": 120,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1069882,
-          "name": "Studio Giraffe",
-          "deprecatedId": 58098781
-        },
-        "displayName": "Rainbow Palette",
-        "displayDescription": "Transform your palette into glossy rainbow!",
-        "displayIconImageAssetId": 16813245983,
-        "created": "2024-03-21T05:03:59.814Z",
-        "updated": "2026-12-10T19:26:39.007Z"
+        "displayName": "VIP Pro",
+        "displayDescription": "As a Speed Draw! VIP Pro member, you get: \r\n\r\n-3,000 Coins\r\n-EXCLUSIVE Blue Dragon pet\r\n-EXCLUSIVE Red Dragon pet",
+        "displayIconImageAssetId": 117877696094133,
+        "created": "2024-09-30T19:07:40.047Z",
+        "updated": "2026-12-10T19:25:21.051Z"
       },
       {
         "id": 675998841,
@@ -652,12 +638,12 @@
         "updated": "2026-12-10T19:26:44.585Z"
       },
       {
-        "id": 633173047,
-        "productId": 1681395339,
-        "name": "Pro Layers",
+        "id": 757727099,
+        "productId": 1824411751,
+        "name": "Rainbow Palette",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 120,
+        "userBasePriceInRobux": 120,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -666,11 +652,11 @@
           "name": "Studio Giraffe",
           "deprecatedId": 58098781
         },
-        "displayName": "Pro Layers",
-        "displayDescription": "Unlock 2 extra layers to perfect your drawings like a pro!",
-        "displayIconImageAssetId": 15126558456,
-        "created": "2023-10-21T07:56:49.341Z",
-        "updated": "2026-12-10T19:26:56.426Z"
+        "displayName": "Rainbow Palette",
+        "displayDescription": "Transform your palette into glossy rainbow!",
+        "displayIconImageAssetId": 16813245983,
+        "created": "2024-03-21T05:03:59.814Z",
+        "updated": "2026-12-10T19:26:39.007Z"
       },
       {
         "id": 19721817,
@@ -692,6 +678,27 @@
         "displayIconImageAssetId": 8875816665,
         "created": "2021-07-10T16:33:59.067Z",
         "updated": "2026-12-10T19:27:27.813Z"
+      },
+      {
+        "id": 633173047,
+        "productId": 1681395339,
+        "name": "Pro Layers",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1069882,
+          "name": "Studio Giraffe",
+          "deprecatedId": 58098781
+        },
+        "displayName": "Pro Layers",
+        "displayDescription": "Unlock 2 extra layers to perfect your drawings like a pro!",
+        "displayIconImageAssetId": 15126558456,
+        "created": "2023-10-21T07:56:49.341Z",
+        "updated": "2026-12-10T19:26:56.426Z"
       },
       {
         "id": 19721805,

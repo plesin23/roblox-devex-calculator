@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10774538332,
-  "checked_at": "2026-12-11T15:57:13Z",
+  "checked_at": "2026-12-11T17:56:53Z",
   "chart_entry": {
     "universe_id": 10774538332,
     "name": "Clean a Pool!💦",
-    "playing": 25750,
+    "playing": 29513,
     "root_place_id": 105806886567421,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-5adf01a71cdce2d339fb656ffaf2cdf9/150/150/Image/Png/noFilter",
-    "rank_change": 8,
+    "rank_change": 0,
     "rank": 25
   },
   "robloxGame": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-5adf01a71cdce2d339fb656ffaf2cdf9/150/150/Image/Png/noFilter",
       "maxPlayers": 24,
       "created": "2026-11-03T17:39:14.883Z",
-      "updated": "2026-12-11T15:53:22.28Z",
-      "playing": 25789,
-      "visits": 5670109,
-      "favorites": 148676,
-      "likes": 2860,
-      "dislikes": 545,
-      "likeRatio": 84,
-      "peak": 25789,
-      "peakAt": 1797004633,
+      "updated": "2026-12-11T17:50:06.71Z",
+      "playing": 29529,
+      "visits": 5943139,
+      "favorites": 155870,
+      "likes": 2981,
+      "dislikes": 571,
+      "likeRatio": 83.9,
+      "peak": 29529,
+      "peakAt": 1797011813,
       "trackedSince": 1796589900,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 16987,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 17987,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        13294,
-        15374,
-        18302,
-        18904,
         19487,
         19850,
         19766,
@@ -112,12 +108,23 @@
         24175,
         25024,
         25188,
-        25598
+        25598,
+        26313,
+        27535,
+        28644,
+        29461
       ],
       "url": "https://www.roblox.com/games/105806886567421",
-      "change1h": 2.5,
-      "change24h": 104.5,
+      "change1h": 5.4,
+      "change24h": 51.8,
       "updates": [
+        {
+          "ts": 1797004800,
+          "playing": 25654,
+          "before": 24067,
+          "after": 28193,
+          "pct": 17.1
+        },
         {
           "ts": 1796985000,
           "playing": 13467,
@@ -180,13 +187,6 @@
           "before": 8551,
           "after": 6918,
           "pct": -19.1
-        },
-        {
-          "ts": 1796763600,
-          "playing": 12351,
-          "before": 13545,
-          "after": null,
-          "pct": null
         }
       ]
     }
@@ -277,12 +277,12 @@
       "updated": "2026-12-04T15:48:49.574Z"
     },
     {
-      "id": 2094173185,
-      "productId": 3734189970,
-      "name": "Starter Pack",
+      "id": 2113983192,
+      "productId": 3741811844,
+      "name": "Pool Magnet",
       "isForSale": true,
-      "price": 9,
-      "userBasePriceInRobux": 9,
+      "price": 179,
+      "userBasePriceInRobux": 179,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -291,11 +291,11 @@
         "name": "Mandem Gs",
         "deprecatedId": 11286378043
       },
-      "displayName": "Starter Pack",
-      "displayDescription": "A one-time starter bundle with 25 Emeralds, Scan Pro for 3 contracts, and Clean Tools for 1 contract.",
-      "displayIconImageAssetId": 137447831884862,
-      "created": "2026-11-21T16:53:59.588Z",
-      "updated": "2026-12-08T17:10:34.137Z"
+      "displayName": "Pool Magnet",
+      "displayDescription": "Permanently unlock the Pool Magnet. Pull nearby litter toward the magnet, then empty it at a bin.",
+      "displayIconImageAssetId": 113623755969204,
+      "created": "2026-12-09T00:02:39.449Z",
+      "updated": "2026-12-09T04:36:24.317Z"
     },
     {
       "id": 2114123334,
@@ -319,12 +319,12 @@
       "updated": "2026-12-09T04:37:23.338Z"
     },
     {
-      "id": 2113983192,
-      "productId": 3741811844,
-      "name": "Pool Magnet",
+      "id": 2094173185,
+      "productId": 3734189970,
+      "name": "Starter Pack",
       "isForSale": true,
-      "price": 179,
-      "userBasePriceInRobux": 179,
+      "price": 9,
+      "userBasePriceInRobux": 9,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -333,11 +333,11 @@
         "name": "Mandem Gs",
         "deprecatedId": 11286378043
       },
-      "displayName": "Pool Magnet",
-      "displayDescription": "Permanently unlock the Pool Magnet. Pull nearby litter toward the magnet, then empty it at a bin.",
-      "displayIconImageAssetId": 113623755969204,
-      "created": "2026-12-09T00:02:39.449Z",
-      "updated": "2026-12-09T04:36:24.317Z"
+      "displayName": "Starter Pack",
+      "displayDescription": "A one-time starter bundle with 25 Emeralds, Scan Pro for 3 contracts, and Clean Tools for 1 contract.",
+      "displayIconImageAssetId": 137447831884862,
+      "created": "2026-11-21T16:53:59.588Z",
+      "updated": "2026-12-08T17:10:34.137Z"
     },
     {
       "id": 2094131089,
@@ -424,27 +424,6 @@
       "updated": "2026-12-08T17:10:58.236Z"
     },
     {
-      "id": 2092811474,
-      "productId": 3734354205,
-      "name": "Cleanup Effects",
-      "isForSale": true,
-      "price": 9,
-      "userBasePriceInRobux": 9,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 469361514,
-        "name": "Mandem Gs",
-        "deprecatedId": 11286378043
-      },
-      "displayName": "Cleanup Effects",
-      "displayDescription": "Choose mint, gold or pearl effects for cleaning and bin deposits.",
-      "displayIconImageAssetId": 82867386285408,
-      "created": "2026-11-21T23:40:45.761Z",
-      "updated": "2026-12-04T15:49:10.108Z"
-    },
-    {
       "id": 2092595541,
       "productId": 3734354188,
       "name": "2× Emeralds",
@@ -464,6 +443,27 @@
       "displayIconImageAssetId": 97684076302441,
       "created": "2026-11-21T23:40:44.417Z",
       "updated": "2026-11-28T14:42:39.957Z"
+    },
+    {
+      "id": 2092811474,
+      "productId": 3734354205,
+      "name": "Cleanup Effects",
+      "isForSale": true,
+      "price": 9,
+      "userBasePriceInRobux": 9,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 469361514,
+        "name": "Mandem Gs",
+        "deprecatedId": 11286378043
+      },
+      "displayName": "Cleanup Effects",
+      "displayDescription": "Choose mint, gold or pearl effects for cleaning and bin deposits.",
+      "displayIconImageAssetId": 82867386285408,
+      "created": "2026-11-21T23:40:45.761Z",
+      "updated": "2026-12-04T15:49:10.108Z"
     },
     {
       "id": 2117120142,
@@ -722,12 +722,12 @@
         "updated": "2026-12-04T15:48:49.574Z"
       },
       {
-        "id": 2094173185,
-        "productId": 3734189970,
-        "name": "Starter Pack",
+        "id": 2113983192,
+        "productId": 3741811844,
+        "name": "Pool Magnet",
         "isForSale": true,
-        "price": 9,
-        "userBasePriceInRobux": 9,
+        "price": 179,
+        "userBasePriceInRobux": 179,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -736,11 +736,11 @@
           "name": "Mandem Gs",
           "deprecatedId": 11286378043
         },
-        "displayName": "Starter Pack",
-        "displayDescription": "A one-time starter bundle with 25 Emeralds, Scan Pro for 3 contracts, and Clean Tools for 1 contract.",
-        "displayIconImageAssetId": 137447831884862,
-        "created": "2026-11-21T16:53:59.588Z",
-        "updated": "2026-12-08T17:10:34.137Z"
+        "displayName": "Pool Magnet",
+        "displayDescription": "Permanently unlock the Pool Magnet. Pull nearby litter toward the magnet, then empty it at a bin.",
+        "displayIconImageAssetId": 113623755969204,
+        "created": "2026-12-09T00:02:39.449Z",
+        "updated": "2026-12-09T04:36:24.317Z"
       },
       {
         "id": 2114123334,
@@ -764,12 +764,12 @@
         "updated": "2026-12-09T04:37:23.338Z"
       },
       {
-        "id": 2113983192,
-        "productId": 3741811844,
-        "name": "Pool Magnet",
+        "id": 2094173185,
+        "productId": 3734189970,
+        "name": "Starter Pack",
         "isForSale": true,
-        "price": 179,
-        "userBasePriceInRobux": 179,
+        "price": 9,
+        "userBasePriceInRobux": 9,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -778,11 +778,11 @@
           "name": "Mandem Gs",
           "deprecatedId": 11286378043
         },
-        "displayName": "Pool Magnet",
-        "displayDescription": "Permanently unlock the Pool Magnet. Pull nearby litter toward the magnet, then empty it at a bin.",
-        "displayIconImageAssetId": 113623755969204,
-        "created": "2026-12-09T00:02:39.449Z",
-        "updated": "2026-12-09T04:36:24.317Z"
+        "displayName": "Starter Pack",
+        "displayDescription": "A one-time starter bundle with 25 Emeralds, Scan Pro for 3 contracts, and Clean Tools for 1 contract.",
+        "displayIconImageAssetId": 137447831884862,
+        "created": "2026-11-21T16:53:59.588Z",
+        "updated": "2026-12-08T17:10:34.137Z"
       },
       {
         "id": 2094131089,
@@ -869,27 +869,6 @@
         "updated": "2026-12-08T17:10:58.236Z"
       },
       {
-        "id": 2092811474,
-        "productId": 3734354205,
-        "name": "Cleanup Effects",
-        "isForSale": true,
-        "price": 9,
-        "userBasePriceInRobux": 9,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 469361514,
-          "name": "Mandem Gs",
-          "deprecatedId": 11286378043
-        },
-        "displayName": "Cleanup Effects",
-        "displayDescription": "Choose mint, gold or pearl effects for cleaning and bin deposits.",
-        "displayIconImageAssetId": 82867386285408,
-        "created": "2026-11-21T23:40:45.761Z",
-        "updated": "2026-12-04T15:49:10.108Z"
-      },
-      {
         "id": 2092595541,
         "productId": 3734354188,
         "name": "2× Emeralds",
@@ -909,6 +888,27 @@
         "displayIconImageAssetId": 97684076302441,
         "created": "2026-11-21T23:40:44.417Z",
         "updated": "2026-11-28T14:42:39.957Z"
+      },
+      {
+        "id": 2092811474,
+        "productId": 3734354205,
+        "name": "Cleanup Effects",
+        "isForSale": true,
+        "price": 9,
+        "userBasePriceInRobux": 9,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 469361514,
+          "name": "Mandem Gs",
+          "deprecatedId": 11286378043
+        },
+        "displayName": "Cleanup Effects",
+        "displayDescription": "Choose mint, gold or pearl effects for cleaning and bin deposits.",
+        "displayIconImageAssetId": 82867386285408,
+        "created": "2026-11-21T23:40:45.761Z",
+        "updated": "2026-12-04T15:49:10.108Z"
       },
       {
         "id": 2117120142,

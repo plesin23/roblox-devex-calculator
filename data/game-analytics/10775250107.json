@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "universe_id": 10775250107,
-  "checked_at": "2026-12-11T15:59:26Z",
+  "checked_at": "2026-12-11T17:59:05Z",
   "chart_entry": {
     "universe_id": 10775250107,
     "name": "[UPDATES!] Ability Ragdoll Testground",
-    "playing": 5664,
+    "playing": 5243,
     "root_place_id": 89185229284747,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
+    "icon_url": "https://tr.rbxcdn.com/180DAY-9afdd80cae6351e380ae8099e096b25e/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 43
   },
@@ -26,49 +26,45 @@
         "verified": false
       },
       "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-31fbc50da40203ab2c078f2fbc64f96f/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-9afdd80cae6351e380ae8099e096b25e/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-08T00:09:25.82Z",
-      "updated": "2026-12-11T15:55:10.35Z",
-      "playing": 5572,
-      "visits": 9235705,
-      "favorites": 23255,
-      "likes": 6696,
-      "dislikes": 1061,
+      "updated": "2026-12-11T17:55:42.198Z",
+      "playing": 5138,
+      "visits": 9320866,
+      "favorites": 23413,
+      "likes": 6750,
+      "dislikes": 1068,
       "likeRatio": 86.3,
       "peak": 6898,
       "peakAt": 1796482800,
       "trackedSince": 1795732371,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 4297,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 4371,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        4723,
-        4690,
-        4576,
-        4496,
         4209,
         4099,
         3967,
@@ -112,18 +108,22 @@
         5999,
         5799,
         5793,
-        5701
+        5701,
+        5512,
+        5625,
+        5430,
+        5230
       ],
       "url": "https://www.roblox.com/games/89185229284747",
-      "change1h": -4.9,
-      "change24h": 19.7,
+      "change1h": -7.2,
+      "change24h": 16.2,
       "updates": [
         {
           "ts": 1797000300,
           "playing": 5799,
           "before": 5548,
-          "after": 5717,
-          "pct": 3.1
+          "after": 5564,
+          "pct": 0.3
         },
         {
           "ts": 1796988600,
@@ -380,6 +380,48 @@
       "displayIconImageAssetId": 132073903210691,
       "created": "2026-11-12T00:48:13.32Z",
       "updated": "2026-11-16T12:07:40.964Z"
+    },
+    {
+      "id": 2117438608,
+      "productId": 3743300570,
+      "name": "Event Caller",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "Event Caller",
+      "displayDescription": "Call a town-wide event yourself - the whole town changes for it. One every 5 minutes per server. Yours forever.",
+      "displayIconImageAssetId": 113026820336514,
+      "created": "2026-12-11T17:44:05.743Z",
+      "updated": "2026-12-11T17:44:05.743Z"
+    },
+    {
+      "id": 2117192580,
+      "productId": 3743300545,
+      "name": "Loadout Saves",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "Loadout Saves",
+      "displayDescription": "Save up to 3 ability loadouts and switch between them in one tap from your Inventory. Yours forever.",
+      "displayIconImageAssetId": 99917682214312,
+      "created": "2026-12-11T17:44:01.397Z",
+      "updated": "2026-12-11T17:52:01.5Z"
     },
     {
       "id": 2114923564,
@@ -909,6 +951,48 @@
         "displayIconImageAssetId": 132073903210691,
         "created": "2026-11-12T00:48:13.32Z",
         "updated": "2026-11-16T12:07:40.964Z"
+      },
+      {
+        "id": 2117438608,
+        "productId": 3743300570,
+        "name": "Event Caller",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "Event Caller",
+        "displayDescription": "Call a town-wide event yourself - the whole town changes for it. One every 5 minutes per server. Yours forever.",
+        "displayIconImageAssetId": 113026820336514,
+        "created": "2026-12-11T17:44:05.743Z",
+        "updated": "2026-12-11T17:44:05.743Z"
+      },
+      {
+        "id": 2117192580,
+        "productId": 3743300545,
+        "name": "Loadout Saves",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "Loadout Saves",
+        "displayDescription": "Save up to 3 ability loadouts and switch between them in one tap from your Inventory. Yours forever.",
+        "displayIconImageAssetId": 99917682214312,
+        "created": "2026-12-11T17:44:01.397Z",
+        "updated": "2026-12-11T17:52:01.5Z"
       },
       {
         "id": 2114923564,

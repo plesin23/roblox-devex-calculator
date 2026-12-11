@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 3647333358,
-  "checked_at": "2026-12-11T15:56:34Z",
+  "checked_at": "2026-12-11T17:56:23Z",
   "chart_entry": {
     "universe_id": 3647333358,
     "name": "Evade",
-    "playing": 47316,
+    "playing": 41973,
     "root_place_id": 9872472334,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-bf95a86e5f5e37bf61a5f33401e95deb/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2022-06-10T19:20:37.097Z",
-      "updated": "2026-12-11T01:30:02.542Z",
-      "playing": 47355,
-      "visits": 9604993571,
-      "favorites": 9385173,
-      "likes": 3342115,
-      "dislikes": 216713,
+      "updated": "2026-12-11T17:05:53.486Z",
+      "playing": 41994,
+      "visits": 9605475210,
+      "favorites": 9386998,
+      "likes": 3342272,
+      "dislikes": 216725,
       "likeRatio": 93.9,
       "peak": 65619,
       "peakAt": 1796478300,
@@ -44,7 +44,7 @@
         "lowUsd": 191008,
         "highUsd": 509355,
         "monthlyRobux": 83775553,
-        "avgPlaying": 36672,
+        "avgPlaying": 37150,
         "basis": "Top Earning chart",
         "earningRank": 45,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        40030,
-        39165,
-        38383,
-        37344,
         35949,
         34406,
         32425,
@@ -110,12 +106,23 @@
         53397,
         51636,
         49351,
-        48114
+        48114,
+        45709,
+        44869,
+        43594,
+        42450
       ],
       "url": "https://www.roblox.com/games/9872472334",
-      "change1h": -6.7,
-      "change24h": 16.5,
+      "change1h": -5.6,
+      "change24h": 13.1,
       "updates": [
+        {
+          "ts": 1797009300,
+          "playing": 43594,
+          "before": 48391,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796953500,
           "playing": 31316,
@@ -520,27 +527,6 @@
       "updated": "2026-12-01T23:34:51.326Z"
     },
     {
-      "id": 1859740832,
-      "productId": 3602166259,
-      "name": "[ADD-ON] Amethyst Aura - Evade",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5693735,
-        "name": "Hexagon Development Community",
-        "deprecatedId": 1481173079
-      },
-      "displayName": "[ADD-ON] Amethyst Aura - Evade",
-      "displayDescription": "Requires RELICS Boombox to use.",
-      "displayIconImageAssetId": 93016508385777,
-      "created": "2026-05-29T23:15:12.464Z",
-      "updated": "2026-12-01T23:35:15.198Z"
-    },
-    {
       "id": 81645030,
       "productId": 1310125897,
       "name": "Worlds Collide Set",
@@ -560,6 +546,27 @@
       "displayIconImageAssetId": 10813331084,
       "created": "2022-09-03T21:00:56.403Z",
       "updated": "2026-12-01T23:39:44.692Z"
+    },
+    {
+      "id": 1859740832,
+      "productId": 3602166259,
+      "name": "[ADD-ON] Amethyst Aura - Evade",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5693735,
+        "name": "Hexagon Development Community",
+        "deprecatedId": 1481173079
+      },
+      "displayName": "[ADD-ON] Amethyst Aura - Evade",
+      "displayDescription": "Requires RELICS Boombox to use.",
+      "displayIconImageAssetId": 93016508385777,
+      "created": "2026-05-29T23:15:12.464Z",
+      "updated": "2026-12-01T23:35:15.198Z"
     },
     {
       "id": 1862983830,
@@ -1469,27 +1476,6 @@
         "updated": "2026-12-01T23:34:51.326Z"
       },
       {
-        "id": 1859740832,
-        "productId": 3602166259,
-        "name": "[ADD-ON] Amethyst Aura - Evade",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5693735,
-          "name": "Hexagon Development Community",
-          "deprecatedId": 1481173079
-        },
-        "displayName": "[ADD-ON] Amethyst Aura - Evade",
-        "displayDescription": "Requires RELICS Boombox to use.",
-        "displayIconImageAssetId": 93016508385777,
-        "created": "2026-05-29T23:15:12.464Z",
-        "updated": "2026-12-01T23:35:15.198Z"
-      },
-      {
         "id": 81645030,
         "productId": 1310125897,
         "name": "Worlds Collide Set",
@@ -1509,6 +1495,27 @@
         "displayIconImageAssetId": 10813331084,
         "created": "2022-09-03T21:00:56.403Z",
         "updated": "2026-12-01T23:39:44.692Z"
+      },
+      {
+        "id": 1859740832,
+        "productId": 3602166259,
+        "name": "[ADD-ON] Amethyst Aura - Evade",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5693735,
+          "name": "Hexagon Development Community",
+          "deprecatedId": 1481173079
+        },
+        "displayName": "[ADD-ON] Amethyst Aura - Evade",
+        "displayDescription": "Requires RELICS Boombox to use.",
+        "displayIconImageAssetId": 93016508385777,
+        "created": "2026-05-29T23:15:12.464Z",
+        "updated": "2026-12-01T23:35:15.198Z"
       },
       {
         "id": 1862983830,

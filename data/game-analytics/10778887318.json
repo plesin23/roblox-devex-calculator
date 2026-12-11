@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10778887318,
-  "checked_at": "2026-12-11T15:57:21Z",
+  "checked_at": "2026-12-11T17:57:06Z",
   "chart_entry": {
     "universe_id": 10778887318,
     "name": "Realistic Bike Crashes",
-    "playing": 25297,
+    "playing": 24862,
     "root_place_id": 86643068378208,
     "creator": "",
     "visits": null,
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-68fff4298ed77205ef44f3dff70cbb54/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-24T19:18:17.192Z",
-      "updated": "2026-12-11T15:52:42.406Z",
-      "playing": 25338,
-      "visits": 15510530,
-      "favorites": 31341,
-      "likes": 5594,
-      "dislikes": 1678,
+      "updated": "2026-12-11T17:53:37.959Z",
+      "playing": 24901,
+      "visits": 15785421,
+      "favorites": 31872,
+      "likes": 5715,
+      "dislikes": 1715,
       "likeRatio": 76.9,
       "peak": 27260,
       "peakAt": 1796995800,
       "trackedSince": 1796170641,
       "estRevenue": {
-        "monthlyUsd": 40195,
-        "lowUsd": 24117,
-        "highUsd": 64312,
-        "monthlyRobux": 10577712,
-        "avgPlaying": 19445,
+        "monthlyUsd": 46714,
+        "lowUsd": 28029,
+        "highUsd": 74743,
+        "monthlyRobux": 12293270,
+        "avgPlaying": 19802,
         "basis": "Top Earning chart",
-        "earningRank": 302,
+        "earningRank": 263,
         "tiers": {
           "low": {
-            "usd": 24117,
-            "robux": 6346627
+            "usd": 28029,
+            "robux": 7375962
           },
           "typical": {
-            "usd": 40195,
-            "robux": 10577712
+            "usd": 46714,
+            "robux": 12293270
           },
           "high": {
-            "usd": 64312,
-            "robux": 16924340
+            "usd": 74743,
+            "robux": 19669231
           }
         }
       },
       "spark": [
-        21308,
-        21175,
-        21240,
-        21696,
         21851,
         21503,
         20153,
@@ -110,18 +106,22 @@
         26637,
         26049,
         25458,
-        25303
+        25303,
+        25108,
+        25571,
+        25259,
+        25210
       ],
       "url": "https://www.roblox.com/games/86643068378208",
-      "change1h": -1,
-      "change24h": 19.5,
+      "change1h": -1.7,
+      "change24h": 14.3,
       "updates": [
         {
           "ts": 1797000300,
           "playing": 26049,
           "before": 25264,
-          "after": 25373,
-          "pct": 0.4
+          "after": 25328,
+          "pct": 0.3
         },
         {
           "ts": 1796969700,
@@ -275,27 +275,6 @@
       "updated": "2026-12-05T14:51:13.555Z"
     },
     {
-      "id": 2098349123,
-      "productId": 3735824112,
-      "name": "Rocket Booster",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Rocket Booster",
-      "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
-      "displayIconImageAssetId": 95783118503033,
-      "created": "2026-11-24T19:24:51.529Z",
-      "updated": "2026-11-24T19:24:51.529Z"
-    },
-    {
       "id": 2100431167,
       "productId": 3735862573,
       "name": "Performance Pack",
@@ -315,6 +294,27 @@
       "displayIconImageAssetId": 79118716907144,
       "created": "2026-11-24T21:08:41.744Z",
       "updated": "2026-11-24T21:08:41.744Z"
+    },
+    {
+      "id": 2098349123,
+      "productId": 3735824112,
+      "name": "Rocket Booster",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "Rocket Booster",
+      "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
+      "displayIconImageAssetId": 95783118503033,
+      "created": "2026-11-24T19:24:51.529Z",
+      "updated": "2026-11-24T19:24:51.529Z"
     },
     {
       "id": 2098697108,
@@ -489,27 +489,6 @@
         "updated": "2026-12-05T14:51:13.555Z"
       },
       {
-        "id": 2098349123,
-        "productId": 3735824112,
-        "name": "Rocket Booster",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Rocket Booster",
-        "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
-        "displayIconImageAssetId": 95783118503033,
-        "created": "2026-11-24T19:24:51.529Z",
-        "updated": "2026-11-24T19:24:51.529Z"
-      },
-      {
         "id": 2100431167,
         "productId": 3735862573,
         "name": "Performance Pack",
@@ -529,6 +508,27 @@
         "displayIconImageAssetId": 79118716907144,
         "created": "2026-11-24T21:08:41.744Z",
         "updated": "2026-11-24T21:08:41.744Z"
+      },
+      {
+        "id": 2098349123,
+        "productId": 3735824112,
+        "name": "Rocket Booster",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "Rocket Booster",
+        "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
+        "displayIconImageAssetId": 95783118503033,
+        "created": "2026-11-24T19:24:51.529Z",
+        "updated": "2026-11-24T19:24:51.529Z"
       },
       {
         "id": 2098697108,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10090256806,
-  "checked_at": "2026-12-11T15:58:23Z",
+  "checked_at": "2026-12-11T17:58:07Z",
   "chart_entry": {
     "universe_id": 10090256806,
-    "name": "TTK Testing [TGA LIVESTREAM]",
-    "playing": 4445,
+    "name": "TTK [PVP]",
+    "playing": 4323,
     "root_place_id": 120189115846709,
     "creator": "",
     "visits": null,
@@ -18,7 +18,7 @@
     "game": {
       "universeId": 10090256806,
       "placeId": 120189115846709,
-      "name": "TTK Testing [TGA LIVESTREAM]",
+      "name": "TTK [PVP]",
       "creator": {
         "id": 7358272,
         "name": "Sable Digital",
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6e213abc1142367aa537d7c0e9107fed/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-04-27T03:09:10.77Z",
-      "updated": "2026-12-10T18:06:01.403Z",
-      "playing": 4406,
-      "visits": 91755942,
-      "favorites": 977356,
-      "likes": 272661,
-      "dislikes": 28246,
+      "updated": "2026-12-11T17:34:43.616Z",
+      "playing": 4431,
+      "visits": 91813307,
+      "favorites": 977652,
+      "likes": 272762,
+      "dislikes": 28268,
       "likeRatio": 90.6,
       "peak": 13062,
       "peakAt": 1796430074,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 3881,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 3894,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        4186,
-        4301,
-        4213,
-        4253,
         3628,
         4161,
         3875,
@@ -112,12 +108,23 @@
         4247,
         4270,
         4242,
-        4371
+        4371,
+        4347,
+        4344,
+        4322,
+        4326
       ],
       "url": "https://www.roblox.com/games/120189115846709",
-      "change1h": 5.6,
-      "change24h": 2.7,
+      "change1h": 0.7,
+      "change24h": 9.7,
       "updates": [
+        {
+          "ts": 1797010200,
+          "playing": 4352,
+          "before": 4325,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796926500,
           "playing": 3628,
@@ -180,13 +187,6 @@
           "before": 7814,
           "after": 6273,
           "pct": -19.7
-        },
-        {
-          "ts": 1796596200,
-          "playing": 9290,
-          "before": 11281,
-          "after": 9173,
-          "pct": -18.7
         }
       ]
     }

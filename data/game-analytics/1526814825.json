@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 1526814825,
-  "checked_at": "2026-12-11T15:59:38Z",
+  "checked_at": "2026-12-11T17:59:17Z",
   "chart_entry": {
     "universe_id": 1526814825,
     "name": "[NEW MAP] War Tycoon",
-    "playing": 9037,
+    "playing": 9083,
     "root_place_id": 4639625707,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7f561af483b0304c02e1a55624f28101/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 54
   },
   "robloxGame": null,
@@ -30,43 +30,39 @@
       "maxPlayers": 16,
       "created": "2020-01-29T00:12:02.89Z",
       "updated": "2026-12-11T02:16:45.68Z",
-      "playing": 8972,
-      "visits": 1157918959,
-      "favorites": 4500576,
-      "likes": 1127306,
-      "dislikes": 108509,
+      "playing": 9114,
+      "visits": 1157977462,
+      "favorites": 4500683,
+      "likes": 1127371,
+      "dislikes": 108503,
       "likeRatio": 91.2,
       "peak": 41158,
       "peakAt": 1796491800,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 220831,
-        "lowUsd": 132499,
-        "highUsd": 353329,
-        "monthlyRobux": 58113379,
-        "avgPlaying": 5857,
+        "monthlyUsd": 224705,
+        "lowUsd": 134823,
+        "highUsd": 359528,
+        "monthlyRobux": 59132949,
+        "avgPlaying": 5945,
         "basis": "Top Earning chart",
-        "earningRank": 63,
+        "earningRank": 62,
         "tiers": {
           "low": {
-            "usd": 132499,
-            "robux": 34868027
+            "usd": 134823,
+            "robux": 35479769
           },
           "typical": {
-            "usd": 220831,
-            "robux": 58113379
+            "usd": 224705,
+            "robux": 59132949
           },
           "high": {
-            "usd": 353329,
-            "robux": 92981406
+            "usd": 359528,
+            "robux": 94612718
           }
         }
       },
       "spark": [
-        8240,
-        8348,
-        8475,
-        8481,
         8332,
         7966,
         7579,
@@ -110,11 +106,15 @@
         8252,
         8152,
         8597,
-        8958
+        8958,
+        9196,
+        9211,
+        9097,
+        9024
       ],
       "url": "https://www.roblox.com/games/4639625707",
-      "change1h": 8.4,
-      "change24h": 9.3,
+      "change1h": -1.2,
+      "change24h": 6.7,
       "updates": [
         {
           "ts": 1796956200,
@@ -254,27 +254,6 @@
       "updated": "2026-12-02T21:23:22.775Z"
     },
     {
-      "id": 1304642374,
-      "productId": 3355821701,
-      "name": "HACV Overlord Hovercraft",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3115970,
-        "name": "KizmoTek Studio",
-        "deprecatedId": 241812295
-      },
-      "displayName": "HACV Overlord Hovercraft",
-      "displayDescription": "Powerful Hovercraft!\r\n\r\nWeapons:\r\n- Smart Flak Cannon\r\n- Indirect Rockets\r\n- Ground Lock On Missiles\r\n- 2 AI Controlled Side Turrets\r\n- Active Protection System",
-      "displayIconImageAssetId": 101060122615008,
-      "created": "2025-07-09T17:20:45.63Z",
-      "updated": "2026-12-02T21:23:22.775Z"
-    },
-    {
       "id": 16873740,
       "productId": 1165334399,
       "name": "Explosive Sniper",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 118510317575221,
       "created": "2021-04-16T05:52:09.657Z",
       "updated": "2026-12-01T01:12:08.532Z"
+    },
+    {
+      "id": 1304642374,
+      "productId": 3355821701,
+      "name": "HACV Overlord Hovercraft",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3115970,
+        "name": "KizmoTek Studio",
+        "deprecatedId": 241812295
+      },
+      "displayName": "HACV Overlord Hovercraft",
+      "displayDescription": "Powerful Hovercraft!\r\n\r\nWeapons:\r\n- Smart Flak Cannon\r\n- Indirect Rockets\r\n- Ground Lock On Missiles\r\n- 2 AI Controlled Side Turrets\r\n- Active Protection System",
+      "displayIconImageAssetId": 101060122615008,
+      "created": "2025-07-09T17:20:45.63Z",
+      "updated": "2026-12-02T21:23:22.775Z"
     },
     {
       "id": 183297766,
@@ -783,27 +783,6 @@
         "updated": "2026-12-02T21:23:22.775Z"
       },
       {
-        "id": 1304642374,
-        "productId": 3355821701,
-        "name": "HACV Overlord Hovercraft",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3115970,
-          "name": "KizmoTek Studio",
-          "deprecatedId": 241812295
-        },
-        "displayName": "HACV Overlord Hovercraft",
-        "displayDescription": "Powerful Hovercraft!\r\n\r\nWeapons:\r\n- Smart Flak Cannon\r\n- Indirect Rockets\r\n- Ground Lock On Missiles\r\n- 2 AI Controlled Side Turrets\r\n- Active Protection System",
-        "displayIconImageAssetId": 101060122615008,
-        "created": "2025-07-09T17:20:45.63Z",
-        "updated": "2026-12-02T21:23:22.775Z"
-      },
-      {
         "id": 16873740,
         "productId": 1165334399,
         "name": "Explosive Sniper",
@@ -823,6 +802,27 @@
         "displayIconImageAssetId": 118510317575221,
         "created": "2021-04-16T05:52:09.657Z",
         "updated": "2026-12-01T01:12:08.532Z"
+      },
+      {
+        "id": 1304642374,
+        "productId": 3355821701,
+        "name": "HACV Overlord Hovercraft",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3115970,
+          "name": "KizmoTek Studio",
+          "deprecatedId": 241812295
+        },
+        "displayName": "HACV Overlord Hovercraft",
+        "displayDescription": "Powerful Hovercraft!\r\n\r\nWeapons:\r\n- Smart Flak Cannon\r\n- Indirect Rockets\r\n- Ground Lock On Missiles\r\n- 2 AI Controlled Side Turrets\r\n- Active Protection System",
+        "displayIconImageAssetId": 101060122615008,
+        "created": "2025-07-09T17:20:45.63Z",
+        "updated": "2026-12-02T21:23:22.775Z"
       },
       {
         "id": 183297766,

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776404377,
-  "checked_at": "2026-12-11T15:57:30Z",
+  "checked_at": "2026-12-11T17:57:13Z",
   "chart_entry": {
     "universe_id": 10776404377,
     "name": " [🔨] Block Building Sandbox [PLOTS]",
-    "playing": 23718,
+    "playing": 22946,
     "root_place_id": 80185241599008,
     "creator": "1 CCU Building Games",
-    "visits": 17340205,
+    "visits": 17511877,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7f6c59f2d005163b860dcb9e45e3a39b/150/150/Image/Png/noFilter",
-    "rank_change": -12,
-    "rank": 67
+    "rank_change": 1,
+    "rank": 66
   },
   "robloxGame": null,
   "secondary": {
@@ -30,45 +30,41 @@
       "maxPlayers": 12,
       "created": "2026-11-13T18:49:44.38Z",
       "updated": "2026-12-08T14:28:12.814Z",
-      "playing": 23656,
-      "visits": 17344316,
-      "favorites": 1367270,
-      "likes": 1900,
-      "dislikes": 902,
-      "likeRatio": 67.8,
+      "playing": 22898,
+      "visits": 17515850,
+      "favorites": 1379290,
+      "likes": 1912,
+      "dislikes": 911,
+      "likeRatio": 67.7,
       "peak": 29836,
       "peakAt": 1796994900,
       "trackedSince": 1795986900,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 21446,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 21623,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        21601,
-        21280,
-        20947,
-        20798,
         20337,
         19741,
         18720,
@@ -112,11 +108,15 @@
         27610,
         26286,
         24608,
-        23742
+        23742,
+        23619,
+        23254,
+        23185,
+        22927
       ],
       "url": "https://www.roblox.com/games/80185241599008",
-      "change1h": -6.6,
-      "change24h": 9.7,
+      "change1h": -1.3,
+      "change24h": 10.5,
       "updates": [
         {
           "ts": 1796733000,
@@ -375,27 +375,6 @@
       "updated": "2026-11-13T22:09:51.114Z"
     },
     {
-      "id": 2087900652,
-      "productId": 3730989884,
-      "name": "Candy Pack",
-      "isForSale": true,
-      "price": 35,
-      "userBasePriceInRobux": 35,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1046311243,
-        "name": "1 CCU Building Games",
-        "deprecatedId": 11996260411
-      },
-      "displayName": "Candy Pack",
-      "displayDescription": "Candy canes, cookies, waffles, frosting, gumdrops, cotton candy, gingerbread, chocolate, mint, a lollipop and a cupcake.",
-      "displayIconImageAssetId": 104489820814697,
-      "created": "2026-11-13T22:04:00.34Z",
-      "updated": "2026-11-13T22:09:51.962Z"
-    },
-    {
       "id": 2098430262,
       "productId": 3737626642,
       "name": "Snow Weather",
@@ -415,6 +394,27 @@
       "displayIconImageAssetId": 130937416450489,
       "created": "2026-11-29T19:16:39.746Z",
       "updated": "2026-11-29T19:43:57.962Z"
+    },
+    {
+      "id": 2087900652,
+      "productId": 3730989884,
+      "name": "Candy Pack",
+      "isForSale": true,
+      "price": 35,
+      "userBasePriceInRobux": 35,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1046311243,
+        "name": "1 CCU Building Games",
+        "deprecatedId": 11996260411
+      },
+      "displayName": "Candy Pack",
+      "displayDescription": "Candy canes, cookies, waffles, frosting, gumdrops, cotton candy, gingerbread, chocolate, mint, a lollipop and a cupcake.",
+      "displayIconImageAssetId": 104489820814697,
+      "created": "2026-11-13T22:04:00.34Z",
+      "updated": "2026-11-13T22:09:51.962Z"
     },
     {
       "id": 2089658904,
@@ -841,27 +841,6 @@
         "updated": "2026-11-13T22:09:51.114Z"
       },
       {
-        "id": 2087900652,
-        "productId": 3730989884,
-        "name": "Candy Pack",
-        "isForSale": true,
-        "price": 35,
-        "userBasePriceInRobux": 35,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1046311243,
-          "name": "1 CCU Building Games",
-          "deprecatedId": 11996260411
-        },
-        "displayName": "Candy Pack",
-        "displayDescription": "Candy canes, cookies, waffles, frosting, gumdrops, cotton candy, gingerbread, chocolate, mint, a lollipop and a cupcake.",
-        "displayIconImageAssetId": 104489820814697,
-        "created": "2026-11-13T22:04:00.34Z",
-        "updated": "2026-11-13T22:09:51.962Z"
-      },
-      {
         "id": 2098430262,
         "productId": 3737626642,
         "name": "Snow Weather",
@@ -881,6 +860,27 @@
         "displayIconImageAssetId": 130937416450489,
         "created": "2026-11-29T19:16:39.746Z",
         "updated": "2026-11-29T19:43:57.962Z"
+      },
+      {
+        "id": 2087900652,
+        "productId": 3730989884,
+        "name": "Candy Pack",
+        "isForSale": true,
+        "price": 35,
+        "userBasePriceInRobux": 35,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1046311243,
+          "name": "1 CCU Building Games",
+          "deprecatedId": 11996260411
+        },
+        "displayName": "Candy Pack",
+        "displayDescription": "Candy canes, cookies, waffles, frosting, gumdrops, cotton candy, gingerbread, chocolate, mint, a lollipop and a cupcake.",
+        "displayIconImageAssetId": 104489820814697,
+        "created": "2026-11-13T22:04:00.34Z",
+        "updated": "2026-11-13T22:09:51.962Z"
       },
       {
         "id": 2089658904,

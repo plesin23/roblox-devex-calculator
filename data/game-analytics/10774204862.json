@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774204862,
-  "checked_at": "2026-12-11T15:59:10Z",
+  "checked_at": "2026-12-11T17:58:50Z",
   "chart_entry": {
     "universe_id": 10774204862,
     "name": "Volley Bomb",
-    "playing": 8869,
+    "playing": 9748,
     "root_place_id": 98979169190595,
     "creator": "",
     "visits": null,
@@ -30,43 +30,41 @@
       "maxPlayers": 14,
       "created": "2026-11-01T15:39:32.318Z",
       "updated": "2026-12-07T15:52:04.202Z",
-      "playing": 8901,
-      "visits": 71909869,
-      "favorites": 70330,
-      "likes": 81807,
-      "dislikes": 9863,
+      "playing": 9645,
+      "visits": 72055720,
+      "favorites": 70414,
+      "likes": 81912,
+      "dislikes": 9887,
       "likeRatio": 89.2,
       "peak": 36429,
       "peakAt": 1795372200,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 6224,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 6245,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3868,
-        5232,
         5948,
         6727,
         7453,
@@ -112,11 +110,13 @@
         4644,
         5870,
         6789,
-        8512
+        8512,
+        8963,
+        9214
       ],
       "url": "https://www.roblox.com/games/98979169190595",
-      "change1h": null,
-      "change24h": 2.6,
+      "change1h": 4.7,
+      "change24h": null,
       "updates": [
         {
           "ts": 1796659200,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2089460839,
-      "productId": 3731138420,
-      "name": "Double Coins",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 890234173,
-        "name": "is peaaaaak",
-        "deprecatedId": 11890325022
-      },
-      "displayName": "Double Coins",
-      "displayDescription": "",
-      "displayIconImageAssetId": 128883246395998,
-      "created": "2026-11-14T09:41:57.209Z",
-      "updated": "2026-11-15T17:18:59.643Z"
-    },
-    {
       "id": 2107592027,
       "productId": 3739992388,
       "name": "VIP ",
@@ -233,32 +212,32 @@
       "displayIconImageAssetId": 84998424727556,
       "created": "2026-12-05T07:09:58.139Z",
       "updated": "2026-12-05T17:57:05.139Z"
+    },
+    {
+      "id": 2089460839,
+      "productId": 3731138420,
+      "name": "Double Coins",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 890234173,
+        "name": "is peaaaaak",
+        "deprecatedId": 11890325022
+      },
+      "displayName": "Double Coins",
+      "displayDescription": "",
+      "displayIconImageAssetId": 128883246395998,
+      "created": "2026-11-14T09:41:57.209Z",
+      "updated": "2026-11-15T17:18:59.643Z"
     }
   ],
   "errors": [],
   "passes_response": {
     "gamePasses": [
-      {
-        "id": 2089460839,
-        "productId": 3731138420,
-        "name": "Double Coins",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 890234173,
-          "name": "is peaaaaak",
-          "deprecatedId": 11890325022
-        },
-        "displayName": "Double Coins",
-        "displayDescription": "",
-        "displayIconImageAssetId": 128883246395998,
-        "created": "2026-11-14T09:41:57.209Z",
-        "updated": "2026-11-15T17:18:59.643Z"
-      },
       {
         "id": 2107592027,
         "productId": 3739992388,
@@ -279,6 +258,27 @@
         "displayIconImageAssetId": 84998424727556,
         "created": "2026-12-05T07:09:58.139Z",
         "updated": "2026-12-05T17:57:05.139Z"
+      },
+      {
+        "id": 2089460839,
+        "productId": 3731138420,
+        "name": "Double Coins",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 890234173,
+          "name": "is peaaaaak",
+          "deprecatedId": 11890325022
+        },
+        "displayName": "Double Coins",
+        "displayDescription": "",
+        "displayIconImageAssetId": 128883246395998,
+        "created": "2026-11-14T09:41:57.209Z",
+        "updated": "2026-11-15T17:18:59.643Z"
       }
     ],
     "nextPageToken": ""

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774753641,
-  "checked_at": "2026-12-11T15:57:26Z",
+  "checked_at": "2026-12-11T17:56:58Z",
   "chart_entry": {
     "universe_id": 10774753641,
     "name": "Silent Killer Simulator",
-    "playing": 24521,
+    "playing": 27421,
     "root_place_id": 120256203702735,
     "creator": "",
     "visits": null,
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cd21e634b9e68ffe08a9357b3aa26908/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-05T03:24:38.555Z",
-      "updated": "2026-12-10T23:34:37.58Z",
-      "playing": 24682,
-      "visits": 30560444,
-      "favorites": 148943,
-      "likes": 30040,
-      "dislikes": 5991,
+      "updated": "2026-12-11T17:44:54.729Z",
+      "playing": 27535,
+      "visits": 30785034,
+      "favorites": 149673,
+      "likes": 30208,
+      "dislikes": 6030,
       "likeRatio": 83.4,
       "peak": 38110,
       "peakAt": 1796500800,
       "trackedSince": 1795515300,
       "estRevenue": {
-        "monthlyUsd": 106713,
-        "lowUsd": 64028,
-        "highUsd": 170740,
-        "monthlyRobux": 28082285,
-        "avgPlaying": 17885,
+        "monthlyUsd": 101329,
+        "lowUsd": 60797,
+        "highUsd": 162126,
+        "monthlyRobux": 26665411,
+        "avgPlaying": 18233,
         "basis": "Top Earning chart",
-        "earningRank": 123,
+        "earningRank": 129,
         "tiers": {
           "low": {
-            "usd": 64028,
-            "robux": 16849371
+            "usd": 60797,
+            "robux": 15999247
           },
           "typical": {
-            "usd": 106713,
-            "robux": 28082285
+            "usd": 101329,
+            "robux": 26665411
           },
           "high": {
-            "usd": 170740,
-            "robux": 44931656
+            "usd": 162126,
+            "robux": 42664658
           }
         }
       },
       "spark": [
-        21963,
-        23019,
-        22992,
-        23672,
         23517,
         23814,
         23140,
@@ -110,12 +106,23 @@
         22647,
         23650,
         24097,
-        24282
+        24282,
+        25473,
+        26091,
+        26612,
+        27008
       ],
       "url": "https://www.roblox.com/games/120256203702735",
-      "change1h": 3,
-      "change24h": 12.5,
+      "change1h": 4.1,
+      "change24h": 16.4,
       "updates": [
+        {
+          "ts": 1797004800,
+          "playing": 24833,
+          "before": 22457,
+          "after": 26539,
+          "pct": 18.2
+        },
         {
           "ts": 1796934600,
           "playing": 20963,
@@ -178,13 +185,6 @@
           "before": 20154,
           "after": 21472,
           "pct": 6.5
-        },
-        {
-          "ts": 1796443200,
-          "playing": 21578,
-          "before": 22214,
-          "after": 20154,
-          "pct": -9.3
         }
       ]
     }
@@ -317,27 +317,6 @@
       "updated": "2026-11-23T15:12:12.19Z"
     },
     {
-      "id": 2092800505,
-      "productId": 3734788475,
-      "name": "Dual Pistols",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Dual Pistols",
-      "displayDescription": "Two Desert Eagles, one in each hand, yours forever. Equip them on the truck's computer.",
-      "displayIconImageAssetId": 78652637284843,
-      "created": "2026-11-22T18:03:40.903Z",
-      "updated": "2026-11-25T22:48:11.089Z"
-    },
-    {
       "id": 2093616320,
       "productId": 3734788185,
       "name": "Attack Drone",
@@ -357,6 +336,27 @@
       "displayIconImageAssetId": 125726338840790,
       "created": "2026-11-22T18:02:57.885Z",
       "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
+      "id": 2092800505,
+      "productId": 3734788475,
+      "name": "Dual Pistols",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Dual Pistols",
+      "displayDescription": "Two Desert Eagles, one in each hand, yours forever. Equip them on the truck's computer.",
+      "displayIconImageAssetId": 78652637284843,
+      "created": "2026-11-22T18:03:40.903Z",
+      "updated": "2026-11-25T22:48:11.089Z"
     },
     {
       "id": 2092632318,
@@ -527,12 +527,12 @@
       "updated": "2026-11-27T17:22:13.072Z"
     },
     {
-      "id": 2096666396,
-      "productId": 3734797601,
-      "name": "Pencil Killer",
+      "id": 2096882246,
+      "productId": 3734787913,
+      "name": "Freeze Ray",
       "isForSale": true,
-      "price": 444,
-      "userBasePriceInRobux": 444,
+      "price": 449,
+      "userBasePriceInRobux": 449,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -541,11 +541,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Pencil Killer",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-22T18:26:29.736Z",
-      "updated": "2026-11-25T22:41:07.594Z"
+      "displayName": "Freeze Ray",
+      "displayDescription": "The freeze ray, yours forever. Hold the beam on someone and they freeze solid. One hit shatters them.",
+      "displayIconImageAssetId": 106344314634147,
+      "created": "2026-11-22T18:02:19.273Z",
+      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2094132174,
@@ -590,12 +590,12 @@
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
-      "id": 2096882246,
-      "productId": 3734787913,
-      "name": "Freeze Ray",
+      "id": 2096666396,
+      "productId": 3734797601,
+      "name": "Pencil Killer",
       "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
+      "price": 444,
+      "userBasePriceInRobux": 444,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -604,11 +604,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Freeze Ray",
-      "displayDescription": "The freeze ray, yours forever. Hold the beam on someone and they freeze solid. One hit shatters them.",
-      "displayIconImageAssetId": 106344314634147,
-      "created": "2026-11-22T18:02:19.273Z",
-      "updated": "2026-11-22T21:00:09.409Z"
+      "displayName": "Pencil Killer",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-22T18:26:29.736Z",
+      "updated": "2026-11-25T22:41:07.594Z"
     },
     {
       "id": 2098969449,
@@ -863,27 +863,6 @@
       "updated": "2026-11-27T17:25:29.96Z"
     },
     {
-      "id": 2099035383,
-      "productId": 3737029561,
-      "name": "Bargainer",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Bargainer",
-      "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
-      "displayIconImageAssetId": 137598257608931,
-      "created": "2026-11-27T16:56:31.067Z",
-      "updated": "2026-11-27T17:25:52.979Z"
-    },
-    {
       "id": 2099419497,
       "productId": 3737028330,
       "name": "MP5",
@@ -903,6 +882,27 @@
       "displayIconImageAssetId": 96472105152753,
       "created": "2026-11-27T16:49:19.598Z",
       "updated": "2026-11-27T17:21:25.313Z"
+    },
+    {
+      "id": 2099035383,
+      "productId": 3737029561,
+      "name": "Bargainer",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Bargainer",
+      "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
+      "displayIconImageAssetId": 137598257608931,
+      "created": "2026-11-27T16:56:31.067Z",
+      "updated": "2026-11-27T17:25:52.979Z"
     },
     {
       "id": 2102046623,
@@ -1010,6 +1010,27 @@
       "updated": "2026-11-27T17:23:06.593Z"
     },
     {
+      "id": 2098345444,
+      "productId": 3737028425,
+      "name": "M4A1",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "M4A1",
+      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+      "displayIconImageAssetId": 94681184805665,
+      "created": "2026-11-27T16:49:46.153Z",
+      "updated": "2026-11-27T17:22:03.87Z"
+    },
+    {
       "id": 2101975417,
       "productId": 3737600363,
       "name": "Mk 14 EBR",
@@ -1052,27 +1073,6 @@
       "updated": "2026-11-27T17:23:15.006Z"
     },
     {
-      "id": 2098345444,
-      "productId": 3737028425,
-      "name": "M4A1",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "M4A1",
-      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-      "displayIconImageAssetId": 94681184805665,
-      "created": "2026-11-27T16:49:46.153Z",
-      "updated": "2026-11-27T17:22:03.87Z"
-    },
-    {
       "id": 2098183439,
       "productId": 3737029408,
       "name": "Eye Sight",
@@ -1094,27 +1094,6 @@
       "updated": "2026-11-27T17:25:03.96Z"
     },
     {
-      "id": 2098921432,
-      "productId": 3737029290,
-      "name": "Body Armor",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Body Armor",
-      "displayDescription": "Body Armor at its top level for good, whatever your level. 35% less damage taken.",
-      "displayIconImageAssetId": 92138596226998,
-      "created": "2026-11-27T16:54:52.853Z",
-      "updated": "2026-11-27T17:24:41.786Z"
-    },
-    {
       "id": 2098418195,
       "productId": 3737600535,
       "name": "M249 SAW",
@@ -1134,6 +1113,27 @@
       "displayIconImageAssetId": 85025944139336,
       "created": "2026-11-29T17:27:07.215Z",
       "updated": "2026-11-29T17:28:44.069Z"
+    },
+    {
+      "id": 2098921432,
+      "productId": 3737029290,
+      "name": "Body Armor",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Body Armor",
+      "displayDescription": "Body Armor at its top level for good, whatever your level. 35% less damage taken.",
+      "displayIconImageAssetId": 92138596226998,
+      "created": "2026-11-27T16:54:52.853Z",
+      "updated": "2026-11-27T17:24:41.786Z"
     },
     {
       "id": 2102052664,
@@ -1434,27 +1434,6 @@
         "updated": "2026-11-23T15:12:12.19Z"
       },
       {
-        "id": 2092800505,
-        "productId": 3734788475,
-        "name": "Dual Pistols",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Dual Pistols",
-        "displayDescription": "Two Desert Eagles, one in each hand, yours forever. Equip them on the truck's computer.",
-        "displayIconImageAssetId": 78652637284843,
-        "created": "2026-11-22T18:03:40.903Z",
-        "updated": "2026-11-25T22:48:11.089Z"
-      },
-      {
         "id": 2093616320,
         "productId": 3734788185,
         "name": "Attack Drone",
@@ -1474,6 +1453,27 @@
         "displayIconImageAssetId": 125726338840790,
         "created": "2026-11-22T18:02:57.885Z",
         "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
+        "id": 2092800505,
+        "productId": 3734788475,
+        "name": "Dual Pistols",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Dual Pistols",
+        "displayDescription": "Two Desert Eagles, one in each hand, yours forever. Equip them on the truck's computer.",
+        "displayIconImageAssetId": 78652637284843,
+        "created": "2026-11-22T18:03:40.903Z",
+        "updated": "2026-11-25T22:48:11.089Z"
       },
       {
         "id": 2092632318,
@@ -1644,12 +1644,12 @@
         "updated": "2026-11-27T17:22:13.072Z"
       },
       {
-        "id": 2096666396,
-        "productId": 3734797601,
-        "name": "Pencil Killer",
+        "id": 2096882246,
+        "productId": 3734787913,
+        "name": "Freeze Ray",
         "isForSale": true,
-        "price": 444,
-        "userBasePriceInRobux": 444,
+        "price": 449,
+        "userBasePriceInRobux": 449,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1658,11 +1658,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Pencil Killer",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-22T18:26:29.736Z",
-        "updated": "2026-11-25T22:41:07.594Z"
+        "displayName": "Freeze Ray",
+        "displayDescription": "The freeze ray, yours forever. Hold the beam on someone and they freeze solid. One hit shatters them.",
+        "displayIconImageAssetId": 106344314634147,
+        "created": "2026-11-22T18:02:19.273Z",
+        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2094132174,
@@ -1707,12 +1707,12 @@
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
-        "id": 2096882246,
-        "productId": 3734787913,
-        "name": "Freeze Ray",
+        "id": 2096666396,
+        "productId": 3734797601,
+        "name": "Pencil Killer",
         "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
+        "price": 444,
+        "userBasePriceInRobux": 444,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1721,11 +1721,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Freeze Ray",
-        "displayDescription": "The freeze ray, yours forever. Hold the beam on someone and they freeze solid. One hit shatters them.",
-        "displayIconImageAssetId": 106344314634147,
-        "created": "2026-11-22T18:02:19.273Z",
-        "updated": "2026-11-22T21:00:09.409Z"
+        "displayName": "Pencil Killer",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-22T18:26:29.736Z",
+        "updated": "2026-11-25T22:41:07.594Z"
       },
       {
         "id": 2098969449,
@@ -1980,27 +1980,6 @@
         "updated": "2026-11-27T17:25:29.96Z"
       },
       {
-        "id": 2099035383,
-        "productId": 3737029561,
-        "name": "Bargainer",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Bargainer",
-        "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
-        "displayIconImageAssetId": 137598257608931,
-        "created": "2026-11-27T16:56:31.067Z",
-        "updated": "2026-11-27T17:25:52.979Z"
-      },
-      {
         "id": 2099419497,
         "productId": 3737028330,
         "name": "MP5",
@@ -2020,6 +1999,27 @@
         "displayIconImageAssetId": 96472105152753,
         "created": "2026-11-27T16:49:19.598Z",
         "updated": "2026-11-27T17:21:25.313Z"
+      },
+      {
+        "id": 2099035383,
+        "productId": 3737029561,
+        "name": "Bargainer",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Bargainer",
+        "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
+        "displayIconImageAssetId": 137598257608931,
+        "created": "2026-11-27T16:56:31.067Z",
+        "updated": "2026-11-27T17:25:52.979Z"
       },
       {
         "id": 2102046623,
@@ -2127,6 +2127,27 @@
         "updated": "2026-11-27T17:23:06.593Z"
       },
       {
+        "id": 2098345444,
+        "productId": 3737028425,
+        "name": "M4A1",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "M4A1",
+        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+        "displayIconImageAssetId": 94681184805665,
+        "created": "2026-11-27T16:49:46.153Z",
+        "updated": "2026-11-27T17:22:03.87Z"
+      },
+      {
         "id": 2101975417,
         "productId": 3737600363,
         "name": "Mk 14 EBR",
@@ -2169,27 +2190,6 @@
         "updated": "2026-11-27T17:23:15.006Z"
       },
       {
-        "id": 2098345444,
-        "productId": 3737028425,
-        "name": "M4A1",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "M4A1",
-        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-        "displayIconImageAssetId": 94681184805665,
-        "created": "2026-11-27T16:49:46.153Z",
-        "updated": "2026-11-27T17:22:03.87Z"
-      },
-      {
         "id": 2098183439,
         "productId": 3737029408,
         "name": "Eye Sight",
@@ -2211,27 +2211,6 @@
         "updated": "2026-11-27T17:25:03.96Z"
       },
       {
-        "id": 2098921432,
-        "productId": 3737029290,
-        "name": "Body Armor",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Body Armor",
-        "displayDescription": "Body Armor at its top level for good, whatever your level. 35% less damage taken.",
-        "displayIconImageAssetId": 92138596226998,
-        "created": "2026-11-27T16:54:52.853Z",
-        "updated": "2026-11-27T17:24:41.786Z"
-      },
-      {
         "id": 2098418195,
         "productId": 3737600535,
         "name": "M249 SAW",
@@ -2251,6 +2230,27 @@
         "displayIconImageAssetId": 85025944139336,
         "created": "2026-11-29T17:27:07.215Z",
         "updated": "2026-11-29T17:28:44.069Z"
+      },
+      {
+        "id": 2098921432,
+        "productId": 3737029290,
+        "name": "Body Armor",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Body Armor",
+        "displayDescription": "Body Armor at its top level for good, whatever your level. 35% less damage taken.",
+        "displayIconImageAssetId": 92138596226998,
+        "created": "2026-11-27T16:54:52.853Z",
+        "updated": "2026-11-27T17:24:41.786Z"
       },
       {
         "id": 2102052664,

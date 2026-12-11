@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 6701277882,
-  "checked_at": "2026-12-11T15:56:09Z",
+  "checked_at": "2026-12-11T17:55:53Z",
   "chart_entry": {
     "universe_id": 6701277882,
     "name": "[☁️UPD] Fish It! 🐟",
-    "playing": 80840,
+    "playing": 81288,
     "root_place_id": 121864768012064,
     "creator": "Fish Atelier",
-    "visits": 4862435820,
+    "visits": 4862553156,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2ae5346dd3aae0145682a2808aaea9ad/150/150/Image/Png/noFilter",
-    "rank_change": -2,
+    "rank_change": 0,
     "rank": 16
   },
   "robloxGame": null,
@@ -30,43 +30,39 @@
       "maxPlayers": 20,
       "created": "2024-10-21T00:25:27.823Z",
       "updated": "2026-12-11T13:11:17.455Z",
-      "playing": 80938,
-      "visits": 4862437111,
-      "favorites": 1299561,
-      "likes": 1353544,
-      "dislikes": 280409,
+      "playing": 81288,
+      "visits": 4862553902,
+      "favorites": 1299577,
+      "likes": 1353556,
+      "dislikes": 280416,
       "likeRatio": 82.8,
       "peak": 126806,
       "peakAt": 1796524200,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 255958,
-        "lowUsd": 153575,
-        "highUsd": 409533,
-        "monthlyRobux": 67357360,
-        "avgPlaying": 79248,
+        "monthlyUsd": 261114,
+        "lowUsd": 156669,
+        "highUsd": 417783,
+        "monthlyRobux": 68714325,
+        "avgPlaying": 79293,
         "basis": "Top Earning chart",
-        "earningRank": 55,
+        "earningRank": 54,
         "tiers": {
           "low": {
-            "usd": 153575,
-            "robux": 40414416
+            "usd": 156669,
+            "robux": 41228595
           },
           "typical": {
-            "usd": 255958,
-            "robux": 67357360
+            "usd": 261114,
+            "robux": 68714325
           },
           "high": {
-            "usd": 409533,
-            "robux": 107771777
+            "usd": 417783,
+            "robux": 109942920
           }
         }
       },
       "spark": [
-        81275,
-        81373,
-        78338,
-        81209,
         80768,
         80501,
         79999,
@@ -110,17 +106,21 @@
         80378,
         80329,
         80248,
-        80580
+        80580,
+        81011,
+        81331,
+        81503,
+        81347
       ],
       "url": "https://www.roblox.com/games/121864768012064",
-      "change1h": 0.7,
-      "change24h": -0.2,
+      "change1h": -0.2,
+      "change24h": 0.1,
       "updates": [
         {
           "ts": 1796994900,
           "playing": 80475,
           "before": 80199,
-          "after": 80484,
+          "after": 80551,
           "pct": 0.4
         },
         {
@@ -359,27 +359,6 @@
       "updated": "2026-11-13T17:31:37.54Z"
     },
     {
-      "id": 1420081646,
-      "productId": 3382611930,
-      "name": "Mini Hoverboat 🔥",
-      "isForSale": true,
-      "price": 225,
-      "userBasePriceInRobux": 225,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 35102746,
-        "name": "Fish Atelier",
-        "deprecatedId": 7482871684
-      },
-      "displayName": "Mini Hoverboat 🔥",
-      "displayDescription": "Mini boat with a TON of speed!",
-      "displayIconImageAssetId": 138736798066898,
-      "created": "2025-08-24T15:38:07.823Z",
-      "updated": "2026-08-09T12:38:36.004Z"
-    },
-    {
       "id": 1371189261,
       "productId": 3356867227,
       "name": "Blossom Pack 🌸",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 93625855419194,
       "created": "2025-08-02T09:26:47.643Z",
       "updated": "2026-11-13T17:29:57.548Z"
+    },
+    {
+      "id": 1420081646,
+      "productId": 3382611930,
+      "name": "Mini Hoverboat 🔥",
+      "isForSale": true,
+      "price": 225,
+      "userBasePriceInRobux": 225,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35102746,
+        "name": "Fish Atelier",
+        "deprecatedId": 7482871684
+      },
+      "displayName": "Mini Hoverboat 🔥",
+      "displayDescription": "Mini boat with a TON of speed!",
+      "displayIconImageAssetId": 138736798066898,
+      "created": "2025-08-24T15:38:07.823Z",
+      "updated": "2026-08-09T12:38:36.004Z"
     },
     {
       "id": 1181618549,
@@ -867,27 +867,6 @@
         "updated": "2026-11-13T17:31:37.54Z"
       },
       {
-        "id": 1420081646,
-        "productId": 3382611930,
-        "name": "Mini Hoverboat 🔥",
-        "isForSale": true,
-        "price": 225,
-        "userBasePriceInRobux": 225,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 35102746,
-          "name": "Fish Atelier",
-          "deprecatedId": 7482871684
-        },
-        "displayName": "Mini Hoverboat 🔥",
-        "displayDescription": "Mini boat with a TON of speed!",
-        "displayIconImageAssetId": 138736798066898,
-        "created": "2025-08-24T15:38:07.823Z",
-        "updated": "2026-08-09T12:38:36.004Z"
-      },
-      {
         "id": 1371189261,
         "productId": 3356867227,
         "name": "Blossom Pack 🌸",
@@ -907,6 +886,27 @@
         "displayIconImageAssetId": 93625855419194,
         "created": "2025-08-02T09:26:47.643Z",
         "updated": "2026-11-13T17:29:57.548Z"
+      },
+      {
+        "id": 1420081646,
+        "productId": 3382611930,
+        "name": "Mini Hoverboat 🔥",
+        "isForSale": true,
+        "price": 225,
+        "userBasePriceInRobux": 225,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35102746,
+          "name": "Fish Atelier",
+          "deprecatedId": 7482871684
+        },
+        "displayName": "Mini Hoverboat 🔥",
+        "displayDescription": "Mini boat with a TON of speed!",
+        "displayIconImageAssetId": 138736798066898,
+        "created": "2025-08-24T15:38:07.823Z",
+        "updated": "2026-08-09T12:38:36.004Z"
       },
       {
         "id": 1181618549,

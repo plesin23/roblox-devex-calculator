@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 7628118889,
-  "checked_at": "2026-12-11T15:57:06Z",
+  "checked_at": "2026-12-11T17:56:50Z",
   "chart_entry": {
     "universe_id": 7628118889,
     "name": "Draw Me! 🎨",
-    "playing": 29703,
+    "playing": 30118,
     "root_place_id": 80898524797320,
     "creator": "",
     "visits": null,
@@ -30,43 +30,39 @@
       "maxPlayers": 12,
       "created": "2025-05-01T18:47:11.23Z",
       "updated": "2026-12-08T07:19:17.29Z",
-      "playing": 29587,
-      "visits": 332066228,
-      "favorites": 1503667,
-      "likes": 149425,
-      "dislikes": 23232,
+      "playing": 30209,
+      "visits": 332333939,
+      "favorites": 1512100,
+      "likes": 149516,
+      "dislikes": 23260,
       "likeRatio": 86.5,
       "peak": 74330,
       "peakAt": 1796512014,
       "trackedSince": 1795985874,
       "estRevenue": {
-        "monthlyUsd": 38132,
-        "lowUsd": 22879,
-        "highUsd": 61011,
-        "monthlyRobux": 10034781,
-        "avgPlaying": 20723,
+        "monthlyUsd": 42324,
+        "lowUsd": 25394,
+        "highUsd": 67718,
+        "monthlyRobux": 11137807,
+        "avgPlaying": 21014,
         "basis": "Top Earning chart",
-        "earningRank": 317,
+        "earningRank": 288,
         "tiers": {
           "low": {
-            "usd": 22879,
-            "robux": 6020868
+            "usd": 25394,
+            "robux": 6682684
           },
           "typical": {
-            "usd": 38132,
-            "robux": 10034781
+            "usd": 42324,
+            "robux": 11137807
           },
           "high": {
-            "usd": 61011,
-            "robux": 16055649
+            "usd": 67718,
+            "robux": 17820490
           }
         }
       },
       "spark": [
-        25712,
-        26229,
-        25330,
-        25768,
         25756,
         25723,
         24156,
@@ -110,11 +106,15 @@
         31287,
         30883,
         30103,
-        29397
+        29397,
+        29435,
+        29638,
+        29554,
+        29914
       ],
       "url": "https://www.roblox.com/games/80898524797320",
-      "change1h": -3.5,
-      "change24h": 14,
+      "change1h": 2.5,
+      "change24h": 17,
       "updates": [
         {
           "ts": 1796715000,
@@ -254,27 +254,6 @@
       "updated": "2026-08-08T22:49:59.98Z"
     },
     {
-      "id": 1235636099,
-      "productId": 3295268190,
-      "name": "More Layers",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12793998,
-        "name": "DuoBlock",
-        "deprecatedId": 3033377844
-      },
-      "displayName": "More Layers",
-      "displayDescription": "Lets you create as many layers as you want!",
-      "displayIconImageAssetId": 99394225187708,
-      "created": "2025-05-29T16:46:41.314Z",
-      "updated": "2026-08-08T22:40:54.088Z"
-    },
-    {
       "id": 1591589136,
       "productId": 3478462574,
       "name": "Stamp Tool",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 130230164452802,
       "created": "2025-11-20T23:03:24.991Z",
       "updated": "2026-08-10T01:04:59.755Z"
+    },
+    {
+      "id": 1235636099,
+      "productId": 3295268190,
+      "name": "More Layers",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12793998,
+        "name": "DuoBlock",
+        "deprecatedId": 3033377844
+      },
+      "displayName": "More Layers",
+      "displayDescription": "Lets you create as many layers as you want!",
+      "displayIconImageAssetId": 99394225187708,
+      "created": "2025-05-29T16:46:41.314Z",
+      "updated": "2026-08-08T22:40:54.088Z"
     },
     {
       "id": 1236114729,
@@ -510,27 +510,6 @@
         "updated": "2026-08-08T22:49:59.98Z"
       },
       {
-        "id": 1235636099,
-        "productId": 3295268190,
-        "name": "More Layers",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12793998,
-          "name": "DuoBlock",
-          "deprecatedId": 3033377844
-        },
-        "displayName": "More Layers",
-        "displayDescription": "Lets you create as many layers as you want!",
-        "displayIconImageAssetId": 99394225187708,
-        "created": "2025-05-29T16:46:41.314Z",
-        "updated": "2026-08-08T22:40:54.088Z"
-      },
-      {
         "id": 1591589136,
         "productId": 3478462574,
         "name": "Stamp Tool",
@@ -550,6 +529,27 @@
         "displayIconImageAssetId": 130230164452802,
         "created": "2025-11-20T23:03:24.991Z",
         "updated": "2026-08-10T01:04:59.755Z"
+      },
+      {
+        "id": 1235636099,
+        "productId": 3295268190,
+        "name": "More Layers",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12793998,
+          "name": "DuoBlock",
+          "deprecatedId": 3033377844
+        },
+        "displayName": "More Layers",
+        "displayDescription": "Lets you create as many layers as you want!",
+        "displayIconImageAssetId": 99394225187708,
+        "created": "2025-05-29T16:46:41.314Z",
+        "updated": "2026-08-08T22:40:54.088Z"
       },
       {
         "id": 1236114729,

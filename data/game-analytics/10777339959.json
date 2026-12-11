@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777339959,
-  "checked_at": "2026-12-11T15:58:07Z",
+  "checked_at": "2026-12-11T17:57:53Z",
   "chart_entry": {
     "universe_id": 10777339959,
     "name": "🌳 Build Outdoor Houses!",
-    "playing": 18478,
+    "playing": 18669,
     "root_place_id": 132267442422228,
     "creator": "",
     "visits": null,
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-b878ab06f4adc72f0187e288492031c5/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-17T13:05:55.2Z",
-      "updated": "2026-12-11T15:29:15.226Z",
-      "playing": 18469,
-      "visits": 42382453,
-      "favorites": 61257,
-      "likes": 6879,
-      "dislikes": 2281,
+      "updated": "2026-12-11T16:09:24.213Z",
+      "playing": 18690,
+      "visits": 42787032,
+      "favorites": 61692,
+      "likes": 6945,
+      "dislikes": 2299,
       "likeRatio": 75.1,
       "peak": 52341,
       "peakAt": 1796481900,
       "trackedSince": 1796114700,
       "estRevenue": {
-        "monthlyUsd": 41386,
-        "lowUsd": 24831,
-        "highUsd": 66217,
-        "monthlyRobux": 10890950,
-        "avgPlaying": 14398,
+        "monthlyUsd": 44857,
+        "lowUsd": 26914,
+        "highUsd": 71772,
+        "monthlyRobux": 11804579,
+        "avgPlaying": 14449,
         "basis": "Top Earning chart",
-        "earningRank": 294,
+        "earningRank": 273,
         "tiers": {
           "low": {
-            "usd": 24831,
-            "robux": 6534570
+            "usd": 26914,
+            "robux": 7082747
           },
           "typical": {
-            "usd": 41386,
-            "robux": 10890950
+            "usd": 44857,
+            "robux": 11804579
           },
           "high": {
-            "usd": 66217,
-            "robux": 17425520
+            "usd": 71772,
+            "robux": 18887327
           }
         }
       },
       "spark": [
-        18541,
-        18439,
-        18095,
-        18294,
         18690,
         18366,
         17660,
@@ -110,18 +106,22 @@
         19887,
         19516,
         18901,
-        18571
+        18571,
+        18407,
+        18584,
+        18434,
+        18418
       ],
       "url": "https://www.roblox.com/games/132267442422228",
-      "change1h": -4.1,
-      "change24h": 1.2,
+      "change1h": 0.9,
+      "change24h": 1.1,
       "updates": [
         {
           "ts": 1797003900,
           "playing": 18571,
           "before": 19301,
-          "after": null,
-          "pct": null
+          "after": 18496,
+          "pct": -4.2
         },
         {
           "ts": 1796948100,
@@ -338,27 +338,6 @@
       "updated": "2026-12-01T17:37:07.049Z"
     },
     {
-      "id": 2100078699,
-      "productId": 3736584256,
-      "name": "2x Cash",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 937151137,
-        "name": "Looping Rooms LLC",
-        "deprecatedId": 12010454617
-      },
-      "displayName": "2x Cash",
-      "displayDescription": "Earn DOUBLE cash from everything you dig, chop, paint and build - forever!",
-      "displayIconImageAssetId": 106520434640686,
-      "created": "2026-11-26T15:36:56.87Z",
-      "updated": "2026-12-01T17:37:02.924Z"
-    },
-    {
       "id": 2098980505,
       "productId": 3736584269,
       "name": "VIP",
@@ -378,6 +357,27 @@
       "displayIconImageAssetId": 110535604446517,
       "created": "2026-11-26T15:36:58.633Z",
       "updated": "2026-12-01T17:37:03.811Z"
+    },
+    {
+      "id": 2100078699,
+      "productId": 3736584256,
+      "name": "2x Cash",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 937151137,
+        "name": "Looping Rooms LLC",
+        "deprecatedId": 12010454617
+      },
+      "displayName": "2x Cash",
+      "displayDescription": "Earn DOUBLE cash from everything you dig, chop, paint and build - forever!",
+      "displayIconImageAssetId": 106520434640686,
+      "created": "2026-11-26T15:36:56.87Z",
+      "updated": "2026-12-01T17:37:02.924Z"
     },
     {
       "id": 2102143018,
@@ -594,27 +594,6 @@
         "updated": "2026-12-01T17:37:07.049Z"
       },
       {
-        "id": 2100078699,
-        "productId": 3736584256,
-        "name": "2x Cash",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 937151137,
-          "name": "Looping Rooms LLC",
-          "deprecatedId": 12010454617
-        },
-        "displayName": "2x Cash",
-        "displayDescription": "Earn DOUBLE cash from everything you dig, chop, paint and build - forever!",
-        "displayIconImageAssetId": 106520434640686,
-        "created": "2026-11-26T15:36:56.87Z",
-        "updated": "2026-12-01T17:37:02.924Z"
-      },
-      {
         "id": 2098980505,
         "productId": 3736584269,
         "name": "VIP",
@@ -634,6 +613,27 @@
         "displayIconImageAssetId": 110535604446517,
         "created": "2026-11-26T15:36:58.633Z",
         "updated": "2026-12-01T17:37:03.811Z"
+      },
+      {
+        "id": 2100078699,
+        "productId": 3736584256,
+        "name": "2x Cash",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 937151137,
+          "name": "Looping Rooms LLC",
+          "deprecatedId": 12010454617
+        },
+        "displayName": "2x Cash",
+        "displayDescription": "Earn DOUBLE cash from everything you dig, chop, paint and build - forever!",
+        "displayIconImageAssetId": 106520434640686,
+        "created": "2026-11-26T15:36:56.87Z",
+        "updated": "2026-12-01T17:37:02.924Z"
       },
       {
         "id": 2102143018,

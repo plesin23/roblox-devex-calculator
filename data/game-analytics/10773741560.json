@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773741560,
-  "checked_at": "2026-12-11T16:00:20Z",
+  "checked_at": "2026-12-11T18:00:00Z",
   "chart_entry": {
     "universe_id": 10773741560,
     "name": "The Survival Games  [BETA]",
-    "playing": 2586,
+    "playing": 3089,
     "root_place_id": 72106829458460,
     "creator": "",
     "visits": null,
@@ -30,45 +30,41 @@
       "maxPlayers": 30,
       "created": "2026-10-30T01:12:59.648Z",
       "updated": "2026-12-11T07:57:28.799Z",
-      "playing": 2595,
-      "visits": 8223319,
-      "favorites": 43842,
-      "likes": 6687,
-      "dislikes": 1518,
+      "playing": 3056,
+      "visits": 8308168,
+      "favorites": 44100,
+      "likes": 6725,
+      "dislikes": 1531,
       "likeRatio": 81.5,
       "peak": 6306,
       "peakAt": 1796588100,
       "trackedSince": 1796061600,
       "estRevenue": {
-        "monthlyUsd": 23202,
-        "lowUsd": 9281,
-        "highUsd": 58006,
-        "monthlyRobux": 6105849,
-        "avgPlaying": 2523,
+        "monthlyUsd": 23513,
+        "lowUsd": 9405,
+        "highUsd": 58783,
+        "monthlyRobux": 6187696,
+        "avgPlaying": 2556,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9281,
-            "robux": 2442340,
+            "usd": 9405,
+            "robux": 2475078,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 23202,
-            "robux": 6105849,
+            "usd": 23513,
+            "robux": 6187696,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 58006,
-            "robux": 15264622,
+            "usd": 58783,
+            "robux": 15469240,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2315,
-        2463,
-        2565,
-        2567,
         2732,
         2760,
         2989,
@@ -112,11 +108,15 @@
         1849,
         2175,
         2345,
-        2488
+        2488,
+        2636,
+        2839,
+        2908,
+        3055
       ],
       "url": "https://www.roblox.com/games/72106829458460",
-      "change1h": 16.2,
-      "change24h": 16.3,
+      "change1h": 4.2,
+      "change24h": 17.9,
       "updates": [
         {
           "ts": 1796966100,
@@ -235,27 +235,6 @@
       "updated": "2026-11-26T05:03:35.781Z"
     },
     {
-      "id": 2102299362,
-      "productId": 3737644634,
-      "name": "Territory priority!",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34444780,
-        "name": "Appleseed Studios",
-        "deprecatedId": 6142563587
-      },
-      "displayName": "Territory priority!",
-      "displayDescription": "Being able to select the Territory of your choice! (NOTE THIS ONLY PUTS YOU FIRST IN LINE, IT IS NOT A GURANTEE YOU GET IT EVERY GAME) ",
-      "displayIconImageAssetId": 72500439356558,
-      "created": "2026-11-29T20:43:36.273Z",
-      "updated": "2026-11-29T20:44:13.241Z"
-    },
-    {
       "id": 2094208389,
       "productId": 3733712034,
       "name": "VIP Perk Pass!",
@@ -277,12 +256,12 @@
       "updated": "2026-11-20T17:51:32.002Z"
     },
     {
-      "id": 2099812470,
-      "productId": 3735527503,
-      "name": "Private Server Game Pass",
+      "id": 2102299362,
+      "productId": 3737644634,
+      "name": "Territory priority!",
       "isForSale": true,
-      "price": 250,
-      "userBasePriceInRobux": 250,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -291,11 +270,11 @@
         "name": "Appleseed Studios",
         "deprecatedId": 6142563587
       },
-      "displayName": "Private Server Game Pass",
-      "displayDescription": "",
-      "displayIconImageAssetId": 138795471906094,
-      "created": "2026-11-24T05:05:15.19Z",
-      "updated": "2026-12-01T07:51:29.845Z"
+      "displayName": "Territory priority!",
+      "displayDescription": "Being able to select the Territory of your choice! (NOTE THIS ONLY PUTS YOU FIRST IN LINE, IT IS NOT A GURANTEE YOU GET IT EVERY GAME) ",
+      "displayIconImageAssetId": 72500439356558,
+      "created": "2026-11-29T20:43:36.273Z",
+      "updated": "2026-11-29T20:44:13.241Z"
     },
     {
       "id": 2098916364,
@@ -317,6 +296,27 @@
       "displayIconImageAssetId": 136227643882763,
       "created": "2026-11-29T20:36:42.676Z",
       "updated": "2026-11-30T08:56:18.574Z"
+    },
+    {
+      "id": 2099812470,
+      "productId": 3735527503,
+      "name": "Private Server Game Pass",
+      "isForSale": true,
+      "price": 250,
+      "userBasePriceInRobux": 250,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34444780,
+        "name": "Appleseed Studios",
+        "deprecatedId": 6142563587
+      },
+      "displayName": "Private Server Game Pass",
+      "displayDescription": "",
+      "displayIconImageAssetId": 138795471906094,
+      "created": "2026-11-24T05:05:15.19Z",
+      "updated": "2026-12-01T07:51:29.845Z"
     },
     {
       "id": 2100114204,
@@ -470,27 +470,6 @@
         "updated": "2026-11-26T05:03:35.781Z"
       },
       {
-        "id": 2102299362,
-        "productId": 3737644634,
-        "name": "Territory priority!",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34444780,
-          "name": "Appleseed Studios",
-          "deprecatedId": 6142563587
-        },
-        "displayName": "Territory priority!",
-        "displayDescription": "Being able to select the Territory of your choice! (NOTE THIS ONLY PUTS YOU FIRST IN LINE, IT IS NOT A GURANTEE YOU GET IT EVERY GAME) ",
-        "displayIconImageAssetId": 72500439356558,
-        "created": "2026-11-29T20:43:36.273Z",
-        "updated": "2026-11-29T20:44:13.241Z"
-      },
-      {
         "id": 2094208389,
         "productId": 3733712034,
         "name": "VIP Perk Pass!",
@@ -512,12 +491,12 @@
         "updated": "2026-11-20T17:51:32.002Z"
       },
       {
-        "id": 2099812470,
-        "productId": 3735527503,
-        "name": "Private Server Game Pass",
+        "id": 2102299362,
+        "productId": 3737644634,
+        "name": "Territory priority!",
         "isForSale": true,
-        "price": 250,
-        "userBasePriceInRobux": 250,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -526,11 +505,11 @@
           "name": "Appleseed Studios",
           "deprecatedId": 6142563587
         },
-        "displayName": "Private Server Game Pass",
-        "displayDescription": "",
-        "displayIconImageAssetId": 138795471906094,
-        "created": "2026-11-24T05:05:15.19Z",
-        "updated": "2026-12-01T07:51:29.845Z"
+        "displayName": "Territory priority!",
+        "displayDescription": "Being able to select the Territory of your choice! (NOTE THIS ONLY PUTS YOU FIRST IN LINE, IT IS NOT A GURANTEE YOU GET IT EVERY GAME) ",
+        "displayIconImageAssetId": 72500439356558,
+        "created": "2026-11-29T20:43:36.273Z",
+        "updated": "2026-11-29T20:44:13.241Z"
       },
       {
         "id": 2098916364,
@@ -552,6 +531,27 @@
         "displayIconImageAssetId": 136227643882763,
         "created": "2026-11-29T20:36:42.676Z",
         "updated": "2026-11-30T08:56:18.574Z"
+      },
+      {
+        "id": 2099812470,
+        "productId": 3735527503,
+        "name": "Private Server Game Pass",
+        "isForSale": true,
+        "price": 250,
+        "userBasePriceInRobux": 250,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34444780,
+          "name": "Appleseed Studios",
+          "deprecatedId": 6142563587
+        },
+        "displayName": "Private Server Game Pass",
+        "displayDescription": "",
+        "displayIconImageAssetId": 138795471906094,
+        "created": "2026-11-24T05:05:15.19Z",
+        "updated": "2026-12-01T07:51:29.845Z"
       },
       {
         "id": 2100114204,

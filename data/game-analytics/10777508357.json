@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777508357,
-  "checked_at": "2026-12-11T15:57:24Z",
+  "checked_at": "2026-12-11T17:57:26Z",
   "chart_entry": {
     "universe_id": 10777508357,
     "name": "Survive the Liminal Train",
-    "playing": 24571,
+    "playing": 21415,
     "root_place_id": 111362636621019,
     "creator": "",
     "visits": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cc53f513f8b02a055c93caa5c51cb9de/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-18T12:07:04.29Z",
-      "updated": "2026-12-11T14:55:06.015Z",
-      "playing": 24597,
-      "visits": 7090357,
-      "favorites": 289711,
-      "likes": 10967,
-      "dislikes": 811,
+      "updated": "2026-12-11T17:43:18.558Z",
+      "playing": 21338,
+      "visits": 7301713,
+      "favorites": 297665,
+      "likes": 11212,
+      "dislikes": 836,
       "likeRatio": 93.1,
       "peak": 26639,
       "peakAt": 1797000300,
       "trackedSince": 1796033700,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 17568,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 17983,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        18935,
-        18657,
-        17207,
-        17014,
         16774,
         16228,
         15698,
@@ -112,18 +108,29 @@
         26436,
         26639,
         25741,
-        25108
+        25108,
+        23812,
+        23217,
+        22381,
+        21882
       ],
       "url": "https://www.roblox.com/games/111362636621019",
-      "change1h": -6.5,
-      "change24h": 27.1,
+      "change1h": -7,
+      "change24h": 24.5,
       "updates": [
+        {
+          "ts": 1797009300,
+          "playing": 22381,
+          "before": 24996,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796997600,
           "playing": 26277,
           "before": 19845,
-          "after": 25844,
-          "pct": 30.2
+          "after": 24996,
+          "pct": 26
         },
         {
           "ts": 1796985900,
@@ -180,13 +187,6 @@
           "before": 2877,
           "after": 6615,
           "pct": 129.9
-        },
-        {
-          "ts": 1796632200,
-          "playing": 2915,
-          "before": 3847,
-          "after": 2877,
-          "pct": -25.2
         }
       ]
     }
@@ -235,27 +235,6 @@
       "updated": "2026-12-06T20:03:36.906Z"
     },
     {
-      "id": 2093937060,
-      "productId": 3733033020,
-      "name": "Dream Pack",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 87142480,
-        "name": "Lemonal Studios",
-        "deprecatedId": 11924215717
-      },
-      "displayName": "Dream Pack",
-      "displayDescription": "",
-      "displayIconImageAssetId": 128594196617298,
-      "created": "2026-11-18T12:14:20.437Z",
-      "updated": "2026-11-18T12:45:51.318Z"
-    },
-    {
       "id": 2092587101,
       "productId": 3733033094,
       "name": "Moonlight Pass",
@@ -275,6 +254,27 @@
       "displayIconImageAssetId": 133963099758057,
       "created": "2026-11-18T12:14:54.79Z",
       "updated": "2026-11-20T17:40:06.454Z"
+    },
+    {
+      "id": 2093937060,
+      "productId": 3733033020,
+      "name": "Dream Pack",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 87142480,
+        "name": "Lemonal Studios",
+        "deprecatedId": 11924215717
+      },
+      "displayName": "Dream Pack",
+      "displayDescription": "",
+      "displayIconImageAssetId": 128594196617298,
+      "created": "2026-11-18T12:14:20.437Z",
+      "updated": "2026-11-18T12:45:51.318Z"
     },
     {
       "id": 2107806841,
@@ -512,27 +512,6 @@
         "updated": "2026-12-06T20:03:36.906Z"
       },
       {
-        "id": 2093937060,
-        "productId": 3733033020,
-        "name": "Dream Pack",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 87142480,
-          "name": "Lemonal Studios",
-          "deprecatedId": 11924215717
-        },
-        "displayName": "Dream Pack",
-        "displayDescription": "",
-        "displayIconImageAssetId": 128594196617298,
-        "created": "2026-11-18T12:14:20.437Z",
-        "updated": "2026-11-18T12:45:51.318Z"
-      },
-      {
         "id": 2092587101,
         "productId": 3733033094,
         "name": "Moonlight Pass",
@@ -552,6 +531,27 @@
         "displayIconImageAssetId": 133963099758057,
         "created": "2026-11-18T12:14:54.79Z",
         "updated": "2026-11-20T17:40:06.454Z"
+      },
+      {
+        "id": 2093937060,
+        "productId": 3733033020,
+        "name": "Dream Pack",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 87142480,
+          "name": "Lemonal Studios",
+          "deprecatedId": 11924215717
+        },
+        "displayName": "Dream Pack",
+        "displayDescription": "",
+        "displayIconImageAssetId": 128594196617298,
+        "created": "2026-11-18T12:14:20.437Z",
+        "updated": "2026-11-18T12:45:51.318Z"
       },
       {
         "id": 2107806841,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 4658598196,
-  "checked_at": "2026-12-11T15:56:58Z",
+  "checked_at": "2026-12-11T17:56:36Z",
   "chart_entry": {
     "universe_id": 4658598196,
     "name": "Attack on Titan Revolution",
-    "playing": 34427,
+    "playing": 36311,
     "root_place_id": 13379208636,
     "creator": "",
     "visits": null,
@@ -29,44 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-71892f9fe174d45e8cd4a297144113ff/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2023-05-07T20:08:19.05Z",
-      "updated": "2026-12-10T16:52:00.641Z",
-      "playing": 34701,
-      "visits": 1289984722,
-      "favorites": 1628972,
-      "likes": 1501927,
-      "dislikes": 64347,
+      "updated": "2026-12-11T16:04:52.405Z",
+      "playing": 36219,
+      "visits": 1290237409,
+      "favorites": 1629138,
+      "likes": 1502046,
+      "dislikes": 64356,
       "likeRatio": 95.9,
       "peak": 50631,
       "peakAt": 1795975692,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 533190,
-        "lowUsd": 319914,
-        "highUsd": 853104,
-        "monthlyRobux": 140313198,
-        "avgPlaying": 30344,
+        "monthlyUsd": 494666,
+        "lowUsd": 296800,
+        "highUsd": 791466,
+        "monthlyRobux": 130175274,
+        "avgPlaying": 30704,
         "basis": "Top Earning chart",
-        "earningRank": 28,
+        "earningRank": 30,
         "tiers": {
           "low": {
-            "usd": 319914,
-            "robux": 84187919
+            "usd": 296800,
+            "robux": 78105164
           },
           "typical": {
-            "usd": 533190,
-            "robux": 140313198
+            "usd": 494666,
+            "robux": 130175274
           },
           "high": {
-            "usd": 853104,
-            "robux": 224501117
+            "usd": 791466,
+            "robux": 208280438
           }
         }
       },
       "spark": [
-        32511,
-        33498,
-        26697,
-        33744,
         33284,
         32827,
         32605,
@@ -110,12 +106,23 @@
         33902,
         34050,
         33769,
-        34273
+        34273,
+        35416,
+        36987,
+        35928,
+        36627
       ],
       "url": "https://www.roblox.com/games/13379208636",
-      "change1h": 1.8,
-      "change24h": 7.4,
+      "change1h": -1.8,
+      "change24h": 7.6,
       "updates": [
+        {
+          "ts": 1797005700,
+          "playing": 35416,
+          "before": 33853,
+          "after": 36540,
+          "pct": 7.9
+        },
         {
           "ts": 1796922000,
           "playing": 33433,
@@ -178,13 +185,6 @@
           "before": 33359,
           "after": 38520,
           "pct": 15.5
-        },
-        {
-          "ts": 1796154300,
-          "playing": 44105,
-          "before": 44329,
-          "after": 43254,
-          "pct": -2.4
         }
       ]
     }
@@ -296,27 +296,6 @@
       "updated": "2026-12-08T13:00:55.843Z"
     },
     {
-      "id": 1019110431,
-      "productId": 2687635026,
-      "name": "Memory Bag",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17347863,
-        "name": "AoTR [PI]",
-        "deprecatedId": 4489947817
-      },
-      "displayName": "Memory Bag",
-      "displayDescription": "Increase the maximum amount of memories that you can hold by 5",
-      "displayIconImageAssetId": 85234753285313,
-      "created": "2025-01-01T22:44:15.458Z",
-      "updated": "2026-12-08T13:00:55.506Z"
-    },
-    {
       "id": 268079397,
       "productId": 1662824302,
       "name": "Family Bag",
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 17305144611,
       "created": "2023-10-08T03:20:05.573Z",
       "updated": "2026-12-08T13:00:55.843Z"
+    },
+    {
+      "id": 1019110431,
+      "productId": 2687635026,
+      "name": "Memory Bag",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17347863,
+        "name": "AoTR [PI]",
+        "deprecatedId": 4489947817
+      },
+      "displayName": "Memory Bag",
+      "displayDescription": "Increase the maximum amount of memories that you can hold by 5",
+      "displayIconImageAssetId": 85234753285313,
+      "created": "2025-01-01T22:44:15.458Z",
+      "updated": "2026-12-08T13:00:55.506Z"
     },
     {
       "id": 268078994,
@@ -359,27 +359,6 @@
       "updated": "2026-12-08T13:00:55.181Z"
     },
     {
-      "id": 268078317,
-      "productId": 1662825609,
-      "name": "Skip Roll",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17347863,
-        "name": "AoTR [PI]",
-        "deprecatedId": 4489947817
-      },
-      "displayName": "Skip Roll",
-      "displayDescription": "Instantly skip the rolling animation for families and crates",
-      "displayIconImageAssetId": 17305155588,
-      "created": "2023-10-08T03:17:51.91Z",
-      "updated": "2026-12-08T13:00:55.843Z"
-    },
-    {
       "id": 268079222,
       "productId": 1662824496,
       "name": "Serum Bag",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 17305183952,
       "created": "2023-10-08T03:19:42.13Z",
       "updated": "2026-12-08T13:00:55.052Z"
+    },
+    {
+      "id": 268078317,
+      "productId": 1662825609,
+      "name": "Skip Roll",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17347863,
+        "name": "AoTR [PI]",
+        "deprecatedId": 4489947817
+      },
+      "displayName": "Skip Roll",
+      "displayDescription": "Instantly skip the rolling animation for families and crates",
+      "displayIconImageAssetId": 17305155588,
+      "created": "2023-10-08T03:17:51.91Z",
+      "updated": "2026-12-08T13:00:55.843Z"
     },
     {
       "id": 766879271,
@@ -552,27 +552,6 @@
         "updated": "2026-12-08T13:00:55.843Z"
       },
       {
-        "id": 1019110431,
-        "productId": 2687635026,
-        "name": "Memory Bag",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17347863,
-          "name": "AoTR [PI]",
-          "deprecatedId": 4489947817
-        },
-        "displayName": "Memory Bag",
-        "displayDescription": "Increase the maximum amount of memories that you can hold by 5",
-        "displayIconImageAssetId": 85234753285313,
-        "created": "2025-01-01T22:44:15.458Z",
-        "updated": "2026-12-08T13:00:55.506Z"
-      },
-      {
         "id": 268079397,
         "productId": 1662824302,
         "name": "Family Bag",
@@ -592,6 +571,27 @@
         "displayIconImageAssetId": 17305144611,
         "created": "2023-10-08T03:20:05.573Z",
         "updated": "2026-12-08T13:00:55.843Z"
+      },
+      {
+        "id": 1019110431,
+        "productId": 2687635026,
+        "name": "Memory Bag",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17347863,
+          "name": "AoTR [PI]",
+          "deprecatedId": 4489947817
+        },
+        "displayName": "Memory Bag",
+        "displayDescription": "Increase the maximum amount of memories that you can hold by 5",
+        "displayIconImageAssetId": 85234753285313,
+        "created": "2025-01-01T22:44:15.458Z",
+        "updated": "2026-12-08T13:00:55.506Z"
       },
       {
         "id": 268078994,
@@ -615,27 +615,6 @@
         "updated": "2026-12-08T13:00:55.181Z"
       },
       {
-        "id": 268078317,
-        "productId": 1662825609,
-        "name": "Skip Roll",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17347863,
-          "name": "AoTR [PI]",
-          "deprecatedId": 4489947817
-        },
-        "displayName": "Skip Roll",
-        "displayDescription": "Instantly skip the rolling animation for families and crates",
-        "displayIconImageAssetId": 17305155588,
-        "created": "2023-10-08T03:17:51.91Z",
-        "updated": "2026-12-08T13:00:55.843Z"
-      },
-      {
         "id": 268079222,
         "productId": 1662824496,
         "name": "Serum Bag",
@@ -655,6 +634,27 @@
         "displayIconImageAssetId": 17305183952,
         "created": "2023-10-08T03:19:42.13Z",
         "updated": "2026-12-08T13:00:55.052Z"
+      },
+      {
+        "id": 268078317,
+        "productId": 1662825609,
+        "name": "Skip Roll",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17347863,
+          "name": "AoTR [PI]",
+          "deprecatedId": 4489947817
+        },
+        "displayName": "Skip Roll",
+        "displayDescription": "Instantly skip the rolling animation for families and crates",
+        "displayIconImageAssetId": 17305155588,
+        "created": "2023-10-08T03:17:51.91Z",
+        "updated": "2026-12-08T13:00:55.843Z"
       },
       {
         "id": 766879271,

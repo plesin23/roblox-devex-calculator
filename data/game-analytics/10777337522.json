@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777337522,
-  "checked_at": "2026-12-11T15:57:08Z",
+  "checked_at": "2026-12-11T17:56:55Z",
   "chart_entry": {
     "universe_id": 10777337522,
     "name": "[🌎] Crash Engine",
-    "playing": 29207,
+    "playing": 28198,
     "root_place_id": 81268852194868,
     "creator": "",
     "visits": null,
@@ -30,43 +30,39 @@
       "maxPlayers": 24,
       "created": "2026-11-17T12:46:58.036Z",
       "updated": "2026-12-07T02:54:33.958Z",
-      "playing": 29373,
-      "visits": 52588407,
-      "favorites": 104577,
-      "likes": 21994,
-      "dislikes": 4104,
+      "playing": 28204,
+      "visits": 52901552,
+      "favorites": 104944,
+      "likes": 22109,
+      "dislikes": 4125,
       "likeRatio": 84.3,
       "peak": 65368,
       "peakAt": 1795884963,
       "trackedSince": 1795561807,
       "estRevenue": {
-        "monthlyUsd": 103064,
-        "lowUsd": 61839,
-        "highUsd": 164903,
-        "monthlyRobux": 27122184,
-        "avgPlaying": 19546,
+        "monthlyUsd": 100482,
+        "lowUsd": 60289,
+        "highUsd": 160771,
+        "monthlyRobux": 26442522,
+        "avgPlaying": 19715,
         "basis": "Top Earning chart",
-        "earningRank": 127,
+        "earningRank": 130,
         "tiers": {
           "low": {
-            "usd": 61839,
-            "robux": 16273310
+            "usd": 60289,
+            "robux": 15865513
           },
           "typical": {
-            "usd": 103064,
-            "robux": 27122184
+            "usd": 100482,
+            "robux": 26442522
           },
           "high": {
-            "usd": 164903,
-            "robux": 43395494
+            "usd": 160771,
+            "robux": 42308036
           }
         }
       },
       "spark": [
-        28538,
-        28382,
-        27772,
-        27119,
         26572,
         25197,
         23267,
@@ -110,11 +106,15 @@
         28132,
         27973,
         28523,
-        29133
+        29133,
+        29557,
+        29268,
+        29091,
+        28530
       ],
       "url": "https://www.roblox.com/games/81268852194868",
-      "change1h": 5.3,
-      "change24h": 3,
+      "change1h": -3.8,
+      "change24h": 4.3,
       "updates": [
         {
           "ts": 1796604300,
@@ -380,27 +380,6 @@
       "updated": "2026-11-17T19:28:10.168Z"
     },
     {
-      "id": 2092676852,
-      "productId": 3732809401,
-      "name": "Longer Replays & Rewind",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 756343468,
-        "name": "Softbody Games",
-        "deprecatedId": 11801808900
-      },
-      "displayName": "Longer Replays & Rewind",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133838024955677,
-      "created": "2026-11-17T13:22:10.697Z",
-      "updated": "2026-11-18T15:35:07.665Z"
-    },
-    {
       "id": 2092808840,
       "productId": 3732812343,
       "name": "Double Crash Coins",
@@ -420,6 +399,27 @@
       "displayIconImageAssetId": 116643415375673,
       "created": "2026-11-17T13:31:21.141Z",
       "updated": "2026-11-18T15:34:51.939Z"
+    },
+    {
+      "id": 2092676852,
+      "productId": 3732809401,
+      "name": "Longer Replays & Rewind",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 756343468,
+        "name": "Softbody Games",
+        "deprecatedId": 11801808900
+      },
+      "displayName": "Longer Replays & Rewind",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133838024955677,
+      "created": "2026-11-17T13:22:10.697Z",
+      "updated": "2026-11-18T15:35:07.665Z"
     },
     {
       "id": 2094146824,
@@ -657,27 +657,6 @@
         "updated": "2026-11-17T19:28:10.168Z"
       },
       {
-        "id": 2092676852,
-        "productId": 3732809401,
-        "name": "Longer Replays & Rewind",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 756343468,
-          "name": "Softbody Games",
-          "deprecatedId": 11801808900
-        },
-        "displayName": "Longer Replays & Rewind",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133838024955677,
-        "created": "2026-11-17T13:22:10.697Z",
-        "updated": "2026-11-18T15:35:07.665Z"
-      },
-      {
         "id": 2092808840,
         "productId": 3732812343,
         "name": "Double Crash Coins",
@@ -697,6 +676,27 @@
         "displayIconImageAssetId": 116643415375673,
         "created": "2026-11-17T13:31:21.141Z",
         "updated": "2026-11-18T15:34:51.939Z"
+      },
+      {
+        "id": 2092676852,
+        "productId": 3732809401,
+        "name": "Longer Replays & Rewind",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 756343468,
+          "name": "Softbody Games",
+          "deprecatedId": 11801808900
+        },
+        "displayName": "Longer Replays & Rewind",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133838024955677,
+        "created": "2026-11-17T13:22:10.697Z",
+        "updated": "2026-11-18T15:35:07.665Z"
       },
       {
         "id": 2094146824,

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10777373795,
-  "checked_at": "2026-12-11T16:00:09Z",
+  "checked_at": "2026-12-11T17:59:49Z",
   "chart_entry": {
     "universe_id": 10777373795,
     "name": "Type Any Superpower!",
-    "playing": 3372,
+    "playing": 3993,
     "root_place_id": 124995436231494,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3f4e943ff804df58ecc2a0fd798b439f/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 75
   },
   "robloxGame": null,
@@ -29,46 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3f4e943ff804df58ecc2a0fd798b439f/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-17T17:19:27.092Z",
-      "updated": "2026-12-11T11:42:32.516Z",
-      "playing": 3375,
-      "visits": 3929387,
-      "favorites": 103772,
-      "likes": 4894,
-      "dislikes": 2599,
+      "updated": "2026-12-11T16:00:24.865Z",
+      "playing": 3978,
+      "visits": 3971030,
+      "favorites": 104768,
+      "likes": 4931,
+      "dislikes": 2619,
       "likeRatio": 65.3,
       "peak": 8911,
       "peakAt": 1796510700,
       "trackedSince": 1796164200,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 2830,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 2884,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2964,
-        3125,
-        3125,
-        3178,
         3276,
         3407,
         3450,
@@ -112,12 +108,23 @@
         2804,
         2910,
         3079,
-        3256
+        3256,
+        3521,
+        3600,
+        3690,
+        3808
       ],
       "url": "https://www.roblox.com/games/124995436231494",
-      "change1h": 10.1,
-      "change24h": 16.1,
+      "change1h": 8.7,
+      "change24h": 23.5,
       "updates": [
+        {
+          "ts": 1797005700,
+          "playing": 3521,
+          "before": 2958,
+          "after": 3727,
+          "pct": 26
+        },
         {
           "ts": 1796989500,
           "playing": 1889,
@@ -340,27 +347,6 @@
       "updated": "2026-11-28T21:36:46.433Z"
     },
     {
-      "id": 2102083092,
-      "productId": 3737328144,
-      "name": "2x Fragments",
-      "isForSale": true,
-      "price": 200,
-      "userBasePriceInRobux": 200,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 642270601,
-        "name": "Loop First Lab",
-        "deprecatedId": 11840177925
-      },
-      "displayName": "2x Fragments",
-      "displayDescription": "Double fragments from playing. Forever.",
-      "displayIconImageAssetId": 128780201206939,
-      "created": "2026-11-28T15:48:07.082Z",
-      "updated": "2026-11-28T21:36:46.433Z"
-    },
-    {
       "id": 2108563176,
       "productId": 3739703605,
       "name": "All Reserves",
@@ -380,6 +366,27 @@
       "displayIconImageAssetId": 130192523033922,
       "created": "2026-12-04T19:55:26.546Z",
       "updated": "2026-12-04T20:06:59.617Z"
+    },
+    {
+      "id": 2102083092,
+      "productId": 3737328144,
+      "name": "2x Fragments",
+      "isForSale": true,
+      "price": 200,
+      "userBasePriceInRobux": 200,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 642270601,
+        "name": "Loop First Lab",
+        "deprecatedId": 11840177925
+      },
+      "displayName": "2x Fragments",
+      "displayDescription": "Double fragments from playing. Forever.",
+      "displayIconImageAssetId": 128780201206939,
+      "created": "2026-11-28T15:48:07.082Z",
+      "updated": "2026-11-28T21:36:46.433Z"
     },
     {
       "id": 2110435325,
@@ -638,27 +645,6 @@
         "updated": "2026-11-28T21:36:46.433Z"
       },
       {
-        "id": 2102083092,
-        "productId": 3737328144,
-        "name": "2x Fragments",
-        "isForSale": true,
-        "price": 200,
-        "userBasePriceInRobux": 200,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 642270601,
-          "name": "Loop First Lab",
-          "deprecatedId": 11840177925
-        },
-        "displayName": "2x Fragments",
-        "displayDescription": "Double fragments from playing. Forever.",
-        "displayIconImageAssetId": 128780201206939,
-        "created": "2026-11-28T15:48:07.082Z",
-        "updated": "2026-11-28T21:36:46.433Z"
-      },
-      {
         "id": 2108563176,
         "productId": 3739703605,
         "name": "All Reserves",
@@ -678,6 +664,27 @@
         "displayIconImageAssetId": 130192523033922,
         "created": "2026-12-04T19:55:26.546Z",
         "updated": "2026-12-04T20:06:59.617Z"
+      },
+      {
+        "id": 2102083092,
+        "productId": 3737328144,
+        "name": "2x Fragments",
+        "isForSale": true,
+        "price": 200,
+        "userBasePriceInRobux": 200,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 642270601,
+          "name": "Loop First Lab",
+          "deprecatedId": 11840177925
+        },
+        "displayName": "2x Fragments",
+        "displayDescription": "Double fragments from playing. Forever.",
+        "displayIconImageAssetId": 128780201206939,
+        "created": "2026-11-28T15:48:07.082Z",
+        "updated": "2026-11-28T21:36:46.433Z"
       },
       {
         "id": 2110435325,
