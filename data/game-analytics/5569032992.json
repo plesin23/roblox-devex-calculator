@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 5569032992,
-  "checked_at": "2026-12-11T17:55:51Z",
+  "checked_at": "2026-12-11T19:53:25Z",
   "chart_entry": {
     "universe_id": 5569032992,
     "name": "🌻 Dandy's World [1.0]",
-    "playing": 88105,
+    "playing": 205645,
     "root_place_id": 16116270224,
-    "creator": "",
-    "visits": null,
+    "creator": "BlushCrunch Studio",
+    "visits": 8182292211,
     "icon_url": "https://tr.rbxcdn.com/180DAY-fb753c79a18f8d02d561f7cfea80cb6f/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 31
+    "rank_change": -1,
+    "rank": 32
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-fb753c79a18f8d02d561f7cfea80cb6f/150/150/Image/Png/noFilter",
       "maxPlayers": 35,
       "created": "2024-01-26T03:52:09.063Z",
-      "updated": "2026-12-11T00:36:20.522Z",
-      "playing": 88519,
-      "visits": 8181448740,
-      "favorites": 5255321,
-      "likes": 1893705,
-      "dislikes": 227576,
+      "updated": "2026-12-11T19:48:28.702Z",
+      "playing": 205645,
+      "visits": 8182295705,
+      "favorites": 5257129,
+      "likes": 1894299,
+      "dislikes": 227510,
       "likeRatio": 89.3,
       "peak": 797649,
       "peakAt": 1795205700,
@@ -44,7 +44,7 @@
         "lowUsd": 883284,
         "highUsd": 2355424,
         "monthlyRobux": 387405208,
-        "avgPlaying": 63155,
+        "avgPlaying": 66620,
         "basis": "Top Earning chart",
         "earningRank": 11,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        64647,
-        63160,
-        61468,
-        59676,
         59435,
         60279,
         61503,
@@ -110,12 +106,23 @@
         81725,
         84352,
         86643,
-        87780
+        87780,
+        90597,
+        94758,
+        111331,
+        153810
       ],
       "url": "https://www.roblox.com/games/16116270224",
-      "change1h": 3.5,
-      "change24h": 36.4,
+      "change1h": 94.2,
+      "change24h": 244,
       "updates": [
+        {
+          "ts": 1797017400,
+          "playing": 121299,
+          "before": 91375,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1796949900,
           "playing": 74482,
@@ -178,13 +185,6 @@
           "before": 404867,
           "after": 317905,
           "pct": -21.5
-        },
-        {
-          "ts": 1795203000,
-          "playing": 154031,
-          "before": 113274,
-          "after": 522540,
-          "pct": 361.3
         }
       ]
     }
@@ -315,6 +315,27 @@
       "displayIconImageAssetId": 74689727148981,
       "created": "2026-09-03T20:24:16.281Z",
       "updated": "2026-09-04T18:57:03.887Z"
+    },
+    {
+      "id": 1609748615,
+      "productId": 3477958388,
+      "name": "Snow-Time Cosmetic Pack",
+      "isForSale": true,
+      "price": 200,
+      "userBasePriceInRobux": 200,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 14576965,
+        "name": "BlushCrunch Studio",
+        "deprecatedId": 3462366670
+      },
+      "displayName": "Snow-Time Cosmetic Pack",
+      "displayDescription": "This gamepass features 5 exclusive skins for Bobette, Coal, Ginger, Rudie, and Cosmo!\r\n\r\nThese skins feature unique particles, trails, and unique moving textures! All features are cosmetic and do not affect gameplay.\r\n\r\nNOTE: Moving texture effects may not work on all devices due to performance issues.",
+      "displayIconImageAssetId": 134070828692306,
+      "created": "2025-12-01T19:03:53.541Z",
+      "updated": "2026-12-11T19:41:13.549Z"
     },
     {
       "id": 2068260441,
@@ -504,27 +525,6 @@
       "displayIconImageAssetId": 74588125736808,
       "created": "2026-03-19T21:15:09.292Z",
       "updated": "2026-08-10T16:09:15.898Z"
-    },
-    {
-      "id": 1609748615,
-      "productId": 3477958388,
-      "name": "Snow-Time Cosmetic Pack",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 14576965,
-        "name": "BlushCrunch Studio",
-        "deprecatedId": 3462366670
-      },
-      "displayName": "Snow-Time Cosmetic Pack",
-      "displayDescription": "This gamepass features 5 exclusive skins for Bobette, Coal, Ginger, Rudie, and Cosmo!\r\n\r\nThese skins feature unique particles, trails, and unique moving textures! All features are cosmetic and do not affect gameplay.\r\n\r\nNOTE: Moving texture effects may not work on all devices due to performance issues.",
-      "displayIconImageAssetId": 134070828692306,
-      "created": "2025-12-01T19:03:53.541Z",
-      "updated": "2026-08-10T02:40:58.069Z"
     }
   ],
   "errors": [],
@@ -655,6 +655,27 @@
         "displayIconImageAssetId": 74689727148981,
         "created": "2026-09-03T20:24:16.281Z",
         "updated": "2026-09-04T18:57:03.887Z"
+      },
+      {
+        "id": 1609748615,
+        "productId": 3477958388,
+        "name": "Snow-Time Cosmetic Pack",
+        "isForSale": true,
+        "price": 200,
+        "userBasePriceInRobux": 200,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 14576965,
+          "name": "BlushCrunch Studio",
+          "deprecatedId": 3462366670
+        },
+        "displayName": "Snow-Time Cosmetic Pack",
+        "displayDescription": "This gamepass features 5 exclusive skins for Bobette, Coal, Ginger, Rudie, and Cosmo!\r\n\r\nThese skins feature unique particles, trails, and unique moving textures! All features are cosmetic and do not affect gameplay.\r\n\r\nNOTE: Moving texture effects may not work on all devices due to performance issues.",
+        "displayIconImageAssetId": 134070828692306,
+        "created": "2025-12-01T19:03:53.541Z",
+        "updated": "2026-12-11T19:41:13.549Z"
       },
       {
         "id": 2068260441,
@@ -844,27 +865,6 @@
         "displayIconImageAssetId": 74588125736808,
         "created": "2026-03-19T21:15:09.292Z",
         "updated": "2026-08-10T16:09:15.898Z"
-      },
-      {
-        "id": 1609748615,
-        "productId": 3477958388,
-        "name": "Snow-Time Cosmetic Pack",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 14576965,
-          "name": "BlushCrunch Studio",
-          "deprecatedId": 3462366670
-        },
-        "displayName": "Snow-Time Cosmetic Pack",
-        "displayDescription": "This gamepass features 5 exclusive skins for Bobette, Coal, Ginger, Rudie, and Cosmo!\r\n\r\nThese skins feature unique particles, trails, and unique moving textures! All features are cosmetic and do not affect gameplay.\r\n\r\nNOTE: Moving texture effects may not work on all devices due to performance issues.",
-        "displayIconImageAssetId": 134070828692306,
-        "created": "2025-12-01T19:03:53.541Z",
-        "updated": "2026-08-10T02:40:58.069Z"
       }
     ],
     "nextPageToken": ""

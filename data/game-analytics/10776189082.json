@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10776189082,
-  "checked_at": "2026-12-11T17:59:06Z",
+  "checked_at": "2026-12-11T19:56:53Z",
   "chart_entry": {
     "universe_id": 10776189082,
     "name": "Ragdoll Streets",
-    "playing": 9320,
+    "playing": 9083,
     "root_place_id": 138682348616613,
-    "creator": "",
-    "visits": null,
+    "creator": "MVP concepts",
+    "visits": 9079854,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 44
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-12T18:01:17.595Z",
-      "updated": "2026-12-11T16:35:36.326Z",
-      "playing": 9233,
-      "visits": 8970531,
-      "favorites": 224589,
-      "likes": 5129,
-      "dislikes": 3798,
+      "updated": "2026-12-11T18:43:24.06Z",
+      "playing": 9042,
+      "visits": 9083653,
+      "favorites": 226843,
+      "likes": 5192,
+      "dislikes": 3831,
       "likeRatio": 57.5,
       "peak": 11431,
       "peakAt": 1796823000,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 7270,
+        "avgPlaying": 7382,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        8502,
-        8327,
-        7658,
-        7383,
         6897,
         6687,
         6282,
@@ -112,18 +108,29 @@
         9261,
         9041,
         9121,
-        9156
+        9156,
+        9360,
+        9302,
+        9355,
+        9296
       ],
       "url": "https://www.roblox.com/games/138682348616613",
-      "change1h": 1.1,
-      "change24h": 6.2,
+      "change1h": -5.3,
+      "change24h": 27,
       "updates": [
+        {
+          "ts": 1797014700,
+          "playing": 9302,
+          "before": 9234,
+          "after": 9295,
+          "pct": 0.7
+        },
         {
           "ts": 1797003000,
           "playing": 9185,
           "before": 9315,
-          "after": 9223,
-          "pct": -1
+          "after": 9234,
+          "pct": -0.9
         },
         {
           "ts": 1796953500,
@@ -180,13 +187,6 @@
           "before": 7225,
           "after": 6356,
           "pct": -12
-        },
-        {
-          "ts": 1796778900,
-          "playing": 7774,
-          "before": 7293,
-          "after": 7335,
-          "pct": 0.6
         }
       ]
     }
