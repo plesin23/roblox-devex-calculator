@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10768372261,
-  "checked_at": "2026-12-11T23:31:18Z",
+  "checked_at": "2026-12-12T02:08:58Z",
   "chart_entry": {
     "universe_id": 10768372261,
     "name": "[UPD] Patrol Sim",
-    "playing": 31691,
+    "playing": 35948,
     "root_place_id": 99890824883215,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-5daf59d458ae7f9fcc5dd4e7564e0afe/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-09-27T20:19:28.75Z",
-      "updated": "2026-12-11T22:59:15.823Z",
-      "playing": 31701,
-      "visits": 13810758,
-      "favorites": 60085,
-      "likes": 18951,
-      "dislikes": 1193,
+      "updated": "2026-12-12T02:05:47.154Z",
+      "playing": 35792,
+      "visits": 14146341,
+      "favorites": 61526,
+      "likes": 19364,
+      "dislikes": 1216,
       "likeRatio": 94.1,
       "peak": 38569,
       "peakAt": 1797017400,
@@ -44,7 +44,7 @@
         "lowUsd": 85764,
         "highUsd": 228704,
         "monthlyRobux": 37615715,
-        "avgPlaying": 29270,
+        "avgPlaying": 29884,
         "basis": "Top Earning chart",
         "earningRank": 94,
         "tiers": {
@@ -63,11 +63,6 @@
         }
       },
       "spark": [
-        26959,
-        29111,
-        29516,
-        29507,
-        28777,
         27353,
         25826,
         23963,
@@ -110,18 +105,30 @@
         33486,
         32962,
         32411,
-        31701
+        31701,
+        32124,
+        34488,
+        35038,
+        35417,
+        35882
       ],
       "url": "https://www.roblox.com/games/99890824883215",
-      "change1h": -3.8,
-      "change24h": 17.4,
+      "change1h": 1.1,
+      "change24h": 27,
       "updates": [
+        {
+          "ts": 1797040800,
+          "playing": 35882,
+          "before": 33725,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797029100,
           "playing": 32573,
           "before": 34551,
-          "after": null,
-          "pct": null
+          "after": 33725,
+          "pct": -2.4
         },
         {
           "ts": 1797017400,
@@ -178,13 +185,6 @@
           "before": 32833,
           "after": 27630,
           "pct": -15.8
-        },
-        {
-          "ts": 1796922900,
-          "playing": 34006,
-          "before": 32577,
-          "after": 32833,
-          "pct": 0.8
         }
       ]
     }
