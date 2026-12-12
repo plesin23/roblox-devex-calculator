@@ -1,59 +1,19 @@
 {
   "schema_version": 1,
   "universe_id": 10774753641,
-  "checked_at": "2026-12-12T15:32:16Z",
+  "checked_at": "2026-12-12T17:32:19Z",
   "chart_entry": {
     "universe_id": 10774753641,
     "name": "Silent Killer Simulator",
-    "playing": 25902,
+    "playing": 29368,
     "root_place_id": 120256203702735,
-    "creator": "RomeX Labs",
-    "visits": 32671292,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-684d7b0b56bf40d22c6eceb6421181cd/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 27
   },
-  "robloxGame": {
-    "id": 10774753641,
-    "rootPlaceId": 120256203702735,
-    "name": "Silent Killer Simulator",
-    "description": "You're hired to assassinate specific individuals, Good Luck Agent...\n\n\nA Hitman simulation experience",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 529847425,
-      "name": "RomeX Labs",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": true
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 25830,
-    "visits": 32671292,
-    "maxPlayers": 25,
-    "created": "2026-11-05T03:24:38.555Z",
-    "updated": "2026-12-12T09:43:22.733Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Shooter",
-    "genre_l2": "",
-    "untranslated_genre_l1": "shooter",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 156792,
-    "canonicalUrlPath": "/games/120256203702735/Silent-Killer-Simulator",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10774753641,
@@ -70,11 +30,11 @@
       "maxPlayers": 25,
       "created": "2026-11-05T03:24:38.555Z",
       "updated": "2026-12-12T09:43:22.733Z",
-      "playing": 26097,
-      "visits": 32674996,
-      "favorites": 156808,
-      "likes": 31684,
-      "dislikes": 6287,
+      "playing": 29204,
+      "visits": 32922289,
+      "favorites": 157648,
+      "likes": 31861,
+      "dislikes": 6322,
       "likeRatio": 83.4,
       "peak": 38110,
       "peakAt": 1796500800,
@@ -84,7 +44,7 @@
         "lowUsd": 61314,
         "highUsd": 163503,
         "monthlyRobux": 26891936,
-        "avgPlaying": 21841,
+        "avgPlaying": 22016,
         "basis": "Top Earning chart",
         "earningRank": 128,
         "tiers": {
@@ -103,10 +63,6 @@
         }
       },
       "spark": [
-        24833,
-        25996,
-        26445,
-        27154,
         27312,
         27250,
         27083,
@@ -150,11 +106,15 @@
         24113,
         24994,
         25364,
-        25902
+        25902,
+        27759,
+        28552,
+        28735,
+        29358
       ],
       "url": "https://www.roblox.com/games/120256203702735",
-      "change1h": 4.4,
-      "change24h": 8.8,
+      "change1h": 2.3,
+      "change24h": 7.5,
       "updates": [
         {
           "ts": 1797068700,
@@ -357,27 +317,6 @@
       "updated": "2026-11-23T15:12:12.19Z"
     },
     {
-      "id": 2093616320,
-      "productId": 3734788185,
-      "name": "Attack Drone",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Attack Drone",
-      "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
-      "displayIconImageAssetId": 125726338840790,
-      "created": "2026-11-22T18:02:57.885Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2092800505,
       "productId": 3734788475,
       "name": "Dual Pistols",
@@ -397,6 +336,27 @@
       "displayIconImageAssetId": 78652637284843,
       "created": "2026-11-22T18:03:40.903Z",
       "updated": "2026-11-25T22:48:11.089Z"
+    },
+    {
+      "id": 2093616320,
+      "productId": 3734788185,
+      "name": "Attack Drone",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Attack Drone",
+      "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
+      "displayIconImageAssetId": 125726338840790,
+      "created": "2026-11-22T18:02:57.885Z",
+      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2092632318,
@@ -630,27 +590,6 @@
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
-      "id": 2096666396,
-      "productId": 3734797601,
-      "name": "Pencil Killer",
-      "isForSale": true,
-      "price": 444,
-      "userBasePriceInRobux": 444,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Pencil Killer",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-22T18:26:29.736Z",
-      "updated": "2026-11-25T22:41:07.594Z"
-    },
-    {
       "id": 2098969449,
       "productId": 3737028974,
       "name": "Lung Capacity",
@@ -691,6 +630,27 @@
       "displayIconImageAssetId": 91097829421674,
       "created": "2026-11-29T17:26:47.37Z",
       "updated": "2026-11-29T17:28:26.51Z"
+    },
+    {
+      "id": 2096666396,
+      "productId": 3734797601,
+      "name": "Pencil Killer",
+      "isForSale": true,
+      "price": 444,
+      "userBasePriceInRobux": 444,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Pencil Killer",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-22T18:26:29.736Z",
+      "updated": "2026-11-25T22:41:07.594Z"
     },
     {
       "id": 2102070598,
@@ -819,27 +779,6 @@
       "updated": "2026-11-27T17:20:55.855Z"
     },
     {
-      "id": 2099419498,
-      "productId": 3737029087,
-      "name": "Strong Back",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Strong Back",
-      "displayDescription": "Strong Back at its top level for good, whatever your level. +48% speed while dragging a body.",
-      "displayIconImageAssetId": 108754177594588,
-      "created": "2026-11-27T16:53:36.263Z",
-      "updated": "2026-11-27T17:23:46.083Z"
-    },
-    {
       "id": 2092680272,
       "productId": 3734705635,
       "name": "2x XP",
@@ -861,12 +800,12 @@
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
-      "id": 2099689564,
-      "productId": 3737029442,
-      "name": "Ghost Steps",
+      "id": 2099419498,
+      "productId": 3737029087,
+      "name": "Strong Back",
       "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -875,32 +814,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Ghost Steps",
-      "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
-      "displayIconImageAssetId": 100003073213883,
-      "created": "2026-11-27T16:55:49.222Z",
-      "updated": "2026-11-27T17:25:37.181Z"
-    },
-    {
-      "id": 2100433424,
-      "productId": 3737029428,
-      "name": "Hacker",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Hacker",
-      "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
-      "displayIconImageAssetId": 73429786202484,
-      "created": "2026-11-27T16:55:42.975Z",
-      "updated": "2026-11-27T17:25:29.96Z"
+      "displayName": "Strong Back",
+      "displayDescription": "Strong Back at its top level for good, whatever your level. +48% speed while dragging a body.",
+      "displayIconImageAssetId": 108754177594588,
+      "created": "2026-11-27T16:53:36.263Z",
+      "updated": "2026-11-27T17:23:46.083Z"
     },
     {
       "id": 2099419497,
@@ -924,12 +842,12 @@
       "updated": "2026-11-27T17:21:25.313Z"
     },
     {
-      "id": 2099035383,
-      "productId": 3737029561,
-      "name": "Bargainer",
+      "id": 2100433424,
+      "productId": 3737029428,
+      "name": "Hacker",
       "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -938,11 +856,53 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Bargainer",
-      "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
-      "displayIconImageAssetId": 137598257608931,
-      "created": "2026-11-27T16:56:31.067Z",
-      "updated": "2026-11-27T17:25:52.979Z"
+      "displayName": "Hacker",
+      "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
+      "displayIconImageAssetId": 73429786202484,
+      "created": "2026-11-27T16:55:42.975Z",
+      "updated": "2026-11-27T17:25:29.96Z"
+    },
+    {
+      "id": 2099689564,
+      "productId": 3737029442,
+      "name": "Ghost Steps",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Ghost Steps",
+      "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
+      "displayIconImageAssetId": 100003073213883,
+      "created": "2026-11-27T16:55:49.222Z",
+      "updated": "2026-11-27T17:25:37.181Z"
+    },
+    {
+      "id": 2098195499,
+      "productId": 3737029505,
+      "name": "Quiet Barrel",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Quiet Barrel",
+      "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
+      "displayIconImageAssetId": 132909776798808,
+      "created": "2026-11-27T16:56:16.505Z",
+      "updated": "2026-11-27T17:25:45.505Z"
     },
     {
       "id": 2102046623,
@@ -966,12 +926,12 @@
       "updated": "2026-11-27T17:20:48.087Z"
     },
     {
-      "id": 2098195499,
-      "productId": 3737029505,
-      "name": "Quiet Barrel",
+      "id": 2099035383,
+      "productId": 3737029561,
+      "name": "Bargainer",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 349,
+      "userBasePriceInRobux": 349,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -980,11 +940,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Quiet Barrel",
-      "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
-      "displayIconImageAssetId": 132909776798808,
-      "created": "2026-11-27T16:56:16.505Z",
-      "updated": "2026-11-27T17:25:45.505Z"
+      "displayName": "Bargainer",
+      "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
+      "displayIconImageAssetId": 137598257608931,
+      "created": "2026-11-27T16:56:31.067Z",
+      "updated": "2026-11-27T17:25:52.979Z"
     },
     {
       "id": 2099251418,
@@ -1134,27 +1094,6 @@
       "updated": "2026-11-27T17:25:03.96Z"
     },
     {
-      "id": 2098418195,
-      "productId": 3737600535,
-      "name": "M249 SAW",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "M249 SAW",
-      "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
-      "displayIconImageAssetId": 85025944139336,
-      "created": "2026-11-29T17:27:07.215Z",
-      "updated": "2026-11-29T17:28:44.069Z"
-    },
-    {
       "id": 2098921432,
       "productId": 3737029290,
       "name": "Body Armor",
@@ -1195,6 +1134,27 @@
       "displayIconImageAssetId": 96425314484976,
       "created": "2026-11-27T16:54:10.373Z",
       "updated": "2026-11-27T17:24:00.983Z"
+    },
+    {
+      "id": 2098418195,
+      "productId": 3737600535,
+      "name": "M249 SAW",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "M249 SAW",
+      "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
+      "displayIconImageAssetId": 85025944139336,
+      "created": "2026-11-29T17:27:07.215Z",
+      "updated": "2026-11-29T17:28:44.069Z"
     },
     {
       "id": 2102220646,
@@ -1239,27 +1199,6 @@
       "updated": "2026-11-27T17:24:16.571Z"
     },
     {
-      "id": 2099215397,
-      "productId": 3737028355,
-      "name": "SPAS-12",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "SPAS-12",
-      "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
-      "displayIconImageAssetId": 108782111179665,
-      "created": "2026-11-27T16:49:27.587Z",
-      "updated": "2026-11-27T17:21:41.148Z"
-    },
-    {
       "id": 2099401479,
       "productId": 3737029312,
       "name": "Second Wind",
@@ -1279,6 +1218,27 @@
       "displayIconImageAssetId": 132183966169731,
       "created": "2026-11-27T16:55:00.798Z",
       "updated": "2026-11-27T17:24:49.363Z"
+    },
+    {
+      "id": 2099215397,
+      "productId": 3737028355,
+      "name": "SPAS-12",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "SPAS-12",
+      "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
+      "displayIconImageAssetId": 108782111179665,
+      "created": "2026-11-27T16:49:27.587Z",
+      "updated": "2026-11-27T17:21:41.148Z"
     },
     {
       "id": 2111350327,
@@ -1474,27 +1434,6 @@
         "updated": "2026-11-23T15:12:12.19Z"
       },
       {
-        "id": 2093616320,
-        "productId": 3734788185,
-        "name": "Attack Drone",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Attack Drone",
-        "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
-        "displayIconImageAssetId": 125726338840790,
-        "created": "2026-11-22T18:02:57.885Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2092800505,
         "productId": 3734788475,
         "name": "Dual Pistols",
@@ -1514,6 +1453,27 @@
         "displayIconImageAssetId": 78652637284843,
         "created": "2026-11-22T18:03:40.903Z",
         "updated": "2026-11-25T22:48:11.089Z"
+      },
+      {
+        "id": 2093616320,
+        "productId": 3734788185,
+        "name": "Attack Drone",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Attack Drone",
+        "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
+        "displayIconImageAssetId": 125726338840790,
+        "created": "2026-11-22T18:02:57.885Z",
+        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2092632318,
@@ -1747,27 +1707,6 @@
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
-        "id": 2096666396,
-        "productId": 3734797601,
-        "name": "Pencil Killer",
-        "isForSale": true,
-        "price": 444,
-        "userBasePriceInRobux": 444,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Pencil Killer",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-22T18:26:29.736Z",
-        "updated": "2026-11-25T22:41:07.594Z"
-      },
-      {
         "id": 2098969449,
         "productId": 3737028974,
         "name": "Lung Capacity",
@@ -1808,6 +1747,27 @@
         "displayIconImageAssetId": 91097829421674,
         "created": "2026-11-29T17:26:47.37Z",
         "updated": "2026-11-29T17:28:26.51Z"
+      },
+      {
+        "id": 2096666396,
+        "productId": 3734797601,
+        "name": "Pencil Killer",
+        "isForSale": true,
+        "price": 444,
+        "userBasePriceInRobux": 444,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Pencil Killer",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-22T18:26:29.736Z",
+        "updated": "2026-11-25T22:41:07.594Z"
       },
       {
         "id": 2102070598,
@@ -1936,27 +1896,6 @@
         "updated": "2026-11-27T17:20:55.855Z"
       },
       {
-        "id": 2099419498,
-        "productId": 3737029087,
-        "name": "Strong Back",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Strong Back",
-        "displayDescription": "Strong Back at its top level for good, whatever your level. +48% speed while dragging a body.",
-        "displayIconImageAssetId": 108754177594588,
-        "created": "2026-11-27T16:53:36.263Z",
-        "updated": "2026-11-27T17:23:46.083Z"
-      },
-      {
         "id": 2092680272,
         "productId": 3734705635,
         "name": "2x XP",
@@ -1978,12 +1917,12 @@
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
-        "id": 2099689564,
-        "productId": 3737029442,
-        "name": "Ghost Steps",
+        "id": 2099419498,
+        "productId": 3737029087,
+        "name": "Strong Back",
         "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1992,32 +1931,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Ghost Steps",
-        "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
-        "displayIconImageAssetId": 100003073213883,
-        "created": "2026-11-27T16:55:49.222Z",
-        "updated": "2026-11-27T17:25:37.181Z"
-      },
-      {
-        "id": 2100433424,
-        "productId": 3737029428,
-        "name": "Hacker",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Hacker",
-        "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
-        "displayIconImageAssetId": 73429786202484,
-        "created": "2026-11-27T16:55:42.975Z",
-        "updated": "2026-11-27T17:25:29.96Z"
+        "displayName": "Strong Back",
+        "displayDescription": "Strong Back at its top level for good, whatever your level. +48% speed while dragging a body.",
+        "displayIconImageAssetId": 108754177594588,
+        "created": "2026-11-27T16:53:36.263Z",
+        "updated": "2026-11-27T17:23:46.083Z"
       },
       {
         "id": 2099419497,
@@ -2041,12 +1959,12 @@
         "updated": "2026-11-27T17:21:25.313Z"
       },
       {
-        "id": 2099035383,
-        "productId": 3737029561,
-        "name": "Bargainer",
+        "id": 2100433424,
+        "productId": 3737029428,
+        "name": "Hacker",
         "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2055,11 +1973,53 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Bargainer",
-        "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
-        "displayIconImageAssetId": 137598257608931,
-        "created": "2026-11-27T16:56:31.067Z",
-        "updated": "2026-11-27T17:25:52.979Z"
+        "displayName": "Hacker",
+        "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
+        "displayIconImageAssetId": 73429786202484,
+        "created": "2026-11-27T16:55:42.975Z",
+        "updated": "2026-11-27T17:25:29.96Z"
+      },
+      {
+        "id": 2099689564,
+        "productId": 3737029442,
+        "name": "Ghost Steps",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Ghost Steps",
+        "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
+        "displayIconImageAssetId": 100003073213883,
+        "created": "2026-11-27T16:55:49.222Z",
+        "updated": "2026-11-27T17:25:37.181Z"
+      },
+      {
+        "id": 2098195499,
+        "productId": 3737029505,
+        "name": "Quiet Barrel",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Quiet Barrel",
+        "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
+        "displayIconImageAssetId": 132909776798808,
+        "created": "2026-11-27T16:56:16.505Z",
+        "updated": "2026-11-27T17:25:45.505Z"
       },
       {
         "id": 2102046623,
@@ -2083,12 +2043,12 @@
         "updated": "2026-11-27T17:20:48.087Z"
       },
       {
-        "id": 2098195499,
-        "productId": 3737029505,
-        "name": "Quiet Barrel",
+        "id": 2099035383,
+        "productId": 3737029561,
+        "name": "Bargainer",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 349,
+        "userBasePriceInRobux": 349,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2097,11 +2057,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Quiet Barrel",
-        "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
-        "displayIconImageAssetId": 132909776798808,
-        "created": "2026-11-27T16:56:16.505Z",
-        "updated": "2026-11-27T17:25:45.505Z"
+        "displayName": "Bargainer",
+        "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
+        "displayIconImageAssetId": 137598257608931,
+        "created": "2026-11-27T16:56:31.067Z",
+        "updated": "2026-11-27T17:25:52.979Z"
       },
       {
         "id": 2099251418,
@@ -2251,27 +2211,6 @@
         "updated": "2026-11-27T17:25:03.96Z"
       },
       {
-        "id": 2098418195,
-        "productId": 3737600535,
-        "name": "M249 SAW",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "M249 SAW",
-        "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
-        "displayIconImageAssetId": 85025944139336,
-        "created": "2026-11-29T17:27:07.215Z",
-        "updated": "2026-11-29T17:28:44.069Z"
-      },
-      {
         "id": 2098921432,
         "productId": 3737029290,
         "name": "Body Armor",
@@ -2312,6 +2251,27 @@
         "displayIconImageAssetId": 96425314484976,
         "created": "2026-11-27T16:54:10.373Z",
         "updated": "2026-11-27T17:24:00.983Z"
+      },
+      {
+        "id": 2098418195,
+        "productId": 3737600535,
+        "name": "M249 SAW",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "M249 SAW",
+        "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
+        "displayIconImageAssetId": 85025944139336,
+        "created": "2026-11-29T17:27:07.215Z",
+        "updated": "2026-11-29T17:28:44.069Z"
       },
       {
         "id": 2102220646,
@@ -2356,27 +2316,6 @@
         "updated": "2026-11-27T17:24:16.571Z"
       },
       {
-        "id": 2099215397,
-        "productId": 3737028355,
-        "name": "SPAS-12",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "SPAS-12",
-        "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
-        "displayIconImageAssetId": 108782111179665,
-        "created": "2026-11-27T16:49:27.587Z",
-        "updated": "2026-11-27T17:21:41.148Z"
-      },
-      {
         "id": 2099401479,
         "productId": 3737029312,
         "name": "Second Wind",
@@ -2396,6 +2335,27 @@
         "displayIconImageAssetId": 132183966169731,
         "created": "2026-11-27T16:55:00.798Z",
         "updated": "2026-11-27T17:24:49.363Z"
+      },
+      {
+        "id": 2099215397,
+        "productId": 3737028355,
+        "name": "SPAS-12",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "SPAS-12",
+        "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
+        "displayIconImageAssetId": 108782111179665,
+        "created": "2026-11-27T16:49:27.587Z",
+        "updated": "2026-11-27T17:21:41.148Z"
       },
       {
         "id": 2111350327,

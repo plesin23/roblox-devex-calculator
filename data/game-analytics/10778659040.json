@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778659040,
-  "checked_at": "2026-12-12T15:34:12Z",
+  "checked_at": "2026-12-12T17:34:36Z",
   "chart_entry": {
     "universe_id": 10778659040,
     "name": "Think Fast! Word Duel",
-    "playing": 9030,
+    "playing": 9849,
     "root_place_id": 73228667647696,
-    "creator": "K4 Games 3",
-    "visits": 3580278,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0117a413ce6592c77e6b4a302378f9ad/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 62
+    "rank_change": 1,
+    "rank": 61
   },
   "robloxGame": null,
   "secondary": {
@@ -30,21 +30,21 @@
       "maxPlayers": 25,
       "created": "2026-11-23T12:54:40.012Z",
       "updated": "2026-12-12T12:19:29.308Z",
-      "playing": 9081,
-      "visits": 3584907,
-      "favorites": 9117,
-      "likes": 4499,
-      "dislikes": 674,
+      "playing": 9887,
+      "visits": 3708289,
+      "favorites": 9403,
+      "likes": 4639,
+      "dislikes": 691,
       "likeRatio": 87,
-      "peak": 9229,
-      "peakAt": 1797085800,
+      "peak": 9887,
+      "peakAt": 1797096876,
       "trackedSince": 1796574600,
       "estRevenue": {
         "monthlyUsd": 24512,
         "lowUsd": 9805,
         "highUsd": 61281,
         "monthlyRobux": 6450606,
-        "avgPlaying": 6759,
+        "avgPlaying": 7063,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        5490,
-        5690,
-        5859,
-        6074,
         6494,
         6558,
         7267,
@@ -112,11 +108,15 @@
         9155,
         9229,
         8993,
-        9030
+        9030,
+        9271,
+        8902,
+        9530,
+        9829
       ],
       "url": "https://www.roblox.com/games/73228667647696",
-      "change1h": -1.6,
-      "change24h": 68.8,
+      "change1h": 11.1,
+      "change24h": 62.8,
       "updates": [
         {
           "ts": 1797078600,
@@ -200,27 +200,6 @@
       "updated": "2026-12-04T10:07:19.442Z"
     },
     {
-      "id": 2097420529,
-      "productId": 3735187388,
-      "name": "Free Hints",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 755410985,
-        "name": "K4 Games 3",
-        "deprecatedId": 10394545450
-      },
-      "displayName": "Free Hints",
-      "displayDescription": "Get 1 free hint every single round!",
-      "displayIconImageAssetId": 83632516537490,
-      "created": "2026-11-23T13:20:59.725Z",
-      "updated": "2026-12-12T07:35:27.778Z"
-    },
-    {
       "id": 2107187940,
       "productId": 3738801077,
       "name": "2x Streak",
@@ -242,12 +221,12 @@
       "updated": "2026-12-03T20:06:49.27Z"
     },
     {
-      "id": 2093881305,
-      "productId": 3735187329,
-      "name": "2x Coins",
+      "id": 2097420529,
+      "productId": 3735187388,
+      "name": "Free Hints",
       "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
+      "price": 249,
+      "userBasePriceInRobux": 249,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -256,11 +235,11 @@
         "name": "K4 Games 3",
         "deprecatedId": 10394545450
       },
-      "displayName": "2x Coins",
-      "displayDescription": "Double every coin you earn, forever!",
-      "displayIconImageAssetId": 90179238766798,
-      "created": "2026-11-23T13:20:46.688Z",
-      "updated": "2026-12-03T01:09:46.12Z"
+      "displayName": "Free Hints",
+      "displayDescription": "Get 1 free hint every single round!",
+      "displayIconImageAssetId": 83632516537490,
+      "created": "2026-11-23T13:20:59.725Z",
+      "updated": "2026-12-12T07:35:27.778Z"
     },
     {
       "id": 2096187240,
@@ -282,6 +261,27 @@
       "displayIconImageAssetId": 95177037458409,
       "created": "2026-11-23T13:21:06.217Z",
       "updated": "2026-12-12T07:35:27.778Z"
+    },
+    {
+      "id": 2093881305,
+      "productId": 3735187329,
+      "name": "2x Coins",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 755410985,
+        "name": "K4 Games 3",
+        "deprecatedId": 10394545450
+      },
+      "displayName": "2x Coins",
+      "displayDescription": "Double every coin you earn, forever!",
+      "displayIconImageAssetId": 90179238766798,
+      "created": "2026-11-23T13:20:46.688Z",
+      "updated": "2026-12-03T01:09:46.12Z"
     },
     {
       "id": 2092093278,
@@ -330,27 +330,6 @@
         "updated": "2026-12-04T10:07:19.442Z"
       },
       {
-        "id": 2097420529,
-        "productId": 3735187388,
-        "name": "Free Hints",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 755410985,
-          "name": "K4 Games 3",
-          "deprecatedId": 10394545450
-        },
-        "displayName": "Free Hints",
-        "displayDescription": "Get 1 free hint every single round!",
-        "displayIconImageAssetId": 83632516537490,
-        "created": "2026-11-23T13:20:59.725Z",
-        "updated": "2026-12-12T07:35:27.778Z"
-      },
-      {
         "id": 2107187940,
         "productId": 3738801077,
         "name": "2x Streak",
@@ -372,12 +351,12 @@
         "updated": "2026-12-03T20:06:49.27Z"
       },
       {
-        "id": 2093881305,
-        "productId": 3735187329,
-        "name": "2x Coins",
+        "id": 2097420529,
+        "productId": 3735187388,
+        "name": "Free Hints",
         "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
+        "price": 249,
+        "userBasePriceInRobux": 249,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -386,11 +365,11 @@
           "name": "K4 Games 3",
           "deprecatedId": 10394545450
         },
-        "displayName": "2x Coins",
-        "displayDescription": "Double every coin you earn, forever!",
-        "displayIconImageAssetId": 90179238766798,
-        "created": "2026-11-23T13:20:46.688Z",
-        "updated": "2026-12-03T01:09:46.12Z"
+        "displayName": "Free Hints",
+        "displayDescription": "Get 1 free hint every single round!",
+        "displayIconImageAssetId": 83632516537490,
+        "created": "2026-11-23T13:20:59.725Z",
+        "updated": "2026-12-12T07:35:27.778Z"
       },
       {
         "id": 2096187240,
@@ -412,6 +391,27 @@
         "displayIconImageAssetId": 95177037458409,
         "created": "2026-11-23T13:21:06.217Z",
         "updated": "2026-12-12T07:35:27.778Z"
+      },
+      {
+        "id": 2093881305,
+        "productId": 3735187329,
+        "name": "2x Coins",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 755410985,
+          "name": "K4 Games 3",
+          "deprecatedId": 10394545450
+        },
+        "displayName": "2x Coins",
+        "displayDescription": "Double every coin you earn, forever!",
+        "displayIconImageAssetId": 90179238766798,
+        "created": "2026-11-23T13:20:46.688Z",
+        "updated": "2026-12-03T01:09:46.12Z"
       },
       {
         "id": 2092093278,

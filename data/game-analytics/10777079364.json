@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10777079364,
-  "checked_at": "2026-12-12T15:34:31Z",
+  "checked_at": "2026-12-12T17:35:00Z",
   "chart_entry": {
     "universe_id": 10777079364,
     "name": "(UPDATE) FORM A FUNC TYCOON",
-    "playing": 6114,
+    "playing": 6698,
     "root_place_id": 106204302199027,
-    "creator": "w01ffdev",
-    "visits": 4378839,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4334aa4e23a3e8bc0dea679bf426e5dc/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 75
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4334aa4e23a3e8bc0dea679bf426e5dc/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-16T08:31:26.617Z",
-      "updated": "2026-12-12T08:51:26.686Z",
-      "playing": 6273,
-      "visits": 4380465,
-      "favorites": 127799,
-      "likes": 6585,
-      "dislikes": 638,
-      "likeRatio": 91.2,
+      "updated": "2026-12-12T17:08:44.026Z",
+      "playing": 6761,
+      "visits": 4424623,
+      "favorites": 129051,
+      "likes": 6649,
+      "dislikes": 646,
+      "likeRatio": 91.1,
       "peak": 9143,
       "peakAt": 1796502600,
       "trackedSince": 1796157900,
@@ -44,7 +44,7 @@
         "lowUsd": 43107,
         "highUsd": 114952,
         "monthlyRobux": 18906553,
-        "avgPlaying": 4836,
+        "avgPlaying": 4963,
         "basis": "Top Earning chart",
         "earningRank": 177,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        4721,
-        4819,
-        5022,
-        4977,
         5014,
         5012,
         5137,
@@ -110,12 +106,23 @@
         5553,
         5754,
         5790,
-        6161
+        6161,
+        6365,
+        6516,
+        6622,
+        6715
       ],
       "url": "https://www.roblox.com/games/106204302199027",
-      "change1h": 9,
-      "change24h": 33.9,
+      "change1h": 3.8,
+      "change24h": 35.8,
       "updates": [
+        {
+          "ts": 1797095700,
+          "playing": 6504,
+          "before": 6124,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797066000,
           "playing": 3894,
@@ -178,39 +185,11 @@
           "before": 4445,
           "after": 3452,
           "pct": -22.3
-        },
-        {
-          "ts": 1796797800,
-          "playing": 3476,
-          "before": 3991,
-          "after": 3052,
-          "pct": -23.5
         }
       ]
     }
   },
   "passes": [
-    {
-      "id": 2088503622,
-      "productId": 3732516237,
-      "name": "💰 2× Cash",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 901469894,
-        "name": "w01ffdev",
-        "deprecatedId": 901469894
-      },
-      "displayName": "💰 2× Cash",
-      "displayDescription": "Double the money from every party you throw! Ticket sales, food, drinks and everything your guests spend all pay 2×, forever.",
-      "displayIconImageAssetId": 134154633574812,
-      "created": "2026-11-16T22:14:13.476Z",
-      "updated": "2026-11-28T07:55:29.263Z"
-    },
     {
       "id": 2113329403,
       "productId": 3741948646,
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 126491724795532,
       "created": "2026-12-09T09:01:22.728Z",
       "updated": "2026-12-09T09:02:07.086Z"
+    },
+    {
+      "id": 2088503622,
+      "productId": 3732516237,
+      "name": "💰 2× Cash",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 901469894,
+        "name": "w01ffdev",
+        "deprecatedId": 901469894
+      },
+      "displayName": "💰 2× Cash",
+      "displayDescription": "Double the money from every party you throw! Ticket sales, food, drinks and everything your guests spend all pay 2×, forever.",
+      "displayIconImageAssetId": 134154633574812,
+      "created": "2026-11-16T22:14:13.476Z",
+      "updated": "2026-11-28T07:55:29.263Z"
     },
     {
       "id": 2089643725,
@@ -321,27 +321,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2088503622,
-        "productId": 3732516237,
-        "name": "💰 2× Cash",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 901469894,
-          "name": "w01ffdev",
-          "deprecatedId": 901469894
-        },
-        "displayName": "💰 2× Cash",
-        "displayDescription": "Double the money from every party you throw! Ticket sales, food, drinks and everything your guests spend all pay 2×, forever.",
-        "displayIconImageAssetId": 134154633574812,
-        "created": "2026-11-16T22:14:13.476Z",
-        "updated": "2026-11-28T07:55:29.263Z"
-      },
-      {
         "id": 2113329403,
         "productId": 3741948646,
         "name": "John Submit",
@@ -361,6 +340,27 @@
         "displayIconImageAssetId": 126491724795532,
         "created": "2026-12-09T09:01:22.728Z",
         "updated": "2026-12-09T09:02:07.086Z"
+      },
+      {
+        "id": 2088503622,
+        "productId": 3732516237,
+        "name": "💰 2× Cash",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 901469894,
+          "name": "w01ffdev",
+          "deprecatedId": 901469894
+        },
+        "displayName": "💰 2× Cash",
+        "displayDescription": "Double the money from every party you throw! Ticket sales, food, drinks and everything your guests spend all pay 2×, forever.",
+        "displayIconImageAssetId": 134154633574812,
+        "created": "2026-11-16T22:14:13.476Z",
+        "updated": "2026-11-28T07:55:29.263Z"
       },
       {
         "id": 2089643725,

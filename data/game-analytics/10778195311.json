@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778195311,
-  "checked_at": "2026-12-12T08:10:53Z",
+  "checked_at": "2026-12-12T17:35:25Z",
   "chart_entry": {
     "universe_id": 10778195311,
     "name": "+1 Stand Evolution",
-    "playing": 6428,
+    "playing": 8966,
     "root_place_id": 85462550428477,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f4a3cf7b475707c5fc30dec7e48b3746/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 93
+    "rank_change": null,
+    "rank": 90
   },
   "robloxGame": null,
   "secondary": {
@@ -30,60 +30,41 @@
       "maxPlayers": 12,
       "created": "2026-11-21T11:04:50.557Z",
       "updated": "2026-12-12T01:53:23.415Z",
-      "playing": 6416,
-      "visits": 1806035,
-      "favorites": 7796,
-      "likes": 1829,
-      "dislikes": 435,
-      "likeRatio": 80.8,
-      "peak": 6782,
-      "peakAt": 1797000300,
+      "playing": 8831,
+      "visits": 1985391,
+      "favorites": 8543,
+      "likes": 2078,
+      "dislikes": 471,
+      "likeRatio": 81.5,
+      "peak": 9352,
+      "peakAt": 1797091200,
       "trackedSince": 1796405400,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 5795,
+        "monthlyUsd": 24512,
+        "lowUsd": 9805,
+        "highUsd": 61281,
+        "monthlyRobux": 6450606,
+        "avgPlaying": 6800,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9805,
+            "robux": 2580243,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24512,
+            "robux": 6450606,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 61281,
+            "robux": 16126516,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        4050,
-        3952,
-        4161,
-        4352,
-        4570,
-        4754,
-        5057,
-        5548,
-        5812,
-        6037,
-        6333,
-        6477,
-        6647,
-        6701,
-        6615,
-        6576,
-        6464,
-        6259,
-        6071,
         6265,
         6006,
         5876,
@@ -112,11 +93,30 @@
         6397,
         6429,
         6380,
-        6436
+        6436,
+        6440,
+        6439,
+        6528,
+        6830,
+        6912,
+        7205,
+        7562,
+        8150,
+        8424,
+        8700,
+        8659,
+        9017,
+        9115,
+        9307,
+        9268,
+        9352,
+        9298,
+        9119,
+        8945
       ],
       "url": "https://www.roblox.com/games/85462550428477",
-      "change1h": -0.3,
-      "change24h": 61.2,
+      "change1h": -5,
+      "change24h": 45.5,
       "updates": [
         {
           "ts": 1797036300,
@@ -235,27 +235,6 @@
       "updated": "2026-12-06T19:01:32.698Z"
     },
     {
-      "id": 2094545958,
-      "productId": 3734595555,
-      "name": "2x Luck",
-      "isForSale": true,
-      "price": 139,
-      "userBasePriceInRobux": 139,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 395530721,
-        "name": "boats against the current",
-        "deprecatedId": 11934718012
-      },
-      "displayName": "2x Luck",
-      "displayDescription": "+100% luck on every ore drop and forge.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-22T11:28:52.358Z",
-      "updated": "2026-12-06T19:02:01.378Z"
-    },
-    {
       "id": 2109059792,
       "productId": 3739422425,
       "name": "VIP",
@@ -275,6 +254,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-04T09:06:32.656Z",
       "updated": "2026-12-06T19:01:32.698Z"
+    },
+    {
+      "id": 2094545958,
+      "productId": 3734595555,
+      "name": "2x Luck",
+      "isForSale": true,
+      "price": 139,
+      "userBasePriceInRobux": 139,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 395530721,
+        "name": "boats against the current",
+        "deprecatedId": 11934718012
+      },
+      "displayName": "2x Luck",
+      "displayDescription": "+100% luck on every ore drop and forge.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-22T11:28:52.358Z",
+      "updated": "2026-12-06T19:02:01.378Z"
     },
     {
       "id": 2093999967,
@@ -449,27 +449,6 @@
         "updated": "2026-12-06T19:01:32.698Z"
       },
       {
-        "id": 2094545958,
-        "productId": 3734595555,
-        "name": "2x Luck",
-        "isForSale": true,
-        "price": 139,
-        "userBasePriceInRobux": 139,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 395530721,
-          "name": "boats against the current",
-          "deprecatedId": 11934718012
-        },
-        "displayName": "2x Luck",
-        "displayDescription": "+100% luck on every ore drop and forge.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-22T11:28:52.358Z",
-        "updated": "2026-12-06T19:02:01.378Z"
-      },
-      {
         "id": 2109059792,
         "productId": 3739422425,
         "name": "VIP",
@@ -489,6 +468,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-04T09:06:32.656Z",
         "updated": "2026-12-06T19:01:32.698Z"
+      },
+      {
+        "id": 2094545958,
+        "productId": 3734595555,
+        "name": "2x Luck",
+        "isForSale": true,
+        "price": 139,
+        "userBasePriceInRobux": 139,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 395530721,
+          "name": "boats against the current",
+          "deprecatedId": 11934718012
+        },
+        "displayName": "2x Luck",
+        "displayDescription": "+100% luck on every ore drop and forge.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-22T11:28:52.358Z",
+        "updated": "2026-12-06T19:02:01.378Z"
       },
       {
         "id": 2093999967,

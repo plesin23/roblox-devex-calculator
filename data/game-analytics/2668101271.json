@@ -1,59 +1,19 @@
 {
   "schema_version": 1,
   "universe_id": 2668101271,
-  "checked_at": "2026-12-12T15:31:17Z",
+  "checked_at": "2026-12-12T17:31:43Z",
   "chart_entry": {
     "universe_id": 2668101271,
     "name": "Fling Things and People",
-    "playing": 44955,
+    "playing": 41974,
     "root_place_id": 6961824067,
-    "creator": "Horomori",
-    "visits": 3831195471,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-298897e01eeb244af09a923c7c0cdbcc/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 70
   },
-  "robloxGame": {
-    "id": 2668101271,
-    "rootPlaceId": 6961824067,
-    "name": "Fling Things and People",
-    "description": "A place where you can play with or fling various objects and players.",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 212140315,
-      "name": "Horomori",
-      "type": "User",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "Funny"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": true,
-    "copyingAllowed": false,
-    "playing": 44955,
-    "visits": 3831195471,
-    "maxPlayers": 25,
-    "created": "2021-06-16T13:57:11.12Z",
-    "updated": "2025-10-29T20:26:07.34Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR6",
-    "genre": "Comedy",
-    "genre_l1": "Simulation",
-    "genre_l2": "Physics Sim",
-    "untranslated_genre_l1": "simulation",
-    "isAllGenre": false,
-    "isFavoritedByUser": false,
-    "favoritedCount": 2709755,
-    "canonicalUrlPath": "/games/6961824067/Fling-Things-and-People",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 2668101271,
@@ -70,11 +30,11 @@
       "maxPlayers": 25,
       "created": "2021-06-16T13:57:11.12Z",
       "updated": "2025-10-29T20:26:07.34Z",
-      "playing": 44856,
-      "visits": 3831196895,
-      "favorites": 2709755,
-      "likes": 988130,
-      "dislikes": 238872,
+      "playing": 41977,
+      "visits": 3831616193,
+      "favorites": 2709938,
+      "likes": 988204,
+      "dislikes": 238878,
       "likeRatio": 80.5,
       "peak": 50456,
       "peakAt": 1797082200,
@@ -84,7 +44,7 @@
         "lowUsd": 28029,
         "highUsd": 74743,
         "monthlyRobux": 12293270,
-        "avgPlaying": 36927,
+        "avgPlaying": 37297,
         "basis": "Top Earning chart",
         "earningRank": 263,
         "tiers": {
@@ -103,10 +63,6 @@
         }
       },
       "spark": [
-        39138,
-        38734,
-        38085,
-        37466,
         36617,
         35738,
         34643,
@@ -150,11 +106,15 @@
         50212,
         49429,
         47879,
-        44856
+        44856,
+        44453,
+        43807,
+        42910,
+        41977
       ],
       "url": "https://www.roblox.com/games/6961824067",
-      "change1h": -9.3,
-      "change24h": 11.9,
+      "change1h": -4.2,
+      "change24h": 12,
       "updates": []
     }
   },
@@ -244,27 +204,6 @@
       "updated": "2026-08-12T23:57:02.662Z"
     },
     {
-      "id": 38677114,
-      "productId": 1256825250,
-      "name": "Earn More Coins",
-      "isForSale": true,
-      "price": 400,
-      "userBasePriceInRobux": 400,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 212140315,
-        "name": "Horomori",
-        "deprecatedId": 212140315
-      },
-      "displayName": "Earn More Coins",
-      "displayDescription": "This GAMEPASS makes Coin Machines give you an extra 50 coins every time you use one.",
-      "displayIconImageAssetId": 9349677785,
-      "created": "2022-04-07T13:47:22.717Z",
-      "updated": "2026-08-12T23:57:02.662Z"
-    },
-    {
       "id": 51538260,
       "productId": 1273657701,
       "name": "Infinite House Time",
@@ -283,6 +222,27 @@
       "displayDescription": "This GAMEPASS makes it so you will never be removed from the house's list by staying away for too long. You will still get removed from the house's list if you claim a different house or become a Requester on a different house.",
       "displayIconImageAssetId": 9891251018,
       "created": "2022-06-12T15:26:01.207Z",
+      "updated": "2026-08-12T23:57:02.662Z"
+    },
+    {
+      "id": 38677114,
+      "productId": 1256825250,
+      "name": "Earn More Coins",
+      "isForSale": true,
+      "price": 400,
+      "userBasePriceInRobux": 400,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 212140315,
+        "name": "Horomori",
+        "deprecatedId": 212140315
+      },
+      "displayName": "Earn More Coins",
+      "displayDescription": "This GAMEPASS makes Coin Machines give you an extra 50 coins every time you use one.",
+      "displayIconImageAssetId": 9349677785,
+      "created": "2022-04-07T13:47:22.717Z",
       "updated": "2026-08-12T23:57:02.662Z"
     },
     {
@@ -395,27 +355,6 @@
         "updated": "2026-08-12T23:57:02.662Z"
       },
       {
-        "id": 38677114,
-        "productId": 1256825250,
-        "name": "Earn More Coins",
-        "isForSale": true,
-        "price": 400,
-        "userBasePriceInRobux": 400,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 212140315,
-          "name": "Horomori",
-          "deprecatedId": 212140315
-        },
-        "displayName": "Earn More Coins",
-        "displayDescription": "This GAMEPASS makes Coin Machines give you an extra 50 coins every time you use one.",
-        "displayIconImageAssetId": 9349677785,
-        "created": "2022-04-07T13:47:22.717Z",
-        "updated": "2026-08-12T23:57:02.662Z"
-      },
-      {
         "id": 51538260,
         "productId": 1273657701,
         "name": "Infinite House Time",
@@ -434,6 +373,27 @@
         "displayDescription": "This GAMEPASS makes it so you will never be removed from the house's list by staying away for too long. You will still get removed from the house's list if you claim a different house or become a Requester on a different house.",
         "displayIconImageAssetId": 9891251018,
         "created": "2022-06-12T15:26:01.207Z",
+        "updated": "2026-08-12T23:57:02.662Z"
+      },
+      {
+        "id": 38677114,
+        "productId": 1256825250,
+        "name": "Earn More Coins",
+        "isForSale": true,
+        "price": 400,
+        "userBasePriceInRobux": 400,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 212140315,
+          "name": "Horomori",
+          "deprecatedId": 212140315
+        },
+        "displayName": "Earn More Coins",
+        "displayDescription": "This GAMEPASS makes Coin Machines give you an extra 50 coins every time you use one.",
+        "displayIconImageAssetId": 9349677785,
+        "created": "2022-04-07T13:47:22.717Z",
         "updated": "2026-08-12T23:57:02.662Z"
       },
       {
