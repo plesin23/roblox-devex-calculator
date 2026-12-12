@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "universe_id": 10770604649,
-  "checked_at": "2026-12-12T17:31:39Z",
+  "checked_at": "2026-12-12T19:44:58Z",
   "chart_entry": {
     "universe_id": 10770604649,
     "name": "BloxNG [CRASH PHYSICS] 💥",
-    "playing": 45784,
+    "playing": 34015,
     "root_place_id": 83784149502814,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-5ae60abd030862eeedc11b140fc577ae/150/150/Image/Png/noFilter",
+    "icon_url": "https://tr.rbxcdn.com/180DAY-ded25d5d4c377237e5a91b63d0573ad9/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 42
   },
@@ -26,15 +26,15 @@
         "verified": true
       },
       "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-afe6ac94f3c668ea7ef451c10b093b59/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-ded25d5d4c377237e5a91b63d0573ad9/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-13T00:35:20.674Z",
-      "updated": "2026-12-12T16:59:25.059Z",
-      "playing": 44503,
-      "visits": 99968472,
-      "favorites": 246093,
-      "likes": 75342,
-      "dislikes": 7903,
+      "updated": "2026-12-12T18:24:38.543Z",
+      "playing": 33780,
+      "visits": 100570320,
+      "favorites": 247537,
+      "likes": 75711,
+      "dislikes": 7940,
       "likeRatio": 90.5,
       "peak": 71756,
       "peakAt": 1795804200,
@@ -44,7 +44,7 @@
         "lowUsd": 211348,
         "highUsd": 563595,
         "monthlyRobux": 92696482,
-        "avgPlaying": 24542,
+        "avgPlaying": 25550,
         "basis": "Top Earning chart",
         "earningRank": 41,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        25590,
-        25539,
-        24953,
-        24944,
         24088,
         23756,
         23603,
@@ -110,18 +106,22 @@
         32134,
         34072,
         39878,
-        44503
+        44503,
+        39574,
+        33687,
+        35476,
+        34583
       ],
       "url": "https://www.roblox.com/games/83784149502814",
-      "change1h": 30.6,
-      "change24h": 71.6,
+      "change1h": -7.1,
+      "change24h": 36.8,
       "updates": [
         {
           "ts": 1797093000,
           "playing": 34072,
           "before": 29056,
-          "after": 41514,
-          "pct": 42.9
+          "after": 38286,
+          "pct": 31.8
         },
         {
           "ts": 1797002100,
@@ -403,10 +403,10 @@
     {
       "id": 2096880757,
       "productId": 3733939836,
-      "name": "Police Cruiser",
+      "name": "Emergency Pack",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -415,11 +415,11 @@
         "name": "Deform Dynamics",
         "deprecatedId": 11803077021
       },
-      "displayName": "Police Cruiser",
-      "displayDescription": "",
+      "displayName": "Emergency Pack",
+      "displayDescription": "Ambulance, and Police!",
       "displayIconImageAssetId": 128763487610432,
       "created": "2026-11-20T15:17:49.095Z",
-      "updated": "2026-11-20T16:43:17.005Z"
+      "updated": "2026-12-12T17:54:04.693Z"
     },
     {
       "id": 2076194274,
@@ -504,6 +504,48 @@
       "displayIconImageAssetId": 73956378485168,
       "created": "2026-11-06T02:34:16.873Z",
       "updated": "2026-11-08T00:49:40.598Z"
+    },
+    {
+      "id": 2122431971,
+      "productId": 3744204730,
+      "name": "Kenwerth Rollback",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Kenwerth Rollback",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-12T17:50:11.427Z",
+      "updated": "2026-12-12T18:25:45.359Z"
+    },
+    {
+      "id": 2120914125,
+      "productId": 3744203616,
+      "name": "Brannock Rampart",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Brannock Rampart",
+      "displayDescription": "Ramp truck!",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-12T17:48:32.077Z",
+      "updated": "2026-12-12T18:25:33.566Z"
     },
     {
       "id": 2074796308,
@@ -743,10 +785,10 @@
       {
         "id": 2096880757,
         "productId": 3733939836,
-        "name": "Police Cruiser",
+        "name": "Emergency Pack",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -755,11 +797,11 @@
           "name": "Deform Dynamics",
           "deprecatedId": 11803077021
         },
-        "displayName": "Police Cruiser",
-        "displayDescription": "",
+        "displayName": "Emergency Pack",
+        "displayDescription": "Ambulance, and Police!",
         "displayIconImageAssetId": 128763487610432,
         "created": "2026-11-20T15:17:49.095Z",
-        "updated": "2026-11-20T16:43:17.005Z"
+        "updated": "2026-12-12T17:54:04.693Z"
       },
       {
         "id": 2076194274,
@@ -844,6 +886,48 @@
         "displayIconImageAssetId": 73956378485168,
         "created": "2026-11-06T02:34:16.873Z",
         "updated": "2026-11-08T00:49:40.598Z"
+      },
+      {
+        "id": 2122431971,
+        "productId": 3744204730,
+        "name": "Kenwerth Rollback",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Kenwerth Rollback",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-12T17:50:11.427Z",
+        "updated": "2026-12-12T18:25:45.359Z"
+      },
+      {
+        "id": 2120914125,
+        "productId": 3744203616,
+        "name": "Brannock Rampart",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Brannock Rampart",
+        "displayDescription": "Ramp truck!",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-12T17:48:32.077Z",
+        "updated": "2026-12-12T18:25:33.566Z"
       },
       {
         "id": 2074796308,
