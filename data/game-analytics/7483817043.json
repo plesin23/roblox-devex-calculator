@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "universe_id": 7483817043,
-  "checked_at": "2026-12-12T06:01:51Z",
+  "checked_at": "2026-12-12T08:10:01Z",
   "chart_entry": {
     "universe_id": 7483817043,
-    "name": "[UI UPD] JoJo Shenanigans",
-    "playing": 2643,
+    "name": "[UPD] JoJo Shenanigans",
+    "playing": 2225,
     "root_place_id": 111858918922920,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3c8ac2afde00aed294f84440a48ba574/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 60
+    "rank_change": 2,
+    "rank": 58
   },
   "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 7483817043,
       "placeId": 111858918922920,
-      "name": "[UI UPD] JoJo Shenanigans",
+      "name": "[UPD] JoJo Shenanigans",
       "creator": {
         "id": 33978192,
         "name": "Okenku",
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3c8ac2afde00aed294f84440a48ba574/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2025-04-04T02:07:26.32Z",
-      "updated": "2026-12-11T00:44:12.011Z",
-      "playing": 2570,
-      "visits": 3759093,
-      "favorites": 42795,
-      "likes": 34499,
-      "dislikes": 5277,
+      "updated": "2026-12-12T07:03:59.878Z",
+      "playing": 2173,
+      "visits": 3789881,
+      "favorites": 43019,
+      "likes": 34741,
+      "dislikes": 5316,
       "likeRatio": 86.7,
       "peak": 7170,
       "peakAt": 1796584500,
@@ -44,7 +44,7 @@
         "lowUsd": 28986,
         "highUsd": 77295,
         "monthlyRobux": 12713061,
-        "avgPlaying": 2644,
+        "avgPlaying": 2705,
         "basis": "Top Earning chart",
         "earningRank": 255,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        1493,
-        1491,
-        1459,
-        1415,
         1365,
         1349,
         1391,
@@ -110,12 +106,23 @@
         3069,
         2843,
         2706,
-        2570
+        2570,
+        2420,
+        2362,
+        2282,
+        2242
       ],
       "url": "https://www.roblox.com/games/111858918922920",
-      "change1h": -9.6,
-      "change24h": 49.9,
+      "change1h": -5,
+      "change24h": 58.7,
       "updates": [
+        {
+          "ts": 1797058800,
+          "playing": 2362,
+          "before": 2760,
+          "after": 2242,
+          "pct": -18.8
+        },
         {
           "ts": 1796942700,
           "playing": 3036,
@@ -178,13 +185,6 @@
           "before": 2547,
           "after": 1826,
           "pct": -28.3
-        },
-        {
-          "ts": 1796521500,
-          "playing": 2804,
-          "before": 3413,
-          "after": 2775,
-          "pct": -18.7
         }
       ]
     }
