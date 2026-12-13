@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 597286316,
-  "checked_at": "2026-12-13T19:47:59Z",
+  "checked_at": "2026-12-13T21:31:13Z",
   "chart_entry": {
     "universe_id": 597286316,
     "name": "A Simple Obby?",
-    "playing": 7428,
+    "playing": 6746,
     "root_place_id": 1523801080,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-fee040971214f08a89f1590e072caf0b/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 89
+    "rank_change": -1,
+    "rank": 90
   },
   "robloxGame": null,
   "secondary": {
@@ -29,44 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-fee040971214f08a89f1590e072caf0b/150/150/Image/Png/noFilter",
       "maxPlayers": 26,
       "created": "2018-03-18T04:19:50.847Z",
-      "updated": "2026-12-13T07:20:20.624Z",
-      "playing": 7372,
-      "visits": 159486646,
-      "favorites": 297566,
-      "likes": 42359,
-      "dislikes": 37303,
+      "updated": "2026-12-13T21:14:39.499Z",
+      "playing": 6684,
+      "visits": 159545835,
+      "favorites": 298030,
+      "likes": 42470,
+      "dislikes": 37319,
       "likeRatio": 53.2,
       "peak": 7641,
       "peakAt": 1797187500,
       "trackedSince": 1796726700,
       "estRevenue": {
-        "monthlyUsd": 24456,
-        "lowUsd": 9783,
-        "highUsd": 61141,
-        "monthlyRobux": 6435908,
-        "avgPlaying": 5360,
+        "monthlyUsd": 24512,
+        "lowUsd": 9805,
+        "highUsd": 61281,
+        "monthlyRobux": 6450606,
+        "avgPlaying": 5428,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9783,
-            "robux": 2574363,
+            "usd": 9805,
+            "robux": 2580243,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24456,
-            "robux": 6435908,
+            "usd": 24512,
+            "robux": 6450606,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61141,
-            "robux": 16089770,
+            "usd": 61281,
+            "robux": 16126516,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        5098,
-        5171,
         5082,
         5087,
         5136,
@@ -112,12 +110,21 @@
         7607,
         7641,
         7575,
-        7404
+        7404,
+        7363,
+        6684
       ],
       "url": "https://www.roblox.com/games/1523801080",
-      "change1h": -3.5,
-      "change24h": 5.8,
+      "change1h": -8,
+      "change24h": null,
       "updates": [
+        {
+          "ts": 1797197400,
+          "playing": 6684,
+          "before": 7466,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797150600,
           "playing": 3505,
@@ -180,13 +187,6 @@
           "before": 3574,
           "after": 2442,
           "pct": -31.7
-        },
-        {
-          "ts": 1796939100,
-          "playing": 3860,
-          "before": 3708,
-          "after": 3574,
-          "pct": -3.6
         }
       ]
     }
