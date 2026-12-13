@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10777975337,
-  "checked_at": "2026-12-13T02:14:07Z",
+  "checked_at": "2026-12-13T04:08:56Z",
   "chart_entry": {
     "universe_id": 10777975337,
     "name": "Cross Country 🚗 [Road Trip]",
-    "playing": 21252,
+    "playing": 21483,
     "root_place_id": 89144409092527,
-    "creator": "",
-    "visits": null,
+    "creator": "Albie's Arcade",
+    "visits": 9999340,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ff8b8ef97e44cc04765504e4898a8eda/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 57
+    "rank_change": 4,
+    "rank": 53
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10777975337,
+    "rootPlaceId": 89144409092527,
+    "name": "Cross Country 🚗 [Road Trip]",
+    "description": "Your town is gone. Mom's house is on the other side of the country.\n\nGet in the station wagon with up to three friends and drive west. Stop for gas, food and parts, patch up the car when it breaks down, and deal with the zombies that get in the way.\n\nGood luck. \n\nJoin our community for codes!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 5630835,
+      "name": "Albie's Arcade",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 21571,
+    "visits": 9999340,
+    "maxPlayers": 16,
+    "created": "2026-11-20T08:36:24.416Z",
+    "updated": "2026-12-13T03:58:44.408Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Adventure",
+    "genre_l2": "",
+    "untranslated_genre_l1": "adventure",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 32440,
+    "canonicalUrlPath": "/games/89144409092527/Cross-Country",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10777975337,
@@ -29,13 +69,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-ff8b8ef97e44cc04765504e4898a8eda/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-20T08:36:24.416Z",
-      "updated": "2026-12-12T19:41:26.821Z",
-      "playing": 21270,
-      "visits": 9811694,
-      "favorites": 31860,
-      "likes": 2174,
-      "dislikes": 471,
-      "likeRatio": 82.2,
+      "updated": "2026-12-13T03:58:44.408Z",
+      "playing": 21346,
+      "visits": 10002581,
+      "favorites": 32446,
+      "likes": 2221,
+      "dislikes": 477,
+      "likeRatio": 82.3,
       "peak": 28851,
       "peakAt": 1797093900,
       "trackedSince": 1796481900,
@@ -44,7 +84,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 21471,
+        "avgPlaying": 22087,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +105,6 @@
         }
       },
       "spark": [
-        15039,
-        14987,
-        15161,
-        14742,
         14459,
         14050,
         14000,
@@ -112,12 +148,23 @@
         19508,
         19851,
         20360,
-        21202
+        21202,
+        21508,
+        21939,
+        21875,
+        22029
       ],
       "url": "https://www.roblox.com/games/89144409092527",
-      "change1h": 6.3,
-      "change24h": 43,
+      "change1h": -2.7,
+      "change24h": 47.4,
       "updates": [
+        {
+          "ts": 1797134400,
+          "playing": 22029,
+          "before": 21195,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797093900,
           "playing": 28851,
@@ -180,13 +227,6 @@
           "before": 4070,
           "after": 3634,
           "pct": -10.7
-        },
-        {
-          "ts": 1796691600,
-          "playing": 6121,
-          "before": 5601,
-          "after": 4890,
-          "pct": -12.7
         }
       ]
     }

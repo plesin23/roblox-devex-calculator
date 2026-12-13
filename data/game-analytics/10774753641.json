@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10774753641,
-  "checked_at": "2026-12-13T02:14:01Z",
+  "checked_at": "2026-12-13T04:08:53Z",
   "chart_entry": {
     "universe_id": 10774753641,
     "name": "Silent Killer Simulator",
-    "playing": 22666,
+    "playing": 21983,
     "root_place_id": 120256203702735,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-684d7b0b56bf40d22c6eceb6421181cd/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 28
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10774753641,
+    "rootPlaceId": 120256203702735,
+    "name": "Silent Killer Simulator",
+    "description": "You're hired to assassinate specific individuals, Good Luck Agent...\n\n\nA Hitman simulation experience",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 529847425,
+      "name": "RomeX Labs",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 21870,
+    "visits": 33983273,
+    "maxPlayers": 25,
+    "created": "2026-11-05T03:24:38.555Z",
+    "updated": "2026-12-13T02:40:35.403Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 162273,
+    "canonicalUrlPath": "/games/120256203702735/Silent-Killer-Simulator",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10774753641,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-684d7b0b56bf40d22c6eceb6421181cd/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-05T03:24:38.555Z",
-      "updated": "2026-12-13T02:06:34.662Z",
-      "playing": 22773,
-      "visits": 33825811,
-      "favorites": 161562,
-      "likes": 32645,
-      "dislikes": 6459,
+      "updated": "2026-12-13T02:40:35.403Z",
+      "playing": 21818,
+      "visits": 33986214,
+      "favorites": 162284,
+      "likes": 32816,
+      "dislikes": 6483,
       "likeRatio": 83.5,
       "peak": 38110,
       "peakAt": 1796500800,
@@ -44,7 +84,7 @@
         "lowUsd": 60289,
         "highUsd": 160771,
         "monthlyRobux": 26442522,
-        "avgPlaying": 22737,
+        "avgPlaying": 22778,
         "basis": "Top Earning chart",
         "earningRank": 130,
         "tiers": {
@@ -63,10 +103,6 @@
         }
       },
       "spark": [
-        22924,
-        22620,
-        22273,
-        21678,
         20616,
         19914,
         18495,
@@ -110,18 +146,29 @@
         21697,
         22102,
         22338,
-        22652
+        22652,
+        22956,
+        22789,
+        22592,
+        22319
       ],
       "url": "https://www.roblox.com/games/120256203702735",
-      "change1h": 1.3,
-      "change24h": 2.3,
+      "change1h": -3.4,
+      "change24h": 4.4,
       "updates": [
+        {
+          "ts": 1797129000,
+          "playing": 22956,
+          "before": 22459,
+          "after": 22662,
+          "pct": 0.9
+        },
         {
           "ts": 1797117300,
           "playing": 23324,
           "before": 26622,
-          "after": 22487,
-          "pct": -15.5
+          "after": 22511,
+          "pct": -15.4
         },
         {
           "ts": 1797068700,
@@ -178,13 +225,6 @@
           "before": 26142,
           "after": 27172,
           "pct": 3.9
-        },
-        {
-          "ts": 1796589000,
-          "playing": 32862,
-          "before": 35110,
-          "after": 27895,
-          "pct": -20.5
         }
       ]
     }
