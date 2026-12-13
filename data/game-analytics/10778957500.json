@@ -1,59 +1,19 @@
 {
   "schema_version": 1,
   "universe_id": 10778957500,
-  "checked_at": "2026-12-13T04:10:29Z",
+  "checked_at": "2026-12-13T06:36:31Z",
   "chart_entry": {
     "universe_id": 10778957500,
     "name": "For Glory (Ragdoll Gladiators)",
-    "playing": 3051,
+    "playing": 2785,
     "root_place_id": 80945940470127,
-    "creator": "Performative Turtles",
-    "visits": 1161256,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-1f49c7c4394bc4c2917b561f24920ccd/150/150/Image/Png/noFilter",
-    "rank_change": 2,
+    "rank_change": 0,
     "rank": 41
   },
-  "robloxGame": {
-    "id": 10778957500,
-    "rootPlaceId": 80945940470127,
-    "name": "For Glory (Ragdoll Gladiators)",
-    "description": "Your gladiator is a ragdoll. You're in control.\n\nFind your footing, time a block and send a rival tumbling across the arena.\n\nFace Campaign bosses, stack blessings in Odyssey's roguelike runs or duel other players in PvP. Join a clan and earn Glory together.",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 653968994,
-      "name": "Performative Turtles",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 3051,
-    "visits": 1161256,
-    "maxPlayers": 20,
-    "created": "2026-11-25T05:41:19.178Z",
-    "updated": "2026-12-13T03:42:53.498Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Action",
-    "genre_l2": "",
-    "untranslated_genre_l1": "action",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 27596,
-    "canonicalUrlPath": "/games/80945940470127/For-Glory",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10778957500,
@@ -69,47 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-1f49c7c4394bc4c2917b561f24920ccd/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-25T05:41:19.178Z",
-      "updated": "2026-12-13T03:42:53.498Z",
-      "playing": 2996,
-      "visits": 1162272,
-      "favorites": 27616,
-      "likes": 10209,
-      "dislikes": 1038,
+      "updated": "2026-12-13T06:28:14.845Z",
+      "playing": 2788,
+      "visits": 1199616,
+      "favorites": 28298,
+      "likes": 10625,
+      "dislikes": 1071,
       "likeRatio": 90.8,
       "peak": 5022,
       "peakAt": 1797103800,
       "trackedSince": 1796930100,
       "estRevenue": {
-        "monthlyUsd": 24456,
-        "lowUsd": 9783,
-        "highUsd": 61141,
-        "monthlyRobux": 6435908,
-        "avgPlaying": 3543,
+        "monthlyUsd": 24512,
+        "lowUsd": 9805,
+        "highUsd": 61281,
+        "monthlyRobux": 6450606,
+        "avgPlaying": 3580,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9783,
-            "robux": 2574363,
+            "usd": 9805,
+            "robux": 2580243,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24456,
-            "robux": 6435908,
+            "usd": 24512,
+            "robux": 6450606,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61141,
-            "robux": 16089770,
+            "usd": 61281,
+            "robux": 16126516,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2556,
-        2718,
-        2547,
-        2380,
-        2342,
         2317,
         2301,
         2399,
@@ -152,18 +107,30 @@
         3077,
         3038,
         3206,
-        3097
+        3097,
+        2961,
+        2913,
+        2843,
+        2845,
+        2786
       ],
       "url": "https://www.roblox.com/games/80945940470127",
-      "change1h": -2.5,
-      "change24h": 15,
+      "change1h": -1.9,
+      "change24h": 19,
       "updates": [
+        {
+          "ts": 1797143400,
+          "playing": 2786,
+          "before": 2949,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797131700,
           "playing": 3073,
           "before": 3072,
-          "after": null,
-          "pct": null
+          "after": 2949,
+          "pct": -4
         },
         {
           "ts": 1797120000,
@@ -220,13 +187,6 @@
           "before": 918,
           "after": 714,
           "pct": -22.3
-        },
-        {
-          "ts": 1796952600,
-          "playing": 1042,
-          "before": 1185,
-          "after": 986,
-          "pct": -16.8
         }
       ]
     }
