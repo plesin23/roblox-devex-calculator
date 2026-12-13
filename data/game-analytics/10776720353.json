@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776720353,
-  "checked_at": "2026-12-13T10:53:24Z",
+  "checked_at": "2026-12-13T12:27:49Z",
   "chart_entry": {
     "universe_id": 10776720353,
     "name": "DONT SLIP",
-    "playing": 13663,
+    "playing": 16597,
     "root_place_id": 128907779901494,
     "creator": "",
     "visits": null,
@@ -29,45 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-fc8301afd9a9da1e8aa78aa5514f483c/150/150/Image/Png/noFilter",
       "maxPlayers": 22,
       "created": "2026-11-14T21:05:42.361Z",
-      "updated": "2026-12-13T02:15:59.341Z",
-      "playing": 13993,
-      "visits": 10815729,
-      "favorites": 81851,
-      "likes": 20282,
-      "dislikes": 2240,
+      "updated": "2026-12-13T12:20:26.046Z",
+      "playing": 16810,
+      "visits": 10983213,
+      "favorites": 82845,
+      "likes": 20546,
+      "dislikes": 2263,
       "likeRatio": 90.1,
       "peak": 27284,
       "peakAt": 1797098400,
       "trackedSince": 1796549400,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 19855,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 19820,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        13973,
-        15114,
-        16868,
         18694,
         19677,
         21530,
@@ -112,12 +109,22 @@
         13529,
         13614,
         13649,
-        13580
+        13580,
+        14312,
+        14863,
+        16482
       ],
       "url": "https://www.roblox.com/games/128907779901494",
-      "change1h": 2.2,
-      "change24h": 2.8,
+      "change1h": 14.6,
+      "change24h": -5.6,
       "updates": [
+        {
+          "ts": 1797164100,
+          "playing": 16482,
+          "before": 14037,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797129000,
           "playing": 19922,
@@ -180,13 +187,6 @@
           "before": 12275,
           "after": 12310,
           "pct": 0.3
-        },
-        {
-          "ts": 1796916600,
-          "playing": 11621,
-          "before": 10406,
-          "after": 12275,
-          "pct": 18
         }
       ]
     }

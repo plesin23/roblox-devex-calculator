@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776973448,
-  "checked_at": "2026-12-13T10:53:35Z",
+  "checked_at": "2026-12-13T12:28:00Z",
   "chart_entry": {
     "universe_id": 10776973448,
     "name": "Burn Every Pixel 🔥",
-    "playing": 11713,
+    "playing": 13118,
     "root_place_id": 80334177393114,
     "creator": "",
     "visits": null,
@@ -29,43 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-73884da73f6a65ec2849fae367c6c248/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-15T19:40:39.729Z",
-      "updated": "2026-12-13T10:45:50.524Z",
-      "playing": 11695,
-      "visits": 5016741,
-      "favorites": 32594,
-      "likes": 18661,
-      "dislikes": 1304,
+      "updated": "2026-12-13T12:22:16.259Z",
+      "playing": 13195,
+      "visits": 5079514,
+      "favorites": 32849,
+      "likes": 18860,
+      "dislikes": 1316,
       "likeRatio": 93.5,
       "peak": 20723,
       "peakAt": 1797102000,
       "trackedSince": 1796254200,
       "estRevenue": {
-        "monthlyUsd": 49147,
-        "lowUsd": 29488,
-        "highUsd": 78635,
-        "monthlyRobux": 12933437,
-        "avgPlaying": 15612,
+        "monthlyUsd": 48935,
+        "lowUsd": 29361,
+        "highUsd": 78296,
+        "monthlyRobux": 12877659,
+        "avgPlaying": 15511,
         "basis": "Top Earning chart",
-        "earningRank": 251,
+        "earningRank": 252,
         "tiers": {
           "low": {
-            "usd": 29488,
-            "robux": 7760062
+            "usd": 29361,
+            "robux": 7726595
           },
           "typical": {
-            "usd": 49147,
-            "robux": 12933437
+            "usd": 48935,
+            "robux": 12877659
           },
           "high": {
-            "usd": 78635,
-            "robux": 20693500
+            "usd": 78296,
+            "robux": 20604254
           }
         }
       },
       "spark": [
-        13162,
-        13929,
-        14434,
         15379,
         15854,
         16599,
@@ -110,12 +107,22 @@
         11269,
         11359,
         11580,
-        11656
+        11656,
+        12158,
+        12621,
+        12920
       ],
       "url": "https://www.roblox.com/games/80334177393114",
-      "change1h": 2.5,
-      "change24h": -10.4,
+      "change1h": 5.9,
+      "change24h": -11.6,
       "updates": [
+        {
+          "ts": 1797159600,
+          "playing": 11989,
+          "before": 11369,
+          "after": 12677,
+          "pct": 11.5
+        },
         {
           "ts": 1797109200,
           "playing": 19626,
@@ -178,13 +185,6 @@
           "before": 11314,
           "after": 10226,
           "pct": -9.6
-        },
-        {
-          "ts": 1796915700,
-          "playing": 11906,
-          "before": 11510,
-          "after": 12433,
-          "pct": 8
         }
       ]
     }
@@ -441,6 +441,48 @@
       "displayIconImageAssetId": 128269284722331,
       "created": "2026-11-22T19:55:02.338Z",
       "updated": "2026-11-26T14:01:42.663Z"
+    },
+    {
+      "id": 2122169434,
+      "productId": 3744880023,
+      "name": "OBLIVION",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 703846173,
+        "name": "StudioMade",
+        "deprecatedId": 12005301883
+      },
+      "displayName": "OBLIVION",
+      "displayDescription": "Ability: darkness gathers around you, then a silent black wave rolls out. Every pixel it touches turns into a shadow and crumbles away into nothing. Works on all your saves.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-13T11:16:09.757Z",
+      "updated": "2026-12-13T11:16:09.757Z"
+    },
+    {
+      "id": 2121485631,
+      "productId": 3744879970,
+      "name": "BLACK HOLE",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 703846173,
+        "name": "StudioMade",
+        "deprecatedId": 12005301883
+      },
+      "displayName": "BLACK HOLE",
+      "displayDescription": "Ability: throw a black hole onto the pixels. It grows, spins a ring of fire around itself and pulls in every pixel near it, then collapses with a bang. Works on all your saves.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-13T11:16:02.654Z",
+      "updated": "2026-12-13T11:16:02.654Z"
     },
     {
       "id": 2121826447,
@@ -718,6 +760,48 @@
         "displayIconImageAssetId": 128269284722331,
         "created": "2026-11-22T19:55:02.338Z",
         "updated": "2026-11-26T14:01:42.663Z"
+      },
+      {
+        "id": 2122169434,
+        "productId": 3744880023,
+        "name": "OBLIVION",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 703846173,
+          "name": "StudioMade",
+          "deprecatedId": 12005301883
+        },
+        "displayName": "OBLIVION",
+        "displayDescription": "Ability: darkness gathers around you, then a silent black wave rolls out. Every pixel it touches turns into a shadow and crumbles away into nothing. Works on all your saves.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-13T11:16:09.757Z",
+        "updated": "2026-12-13T11:16:09.757Z"
+      },
+      {
+        "id": 2121485631,
+        "productId": 3744879970,
+        "name": "BLACK HOLE",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 703846173,
+          "name": "StudioMade",
+          "deprecatedId": 12005301883
+        },
+        "displayName": "BLACK HOLE",
+        "displayDescription": "Ability: throw a black hole onto the pixels. It grows, spins a ring of fire around itself and pulls in every pixel near it, then collapses with a bang. Works on all your saves.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-13T11:16:02.654Z",
+        "updated": "2026-12-13T11:16:02.654Z"
       },
       {
         "id": 2121826447,
