@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776973448,
-  "checked_at": "2026-12-13T18:22:19Z",
+  "checked_at": "2026-12-13T19:45:52Z",
   "chart_entry": {
     "universe_id": 10776973448,
     "name": "Burn Every Pixel 🔥",
-    "playing": 17466,
+    "playing": 16783,
     "root_place_id": 80334177393114,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-11-15T19:40:39.729Z",
       "updated": "2026-12-13T12:42:24.797Z",
-      "playing": 17429,
-      "visits": 5375392,
-      "favorites": 34195,
-      "likes": 19714,
-      "dislikes": 1356,
+      "playing": 16749,
+      "visits": 5449039,
+      "favorites": 34578,
+      "likes": 19976,
+      "dislikes": 1375,
       "likeRatio": 93.6,
       "peak": 20723,
       "peakAt": 1797102000,
@@ -44,7 +44,7 @@
         "lowUsd": 29361,
         "highUsd": 78296,
         "monthlyRobux": 12877659,
-        "avgPlaying": 14954,
+        "avgPlaying": 14757,
         "basis": "Top Earning chart",
         "earningRank": 252,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        20609,
-        20429,
-        20589,
         20323,
         20028,
         19427,
@@ -110,11 +107,14 @@
         17384,
         17432,
         17623,
-        17536
+        17536,
+        17608,
+        17154,
+        16749
       ],
       "url": "https://www.roblox.com/games/80334177393114",
-      "change1h": 0,
-      "change24h": -14.6,
+      "change1h": -4.9,
+      "change24h": -18.7,
       "updates": [
         {
           "ts": 1797159600,
@@ -296,6 +296,27 @@
       "updated": "2026-11-21T19:45:50.303Z"
     },
     {
+      "id": 2093459134,
+      "productId": 3734172779,
+      "name": "Chronoshift",
+      "isForSale": true,
+      "price": 40,
+      "userBasePriceInRobux": 40,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 703846173,
+        "name": "StudioMade",
+        "deprecatedId": 12005301883
+      },
+      "displayName": "Chronoshift",
+      "displayDescription": "Bend time: the world slows down while you move 25% faster for 20 seconds, leaving neon afterimages behind you.",
+      "displayIconImageAssetId": 106577884084640,
+      "created": "2026-11-21T15:49:50.654Z",
+      "updated": "2026-11-25T08:46:30.066Z"
+    },
+    {
       "id": 2111395153,
       "productId": 3739714965,
       "name": "FULL POWER PUNCH",
@@ -338,12 +359,12 @@
       "updated": "2026-11-21T19:45:51.45Z"
     },
     {
-      "id": 2093459134,
-      "productId": 3734172779,
-      "name": "Chronoshift",
+      "id": 2094468394,
+      "productId": 3734834940,
+      "name": "Hacker Virus",
       "isForSale": true,
-      "price": 40,
-      "userBasePriceInRobux": 40,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -352,11 +373,11 @@
         "name": "StudioMade",
         "deprecatedId": 12005301883
       },
-      "displayName": "Chronoshift",
-      "displayDescription": "Bend time: the world slows down while you move 25% faster for 20 seconds, leaving neon afterimages behind you.",
-      "displayIconImageAssetId": 106577884084640,
-      "created": "2026-11-21T15:49:50.654Z",
-      "updated": "2026-11-25T08:46:30.066Z"
+      "displayName": "Hacker Virus",
+      "displayDescription": "Unleash a hacker virus: for 20 seconds it devours every pixel around you in a storm of flying 0s and 1s.",
+      "displayIconImageAssetId": 122635431582234,
+      "created": "2026-11-22T19:54:51.629Z",
+      "updated": "2026-11-22T19:54:51.629Z"
     },
     {
       "id": 2096403106,
@@ -378,27 +399,6 @@
       "displayIconImageAssetId": 124162168511047,
       "created": "2026-11-21T15:49:52.437Z",
       "updated": "2026-11-26T13:58:13.966Z"
-    },
-    {
-      "id": 2094468394,
-      "productId": 3734834940,
-      "name": "Hacker Virus",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 703846173,
-        "name": "StudioMade",
-        "deprecatedId": 12005301883
-      },
-      "displayName": "Hacker Virus",
-      "displayDescription": "Unleash a hacker virus: for 20 seconds it devours every pixel around you in a storm of flying 0s and 1s.",
-      "displayIconImageAssetId": 122635431582234,
-      "created": "2026-11-22T19:54:51.629Z",
-      "updated": "2026-11-22T19:54:51.629Z"
     },
     {
       "id": 2092764782,
@@ -615,6 +615,27 @@
         "updated": "2026-11-21T19:45:50.303Z"
       },
       {
+        "id": 2093459134,
+        "productId": 3734172779,
+        "name": "Chronoshift",
+        "isForSale": true,
+        "price": 40,
+        "userBasePriceInRobux": 40,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 703846173,
+          "name": "StudioMade",
+          "deprecatedId": 12005301883
+        },
+        "displayName": "Chronoshift",
+        "displayDescription": "Bend time: the world slows down while you move 25% faster for 20 seconds, leaving neon afterimages behind you.",
+        "displayIconImageAssetId": 106577884084640,
+        "created": "2026-11-21T15:49:50.654Z",
+        "updated": "2026-11-25T08:46:30.066Z"
+      },
+      {
         "id": 2111395153,
         "productId": 3739714965,
         "name": "FULL POWER PUNCH",
@@ -657,12 +678,12 @@
         "updated": "2026-11-21T19:45:51.45Z"
       },
       {
-        "id": 2093459134,
-        "productId": 3734172779,
-        "name": "Chronoshift",
+        "id": 2094468394,
+        "productId": 3734834940,
+        "name": "Hacker Virus",
         "isForSale": true,
-        "price": 40,
-        "userBasePriceInRobux": 40,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -671,11 +692,11 @@
           "name": "StudioMade",
           "deprecatedId": 12005301883
         },
-        "displayName": "Chronoshift",
-        "displayDescription": "Bend time: the world slows down while you move 25% faster for 20 seconds, leaving neon afterimages behind you.",
-        "displayIconImageAssetId": 106577884084640,
-        "created": "2026-11-21T15:49:50.654Z",
-        "updated": "2026-11-25T08:46:30.066Z"
+        "displayName": "Hacker Virus",
+        "displayDescription": "Unleash a hacker virus: for 20 seconds it devours every pixel around you in a storm of flying 0s and 1s.",
+        "displayIconImageAssetId": 122635431582234,
+        "created": "2026-11-22T19:54:51.629Z",
+        "updated": "2026-11-22T19:54:51.629Z"
       },
       {
         "id": 2096403106,
@@ -697,27 +718,6 @@
         "displayIconImageAssetId": 124162168511047,
         "created": "2026-11-21T15:49:52.437Z",
         "updated": "2026-11-26T13:58:13.966Z"
-      },
-      {
-        "id": 2094468394,
-        "productId": 3734834940,
-        "name": "Hacker Virus",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 703846173,
-          "name": "StudioMade",
-          "deprecatedId": 12005301883
-        },
-        "displayName": "Hacker Virus",
-        "displayDescription": "Unleash a hacker virus: for 20 seconds it devours every pixel around you in a storm of flying 0s and 1s.",
-        "displayIconImageAssetId": 122635431582234,
-        "created": "2026-11-22T19:54:51.629Z",
-        "updated": "2026-11-22T19:54:51.629Z"
       },
       {
         "id": 2092764782,

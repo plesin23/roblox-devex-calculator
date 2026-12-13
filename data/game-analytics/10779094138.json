@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779094138,
-  "checked_at": "2026-12-13T18:23:18Z",
+  "checked_at": "2026-12-13T19:46:54Z",
   "chart_entry": {
     "universe_id": 10779094138,
     "name": "[VEHICLES] Ragdoll Restaurant",
-    "playing": 16678,
+    "playing": 15874,
     "root_place_id": 124397259633893,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 1,
       "created": "2026-11-26T01:10:01.688Z",
       "updated": "2026-12-12T07:40:36.354Z",
-      "playing": 16777,
-      "visits": 3753399,
-      "favorites": 18132,
-      "likes": 3477,
-      "dislikes": 506,
-      "likeRatio": 87.3,
+      "playing": 15898,
+      "visits": 3854765,
+      "favorites": 18652,
+      "likes": 3598,
+      "dislikes": 517,
+      "likeRatio": 87.4,
       "peak": 17833,
       "peakAt": 1797097500,
       "trackedSince": 1796729400,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 13721,
+        "avgPlaying": 13657,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        17749,
-        17472,
-        17423,
         17035,
         16401,
         15559,
@@ -112,11 +109,14 @@
         16338,
         16551,
         16912,
-        16613
+        16613,
+        16842,
+        16206,
+        15898
       ],
       "url": "https://www.roblox.com/games/124397259633893",
-      "change1h": 0.4,
-      "change24h": -2.4,
+      "change1h": -5.6,
+      "change24h": -8.8,
       "updates": [
         {
           "ts": 1797061500,
@@ -143,6 +143,48 @@
     }
   },
   "passes": [
+    {
+      "id": 2099016181,
+      "productId": 3736385714,
+      "name": "Admin Panel",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "Admin Panel",
+      "displayDescription": "One-tap commands: Ragdoll All, Launch All, Explode All, Stop Time, Zero-G, Freeze All, Spawn NPCs, Giant / Tiny NPCs, Big Heads, Slippery Floors, plus every world slider.",
+      "displayIconImageAssetId": 106008811782309,
+      "created": "2026-11-26T04:35:41.873Z",
+      "updated": "2026-12-03T10:40:21.296Z"
+    },
+    {
+      "id": 2101697517,
+      "productId": 3736427339,
+      "name": "Everything Pass",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "Everything Pass",
+      "displayDescription": "Every game pass, every OP power and every Robux weapon, now and in the future.",
+      "displayIconImageAssetId": 102400766741619,
+      "created": "2026-11-26T06:26:48.615Z",
+      "updated": "2026-12-03T10:38:44.485Z"
+    },
     {
       "id": 2108942343,
       "productId": 3740611442,
@@ -207,27 +249,6 @@
       "updated": "2026-12-01T05:24:55.229Z"
     },
     {
-      "id": 2099016181,
-      "productId": 3736385714,
-      "name": "Admin Panel",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "Admin Panel",
-      "displayDescription": "One-tap commands: Ragdoll All, Launch All, Explode All, Stop Time, Zero-G, Freeze All, Spawn NPCs, Giant / Tiny NPCs, Big Heads, Slippery Floors, plus every world slider.",
-      "displayIconImageAssetId": 106008811782309,
-      "created": "2026-11-26T04:35:41.873Z",
-      "updated": "2026-12-03T10:40:21.296Z"
-    },
-    {
       "id": 2118067242,
       "productId": 3742645385,
       "name": "Tank",
@@ -247,90 +268,6 @@
       "displayIconImageAssetId": 138762828678998,
       "created": "2026-12-10T19:11:12.847Z",
       "updated": "2026-12-10T19:11:12.847Z"
-    },
-    {
-      "id": 2101697517,
-      "productId": 3736427339,
-      "name": "Everything Pass",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "Everything Pass",
-      "displayDescription": "Every game pass, every OP power and every Robux weapon, now and in the future.",
-      "displayIconImageAssetId": 102400766741619,
-      "created": "2026-11-26T06:26:48.615Z",
-      "updated": "2026-12-03T10:38:44.485Z"
-    },
-    {
-      "id": 2117647201,
-      "productId": 3742645333,
-      "name": "Plane",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "Plane",
-      "displayDescription": "Take off, fly over the town, land.",
-      "displayIconImageAssetId": 80502008568823,
-      "created": "2026-12-10T19:11:05.874Z",
-      "updated": "2026-12-10T19:11:05.874Z"
-    },
-    {
-      "id": 2108397126,
-      "productId": 3740611439,
-      "name": "Portal Gun",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "Portal Gun",
-      "displayDescription": "Left and right click make two portals. Throw stuff through.",
-      "displayIconImageAssetId": 108050828048215,
-      "created": "2026-12-06T10:34:31.054Z",
-      "updated": "2026-12-06T10:34:31.054Z"
-    },
-    {
-      "id": 2108841088,
-      "productId": 3740611436,
-      "name": "Gravity Hammer",
-      "isForSale": true,
-      "price": 89,
-      "userBasePriceInRobux": 89,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "Gravity Hammer",
-      "displayDescription": "Hold to charge a ground slam that launches everything.",
-      "displayIconImageAssetId": 135114447967526,
-      "created": "2026-12-06T10:34:30.059Z",
-      "updated": "2026-12-06T10:34:30.059Z"
     },
     {
       "id": 2108367006,
@@ -354,30 +291,9 @@
       "updated": "2026-12-06T10:34:29.104Z"
     },
     {
-      "id": 2105274531,
-      "productId": 3739059133,
-      "name": "Dummy Studio",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "Dummy Studio",
-      "displayDescription": "Every dummy option: giant & tiny, gold / neon / glass / ice, confetti & glitter, death sounds, crown & halo. 10 preset slots and 40 dummies at once.",
-      "displayIconImageAssetId": 84242214935577,
-      "created": "2026-12-03T13:23:02.842Z",
-      "updated": "2026-12-03T13:23:02.842Z"
-    },
-    {
-      "id": 2111351014,
-      "productId": 3740611429,
-      "name": "Ragdoll Puppeteer",
+      "id": 2117647201,
+      "productId": 3742645333,
+      "name": "Plane",
       "isForSale": true,
       "price": 49,
       "userBasePriceInRobux": 49,
@@ -389,32 +305,11 @@
         "name": "• DELTA •",
         "deprecatedId": 7211996478
       },
-      "displayName": "Ragdoll Puppeteer",
-      "displayDescription": "Grab a body on strings. Whip your aim to make it dance.",
-      "displayIconImageAssetId": 112041731891956,
-      "created": "2026-12-06T10:34:26.197Z",
-      "updated": "2026-12-06T10:34:26.197Z"
-    },
-    {
-      "id": 2098626211,
-      "productId": 3736385778,
-      "name": "Flight & Speed",
-      "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "Flight & Speed",
-      "displayDescription": "Fly anywhere (G), 2x run speed and moon jump, forever.",
-      "displayIconImageAssetId": 135905331541005,
-      "created": "2026-11-26T04:35:49.976Z",
-      "updated": "2026-12-03T10:40:21.894Z"
+      "displayName": "Plane",
+      "displayDescription": "Take off, fly over the town, land.",
+      "displayIconImageAssetId": 80502008568823,
+      "created": "2026-12-10T19:11:05.874Z",
+      "updated": "2026-12-10T19:11:05.874Z"
     },
     {
       "id": 2109958821,
@@ -436,6 +331,48 @@
       "displayIconImageAssetId": 104262333000073,
       "created": "2026-12-03T13:23:05.003Z",
       "updated": "2026-12-03T13:23:05.003Z"
+    },
+    {
+      "id": 2109014254,
+      "productId": 3740611446,
+      "name": "Dummy Disguise",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "Dummy Disguise",
+      "displayDescription": "Dress dummies as any player, a username or your own avatar, plus outfit presets.",
+      "displayIconImageAssetId": 123447909451279,
+      "created": "2026-12-06T10:34:32.801Z",
+      "updated": "2026-12-06T10:34:32.801Z"
+    },
+    {
+      "id": 2108397126,
+      "productId": 3740611439,
+      "name": "Portal Gun",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "Portal Gun",
+      "displayDescription": "Left and right click make two portals. Throw stuff through.",
+      "displayIconImageAssetId": 108050828048215,
+      "created": "2026-12-06T10:34:31.054Z",
+      "updated": "2026-12-06T10:34:31.054Z"
     },
     {
       "id": 2100270147,
@@ -480,12 +417,12 @@
       "updated": "2026-12-03T13:22:43.792Z"
     },
     {
-      "id": 2109014254,
-      "productId": 3740611446,
-      "name": "Dummy Disguise",
+      "id": 2108841088,
+      "productId": 3740611436,
+      "name": "Gravity Hammer",
       "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
+      "price": 89,
+      "userBasePriceInRobux": 89,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -494,19 +431,19 @@
         "name": "• DELTA •",
         "deprecatedId": 7211996478
       },
-      "displayName": "Dummy Disguise",
-      "displayDescription": "Dress dummies as any player, a username or your own avatar, plus outfit presets.",
-      "displayIconImageAssetId": 123447909451279,
-      "created": "2026-12-06T10:34:32.801Z",
-      "updated": "2026-12-06T10:34:32.801Z"
+      "displayName": "Gravity Hammer",
+      "displayDescription": "Hold to charge a ground slam that launches everything.",
+      "displayIconImageAssetId": 135114447967526,
+      "created": "2026-12-06T10:34:30.059Z",
+      "updated": "2026-12-06T10:34:30.059Z"
     },
     {
-      "id": 2108247047,
-      "productId": 3740611431,
-      "name": "Orbital Burger Strike",
+      "id": 2105274531,
+      "productId": 3739059133,
+      "name": "Dummy Studio",
       "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -515,32 +452,11 @@
         "name": "• DELTA •",
         "deprecatedId": 7211996478
       },
-      "displayName": "Orbital Burger Strike",
-      "displayDescription": "Mark a spot. Two seconds later, a giant burger lands.",
-      "displayIconImageAssetId": 111572900827991,
-      "created": "2026-12-06T10:34:28.093Z",
-      "updated": "2026-12-06T10:34:28.093Z"
-    },
-    {
-      "id": 2107500093,
-      "productId": 3739059137,
-      "name": "Dummy Crowds",
-      "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "Dummy Crowds",
-      "displayDescription": "Spawn up to 40 dummies at once (free: 12), 20 per click.",
-      "displayIconImageAssetId": 112475241938653,
-      "created": "2026-12-03T13:23:03.855Z",
-      "updated": "2026-12-03T13:23:03.855Z"
+      "displayName": "Dummy Studio",
+      "displayDescription": "Every dummy option: giant & tiny, gold / neon / glass / ice, confetti & glitter, death sounds, crown & halo. 10 preset slots and 40 dummies at once.",
+      "displayIconImageAssetId": 84242214935577,
+      "created": "2026-12-03T13:23:02.842Z",
+      "updated": "2026-12-03T13:23:02.842Z"
     },
     {
       "id": 2102021336,
@@ -585,6 +501,132 @@
       "updated": "2026-12-06T10:34:58.203Z"
     },
     {
+      "id": 2111351014,
+      "productId": 3740611429,
+      "name": "Ragdoll Puppeteer",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "Ragdoll Puppeteer",
+      "displayDescription": "Grab a body on strings. Whip your aim to make it dance.",
+      "displayIconImageAssetId": 112041731891956,
+      "created": "2026-12-06T10:34:26.197Z",
+      "updated": "2026-12-06T10:34:26.197Z"
+    },
+    {
+      "id": 2098626211,
+      "productId": 3736385778,
+      "name": "Flight & Speed",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "Flight & Speed",
+      "displayDescription": "Fly anywhere (G), 2x run speed and moon jump, forever.",
+      "displayIconImageAssetId": 135905331541005,
+      "created": "2026-11-26T04:35:49.976Z",
+      "updated": "2026-12-03T10:40:21.894Z"
+    },
+    {
+      "id": 2109077164,
+      "productId": 3739059040,
+      "name": "One Punch",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "One Punch",
+      "displayDescription": "Every punch launches them flying. Hold a punch to blast a shockwave that ragdolls everyone around you.",
+      "displayIconImageAssetId": 112439534857527,
+      "created": "2026-12-03T13:22:44.867Z",
+      "updated": "2026-12-03T13:22:44.867Z"
+    },
+    {
+      "id": 2108247047,
+      "productId": 3740611431,
+      "name": "Orbital Burger Strike",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "Orbital Burger Strike",
+      "displayDescription": "Mark a spot. Two seconds later, a giant burger lands.",
+      "displayIconImageAssetId": 111572900827991,
+      "created": "2026-12-06T10:34:28.093Z",
+      "updated": "2026-12-06T10:34:28.093Z"
+    },
+    {
+      "id": 2107500093,
+      "productId": 3739059137,
+      "name": "Dummy Crowds",
+      "isForSale": true,
+      "price": 25,
+      "userBasePriceInRobux": 25,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "Dummy Crowds",
+      "displayDescription": "Spawn up to 40 dummies at once (free: 12), 20 per click.",
+      "displayIconImageAssetId": 112475241938653,
+      "created": "2026-12-03T13:23:03.855Z",
+      "updated": "2026-12-03T13:23:03.855Z"
+    },
+    {
+      "id": 2107943982,
+      "productId": 3739058887,
+      "name": "All Guns",
+      "isForSale": true,
+      "price": 29,
+      "userBasePriceInRobux": 29,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "All Guns",
+      "displayDescription": "Unlocks every gun and bow on the unlock track now, and every new one we add.",
+      "displayIconImageAssetId": 88258193242054,
+      "created": "2026-12-03T13:22:18.508Z",
+      "updated": "2026-12-03T13:22:18.508Z"
+    },
+    {
       "id": 2100798082,
       "productId": 3736385841,
       "name": "Knockout Gas",
@@ -604,6 +646,27 @@
       "displayIconImageAssetId": 85888859329493,
       "created": "2026-11-26T04:35:57.702Z",
       "updated": "2026-12-07T17:04:38.774Z"
+    },
+    {
+      "id": 2108921190,
+      "productId": 3739059122,
+      "name": "Super Strength",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34797797,
+        "name": "• DELTA •",
+        "deprecatedId": 7211996478
+      },
+      "displayName": "Super Strength",
+      "displayDescription": "4x throws, 3x grab strength and 4x Tractor Tongs power, always on.",
+      "displayIconImageAssetId": 126514861269863,
+      "created": "2026-12-03T13:23:00.749Z",
+      "updated": "2026-12-03T13:23:00.749Z"
     },
     {
       "id": 2109961866,
@@ -648,12 +711,12 @@
       "updated": "2026-12-03T13:22:45.832Z"
     },
     {
-      "id": 2109077164,
-      "productId": 3739059040,
-      "name": "One Punch",
+      "id": 2107578139,
+      "productId": 3739059025,
+      "name": "All Melee & Throwing",
       "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
+      "price": 25,
+      "userBasePriceInRobux": 25,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -662,53 +725,11 @@
         "name": "• DELTA •",
         "deprecatedId": 7211996478
       },
-      "displayName": "One Punch",
-      "displayDescription": "Every punch launches them flying. Hold a punch to blast a shockwave that ragdolls everyone around you.",
-      "displayIconImageAssetId": 112439534857527,
-      "created": "2026-12-03T13:22:44.867Z",
-      "updated": "2026-12-03T13:22:44.867Z"
-    },
-    {
-      "id": 2107943982,
-      "productId": 3739058887,
-      "name": "All Guns",
-      "isForSale": true,
-      "price": 29,
-      "userBasePriceInRobux": 29,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "All Guns",
-      "displayDescription": "Unlocks every gun and bow on the unlock track now, and every new one we add.",
-      "displayIconImageAssetId": 88258193242054,
-      "created": "2026-12-03T13:22:18.508Z",
-      "updated": "2026-12-03T13:22:18.508Z"
-    },
-    {
-      "id": 2108921190,
-      "productId": 3739059122,
-      "name": "Super Strength",
-      "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "Super Strength",
-      "displayDescription": "4x throws, 3x grab strength and 4x Tractor Tongs power, always on.",
-      "displayIconImageAssetId": 126514861269863,
-      "created": "2026-12-03T13:23:00.749Z",
-      "updated": "2026-12-03T13:23:00.749Z"
+      "displayName": "All Melee & Throwing",
+      "displayDescription": "Unlocks every melee and throwing weapon on the unlock track now, and every new one we add.",
+      "displayIconImageAssetId": 96615736681630,
+      "created": "2026-12-03T13:22:42.808Z",
+      "updated": "2026-12-03T13:22:42.808Z"
     },
     {
       "id": 2098362199,
@@ -730,27 +751,6 @@
       "displayIconImageAssetId": 127297265870210,
       "created": "2026-11-26T04:35:48.108Z",
       "updated": "2026-12-01T05:24:56.79Z"
-    },
-    {
-      "id": 2107578139,
-      "productId": 3739059025,
-      "name": "All Melee & Throwing",
-      "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34797797,
-        "name": "• DELTA •",
-        "deprecatedId": 7211996478
-      },
-      "displayName": "All Melee & Throwing",
-      "displayDescription": "Unlocks every melee and throwing weapon on the unlock track now, and every new one we add.",
-      "displayIconImageAssetId": 96615736681630,
-      "created": "2026-12-03T13:22:42.808Z",
-      "updated": "2026-12-03T13:22:42.808Z"
     },
     {
       "id": 2109239052,
@@ -883,6 +883,48 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2099016181,
+        "productId": 3736385714,
+        "name": "Admin Panel",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "Admin Panel",
+        "displayDescription": "One-tap commands: Ragdoll All, Launch All, Explode All, Stop Time, Zero-G, Freeze All, Spawn NPCs, Giant / Tiny NPCs, Big Heads, Slippery Floors, plus every world slider.",
+        "displayIconImageAssetId": 106008811782309,
+        "created": "2026-11-26T04:35:41.873Z",
+        "updated": "2026-12-03T10:40:21.296Z"
+      },
+      {
+        "id": 2101697517,
+        "productId": 3736427339,
+        "name": "Everything Pass",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "Everything Pass",
+        "displayDescription": "Every game pass, every OP power and every Robux weapon, now and in the future.",
+        "displayIconImageAssetId": 102400766741619,
+        "created": "2026-11-26T06:26:48.615Z",
+        "updated": "2026-12-03T10:38:44.485Z"
+      },
+      {
         "id": 2108942343,
         "productId": 3740611442,
         "name": "Limitless",
@@ -946,27 +988,6 @@
         "updated": "2026-12-01T05:24:55.229Z"
       },
       {
-        "id": 2099016181,
-        "productId": 3736385714,
-        "name": "Admin Panel",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "Admin Panel",
-        "displayDescription": "One-tap commands: Ragdoll All, Launch All, Explode All, Stop Time, Zero-G, Freeze All, Spawn NPCs, Giant / Tiny NPCs, Big Heads, Slippery Floors, plus every world slider.",
-        "displayIconImageAssetId": 106008811782309,
-        "created": "2026-11-26T04:35:41.873Z",
-        "updated": "2026-12-03T10:40:21.296Z"
-      },
-      {
         "id": 2118067242,
         "productId": 3742645385,
         "name": "Tank",
@@ -986,90 +1007,6 @@
         "displayIconImageAssetId": 138762828678998,
         "created": "2026-12-10T19:11:12.847Z",
         "updated": "2026-12-10T19:11:12.847Z"
-      },
-      {
-        "id": 2101697517,
-        "productId": 3736427339,
-        "name": "Everything Pass",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "Everything Pass",
-        "displayDescription": "Every game pass, every OP power and every Robux weapon, now and in the future.",
-        "displayIconImageAssetId": 102400766741619,
-        "created": "2026-11-26T06:26:48.615Z",
-        "updated": "2026-12-03T10:38:44.485Z"
-      },
-      {
-        "id": 2117647201,
-        "productId": 3742645333,
-        "name": "Plane",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "Plane",
-        "displayDescription": "Take off, fly over the town, land.",
-        "displayIconImageAssetId": 80502008568823,
-        "created": "2026-12-10T19:11:05.874Z",
-        "updated": "2026-12-10T19:11:05.874Z"
-      },
-      {
-        "id": 2108397126,
-        "productId": 3740611439,
-        "name": "Portal Gun",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "Portal Gun",
-        "displayDescription": "Left and right click make two portals. Throw stuff through.",
-        "displayIconImageAssetId": 108050828048215,
-        "created": "2026-12-06T10:34:31.054Z",
-        "updated": "2026-12-06T10:34:31.054Z"
-      },
-      {
-        "id": 2108841088,
-        "productId": 3740611436,
-        "name": "Gravity Hammer",
-        "isForSale": true,
-        "price": 89,
-        "userBasePriceInRobux": 89,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "Gravity Hammer",
-        "displayDescription": "Hold to charge a ground slam that launches everything.",
-        "displayIconImageAssetId": 135114447967526,
-        "created": "2026-12-06T10:34:30.059Z",
-        "updated": "2026-12-06T10:34:30.059Z"
       },
       {
         "id": 2108367006,
@@ -1093,30 +1030,9 @@
         "updated": "2026-12-06T10:34:29.104Z"
       },
       {
-        "id": 2105274531,
-        "productId": 3739059133,
-        "name": "Dummy Studio",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "Dummy Studio",
-        "displayDescription": "Every dummy option: giant & tiny, gold / neon / glass / ice, confetti & glitter, death sounds, crown & halo. 10 preset slots and 40 dummies at once.",
-        "displayIconImageAssetId": 84242214935577,
-        "created": "2026-12-03T13:23:02.842Z",
-        "updated": "2026-12-03T13:23:02.842Z"
-      },
-      {
-        "id": 2111351014,
-        "productId": 3740611429,
-        "name": "Ragdoll Puppeteer",
+        "id": 2117647201,
+        "productId": 3742645333,
+        "name": "Plane",
         "isForSale": true,
         "price": 49,
         "userBasePriceInRobux": 49,
@@ -1128,32 +1044,11 @@
           "name": "• DELTA •",
           "deprecatedId": 7211996478
         },
-        "displayName": "Ragdoll Puppeteer",
-        "displayDescription": "Grab a body on strings. Whip your aim to make it dance.",
-        "displayIconImageAssetId": 112041731891956,
-        "created": "2026-12-06T10:34:26.197Z",
-        "updated": "2026-12-06T10:34:26.197Z"
-      },
-      {
-        "id": 2098626211,
-        "productId": 3736385778,
-        "name": "Flight & Speed",
-        "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "Flight & Speed",
-        "displayDescription": "Fly anywhere (G), 2x run speed and moon jump, forever.",
-        "displayIconImageAssetId": 135905331541005,
-        "created": "2026-11-26T04:35:49.976Z",
-        "updated": "2026-12-03T10:40:21.894Z"
+        "displayName": "Plane",
+        "displayDescription": "Take off, fly over the town, land.",
+        "displayIconImageAssetId": 80502008568823,
+        "created": "2026-12-10T19:11:05.874Z",
+        "updated": "2026-12-10T19:11:05.874Z"
       },
       {
         "id": 2109958821,
@@ -1175,6 +1070,48 @@
         "displayIconImageAssetId": 104262333000073,
         "created": "2026-12-03T13:23:05.003Z",
         "updated": "2026-12-03T13:23:05.003Z"
+      },
+      {
+        "id": 2109014254,
+        "productId": 3740611446,
+        "name": "Dummy Disguise",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "Dummy Disguise",
+        "displayDescription": "Dress dummies as any player, a username or your own avatar, plus outfit presets.",
+        "displayIconImageAssetId": 123447909451279,
+        "created": "2026-12-06T10:34:32.801Z",
+        "updated": "2026-12-06T10:34:32.801Z"
+      },
+      {
+        "id": 2108397126,
+        "productId": 3740611439,
+        "name": "Portal Gun",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "Portal Gun",
+        "displayDescription": "Left and right click make two portals. Throw stuff through.",
+        "displayIconImageAssetId": 108050828048215,
+        "created": "2026-12-06T10:34:31.054Z",
+        "updated": "2026-12-06T10:34:31.054Z"
       },
       {
         "id": 2100270147,
@@ -1219,12 +1156,12 @@
         "updated": "2026-12-03T13:22:43.792Z"
       },
       {
-        "id": 2109014254,
-        "productId": 3740611446,
-        "name": "Dummy Disguise",
+        "id": 2108841088,
+        "productId": 3740611436,
+        "name": "Gravity Hammer",
         "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
+        "price": 89,
+        "userBasePriceInRobux": 89,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1233,19 +1170,19 @@
           "name": "• DELTA •",
           "deprecatedId": 7211996478
         },
-        "displayName": "Dummy Disguise",
-        "displayDescription": "Dress dummies as any player, a username or your own avatar, plus outfit presets.",
-        "displayIconImageAssetId": 123447909451279,
-        "created": "2026-12-06T10:34:32.801Z",
-        "updated": "2026-12-06T10:34:32.801Z"
+        "displayName": "Gravity Hammer",
+        "displayDescription": "Hold to charge a ground slam that launches everything.",
+        "displayIconImageAssetId": 135114447967526,
+        "created": "2026-12-06T10:34:30.059Z",
+        "updated": "2026-12-06T10:34:30.059Z"
       },
       {
-        "id": 2108247047,
-        "productId": 3740611431,
-        "name": "Orbital Burger Strike",
+        "id": 2105274531,
+        "productId": 3739059133,
+        "name": "Dummy Studio",
         "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1254,32 +1191,11 @@
           "name": "• DELTA •",
           "deprecatedId": 7211996478
         },
-        "displayName": "Orbital Burger Strike",
-        "displayDescription": "Mark a spot. Two seconds later, a giant burger lands.",
-        "displayIconImageAssetId": 111572900827991,
-        "created": "2026-12-06T10:34:28.093Z",
-        "updated": "2026-12-06T10:34:28.093Z"
-      },
-      {
-        "id": 2107500093,
-        "productId": 3739059137,
-        "name": "Dummy Crowds",
-        "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "Dummy Crowds",
-        "displayDescription": "Spawn up to 40 dummies at once (free: 12), 20 per click.",
-        "displayIconImageAssetId": 112475241938653,
-        "created": "2026-12-03T13:23:03.855Z",
-        "updated": "2026-12-03T13:23:03.855Z"
+        "displayName": "Dummy Studio",
+        "displayDescription": "Every dummy option: giant & tiny, gold / neon / glass / ice, confetti & glitter, death sounds, crown & halo. 10 preset slots and 40 dummies at once.",
+        "displayIconImageAssetId": 84242214935577,
+        "created": "2026-12-03T13:23:02.842Z",
+        "updated": "2026-12-03T13:23:02.842Z"
       },
       {
         "id": 2102021336,
@@ -1324,6 +1240,132 @@
         "updated": "2026-12-06T10:34:58.203Z"
       },
       {
+        "id": 2111351014,
+        "productId": 3740611429,
+        "name": "Ragdoll Puppeteer",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "Ragdoll Puppeteer",
+        "displayDescription": "Grab a body on strings. Whip your aim to make it dance.",
+        "displayIconImageAssetId": 112041731891956,
+        "created": "2026-12-06T10:34:26.197Z",
+        "updated": "2026-12-06T10:34:26.197Z"
+      },
+      {
+        "id": 2098626211,
+        "productId": 3736385778,
+        "name": "Flight & Speed",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "Flight & Speed",
+        "displayDescription": "Fly anywhere (G), 2x run speed and moon jump, forever.",
+        "displayIconImageAssetId": 135905331541005,
+        "created": "2026-11-26T04:35:49.976Z",
+        "updated": "2026-12-03T10:40:21.894Z"
+      },
+      {
+        "id": 2109077164,
+        "productId": 3739059040,
+        "name": "One Punch",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "One Punch",
+        "displayDescription": "Every punch launches them flying. Hold a punch to blast a shockwave that ragdolls everyone around you.",
+        "displayIconImageAssetId": 112439534857527,
+        "created": "2026-12-03T13:22:44.867Z",
+        "updated": "2026-12-03T13:22:44.867Z"
+      },
+      {
+        "id": 2108247047,
+        "productId": 3740611431,
+        "name": "Orbital Burger Strike",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "Orbital Burger Strike",
+        "displayDescription": "Mark a spot. Two seconds later, a giant burger lands.",
+        "displayIconImageAssetId": 111572900827991,
+        "created": "2026-12-06T10:34:28.093Z",
+        "updated": "2026-12-06T10:34:28.093Z"
+      },
+      {
+        "id": 2107500093,
+        "productId": 3739059137,
+        "name": "Dummy Crowds",
+        "isForSale": true,
+        "price": 25,
+        "userBasePriceInRobux": 25,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "Dummy Crowds",
+        "displayDescription": "Spawn up to 40 dummies at once (free: 12), 20 per click.",
+        "displayIconImageAssetId": 112475241938653,
+        "created": "2026-12-03T13:23:03.855Z",
+        "updated": "2026-12-03T13:23:03.855Z"
+      },
+      {
+        "id": 2107943982,
+        "productId": 3739058887,
+        "name": "All Guns",
+        "isForSale": true,
+        "price": 29,
+        "userBasePriceInRobux": 29,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "All Guns",
+        "displayDescription": "Unlocks every gun and bow on the unlock track now, and every new one we add.",
+        "displayIconImageAssetId": 88258193242054,
+        "created": "2026-12-03T13:22:18.508Z",
+        "updated": "2026-12-03T13:22:18.508Z"
+      },
+      {
         "id": 2100798082,
         "productId": 3736385841,
         "name": "Knockout Gas",
@@ -1343,6 +1385,27 @@
         "displayIconImageAssetId": 85888859329493,
         "created": "2026-11-26T04:35:57.702Z",
         "updated": "2026-12-07T17:04:38.774Z"
+      },
+      {
+        "id": 2108921190,
+        "productId": 3739059122,
+        "name": "Super Strength",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34797797,
+          "name": "• DELTA •",
+          "deprecatedId": 7211996478
+        },
+        "displayName": "Super Strength",
+        "displayDescription": "4x throws, 3x grab strength and 4x Tractor Tongs power, always on.",
+        "displayIconImageAssetId": 126514861269863,
+        "created": "2026-12-03T13:23:00.749Z",
+        "updated": "2026-12-03T13:23:00.749Z"
       },
       {
         "id": 2109961866,
@@ -1387,12 +1450,12 @@
         "updated": "2026-12-03T13:22:45.832Z"
       },
       {
-        "id": 2109077164,
-        "productId": 3739059040,
-        "name": "One Punch",
+        "id": 2107578139,
+        "productId": 3739059025,
+        "name": "All Melee & Throwing",
         "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
+        "price": 25,
+        "userBasePriceInRobux": 25,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1401,53 +1464,11 @@
           "name": "• DELTA •",
           "deprecatedId": 7211996478
         },
-        "displayName": "One Punch",
-        "displayDescription": "Every punch launches them flying. Hold a punch to blast a shockwave that ragdolls everyone around you.",
-        "displayIconImageAssetId": 112439534857527,
-        "created": "2026-12-03T13:22:44.867Z",
-        "updated": "2026-12-03T13:22:44.867Z"
-      },
-      {
-        "id": 2107943982,
-        "productId": 3739058887,
-        "name": "All Guns",
-        "isForSale": true,
-        "price": 29,
-        "userBasePriceInRobux": 29,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "All Guns",
-        "displayDescription": "Unlocks every gun and bow on the unlock track now, and every new one we add.",
-        "displayIconImageAssetId": 88258193242054,
-        "created": "2026-12-03T13:22:18.508Z",
-        "updated": "2026-12-03T13:22:18.508Z"
-      },
-      {
-        "id": 2108921190,
-        "productId": 3739059122,
-        "name": "Super Strength",
-        "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "Super Strength",
-        "displayDescription": "4x throws, 3x grab strength and 4x Tractor Tongs power, always on.",
-        "displayIconImageAssetId": 126514861269863,
-        "created": "2026-12-03T13:23:00.749Z",
-        "updated": "2026-12-03T13:23:00.749Z"
+        "displayName": "All Melee & Throwing",
+        "displayDescription": "Unlocks every melee and throwing weapon on the unlock track now, and every new one we add.",
+        "displayIconImageAssetId": 96615736681630,
+        "created": "2026-12-03T13:22:42.808Z",
+        "updated": "2026-12-03T13:22:42.808Z"
       },
       {
         "id": 2098362199,
@@ -1469,27 +1490,6 @@
         "displayIconImageAssetId": 127297265870210,
         "created": "2026-11-26T04:35:48.108Z",
         "updated": "2026-12-01T05:24:56.79Z"
-      },
-      {
-        "id": 2107578139,
-        "productId": 3739059025,
-        "name": "All Melee & Throwing",
-        "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34797797,
-          "name": "• DELTA •",
-          "deprecatedId": 7211996478
-        },
-        "displayName": "All Melee & Throwing",
-        "displayDescription": "Unlocks every melee and throwing weapon on the unlock track now, and every new one we add.",
-        "displayIconImageAssetId": 96615736681630,
-        "created": "2026-12-03T13:22:42.808Z",
-        "updated": "2026-12-03T13:22:42.808Z"
       },
       {
         "id": 2109239052,

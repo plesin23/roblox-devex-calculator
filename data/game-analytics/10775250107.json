@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775250107,
-  "checked_at": "2026-12-13T18:23:08Z",
+  "checked_at": "2026-12-13T19:46:44Z",
   "chart_entry": {
     "universe_id": 10775250107,
     "name": "Ability Ragdoll Testground [WINTER UPDATE 🎄]",
-    "playing": 4898,
+    "playing": 4624,
     "root_place_id": 89185229284747,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c63a63d44afa2519830803e9346ad666/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-08T00:09:25.82Z",
-      "updated": "2026-12-13T18:15:57.13Z",
-      "playing": 4966,
-      "visits": 11641713,
-      "favorites": 27797,
-      "likes": 7960,
-      "dislikes": 1325,
+      "updated": "2026-12-13T19:41:50.236Z",
+      "playing": 4601,
+      "visits": 11702268,
+      "favorites": 27904,
+      "likes": 7989,
+      "dislikes": 1332,
       "likeRatio": 85.7,
       "peak": 8797,
       "peakAt": 1797093000,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5001,
+        "avgPlaying": 4888,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        6897,
-        6618,
-        6320,
         6217,
         5975,
         5693,
@@ -112,18 +109,21 @@
         4750,
         4630,
         4685,
-        4943
+        4943,
+        4893,
+        4781,
+        4601
       ],
       "url": "https://www.roblox.com/games/89185229284747",
-      "change1h": 7.7,
-      "change24h": -29.7,
+      "change1h": -6,
+      "change24h": -27.2,
       "updates": [
         {
           "ts": 1797185700,
           "playing": 4943,
           "before": 4797,
-          "after": null,
-          "pct": null
+          "after": 4802,
+          "pct": 0.1
         },
         {
           "ts": 1797174000,
@@ -487,6 +487,27 @@
       "updated": "2026-12-12T16:02:50.426Z"
     },
     {
+      "id": 2117192580,
+      "productId": 3743300545,
+      "name": "Loadout Saves",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "Loadout Saves",
+      "displayDescription": "Save up to 3 ability loadouts and switch between them in one tap from your Inventory. Yours forever.",
+      "displayIconImageAssetId": 99917682214312,
+      "created": "2026-12-11T17:44:01.397Z",
+      "updated": "2026-12-12T16:02:43.584Z"
+    },
+    {
       "id": 2114791667,
       "productId": 3742033183,
       "name": "Overclock",
@@ -550,30 +571,9 @@
       "updated": "2026-12-12T16:02:45.916Z"
     },
     {
-      "id": 2113181710,
-      "productId": 3742033203,
-      "name": "Nanowire",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 593538671,
-        "name": "Dice's DEV Team",
-        "deprecatedId": 10902265421
-      },
-      "displayName": "Nanowire",
-      "displayDescription": "The Cyberpunk ability Nanowire on its own, yours forever. (The Cyberpunk Pack has all five.)",
-      "displayIconImageAssetId": 138942183263905,
-      "created": "2026-12-09T14:25:46.109Z",
-      "updated": "2026-12-12T16:07:06.322Z"
-    },
-    {
-      "id": 2113359614,
-      "productId": 3742033090,
-      "name": "Nutcracker",
+      "id": 2114279712,
+      "productId": 3742033101,
+      "name": "Silent Bell",
       "isForSale": true,
       "price": 109,
       "userBasePriceInRobux": 109,
@@ -585,53 +585,11 @@
         "name": "Dice's DEV Team",
         "deprecatedId": 10902265421
       },
-      "displayName": "Nutcracker",
-      "displayDescription": "The Winter limited ability Nutcracker, yours forever. Also free for Candy Canes in the Winter Event shop.",
-      "displayIconImageAssetId": 114268128559255,
-      "created": "2026-12-09T14:25:21.236Z",
-      "updated": "2026-12-12T16:02:47.456Z"
-    },
-    {
-      "id": 2114989703,
-      "productId": 3742033110,
-      "name": "Chimney & Sack",
-      "isForSale": true,
-      "price": 109,
-      "userBasePriceInRobux": 109,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 593538671,
-        "name": "Dice's DEV Team",
-        "deprecatedId": 10902265421
-      },
-      "displayName": "Chimney & Sack",
-      "displayDescription": "The Winter limited ability Chimney & Sack, yours forever. Also free for Candy Canes in the Winter Event shop.",
-      "displayIconImageAssetId": 126861659730416,
-      "created": "2026-12-09T14:25:24.813Z",
-      "updated": "2026-12-12T16:02:48.951Z"
-    },
-    {
-      "id": 2114683717,
-      "productId": 3742033210,
-      "name": "System Crash",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 593538671,
-        "name": "Dice's DEV Team",
-        "deprecatedId": 10902265421
-      },
-      "displayName": "System Crash",
-      "displayDescription": "The Cyberpunk ability System Crash on its own, yours forever. (The Cyberpunk Pack has all five.)",
-      "displayIconImageAssetId": 97501067296304,
-      "created": "2026-12-09T14:25:47.717Z",
-      "updated": "2026-12-12T16:07:05.571Z"
+      "displayName": "Silent Bell",
+      "displayDescription": "The Winter limited ability Silent Bell, yours forever. Also free for Candy Canes in the Winter Event shop.",
+      "displayIconImageAssetId": 93797802468082,
+      "created": "2026-12-09T14:25:23.026Z",
+      "updated": "2026-12-12T16:02:48.207Z"
     },
     {
       "id": 2114923564,
@@ -655,9 +613,30 @@
       "updated": "2026-12-12T16:07:04.806Z"
     },
     {
-      "id": 2114279712,
-      "productId": 3742033101,
-      "name": "Silent Bell",
+      "id": 2113181710,
+      "productId": 3742033203,
+      "name": "Nanowire",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "Nanowire",
+      "displayDescription": "The Cyberpunk ability Nanowire on its own, yours forever. (The Cyberpunk Pack has all five.)",
+      "displayIconImageAssetId": 138942183263905,
+      "created": "2026-12-09T14:25:46.109Z",
+      "updated": "2026-12-12T16:07:06.322Z"
+    },
+    {
+      "id": 2114989703,
+      "productId": 3742033110,
+      "name": "Chimney & Sack",
       "isForSale": true,
       "price": 109,
       "userBasePriceInRobux": 109,
@@ -669,11 +648,11 @@
         "name": "Dice's DEV Team",
         "deprecatedId": 10902265421
       },
-      "displayName": "Silent Bell",
-      "displayDescription": "The Winter limited ability Silent Bell, yours forever. Also free for Candy Canes in the Winter Event shop.",
-      "displayIconImageAssetId": 93797802468082,
-      "created": "2026-12-09T14:25:23.026Z",
-      "updated": "2026-12-12T16:02:48.207Z"
+      "displayName": "Chimney & Sack",
+      "displayDescription": "The Winter limited ability Chimney & Sack, yours forever. Also free for Candy Canes in the Winter Event shop.",
+      "displayIconImageAssetId": 126861659730416,
+      "created": "2026-12-09T14:25:24.813Z",
+      "updated": "2026-12-12T16:02:48.951Z"
     },
     {
       "id": 2116260726,
@@ -697,30 +676,9 @@
       "updated": "2026-12-12T16:02:46.684Z"
     },
     {
-      "id": 2117192580,
-      "productId": 3743300545,
-      "name": "Loadout Saves",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 593538671,
-        "name": "Dice's DEV Team",
-        "deprecatedId": 10902265421
-      },
-      "displayName": "Loadout Saves",
-      "displayDescription": "Save up to 3 ability loadouts and switch between them in one tap from your Inventory. Yours forever.",
-      "displayIconImageAssetId": 99917682214312,
-      "created": "2026-12-11T17:44:01.397Z",
-      "updated": "2026-12-12T16:02:43.584Z"
-    },
-    {
-      "id": 2113827671,
-      "productId": 3742033194,
-      "name": "Thermal Arm Blades",
+      "id": 2114683717,
+      "productId": 3742033210,
+      "name": "System Crash",
       "isForSale": true,
       "price": 99,
       "userBasePriceInRobux": 99,
@@ -732,11 +690,11 @@
         "name": "Dice's DEV Team",
         "deprecatedId": 10902265421
       },
-      "displayName": "Thermal Arm Blades",
-      "displayDescription": "The Cyberpunk ability Thermal Arm Blades on its own, yours forever. (The Cyberpunk Pack has all five.)",
-      "displayIconImageAssetId": 128954953025373,
-      "created": "2026-12-09T14:25:43.946Z",
-      "updated": "2026-12-12T16:07:07.093Z"
+      "displayName": "System Crash",
+      "displayDescription": "The Cyberpunk ability System Crash on its own, yours forever. (The Cyberpunk Pack has all five.)",
+      "displayIconImageAssetId": 97501067296304,
+      "created": "2026-12-09T14:25:47.717Z",
+      "updated": "2026-12-12T16:07:05.571Z"
     },
     {
       "id": 2116260727,
@@ -758,6 +716,48 @@
       "displayIconImageAssetId": 123394350215317,
       "created": "2026-12-09T14:25:26.599Z",
       "updated": "2026-12-12T16:02:49.716Z"
+    },
+    {
+      "id": 2113359614,
+      "productId": 3742033090,
+      "name": "Nutcracker",
+      "isForSale": true,
+      "price": 109,
+      "userBasePriceInRobux": 109,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "Nutcracker",
+      "displayDescription": "The Winter limited ability Nutcracker, yours forever. Also free for Candy Canes in the Winter Event shop.",
+      "displayIconImageAssetId": 114268128559255,
+      "created": "2026-12-09T14:25:21.236Z",
+      "updated": "2026-12-12T16:02:47.456Z"
+    },
+    {
+      "id": 2113827671,
+      "productId": 3742033194,
+      "name": "Thermal Arm Blades",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 593538671,
+        "name": "Dice's DEV Team",
+        "deprecatedId": 10902265421
+      },
+      "displayName": "Thermal Arm Blades",
+      "displayDescription": "The Cyberpunk ability Thermal Arm Blades on its own, yours forever. (The Cyberpunk Pack has all five.)",
+      "displayIconImageAssetId": 128954953025373,
+      "created": "2026-12-09T14:25:43.946Z",
+      "updated": "2026-12-12T16:07:07.093Z"
     },
     {
       "id": 2117438608,
@@ -1079,6 +1079,27 @@
         "updated": "2026-12-12T16:02:50.426Z"
       },
       {
+        "id": 2117192580,
+        "productId": 3743300545,
+        "name": "Loadout Saves",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "Loadout Saves",
+        "displayDescription": "Save up to 3 ability loadouts and switch between them in one tap from your Inventory. Yours forever.",
+        "displayIconImageAssetId": 99917682214312,
+        "created": "2026-12-11T17:44:01.397Z",
+        "updated": "2026-12-12T16:02:43.584Z"
+      },
+      {
         "id": 2114791667,
         "productId": 3742033183,
         "name": "Overclock",
@@ -1142,30 +1163,9 @@
         "updated": "2026-12-12T16:02:45.916Z"
       },
       {
-        "id": 2113181710,
-        "productId": 3742033203,
-        "name": "Nanowire",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 593538671,
-          "name": "Dice's DEV Team",
-          "deprecatedId": 10902265421
-        },
-        "displayName": "Nanowire",
-        "displayDescription": "The Cyberpunk ability Nanowire on its own, yours forever. (The Cyberpunk Pack has all five.)",
-        "displayIconImageAssetId": 138942183263905,
-        "created": "2026-12-09T14:25:46.109Z",
-        "updated": "2026-12-12T16:07:06.322Z"
-      },
-      {
-        "id": 2113359614,
-        "productId": 3742033090,
-        "name": "Nutcracker",
+        "id": 2114279712,
+        "productId": 3742033101,
+        "name": "Silent Bell",
         "isForSale": true,
         "price": 109,
         "userBasePriceInRobux": 109,
@@ -1177,53 +1177,11 @@
           "name": "Dice's DEV Team",
           "deprecatedId": 10902265421
         },
-        "displayName": "Nutcracker",
-        "displayDescription": "The Winter limited ability Nutcracker, yours forever. Also free for Candy Canes in the Winter Event shop.",
-        "displayIconImageAssetId": 114268128559255,
-        "created": "2026-12-09T14:25:21.236Z",
-        "updated": "2026-12-12T16:02:47.456Z"
-      },
-      {
-        "id": 2114989703,
-        "productId": 3742033110,
-        "name": "Chimney & Sack",
-        "isForSale": true,
-        "price": 109,
-        "userBasePriceInRobux": 109,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 593538671,
-          "name": "Dice's DEV Team",
-          "deprecatedId": 10902265421
-        },
-        "displayName": "Chimney & Sack",
-        "displayDescription": "The Winter limited ability Chimney & Sack, yours forever. Also free for Candy Canes in the Winter Event shop.",
-        "displayIconImageAssetId": 126861659730416,
-        "created": "2026-12-09T14:25:24.813Z",
-        "updated": "2026-12-12T16:02:48.951Z"
-      },
-      {
-        "id": 2114683717,
-        "productId": 3742033210,
-        "name": "System Crash",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 593538671,
-          "name": "Dice's DEV Team",
-          "deprecatedId": 10902265421
-        },
-        "displayName": "System Crash",
-        "displayDescription": "The Cyberpunk ability System Crash on its own, yours forever. (The Cyberpunk Pack has all five.)",
-        "displayIconImageAssetId": 97501067296304,
-        "created": "2026-12-09T14:25:47.717Z",
-        "updated": "2026-12-12T16:07:05.571Z"
+        "displayName": "Silent Bell",
+        "displayDescription": "The Winter limited ability Silent Bell, yours forever. Also free for Candy Canes in the Winter Event shop.",
+        "displayIconImageAssetId": 93797802468082,
+        "created": "2026-12-09T14:25:23.026Z",
+        "updated": "2026-12-12T16:02:48.207Z"
       },
       {
         "id": 2114923564,
@@ -1247,9 +1205,30 @@
         "updated": "2026-12-12T16:07:04.806Z"
       },
       {
-        "id": 2114279712,
-        "productId": 3742033101,
-        "name": "Silent Bell",
+        "id": 2113181710,
+        "productId": 3742033203,
+        "name": "Nanowire",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "Nanowire",
+        "displayDescription": "The Cyberpunk ability Nanowire on its own, yours forever. (The Cyberpunk Pack has all five.)",
+        "displayIconImageAssetId": 138942183263905,
+        "created": "2026-12-09T14:25:46.109Z",
+        "updated": "2026-12-12T16:07:06.322Z"
+      },
+      {
+        "id": 2114989703,
+        "productId": 3742033110,
+        "name": "Chimney & Sack",
         "isForSale": true,
         "price": 109,
         "userBasePriceInRobux": 109,
@@ -1261,11 +1240,11 @@
           "name": "Dice's DEV Team",
           "deprecatedId": 10902265421
         },
-        "displayName": "Silent Bell",
-        "displayDescription": "The Winter limited ability Silent Bell, yours forever. Also free for Candy Canes in the Winter Event shop.",
-        "displayIconImageAssetId": 93797802468082,
-        "created": "2026-12-09T14:25:23.026Z",
-        "updated": "2026-12-12T16:02:48.207Z"
+        "displayName": "Chimney & Sack",
+        "displayDescription": "The Winter limited ability Chimney & Sack, yours forever. Also free for Candy Canes in the Winter Event shop.",
+        "displayIconImageAssetId": 126861659730416,
+        "created": "2026-12-09T14:25:24.813Z",
+        "updated": "2026-12-12T16:02:48.951Z"
       },
       {
         "id": 2116260726,
@@ -1289,30 +1268,9 @@
         "updated": "2026-12-12T16:02:46.684Z"
       },
       {
-        "id": 2117192580,
-        "productId": 3743300545,
-        "name": "Loadout Saves",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 593538671,
-          "name": "Dice's DEV Team",
-          "deprecatedId": 10902265421
-        },
-        "displayName": "Loadout Saves",
-        "displayDescription": "Save up to 3 ability loadouts and switch between them in one tap from your Inventory. Yours forever.",
-        "displayIconImageAssetId": 99917682214312,
-        "created": "2026-12-11T17:44:01.397Z",
-        "updated": "2026-12-12T16:02:43.584Z"
-      },
-      {
-        "id": 2113827671,
-        "productId": 3742033194,
-        "name": "Thermal Arm Blades",
+        "id": 2114683717,
+        "productId": 3742033210,
+        "name": "System Crash",
         "isForSale": true,
         "price": 99,
         "userBasePriceInRobux": 99,
@@ -1324,11 +1282,11 @@
           "name": "Dice's DEV Team",
           "deprecatedId": 10902265421
         },
-        "displayName": "Thermal Arm Blades",
-        "displayDescription": "The Cyberpunk ability Thermal Arm Blades on its own, yours forever. (The Cyberpunk Pack has all five.)",
-        "displayIconImageAssetId": 128954953025373,
-        "created": "2026-12-09T14:25:43.946Z",
-        "updated": "2026-12-12T16:07:07.093Z"
+        "displayName": "System Crash",
+        "displayDescription": "The Cyberpunk ability System Crash on its own, yours forever. (The Cyberpunk Pack has all five.)",
+        "displayIconImageAssetId": 97501067296304,
+        "created": "2026-12-09T14:25:47.717Z",
+        "updated": "2026-12-12T16:07:05.571Z"
       },
       {
         "id": 2116260727,
@@ -1350,6 +1308,48 @@
         "displayIconImageAssetId": 123394350215317,
         "created": "2026-12-09T14:25:26.599Z",
         "updated": "2026-12-12T16:02:49.716Z"
+      },
+      {
+        "id": 2113359614,
+        "productId": 3742033090,
+        "name": "Nutcracker",
+        "isForSale": true,
+        "price": 109,
+        "userBasePriceInRobux": 109,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "Nutcracker",
+        "displayDescription": "The Winter limited ability Nutcracker, yours forever. Also free for Candy Canes in the Winter Event shop.",
+        "displayIconImageAssetId": 114268128559255,
+        "created": "2026-12-09T14:25:21.236Z",
+        "updated": "2026-12-12T16:02:47.456Z"
+      },
+      {
+        "id": 2113827671,
+        "productId": 3742033194,
+        "name": "Thermal Arm Blades",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 593538671,
+          "name": "Dice's DEV Team",
+          "deprecatedId": 10902265421
+        },
+        "displayName": "Thermal Arm Blades",
+        "displayDescription": "The Cyberpunk ability Thermal Arm Blades on its own, yours forever. (The Cyberpunk Pack has all five.)",
+        "displayIconImageAssetId": 128954953025373,
+        "created": "2026-12-09T14:25:43.946Z",
+        "updated": "2026-12-12T16:07:07.093Z"
       },
       {
         "id": 2117438608,

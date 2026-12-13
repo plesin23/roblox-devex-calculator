@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773183245,
-  "checked_at": "2026-12-13T18:23:53Z",
+  "checked_at": "2026-12-13T19:47:28Z",
   "chart_entry": {
     "universe_id": 10773183245,
     "name": "Project Intercept (UPDATE)",
-    "playing": 7001,
+    "playing": 6812,
     "root_place_id": 104009400342433,
     "creator": "",
     "visits": null,
@@ -30,21 +30,21 @@
       "maxPlayers": 6,
       "created": "2026-10-26T20:53:59.601Z",
       "updated": "2026-12-13T12:05:43.879Z",
-      "playing": 7069,
-      "visits": 1423728,
-      "favorites": 12978,
-      "likes": 14090,
-      "dislikes": 1633,
-      "likeRatio": 89.6,
-      "peak": 7069,
-      "peakAt": 1797186233,
+      "playing": 6798,
+      "visits": 1462733,
+      "favorites": 13286,
+      "likes": 14332,
+      "dislikes": 1674,
+      "likeRatio": 89.5,
+      "peak": 7532,
+      "peakAt": 1797187500,
       "trackedSince": 1796977800,
       "estRevenue": {
         "monthlyUsd": 24456,
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5546,
+        "avgPlaying": 5709,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -89,10 +89,13 @@
         6726,
         6850,
         6899,
-        6947
+        6947,
+        7532,
+        6911,
+        6823
       ],
       "url": "https://www.roblox.com/games/104009400342433",
-      "change1h": 2.7,
+      "change1h": -9.7,
       "change24h": null,
       "updates": [
         {
@@ -113,27 +116,6 @@
     }
   },
   "passes": [
-    {
-      "id": 2061156074,
-      "productId": 3724296632,
-      "name": "2x MONEY",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 866347169,
-        "name": "WeMakeGame!",
-        "deprecatedId": 12108918191
-      },
-      "displayName": "2x MONEY",
-      "displayDescription": "Earn 2X money",
-      "displayIconImageAssetId": 137048050172398,
-      "created": "2026-10-30T21:24:19.078Z",
-      "updated": "2026-10-30T21:27:26.41Z"
-    },
     {
       "id": 2070600470,
       "productId": 3728182226,
@@ -175,6 +157,27 @@
       "displayIconImageAssetId": 92426590701963,
       "created": "2026-10-30T21:25:55.194Z",
       "updated": "2026-11-04T12:26:38.129Z"
+    },
+    {
+      "id": 2061156074,
+      "productId": 3724296632,
+      "name": "2x MONEY",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 866347169,
+        "name": "WeMakeGame!",
+        "deprecatedId": 12108918191
+      },
+      "displayName": "2x MONEY",
+      "displayDescription": "Earn 2X money",
+      "displayIconImageAssetId": 137048050172398,
+      "created": "2026-10-30T21:24:19.078Z",
+      "updated": "2026-10-30T21:27:26.41Z"
     },
     {
       "id": 2068262018,
@@ -244,27 +247,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2061156074,
-        "productId": 3724296632,
-        "name": "2x MONEY",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 866347169,
-          "name": "WeMakeGame!",
-          "deprecatedId": 12108918191
-        },
-        "displayName": "2x MONEY",
-        "displayDescription": "Earn 2X money",
-        "displayIconImageAssetId": 137048050172398,
-        "created": "2026-10-30T21:24:19.078Z",
-        "updated": "2026-10-30T21:27:26.41Z"
-      },
-      {
         "id": 2070600470,
         "productId": 3728182226,
         "name": "Infinite Storage ",
@@ -305,6 +287,27 @@
         "displayIconImageAssetId": 92426590701963,
         "created": "2026-10-30T21:25:55.194Z",
         "updated": "2026-11-04T12:26:38.129Z"
+      },
+      {
+        "id": 2061156074,
+        "productId": 3724296632,
+        "name": "2x MONEY",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 866347169,
+          "name": "WeMakeGame!",
+          "deprecatedId": 12108918191
+        },
+        "displayName": "2x MONEY",
+        "displayDescription": "Earn 2X money",
+        "displayIconImageAssetId": 137048050172398,
+        "created": "2026-10-30T21:24:19.078Z",
+        "updated": "2026-10-30T21:27:26.41Z"
       },
       {
         "id": 2068262018,

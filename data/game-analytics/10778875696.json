@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10778875696,
-  "checked_at": "2026-12-13T18:23:13Z",
+  "checked_at": "2026-12-13T19:46:49Z",
   "chart_entry": {
     "universe_id": 10778875696,
     "name": "ROB RUSH",
-    "playing": 9917,
+    "playing": 9440,
     "root_place_id": 134478737307892,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2026-11-24T18:45:13.995Z",
       "updated": "2026-12-13T13:59:27.91Z",
-      "playing": 9906,
-      "visits": 6195983,
-      "favorites": 245394,
-      "likes": 7662,
-      "dislikes": 2558,
+      "playing": 9439,
+      "visits": 6308981,
+      "favorites": 249237,
+      "likes": 7803,
+      "dislikes": 2603,
       "likeRatio": 75,
       "peak": 10242,
       "peakAt": 1797096600,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 6647,
+        "avgPlaying": 6651,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        9913,
-        9559,
-        9464,
         8996,
         8298,
         7832,
@@ -112,11 +109,14 @@
         9650,
         10013,
         9947,
-        9884
+        9884,
+        9945,
+        9826,
+        9439
       ],
       "url": "https://www.roblox.com/games/134478737307892",
-      "change1h": -1.6,
-      "change24h": 0.2,
+      "change1h": -5.1,
+      "change24h": -0.3,
       "updates": [
         {
           "ts": 1797167700,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2108865450,
-      "productId": 3740911646,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 371134111,
-        "name": "Polsia Studio",
-        "deprecatedId": 11735838791
-      },
-      "displayName": "VIP",
-      "displayDescription": "Lifetime VIP: +10% on every Fence sale and +10% Money Cleaning Desk speed.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-06T23:59:45.055Z",
-      "updated": "2026-12-07T00:07:36.344Z"
-    },
-    {
       "id": 2116356646,
       "productId": 3742383039,
       "name": "VIP",
@@ -233,32 +212,32 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-10T09:41:27.854Z",
       "updated": "2026-12-10T11:00:32.584Z"
+    },
+    {
+      "id": 2108865450,
+      "productId": 3740911646,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 371134111,
+        "name": "Polsia Studio",
+        "deprecatedId": 11735838791
+      },
+      "displayName": "VIP",
+      "displayDescription": "Lifetime VIP: +10% on every Fence sale and +10% Money Cleaning Desk speed.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-06T23:59:45.055Z",
+      "updated": "2026-12-07T00:07:36.344Z"
     }
   ],
   "errors": [],
   "passes_response": {
     "gamePasses": [
-      {
-        "id": 2108865450,
-        "productId": 3740911646,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 371134111,
-          "name": "Polsia Studio",
-          "deprecatedId": 11735838791
-        },
-        "displayName": "VIP",
-        "displayDescription": "Lifetime VIP: +10% on every Fence sale and +10% Money Cleaning Desk speed.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-06T23:59:45.055Z",
-        "updated": "2026-12-07T00:07:36.344Z"
-      },
       {
         "id": 2116356646,
         "productId": 3742383039,
@@ -279,6 +258,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-10T09:41:27.854Z",
         "updated": "2026-12-10T11:00:32.584Z"
+      },
+      {
+        "id": 2108865450,
+        "productId": 3740911646,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 371134111,
+          "name": "Polsia Studio",
+          "deprecatedId": 11735838791
+        },
+        "displayName": "VIP",
+        "displayDescription": "Lifetime VIP: +10% on every Fence sale and +10% Money Cleaning Desk speed.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-06T23:59:45.055Z",
+        "updated": "2026-12-07T00:07:36.344Z"
       }
     ],
     "nextPageToken": ""

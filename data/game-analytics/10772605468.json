@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10772605468,
-  "checked_at": "2026-12-13T18:23:51Z",
+  "checked_at": "2026-12-13T19:47:26Z",
   "chart_entry": {
     "universe_id": 10772605468,
     "name": "My Gun Store [BETA]",
-    "playing": 7915,
+    "playing": 7550,
     "root_place_id": 125425582099552,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-ee07a9bca41a4f455b1cb95528e2af2c/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-23T18:55:15.975Z",
-      "updated": "2026-12-13T18:21:25.422Z",
-      "playing": 7875,
-      "visits": 4092720,
-      "favorites": 41046,
-      "likes": 24312,
-      "dislikes": 672,
+      "updated": "2026-12-13T19:41:47.553Z",
+      "playing": 7414,
+      "visits": 4126204,
+      "favorites": 41371,
+      "likes": 24565,
+      "dislikes": 678,
       "likeRatio": 97.3,
       "peak": 11062,
       "peakAt": 1797087600,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 7437,
+        "avgPlaying": 7266,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        10624,
-        10415,
-        10385,
         10091,
         9539,
         9338,
@@ -112,18 +109,28 @@
         7891,
         7828,
         7934,
-        7820
+        7820,
+        7768,
+        7655,
+        7396
       ],
       "url": "https://www.roblox.com/games/125425582099552",
-      "change1h": 1.5,
-      "change24h": -26.8,
+      "change1h": -4.6,
+      "change24h": -28.6,
       "updates": [
+        {
+          "ts": 1797190200,
+          "playing": 7482,
+          "before": 7828,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797178500,
           "playing": 7766,
           "before": 7569,
-          "after": 7850,
-          "pct": 3.7
+          "after": 7828,
+          "pct": 3.4
         },
         {
           "ts": 1797166800,
@@ -180,13 +187,6 @@
           "before": 8694,
           "after": 7824,
           "pct": -10
-        },
-        {
-          "ts": 1796988600,
-          "playing": 6395,
-          "before": 5459,
-          "after": 8298,
-          "pct": 52
         }
       ]
     }

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777397124,
-  "checked_at": "2026-12-13T18:23:25Z",
+  "checked_at": "2026-12-13T19:47:00Z",
   "chart_entry": {
     "universe_id": 10777397124,
     "name": "[UPD] Dig the Desert!",
-    "playing": 8118,
+    "playing": 8878,
     "root_place_id": 97355502968762,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2026-11-17T20:03:39.099Z",
       "updated": "2026-12-12T16:08:24.494Z",
-      "playing": 8196,
-      "visits": 1891916,
-      "favorites": 108635,
-      "likes": 6884,
-      "dislikes": 947,
+      "playing": 9038,
+      "visits": 1917778,
+      "favorites": 109779,
+      "likes": 6976,
+      "dislikes": 958,
       "likeRatio": 87.9,
       "peak": 10956,
       "peakAt": 1797119100,
@@ -44,7 +44,7 @@
         "lowUsd": 27573,
         "highUsd": 73527,
         "monthlyRobux": 12093209,
-        "avgPlaying": 6889,
+        "avgPlaying": 6960,
         "basis": "Top Earning chart",
         "earningRank": 267,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        7314,
-        7474,
-        7918,
         8216,
         8686,
         9168,
@@ -110,11 +107,14 @@
         6952,
         7355,
         7748,
-        8128
+        8128,
+        8597,
+        8658,
+        8995
       ],
       "url": "https://www.roblox.com/games/97355502968762",
-      "change1h": 9.5,
-      "change24h": 12.8,
+      "change1h": 5.1,
+      "change24h": 14.1,
       "updates": [
         {
           "ts": 1797092100,
@@ -212,27 +212,6 @@
       "updated": "2026-12-09T18:25:26.019Z"
     },
     {
-      "id": 2094039433,
-      "productId": 3733214196,
-      "name": "x2 Cash",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5986638,
-        "name": "1999Studios",
-        "deprecatedId": 1570107525
-      },
-      "displayName": "x2 Cash",
-      "displayDescription": "Every sale pays double, from your bag and your machines, forever.",
-      "displayIconImageAssetId": 140561617242185,
-      "created": "2026-11-18T22:03:56.185Z",
-      "updated": "2026-11-29T01:07:26.879Z"
-    },
-    {
       "id": 2092756661,
       "productId": 3733848612,
       "name": "Starter Pack",
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 133385365880880,
       "created": "2026-11-20T06:06:35.749Z",
       "updated": "2026-12-09T18:25:34.969Z"
+    },
+    {
+      "id": 2094039433,
+      "productId": 3733214196,
+      "name": "x2 Cash",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5986638,
+        "name": "1999Studios",
+        "deprecatedId": 1570107525
+      },
+      "displayName": "x2 Cash",
+      "displayDescription": "Every sale pays double, from your bag and your machines, forever.",
+      "displayIconImageAssetId": 140561617242185,
+      "created": "2026-11-18T22:03:56.185Z",
+      "updated": "2026-11-29T01:07:26.879Z"
     },
     {
       "id": 2093277396,
@@ -338,27 +338,6 @@
       "updated": "2026-11-29T01:07:30.473Z"
     },
     {
-      "id": 2099737981,
-      "productId": 3737417874,
-      "name": "Twin Archetypes",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5986638,
-        "name": "1999Studios",
-        "deprecatedId": 1570107525
-      },
-      "displayName": "Twin Archetypes",
-      "displayDescription": "Wear two archetypes at once. For each perk the better of the two counts. Pick your second one on the Archetypes stage in the lobby.",
-      "displayIconImageAssetId": 134140505165506,
-      "created": "2026-11-28T23:18:17.441Z",
-      "updated": "2026-11-29T01:07:32.346Z"
-    },
-    {
       "id": 2092348739,
       "productId": 3733848587,
       "name": "VIP",
@@ -378,6 +357,27 @@
       "displayIconImageAssetId": 122259315056577,
       "created": "2026-11-20T06:06:23.711Z",
       "updated": "2026-11-29T01:07:29.572Z"
+    },
+    {
+      "id": 2099737981,
+      "productId": 3737417874,
+      "name": "Twin Archetypes",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5986638,
+        "name": "1999Studios",
+        "deprecatedId": 1570107525
+      },
+      "displayName": "Twin Archetypes",
+      "displayDescription": "Wear two archetypes at once. For each perk the better of the two counts. Pick your second one on the Archetypes stage in the lobby.",
+      "displayIconImageAssetId": 134140505165506,
+      "created": "2026-11-28T23:18:17.441Z",
+      "updated": "2026-11-29T01:07:32.346Z"
     },
     {
       "id": 2108616645,
@@ -447,27 +447,6 @@
         "updated": "2026-12-09T18:25:26.019Z"
       },
       {
-        "id": 2094039433,
-        "productId": 3733214196,
-        "name": "x2 Cash",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5986638,
-          "name": "1999Studios",
-          "deprecatedId": 1570107525
-        },
-        "displayName": "x2 Cash",
-        "displayDescription": "Every sale pays double, from your bag and your machines, forever.",
-        "displayIconImageAssetId": 140561617242185,
-        "created": "2026-11-18T22:03:56.185Z",
-        "updated": "2026-11-29T01:07:26.879Z"
-      },
-      {
         "id": 2092756661,
         "productId": 3733848612,
         "name": "Starter Pack",
@@ -487,6 +466,27 @@
         "displayIconImageAssetId": 133385365880880,
         "created": "2026-11-20T06:06:35.749Z",
         "updated": "2026-12-09T18:25:34.969Z"
+      },
+      {
+        "id": 2094039433,
+        "productId": 3733214196,
+        "name": "x2 Cash",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5986638,
+          "name": "1999Studios",
+          "deprecatedId": 1570107525
+        },
+        "displayName": "x2 Cash",
+        "displayDescription": "Every sale pays double, from your bag and your machines, forever.",
+        "displayIconImageAssetId": 140561617242185,
+        "created": "2026-11-18T22:03:56.185Z",
+        "updated": "2026-11-29T01:07:26.879Z"
       },
       {
         "id": 2093277396,
@@ -573,27 +573,6 @@
         "updated": "2026-11-29T01:07:30.473Z"
       },
       {
-        "id": 2099737981,
-        "productId": 3737417874,
-        "name": "Twin Archetypes",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5986638,
-          "name": "1999Studios",
-          "deprecatedId": 1570107525
-        },
-        "displayName": "Twin Archetypes",
-        "displayDescription": "Wear two archetypes at once. For each perk the better of the two counts. Pick your second one on the Archetypes stage in the lobby.",
-        "displayIconImageAssetId": 134140505165506,
-        "created": "2026-11-28T23:18:17.441Z",
-        "updated": "2026-11-29T01:07:32.346Z"
-      },
-      {
         "id": 2092348739,
         "productId": 3733848587,
         "name": "VIP",
@@ -613,6 +592,27 @@
         "displayIconImageAssetId": 122259315056577,
         "created": "2026-11-20T06:06:23.711Z",
         "updated": "2026-11-29T01:07:29.572Z"
+      },
+      {
+        "id": 2099737981,
+        "productId": 3737417874,
+        "name": "Twin Archetypes",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5986638,
+          "name": "1999Studios",
+          "deprecatedId": 1570107525
+        },
+        "displayName": "Twin Archetypes",
+        "displayDescription": "Wear two archetypes at once. For each perk the better of the two counts. Pick your second one on the Archetypes stage in the lobby.",
+        "displayIconImageAssetId": 134140505165506,
+        "created": "2026-11-28T23:18:17.441Z",
+        "updated": "2026-11-29T01:07:32.346Z"
       },
       {
         "id": 2108616645,

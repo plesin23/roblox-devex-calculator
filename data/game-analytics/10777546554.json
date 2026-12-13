@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777546554,
-  "checked_at": "2026-12-13T18:23:03Z",
+  "checked_at": "2026-12-13T19:46:41Z",
   "chart_entry": {
     "universe_id": 10777546554,
     "name": "[RANKED] Killstreak FFA",
-    "playing": 10474,
+    "playing": 8827,
     "root_place_id": 123238318158798,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2026-11-18T16:54:29.309Z",
       "updated": "2026-12-13T01:32:51.502Z",
-      "playing": 10485,
-      "visits": 9095688,
-      "favorites": 15856,
-      "likes": 8488,
-      "dislikes": 3886,
+      "playing": 8710,
+      "visits": 9230223,
+      "favorites": 15994,
+      "likes": 8562,
+      "dislikes": 3919,
       "likeRatio": 68.6,
       "peak": 15209,
       "peakAt": 1797098400,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 8701,
+        "avgPlaying": 8526,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        13116,
-        11876,
-        11638,
         11152,
         10101,
         9144,
@@ -112,11 +109,14 @@
         11186,
         10666,
         10331,
-        10426
+        10426,
+        10144,
+        9465,
+        8710
       ],
       "url": "https://www.roblox.com/games/123238318158798",
-      "change1h": -1,
-      "change24h": -22,
+      "change1h": -14.1,
+      "change24h": -25.2,
       "updates": [
         {
           "ts": 1797116400,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2099338950,
-      "productId": 3735774985,
-      "name": "2x Gold",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 800869803,
-        "name": "MoonriseStudio",
-        "deprecatedId": 11298351141
-      },
-      "displayName": "2x Gold",
-      "displayDescription": "Earn double Gold from every kill, forever.",
-      "displayIconImageAssetId": 119861658322525,
-      "created": "2026-11-24T17:07:06.735Z",
-      "updated": "2026-11-26T14:43:22.254Z"
-    },
-    {
       "id": 2099267039,
       "productId": 3735774999,
       "name": "2x XP",
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 114989316700256,
       "created": "2026-11-24T17:07:09.029Z",
       "updated": "2026-12-04T14:22:57.1Z"
+    },
+    {
+      "id": 2099338950,
+      "productId": 3735774985,
+      "name": "2x Gold",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 800869803,
+        "name": "MoonriseStudio",
+        "deprecatedId": 11298351141
+      },
+      "displayName": "2x Gold",
+      "displayDescription": "Earn double Gold from every kill, forever.",
+      "displayIconImageAssetId": 119861658322525,
+      "created": "2026-11-24T17:07:06.735Z",
+      "updated": "2026-11-26T14:43:22.254Z"
     },
     {
       "id": 2101991756,
@@ -281,27 +281,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2099338950,
-        "productId": 3735774985,
-        "name": "2x Gold",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 800869803,
-          "name": "MoonriseStudio",
-          "deprecatedId": 11298351141
-        },
-        "displayName": "2x Gold",
-        "displayDescription": "Earn double Gold from every kill, forever.",
-        "displayIconImageAssetId": 119861658322525,
-        "created": "2026-11-24T17:07:06.735Z",
-        "updated": "2026-11-26T14:43:22.254Z"
-      },
-      {
         "id": 2099267039,
         "productId": 3735774999,
         "name": "2x XP",
@@ -321,6 +300,27 @@
         "displayIconImageAssetId": 114989316700256,
         "created": "2026-11-24T17:07:09.029Z",
         "updated": "2026-12-04T14:22:57.1Z"
+      },
+      {
+        "id": 2099338950,
+        "productId": 3735774985,
+        "name": "2x Gold",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 800869803,
+          "name": "MoonriseStudio",
+          "deprecatedId": 11298351141
+        },
+        "displayName": "2x Gold",
+        "displayDescription": "Earn double Gold from every kill, forever.",
+        "displayIconImageAssetId": 119861658322525,
+        "created": "2026-11-24T17:07:06.735Z",
+        "updated": "2026-11-26T14:43:22.254Z"
       },
       {
         "id": 2101991756,

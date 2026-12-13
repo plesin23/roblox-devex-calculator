@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10771508240,
-  "checked_at": "2026-12-13T18:22:44Z",
+  "checked_at": "2026-12-13T19:46:25Z",
   "chart_entry": {
     "universe_id": 10771508240,
     "name": "[DAY 13 🎁] Simple Drift",
-    "playing": 8663,
+    "playing": 7643,
     "root_place_id": 72708474319092,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-251b489b527f800c30ed88db52ebc3e2/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-10-17T14:39:29.752Z",
-      "updated": "2026-12-13T18:19:06.605Z",
-      "playing": 8604,
-      "visits": 15057415,
-      "favorites": 418799,
-      "likes": 11734,
-      "dislikes": 1766,
+      "updated": "2026-12-13T19:26:19.38Z",
+      "playing": 7615,
+      "visits": 15128945,
+      "favorites": 425204,
+      "likes": 11797,
+      "dislikes": 1772,
       "likeRatio": 86.9,
       "peak": 9639,
       "peakAt": 1797091200,
@@ -44,7 +44,7 @@
         "lowUsd": 16851,
         "highUsd": 44936,
         "monthlyRobux": 7390730,
-        "avgPlaying": 6785,
+        "avgPlaying": 6719,
         "basis": "Top Earning chart",
         "earningRank": 420,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        9348,
-        9225,
-        9002,
         8362,
         7804,
         7146,
@@ -110,18 +107,21 @@
         8596,
         8674,
         8849,
-        8652
+        8652,
+        8447,
+        7937,
+        7615
       ],
       "url": "https://www.roblox.com/games/72708474319092",
-      "change1h": -2.5,
-      "change24h": -8.9,
+      "change1h": -9.8,
+      "change24h": -15.4,
       "updates": [
         {
           "ts": 1797185700,
           "playing": 8652,
           "before": 8706,
-          "after": null,
-          "pct": null
+          "after": 8085,
+          "pct": -7.1
         },
         {
           "ts": 1797174000,
@@ -233,6 +233,27 @@
       "updated": "2026-11-30T00:00:02.915Z"
     },
     {
+      "id": 2064303730,
+      "productId": 3727243083,
+      "name": "Style Pack",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 73856425,
+        "name": "Drift and Have Fun!",
+        "deprecatedId": 11746031100
+      },
+      "displayName": "Style Pack",
+      "displayDescription": "Every tire smoke, exhaust flame and headlight color, every flame style, all underglow modes, Jet Burner flames, Rainbow and Two-Tone smoke, horn sounds and your own plate. On every car you own, forever.",
+      "displayIconImageAssetId": 125503777810478,
+      "created": "2026-11-02T14:52:39.124Z",
+      "updated": "2026-12-13T19:19:20.176Z"
+    },
+    {
       "id": 2064832551,
       "productId": 3727243096,
       "name": "Tire Smoke Color",
@@ -252,27 +273,6 @@
       "displayIconImageAssetId": 87883039426891,
       "created": "2026-11-02T14:52:39.362Z",
       "updated": "2026-11-30T00:00:03.656Z"
-    },
-    {
-      "id": 2064303730,
-      "productId": 3727243083,
-      "name": "Style Pack",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 73856425,
-        "name": "Drift and Have Fun!",
-        "deprecatedId": 11746031100
-      },
-      "displayName": "Style Pack",
-      "displayDescription": "Every tire smoke, exhaust flame and headlight color, every flame style, all underglow modes, Jet Burner flames, Rainbow and Two-Tone smoke, horn sounds and your own plate. On every car you own, forever.",
-      "displayIconImageAssetId": 125503777810478,
-      "created": "2026-11-02T14:52:39.124Z",
-      "updated": "2026-12-09T14:20:58.89Z"
     },
     {
       "id": 2042090760,
@@ -338,6 +338,27 @@
       "updated": "2026-12-09T14:30:43.836Z"
     },
     {
+      "id": 2111301086,
+      "productId": 3740644234,
+      "name": "Wrap Studio",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 73856425,
+        "name": "Drift and Have Fun!",
+        "deprecatedId": 11746031100
+      },
+      "displayName": "Wrap Studio",
+      "displayDescription": "Every shape and font in the Wrap Studio, 40 layers a car instead of 12, and 5 saved designs, for good, in Simple Drift. Make your own wrap from shapes, fades and your own text.",
+      "displayIconImageAssetId": 85480665253912,
+      "created": "2026-12-06T13:26:43.495Z",
+      "updated": "2026-12-09T00:00:10.02Z"
+    },
+    {
       "id": 2052162225,
       "productId": 3722285967,
       "name": "2x XP",
@@ -378,27 +399,6 @@
       "displayIconImageAssetId": 73422570191672,
       "created": "2026-11-02T14:52:39.836Z",
       "updated": "2026-11-30T00:00:03.362Z"
-    },
-    {
-      "id": 2111301086,
-      "productId": 3740644234,
-      "name": "Wrap Studio",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 73856425,
-        "name": "Drift and Have Fun!",
-        "deprecatedId": 11746031100
-      },
-      "displayName": "Wrap Studio",
-      "displayDescription": "Every shape and font in the Wrap Studio, 40 layers a car instead of 12, and 5 saved designs, for good, in Simple Drift. Make your own wrap from shapes, fades and your own text.",
-      "displayIconImageAssetId": 85480665253912,
-      "created": "2026-12-06T13:26:43.495Z",
-      "updated": "2026-12-09T00:00:10.02Z"
     },
     {
       "id": 2064860577,
@@ -462,6 +462,69 @@
       "displayIconImageAssetId": 111815454969318,
       "created": "2026-12-09T14:32:12.436Z",
       "updated": "2026-12-09T14:57:07.103Z"
+    },
+    {
+      "id": 2120802369,
+      "productId": 3745142818,
+      "name": "Bounce Mode",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 73856425,
+        "name": "Drift and Have Fun!",
+        "deprecatedId": 11746031100
+      },
+      "displayName": "Bounce Mode",
+      "displayDescription": "Bounce Mode on every car you drive in Simple Drift, for good: the whole body bounces smoothly up and down while you are parked or rolling slowly. Everyone in the server sees it. Looks only.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-13T19:44:34.027Z",
+      "updated": "2026-12-13T19:44:34.352Z"
+    },
+    {
+      "id": 2122331885,
+      "productId": 3745137966,
+      "name": "Chrome Finishes",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 73856425,
+        "name": "Drift and Have Fun!",
+        "deprecatedId": 11746031100
+      },
+      "displayName": "Chrome Finishes",
+      "displayDescription": "Gold chrome and rose gold chrome paint finishes for every car in Simple Drift, for good.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-13T19:36:21.232Z",
+      "updated": "2026-12-13T19:36:21.531Z"
+    },
+    {
+      "id": 2120657989,
+      "productId": 3745137959,
+      "name": "Spinners",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 73856425,
+        "name": "Drift and Have Fun!",
+        "deprecatedId": 11746031100
+      },
+      "displayName": "Spinners",
+      "displayDescription": "Spinner rims on every car in Simple Drift, for good: the wheel faces keep turning after the car stops. Works on every rim.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-13T19:36:20.607Z",
+      "updated": "2026-12-13T19:36:20.894Z"
     },
     {
       "id": 2089856554,
@@ -657,6 +720,27 @@
         "updated": "2026-11-30T00:00:02.915Z"
       },
       {
+        "id": 2064303730,
+        "productId": 3727243083,
+        "name": "Style Pack",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 73856425,
+          "name": "Drift and Have Fun!",
+          "deprecatedId": 11746031100
+        },
+        "displayName": "Style Pack",
+        "displayDescription": "Every tire smoke, exhaust flame and headlight color, every flame style, all underglow modes, Jet Burner flames, Rainbow and Two-Tone smoke, horn sounds and your own plate. On every car you own, forever.",
+        "displayIconImageAssetId": 125503777810478,
+        "created": "2026-11-02T14:52:39.124Z",
+        "updated": "2026-12-13T19:19:20.176Z"
+      },
+      {
         "id": 2064832551,
         "productId": 3727243096,
         "name": "Tire Smoke Color",
@@ -676,27 +760,6 @@
         "displayIconImageAssetId": 87883039426891,
         "created": "2026-11-02T14:52:39.362Z",
         "updated": "2026-11-30T00:00:03.656Z"
-      },
-      {
-        "id": 2064303730,
-        "productId": 3727243083,
-        "name": "Style Pack",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 73856425,
-          "name": "Drift and Have Fun!",
-          "deprecatedId": 11746031100
-        },
-        "displayName": "Style Pack",
-        "displayDescription": "Every tire smoke, exhaust flame and headlight color, every flame style, all underglow modes, Jet Burner flames, Rainbow and Two-Tone smoke, horn sounds and your own plate. On every car you own, forever.",
-        "displayIconImageAssetId": 125503777810478,
-        "created": "2026-11-02T14:52:39.124Z",
-        "updated": "2026-12-09T14:20:58.89Z"
       },
       {
         "id": 2042090760,
@@ -762,6 +825,27 @@
         "updated": "2026-12-09T14:30:43.836Z"
       },
       {
+        "id": 2111301086,
+        "productId": 3740644234,
+        "name": "Wrap Studio",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 73856425,
+          "name": "Drift and Have Fun!",
+          "deprecatedId": 11746031100
+        },
+        "displayName": "Wrap Studio",
+        "displayDescription": "Every shape and font in the Wrap Studio, 40 layers a car instead of 12, and 5 saved designs, for good, in Simple Drift. Make your own wrap from shapes, fades and your own text.",
+        "displayIconImageAssetId": 85480665253912,
+        "created": "2026-12-06T13:26:43.495Z",
+        "updated": "2026-12-09T00:00:10.02Z"
+      },
+      {
         "id": 2052162225,
         "productId": 3722285967,
         "name": "2x XP",
@@ -802,27 +886,6 @@
         "displayIconImageAssetId": 73422570191672,
         "created": "2026-11-02T14:52:39.836Z",
         "updated": "2026-11-30T00:00:03.362Z"
-      },
-      {
-        "id": 2111301086,
-        "productId": 3740644234,
-        "name": "Wrap Studio",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 73856425,
-          "name": "Drift and Have Fun!",
-          "deprecatedId": 11746031100
-        },
-        "displayName": "Wrap Studio",
-        "displayDescription": "Every shape and font in the Wrap Studio, 40 layers a car instead of 12, and 5 saved designs, for good, in Simple Drift. Make your own wrap from shapes, fades and your own text.",
-        "displayIconImageAssetId": 85480665253912,
-        "created": "2026-12-06T13:26:43.495Z",
-        "updated": "2026-12-09T00:00:10.02Z"
       },
       {
         "id": 2064860577,
@@ -886,6 +949,69 @@
         "displayIconImageAssetId": 111815454969318,
         "created": "2026-12-09T14:32:12.436Z",
         "updated": "2026-12-09T14:57:07.103Z"
+      },
+      {
+        "id": 2120802369,
+        "productId": 3745142818,
+        "name": "Bounce Mode",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 73856425,
+          "name": "Drift and Have Fun!",
+          "deprecatedId": 11746031100
+        },
+        "displayName": "Bounce Mode",
+        "displayDescription": "Bounce Mode on every car you drive in Simple Drift, for good: the whole body bounces smoothly up and down while you are parked or rolling slowly. Everyone in the server sees it. Looks only.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-13T19:44:34.027Z",
+        "updated": "2026-12-13T19:44:34.352Z"
+      },
+      {
+        "id": 2122331885,
+        "productId": 3745137966,
+        "name": "Chrome Finishes",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 73856425,
+          "name": "Drift and Have Fun!",
+          "deprecatedId": 11746031100
+        },
+        "displayName": "Chrome Finishes",
+        "displayDescription": "Gold chrome and rose gold chrome paint finishes for every car in Simple Drift, for good.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-13T19:36:21.232Z",
+        "updated": "2026-12-13T19:36:21.531Z"
+      },
+      {
+        "id": 2120657989,
+        "productId": 3745137959,
+        "name": "Spinners",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 73856425,
+          "name": "Drift and Have Fun!",
+          "deprecatedId": 11746031100
+        },
+        "displayName": "Spinners",
+        "displayDescription": "Spinner rims on every car in Simple Drift, for good: the wheel faces keep turning after the car stops. Works on every rim.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-13T19:36:20.607Z",
+        "updated": "2026-12-13T19:36:20.894Z"
       },
       {
         "id": 2089856554,

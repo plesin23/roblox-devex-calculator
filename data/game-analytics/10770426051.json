@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10770426051,
-  "checked_at": "2026-12-13T18:23:56Z",
+  "checked_at": "2026-12-13T19:47:31Z",
   "chart_entry": {
     "universe_id": 10770426051,
     "name": "Con’s Offroad Simulator [EARLY ACCESS]",
-    "playing": 5349,
+    "playing": 5304,
     "root_place_id": 78552849473967,
     "creator": "",
     "visits": null,
@@ -29,22 +29,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-7fe11947a9b4b184ee874f388b797c44/150/150/Image/Png/noFilter",
       "maxPlayers": 21,
       "created": "2026-10-11T19:33:56.291Z",
-      "updated": "2026-12-13T18:01:54.855Z",
-      "playing": 5142,
-      "visits": 2612741,
-      "favorites": 21473,
-      "likes": 3385,
-      "dislikes": 404,
+      "updated": "2026-12-13T18:55:47.24Z",
+      "playing": 5387,
+      "visits": 2662355,
+      "favorites": 21642,
+      "likes": 3420,
+      "dislikes": 411,
       "likeRatio": 89.3,
-      "peak": 5570,
-      "peakAt": 1797185700,
+      "peak": 5608,
+      "peakAt": 1797188400,
       "trackedSince": 1797123600,
       "estRevenue": {
         "monthlyUsd": 24456,
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 4275,
+        "avgPlaying": 4361,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -99,18 +99,28 @@
         5063,
         5125,
         5509,
-        5570
+        5570,
+        5415,
+        5198,
+        5356
       ],
       "url": "https://www.roblox.com/games/78552849473967",
-      "change1h": -2.5,
+      "change1h": -0.5,
       "change24h": null,
       "updates": [
+        {
+          "ts": 1797187500,
+          "playing": 5415,
+          "before": 5229,
+          "after": 5377,
+          "pct": 2.8
+        },
         {
           "ts": 1797175800,
           "playing": 4952,
           "before": 4629,
-          "after": 5204,
-          "pct": 12.4
+          "after": 5229,
+          "pct": 13
         },
         {
           "ts": 1797154200,
@@ -138,27 +148,6 @@
   },
   "passes": [
     {
-      "id": 2116692339,
-      "productId": 3742209393,
-      "name": "Class 3 Crawler",
-      "isForSale": true,
-      "price": 320,
-      "userBasePriceInRobux": 320,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "Class 3 Crawler",
-      "displayDescription": "Unlocks the CLASS 3 CRAWLER: a tube-chassis competition crawler on 52 in tires with portal axles, a V8 and full rear steer. Yours to drive and customize in the garage.",
-      "displayIconImageAssetId": 123031392865633,
-      "created": "2026-12-10T00:17:08.856Z",
-      "updated": "2026-12-10T22:37:09.02Z"
-    },
-    {
       "id": 2046045192,
       "productId": 3720961892,
       "name": "Class 2 Crawler",
@@ -180,6 +169,27 @@
       "updated": "2026-11-28T08:44:19.647Z"
     },
     {
+      "id": 2116692339,
+      "productId": 3742209393,
+      "name": "Class 3 Crawler",
+      "isForSale": true,
+      "price": 320,
+      "userBasePriceInRobux": 320,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "Class 3 Crawler",
+      "displayDescription": "Unlocks the CLASS 3 CRAWLER: a tube-chassis competition crawler on 52 in tires with portal axles, a V8 and full rear steer. Yours to drive and customize in the garage.",
+      "displayIconImageAssetId": 123031392865633,
+      "created": "2026-12-10T00:17:08.856Z",
+      "updated": "2026-12-10T22:37:09.02Z"
+    },
+    {
       "id": 2045061205,
       "productId": 3720946081,
       "name": "Wrecker Off-Road Tow Truck",
@@ -199,6 +209,27 @@
       "displayIconImageAssetId": 86608523508473,
       "created": "2026-10-22T02:35:54.692Z",
       "updated": "2026-11-28T08:44:13.952Z"
+    },
+    {
+      "id": 2118162322,
+      "productId": 3742209423,
+      "name": "All-In-One Bundle (Class 3 Edition)",
+      "isForSale": true,
+      "price": 2499,
+      "userBasePriceInRobux": 2499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "All-In-One Bundle (Class 3 Edition)",
+      "displayDescription": "Everything in the shop in one pass: the NEW Class 3 Crawler, Class 2 Crawler, Recovery Wrecker, Recovery Chopper, Underglow, Colored Tires, Second Car Pass, Third Car Pass, Strawberry Granada, Whip Lights, Second Trailer Pass, the Ridgeback XR Mud Quad, the Orca 56 Boat, RC Car Pass 1, the RC 75 MPH Speed Upgrade and the RC Thunder Hawk - plus the animated HIGH ROLLER tag. A fixed bundle of the listed benefits; cash products and future additions are not included. Owners of an earlier All-In-One Bundle keep what it gave them and do not receive the new items automatically.",
+      "displayIconImageAssetId": 85656127454203,
+      "created": "2026-12-10T00:17:15.577Z",
+      "updated": "2026-12-10T22:37:10.433Z"
     },
     {
       "id": 2063858992,
@@ -243,48 +274,6 @@
       "updated": "2026-11-28T08:47:15.705Z"
     },
     {
-      "id": 2118162322,
-      "productId": 3742209423,
-      "name": "All-In-One Bundle (Class 3 Edition)",
-      "isForSale": true,
-      "price": 2499,
-      "userBasePriceInRobux": 2499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "All-In-One Bundle (Class 3 Edition)",
-      "displayDescription": "Everything in the shop in one pass: the NEW Class 3 Crawler, Class 2 Crawler, Recovery Wrecker, Recovery Chopper, Underglow, Colored Tires, Second Car Pass, Third Car Pass, Strawberry Granada, Whip Lights, Second Trailer Pass, the Ridgeback XR Mud Quad, the Orca 56 Boat, RC Car Pass 1, the RC 75 MPH Speed Upgrade and the RC Thunder Hawk - plus the animated HIGH ROLLER tag. A fixed bundle of the listed benefits; cash products and future additions are not included. Owners of an earlier All-In-One Bundle keep what it gave them and do not receive the new items automatically.",
-      "displayIconImageAssetId": 85656127454203,
-      "created": "2026-12-10T00:17:15.577Z",
-      "updated": "2026-12-10T22:37:10.433Z"
-    },
-    {
-      "id": 2070230137,
-      "productId": 3728395303,
-      "name": "Whip Lights",
-      "isForSale": true,
-      "price": 139,
-      "userBasePriceInRobux": 139,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "Whip Lights",
-      "displayDescription": "Glowing LED whip lights on the back corners of every vehicle you drive. Pick the color, height and mode: solid, chase, strobe or rainbow. They bend with speed, bumps and wind, and can carry any of the free flags.",
-      "displayIconImageAssetId": 138411864277350,
-      "created": "2026-11-05T01:26:24.045Z",
-      "updated": "2026-11-28T08:47:21.35Z"
-    },
-    {
       "id": 2064598577,
       "productId": 3727109395,
       "name": "Strawberry Granada",
@@ -325,6 +314,27 @@
       "displayIconImageAssetId": 78374394578986,
       "created": "2026-10-22T02:27:21.357Z",
       "updated": "2026-11-28T08:43:23.674Z"
+    },
+    {
+      "id": 2070230137,
+      "productId": 3728395303,
+      "name": "Whip Lights",
+      "isForSale": true,
+      "price": 139,
+      "userBasePriceInRobux": 139,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "Whip Lights",
+      "displayDescription": "Glowing LED whip lights on the back corners of every vehicle you drive. Pick the color, height and mode: solid, chase, strobe or rainbow. They bend with speed, bumps and wind, and can carry any of the free flags.",
+      "displayIconImageAssetId": 138411864277350,
+      "created": "2026-11-05T01:26:24.045Z",
+      "updated": "2026-11-28T08:47:21.35Z"
     },
     {
       "id": 2044335218,
@@ -369,27 +379,6 @@
       "updated": "2026-11-28T08:44:08.26Z"
     },
     {
-      "id": 2075530892,
-      "productId": 3730215458,
-      "name": "2x CASH",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "2x CASH",
-      "displayDescription": "Double the cash you earn playing - driving, convoys, recoveries, fishing and Scenarios missions. Forever, in every map. (Cash packs and gifts are not doubled.)",
-      "displayIconImageAssetId": 117829811154229,
-      "created": "2026-11-10T16:49:05.894Z",
-      "updated": "2026-12-05T19:18:17.477Z"
-    },
-    {
       "id": 2110240375,
       "productId": 3739224662,
       "name": "RC Thunder Hawk",
@@ -409,6 +398,27 @@
       "displayIconImageAssetId": 81827558260837,
       "created": "2026-12-03T22:03:46.314Z",
       "updated": "2026-12-10T00:37:29.26Z"
+    },
+    {
+      "id": 2075530892,
+      "productId": 3730215458,
+      "name": "2x CASH",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "2x CASH",
+      "displayDescription": "Double the cash you earn playing - driving, convoys, recoveries, fishing and Scenarios missions. Forever, in every map. (Cash packs and gifts are not doubled.)",
+      "displayIconImageAssetId": 117829811154229,
+      "created": "2026-11-10T16:49:05.894Z",
+      "updated": "2026-12-05T19:18:17.477Z"
     },
     {
       "id": 2047628576,
@@ -453,6 +463,27 @@
       "updated": "2026-11-28T08:45:43.379Z"
     },
     {
+      "id": 2092700986,
+      "productId": 3732905742,
+      "name": "Second Trailer Pass",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "Second Trailer Pass",
+      "displayDescription": "Tow a second trailer at once: hitch a utility or ski trailer behind your camper, or park a second trailer of your own. TRAILERS > ADD SECOND TRAILER.",
+      "displayIconImageAssetId": 120529972220503,
+      "created": "2026-11-17T20:36:58.38Z",
+      "updated": "2026-11-28T08:47:09.981Z"
+    },
+    {
       "id": 2062222377,
       "productId": 3723654875,
       "name": "RC 75 MPH Speed Upgrade",
@@ -474,12 +505,12 @@
       "updated": "2026-11-28T08:43:35.049Z"
     },
     {
-      "id": 2092700986,
-      "productId": 3732905742,
-      "name": "Second Trailer Pass",
+      "id": 2058792039,
+      "productId": 3723654897,
+      "name": "RC Car Pass 1",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 1499,
+      "userBasePriceInRobux": 1499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -488,11 +519,11 @@
         "name": "Con's Quality Offroad Games",
         "deprecatedId": 11812731236
       },
-      "displayName": "Second Trailer Pass",
-      "displayDescription": "Tow a second trailer at once: hitch a utility or ski trailer behind your camper, or park a second trailer of your own. TRAILERS > ADD SECOND TRAILER.",
-      "displayIconImageAssetId": 120529972220503,
-      "created": "2026-11-17T20:36:58.38Z",
-      "updated": "2026-11-28T08:47:09.981Z"
+      "displayName": "RC Car Pass 1",
+      "displayDescription": "Permanently unlock all 11 current RC trucks and the 75 MPH speed upgrade. Includes SUV Lite, Apex Crawler, Class 2 Crawler, Light Truck, Action Line 4x4, Meep 4x4, Meep JK, Cat-Eye Prerunner, Dentside Prerunner, Recovery Wrecker and Rigmover 6x6. Future vehicles are excluded. Speed defaults to 75 MPH and can be lowered. RC facility and race speeds are unchanged.",
+      "displayIconImageAssetId": 131174686579598,
+      "created": "2026-10-29T20:47:47.093Z",
+      "updated": "2026-11-28T08:43:29.348Z"
     },
     {
       "id": 2062750273,
@@ -558,27 +589,6 @@
       "updated": "2026-11-28T08:46:17.078Z"
     },
     {
-      "id": 2058792039,
-      "productId": 3723654897,
-      "name": "RC Car Pass 1",
-      "isForSale": true,
-      "price": 1499,
-      "userBasePriceInRobux": 1499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "RC Car Pass 1",
-      "displayDescription": "Permanently unlock all 11 current RC trucks and the 75 MPH speed upgrade. Includes SUV Lite, Apex Crawler, Class 2 Crawler, Light Truck, Action Line 4x4, Meep 4x4, Meep JK, Cat-Eye Prerunner, Dentside Prerunner, Recovery Wrecker and Rigmover 6x6. Future vehicles are excluded. Speed defaults to 75 MPH and can be lowered. RC facility and race speeds are unchanged.",
-      "displayIconImageAssetId": 131174686579598,
-      "created": "2026-10-29T20:47:47.093Z",
-      "updated": "2026-11-28T08:43:29.348Z"
-    },
-    {
       "id": 2062270350,
       "productId": 3723654360,
       "name": "RC Apex Crawler",
@@ -621,9 +631,9 @@
       "updated": "2026-11-28T08:46:34.153Z"
     },
     {
-      "id": 2062270351,
-      "productId": 3723654728,
-      "name": "RC Meep 4x4",
+      "id": 2062666285,
+      "productId": 3723653251,
+      "name": "RC SUV Lite",
       "isForSale": true,
       "price": 199,
       "userBasePriceInRobux": 199,
@@ -635,11 +645,11 @@
         "name": "Con's Quality Offroad Games",
         "deprecatedId": 11812731236
       },
-      "displayName": "RC Meep 4x4",
-      "displayDescription": "Permanently unlock the Meep 4x4 RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
-      "displayIconImageAssetId": 114820881888864,
-      "created": "2026-10-29T20:47:07.433Z",
-      "updated": "2026-11-28T08:45:05.168Z"
+      "displayName": "RC SUV Lite",
+      "displayDescription": "Permanently unlock the SUV Lite RC truck for use outside the RC facility. Standard top speed: 40 MPH. The optional 75 MPH speed upgrade is sold separately. RC facility vehicles remain free to try.",
+      "displayIconImageAssetId": 99077043120138,
+      "created": "2026-10-29T20:41:10.7Z",
+      "updated": "2026-11-28T08:45:32.004Z"
     },
     {
       "id": 2062750271,
@@ -663,6 +673,27 @@
       "updated": "2026-11-28T08:46:28.439Z"
     },
     {
+      "id": 2062270351,
+      "productId": 3723654728,
+      "name": "RC Meep 4x4",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "RC Meep 4x4",
+      "displayDescription": "Permanently unlock the Meep 4x4 RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
+      "displayIconImageAssetId": 114820881888864,
+      "created": "2026-10-29T20:47:07.433Z",
+      "updated": "2026-11-28T08:45:05.168Z"
+    },
+    {
       "id": 2060909191,
       "productId": 3723654649,
       "name": "RC Light Truck",
@@ -682,27 +713,6 @@
       "displayIconImageAssetId": 90832174137721,
       "created": "2026-10-29T20:46:52.201Z",
       "updated": "2026-11-28T08:46:22.764Z"
-    },
-    {
-      "id": 2062666285,
-      "productId": 3723653251,
-      "name": "RC SUV Lite",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "RC SUV Lite",
-      "displayDescription": "Permanently unlock the SUV Lite RC truck for use outside the RC facility. Standard top speed: 40 MPH. The optional 75 MPH speed upgrade is sold separately. RC facility vehicles remain free to try.",
-      "displayIconImageAssetId": 99077043120138,
-      "created": "2026-10-29T20:41:10.7Z",
-      "updated": "2026-11-28T08:45:32.004Z"
     },
     {
       "id": 2062114620,
@@ -856,27 +866,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2116692339,
-        "productId": 3742209393,
-        "name": "Class 3 Crawler",
-        "isForSale": true,
-        "price": 320,
-        "userBasePriceInRobux": 320,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "Class 3 Crawler",
-        "displayDescription": "Unlocks the CLASS 3 CRAWLER: a tube-chassis competition crawler on 52 in tires with portal axles, a V8 and full rear steer. Yours to drive and customize in the garage.",
-        "displayIconImageAssetId": 123031392865633,
-        "created": "2026-12-10T00:17:08.856Z",
-        "updated": "2026-12-10T22:37:09.02Z"
-      },
-      {
         "id": 2046045192,
         "productId": 3720961892,
         "name": "Class 2 Crawler",
@@ -898,6 +887,27 @@
         "updated": "2026-11-28T08:44:19.647Z"
       },
       {
+        "id": 2116692339,
+        "productId": 3742209393,
+        "name": "Class 3 Crawler",
+        "isForSale": true,
+        "price": 320,
+        "userBasePriceInRobux": 320,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "Class 3 Crawler",
+        "displayDescription": "Unlocks the CLASS 3 CRAWLER: a tube-chassis competition crawler on 52 in tires with portal axles, a V8 and full rear steer. Yours to drive and customize in the garage.",
+        "displayIconImageAssetId": 123031392865633,
+        "created": "2026-12-10T00:17:08.856Z",
+        "updated": "2026-12-10T22:37:09.02Z"
+      },
+      {
         "id": 2045061205,
         "productId": 3720946081,
         "name": "Wrecker Off-Road Tow Truck",
@@ -917,6 +927,27 @@
         "displayIconImageAssetId": 86608523508473,
         "created": "2026-10-22T02:35:54.692Z",
         "updated": "2026-11-28T08:44:13.952Z"
+      },
+      {
+        "id": 2118162322,
+        "productId": 3742209423,
+        "name": "All-In-One Bundle (Class 3 Edition)",
+        "isForSale": true,
+        "price": 2499,
+        "userBasePriceInRobux": 2499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "All-In-One Bundle (Class 3 Edition)",
+        "displayDescription": "Everything in the shop in one pass: the NEW Class 3 Crawler, Class 2 Crawler, Recovery Wrecker, Recovery Chopper, Underglow, Colored Tires, Second Car Pass, Third Car Pass, Strawberry Granada, Whip Lights, Second Trailer Pass, the Ridgeback XR Mud Quad, the Orca 56 Boat, RC Car Pass 1, the RC 75 MPH Speed Upgrade and the RC Thunder Hawk - plus the animated HIGH ROLLER tag. A fixed bundle of the listed benefits; cash products and future additions are not included. Owners of an earlier All-In-One Bundle keep what it gave them and do not receive the new items automatically.",
+        "displayIconImageAssetId": 85656127454203,
+        "created": "2026-12-10T00:17:15.577Z",
+        "updated": "2026-12-10T22:37:10.433Z"
       },
       {
         "id": 2063858992,
@@ -961,48 +992,6 @@
         "updated": "2026-11-28T08:47:15.705Z"
       },
       {
-        "id": 2118162322,
-        "productId": 3742209423,
-        "name": "All-In-One Bundle (Class 3 Edition)",
-        "isForSale": true,
-        "price": 2499,
-        "userBasePriceInRobux": 2499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "All-In-One Bundle (Class 3 Edition)",
-        "displayDescription": "Everything in the shop in one pass: the NEW Class 3 Crawler, Class 2 Crawler, Recovery Wrecker, Recovery Chopper, Underglow, Colored Tires, Second Car Pass, Third Car Pass, Strawberry Granada, Whip Lights, Second Trailer Pass, the Ridgeback XR Mud Quad, the Orca 56 Boat, RC Car Pass 1, the RC 75 MPH Speed Upgrade and the RC Thunder Hawk - plus the animated HIGH ROLLER tag. A fixed bundle of the listed benefits; cash products and future additions are not included. Owners of an earlier All-In-One Bundle keep what it gave them and do not receive the new items automatically.",
-        "displayIconImageAssetId": 85656127454203,
-        "created": "2026-12-10T00:17:15.577Z",
-        "updated": "2026-12-10T22:37:10.433Z"
-      },
-      {
-        "id": 2070230137,
-        "productId": 3728395303,
-        "name": "Whip Lights",
-        "isForSale": true,
-        "price": 139,
-        "userBasePriceInRobux": 139,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "Whip Lights",
-        "displayDescription": "Glowing LED whip lights on the back corners of every vehicle you drive. Pick the color, height and mode: solid, chase, strobe or rainbow. They bend with speed, bumps and wind, and can carry any of the free flags.",
-        "displayIconImageAssetId": 138411864277350,
-        "created": "2026-11-05T01:26:24.045Z",
-        "updated": "2026-11-28T08:47:21.35Z"
-      },
-      {
         "id": 2064598577,
         "productId": 3727109395,
         "name": "Strawberry Granada",
@@ -1043,6 +1032,27 @@
         "displayIconImageAssetId": 78374394578986,
         "created": "2026-10-22T02:27:21.357Z",
         "updated": "2026-11-28T08:43:23.674Z"
+      },
+      {
+        "id": 2070230137,
+        "productId": 3728395303,
+        "name": "Whip Lights",
+        "isForSale": true,
+        "price": 139,
+        "userBasePriceInRobux": 139,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "Whip Lights",
+        "displayDescription": "Glowing LED whip lights on the back corners of every vehicle you drive. Pick the color, height and mode: solid, chase, strobe or rainbow. They bend with speed, bumps and wind, and can carry any of the free flags.",
+        "displayIconImageAssetId": 138411864277350,
+        "created": "2026-11-05T01:26:24.045Z",
+        "updated": "2026-11-28T08:47:21.35Z"
       },
       {
         "id": 2044335218,
@@ -1087,27 +1097,6 @@
         "updated": "2026-11-28T08:44:08.26Z"
       },
       {
-        "id": 2075530892,
-        "productId": 3730215458,
-        "name": "2x CASH",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "2x CASH",
-        "displayDescription": "Double the cash you earn playing - driving, convoys, recoveries, fishing and Scenarios missions. Forever, in every map. (Cash packs and gifts are not doubled.)",
-        "displayIconImageAssetId": 117829811154229,
-        "created": "2026-11-10T16:49:05.894Z",
-        "updated": "2026-12-05T19:18:17.477Z"
-      },
-      {
         "id": 2110240375,
         "productId": 3739224662,
         "name": "RC Thunder Hawk",
@@ -1127,6 +1116,27 @@
         "displayIconImageAssetId": 81827558260837,
         "created": "2026-12-03T22:03:46.314Z",
         "updated": "2026-12-10T00:37:29.26Z"
+      },
+      {
+        "id": 2075530892,
+        "productId": 3730215458,
+        "name": "2x CASH",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "2x CASH",
+        "displayDescription": "Double the cash you earn playing - driving, convoys, recoveries, fishing and Scenarios missions. Forever, in every map. (Cash packs and gifts are not doubled.)",
+        "displayIconImageAssetId": 117829811154229,
+        "created": "2026-11-10T16:49:05.894Z",
+        "updated": "2026-12-05T19:18:17.477Z"
       },
       {
         "id": 2047628576,
@@ -1171,6 +1181,27 @@
         "updated": "2026-11-28T08:45:43.379Z"
       },
       {
+        "id": 2092700986,
+        "productId": 3732905742,
+        "name": "Second Trailer Pass",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "Second Trailer Pass",
+        "displayDescription": "Tow a second trailer at once: hitch a utility or ski trailer behind your camper, or park a second trailer of your own. TRAILERS > ADD SECOND TRAILER.",
+        "displayIconImageAssetId": 120529972220503,
+        "created": "2026-11-17T20:36:58.38Z",
+        "updated": "2026-11-28T08:47:09.981Z"
+      },
+      {
         "id": 2062222377,
         "productId": 3723654875,
         "name": "RC 75 MPH Speed Upgrade",
@@ -1192,12 +1223,12 @@
         "updated": "2026-11-28T08:43:35.049Z"
       },
       {
-        "id": 2092700986,
-        "productId": 3732905742,
-        "name": "Second Trailer Pass",
+        "id": 2058792039,
+        "productId": 3723654897,
+        "name": "RC Car Pass 1",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 1499,
+        "userBasePriceInRobux": 1499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1206,11 +1237,11 @@
           "name": "Con's Quality Offroad Games",
           "deprecatedId": 11812731236
         },
-        "displayName": "Second Trailer Pass",
-        "displayDescription": "Tow a second trailer at once: hitch a utility or ski trailer behind your camper, or park a second trailer of your own. TRAILERS > ADD SECOND TRAILER.",
-        "displayIconImageAssetId": 120529972220503,
-        "created": "2026-11-17T20:36:58.38Z",
-        "updated": "2026-11-28T08:47:09.981Z"
+        "displayName": "RC Car Pass 1",
+        "displayDescription": "Permanently unlock all 11 current RC trucks and the 75 MPH speed upgrade. Includes SUV Lite, Apex Crawler, Class 2 Crawler, Light Truck, Action Line 4x4, Meep 4x4, Meep JK, Cat-Eye Prerunner, Dentside Prerunner, Recovery Wrecker and Rigmover 6x6. Future vehicles are excluded. Speed defaults to 75 MPH and can be lowered. RC facility and race speeds are unchanged.",
+        "displayIconImageAssetId": 131174686579598,
+        "created": "2026-10-29T20:47:47.093Z",
+        "updated": "2026-11-28T08:43:29.348Z"
       },
       {
         "id": 2062750273,
@@ -1276,27 +1307,6 @@
         "updated": "2026-11-28T08:46:17.078Z"
       },
       {
-        "id": 2058792039,
-        "productId": 3723654897,
-        "name": "RC Car Pass 1",
-        "isForSale": true,
-        "price": 1499,
-        "userBasePriceInRobux": 1499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "RC Car Pass 1",
-        "displayDescription": "Permanently unlock all 11 current RC trucks and the 75 MPH speed upgrade. Includes SUV Lite, Apex Crawler, Class 2 Crawler, Light Truck, Action Line 4x4, Meep 4x4, Meep JK, Cat-Eye Prerunner, Dentside Prerunner, Recovery Wrecker and Rigmover 6x6. Future vehicles are excluded. Speed defaults to 75 MPH and can be lowered. RC facility and race speeds are unchanged.",
-        "displayIconImageAssetId": 131174686579598,
-        "created": "2026-10-29T20:47:47.093Z",
-        "updated": "2026-11-28T08:43:29.348Z"
-      },
-      {
         "id": 2062270350,
         "productId": 3723654360,
         "name": "RC Apex Crawler",
@@ -1339,9 +1349,9 @@
         "updated": "2026-11-28T08:46:34.153Z"
       },
       {
-        "id": 2062270351,
-        "productId": 3723654728,
-        "name": "RC Meep 4x4",
+        "id": 2062666285,
+        "productId": 3723653251,
+        "name": "RC SUV Lite",
         "isForSale": true,
         "price": 199,
         "userBasePriceInRobux": 199,
@@ -1353,11 +1363,11 @@
           "name": "Con's Quality Offroad Games",
           "deprecatedId": 11812731236
         },
-        "displayName": "RC Meep 4x4",
-        "displayDescription": "Permanently unlock the Meep 4x4 RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
-        "displayIconImageAssetId": 114820881888864,
-        "created": "2026-10-29T20:47:07.433Z",
-        "updated": "2026-11-28T08:45:05.168Z"
+        "displayName": "RC SUV Lite",
+        "displayDescription": "Permanently unlock the SUV Lite RC truck for use outside the RC facility. Standard top speed: 40 MPH. The optional 75 MPH speed upgrade is sold separately. RC facility vehicles remain free to try.",
+        "displayIconImageAssetId": 99077043120138,
+        "created": "2026-10-29T20:41:10.7Z",
+        "updated": "2026-11-28T08:45:32.004Z"
       },
       {
         "id": 2062750271,
@@ -1381,6 +1391,27 @@
         "updated": "2026-11-28T08:46:28.439Z"
       },
       {
+        "id": 2062270351,
+        "productId": 3723654728,
+        "name": "RC Meep 4x4",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "RC Meep 4x4",
+        "displayDescription": "Permanently unlock the Meep 4x4 RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
+        "displayIconImageAssetId": 114820881888864,
+        "created": "2026-10-29T20:47:07.433Z",
+        "updated": "2026-11-28T08:45:05.168Z"
+      },
+      {
         "id": 2060909191,
         "productId": 3723654649,
         "name": "RC Light Truck",
@@ -1400,27 +1431,6 @@
         "displayIconImageAssetId": 90832174137721,
         "created": "2026-10-29T20:46:52.201Z",
         "updated": "2026-11-28T08:46:22.764Z"
-      },
-      {
-        "id": 2062666285,
-        "productId": 3723653251,
-        "name": "RC SUV Lite",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "RC SUV Lite",
-        "displayDescription": "Permanently unlock the SUV Lite RC truck for use outside the RC facility. Standard top speed: 40 MPH. The optional 75 MPH speed upgrade is sold separately. RC facility vehicles remain free to try.",
-        "displayIconImageAssetId": 99077043120138,
-        "created": "2026-10-29T20:41:10.7Z",
-        "updated": "2026-11-28T08:45:32.004Z"
       },
       {
         "id": 2062114620,

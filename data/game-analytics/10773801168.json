@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773801168,
-  "checked_at": "2026-12-13T18:24:37Z",
+  "checked_at": "2026-12-13T19:48:13Z",
   "chart_entry": {
     "universe_id": 10773801168,
     "name": "[🔱TITANS] Cast For Sea Monsters!",
-    "playing": 9710,
+    "playing": 10676,
     "root_place_id": 92217196997060,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-897d1c0c13a38921a529e1295eeee2ef/150/150/Image/Png/noFilter",
       "maxPlayers": 5,
       "created": "2026-10-30T11:52:34.891Z",
-      "updated": "2026-12-13T10:24:17.383Z",
-      "playing": 9650,
-      "visits": 5781075,
-      "favorites": 319542,
-      "likes": 8928,
-      "dislikes": 441,
+      "updated": "2026-12-13T18:38:33.22Z",
+      "playing": 10623,
+      "visits": 5814096,
+      "favorites": 320894,
+      "likes": 9033,
+      "dislikes": 447,
       "likeRatio": 95.3,
       "peak": 25216,
       "peakAt": 1797096600,
@@ -44,7 +44,7 @@
         "lowUsd": 78478,
         "highUsd": 209274,
         "monthlyRobux": 34420004,
-        "avgPlaying": 8540,
+        "avgPlaying": 8523,
         "basis": "Top Earning chart",
         "earningRank": 102,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        10980,
-        10060,
-        10092,
         9360,
         9530,
         9422,
@@ -110,12 +107,22 @@
         10198,
         9848,
         10394,
-        9720
+        9720,
+        9760,
+        9297,
+        10700
       ],
       "url": "https://www.roblox.com/games/92217196997060",
-      "change1h": -3.1,
-      "change24h": -14.9,
+      "change1h": 8.8,
+      "change24h": 5.3,
       "updates": [
+        {
+          "ts": 1797187500,
+          "playing": 9760,
+          "before": 9862,
+          "after": 10043,
+          "pct": 1.8
+        },
         {
           "ts": 1797155100,
           "playing": 7312,
@@ -177,13 +184,6 @@
           "playing": 8358,
           "before": null,
           "after": 7684,
-          "pct": null
-        },
-        {
-          "ts": 1796922000,
-          "playing": 8954,
-          "before": null,
-          "after": 9084,
           "pct": null
         }
       ]
@@ -254,27 +254,6 @@
       "updated": "2026-11-05T17:52:27.989Z"
     },
     {
-      "id": 2101813166,
-      "productId": 3737322766,
-      "name": "x4 Money",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 826958107,
-        "name": "Heavenly Forge Studios",
-        "deprecatedId": 11693497069
-      },
-      "displayName": "x4 Money",
-      "displayDescription": "Forever x4 money from your fish! Replaces x2 Money (the highest money pass counts).",
-      "displayIconImageAssetId": 104879753570397,
-      "created": "2026-11-28T15:22:59.684Z",
-      "updated": "2026-11-28T15:25:05.32Z"
-    },
-    {
       "id": 2101705133,
       "productId": 3737322942,
       "name": "x2 Luck",
@@ -296,6 +275,27 @@
       "updated": "2026-11-28T15:25:42.48Z"
     },
     {
+      "id": 2101813166,
+      "productId": 3737322766,
+      "name": "x4 Money",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 826958107,
+        "name": "Heavenly Forge Studios",
+        "deprecatedId": 11693497069
+      },
+      "displayName": "x4 Money",
+      "displayDescription": "Forever x4 money from your fish! Replaces x2 Money (the highest money pass counts).",
+      "displayIconImageAssetId": 104879753570397,
+      "created": "2026-11-28T15:22:59.684Z",
+      "updated": "2026-11-28T15:25:05.32Z"
+    },
+    {
       "id": 2058219056,
       "productId": 3725032209,
       "name": "x2 Money",
@@ -315,6 +315,27 @@
       "displayIconImageAssetId": 75617778285583,
       "created": "2026-10-31T17:21:52.427Z",
       "updated": "2026-11-05T17:52:29.32Z"
+    },
+    {
+      "id": 2100181981,
+      "productId": 3737323012,
+      "name": "x4 Luck",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 826958107,
+        "name": "Heavenly Forge Studios",
+        "deprecatedId": 11693497069
+      },
+      "displayName": "x4 Luck",
+      "displayDescription": "Forever x4 luck: every throw rolls the fish 4 times and keeps the rarest! Stacks with Server Luck. Replaces x2 Luck.",
+      "displayIconImageAssetId": 75273429321536,
+      "created": "2026-11-28T15:23:58.37Z",
+      "updated": "2026-11-28T15:26:11.341Z"
     },
     {
       "id": 2099779778,
@@ -378,27 +399,6 @@
       "displayIconImageAssetId": 101293918477833,
       "created": "2026-11-22T11:22:51.721Z",
       "updated": "2026-11-22T11:24:09.808Z"
-    },
-    {
-      "id": 2100181981,
-      "productId": 3737323012,
-      "name": "x4 Luck",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 826958107,
-        "name": "Heavenly Forge Studios",
-        "deprecatedId": 11693497069
-      },
-      "displayName": "x4 Luck",
-      "displayDescription": "Forever x4 luck: every throw rolls the fish 4 times and keeps the rarest! Stacks with Server Luck. Replaces x2 Luck.",
-      "displayIconImageAssetId": 75273429321536,
-      "created": "2026-11-28T15:23:58.37Z",
-      "updated": "2026-11-28T15:26:11.341Z"
     },
     {
       "id": 2098915964,
@@ -510,27 +510,6 @@
         "updated": "2026-11-05T17:52:27.989Z"
       },
       {
-        "id": 2101813166,
-        "productId": 3737322766,
-        "name": "x4 Money",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 826958107,
-          "name": "Heavenly Forge Studios",
-          "deprecatedId": 11693497069
-        },
-        "displayName": "x4 Money",
-        "displayDescription": "Forever x4 money from your fish! Replaces x2 Money (the highest money pass counts).",
-        "displayIconImageAssetId": 104879753570397,
-        "created": "2026-11-28T15:22:59.684Z",
-        "updated": "2026-11-28T15:25:05.32Z"
-      },
-      {
         "id": 2101705133,
         "productId": 3737322942,
         "name": "x2 Luck",
@@ -552,6 +531,27 @@
         "updated": "2026-11-28T15:25:42.48Z"
       },
       {
+        "id": 2101813166,
+        "productId": 3737322766,
+        "name": "x4 Money",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 826958107,
+          "name": "Heavenly Forge Studios",
+          "deprecatedId": 11693497069
+        },
+        "displayName": "x4 Money",
+        "displayDescription": "Forever x4 money from your fish! Replaces x2 Money (the highest money pass counts).",
+        "displayIconImageAssetId": 104879753570397,
+        "created": "2026-11-28T15:22:59.684Z",
+        "updated": "2026-11-28T15:25:05.32Z"
+      },
+      {
         "id": 2058219056,
         "productId": 3725032209,
         "name": "x2 Money",
@@ -571,6 +571,27 @@
         "displayIconImageAssetId": 75617778285583,
         "created": "2026-10-31T17:21:52.427Z",
         "updated": "2026-11-05T17:52:29.32Z"
+      },
+      {
+        "id": 2100181981,
+        "productId": 3737323012,
+        "name": "x4 Luck",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 826958107,
+          "name": "Heavenly Forge Studios",
+          "deprecatedId": 11693497069
+        },
+        "displayName": "x4 Luck",
+        "displayDescription": "Forever x4 luck: every throw rolls the fish 4 times and keeps the rarest! Stacks with Server Luck. Replaces x2 Luck.",
+        "displayIconImageAssetId": 75273429321536,
+        "created": "2026-11-28T15:23:58.37Z",
+        "updated": "2026-11-28T15:26:11.341Z"
       },
       {
         "id": 2099779778,
@@ -634,27 +655,6 @@
         "displayIconImageAssetId": 101293918477833,
         "created": "2026-11-22T11:22:51.721Z",
         "updated": "2026-11-22T11:24:09.808Z"
-      },
-      {
-        "id": 2100181981,
-        "productId": 3737323012,
-        "name": "x4 Luck",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 826958107,
-          "name": "Heavenly Forge Studios",
-          "deprecatedId": 11693497069
-        },
-        "displayName": "x4 Luck",
-        "displayDescription": "Forever x4 luck: every throw rolls the fish 4 times and keeps the rarest! Stacks with Server Luck. Replaces x2 Luck.",
-        "displayIconImageAssetId": 75273429321536,
-        "created": "2026-11-28T15:23:58.37Z",
-        "updated": "2026-11-28T15:26:11.341Z"
       },
       {
         "id": 2098915964,

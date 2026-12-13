@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776189082,
-  "checked_at": "2026-12-13T18:23:10Z",
+  "checked_at": "2026-12-13T19:46:46Z",
   "chart_entry": {
     "universe_id": 10776189082,
     "name": "[UPD] Ragdoll Streets",
-    "playing": 12708,
+    "playing": 11574,
     "root_place_id": 138682348616613,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-11-12T18:01:17.595Z",
       "updated": "2026-12-12T23:33:43.89Z",
-      "playing": 12645,
-      "visits": 12174231,
-      "favorites": 290970,
-      "likes": 6796,
-      "dislikes": 4576,
+      "playing": 11503,
+      "visits": 12275805,
+      "favorites": 292833,
+      "likes": 6855,
+      "dislikes": 4601,
       "likeRatio": 59.8,
       "peak": 14836,
       "peakAt": 1797097500,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 11366,
+        "avgPlaying": 11236,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        14632,
-        14465,
-        14143,
         13210,
         13080,
         12222,
@@ -112,11 +109,14 @@
         13046,
         12763,
         12920,
-        12588
+        12588,
+        12699,
+        12163,
+        11503
       ],
       "url": "https://www.roblox.com/games/138682348616613",
-      "change1h": -1.3,
-      "change24h": -13.8,
+      "change1h": -9.4,
+      "change24h": -18.7,
       "updates": [
         {
           "ts": 1797119100,
@@ -214,27 +214,6 @@
       "updated": "2026-11-30T18:14:08.228Z"
     },
     {
-      "id": 2105142349,
-      "productId": 3739010132,
-      "name": "Second Gun Slot",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 464168286,
-        "name": "MVP concepts",
-        "deprecatedId": 11748399549
-      },
-      "displayName": "Second Gun Slot",
-      "displayDescription": "A second main gun slot on your hotbar, key 2: carry two main guns at once. Equip a new main gun and your last one moves to slot 2. For good, in every server.",
-      "displayIconImageAssetId": 74868506758585,
-      "created": "2026-12-03T10:40:31.869Z",
-      "updated": "2026-12-05T12:01:31.979Z"
-    },
-    {
       "id": 2105658402,
       "productId": 3739010002,
       "name": "Armoured",
@@ -254,6 +233,27 @@
       "displayIconImageAssetId": 105186025835106,
       "created": "2026-12-03T10:40:10.001Z",
       "updated": "2026-12-05T12:01:20.399Z"
+    },
+    {
+      "id": 2105142349,
+      "productId": 3739010132,
+      "name": "Second Gun Slot",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "Second Gun Slot",
+      "displayDescription": "A second main gun slot on your hotbar, key 2: carry two main guns at once. Equip a new main gun and your last one moves to slot 2. For good, in every server.",
+      "displayIconImageAssetId": 74868506758585,
+      "created": "2026-12-03T10:40:31.869Z",
+      "updated": "2026-12-05T12:01:31.979Z"
     },
     {
       "id": 2092472946,
@@ -386,27 +386,6 @@
         "updated": "2026-11-30T18:14:08.228Z"
       },
       {
-        "id": 2105142349,
-        "productId": 3739010132,
-        "name": "Second Gun Slot",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 464168286,
-          "name": "MVP concepts",
-          "deprecatedId": 11748399549
-        },
-        "displayName": "Second Gun Slot",
-        "displayDescription": "A second main gun slot on your hotbar, key 2: carry two main guns at once. Equip a new main gun and your last one moves to slot 2. For good, in every server.",
-        "displayIconImageAssetId": 74868506758585,
-        "created": "2026-12-03T10:40:31.869Z",
-        "updated": "2026-12-05T12:01:31.979Z"
-      },
-      {
         "id": 2105658402,
         "productId": 3739010002,
         "name": "Armoured",
@@ -426,6 +405,27 @@
         "displayIconImageAssetId": 105186025835106,
         "created": "2026-12-03T10:40:10.001Z",
         "updated": "2026-12-05T12:01:20.399Z"
+      },
+      {
+        "id": 2105142349,
+        "productId": 3739010132,
+        "name": "Second Gun Slot",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "Second Gun Slot",
+        "displayDescription": "A second main gun slot on your hotbar, key 2: carry two main guns at once. Equip a new main gun and your last one moves to slot 2. For good, in every server.",
+        "displayIconImageAssetId": 74868506758585,
+        "created": "2026-12-03T10:40:31.869Z",
+        "updated": "2026-12-05T12:01:31.979Z"
       },
       {
         "id": 2092472946,

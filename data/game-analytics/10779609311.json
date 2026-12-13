@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779609311,
-  "checked_at": "2026-12-13T18:22:56Z",
+  "checked_at": "2026-12-13T19:46:05Z",
   "chart_entry": {
     "universe_id": 10779609311,
     "name": "Advanced Engine Simulator",
-    "playing": 15024,
+    "playing": 14498,
     "root_place_id": 122370225980929,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 5,
       "created": "2026-11-28T18:25:10.428Z",
       "updated": "2026-12-13T16:55:36.88Z",
-      "playing": 15095,
-      "visits": 3276169,
-      "favorites": 25427,
-      "likes": 5064,
-      "dislikes": 272,
+      "playing": 14383,
+      "visits": 3352284,
+      "favorites": 26040,
+      "likes": 5196,
+      "dislikes": 282,
       "likeRatio": 94.9,
       "peak": 18310,
       "peakAt": 1797093900,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 13967,
+        "avgPlaying": 13794,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        17843,
-        17445,
-        17495,
         16821,
         16485,
         15776,
@@ -112,18 +109,21 @@
         15678,
         15285,
         15279,
-        15070
+        15070,
+        15065,
+        14568,
+        14383
       ],
       "url": "https://www.roblox.com/games/122370225980929",
-      "change1h": -1.6,
-      "change24h": -15.8,
+      "change1h": -4.5,
+      "change24h": -17.8,
       "updates": [
         {
           "ts": 1797181200,
           "playing": 15613,
           "before": 16286,
-          "after": 15232,
-          "pct": -6.5
+          "after": 14963,
+          "pct": -8.1
         },
         {
           "ts": 1797048900,
@@ -165,27 +165,6 @@
   },
   "passes": [
     {
-      "id": 2108663482,
-      "productId": 3738878224,
-      "name": "EVERY GAMEPASS",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 400907606,
-        "name": "puels",
-        "deprecatedId": 400907606
-      },
-      "displayName": "EVERY GAMEPASS",
-      "displayDescription": "Every game pass in one: 2x Cash, VIP, Pit Crew, Bottomless NOS and Flame Colors, plus the exclusive IRIDESCENT finish.",
-      "displayIconImageAssetId": 95692438278420,
-      "created": "2026-12-03T04:04:39.21Z",
-      "updated": "2026-12-03T05:26:14.959Z"
-    },
-    {
       "id": 2099438229,
       "productId": 3737487744,
       "name": "VIP",
@@ -205,6 +184,27 @@
       "displayIconImageAssetId": 82365412500166,
       "created": "2026-11-29T06:46:54.225Z",
       "updated": "2026-11-29T06:46:54.225Z"
+    },
+    {
+      "id": 2108663482,
+      "productId": 3738878224,
+      "name": "EVERY GAMEPASS",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 400907606,
+        "name": "puels",
+        "deprecatedId": 400907606
+      },
+      "displayName": "EVERY GAMEPASS",
+      "displayDescription": "Every game pass in one: 2x Cash, VIP, Pit Crew, Bottomless NOS and Flame Colors, plus the exclusive IRIDESCENT finish.",
+      "displayIconImageAssetId": 95692438278420,
+      "created": "2026-12-03T04:04:39.21Z",
+      "updated": "2026-12-03T05:26:14.959Z"
     },
     {
       "id": 2099078058,
@@ -228,27 +228,6 @@
       "updated": "2026-11-29T06:46:40.418Z"
     },
     {
-      "id": 2100422041,
-      "productId": 3737487748,
-      "name": "Bottomless NOS",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 400907606,
-        "name": "puels",
-        "deprecatedId": 400907606
-      },
-      "displayName": "Bottomless NOS",
-      "displayDescription": "Your nitrous bottle never runs dry. No refills, ever.",
-      "displayIconImageAssetId": 116589268986170,
-      "created": "2026-11-29T06:46:57.399Z",
-      "updated": "2026-11-29T06:46:57.399Z"
-    },
-    {
       "id": 2100170185,
       "productId": 3737487745,
       "name": "Pit Crew",
@@ -268,6 +247,27 @@
       "displayIconImageAssetId": 70832866371934,
       "created": "2026-11-29T06:46:55.861Z",
       "updated": "2026-12-05T21:17:45.621Z"
+    },
+    {
+      "id": 2100422041,
+      "productId": 3737487748,
+      "name": "Bottomless NOS",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 400907606,
+        "name": "puels",
+        "deprecatedId": 400907606
+      },
+      "displayName": "Bottomless NOS",
+      "displayDescription": "Your nitrous bottle never runs dry. No refills, ever.",
+      "displayIconImageAssetId": 116589268986170,
+      "created": "2026-11-29T06:46:57.399Z",
+      "updated": "2026-11-29T06:46:57.399Z"
     },
     {
       "id": 2100080149,
@@ -295,27 +295,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2108663482,
-        "productId": 3738878224,
-        "name": "EVERY GAMEPASS",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 400907606,
-          "name": "puels",
-          "deprecatedId": 400907606
-        },
-        "displayName": "EVERY GAMEPASS",
-        "displayDescription": "Every game pass in one: 2x Cash, VIP, Pit Crew, Bottomless NOS and Flame Colors, plus the exclusive IRIDESCENT finish.",
-        "displayIconImageAssetId": 95692438278420,
-        "created": "2026-12-03T04:04:39.21Z",
-        "updated": "2026-12-03T05:26:14.959Z"
-      },
-      {
         "id": 2099438229,
         "productId": 3737487744,
         "name": "VIP",
@@ -335,6 +314,27 @@
         "displayIconImageAssetId": 82365412500166,
         "created": "2026-11-29T06:46:54.225Z",
         "updated": "2026-11-29T06:46:54.225Z"
+      },
+      {
+        "id": 2108663482,
+        "productId": 3738878224,
+        "name": "EVERY GAMEPASS",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 400907606,
+          "name": "puels",
+          "deprecatedId": 400907606
+        },
+        "displayName": "EVERY GAMEPASS",
+        "displayDescription": "Every game pass in one: 2x Cash, VIP, Pit Crew, Bottomless NOS and Flame Colors, plus the exclusive IRIDESCENT finish.",
+        "displayIconImageAssetId": 95692438278420,
+        "created": "2026-12-03T04:04:39.21Z",
+        "updated": "2026-12-03T05:26:14.959Z"
       },
       {
         "id": 2099078058,
@@ -358,27 +358,6 @@
         "updated": "2026-11-29T06:46:40.418Z"
       },
       {
-        "id": 2100422041,
-        "productId": 3737487748,
-        "name": "Bottomless NOS",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 400907606,
-          "name": "puels",
-          "deprecatedId": 400907606
-        },
-        "displayName": "Bottomless NOS",
-        "displayDescription": "Your nitrous bottle never runs dry. No refills, ever.",
-        "displayIconImageAssetId": 116589268986170,
-        "created": "2026-11-29T06:46:57.399Z",
-        "updated": "2026-11-29T06:46:57.399Z"
-      },
-      {
         "id": 2100170185,
         "productId": 3737487745,
         "name": "Pit Crew",
@@ -398,6 +377,27 @@
         "displayIconImageAssetId": 70832866371934,
         "created": "2026-11-29T06:46:55.861Z",
         "updated": "2026-12-05T21:17:45.621Z"
+      },
+      {
+        "id": 2100422041,
+        "productId": 3737487748,
+        "name": "Bottomless NOS",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 400907606,
+          "name": "puels",
+          "deprecatedId": 400907606
+        },
+        "displayName": "Bottomless NOS",
+        "displayDescription": "Your nitrous bottle never runs dry. No refills, ever.",
+        "displayIconImageAssetId": 116589268986170,
+        "created": "2026-11-29T06:46:57.399Z",
+        "updated": "2026-11-29T06:46:57.399Z"
       },
       {
         "id": 2100080149,

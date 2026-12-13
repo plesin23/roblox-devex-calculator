@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773741560,
-  "checked_at": "2026-12-13T18:24:08Z",
+  "checked_at": "2026-12-13T19:47:43Z",
   "chart_entry": {
     "universe_id": 10773741560,
     "name": "The Survival Games  [BETA]",
-    "playing": 5598,
+    "playing": 6343,
     "root_place_id": 72106829458460,
     "creator": "",
     "visits": null,
@@ -30,21 +30,21 @@
       "maxPlayers": 30,
       "created": "2026-10-30T01:12:59.648Z",
       "updated": "2026-12-13T02:55:47.738Z",
-      "playing": 5539,
-      "visits": 11178107,
-      "favorites": 51808,
-      "likes": 8375,
-      "dislikes": 1873,
+      "playing": 6408,
+      "visits": 11307009,
+      "favorites": 52091,
+      "likes": 8435,
+      "dislikes": 1884,
       "likeRatio": 81.7,
-      "peak": 6306,
-      "peakAt": 1796588100,
+      "peak": 6408,
+      "peakAt": 1797191263,
       "trackedSince": 1796061600,
       "estRevenue": {
         "monthlyUsd": 25026,
         "lowUsd": 15016,
         "highUsd": 40042,
         "monthlyRobux": 6585850,
-        "avgPlaying": 3998,
+        "avgPlaying": 4050,
         "basis": "Top Earning chart",
         "earningRank": 467,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        4974,
-        5205,
-        5416,
         5711,
         5877,
         5209,
@@ -110,11 +107,14 @@
         4790,
         5120,
         5435,
-        5547
+        5547,
+        5844,
+        6017,
+        6348
       ],
       "url": "https://www.roblox.com/games/72106829458460",
-      "change1h": 5,
-      "change24h": 14.4,
+      "change1h": 9.7,
+      "change24h": 18.3,
       "updates": [
         {
           "ts": 1797129900,
@@ -233,27 +233,6 @@
       "updated": "2026-11-26T05:03:35.781Z"
     },
     {
-      "id": 2094208389,
-      "productId": 3733712034,
-      "name": "VIP Perk Pass!",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34444780,
-        "name": "Appleseed Studios",
-        "deprecatedId": 6142563587
-      },
-      "displayName": "VIP Perk Pass!",
-      "displayDescription": "- custom title in game\r\n- boosted 2x XP gain\r\n- gift pack after bloodbath\r\n",
-      "displayIconImageAssetId": 83030367338109,
-      "created": "2026-11-19T22:59:40.273Z",
-      "updated": "2026-11-20T17:51:32.002Z"
-    },
-    {
       "id": 2102299362,
       "productId": 3737644634,
       "name": "Territory priority!",
@@ -273,6 +252,27 @@
       "displayIconImageAssetId": 72500439356558,
       "created": "2026-11-29T20:43:36.273Z",
       "updated": "2026-11-29T20:44:13.241Z"
+    },
+    {
+      "id": 2094208389,
+      "productId": 3733712034,
+      "name": "VIP Perk Pass!",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34444780,
+        "name": "Appleseed Studios",
+        "deprecatedId": 6142563587
+      },
+      "displayName": "VIP Perk Pass!",
+      "displayDescription": "- custom title in game\r\n- boosted 2x XP gain\r\n- gift pack after bloodbath\r\n",
+      "displayIconImageAssetId": 83030367338109,
+      "created": "2026-11-19T22:59:40.273Z",
+      "updated": "2026-11-20T17:51:32.002Z"
     },
     {
       "id": 2098916364,
@@ -468,27 +468,6 @@
         "updated": "2026-11-26T05:03:35.781Z"
       },
       {
-        "id": 2094208389,
-        "productId": 3733712034,
-        "name": "VIP Perk Pass!",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34444780,
-          "name": "Appleseed Studios",
-          "deprecatedId": 6142563587
-        },
-        "displayName": "VIP Perk Pass!",
-        "displayDescription": "- custom title in game\r\n- boosted 2x XP gain\r\n- gift pack after bloodbath\r\n",
-        "displayIconImageAssetId": 83030367338109,
-        "created": "2026-11-19T22:59:40.273Z",
-        "updated": "2026-11-20T17:51:32.002Z"
-      },
-      {
         "id": 2102299362,
         "productId": 3737644634,
         "name": "Territory priority!",
@@ -508,6 +487,27 @@
         "displayIconImageAssetId": 72500439356558,
         "created": "2026-11-29T20:43:36.273Z",
         "updated": "2026-11-29T20:44:13.241Z"
+      },
+      {
+        "id": 2094208389,
+        "productId": 3733712034,
+        "name": "VIP Perk Pass!",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34444780,
+          "name": "Appleseed Studios",
+          "deprecatedId": 6142563587
+        },
+        "displayName": "VIP Perk Pass!",
+        "displayDescription": "- custom title in game\r\n- boosted 2x XP gain\r\n- gift pack after bloodbath\r\n",
+        "displayIconImageAssetId": 83030367338109,
+        "created": "2026-11-19T22:59:40.273Z",
+        "updated": "2026-11-20T17:51:32.002Z"
       },
       {
         "id": 2098916364,
