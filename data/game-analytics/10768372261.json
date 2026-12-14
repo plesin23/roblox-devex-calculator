@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10768372261,
-  "checked_at": "2026-12-13T23:27:11Z",
+  "checked_at": "2026-12-14T02:16:00Z",
   "chart_entry": {
     "universe_id": 10768372261,
     "name": "Patrol Sim",
-    "playing": 37571,
+    "playing": 36732,
     "root_place_id": 99890824883215,
     "creator": "",
     "visits": null,
@@ -29,46 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-37f19c79a9001585e4cbeab2528db282/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-09-27T20:19:28.75Z",
-      "updated": "2026-12-13T23:25:25.626Z",
-      "playing": 37620,
-      "visits": 21185813,
-      "favorites": 91592,
-      "likes": 28939,
-      "dislikes": 1735,
-      "likeRatio": 94.3,
+      "updated": "2026-12-14T02:07:14.364Z",
+      "playing": 36404,
+      "visits": 21577607,
+      "favorites": 93459,
+      "likes": 29537,
+      "dislikes": 1767,
+      "likeRatio": 94.4,
       "peak": 62580,
       "peakAt": 1797184800,
       "trackedSince": 1796147607,
       "estRevenue": {
-        "monthlyUsd": 193921,
-        "lowUsd": 116353,
-        "highUsd": 310274,
-        "monthlyRobux": 51031869,
-        "avgPlaying": 45676,
+        "monthlyUsd": 255958,
+        "lowUsd": 153575,
+        "highUsd": 409533,
+        "monthlyRobux": 67357360,
+        "avgPlaying": 45423,
         "basis": "Top Earning chart",
-        "earningRank": 71,
+        "earningRank": 55,
         "tiers": {
           "low": {
-            "usd": 116353,
-            "robux": 30619122
+            "usd": 153575,
+            "robux": 40414416
           },
           "typical": {
-            "usd": 193921,
-            "robux": 51031869
+            "usd": 255958,
+            "robux": 67357360
           },
           "high": {
-            "usd": 310274,
-            "robux": 81650991
+            "usd": 409533,
+            "robux": 107771777
           }
         }
       },
       "spark": [
-        36550,
-        39467,
-        41861,
-        42776,
-        43075,
-        42991,
         42842,
         42352,
         41439,
@@ -110,18 +104,31 @@
         44846,
         42281,
         40163,
-        37943
+        37943,
+        37110,
+        38946,
+        39965,
+        39516,
+        38942,
+        36404
       ],
       "url": "https://www.roblox.com/games/99890824883215",
-      "change1h": -9.1,
-      "change24h": 2.1,
+      "change1h": -7.9,
+      "change24h": -15.3,
       "updates": [
+        {
+          "ts": 1797212700,
+          "playing": 38942,
+          "before": 38766,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797201000,
           "playing": 41384,
           "before": 51067,
-          "after": null,
-          "pct": null
+          "after": 38766,
+          "pct": -24.1
         },
         {
           "ts": 1797189300,
@@ -178,13 +185,6 @@
           "before": 52917,
           "after": 49723,
           "pct": -6
-        },
-        {
-          "ts": 1797064200,
-          "playing": 31924,
-          "before": 29206,
-          "after": 34474,
-          "pct": 18
         }
       ]
     }
