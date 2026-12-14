@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 4949420752,
-  "checked_at": "2026-12-11T21:34:17Z",
+  "checked_at": "2026-12-14T17:58:19Z",
   "chart_entry": {
     "universe_id": 4949420752,
     "name": "Realistic Street Soccer",
-    "playing": 16087,
+    "playing": 16307,
     "root_place_id": 14315258385,
     "creator": "The Builder's Legion",
-    "visits": 1833444584,
+    "visits": 1838414037,
     "icon_url": "https://tr.rbxcdn.com/180DAY-da0313825baab9d7810793c030c5bd21/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 89
+    "rank_change": null,
+    "rank": 97
   },
   "robloxGame": null,
   "secondary": {
@@ -29,43 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-da0313825baab9d7810793c030c5bd21/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2023-08-04T18:34:38.06Z",
-      "updated": "2026-11-26T20:28:41.464Z",
-      "playing": 15945,
-      "visits": 1833450280,
-      "favorites": 887878,
-      "likes": 526391,
-      "dislikes": 95923,
+      "updated": "2026-12-12T23:33:15.432Z",
+      "playing": 16292,
+      "visits": 1838419153,
+      "favorites": 890244,
+      "likes": 527612,
+      "dislikes": 96080,
       "likeRatio": 84.6,
       "peak": 21732,
       "peakAt": 1795370400,
       "trackedSince": 1795190400,
       "estRevenue": {
-        "monthlyUsd": 25561,
-        "lowUsd": 15337,
-        "highUsd": 40898,
-        "monthlyRobux": 6726645,
-        "avgPlaying": 15463,
+        "monthlyUsd": 24910,
+        "lowUsd": 14946,
+        "highUsd": 39856,
+        "monthlyRobux": 6555328,
+        "avgPlaying": 16292,
         "basis": "Top Earning chart",
-        "earningRank": 458,
+        "earningRank": 469,
         "tiers": {
           "low": {
-            "usd": 15337,
-            "robux": 4035987
+            "usd": 14946,
+            "robux": 3933197
           },
           "typical": {
-            "usd": 25561,
-            "robux": 6726645
+            "usd": 24910,
+            "robux": 6555328
           },
           "high": {
-            "usd": 40898,
-            "robux": 10762633
+            "usd": 39856,
+            "robux": 10488525
           }
         }
       },
       "spark": [
-        13908,
-        13071,
-        11017,
         3976,
         3836,
         6261,
@@ -110,12 +107,22 @@
         17255,
         17158,
         16468,
-        16102
+        16102,
+        15535,
+        15300,
+        16508
       ],
       "url": "https://www.roblox.com/games/14315258385",
-      "change1h": -7.1,
-      "change24h": 13.7,
+      "change1h": null,
+      "change24h": null,
       "updates": [
+        {
+          "ts": 1797128100,
+          "playing": 15041,
+          "before": null,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1795717800,
           "playing": 16431,
@@ -132,8 +139,8 @@
       "productId": 1614918097,
       "name": "VIP",
       "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -146,28 +153,7 @@
       "displayDescription": "2x Coins!\r\n2x EXP!\r\nGolden Tag in the chat!\r\nGolden overhead UI in the lobby!\r\nMore features coming soon!",
       "displayIconImageAssetId": 15541064469,
       "created": "2023-08-17T02:41:20.427Z",
-      "updated": "2026-08-06T10:30:00.244Z"
-    },
-    {
-      "id": 252525072,
-      "productId": 1639504073,
-      "name": "Celebration Pack #1",
-      "isForSale": true,
-      "price": 95,
-      "userBasePriceInRobux": 95,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 2801805,
-        "name": "The Builder's Legion",
-        "deprecatedId": 117893151
-      },
-      "displayName": "Celebration Pack #1",
-      "displayDescription": "INCLUDES:\r\n- Backflip\r\n- Griddy dance\r\n- Silly dance",
-      "displayIconImageAssetId": 14731424624,
-      "created": "2023-09-09T20:47:05.427Z",
-      "updated": "2026-08-06T13:08:22.652Z"
+      "updated": "2026-12-12T18:59:37.85Z"
     },
     {
       "id": 252525830,
@@ -188,7 +174,28 @@
       "displayDescription": "INCLUDES:\r\n- Electro shuffle\r\n- Brazilian Dance\r\n- Take The L",
       "displayIconImageAssetId": 14731420306,
       "created": "2023-09-09T20:48:14.597Z",
-      "updated": "2026-08-06T13:08:23.063Z"
+      "updated": "2026-12-12T18:59:37.976Z"
+    },
+    {
+      "id": 252525072,
+      "productId": 1639504073,
+      "name": "Celebration Pack #1",
+      "isForSale": true,
+      "price": 95,
+      "userBasePriceInRobux": 95,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 2801805,
+        "name": "The Builder's Legion",
+        "deprecatedId": 117893151
+      },
+      "displayName": "Celebration Pack #1",
+      "displayDescription": "INCLUDES:\r\n- Backflip\r\n- Griddy dance\r\n- Silly dance",
+      "displayIconImageAssetId": 14731424624,
+      "created": "2023-09-09T20:47:05.427Z",
+      "updated": "2026-12-12T18:59:37.85Z"
     },
     {
       "id": 252525459,
@@ -209,15 +216,15 @@
       "displayDescription": "INCLUDES:\r\n- Orange justice\r\n- Floss\r\n- Hype dance",
       "displayIconImageAssetId": 14731421879,
       "created": "2023-09-09T20:47:40.807Z",
-      "updated": "2026-08-06T13:08:22.853Z"
+      "updated": "2026-12-12T18:59:37.85Z"
     },
     {
       "id": 255752745,
       "productId": 1644328904,
       "name": "Custom Jersey",
       "isForSale": true,
-      "price": 15,
-      "userBasePriceInRobux": 15,
+      "price": 20,
+      "userBasePriceInRobux": 20,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -230,15 +237,15 @@
       "displayDescription": "Pick a custom name and number on your jersey!\r\n\r\nPress the Avatar icon > Jersey to access the jersey customization panel.",
       "displayIconImageAssetId": 14783934799,
       "created": "2023-09-16T01:03:48.94Z",
-      "updated": "2026-08-06T13:37:08.639Z"
+      "updated": "2026-12-12T18:59:37.976Z"
     },
     {
       "id": 984088808,
       "productId": 2667143475,
       "name": "Santa Hat",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 125,
+      "userBasePriceInRobux": 125,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -251,15 +258,15 @@
       "displayDescription": "=== Available for a LIMITED TIME! ===\r\n+ Exclusive \"Santa Hat\" LEGENDARY hat!\r\n\r\n[ Do not delete the game-pass ]",
       "displayIconImageAssetId": 95369835977544,
       "created": "2024-11-30T19:50:07.282Z",
-      "updated": "2026-08-08T02:17:21.994Z"
+      "updated": "2026-12-12T23:00:22.984Z"
     },
     {
       "id": 983762131,
       "productId": 2667143523,
       "name": "White Beard",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 95,
+      "userBasePriceInRobux": 95,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -272,7 +279,7 @@
       "displayDescription": "=== Available for a LIMITED TIME! ===\r\n+ Exclusive \"White Beard\" LEGENDARY beard!\r\n\r\n[ Do not delete the game-pass ]",
       "displayIconImageAssetId": 108834678726103,
       "created": "2024-11-30T19:48:21.602Z",
-      "updated": "2026-08-08T02:14:21.24Z"
+      "updated": "2026-12-12T23:00:34.414Z"
     },
     {
       "id": 976742040,
@@ -409,8 +416,8 @@
         "productId": 1614918097,
         "name": "VIP",
         "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -423,28 +430,7 @@
         "displayDescription": "2x Coins!\r\n2x EXP!\r\nGolden Tag in the chat!\r\nGolden overhead UI in the lobby!\r\nMore features coming soon!",
         "displayIconImageAssetId": 15541064469,
         "created": "2023-08-17T02:41:20.427Z",
-        "updated": "2026-08-06T10:30:00.244Z"
-      },
-      {
-        "id": 252525072,
-        "productId": 1639504073,
-        "name": "Celebration Pack #1",
-        "isForSale": true,
-        "price": 95,
-        "userBasePriceInRobux": 95,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 2801805,
-          "name": "The Builder's Legion",
-          "deprecatedId": 117893151
-        },
-        "displayName": "Celebration Pack #1",
-        "displayDescription": "INCLUDES:\r\n- Backflip\r\n- Griddy dance\r\n- Silly dance",
-        "displayIconImageAssetId": 14731424624,
-        "created": "2023-09-09T20:47:05.427Z",
-        "updated": "2026-08-06T13:08:22.652Z"
+        "updated": "2026-12-12T18:59:37.85Z"
       },
       {
         "id": 252525830,
@@ -465,7 +451,28 @@
         "displayDescription": "INCLUDES:\r\n- Electro shuffle\r\n- Brazilian Dance\r\n- Take The L",
         "displayIconImageAssetId": 14731420306,
         "created": "2023-09-09T20:48:14.597Z",
-        "updated": "2026-08-06T13:08:23.063Z"
+        "updated": "2026-12-12T18:59:37.976Z"
+      },
+      {
+        "id": 252525072,
+        "productId": 1639504073,
+        "name": "Celebration Pack #1",
+        "isForSale": true,
+        "price": 95,
+        "userBasePriceInRobux": 95,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 2801805,
+          "name": "The Builder's Legion",
+          "deprecatedId": 117893151
+        },
+        "displayName": "Celebration Pack #1",
+        "displayDescription": "INCLUDES:\r\n- Backflip\r\n- Griddy dance\r\n- Silly dance",
+        "displayIconImageAssetId": 14731424624,
+        "created": "2023-09-09T20:47:05.427Z",
+        "updated": "2026-12-12T18:59:37.85Z"
       },
       {
         "id": 252525459,
@@ -486,15 +493,15 @@
         "displayDescription": "INCLUDES:\r\n- Orange justice\r\n- Floss\r\n- Hype dance",
         "displayIconImageAssetId": 14731421879,
         "created": "2023-09-09T20:47:40.807Z",
-        "updated": "2026-08-06T13:08:22.853Z"
+        "updated": "2026-12-12T18:59:37.85Z"
       },
       {
         "id": 255752745,
         "productId": 1644328904,
         "name": "Custom Jersey",
         "isForSale": true,
-        "price": 15,
-        "userBasePriceInRobux": 15,
+        "price": 20,
+        "userBasePriceInRobux": 20,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -507,15 +514,15 @@
         "displayDescription": "Pick a custom name and number on your jersey!\r\n\r\nPress the Avatar icon > Jersey to access the jersey customization panel.",
         "displayIconImageAssetId": 14783934799,
         "created": "2023-09-16T01:03:48.94Z",
-        "updated": "2026-08-06T13:37:08.639Z"
+        "updated": "2026-12-12T18:59:37.976Z"
       },
       {
         "id": 984088808,
         "productId": 2667143475,
         "name": "Santa Hat",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 125,
+        "userBasePriceInRobux": 125,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -528,15 +535,15 @@
         "displayDescription": "=== Available for a LIMITED TIME! ===\r\n+ Exclusive \"Santa Hat\" LEGENDARY hat!\r\n\r\n[ Do not delete the game-pass ]",
         "displayIconImageAssetId": 95369835977544,
         "created": "2024-11-30T19:50:07.282Z",
-        "updated": "2026-08-08T02:17:21.994Z"
+        "updated": "2026-12-12T23:00:22.984Z"
       },
       {
         "id": 983762131,
         "productId": 2667143523,
         "name": "White Beard",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 95,
+        "userBasePriceInRobux": 95,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -549,7 +556,7 @@
         "displayDescription": "=== Available for a LIMITED TIME! ===\r\n+ Exclusive \"White Beard\" LEGENDARY beard!\r\n\r\n[ Do not delete the game-pass ]",
         "displayIconImageAssetId": 108834678726103,
         "created": "2024-11-30T19:48:21.602Z",
-        "updated": "2026-08-08T02:14:21.24Z"
+        "updated": "2026-12-12T23:00:34.414Z"
       },
       {
         "id": 976742040,

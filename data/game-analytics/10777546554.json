@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777546554,
-  "checked_at": "2026-12-14T16:16:25Z",
+  "checked_at": "2026-12-14T17:59:28Z",
   "chart_entry": {
     "universe_id": 10777546554,
     "name": "[RANKED] Killstreak FFA",
-    "playing": 7648,
+    "playing": 7091,
     "root_place_id": 123238318158798,
     "creator": "",
     "visits": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-31235153eac8486ced7b25ce0ed7ec47/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-18T16:54:29.309Z",
-      "updated": "2026-12-14T15:32:30.584Z",
-      "playing": 7659,
-      "visits": 10323717,
-      "favorites": 17180,
-      "likes": 9153,
-      "dislikes": 4217,
-      "likeRatio": 68.5,
+      "updated": "2026-12-14T17:36:50.302Z",
+      "playing": 7199,
+      "visits": 10462292,
+      "favorites": 17287,
+      "likes": 9225,
+      "dislikes": 4258,
+      "likeRatio": 68.4,
       "peak": 15209,
       "peakAt": 1797098400,
       "trackedSince": 1796486400,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5916,
+        "avgPlaying": 5730,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        11186,
-        10666,
-        10331,
         10426,
         10144,
         9465,
@@ -112,18 +109,28 @@
         6800,
         7233,
         7334,
-        7659
+        7659,
+        7582,
+        7300,
+        7103
       ],
       "url": "https://www.roblox.com/games/123238318158798",
-      "change1h": 5.9,
-      "change24h": -29.3,
+      "change1h": -4.3,
+      "change24h": -31.5,
       "updates": [
+        {
+          "ts": 1797270300,
+          "playing": 7103,
+          "before": 7367,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797257700,
           "playing": 6844,
           "before": 6153,
-          "after": 7200,
-          "pct": 17
+          "after": 7295,
+          "pct": 18.6
         },
         {
           "ts": 1797245100,
@@ -180,13 +187,6 @@
           "before": 12818,
           "after": 7678,
           "pct": -40.1
-        },
-        {
-          "ts": 1796832900,
-          "playing": 13722,
-          "before": 12641,
-          "after": 13013,
-          "pct": 2.9
         }
       ]
     }
