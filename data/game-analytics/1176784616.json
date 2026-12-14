@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 1176784616,
-  "checked_at": "2026-12-14T21:32:25Z",
+  "checked_at": "2026-12-14T23:44:07Z",
   "chart_entry": {
     "universe_id": 1176784616,
     "name": "Tower Defense Simulator",
-    "playing": 9982,
+    "playing": 8474,
     "root_place_id": 3260590327,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 62
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 1176784616,
+    "rootPlaceId": 3260590327,
+    "name": "Tower Defense Simulator",
+    "description": "Place units to defend against hordes of zombies! Team up with friends and face against even stronger bosses to unlock new units!\n\n👥💵 Join the Paradoxum Games group for +$100 starting cash!\n\n👍 Thumbs up and favorite for more quality updates! 🌟\n\nVersion 2.23.0\n⚡Tower Refresh: Electroshocker\n\nVersion 2.22.0\n🎯Tower Refresh: Hunter",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 4914494,
+      "name": "Paradoxum Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 8534,
+    "visits": 5131201296,
+    "maxPlayers": 50,
+    "created": "2019-06-05T04:21:45.977Z",
+    "updated": "2026-12-14T22:58:29.681Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Strategy",
+    "genre_l2": "Tower Defense",
+    "untranslated_genre_l1": "strategy",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 3562119,
+    "canonicalUrlPath": "/games/3260590327/Tower-Defense-Simulator",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 1176784616,
@@ -29,11 +69,11 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0efae9ee67ecaf0128be8e88f1633ac8/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2019-06-05T04:21:45.977Z",
-      "updated": "2026-12-12T01:05:16.728Z",
-      "playing": 9964,
-      "visits": 5131105746,
-      "favorites": 3562100,
-      "likes": 2102013,
+      "updated": "2026-12-14T22:58:29.681Z",
+      "playing": 8529,
+      "visits": 5131203877,
+      "favorites": 3562122,
+      "likes": 2102043,
       "dislikes": 131502,
       "likeRatio": 94.1,
       "peak": 55841,
@@ -44,7 +84,7 @@
         "lowUsd": 217098,
         "highUsd": 578927,
         "monthlyRobux": 95218228,
-        "avgPlaying": 10171,
+        "avgPlaying": 10007,
         "basis": "Top Earning chart",
         "earningRank": 40,
         "tiers": {
@@ -63,10 +103,6 @@
         }
       },
       "spark": [
-        11946,
-        11311,
-        10777,
-        10650,
         10546,
         10632,
         10651,
@@ -110,12 +146,23 @@
         10804,
         10446,
         10373,
-        9964
+        9964,
+        9744,
+        9410,
+        9290,
+        9230
       ],
       "url": "https://www.roblox.com/games/3260590327",
-      "change1h": -4.6,
+      "change1h": -9.2,
       "change24h": -19.6,
       "updates": [
+        {
+          "ts": 1797289200,
+          "playing": 9290,
+          "before": 10064,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797038100,
           "playing": 14318,
@@ -178,13 +225,6 @@
           "before": 12690,
           "after": 12037,
           "pct": -5.1
-        },
-        {
-          "ts": 1795473000,
-          "playing": 10544,
-          "before": 11705,
-          "after": 10122,
-          "pct": -13.5
         }
       ]
     }

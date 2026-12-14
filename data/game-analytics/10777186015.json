@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777186015,
-  "checked_at": "2026-12-14T21:32:32Z",
+  "checked_at": "2026-12-14T23:44:14Z",
   "chart_entry": {
     "universe_id": 10777186015,
     "name": "Block PVP",
-    "playing": 7410,
+    "playing": 7445,
     "root_place_id": 104293512812895,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 67
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10777186015,
+    "rootPlaceId": 104293512812895,
+    "name": "Block PVP",
+    "description": "⚔️ Block PVP with the newest combat: maces, blast crystals, spears and TNT carts! Choose from 5 maxed-out kits and fight in an arena you can blow apart.\n\n💎 Crystal: blast crystals and blast anchors\n🛤️ Cart: lay rails and set off TNT carts\n🔨 Mace: glide in with rockets and wind orbs, then smash\n💣 TNT: knock lit TNT at players with a spear\n🗡️ Sword: Sword, axe and shield\n\n⛏️ Break, build and blow up the map\n🔁 Every kill restocks your crystals, TNT, rockets and more\n🎒 Save your own hotbar layout for each kit\n🤖 Practice against a bot on your own private map\n\n📱 Play on PC, phone and tablet\n👍 Enjoying the game? Leave a like!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 539264663,
+      "name": "ShiroVerse",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 7413,
+    "visits": 18771799,
+    "maxPlayers": 20,
+    "created": "2026-11-16T20:00:42.512Z",
+    "updated": "2026-12-14T23:05:37.27Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 37183,
+    "canonicalUrlPath": "/games/104293512812895/Block-PVP",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10777186015,
@@ -29,46 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3a227d3ec81bafc3bb46d68bd88a4a7d/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-16T20:00:42.512Z",
-      "updated": "2026-12-14T21:29:06.878Z",
-      "playing": 7360,
-      "visits": 18701616,
-      "favorites": 37064,
-      "likes": 22137,
-      "dislikes": 1970,
+      "updated": "2026-12-14T23:41:43.92Z",
+      "playing": 7396,
+      "visits": 18773458,
+      "favorites": 37185,
+      "likes": 22223,
+      "dislikes": 1976,
       "likeRatio": 91.8,
       "peak": 22356,
       "peakAt": 1796487300,
       "trackedSince": 1795935600,
       "estRevenue": {
-        "monthlyUsd": 24345,
-        "lowUsd": 9738,
-        "highUsd": 60864,
-        "monthlyRobux": 6406703,
-        "avgPlaying": 9930,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 9819,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9738,
-            "robux": 2562681,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24345,
-            "robux": 6406703,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60864,
-            "robux": 16016758,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        8841,
-        8504,
-        8100,
-        8189,
         8405,
         9449,
         9554,
@@ -112,18 +148,29 @@
         9445,
         8417,
         7816,
-        7453
+        7453,
+        7323,
+        7232,
+        7104,
+        6929
       ],
       "url": "https://www.roblox.com/games/104293512812895",
-      "change1h": -12.6,
-      "change24h": -18.8,
+      "change1h": 2,
+      "change24h": -9.6,
       "updates": [
+        {
+          "ts": 1797288300,
+          "playing": 7250,
+          "before": 8067,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797276600,
           "playing": 10025,
           "before": 12562,
-          "after": 8448,
-          "pct": -32.8
+          "after": 8067,
+          "pct": -35.8
         },
         {
           "ts": 1797264900,
@@ -180,13 +227,6 @@
           "before": 9343,
           "after": 9792,
           "pct": 4.8
-        },
-        {
-          "ts": 1796003100,
-          "playing": 2351,
-          "before": 2498,
-          "after": 2205,
-          "pct": -11.8
         }
       ]
     }

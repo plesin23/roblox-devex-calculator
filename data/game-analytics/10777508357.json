@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10777508357,
-  "checked_at": "2026-12-14T21:31:38Z",
+  "checked_at": "2026-12-14T23:43:02Z",
   "chart_entry": {
     "universe_id": 10777508357,
     "name": "Survive the Liminal Train",
-    "playing": 15419,
+    "playing": 16339,
     "root_place_id": 111362636621019,
-    "creator": "",
-    "visits": null,
+    "creator": "Lemonal Studios",
+    "visits": 14237455,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cc53f513f8b02a055c93caa5c51cb9de/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 11
+    "rank_change": -1,
+    "rank": 12
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10777508357,
+    "rootPlaceId": 111362636621019,
+    "name": "Survive the Liminal Train",
+    "description": "🚂 NEXT STOP: ???\n\nWhere does this train go? Every station is a place you almost remember... and none of them are safe.\n\n🚪 A new minigame behind every door, every stop!\n\n🏃 Step through the door!\n👀 Don't trust what you see!\n☠️ Try to survive and make it back to the train!\n\nThe train never stops for long. Will you survive?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 87142480,
+      "name": "Lemonal Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 16417,
+    "visits": 14237455,
+    "maxPlayers": 20,
+    "created": "2026-11-18T12:07:04.29Z",
+    "updated": "2026-12-14T23:13:25.637Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "PlayerChoice",
+    "genre": "All",
+    "genre_l1": "Party & Casual",
+    "genre_l2": "",
+    "untranslated_genre_l1": "party_and_casual",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 580970,
+    "canonicalUrlPath": "/games/111362636621019/Survive-the-Liminal-Train",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10777508357,
@@ -29,44 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cc53f513f8b02a055c93caa5c51cb9de/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-18T12:07:04.29Z",
-      "updated": "2026-12-14T21:10:34.304Z",
-      "playing": 15609,
-      "visits": 14069530,
-      "favorites": 574369,
-      "likes": 20370,
-      "dislikes": 1899,
-      "likeRatio": 91.5,
+      "updated": "2026-12-14T23:13:25.637Z",
+      "playing": 16339,
+      "visits": 14239970,
+      "favorites": 581035,
+      "likes": 20626,
+      "dislikes": 1933,
+      "likeRatio": 91.4,
       "peak": 26639,
       "peakAt": 1797000300,
       "trackedSince": 1796033700,
       "estRevenue": {
-        "monthlyUsd": 37489,
-        "lowUsd": 22493,
-        "highUsd": 59982,
-        "monthlyRobux": 9865520,
-        "avgPlaying": 17779,
+        "monthlyUsd": 37744,
+        "lowUsd": 22646,
+        "highUsd": 60390,
+        "monthlyRobux": 9932562,
+        "avgPlaying": 17698,
         "basis": "Top Earning chart",
-        "earningRank": 322,
+        "earningRank": 320,
         "tiers": {
           "low": {
-            "usd": 22493,
-            "robux": 5919312
+            "usd": 22646,
+            "robux": 5959537
           },
           "typical": {
-            "usd": 37489,
-            "robux": 9865520
+            "usd": 37744,
+            "robux": 9932562
           },
           "high": {
-            "usd": 59982,
-            "robux": 15784832
+            "usd": 60390,
+            "robux": 15892099
           }
         }
       },
       "spark": [
-        16968,
-        16303,
-        16267,
-        16246,
         16250,
         16696,
         17078,
@@ -110,18 +146,29 @@
         16758,
         16432,
         15582,
-        15609
+        15609,
+        15702,
+        15254,
+        15866,
+        15566
       ],
       "url": "https://www.roblox.com/games/111362636621019",
-      "change1h": -5,
-      "change24h": -10.7,
+      "change1h": 5.2,
+      "change24h": 1,
       "updates": [
+        {
+          "ts": 1797286500,
+          "playing": 15358,
+          "before": 16251,
+          "after": 15630,
+          "pct": -3.8
+        },
         {
           "ts": 1797274800,
           "playing": 17571,
           "before": 18282,
-          "after": 16356,
-          "pct": -10.5
+          "after": 16251,
+          "pct": -11.1
         },
         {
           "ts": 1797263100,
@@ -178,13 +225,6 @@
           "before": 22519,
           "after": 24482,
           "pct": 8.7
-        },
-        {
-          "ts": 1797057900,
-          "playing": 20565,
-          "before": 23231,
-          "after": 18789,
-          "pct": -19.1
         }
       ]
     }
