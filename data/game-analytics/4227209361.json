@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 4227209361,
-  "checked_at": "2026-12-14T17:57:12Z",
+  "checked_at": "2026-12-14T19:51:37Z",
   "chart_entry": {
     "universe_id": 4227209361,
     "name": "obby but you shrink every stage",
-    "playing": 24609,
+    "playing": 24326,
     "root_place_id": 11942767512,
     "creator": "Unrealith",
-    "visits": 2796433,
+    "visits": 3015476,
     "icon_url": "https://tr.rbxcdn.com/180DAY-62813928d1edfe2438cfb874e6c62167/150/150/Image/Png/noFilter",
-    "rank_change": 10,
-    "rank": 60
+    "rank_change": 7,
+    "rank": 53
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 16,
       "created": "2022-12-27T17:35:33.763Z",
       "updated": "2026-12-14T15:45:13.823Z",
-      "playing": 24518,
-      "visits": 2801263,
-      "favorites": 5051,
-      "likes": 704,
-      "dislikes": 446,
-      "likeRatio": 61.2,
+      "playing": 24315,
+      "visits": 3019927,
+      "favorites": 5448,
+      "likes": 760,
+      "dislikes": 478,
+      "likeRatio": 61.4,
       "peak": 30651,
       "peakAt": 1797254100,
       "trackedSince": 1797192900,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 18803,
+        "avgPlaying": 19531,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -93,18 +93,22 @@
         20855,
         21057,
         21393,
-        24099
+        24099,
+        24558,
+        25671,
+        25610,
+        24443
       ],
       "url": "https://www.roblox.com/games/11942767512",
-      "change1h": 15.4,
+      "change1h": -5.3,
       "change24h": null,
       "updates": [
         {
           "ts": 1797263100,
           "playing": 22348,
           "before": 27848,
-          "after": 21874,
-          "pct": -21.5
+          "after": 22748,
+          "pct": -18.3
         },
         {
           "ts": 1797216300,
@@ -117,27 +121,6 @@
     }
   },
   "passes": [
-    {
-      "id": 2111557386,
-      "productId": 3739807334,
-      "name": "Speed Coil",
-      "isForSale": true,
-      "price": 119,
-      "userBasePriceInRobux": 119,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 453423738,
-        "name": "Unrealith",
-        "deprecatedId": 453423738
-      },
-      "displayName": "Speed Coil",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-04T23:34:48.003Z",
-      "updated": "2026-12-04T23:36:54.911Z"
-    },
     {
       "id": 2108551396,
       "productId": 3739807244,
@@ -158,6 +141,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-04T23:34:35.165Z",
       "updated": "2026-12-04T23:36:28.388Z"
+    },
+    {
+      "id": 2111557386,
+      "productId": 3739807334,
+      "name": "Speed Coil",
+      "isForSale": true,
+      "price": 119,
+      "userBasePriceInRobux": 119,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 453423738,
+        "name": "Unrealith",
+        "deprecatedId": 453423738
+      },
+      "displayName": "Speed Coil",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-04T23:34:48.003Z",
+      "updated": "2026-12-04T23:36:54.911Z"
     },
     {
       "id": 2101990979,
@@ -185,27 +189,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2111557386,
-        "productId": 3739807334,
-        "name": "Speed Coil",
-        "isForSale": true,
-        "price": 119,
-        "userBasePriceInRobux": 119,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 453423738,
-          "name": "Unrealith",
-          "deprecatedId": 453423738
-        },
-        "displayName": "Speed Coil",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-04T23:34:48.003Z",
-        "updated": "2026-12-04T23:36:54.911Z"
-      },
-      {
         "id": 2108551396,
         "productId": 3739807244,
         "name": "Gravity Coil",
@@ -225,6 +208,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-04T23:34:35.165Z",
         "updated": "2026-12-04T23:36:28.388Z"
+      },
+      {
+        "id": 2111557386,
+        "productId": 3739807334,
+        "name": "Speed Coil",
+        "isForSale": true,
+        "price": 119,
+        "userBasePriceInRobux": 119,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 453423738,
+          "name": "Unrealith",
+          "deprecatedId": 453423738
+        },
+        "displayName": "Speed Coil",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-04T23:34:48.003Z",
+        "updated": "2026-12-04T23:36:54.911Z"
       },
       {
         "id": 2101990979,

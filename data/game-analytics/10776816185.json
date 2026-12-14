@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776816185,
-  "checked_at": "2026-12-14T17:56:00Z",
+  "checked_at": "2026-12-14T19:50:28Z",
   "chart_entry": {
     "universe_id": 10776816185,
     "name": "Road to Area 51",
-    "playing": 98078,
+    "playing": 88652,
     "root_place_id": 115862955981341,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-1e304801574e7b43c626d4ca814a18f5/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 2
+    "rank_change": 1,
+    "rank": 1
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 50,
       "created": "2026-11-15T05:36:08.169Z",
       "updated": "2026-12-14T05:10:19.051Z",
-      "playing": 97510,
-      "visits": 62099674,
-      "favorites": 206688,
-      "likes": 47431,
-      "dislikes": 2879,
+      "playing": 88470,
+      "visits": 62938576,
+      "favorites": 208835,
+      "likes": 48036,
+      "dislikes": 2911,
       "likeRatio": 94.3,
       "peak": 143787,
       "peakAt": 1797183000,
@@ -44,7 +44,7 @@
         "lowUsd": 114597,
         "highUsd": 305592,
         "monthlyRobux": 50261897,
-        "avgPlaying": 88016,
+        "avgPlaying": 84059,
         "basis": "Top Earning chart",
         "earningRank": 72,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        142743,
-        140646,
-        136920,
-        133035,
         126929,
         121434,
         114842,
@@ -110,11 +106,15 @@
         92938,
         96040,
         96907,
-        97709
+        97709,
+        96393,
+        95099,
+        91790,
+        88974
       ],
       "url": "https://www.roblox.com/games/115862955981341",
-      "change1h": 0.3,
-      "change24h": -32.1,
+      "change1h": -7,
+      "change24h": -33.5,
       "updates": [
         {
           "ts": 1797225300,
@@ -254,27 +254,6 @@
       "updated": "2026-12-01T04:24:25.984Z"
     },
     {
-      "id": 2093021861,
-      "productId": 3734514358,
-      "name": "2x Health",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 51718762,
-        "name": "Road to Area 51",
-        "deprecatedId": 11980955093
-      },
-      "displayName": "2x Health",
-      "displayDescription": "Double max health on every run. Yours forever.",
-      "displayIconImageAssetId": 76161356538742,
-      "created": "2026-11-22T07:29:34.78Z",
-      "updated": "2026-12-08T04:52:54.031Z"
-    },
-    {
       "id": 2094371886,
       "productId": 3734514343,
       "name": "2x Money",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 117535286747836,
       "created": "2026-11-22T07:29:32.638Z",
       "updated": "2026-12-08T04:52:46.011Z"
+    },
+    {
+      "id": 2093021861,
+      "productId": 3734514358,
+      "name": "2x Health",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 51718762,
+        "name": "Road to Area 51",
+        "deprecatedId": 11980955093
+      },
+      "displayName": "2x Health",
+      "displayDescription": "Double max health on every run. Yours forever.",
+      "displayIconImageAssetId": 76161356538742,
+      "created": "2026-11-22T07:29:34.78Z",
+      "updated": "2026-12-08T04:52:54.031Z"
     },
     {
       "id": 2094455879,
@@ -426,27 +426,6 @@
         "updated": "2026-12-01T04:24:25.984Z"
       },
       {
-        "id": 2093021861,
-        "productId": 3734514358,
-        "name": "2x Health",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 51718762,
-          "name": "Road to Area 51",
-          "deprecatedId": 11980955093
-        },
-        "displayName": "2x Health",
-        "displayDescription": "Double max health on every run. Yours forever.",
-        "displayIconImageAssetId": 76161356538742,
-        "created": "2026-11-22T07:29:34.78Z",
-        "updated": "2026-12-08T04:52:54.031Z"
-      },
-      {
         "id": 2094371886,
         "productId": 3734514343,
         "name": "2x Money",
@@ -466,6 +445,27 @@
         "displayIconImageAssetId": 117535286747836,
         "created": "2026-11-22T07:29:32.638Z",
         "updated": "2026-12-08T04:52:46.011Z"
+      },
+      {
+        "id": 2093021861,
+        "productId": 3734514358,
+        "name": "2x Health",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 51718762,
+          "name": "Road to Area 51",
+          "deprecatedId": 11980955093
+        },
+        "displayName": "2x Health",
+        "displayDescription": "Double max health on every run. Yours forever.",
+        "displayIconImageAssetId": 76161356538742,
+        "created": "2026-11-22T07:29:34.78Z",
+        "updated": "2026-12-08T04:52:54.031Z"
       },
       {
         "id": 2094455879,

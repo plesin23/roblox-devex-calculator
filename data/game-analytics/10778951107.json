@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778951107,
-  "checked_at": "2026-12-14T17:59:40Z",
+  "checked_at": "2026-12-14T19:54:23Z",
   "chart_entry": {
     "universe_id": 10778951107,
     "name": "[UPDATE 😈] running monkeys",
-    "playing": 11738,
+    "playing": 10938,
     "root_place_id": 126402251376886,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-aae4b87c358cb9cd91b1d49590e11116/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 46
+    "rank_change": -2,
+    "rank": 48
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-11-25T04:19:53.813Z",
       "updated": "2026-12-14T03:41:21.13Z",
-      "playing": 11706,
-      "visits": 11612079,
-      "favorites": 27596,
-      "likes": 7385,
-      "dislikes": 1381,
+      "playing": 10746,
+      "visits": 11740898,
+      "favorites": 27921,
+      "likes": 7477,
+      "dislikes": 1400,
       "likeRatio": 84.2,
       "peak": 19665,
       "peakAt": 1797093000,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 11701,
+        "avgPlaying": 11243,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        17666,
-        17518,
-        16953,
-        16251,
         15158,
         13781,
         12942,
@@ -112,11 +108,15 @@
         11502,
         11420,
         11795,
-        11943
+        11943,
+        11831,
+        11420,
+        11274,
+        10878
       ],
       "url": "https://www.roblox.com/games/126402251376886",
-      "change1h": -0.1,
-      "change24h": -33.6,
+      "change1h": -5.4,
+      "change24h": -31,
       "updates": [
         {
           "ts": 1797219900,
@@ -361,6 +361,27 @@
       "updated": "2026-12-05T20:29:25.758Z"
     },
     {
+      "id": 2121772540,
+      "productId": 3744428022,
+      "name": "CHAINSAW BUTCHER",
+      "isForSale": true,
+      "price": 200,
+      "userBasePriceInRobux": 200,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 248706814,
+        "name": "Running Monkeys",
+        "deprecatedId": 12056997053
+      },
+      "displayName": "CHAINSAW BUTCHER",
+      "displayDescription": "Unlock the CHAINSAW BUTCHER forever: a fast monster with a chainsaw for an arm that cuts monkeys in half. It goes straight to your inventory, ready to equip when you are the monster.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-12T22:46:42.978Z",
+      "updated": "2026-12-12T23:50:14.923Z"
+    },
+    {
       "id": 2120500482,
       "productId": 3744428527,
       "name": "FLAMETHROWER BUTCHER",
@@ -422,27 +443,6 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-12T22:46:54.281Z",
       "updated": "2026-12-12T23:50:26.385Z"
-    },
-    {
-      "id": 2121772540,
-      "productId": 3744428022,
-      "name": "CHAINSAW BUTCHER",
-      "isForSale": true,
-      "price": 200,
-      "userBasePriceInRobux": 200,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 248706814,
-        "name": "Running Monkeys",
-        "deprecatedId": 12056997053
-      },
-      "displayName": "CHAINSAW BUTCHER",
-      "displayDescription": "Unlock the CHAINSAW BUTCHER forever: a fast monster with a chainsaw for an arm that cuts monkeys in half. It goes straight to your inventory, ready to equip when you are the monster.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-12T22:46:42.978Z",
-      "updated": "2026-12-12T23:50:14.923Z"
     },
     {
       "id": 2120296773,
@@ -743,6 +743,27 @@
         "updated": "2026-12-05T20:29:25.758Z"
       },
       {
+        "id": 2121772540,
+        "productId": 3744428022,
+        "name": "CHAINSAW BUTCHER",
+        "isForSale": true,
+        "price": 200,
+        "userBasePriceInRobux": 200,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 248706814,
+          "name": "Running Monkeys",
+          "deprecatedId": 12056997053
+        },
+        "displayName": "CHAINSAW BUTCHER",
+        "displayDescription": "Unlock the CHAINSAW BUTCHER forever: a fast monster with a chainsaw for an arm that cuts monkeys in half. It goes straight to your inventory, ready to equip when you are the monster.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-12T22:46:42.978Z",
+        "updated": "2026-12-12T23:50:14.923Z"
+      },
+      {
         "id": 2120500482,
         "productId": 3744428527,
         "name": "FLAMETHROWER BUTCHER",
@@ -804,27 +825,6 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-12T22:46:54.281Z",
         "updated": "2026-12-12T23:50:26.385Z"
-      },
-      {
-        "id": 2121772540,
-        "productId": 3744428022,
-        "name": "CHAINSAW BUTCHER",
-        "isForSale": true,
-        "price": 200,
-        "userBasePriceInRobux": 200,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 248706814,
-          "name": "Running Monkeys",
-          "deprecatedId": 12056997053
-        },
-        "displayName": "CHAINSAW BUTCHER",
-        "displayDescription": "Unlock the CHAINSAW BUTCHER forever: a fast monster with a chainsaw for an arm that cuts monkeys in half. It goes straight to your inventory, ready to equip when you are the monster.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-12T22:46:42.978Z",
-        "updated": "2026-12-12T23:50:14.923Z"
       },
       {
         "id": 2120296773,

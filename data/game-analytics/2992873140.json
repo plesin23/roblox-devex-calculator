@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 2992873140,
-  "checked_at": "2026-12-14T17:57:06Z",
+  "checked_at": "2026-12-14T19:51:57Z",
   "chart_entry": {
     "universe_id": 2992873140,
     "name": "Emergency Hamburg",
-    "playing": 25631,
+    "playing": 20684,
     "root_place_id": 7711635737,
     "creator": "Emergency Hamburg",
-    "visits": 1524543201,
+    "visits": 1524735430,
     "icon_url": "https://tr.rbxcdn.com/180DAY-61217460dc244c9bca46624cf7c95f97/150/150/Image/Png/noFilter",
-    "rank_change": null,
-    "rank": 56
+    "rank_change": -8,
+    "rank": 64
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 50,
       "created": "2021-10-11T16:28:50.847Z",
       "updated": "2026-12-12T14:20:06.059Z",
-      "playing": 25594,
-      "visits": 1524548292,
-      "favorites": 1385519,
-      "likes": 526393,
-      "dislikes": 85007,
+      "playing": 20627,
+      "visits": 1524738823,
+      "favorites": 1386130,
+      "likes": 526445,
+      "dislikes": 85009,
       "likeRatio": 86.1,
       "peak": 56558,
       "peakAt": 1797020100,
@@ -44,7 +44,7 @@
         "lowUsd": 195732,
         "highUsd": 521951,
         "monthlyRobux": 85847222,
-        "avgPlaying": 10434,
+        "avgPlaying": 9976,
         "basis": "Top Earning chart",
         "earningRank": 44,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        30064,
-        29356,
-        26950,
-        23973,
         19640,
         15986,
         11759,
@@ -110,11 +106,15 @@
         23672,
         24452,
         24634,
-        25413
+        25413,
+        25839,
+        25304,
+        23280,
+        20957
       ],
       "url": "https://www.roblox.com/games/7711635737",
-      "change1h": 4.3,
-      "change24h": -15.9,
+      "change1h": -18.5,
+      "change24h": -14,
       "updates": [
         {
           "ts": 1797085800,
@@ -240,27 +240,6 @@
       "updated": "2026-11-13T17:31:26.55Z"
     },
     {
-      "id": 924637528,
-      "productId": 1941790975,
-      "name": "Motorcycles",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12563021,
-        "name": "Emergency Hamburg",
-        "deprecatedId": 2969074640
-      },
-      "displayName": "Motorcycles",
-      "displayDescription": "This gamepass gives you access to motorcycles in the game. You can drive motorcycles as a citizen, car mechanic, police officer and firefighter. Motorcycles have fast acceleration and excellent maneuverability. All motorcycles also have a second seat for a companion.",
-      "displayIconImageAssetId": 102409061580515,
-      "created": "2024-09-18T18:48:44.772Z",
-      "updated": "2026-08-07T20:24:13.367Z"
-    },
-    {
       "id": 1133567350,
       "productId": 3260771539,
       "name": "Advanced Tuning Garage",
@@ -280,6 +259,27 @@
       "displayIconImageAssetId": 93468756723972,
       "created": "2025-03-31T10:40:35.965Z",
       "updated": "2026-11-13T17:29:54.541Z"
+    },
+    {
+      "id": 924637528,
+      "productId": 1941790975,
+      "name": "Motorcycles",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12563021,
+        "name": "Emergency Hamburg",
+        "deprecatedId": 2969074640
+      },
+      "displayName": "Motorcycles",
+      "displayDescription": "This gamepass gives you access to motorcycles in the game. You can drive motorcycles as a citizen, car mechanic, police officer and firefighter. Motorcycles have fast acceleration and excellent maneuverability. All motorcycles also have a second seat for a companion.",
+      "displayIconImageAssetId": 102409061580515,
+      "created": "2024-09-18T18:48:44.772Z",
+      "updated": "2026-08-07T20:24:13.367Z"
     },
     {
       "id": 150946606,
@@ -454,27 +454,6 @@
         "updated": "2026-11-13T17:31:26.55Z"
       },
       {
-        "id": 924637528,
-        "productId": 1941790975,
-        "name": "Motorcycles",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12563021,
-          "name": "Emergency Hamburg",
-          "deprecatedId": 2969074640
-        },
-        "displayName": "Motorcycles",
-        "displayDescription": "This gamepass gives you access to motorcycles in the game. You can drive motorcycles as a citizen, car mechanic, police officer and firefighter. Motorcycles have fast acceleration and excellent maneuverability. All motorcycles also have a second seat for a companion.",
-        "displayIconImageAssetId": 102409061580515,
-        "created": "2024-09-18T18:48:44.772Z",
-        "updated": "2026-08-07T20:24:13.367Z"
-      },
-      {
         "id": 1133567350,
         "productId": 3260771539,
         "name": "Advanced Tuning Garage",
@@ -494,6 +473,27 @@
         "displayIconImageAssetId": 93468756723972,
         "created": "2025-03-31T10:40:35.965Z",
         "updated": "2026-11-13T17:29:54.541Z"
+      },
+      {
+        "id": 924637528,
+        "productId": 1941790975,
+        "name": "Motorcycles",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12563021,
+          "name": "Emergency Hamburg",
+          "deprecatedId": 2969074640
+        },
+        "displayName": "Motorcycles",
+        "displayDescription": "This gamepass gives you access to motorcycles in the game. You can drive motorcycles as a citizen, car mechanic, police officer and firefighter. Motorcycles have fast acceleration and excellent maneuverability. All motorcycles also have a second seat for a companion.",
+        "displayIconImageAssetId": 102409061580515,
+        "created": "2024-09-18T18:48:44.772Z",
+        "updated": "2026-08-07T20:24:13.367Z"
       },
       {
         "id": 150946606,

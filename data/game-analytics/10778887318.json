@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10778887318,
-  "checked_at": "2026-12-14T17:57:28Z",
+  "checked_at": "2026-12-14T19:52:10Z",
   "chart_entry": {
     "universe_id": 10778887318,
     "name": "Realistic Bike Crashes",
-    "playing": 22250,
+    "playing": 19356,
     "root_place_id": 86643068378208,
     "creator": "",
     "visits": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-68fff4298ed77205ef44f3dff70cbb54/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-24T19:18:17.192Z",
-      "updated": "2026-12-14T17:23:38.494Z",
-      "playing": 21996,
-      "visits": 25603984,
-      "favorites": 48342,
-      "likes": 9542,
-      "dislikes": 2784,
-      "likeRatio": 77.4,
+      "updated": "2026-12-14T18:28:54.561Z",
+      "playing": 19134,
+      "visits": 25835529,
+      "favorites": 48737,
+      "likes": 9644,
+      "dislikes": 2806,
+      "likeRatio": 77.5,
       "peak": 36482,
       "peakAt": 1797101100,
       "trackedSince": 1796170641,
@@ -44,7 +44,7 @@
         "lowUsd": 38584,
         "highUsd": 102892,
         "monthlyRobux": 16922984,
-        "avgPlaying": 19761,
+        "avgPlaying": 19012,
         "basis": "Top Earning chart",
         "earningRank": 196,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        30910,
-        30484,
-        29015,
-        27581,
         25611,
         23640,
         21676,
@@ -110,18 +106,22 @@
         21200,
         21459,
         21552,
-        22066
+        22066,
+        21808,
+        21521,
+        20714,
+        19539
       ],
       "url": "https://www.roblox.com/games/86643068378208",
-      "change1h": 0.8,
-      "change24h": -29.6,
+      "change1h": -11.1,
+      "change24h": -30.6,
       "updates": [
         {
           "ts": 1797266700,
           "playing": 21459,
           "before": 21449,
-          "after": 21841,
-          "pct": 1.8
+          "after": 21381,
+          "pct": -0.3
         },
         {
           "ts": 1797252300,
@@ -275,27 +275,6 @@
       "updated": "2026-12-05T14:51:13.555Z"
     },
     {
-      "id": 2098349123,
-      "productId": 3735824112,
-      "name": "Rocket Booster",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Rocket Booster",
-      "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
-      "displayIconImageAssetId": 95783118503033,
-      "created": "2026-11-24T19:24:51.529Z",
-      "updated": "2026-11-24T19:24:51.529Z"
-    },
-    {
       "id": 2120372782,
       "productId": 3743617650,
       "name": "Umbra Photon",
@@ -315,6 +294,27 @@
       "displayIconImageAssetId": 88860160468171,
       "created": "2026-12-12T02:49:17.926Z",
       "updated": "2026-12-12T18:49:45.345Z"
+    },
+    {
+      "id": 2098349123,
+      "productId": 3735824112,
+      "name": "Rocket Booster",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "Rocket Booster",
+      "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
+      "displayIconImageAssetId": 95783118503033,
+      "created": "2026-11-24T19:24:51.529Z",
+      "updated": "2026-11-24T19:24:51.529Z"
     },
     {
       "id": 2098697108,
@@ -359,6 +359,27 @@
       "updated": "2026-11-24T21:08:41.744Z"
     },
     {
+      "id": 2117551055,
+      "productId": 3742581771,
+      "name": "Police Pack",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "Police Pack",
+      "displayDescription": "Three police bikes in one game pass: the Caldwell Marshal 1800 tourer, the Stahlberg Sturm 1000 Police superbike and the Enduro 350 Police dirt bike, each with flashing red and blue lights and a siren. Yours for good.",
+      "displayIconImageAssetId": 80891830790799,
+      "created": "2026-12-10T16:42:55.235Z",
+      "updated": "2026-12-12T18:49:39.526Z"
+    },
+    {
       "id": 2098583127,
       "productId": 3735824118,
       "name": "VIP",
@@ -399,27 +420,6 @@
       "displayIconImageAssetId": 99697451357297,
       "created": "2026-11-24T19:24:48.934Z",
       "updated": "2026-11-24T19:24:48.934Z"
-    },
-    {
-      "id": 2117551055,
-      "productId": 3742581771,
-      "name": "Police Pack",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Police Pack",
-      "displayDescription": "Three police bikes in one game pass: the Caldwell Marshal 1800 tourer, the Stahlberg Sturm 1000 Police superbike and the Enduro 350 Police dirt bike, each with flashing red and blue lights and a siren. Yours for good.",
-      "displayIconImageAssetId": 80891830790799,
-      "created": "2026-12-10T16:42:55.235Z",
-      "updated": "2026-12-12T18:49:39.526Z"
     }
   ],
   "errors": [],
@@ -510,27 +510,6 @@
         "updated": "2026-12-05T14:51:13.555Z"
       },
       {
-        "id": 2098349123,
-        "productId": 3735824112,
-        "name": "Rocket Booster",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Rocket Booster",
-        "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
-        "displayIconImageAssetId": 95783118503033,
-        "created": "2026-11-24T19:24:51.529Z",
-        "updated": "2026-11-24T19:24:51.529Z"
-      },
-      {
         "id": 2120372782,
         "productId": 3743617650,
         "name": "Umbra Photon",
@@ -550,6 +529,27 @@
         "displayIconImageAssetId": 88860160468171,
         "created": "2026-12-12T02:49:17.926Z",
         "updated": "2026-12-12T18:49:45.345Z"
+      },
+      {
+        "id": 2098349123,
+        "productId": 3735824112,
+        "name": "Rocket Booster",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "Rocket Booster",
+        "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
+        "displayIconImageAssetId": 95783118503033,
+        "created": "2026-11-24T19:24:51.529Z",
+        "updated": "2026-11-24T19:24:51.529Z"
       },
       {
         "id": 2098697108,
@@ -594,6 +594,27 @@
         "updated": "2026-11-24T21:08:41.744Z"
       },
       {
+        "id": 2117551055,
+        "productId": 3742581771,
+        "name": "Police Pack",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "Police Pack",
+        "displayDescription": "Three police bikes in one game pass: the Caldwell Marshal 1800 tourer, the Stahlberg Sturm 1000 Police superbike and the Enduro 350 Police dirt bike, each with flashing red and blue lights and a siren. Yours for good.",
+        "displayIconImageAssetId": 80891830790799,
+        "created": "2026-12-10T16:42:55.235Z",
+        "updated": "2026-12-12T18:49:39.526Z"
+      },
+      {
         "id": 2098583127,
         "productId": 3735824118,
         "name": "VIP",
@@ -634,27 +655,6 @@
         "displayIconImageAssetId": 99697451357297,
         "created": "2026-11-24T19:24:48.934Z",
         "updated": "2026-11-24T19:24:48.934Z"
-      },
-      {
-        "id": 2117551055,
-        "productId": 3742581771,
-        "name": "Police Pack",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Police Pack",
-        "displayDescription": "Three police bikes in one game pass: the Caldwell Marshal 1800 tourer, the Stahlberg Sturm 1000 Police superbike and the Enduro 350 Police dirt bike, each with flashing red and blue lights and a siren. Yours for good.",
-        "displayIconImageAssetId": 80891830790799,
-        "created": "2026-12-10T16:42:55.235Z",
-        "updated": "2026-12-12T18:49:39.526Z"
       }
     ],
     "nextPageToken": ""

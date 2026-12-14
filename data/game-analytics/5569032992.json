@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 5569032992,
-  "checked_at": "2026-12-14T17:55:52Z",
+  "checked_at": "2026-12-14T19:50:12Z",
   "chart_entry": {
     "universe_id": 5569032992,
     "name": "🎁 Dandy's World [Christmas]",
-    "playing": 163722,
+    "playing": 148499,
     "root_place_id": 16116270224,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 35,
       "created": "2024-01-26T03:52:09.063Z",
       "updated": "2026-12-12T23:38:49.483Z",
-      "playing": 163618,
-      "visits": 8245922378,
-      "favorites": 5274089,
-      "likes": 1905701,
-      "dislikes": 226449,
+      "playing": 148157,
+      "visits": 8247138523,
+      "favorites": 5274446,
+      "likes": 1905908,
+      "dislikes": 226426,
       "likeRatio": 89.4,
       "peak": 797649,
       "peakAt": 1795205700,
@@ -44,7 +44,7 @@
         "lowUsd": 2081200,
         "highUsd": 5549866,
         "monthlyRobux": 912806888,
-        "avgPlaying": 159848,
+        "avgPlaying": 150870,
         "basis": "Top Earning chart",
         "earningRank": 5,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        266582,
-        262538,
-        255441,
-        247454,
         237013,
         227808,
         217873,
@@ -110,11 +106,15 @@
         160590,
         164453,
         165615,
-        164475
+        164475,
+        161675,
+        157465,
+        152041,
+        148818
       ],
       "url": "https://www.roblox.com/games/16116270224",
-      "change1h": -1,
-      "change24h": -38.7,
+      "change1h": -5.9,
+      "change24h": -40.1,
       "updates": [
         {
           "ts": 1797119100,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 2089052423,
-      "productId": 3730847791,
-      "name": "Rainbow-Time Cosmetic Bundle",
-      "isForSale": true,
-      "price": 700,
-      "userBasePriceInRobux": 700,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 14576965,
-        "name": "BlushCrunch Studio",
-        "deprecatedId": 3462366670
-      },
-      "displayName": "Rainbow-Time Cosmetic Bundle",
-      "displayDescription": "This game pass features 5 exclusive skins for Astro, Pebble, Shelly, Sprout, and Vee! Also includes profile cosmetics and 5 unique stickers. \r\n\r\nThese skins feature unique particles and trails. All features are cosmetic and do not affect gameplay.",
-      "displayIconImageAssetId": 117277122808804,
-      "created": "2026-11-13T10:11:39.001Z",
-      "updated": "2026-11-20T19:59:04.58Z"
-    },
-    {
       "id": 1609748615,
       "productId": 3477958388,
       "name": "Snow-Time Cosmetic Pack",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 134070828692306,
       "created": "2025-12-01T19:03:53.541Z",
       "updated": "2026-12-11T19:41:13.549Z"
+    },
+    {
+      "id": 2089052423,
+      "productId": 3730847791,
+      "name": "Rainbow-Time Cosmetic Bundle",
+      "isForSale": true,
+      "price": 700,
+      "userBasePriceInRobux": 700,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 14576965,
+        "name": "BlushCrunch Studio",
+        "deprecatedId": 3462366670
+      },
+      "displayName": "Rainbow-Time Cosmetic Bundle",
+      "displayDescription": "This game pass features 5 exclusive skins for Astro, Pebble, Shelly, Sprout, and Vee! Also includes profile cosmetics and 5 unique stickers. \r\n\r\nThese skins feature unique particles and trails. All features are cosmetic and do not affect gameplay.",
+      "displayIconImageAssetId": 117277122808804,
+      "created": "2026-11-13T10:11:39.001Z",
+      "updated": "2026-11-20T19:59:04.58Z"
     },
     {
       "id": 1268911388,
@@ -531,27 +531,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2089052423,
-        "productId": 3730847791,
-        "name": "Rainbow-Time Cosmetic Bundle",
-        "isForSale": true,
-        "price": 700,
-        "userBasePriceInRobux": 700,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 14576965,
-          "name": "BlushCrunch Studio",
-          "deprecatedId": 3462366670
-        },
-        "displayName": "Rainbow-Time Cosmetic Bundle",
-        "displayDescription": "This game pass features 5 exclusive skins for Astro, Pebble, Shelly, Sprout, and Vee! Also includes profile cosmetics and 5 unique stickers. \r\n\r\nThese skins feature unique particles and trails. All features are cosmetic and do not affect gameplay.",
-        "displayIconImageAssetId": 117277122808804,
-        "created": "2026-11-13T10:11:39.001Z",
-        "updated": "2026-11-20T19:59:04.58Z"
-      },
-      {
         "id": 1609748615,
         "productId": 3477958388,
         "name": "Snow-Time Cosmetic Pack",
@@ -571,6 +550,27 @@
         "displayIconImageAssetId": 134070828692306,
         "created": "2025-12-01T19:03:53.541Z",
         "updated": "2026-12-11T19:41:13.549Z"
+      },
+      {
+        "id": 2089052423,
+        "productId": 3730847791,
+        "name": "Rainbow-Time Cosmetic Bundle",
+        "isForSale": true,
+        "price": 700,
+        "userBasePriceInRobux": 700,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 14576965,
+          "name": "BlushCrunch Studio",
+          "deprecatedId": 3462366670
+        },
+        "displayName": "Rainbow-Time Cosmetic Bundle",
+        "displayDescription": "This game pass features 5 exclusive skins for Astro, Pebble, Shelly, Sprout, and Vee! Also includes profile cosmetics and 5 unique stickers. \r\n\r\nThese skins feature unique particles and trails. All features are cosmetic and do not affect gameplay.",
+        "displayIconImageAssetId": 117277122808804,
+        "created": "2026-11-13T10:11:39.001Z",
+        "updated": "2026-11-20T19:59:04.58Z"
       },
       {
         "id": 1268911388,

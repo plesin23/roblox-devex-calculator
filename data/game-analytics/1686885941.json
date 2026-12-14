@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 1686885941,
-  "checked_at": "2026-12-14T17:55:41Z",
+  "checked_at": "2026-12-14T19:50:00Z",
   "chart_entry": {
     "universe_id": 1686885941,
     "name": "Brookhaven 🏡RP",
-    "playing": 478541,
+    "playing": 417422,
     "root_place_id": 4924922222,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2020-04-21T02:15:38.373Z",
       "updated": "2026-12-12T03:06:33.927Z",
-      "playing": 478217,
-      "visits": 90403162935,
-      "favorites": 31487789,
-      "likes": 8870235,
-      "dislikes": 1453116,
+      "playing": 415839,
+      "visits": 90406253663,
+      "favorites": 31489149,
+      "likes": 8870606,
+      "dislikes": 1453173,
       "likeRatio": 85.9,
       "peak": 690994,
       "peakAt": 1797094800,
@@ -44,7 +44,7 @@
         "lowUsd": 979702,
         "highUsd": 2612540,
         "monthlyRobux": 429694014,
-        "avgPlaying": 370979,
+        "avgPlaying": 357340,
         "basis": "Top Earning chart",
         "earningRank": 10,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        630113,
-        612468,
-        585336,
-        553456,
         512306,
         478215,
         439825,
@@ -110,11 +106,15 @@
         454028,
         469567,
         476542,
-        479440
+        479440,
+        470037,
+        459239,
+        438337,
+        419883
       ],
       "url": "https://www.roblox.com/games/4924922222",
-      "change1h": 0.9,
-      "change24h": -25.1,
+      "change1h": -9.5,
+      "change24h": -24.9,
       "updates": [
         {
           "ts": 1797045300,
@@ -359,27 +359,6 @@
       "updated": "2026-11-13T17:30:23.549Z"
     },
     {
-      "id": 1899013193,
-      "productId": 3609072290,
-      "name": "Vehicle Boost Upgrade",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3104358,
-        "name": "Brookhaven by Voldex",
-        "deprecatedId": 234909477
-      },
-      "displayName": "Vehicle Boost Upgrade",
-      "displayDescription": "Unlock a speed boost for your vehicles that take you past max speeds! This includes flame effects on your vehicle. The colors can be changed with the Vehicle Customization Gamepass!",
-      "displayIconImageAssetId": 100566515580952,
-      "created": "2026-07-03T00:43:30.324Z",
-      "updated": "2026-09-25T00:15:31.174Z"
-    },
-    {
       "id": 1924902263,
       "productId": 3611051129,
       "name": "House Pets",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 109155999966618,
       "created": "2026-07-21T23:41:50.118Z",
       "updated": "2026-09-25T00:15:30.396Z"
+    },
+    {
+      "id": 1899013193,
+      "productId": 3609072290,
+      "name": "Vehicle Boost Upgrade",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3104358,
+        "name": "Brookhaven by Voldex",
+        "deprecatedId": 234909477
+      },
+      "displayName": "Vehicle Boost Upgrade",
+      "displayDescription": "Unlock a speed boost for your vehicles that take you past max speeds! This includes flame effects on your vehicle. The colors can be changed with the Vehicle Customization Gamepass!",
+      "displayIconImageAssetId": 100566515580952,
+      "created": "2026-07-03T00:43:30.324Z",
+      "updated": "2026-09-25T00:15:31.174Z"
     },
     {
       "id": 9066988,
@@ -867,27 +867,6 @@
         "updated": "2026-11-13T17:30:23.549Z"
       },
       {
-        "id": 1899013193,
-        "productId": 3609072290,
-        "name": "Vehicle Boost Upgrade",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3104358,
-          "name": "Brookhaven by Voldex",
-          "deprecatedId": 234909477
-        },
-        "displayName": "Vehicle Boost Upgrade",
-        "displayDescription": "Unlock a speed boost for your vehicles that take you past max speeds! This includes flame effects on your vehicle. The colors can be changed with the Vehicle Customization Gamepass!",
-        "displayIconImageAssetId": 100566515580952,
-        "created": "2026-07-03T00:43:30.324Z",
-        "updated": "2026-09-25T00:15:31.174Z"
-      },
-      {
         "id": 1924902263,
         "productId": 3611051129,
         "name": "House Pets",
@@ -907,6 +886,27 @@
         "displayIconImageAssetId": 109155999966618,
         "created": "2026-07-21T23:41:50.118Z",
         "updated": "2026-09-25T00:15:30.396Z"
+      },
+      {
+        "id": 1899013193,
+        "productId": 3609072290,
+        "name": "Vehicle Boost Upgrade",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3104358,
+          "name": "Brookhaven by Voldex",
+          "deprecatedId": 234909477
+        },
+        "displayName": "Vehicle Boost Upgrade",
+        "displayDescription": "Unlock a speed boost for your vehicles that take you past max speeds! This includes flame effects on your vehicle. The colors can be changed with the Vehicle Customization Gamepass!",
+        "displayIconImageAssetId": 100566515580952,
+        "created": "2026-07-03T00:43:30.324Z",
+        "updated": "2026-09-25T00:15:31.174Z"
       },
       {
         "id": 9066988,

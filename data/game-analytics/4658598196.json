@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 4658598196,
-  "checked_at": "2026-12-14T17:56:55Z",
+  "checked_at": "2026-12-14T19:51:24Z",
   "chart_entry": {
     "universe_id": 4658598196,
     "name": "Attack on Titan Revolution",
-    "playing": 29055,
+    "playing": 27689,
     "root_place_id": 13379208636,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2023-05-07T20:08:19.05Z",
       "updated": "2026-12-11T16:04:52.405Z",
-      "playing": 29039,
-      "visits": 1298578740,
-      "favorites": 1633279,
-      "likes": 1505379,
-      "dislikes": 64552,
+      "playing": 27678,
+      "visits": 1298748521,
+      "favorites": 1633188,
+      "likes": 1505471,
+      "dislikes": 64553,
       "likeRatio": 95.9,
       "peak": 50631,
       "peakAt": 1795975692,
@@ -44,7 +44,7 @@
         "lowUsd": 267590,
         "highUsd": 713573,
         "monthlyRobux": 117363932,
-        "avgPlaying": 29069,
+        "avgPlaying": 28339,
         "basis": "Top Earning chart",
         "earningRank": 33,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        36909,
-        36712,
-        36628,
-        36338,
         35851,
         34901,
         33540,
@@ -110,11 +106,15 @@
         29017,
         29127,
         29384,
-        28968
+        28968,
+        28802,
+        28595,
+        28302,
+        27901
       ],
       "url": "https://www.roblox.com/games/13379208636",
-      "change1h": 0.3,
-      "change24h": -22.4,
+      "change1h": -3.2,
+      "change24h": -23.8,
       "updates": [
         {
           "ts": 1797005700,
@@ -233,27 +233,6 @@
       "updated": "2026-12-08T13:00:55.843Z"
     },
     {
-      "id": 1786347861,
-      "productId": 3571862995,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17347863,
-        "name": "AoTR [PI]",
-        "deprecatedId": 4489947817
-      },
-      "displayName": "VIP",
-      "displayDescription": "+ VIP Icon/Title\r\n-25.0% Trade Tax (Receiving Items)\r\n+ 5.0% Multiplier Boost\r\n+ 3 Daily/Weekly Quests\r\n+ 24H Daily Reward Streak Protection",
-      "displayIconImageAssetId": 91633061177956,
-      "created": "2026-04-07T15:37:08.461Z",
-      "updated": "2026-12-08T13:00:55.052Z"
-    },
-    {
       "id": 268078688,
       "productId": 1662825568,
       "name": "Advanced Customization",
@@ -275,12 +254,12 @@
       "updated": "2026-12-08T13:00:55.315Z"
     },
     {
-      "id": 841188828,
-      "productId": 1856003032,
-      "name": "+1 Drop",
+      "id": 1786347861,
+      "productId": 3571862995,
+      "name": "VIP",
       "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -289,11 +268,11 @@
         "name": "AoTR [PI]",
         "deprecatedId": 4489947817
       },
-      "displayName": "+1 Drop",
-      "displayDescription": "Gives you an extra drop per raid chest",
-      "displayIconImageAssetId": 18165055079,
-      "created": "2024-06-22T19:57:04.876Z",
-      "updated": "2026-12-08T13:00:55.843Z"
+      "displayName": "VIP",
+      "displayDescription": "+ VIP Icon/Title\r\n-25.0% Trade Tax (Receiving Items)\r\n+ 5.0% Multiplier Boost\r\n+ 3 Daily/Weekly Quests\r\n+ 24H Daily Reward Streak Protection",
+      "displayIconImageAssetId": 91633061177956,
+      "created": "2026-04-07T15:37:08.461Z",
+      "updated": "2026-12-08T13:00:55.052Z"
     },
     {
       "id": 268079397,
@@ -314,6 +293,27 @@
       "displayDescription": "Increase the maximum amount of families that you can hold by 10",
       "displayIconImageAssetId": 17305144611,
       "created": "2023-10-08T03:20:05.573Z",
+      "updated": "2026-12-08T13:00:55.843Z"
+    },
+    {
+      "id": 841188828,
+      "productId": 1856003032,
+      "name": "+1 Drop",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17347863,
+        "name": "AoTR [PI]",
+        "deprecatedId": 4489947817
+      },
+      "displayName": "+1 Drop",
+      "displayDescription": "Gives you an extra drop per raid chest",
+      "displayIconImageAssetId": 18165055079,
+      "created": "2024-06-22T19:57:04.876Z",
       "updated": "2026-12-08T13:00:55.843Z"
     },
     {
@@ -489,27 +489,6 @@
         "updated": "2026-12-08T13:00:55.843Z"
       },
       {
-        "id": 1786347861,
-        "productId": 3571862995,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17347863,
-          "name": "AoTR [PI]",
-          "deprecatedId": 4489947817
-        },
-        "displayName": "VIP",
-        "displayDescription": "+ VIP Icon/Title\r\n-25.0% Trade Tax (Receiving Items)\r\n+ 5.0% Multiplier Boost\r\n+ 3 Daily/Weekly Quests\r\n+ 24H Daily Reward Streak Protection",
-        "displayIconImageAssetId": 91633061177956,
-        "created": "2026-04-07T15:37:08.461Z",
-        "updated": "2026-12-08T13:00:55.052Z"
-      },
-      {
         "id": 268078688,
         "productId": 1662825568,
         "name": "Advanced Customization",
@@ -531,12 +510,12 @@
         "updated": "2026-12-08T13:00:55.315Z"
       },
       {
-        "id": 841188828,
-        "productId": 1856003032,
-        "name": "+1 Drop",
+        "id": 1786347861,
+        "productId": 3571862995,
+        "name": "VIP",
         "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -545,11 +524,11 @@
           "name": "AoTR [PI]",
           "deprecatedId": 4489947817
         },
-        "displayName": "+1 Drop",
-        "displayDescription": "Gives you an extra drop per raid chest",
-        "displayIconImageAssetId": 18165055079,
-        "created": "2024-06-22T19:57:04.876Z",
-        "updated": "2026-12-08T13:00:55.843Z"
+        "displayName": "VIP",
+        "displayDescription": "+ VIP Icon/Title\r\n-25.0% Trade Tax (Receiving Items)\r\n+ 5.0% Multiplier Boost\r\n+ 3 Daily/Weekly Quests\r\n+ 24H Daily Reward Streak Protection",
+        "displayIconImageAssetId": 91633061177956,
+        "created": "2026-04-07T15:37:08.461Z",
+        "updated": "2026-12-08T13:00:55.052Z"
       },
       {
         "id": 268079397,
@@ -570,6 +549,27 @@
         "displayDescription": "Increase the maximum amount of families that you can hold by 10",
         "displayIconImageAssetId": 17305144611,
         "created": "2023-10-08T03:20:05.573Z",
+        "updated": "2026-12-08T13:00:55.843Z"
+      },
+      {
+        "id": 841188828,
+        "productId": 1856003032,
+        "name": "+1 Drop",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17347863,
+          "name": "AoTR [PI]",
+          "deprecatedId": 4489947817
+        },
+        "displayName": "+1 Drop",
+        "displayDescription": "Gives you an extra drop per raid chest",
+        "displayIconImageAssetId": 18165055079,
+        "created": "2024-06-22T19:57:04.876Z",
         "updated": "2026-12-08T13:00:55.843Z"
       },
       {

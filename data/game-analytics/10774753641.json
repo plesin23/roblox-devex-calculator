@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774753641,
-  "checked_at": "2026-12-14T17:57:50Z",
+  "checked_at": "2026-12-14T19:52:15Z",
   "chart_entry": {
     "universe_id": 10774753641,
     "name": "Silent Killer Simulator",
-    "playing": 18217,
+    "playing": 17818,
     "root_place_id": 120256203702735,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 25,
       "created": "2026-11-05T03:24:38.555Z",
       "updated": "2026-12-14T08:33:39.892Z",
-      "playing": 18223,
-      "visits": 36690353,
-      "favorites": 172268,
-      "likes": 35112,
-      "dislikes": 6831,
+      "playing": 17714,
+      "visits": 36832186,
+      "favorites": 172763,
+      "likes": 35217,
+      "dislikes": 6854,
       "likeRatio": 83.7,
       "peak": 38110,
       "peakAt": 1796500800,
@@ -44,7 +44,7 @@
         "lowUsd": 56948,
         "highUsd": 151861,
         "monthlyRobux": 24977217,
-        "avgPlaying": 16622,
+        "avgPlaying": 15782,
         "basis": "Top Earning chart",
         "earningRank": 137,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        28033,
-        28067,
-        27531,
-        27597,
         26498,
         25755,
         23795,
@@ -110,11 +106,15 @@
         17108,
         17795,
         18135,
-        18441
+        18441,
+        18410,
+        18494,
+        18422,
+        17842
       ],
       "url": "https://www.roblox.com/games/120256203702735",
-      "change1h": 1.1,
-      "change24h": -35.7,
+      "change1h": -4.2,
+      "change24h": -35.8,
       "updates": [
         {
           "ts": 1797237900,
@@ -317,27 +317,6 @@
       "updated": "2026-11-23T15:12:12.19Z"
     },
     {
-      "id": 2093616320,
-      "productId": 3734788185,
-      "name": "Attack Drone",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Attack Drone",
-      "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
-      "displayIconImageAssetId": 125726338840790,
-      "created": "2026-11-22T18:02:57.885Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2092800505,
       "productId": 3734788475,
       "name": "Dual Pistols",
@@ -359,12 +338,12 @@
       "updated": "2026-11-25T22:48:11.089Z"
     },
     {
-      "id": 2094216381,
-      "productId": 3734787762,
-      "name": "Rail Gun",
+      "id": 2093616320,
+      "productId": 3734788185,
+      "name": "Attack Drone",
       "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
+      "price": 799,
+      "userBasePriceInRobux": 799,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -373,10 +352,10 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Rail Gun",
-      "displayDescription": "The rail gun, yours forever. One slug goes straight through a line of people. Equip it on the truck's computer.",
-      "displayIconImageAssetId": 82319869564915,
-      "created": "2026-11-22T18:01:55.851Z",
+      "displayName": "Attack Drone",
+      "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
+      "displayIconImageAssetId": 125726338840790,
+      "created": "2026-11-22T18:02:57.885Z",
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
@@ -401,6 +380,27 @@
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
+      "id": 2094216381,
+      "productId": 3734787762,
+      "name": "Rail Gun",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Rail Gun",
+      "displayDescription": "The rail gun, yours forever. One slug goes straight through a line of people. Equip it on the truck's computer.",
+      "displayIconImageAssetId": 82319869564915,
+      "created": "2026-11-22T18:01:55.851Z",
+      "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
       "id": 2092542574,
       "productId": 3734788384,
       "name": "Natural Disaster",
@@ -419,6 +419,27 @@
       "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
       "displayIconImageAssetId": 90205178145598,
       "created": "2026-11-22T18:03:26.749Z",
+      "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
+      "id": 2091840360,
+      "productId": 3734787979,
+      "name": "Ninja",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Ninja",
+      "displayDescription": "A katana for your knife, plus 8 shurikens and 2 smoke bombs on every job. Smoke hides you from guards and cameras.",
+      "displayIconImageAssetId": 136447832425389,
+      "created": "2026-11-22T18:02:26.974Z",
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
@@ -441,27 +462,6 @@
       "displayIconImageAssetId": 112234482600400,
       "created": "2026-11-27T16:49:55.448Z",
       "updated": "2026-11-27T17:22:21.804Z"
-    },
-    {
-      "id": 2091840360,
-      "productId": 3734787979,
-      "name": "Ninja",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Ninja",
-      "displayDescription": "A katana for your knife, plus 8 shurikens and 2 smoke bombs on every job. Smoke hides you from guards and cameras.",
-      "displayIconImageAssetId": 136447832425389,
-      "created": "2026-11-22T18:02:26.974Z",
-      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2097078370,
@@ -548,27 +548,6 @@
       "updated": "2026-11-27T17:22:13.072Z"
     },
     {
-      "id": 2094132174,
-      "productId": 3734705381,
-      "name": "2x Cash",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "2x Cash",
-      "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
-      "displayIconImageAssetId": 86963748264453,
-      "created": "2026-11-22T14:46:02.612Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2097168234,
       "productId": 3734787608,
       "name": "Flamethrower",
@@ -587,6 +566,27 @@
       "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
       "displayIconImageAssetId": 98461002850229,
       "created": "2026-11-22T18:01:36.834Z",
+      "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
+      "id": 2094132174,
+      "productId": 3734705381,
+      "name": "2x Cash",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "2x Cash",
+      "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
+      "displayIconImageAssetId": 86963748264453,
+      "created": "2026-11-22T14:46:02.612Z",
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
@@ -674,27 +674,6 @@
       "updated": "2026-11-27T17:22:59.177Z"
     },
     {
-      "id": 2099720157,
-      "productId": 3737600272,
-      "name": "Tactical Crossbow",
-      "isForSale": true,
-      "price": 175,
-      "userBasePriceInRobux": 175,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Tactical Crossbow",
-      "displayDescription": "The Tactical Crossbow, yours in every run at any level. Silent bolts that drop with distance. A headshot drops anyone.",
-      "displayIconImageAssetId": 119058747652073,
-      "created": "2026-11-29T17:26:02.822Z",
-      "updated": "2026-11-29T17:27:46.693Z"
-    },
-    {
       "id": 2101722664,
       "productId": 3737028207,
       "name": "Drill",
@@ -735,6 +714,48 @@
       "displayIconImageAssetId": 123957078190569,
       "created": "2026-11-27T16:49:10.339Z",
       "updated": "2026-11-27T17:20:55.855Z"
+    },
+    {
+      "id": 2099720157,
+      "productId": 3737600272,
+      "name": "Tactical Crossbow",
+      "isForSale": true,
+      "price": 175,
+      "userBasePriceInRobux": 175,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Tactical Crossbow",
+      "displayDescription": "The Tactical Crossbow, yours in every run at any level. Silent bolts that drop with distance. A headshot drops anyone.",
+      "displayIconImageAssetId": 119058747652073,
+      "created": "2026-11-29T17:26:02.822Z",
+      "updated": "2026-11-29T17:27:46.693Z"
+    },
+    {
+      "id": 2099419498,
+      "productId": 3737029087,
+      "name": "Strong Back",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Strong Back",
+      "displayDescription": "Strong Back at its top level for good, whatever your level. +48% speed while dragging a body.",
+      "displayIconImageAssetId": 108754177594588,
+      "created": "2026-11-27T16:53:36.263Z",
+      "updated": "2026-11-27T17:23:46.083Z"
     },
     {
       "id": 2099971463,
@@ -779,48 +800,6 @@
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
-      "id": 2099419498,
-      "productId": 3737029087,
-      "name": "Strong Back",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Strong Back",
-      "displayDescription": "Strong Back at its top level for good, whatever your level. +48% speed while dragging a body.",
-      "displayIconImageAssetId": 108754177594588,
-      "created": "2026-11-27T16:53:36.263Z",
-      "updated": "2026-11-27T17:23:46.083Z"
-    },
-    {
-      "id": 2096666396,
-      "productId": 3734797601,
-      "name": "Pencil Killer",
-      "isForSale": true,
-      "price": 444,
-      "userBasePriceInRobux": 444,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Pencil Killer",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-22T18:26:29.736Z",
-      "updated": "2026-11-25T22:41:07.594Z"
-    },
-    {
       "id": 2099419497,
       "productId": 3737028330,
       "name": "MP5",
@@ -842,12 +821,12 @@
       "updated": "2026-11-27T17:21:25.313Z"
     },
     {
-      "id": 2100433424,
-      "productId": 3737029428,
-      "name": "Hacker",
+      "id": 2098195499,
+      "productId": 3737029505,
+      "name": "Quiet Barrel",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -856,11 +835,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Hacker",
-      "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
-      "displayIconImageAssetId": 73429786202484,
-      "created": "2026-11-27T16:55:42.975Z",
-      "updated": "2026-11-27T17:25:29.96Z"
+      "displayName": "Quiet Barrel",
+      "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
+      "displayIconImageAssetId": 132909776798808,
+      "created": "2026-11-27T16:56:16.505Z",
+      "updated": "2026-11-27T17:25:45.505Z"
     },
     {
       "id": 2099689564,
@@ -884,12 +863,12 @@
       "updated": "2026-11-27T17:25:37.181Z"
     },
     {
-      "id": 2098195499,
-      "productId": 3737029505,
-      "name": "Quiet Barrel",
+      "id": 2100433424,
+      "productId": 3737029428,
+      "name": "Hacker",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -898,11 +877,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Quiet Barrel",
-      "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
-      "displayIconImageAssetId": 132909776798808,
-      "created": "2026-11-27T16:56:16.505Z",
-      "updated": "2026-11-27T17:25:45.505Z"
+      "displayName": "Hacker",
+      "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
+      "displayIconImageAssetId": 73429786202484,
+      "created": "2026-11-27T16:55:42.975Z",
+      "updated": "2026-11-27T17:25:29.96Z"
     },
     {
       "id": 2102046623,
@@ -947,12 +926,12 @@
       "updated": "2026-11-27T17:24:56.632Z"
     },
     {
-      "id": 2099035383,
-      "productId": 3737029561,
-      "name": "Bargainer",
+      "id": 2098345444,
+      "productId": 3737028425,
+      "name": "M4A1",
       "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -961,11 +940,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Bargainer",
-      "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
-      "displayIconImageAssetId": 137598257608931,
-      "created": "2026-11-27T16:56:31.067Z",
-      "updated": "2026-11-27T17:25:52.979Z"
+      "displayName": "M4A1",
+      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+      "displayIconImageAssetId": 94681184805665,
+      "created": "2026-11-27T16:49:46.153Z",
+      "updated": "2026-11-27T17:22:03.87Z"
     },
     {
       "id": 2099791491,
@@ -989,12 +968,12 @@
       "updated": "2026-11-27T17:24:08.418Z"
     },
     {
-      "id": 2098345444,
-      "productId": 3737028425,
-      "name": "M4A1",
+      "id": 2099035383,
+      "productId": 3737029561,
+      "name": "Bargainer",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 349,
+      "userBasePriceInRobux": 349,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -1003,11 +982,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "M4A1",
-      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-      "displayIconImageAssetId": 94681184805665,
-      "created": "2026-11-27T16:49:46.153Z",
-      "updated": "2026-11-27T17:22:03.87Z"
+      "displayName": "Bargainer",
+      "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
+      "displayIconImageAssetId": 137598257608931,
+      "created": "2026-11-27T16:56:31.067Z",
+      "updated": "2026-11-27T17:25:52.979Z"
     },
     {
       "id": 2099887352,
@@ -1115,27 +1094,6 @@
       "updated": "2026-11-27T17:25:03.96Z"
     },
     {
-      "id": 2098921432,
-      "productId": 3737029290,
-      "name": "Body Armor",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Body Armor",
-      "displayDescription": "Body Armor at its top level for good, whatever your level. 35% less damage taken.",
-      "displayIconImageAssetId": 92138596226998,
-      "created": "2026-11-27T16:54:52.853Z",
-      "updated": "2026-11-27T17:24:41.786Z"
-    },
-    {
       "id": 2102052664,
       "productId": 3737029167,
       "name": "Deep Pockets",
@@ -1157,6 +1115,27 @@
       "updated": "2026-11-27T17:24:00.983Z"
     },
     {
+      "id": 2098921432,
+      "productId": 3737029290,
+      "name": "Body Armor",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Body Armor",
+      "displayDescription": "Body Armor at its top level for good, whatever your level. 35% less damage taken.",
+      "displayIconImageAssetId": 92138596226998,
+      "created": "2026-11-27T16:54:52.853Z",
+      "updated": "2026-11-27T17:24:41.786Z"
+    },
+    {
       "id": 2102220646,
       "productId": 3737029102,
       "name": "Quick Hands",
@@ -1176,6 +1155,27 @@
       "displayIconImageAssetId": 115260008816330,
       "created": "2026-11-27T16:53:42.734Z",
       "updated": "2026-11-27T17:23:53.41Z"
+    },
+    {
+      "id": 2096666396,
+      "productId": 3734797601,
+      "name": "Pencil Killer",
+      "isForSale": true,
+      "price": 444,
+      "userBasePriceInRobux": 444,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Pencil Killer",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-22T18:26:29.736Z",
+      "updated": "2026-11-25T22:41:07.594Z"
     },
     {
       "id": 2101878659,
@@ -1434,27 +1434,6 @@
         "updated": "2026-11-23T15:12:12.19Z"
       },
       {
-        "id": 2093616320,
-        "productId": 3734788185,
-        "name": "Attack Drone",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Attack Drone",
-        "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
-        "displayIconImageAssetId": 125726338840790,
-        "created": "2026-11-22T18:02:57.885Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2092800505,
         "productId": 3734788475,
         "name": "Dual Pistols",
@@ -1476,12 +1455,12 @@
         "updated": "2026-11-25T22:48:11.089Z"
       },
       {
-        "id": 2094216381,
-        "productId": 3734787762,
-        "name": "Rail Gun",
+        "id": 2093616320,
+        "productId": 3734788185,
+        "name": "Attack Drone",
         "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
+        "price": 799,
+        "userBasePriceInRobux": 799,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1490,10 +1469,10 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Rail Gun",
-        "displayDescription": "The rail gun, yours forever. One slug goes straight through a line of people. Equip it on the truck's computer.",
-        "displayIconImageAssetId": 82319869564915,
-        "created": "2026-11-22T18:01:55.851Z",
+        "displayName": "Attack Drone",
+        "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
+        "displayIconImageAssetId": 125726338840790,
+        "created": "2026-11-22T18:02:57.885Z",
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
@@ -1518,6 +1497,27 @@
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
+        "id": 2094216381,
+        "productId": 3734787762,
+        "name": "Rail Gun",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Rail Gun",
+        "displayDescription": "The rail gun, yours forever. One slug goes straight through a line of people. Equip it on the truck's computer.",
+        "displayIconImageAssetId": 82319869564915,
+        "created": "2026-11-22T18:01:55.851Z",
+        "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
         "id": 2092542574,
         "productId": 3734788384,
         "name": "Natural Disaster",
@@ -1536,6 +1536,27 @@
         "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
         "displayIconImageAssetId": 90205178145598,
         "created": "2026-11-22T18:03:26.749Z",
+        "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
+        "id": 2091840360,
+        "productId": 3734787979,
+        "name": "Ninja",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Ninja",
+        "displayDescription": "A katana for your knife, plus 8 shurikens and 2 smoke bombs on every job. Smoke hides you from guards and cameras.",
+        "displayIconImageAssetId": 136447832425389,
+        "created": "2026-11-22T18:02:26.974Z",
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
@@ -1558,27 +1579,6 @@
         "displayIconImageAssetId": 112234482600400,
         "created": "2026-11-27T16:49:55.448Z",
         "updated": "2026-11-27T17:22:21.804Z"
-      },
-      {
-        "id": 2091840360,
-        "productId": 3734787979,
-        "name": "Ninja",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Ninja",
-        "displayDescription": "A katana for your knife, plus 8 shurikens and 2 smoke bombs on every job. Smoke hides you from guards and cameras.",
-        "displayIconImageAssetId": 136447832425389,
-        "created": "2026-11-22T18:02:26.974Z",
-        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2097078370,
@@ -1665,27 +1665,6 @@
         "updated": "2026-11-27T17:22:13.072Z"
       },
       {
-        "id": 2094132174,
-        "productId": 3734705381,
-        "name": "2x Cash",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "2x Cash",
-        "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
-        "displayIconImageAssetId": 86963748264453,
-        "created": "2026-11-22T14:46:02.612Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2097168234,
         "productId": 3734787608,
         "name": "Flamethrower",
@@ -1704,6 +1683,27 @@
         "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
         "displayIconImageAssetId": 98461002850229,
         "created": "2026-11-22T18:01:36.834Z",
+        "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
+        "id": 2094132174,
+        "productId": 3734705381,
+        "name": "2x Cash",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "2x Cash",
+        "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
+        "displayIconImageAssetId": 86963748264453,
+        "created": "2026-11-22T14:46:02.612Z",
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
@@ -1791,27 +1791,6 @@
         "updated": "2026-11-27T17:22:59.177Z"
       },
       {
-        "id": 2099720157,
-        "productId": 3737600272,
-        "name": "Tactical Crossbow",
-        "isForSale": true,
-        "price": 175,
-        "userBasePriceInRobux": 175,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Tactical Crossbow",
-        "displayDescription": "The Tactical Crossbow, yours in every run at any level. Silent bolts that drop with distance. A headshot drops anyone.",
-        "displayIconImageAssetId": 119058747652073,
-        "created": "2026-11-29T17:26:02.822Z",
-        "updated": "2026-11-29T17:27:46.693Z"
-      },
-      {
         "id": 2101722664,
         "productId": 3737028207,
         "name": "Drill",
@@ -1852,6 +1831,48 @@
         "displayIconImageAssetId": 123957078190569,
         "created": "2026-11-27T16:49:10.339Z",
         "updated": "2026-11-27T17:20:55.855Z"
+      },
+      {
+        "id": 2099720157,
+        "productId": 3737600272,
+        "name": "Tactical Crossbow",
+        "isForSale": true,
+        "price": 175,
+        "userBasePriceInRobux": 175,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Tactical Crossbow",
+        "displayDescription": "The Tactical Crossbow, yours in every run at any level. Silent bolts that drop with distance. A headshot drops anyone.",
+        "displayIconImageAssetId": 119058747652073,
+        "created": "2026-11-29T17:26:02.822Z",
+        "updated": "2026-11-29T17:27:46.693Z"
+      },
+      {
+        "id": 2099419498,
+        "productId": 3737029087,
+        "name": "Strong Back",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Strong Back",
+        "displayDescription": "Strong Back at its top level for good, whatever your level. +48% speed while dragging a body.",
+        "displayIconImageAssetId": 108754177594588,
+        "created": "2026-11-27T16:53:36.263Z",
+        "updated": "2026-11-27T17:23:46.083Z"
       },
       {
         "id": 2099971463,
@@ -1896,48 +1917,6 @@
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
-        "id": 2099419498,
-        "productId": 3737029087,
-        "name": "Strong Back",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Strong Back",
-        "displayDescription": "Strong Back at its top level for good, whatever your level. +48% speed while dragging a body.",
-        "displayIconImageAssetId": 108754177594588,
-        "created": "2026-11-27T16:53:36.263Z",
-        "updated": "2026-11-27T17:23:46.083Z"
-      },
-      {
-        "id": 2096666396,
-        "productId": 3734797601,
-        "name": "Pencil Killer",
-        "isForSale": true,
-        "price": 444,
-        "userBasePriceInRobux": 444,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Pencil Killer",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-22T18:26:29.736Z",
-        "updated": "2026-11-25T22:41:07.594Z"
-      },
-      {
         "id": 2099419497,
         "productId": 3737028330,
         "name": "MP5",
@@ -1959,12 +1938,12 @@
         "updated": "2026-11-27T17:21:25.313Z"
       },
       {
-        "id": 2100433424,
-        "productId": 3737029428,
-        "name": "Hacker",
+        "id": 2098195499,
+        "productId": 3737029505,
+        "name": "Quiet Barrel",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1973,11 +1952,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Hacker",
-        "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
-        "displayIconImageAssetId": 73429786202484,
-        "created": "2026-11-27T16:55:42.975Z",
-        "updated": "2026-11-27T17:25:29.96Z"
+        "displayName": "Quiet Barrel",
+        "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
+        "displayIconImageAssetId": 132909776798808,
+        "created": "2026-11-27T16:56:16.505Z",
+        "updated": "2026-11-27T17:25:45.505Z"
       },
       {
         "id": 2099689564,
@@ -2001,12 +1980,12 @@
         "updated": "2026-11-27T17:25:37.181Z"
       },
       {
-        "id": 2098195499,
-        "productId": 3737029505,
-        "name": "Quiet Barrel",
+        "id": 2100433424,
+        "productId": 3737029428,
+        "name": "Hacker",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2015,11 +1994,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Quiet Barrel",
-        "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
-        "displayIconImageAssetId": 132909776798808,
-        "created": "2026-11-27T16:56:16.505Z",
-        "updated": "2026-11-27T17:25:45.505Z"
+        "displayName": "Hacker",
+        "displayDescription": "Hacker at its top level for good, whatever your level. Cameras take 60% longer to spot you.",
+        "displayIconImageAssetId": 73429786202484,
+        "created": "2026-11-27T16:55:42.975Z",
+        "updated": "2026-11-27T17:25:29.96Z"
       },
       {
         "id": 2102046623,
@@ -2064,12 +2043,12 @@
         "updated": "2026-11-27T17:24:56.632Z"
       },
       {
-        "id": 2099035383,
-        "productId": 3737029561,
-        "name": "Bargainer",
+        "id": 2098345444,
+        "productId": 3737028425,
+        "name": "M4A1",
         "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2078,11 +2057,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Bargainer",
-        "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
-        "displayIconImageAssetId": 137598257608931,
-        "created": "2026-11-27T16:56:31.067Z",
-        "updated": "2026-11-27T17:25:52.979Z"
+        "displayName": "M4A1",
+        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+        "displayIconImageAssetId": 94681184805665,
+        "created": "2026-11-27T16:49:46.153Z",
+        "updated": "2026-11-27T17:22:03.87Z"
       },
       {
         "id": 2099791491,
@@ -2106,12 +2085,12 @@
         "updated": "2026-11-27T17:24:08.418Z"
       },
       {
-        "id": 2098345444,
-        "productId": 3737028425,
-        "name": "M4A1",
+        "id": 2099035383,
+        "productId": 3737029561,
+        "name": "Bargainer",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 349,
+        "userBasePriceInRobux": 349,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2120,11 +2099,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "M4A1",
-        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-        "displayIconImageAssetId": 94681184805665,
-        "created": "2026-11-27T16:49:46.153Z",
-        "updated": "2026-11-27T17:22:03.87Z"
+        "displayName": "Bargainer",
+        "displayDescription": "Bargainer at its top level for good, whatever your level. +10% cut of every sale.",
+        "displayIconImageAssetId": 137598257608931,
+        "created": "2026-11-27T16:56:31.067Z",
+        "updated": "2026-11-27T17:25:52.979Z"
       },
       {
         "id": 2099887352,
@@ -2232,27 +2211,6 @@
         "updated": "2026-11-27T17:25:03.96Z"
       },
       {
-        "id": 2098921432,
-        "productId": 3737029290,
-        "name": "Body Armor",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Body Armor",
-        "displayDescription": "Body Armor at its top level for good, whatever your level. 35% less damage taken.",
-        "displayIconImageAssetId": 92138596226998,
-        "created": "2026-11-27T16:54:52.853Z",
-        "updated": "2026-11-27T17:24:41.786Z"
-      },
-      {
         "id": 2102052664,
         "productId": 3737029167,
         "name": "Deep Pockets",
@@ -2274,6 +2232,27 @@
         "updated": "2026-11-27T17:24:00.983Z"
       },
       {
+        "id": 2098921432,
+        "productId": 3737029290,
+        "name": "Body Armor",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Body Armor",
+        "displayDescription": "Body Armor at its top level for good, whatever your level. 35% less damage taken.",
+        "displayIconImageAssetId": 92138596226998,
+        "created": "2026-11-27T16:54:52.853Z",
+        "updated": "2026-11-27T17:24:41.786Z"
+      },
+      {
         "id": 2102220646,
         "productId": 3737029102,
         "name": "Quick Hands",
@@ -2293,6 +2272,27 @@
         "displayIconImageAssetId": 115260008816330,
         "created": "2026-11-27T16:53:42.734Z",
         "updated": "2026-11-27T17:23:53.41Z"
+      },
+      {
+        "id": 2096666396,
+        "productId": 3734797601,
+        "name": "Pencil Killer",
+        "isForSale": true,
+        "price": 444,
+        "userBasePriceInRobux": 444,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Pencil Killer",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-22T18:26:29.736Z",
+        "updated": "2026-11-25T22:41:07.594Z"
       },
       {
         "id": 2101878659,

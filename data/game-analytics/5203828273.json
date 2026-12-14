@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 5203828273,
-  "checked_at": "2026-12-14T17:56:05Z",
+  "checked_at": "2026-12-14T19:50:22Z",
   "chart_entry": {
     "universe_id": 5203828273,
     "name": "[DAY 2 🎁] Dress To Impress",
-    "playing": 88530,
+    "playing": 93489,
     "root_place_id": 15101393044,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c90c97d5495579df0d8329458aaa5f1f/150/150/Image/Png/noFilter",
       "maxPlayers": 13,
       "created": "2023-10-18T09:11:36.563Z",
-      "updated": "2026-12-14T13:07:13.847Z",
-      "playing": 88397,
-      "visits": 11494117203,
-      "favorites": 7933886,
-      "likes": 4126049,
-      "dislikes": 431294,
+      "updated": "2026-12-14T19:24:11.856Z",
+      "playing": 92474,
+      "visits": 11494907180,
+      "favorites": 7934288,
+      "likes": 4126221,
+      "dislikes": 431318,
       "likeRatio": 90.5,
       "peak": 367497,
       "peakAt": 1797093000,
@@ -44,7 +44,7 @@
         "lowUsd": 883284,
         "highUsd": 2355424,
         "monthlyRobux": 387405208,
-        "avgPlaying": 76025,
+        "avgPlaying": 70727,
         "basis": "Top Earning chart",
         "earningRank": 11,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        140723,
-        141650,
-        168792,
-        154981,
         135608,
         121699,
         106893,
@@ -110,12 +106,23 @@
         84633,
         86415,
         87603,
-        88274
+        88274,
+        88852,
+        90648,
+        98535,
+        93478
       ],
       "url": "https://www.roblox.com/games/15101393044",
-      "change1h": 1.4,
-      "change24h": -37,
+      "change1h": 2,
+      "change24h": -40.3,
       "updates": [
+        {
+          "ts": 1797276600,
+          "playing": 96567,
+          "before": 89602,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797254100,
           "playing": 63471,
@@ -178,13 +185,6 @@
           "before": 44996,
           "after": 57364,
           "pct": 27.5
-        },
-        {
-          "ts": 1797053400,
-          "playing": 38785,
-          "before": 46829,
-          "after": 39115,
-          "pct": -16.5
         }
       ]
     }
@@ -254,27 +254,6 @@
       "updated": "2026-11-25T15:02:26.966Z"
     },
     {
-      "id": 1700703530,
-      "productId": 3532073677,
-      "name": "Materials+",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17264167,
-        "name": "Dress To Impress Group",
-        "deprecatedId": 4452561620
-      },
-      "displayName": "Materials+",
-      "displayDescription": "",
-      "displayIconImageAssetId": 88600667828940,
-      "created": "2026-02-03T18:14:26.266Z",
-      "updated": "2026-11-25T15:02:27.078Z"
-    },
-    {
       "id": 662806020,
       "productId": 1694147847,
       "name": "Run Faster",
@@ -293,6 +272,27 @@
       "displayDescription": "",
       "displayIconImageAssetId": 138197004077732,
       "created": "2023-11-24T13:32:46.822Z",
+      "updated": "2026-11-25T15:02:27.078Z"
+    },
+    {
+      "id": 1700703530,
+      "productId": 3532073677,
+      "name": "Materials+",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17264167,
+        "name": "Dress To Impress Group",
+        "deprecatedId": 4452561620
+      },
+      "displayName": "Materials+",
+      "displayDescription": "",
+      "displayIconImageAssetId": 88600667828940,
+      "created": "2026-02-03T18:14:26.266Z",
       "updated": "2026-11-25T15:02:27.078Z"
     },
     {
@@ -594,27 +594,6 @@
         "updated": "2026-11-25T15:02:26.966Z"
       },
       {
-        "id": 1700703530,
-        "productId": 3532073677,
-        "name": "Materials+",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17264167,
-          "name": "Dress To Impress Group",
-          "deprecatedId": 4452561620
-        },
-        "displayName": "Materials+",
-        "displayDescription": "",
-        "displayIconImageAssetId": 88600667828940,
-        "created": "2026-02-03T18:14:26.266Z",
-        "updated": "2026-11-25T15:02:27.078Z"
-      },
-      {
         "id": 662806020,
         "productId": 1694147847,
         "name": "Run Faster",
@@ -633,6 +612,27 @@
         "displayDescription": "",
         "displayIconImageAssetId": 138197004077732,
         "created": "2023-11-24T13:32:46.822Z",
+        "updated": "2026-11-25T15:02:27.078Z"
+      },
+      {
+        "id": 1700703530,
+        "productId": 3532073677,
+        "name": "Materials+",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17264167,
+          "name": "Dress To Impress Group",
+          "deprecatedId": 4452561620
+        },
+        "displayName": "Materials+",
+        "displayDescription": "",
+        "displayIconImageAssetId": 88600667828940,
+        "created": "2026-02-03T18:14:26.266Z",
         "updated": "2026-11-25T15:02:27.078Z"
       },
       {

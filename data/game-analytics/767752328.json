@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 767752328,
-  "checked_at": "2026-12-14T17:57:44Z",
+  "checked_at": "2026-12-14T19:52:11Z",
   "chart_entry": {
     "universe_id": 767752328,
     "name": "💥Super Power Training Simulator",
-    "playing": 19514,
+    "playing": 19045,
     "root_place_id": 2202352383,
     "creator": "The State of Mind",
-    "visits": 267874427,
+    "visits": 267946115,
     "icon_url": "https://tr.rbxcdn.com/180DAY-04f096e9c526e62ea6be0817bcbac522/150/150/Image/Png/noFilter",
-    "rank_change": -6,
-    "rank": 78
+    "rank_change": 6,
+    "rank": 72
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-04f096e9c526e62ea6be0817bcbac522/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2018-08-10T15:16:08.143Z",
-      "updated": "2026-12-14T16:08:23.763Z",
-      "playing": 19501,
-      "visits": 267876490,
-      "favorites": 1391916,
-      "likes": 421651,
-      "dislikes": 145787,
+      "updated": "2026-12-14T18:37:44.211Z",
+      "playing": 19050,
+      "visits": 267947692,
+      "favorites": 1391965,
+      "likes": 421677,
+      "dislikes": 145794,
       "likeRatio": 74.3,
       "peak": 21470,
       "peakAt": 1797089649,
@@ -44,7 +44,7 @@
         "lowUsd": 296800,
         "highUsd": 791466,
         "monthlyRobux": 130175274,
-        "avgPlaying": 17974,
+        "avgPlaying": 17848,
         "basis": "Top Earning chart",
         "earningRank": 30,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        21058,
-        21170,
-        20726,
-        20560,
         20406,
         19943,
         19649,
@@ -110,12 +106,23 @@
         19228,
         19322,
         19431,
-        19580
+        19580,
+        19462,
+        19417,
+        19247,
+        19069
       ],
       "url": "https://www.roblox.com/games/2202352383",
-      "change1h": 0.7,
-      "change24h": -7.7,
+      "change1h": -1.9,
+      "change24h": -7.3,
       "updates": [
+        {
+          "ts": 1797273900,
+          "playing": 19417,
+          "before": 19366,
+          "after": 19207,
+          "pct": -0.8
+        },
         {
           "ts": 1797243300,
           "playing": 16509,
@@ -178,13 +185,6 @@
           "before": 19039,
           "after": 18292,
           "pct": -3.9
-        },
-        {
-          "ts": 1797019200,
-          "playing": 20315,
-          "before": 20658,
-          "after": 19620,
-          "pct": -5
         }
       ]
     }
@@ -212,27 +212,6 @@
       "updated": "2026-11-25T10:37:25.148Z"
     },
     {
-      "id": 2070600896,
-      "productId": 3728426448,
-      "name": "X2 Armor Drop Chance",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4347428,
-        "name": "The State of Mind",
-        "deprecatedId": 712752844
-      },
-      "displayName": "X2 Armor Drop Chance",
-      "displayDescription": "Double your chance of armor drops from every monster you defeat! Collect Helmets, Shoulders, Body, Hands and Legs twice as fast and complete your armor sets sooner. ",
-      "displayIconImageAssetId": 105432905317475,
-      "created": "2026-11-05T05:06:32.41Z",
-      "updated": "2026-11-25T10:37:16.256Z"
-    },
-    {
       "id": 5145588,
       "productId": 389091012,
       "name": "Half Skill Cooldown",
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 2424807671,
       "created": "2018-09-17T08:25:50.613Z",
       "updated": "2026-08-05T00:05:58.252Z"
+    },
+    {
+      "id": 2070600896,
+      "productId": 3728426448,
+      "name": "X2 Armor Drop Chance",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4347428,
+        "name": "The State of Mind",
+        "deprecatedId": 712752844
+      },
+      "displayName": "X2 Armor Drop Chance",
+      "displayDescription": "Double your chance of armor drops from every monster you defeat! Collect Helmets, Shoulders, Body, Hands and Legs twice as fast and complete your armor sets sooner. ",
+      "displayIconImageAssetId": 105432905317475,
+      "created": "2026-11-05T05:06:32.41Z",
+      "updated": "2026-11-25T10:37:16.256Z"
     }
   ],
   "errors": [],
@@ -279,27 +279,6 @@
         "updated": "2026-11-25T10:37:25.148Z"
       },
       {
-        "id": 2070600896,
-        "productId": 3728426448,
-        "name": "X2 Armor Drop Chance",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4347428,
-          "name": "The State of Mind",
-          "deprecatedId": 712752844
-        },
-        "displayName": "X2 Armor Drop Chance",
-        "displayDescription": "Double your chance of armor drops from every monster you defeat! Collect Helmets, Shoulders, Body, Hands and Legs twice as fast and complete your armor sets sooner. ",
-        "displayIconImageAssetId": 105432905317475,
-        "created": "2026-11-05T05:06:32.41Z",
-        "updated": "2026-11-25T10:37:16.256Z"
-      },
-      {
         "id": 5145588,
         "productId": 389091012,
         "name": "Half Skill Cooldown",
@@ -319,6 +298,27 @@
         "displayIconImageAssetId": 2424807671,
         "created": "2018-09-17T08:25:50.613Z",
         "updated": "2026-08-05T00:05:58.252Z"
+      },
+      {
+        "id": 2070600896,
+        "productId": 3728426448,
+        "name": "X2 Armor Drop Chance",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4347428,
+          "name": "The State of Mind",
+          "deprecatedId": 712752844
+        },
+        "displayName": "X2 Armor Drop Chance",
+        "displayDescription": "Double your chance of armor drops from every monster you defeat! Collect Helmets, Shoulders, Body, Hands and Legs twice as fast and complete your armor sets sooner. ",
+        "displayIconImageAssetId": 105432905317475,
+        "created": "2026-11-05T05:06:32.41Z",
+        "updated": "2026-11-25T10:37:16.256Z"
       }
     ],
     "nextPageToken": ""

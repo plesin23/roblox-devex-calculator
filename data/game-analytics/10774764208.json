@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774764208,
-  "checked_at": "2026-12-14T17:55:38Z",
+  "checked_at": "2026-12-14T19:49:56Z",
   "chart_entry": {
     "universe_id": 10774764208,
     "name": "Anime Pixel Legends",
-    "playing": 847915,
+    "playing": 873822,
     "root_place_id": 127888232241302,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-15105051c95cacac7c0221159df255e3/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 4
+    "rank_change": 2,
+    "rank": 2
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 24,
       "created": "2026-11-05T05:55:17.95Z",
       "updated": "2026-12-13T05:50:48.517Z",
-      "playing": 848875,
-      "visits": 136267488,
-      "favorites": 104685,
-      "likes": 131926,
-      "dislikes": 9261,
+      "playing": 663251,
+      "visits": 137815593,
+      "favorites": 105317,
+      "likes": 132687,
+      "dislikes": 9359,
       "likeRatio": 93.4,
       "peak": 1533711,
       "peakAt": 1796994000,
@@ -44,7 +44,7 @@
         "lowUsd": 1443685,
         "highUsd": 3849828,
         "monthlyRobux": 633195375,
-        "avgPlaying": 769629,
+        "avgPlaying": 781528,
         "basis": "Top Earning chart",
         "earningRank": 7,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        716099,
-        735183,
-        737899,
-        741383,
         731077,
         745557,
         749137,
@@ -110,11 +106,15 @@
         831074,
         623282,
         835158,
-        842017
+        842017,
+        832609,
+        861750,
+        875719,
+        882089
       ],
       "url": "https://www.roblox.com/games/127888232241302",
-      "change1h": 1.8,
-      "change24h": 20.5,
+      "change1h": -23,
+      "change24h": -10.5,
       "updates": [
         {
           "ts": 1797138000,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 2074504677,
-      "productId": 3730104704,
-      "name": "SKIP SUMMON ANIMATION",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 52278791,
-        "name": "FairsGames",
-        "deprecatedId": 11675479324
-      },
-      "displayName": "SKIP SUMMON ANIMATION",
-      "displayDescription": "Skip the summon animations. A Mythic still plays its cutscene. Toggle it in the summon menu.",
-      "displayIconImageAssetId": 106017719795263,
-      "created": "2026-11-10T02:33:24.53Z",
-      "updated": "2026-12-01T21:12:28.504Z"
-    },
-    {
       "id": 2094393419,
       "productId": 3733235083,
       "name": "2x DROPS",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 129627708163610,
       "created": "2026-11-18T22:49:27.383Z",
       "updated": "2026-11-21T19:38:09.133Z"
+    },
+    {
+      "id": 2074504677,
+      "productId": 3730104704,
+      "name": "SKIP SUMMON ANIMATION",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 52278791,
+        "name": "FairsGames",
+        "deprecatedId": 11675479324
+      },
+      "displayName": "SKIP SUMMON ANIMATION",
+      "displayDescription": "Skip the summon animations. A Mythic still plays its cutscene. Toggle it in the summon menu.",
+      "displayIconImageAssetId": 106017719795263,
+      "created": "2026-11-10T02:33:24.53Z",
+      "updated": "2026-12-01T21:12:28.504Z"
     },
     {
       "id": 2075380687,
@@ -363,27 +363,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2074504677,
-        "productId": 3730104704,
-        "name": "SKIP SUMMON ANIMATION",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 52278791,
-          "name": "FairsGames",
-          "deprecatedId": 11675479324
-        },
-        "displayName": "SKIP SUMMON ANIMATION",
-        "displayDescription": "Skip the summon animations. A Mythic still plays its cutscene. Toggle it in the summon menu.",
-        "displayIconImageAssetId": 106017719795263,
-        "created": "2026-11-10T02:33:24.53Z",
-        "updated": "2026-12-01T21:12:28.504Z"
-      },
-      {
         "id": 2094393419,
         "productId": 3733235083,
         "name": "2x DROPS",
@@ -403,6 +382,27 @@
         "displayIconImageAssetId": 129627708163610,
         "created": "2026-11-18T22:49:27.383Z",
         "updated": "2026-11-21T19:38:09.133Z"
+      },
+      {
+        "id": 2074504677,
+        "productId": 3730104704,
+        "name": "SKIP SUMMON ANIMATION",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 52278791,
+          "name": "FairsGames",
+          "deprecatedId": 11675479324
+        },
+        "displayName": "SKIP SUMMON ANIMATION",
+        "displayDescription": "Skip the summon animations. A Mythic still plays its cutscene. Toggle it in the summon menu.",
+        "displayIconImageAssetId": 106017719795263,
+        "created": "2026-11-10T02:33:24.53Z",
+        "updated": "2026-12-01T21:12:28.504Z"
       },
       {
         "id": 2075380687,

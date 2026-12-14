@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10770604649,
-  "checked_at": "2026-12-14T17:57:42Z",
+  "checked_at": "2026-12-14T19:52:17Z",
   "chart_entry": {
     "universe_id": 10770604649,
     "name": "BloxNG [CRASH PHYSICS] 💥",
-    "playing": 19726,
+    "playing": 17757,
     "root_place_id": 83784149502814,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 10,
       "created": "2026-10-13T00:35:20.674Z",
       "updated": "2026-12-14T03:32:16.433Z",
-      "playing": 19859,
-      "visits": 106947443,
-      "favorites": 262064,
-      "likes": 79155,
-      "dislikes": 8302,
+      "playing": 17643,
+      "visits": 107174112,
+      "favorites": 262608,
+      "likes": 79299,
+      "dislikes": 8313,
       "likeRatio": 90.5,
       "peak": 71756,
       "peakAt": 1795804200,
@@ -44,7 +44,7 @@
         "lowUsd": 191008,
         "highUsd": 509355,
         "monthlyRobux": 83775553,
-        "avgPlaying": 18521,
+        "avgPlaying": 17330,
         "basis": "Top Earning chart",
         "earningRank": 45,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        33753,
-        33471,
-        32006,
-        30319,
         28262,
         26313,
         24334,
@@ -110,11 +106,15 @@
         19578,
         19775,
         19766,
-        19755
+        19755,
+        19341,
+        19197,
+        18466,
+        17782
       ],
       "url": "https://www.roblox.com/games/83784149502814",
-      "change1h": -0.8,
-      "change24h": -42.1,
+      "change1h": -8.1,
+      "change24h": -41.8,
       "updates": [
         {
           "ts": 1797219900,
@@ -233,27 +233,6 @@
       "updated": "2026-11-13T17:02:19.103Z"
     },
     {
-      "id": 2098423469,
-      "productId": 3737019953,
-      "name": "Monster Truck",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "Monster Truck",
-      "displayDescription": "",
-      "displayIconImageAssetId": 72710027501629,
-      "created": "2026-11-27T16:02:32.762Z",
-      "updated": "2026-11-27T17:57:16.689Z"
-    },
-    {
       "id": 2100169489,
       "productId": 3737020033,
       "name": "Deluxus",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 84567158849797,
       "created": "2026-11-06T02:34:13.798Z",
       "updated": "2026-11-07T01:55:55.682Z"
+    },
+    {
+      "id": 2098423469,
+      "productId": 3737019953,
+      "name": "Monster Truck",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Monster Truck",
+      "displayDescription": "",
+      "displayIconImageAssetId": 72710027501629,
+      "created": "2026-11-27T16:02:32.762Z",
+      "updated": "2026-11-27T17:57:16.689Z"
     },
     {
       "id": 2074412327,
@@ -380,27 +380,6 @@
       "updated": "2026-11-08T00:50:29.061Z"
     },
     {
-      "id": 2076248288,
-      "productId": 3728699158,
-      "name": "Starter Pack",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "Starter Pack",
-      "displayDescription": "The Rennhart Kestrel, a 414 hp mid-engined track car, yours for good, plus $100,000 to spend at the dealership.",
-      "displayIconImageAssetId": 118315310352059,
-      "created": "2026-11-06T02:34:42.226Z",
-      "updated": "2026-11-07T01:54:54.093Z"
-    },
-    {
       "id": 2096880757,
       "productId": 3733939836,
       "name": "Emergency Pack",
@@ -420,6 +399,27 @@
       "displayIconImageAssetId": 128763487610432,
       "created": "2026-11-20T15:17:49.095Z",
       "updated": "2026-12-12T17:54:04.693Z"
+    },
+    {
+      "id": 2076248288,
+      "productId": 3728699158,
+      "name": "Starter Pack",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Starter Pack",
+      "displayDescription": "The Rennhart Kestrel, a 414 hp mid-engined track car, yours for good, plus $100,000 to spend at the dealership.",
+      "displayIconImageAssetId": 118315310352059,
+      "created": "2026-11-06T02:34:42.226Z",
+      "updated": "2026-11-07T01:54:54.093Z"
     },
     {
       "id": 2076194274,
@@ -443,27 +443,6 @@
       "updated": "2026-11-07T01:55:46.169Z"
     },
     {
-      "id": 2074304327,
-      "productId": 3728699047,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "VIP",
-      "displayDescription": "x2 Cash from everything you earn: driving, crashes, police chases and skill chains. Stacks with OG 2X Cash for 3x.",
-      "displayIconImageAssetId": 70986817229264,
-      "created": "2026-11-06T02:34:17.875Z",
-      "updated": "2026-11-15T06:30:39.285Z"
-    },
-    {
       "id": 2093980851,
       "productId": 3733939797,
       "name": "Pangoni Huraya",
@@ -485,12 +464,12 @@
       "updated": "2026-11-20T16:43:02.656Z"
     },
     {
-      "id": 2074412326,
-      "productId": 3728699041,
-      "name": "Global Radio",
+      "id": 2074304327,
+      "productId": 3728699047,
+      "name": "VIP",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -499,11 +478,11 @@
         "name": "Deform Dynamics",
         "deprecatedId": 11803077021
       },
-      "displayName": "Global Radio",
-      "displayDescription": "Music from your car, heard by everyone you drive past. Flick through 5 stations while you drive (L, or the RADIO button).",
-      "displayIconImageAssetId": 73956378485168,
-      "created": "2026-11-06T02:34:16.873Z",
-      "updated": "2026-11-08T00:49:40.598Z"
+      "displayName": "VIP",
+      "displayDescription": "x2 Cash from everything you earn: driving, crashes, police chases and skill chains. Stacks with OG 2X Cash for 3x.",
+      "displayIconImageAssetId": 70986817229264,
+      "created": "2026-11-06T02:34:17.875Z",
+      "updated": "2026-11-15T06:30:39.285Z"
     },
     {
       "id": 2120914125,
@@ -525,6 +504,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-12T17:48:32.077Z",
       "updated": "2026-12-12T18:25:33.566Z"
+    },
+    {
+      "id": 2074412326,
+      "productId": 3728699041,
+      "name": "Global Radio",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Global Radio",
+      "displayDescription": "Music from your car, heard by everyone you drive past. Flick through 5 stations while you drive (L, or the RADIO button).",
+      "displayIconImageAssetId": 73956378485168,
+      "created": "2026-11-06T02:34:16.873Z",
+      "updated": "2026-11-08T00:49:40.598Z"
     },
     {
       "id": 2122431971,
@@ -615,27 +615,6 @@
         "updated": "2026-11-13T17:02:19.103Z"
       },
       {
-        "id": 2098423469,
-        "productId": 3737019953,
-        "name": "Monster Truck",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "Monster Truck",
-        "displayDescription": "",
-        "displayIconImageAssetId": 72710027501629,
-        "created": "2026-11-27T16:02:32.762Z",
-        "updated": "2026-11-27T17:57:16.689Z"
-      },
-      {
         "id": 2100169489,
         "productId": 3737020033,
         "name": "Deluxus",
@@ -676,6 +655,27 @@
         "displayIconImageAssetId": 84567158849797,
         "created": "2026-11-06T02:34:13.798Z",
         "updated": "2026-11-07T01:55:55.682Z"
+      },
+      {
+        "id": 2098423469,
+        "productId": 3737019953,
+        "name": "Monster Truck",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Monster Truck",
+        "displayDescription": "",
+        "displayIconImageAssetId": 72710027501629,
+        "created": "2026-11-27T16:02:32.762Z",
+        "updated": "2026-11-27T17:57:16.689Z"
       },
       {
         "id": 2074412327,
@@ -762,27 +762,6 @@
         "updated": "2026-11-08T00:50:29.061Z"
       },
       {
-        "id": 2076248288,
-        "productId": 3728699158,
-        "name": "Starter Pack",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "Starter Pack",
-        "displayDescription": "The Rennhart Kestrel, a 414 hp mid-engined track car, yours for good, plus $100,000 to spend at the dealership.",
-        "displayIconImageAssetId": 118315310352059,
-        "created": "2026-11-06T02:34:42.226Z",
-        "updated": "2026-11-07T01:54:54.093Z"
-      },
-      {
         "id": 2096880757,
         "productId": 3733939836,
         "name": "Emergency Pack",
@@ -802,6 +781,27 @@
         "displayIconImageAssetId": 128763487610432,
         "created": "2026-11-20T15:17:49.095Z",
         "updated": "2026-12-12T17:54:04.693Z"
+      },
+      {
+        "id": 2076248288,
+        "productId": 3728699158,
+        "name": "Starter Pack",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Starter Pack",
+        "displayDescription": "The Rennhart Kestrel, a 414 hp mid-engined track car, yours for good, plus $100,000 to spend at the dealership.",
+        "displayIconImageAssetId": 118315310352059,
+        "created": "2026-11-06T02:34:42.226Z",
+        "updated": "2026-11-07T01:54:54.093Z"
       },
       {
         "id": 2076194274,
@@ -825,27 +825,6 @@
         "updated": "2026-11-07T01:55:46.169Z"
       },
       {
-        "id": 2074304327,
-        "productId": 3728699047,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "VIP",
-        "displayDescription": "x2 Cash from everything you earn: driving, crashes, police chases and skill chains. Stacks with OG 2X Cash for 3x.",
-        "displayIconImageAssetId": 70986817229264,
-        "created": "2026-11-06T02:34:17.875Z",
-        "updated": "2026-11-15T06:30:39.285Z"
-      },
-      {
         "id": 2093980851,
         "productId": 3733939797,
         "name": "Pangoni Huraya",
@@ -867,12 +846,12 @@
         "updated": "2026-11-20T16:43:02.656Z"
       },
       {
-        "id": 2074412326,
-        "productId": 3728699041,
-        "name": "Global Radio",
+        "id": 2074304327,
+        "productId": 3728699047,
+        "name": "VIP",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -881,11 +860,11 @@
           "name": "Deform Dynamics",
           "deprecatedId": 11803077021
         },
-        "displayName": "Global Radio",
-        "displayDescription": "Music from your car, heard by everyone you drive past. Flick through 5 stations while you drive (L, or the RADIO button).",
-        "displayIconImageAssetId": 73956378485168,
-        "created": "2026-11-06T02:34:16.873Z",
-        "updated": "2026-11-08T00:49:40.598Z"
+        "displayName": "VIP",
+        "displayDescription": "x2 Cash from everything you earn: driving, crashes, police chases and skill chains. Stacks with OG 2X Cash for 3x.",
+        "displayIconImageAssetId": 70986817229264,
+        "created": "2026-11-06T02:34:17.875Z",
+        "updated": "2026-11-15T06:30:39.285Z"
       },
       {
         "id": 2120914125,
@@ -907,6 +886,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-12T17:48:32.077Z",
         "updated": "2026-12-12T18:25:33.566Z"
+      },
+      {
+        "id": 2074412326,
+        "productId": 3728699041,
+        "name": "Global Radio",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Global Radio",
+        "displayDescription": "Music from your car, heard by everyone you drive past. Flick through 5 stations while you drive (L, or the RADIO button).",
+        "displayIconImageAssetId": 73956378485168,
+        "created": "2026-11-06T02:34:16.873Z",
+        "updated": "2026-11-08T00:49:40.598Z"
       },
       {
         "id": 2122431971,

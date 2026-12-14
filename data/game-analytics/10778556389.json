@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778556389,
-  "checked_at": "2026-12-14T17:58:11Z",
+  "checked_at": "2026-12-14T19:52:48Z",
   "chart_entry": {
     "universe_id": 10778556389,
     "name": "Build Your Dreams!  🔨",
-    "playing": 16695,
+    "playing": 15104,
     "root_place_id": 89435993101348,
     "creator": "Rocket Toast",
-    "visits": 5845846,
+    "visits": 5955817,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3416e6628d817f1b19c0471885aac3fb/150/150/Image/Png/noFilter",
-    "rank_change": null,
-    "rank": 93
+    "rank_change": 1,
+    "rank": 92
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 8,
       "created": "2026-11-22T21:35:30.306Z",
       "updated": "2026-12-12T15:49:16.219Z",
-      "playing": 16720,
-      "visits": 5848869,
-      "favorites": 120398,
-      "likes": 1863,
-      "dislikes": 715,
-      "likeRatio": 72.3,
+      "playing": 14966,
+      "visits": 5958768,
+      "favorites": 122686,
+      "likes": 1891,
+      "dislikes": 727,
+      "likeRatio": 72.2,
       "peak": 18749,
       "peakAt": 1797180300,
       "trackedSince": 1796697900,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 12765,
+        "avgPlaying": 12621,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        18410,
-        18099,
-        17269,
-        16433,
         15544,
         14776,
         13921,
@@ -112,11 +108,15 @@
         15351,
         15769,
         16057,
-        16535
+        16535,
+        16428,
+        16131,
+        15709,
+        15086
       ],
       "url": "https://www.roblox.com/games/89435993101348",
-      "change1h": 4.2,
-      "change24h": -10.3,
+      "change1h": -5.4,
+      "change24h": -6.7,
       "updates": [
         {
           "ts": 1797091200,
@@ -221,27 +221,6 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
-      "id": 2093005279,
-      "productId": 3735190212,
-      "name": "Sci-Fi Pack",
-      "isForSale": true,
-      "price": 14,
-      "userBasePriceInRobux": 14,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 792149603,
-        "name": "Rocket Toast",
-        "deprecatedId": 12005171853
-      },
-      "displayName": "Sci-Fi Pack",
-      "displayDescription": "Control consoles, cryo pods, neon tubes, sliding and airlock doors, force fields, server racks and holo tables.",
-      "displayIconImageAssetId": 109742867405985,
-      "created": "2026-11-23T13:29:49.225Z",
-      "updated": "2026-11-23T20:01:10.473Z"
-    },
-    {
       "id": 2093815324,
       "productId": 3735190188,
       "name": "Garden Pack",
@@ -260,6 +239,27 @@
       "displayDescription": "A fountain with running water, benches, parasols, gnomes, tulips, rose arches, picket fences and decking.",
       "displayIconImageAssetId": 117792823939517,
       "created": "2026-11-23T13:29:45.507Z",
+      "updated": "2026-11-23T20:01:10.473Z"
+    },
+    {
+      "id": 2093005279,
+      "productId": 3735190212,
+      "name": "Sci-Fi Pack",
+      "isForSale": true,
+      "price": 14,
+      "userBasePriceInRobux": 14,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 792149603,
+        "name": "Rocket Toast",
+        "deprecatedId": 12005171853
+      },
+      "displayName": "Sci-Fi Pack",
+      "displayDescription": "Control consoles, cryo pods, neon tubes, sliding and airlock doors, force fields, server racks and holo tables.",
+      "displayIconImageAssetId": 109742867405985,
+      "created": "2026-11-23T13:29:49.225Z",
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
@@ -389,6 +389,27 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
+      "id": 2092513282,
+      "productId": 3735190338,
+      "name": "Infinite TNT",
+      "isForSale": true,
+      "price": 4999,
+      "userBasePriceInRobux": 4999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 792149603,
+        "name": "Rocket Toast",
+        "deprecatedId": 12005171853
+      },
+      "displayName": "Infinite TNT",
+      "displayDescription": "Place TNT on any land that is not shielded, as much as you like. Forever.",
+      "displayIconImageAssetId": 137324934645697,
+      "created": "2026-11-23T13:30:11.749Z",
+      "updated": "2026-11-23T20:01:10.473Z"
+    },
+    {
       "id": 2092279366,
       "productId": 3735190483,
       "name": "Horse",
@@ -431,48 +452,6 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
-      "id": 2094097242,
-      "productId": 3735190618,
-      "name": "Cat Pet",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 792149603,
-        "name": "Rocket Toast",
-        "deprecatedId": 12005171853
-      },
-      "displayName": "Cat Pet",
-      "displayDescription": "A curious cat that never leaves your side.",
-      "displayIconImageAssetId": 122886435208244,
-      "created": "2026-11-23T13:31:00.312Z",
-      "updated": "2026-11-23T20:01:10.473Z"
-    },
-    {
-      "id": 2092513282,
-      "productId": 3735190338,
-      "name": "Infinite TNT",
-      "isForSale": true,
-      "price": 4999,
-      "userBasePriceInRobux": 4999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 792149603,
-        "name": "Rocket Toast",
-        "deprecatedId": 12005171853
-      },
-      "displayName": "Infinite TNT",
-      "displayDescription": "Place TNT on any land that is not shielded, as much as you like. Forever.",
-      "displayIconImageAssetId": 137324934645697,
-      "created": "2026-11-23T13:30:11.749Z",
-      "updated": "2026-11-23T20:01:10.473Z"
-    },
-    {
       "id": 2093809202,
       "productId": 3735190606,
       "name": "Dog Pet",
@@ -491,6 +470,27 @@
       "displayDescription": "A loyal pup that trots along wherever you go.",
       "displayIconImageAssetId": 78147986608215,
       "created": "2026-11-23T13:30:56.739Z",
+      "updated": "2026-11-23T20:01:10.473Z"
+    },
+    {
+      "id": 2094097242,
+      "productId": 3735190618,
+      "name": "Cat Pet",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 792149603,
+        "name": "Rocket Toast",
+        "deprecatedId": 12005171853
+      },
+      "displayName": "Cat Pet",
+      "displayDescription": "A curious cat that never leaves your side.",
+      "displayIconImageAssetId": 122886435208244,
+      "created": "2026-11-23T13:31:00.312Z",
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
@@ -536,27 +536,6 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
-      "id": 2092699315,
-      "productId": 3735190259,
-      "name": "Fly Speed",
-      "isForSale": true,
-      "price": 9,
-      "userBasePriceInRobux": 9,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 792149603,
-        "name": "Rocket Toast",
-        "deprecatedId": 12005171853
-      },
-      "displayName": "Fly Speed",
-      "displayDescription": "Fly up to ten times faster, at the speed you choose.",
-      "displayIconImageAssetId": 75995518156357,
-      "created": "2026-11-23T13:29:56.734Z",
-      "updated": "2026-11-23T20:01:10.473Z"
-    },
-    {
       "id": 2096515269,
       "productId": 3735190230,
       "name": "Ambience",
@@ -575,6 +554,27 @@
       "displayDescription": "Set your plot's time of day and weather for everyone on it.",
       "displayIconImageAssetId": 86677862512157,
       "created": "2026-11-23T13:29:52.954Z",
+      "updated": "2026-11-23T20:01:10.473Z"
+    },
+    {
+      "id": 2092699315,
+      "productId": 3735190259,
+      "name": "Fly Speed",
+      "isForSale": true,
+      "price": 9,
+      "userBasePriceInRobux": 9,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 792149603,
+        "name": "Rocket Toast",
+        "deprecatedId": 12005171853
+      },
+      "displayName": "Fly Speed",
+      "displayDescription": "Fly up to ten times faster, at the speed you choose.",
+      "displayIconImageAssetId": 75995518156357,
+      "created": "2026-11-23T13:29:56.734Z",
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
@@ -662,27 +662,6 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
-      "id": 2096201270,
-      "productId": 3735190545,
-      "name": "Fast Carts",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 792149603,
-        "name": "Rocket Toast",
-        "deprecatedId": 12005171853
-      },
-      "displayName": "Fast Carts",
-      "displayDescription": "Your minecarts go two and a half times faster.",
-      "displayIconImageAssetId": 108147465186845,
-      "created": "2026-11-23T13:30:45.48Z",
-      "updated": "2026-11-23T20:01:10.473Z"
-    },
-    {
       "id": 2093473220,
       "productId": 3735190500,
       "name": "Speed Coil",
@@ -701,6 +680,27 @@
       "displayDescription": "Hold it to run twice as fast.",
       "displayIconImageAssetId": 107331968322206,
       "created": "2026-11-23T13:30:37.745Z",
+      "updated": "2026-11-23T20:01:10.473Z"
+    },
+    {
+      "id": 2096201270,
+      "productId": 3735190545,
+      "name": "Fast Carts",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 792149603,
+        "name": "Rocket Toast",
+        "deprecatedId": 12005171853
+      },
+      "displayName": "Fast Carts",
+      "displayDescription": "Your minecarts go two and a half times faster.",
+      "displayIconImageAssetId": 108147465186845,
+      "created": "2026-11-23T13:30:45.48Z",
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
@@ -855,27 +855,6 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
-        "id": 2093005279,
-        "productId": 3735190212,
-        "name": "Sci-Fi Pack",
-        "isForSale": true,
-        "price": 14,
-        "userBasePriceInRobux": 14,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 792149603,
-          "name": "Rocket Toast",
-          "deprecatedId": 12005171853
-        },
-        "displayName": "Sci-Fi Pack",
-        "displayDescription": "Control consoles, cryo pods, neon tubes, sliding and airlock doors, force fields, server racks and holo tables.",
-        "displayIconImageAssetId": 109742867405985,
-        "created": "2026-11-23T13:29:49.225Z",
-        "updated": "2026-11-23T20:01:10.473Z"
-      },
-      {
         "id": 2093815324,
         "productId": 3735190188,
         "name": "Garden Pack",
@@ -894,6 +873,27 @@
         "displayDescription": "A fountain with running water, benches, parasols, gnomes, tulips, rose arches, picket fences and decking.",
         "displayIconImageAssetId": 117792823939517,
         "created": "2026-11-23T13:29:45.507Z",
+        "updated": "2026-11-23T20:01:10.473Z"
+      },
+      {
+        "id": 2093005279,
+        "productId": 3735190212,
+        "name": "Sci-Fi Pack",
+        "isForSale": true,
+        "price": 14,
+        "userBasePriceInRobux": 14,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 792149603,
+          "name": "Rocket Toast",
+          "deprecatedId": 12005171853
+        },
+        "displayName": "Sci-Fi Pack",
+        "displayDescription": "Control consoles, cryo pods, neon tubes, sliding and airlock doors, force fields, server racks and holo tables.",
+        "displayIconImageAssetId": 109742867405985,
+        "created": "2026-11-23T13:29:49.225Z",
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
@@ -1023,6 +1023,27 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
+        "id": 2092513282,
+        "productId": 3735190338,
+        "name": "Infinite TNT",
+        "isForSale": true,
+        "price": 4999,
+        "userBasePriceInRobux": 4999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 792149603,
+          "name": "Rocket Toast",
+          "deprecatedId": 12005171853
+        },
+        "displayName": "Infinite TNT",
+        "displayDescription": "Place TNT on any land that is not shielded, as much as you like. Forever.",
+        "displayIconImageAssetId": 137324934645697,
+        "created": "2026-11-23T13:30:11.749Z",
+        "updated": "2026-11-23T20:01:10.473Z"
+      },
+      {
         "id": 2092279366,
         "productId": 3735190483,
         "name": "Horse",
@@ -1065,48 +1086,6 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
-        "id": 2094097242,
-        "productId": 3735190618,
-        "name": "Cat Pet",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 792149603,
-          "name": "Rocket Toast",
-          "deprecatedId": 12005171853
-        },
-        "displayName": "Cat Pet",
-        "displayDescription": "A curious cat that never leaves your side.",
-        "displayIconImageAssetId": 122886435208244,
-        "created": "2026-11-23T13:31:00.312Z",
-        "updated": "2026-11-23T20:01:10.473Z"
-      },
-      {
-        "id": 2092513282,
-        "productId": 3735190338,
-        "name": "Infinite TNT",
-        "isForSale": true,
-        "price": 4999,
-        "userBasePriceInRobux": 4999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 792149603,
-          "name": "Rocket Toast",
-          "deprecatedId": 12005171853
-        },
-        "displayName": "Infinite TNT",
-        "displayDescription": "Place TNT on any land that is not shielded, as much as you like. Forever.",
-        "displayIconImageAssetId": 137324934645697,
-        "created": "2026-11-23T13:30:11.749Z",
-        "updated": "2026-11-23T20:01:10.473Z"
-      },
-      {
         "id": 2093809202,
         "productId": 3735190606,
         "name": "Dog Pet",
@@ -1125,6 +1104,27 @@
         "displayDescription": "A loyal pup that trots along wherever you go.",
         "displayIconImageAssetId": 78147986608215,
         "created": "2026-11-23T13:30:56.739Z",
+        "updated": "2026-11-23T20:01:10.473Z"
+      },
+      {
+        "id": 2094097242,
+        "productId": 3735190618,
+        "name": "Cat Pet",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 792149603,
+          "name": "Rocket Toast",
+          "deprecatedId": 12005171853
+        },
+        "displayName": "Cat Pet",
+        "displayDescription": "A curious cat that never leaves your side.",
+        "displayIconImageAssetId": 122886435208244,
+        "created": "2026-11-23T13:31:00.312Z",
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
@@ -1170,27 +1170,6 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
-        "id": 2092699315,
-        "productId": 3735190259,
-        "name": "Fly Speed",
-        "isForSale": true,
-        "price": 9,
-        "userBasePriceInRobux": 9,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 792149603,
-          "name": "Rocket Toast",
-          "deprecatedId": 12005171853
-        },
-        "displayName": "Fly Speed",
-        "displayDescription": "Fly up to ten times faster, at the speed you choose.",
-        "displayIconImageAssetId": 75995518156357,
-        "created": "2026-11-23T13:29:56.734Z",
-        "updated": "2026-11-23T20:01:10.473Z"
-      },
-      {
         "id": 2096515269,
         "productId": 3735190230,
         "name": "Ambience",
@@ -1209,6 +1188,27 @@
         "displayDescription": "Set your plot's time of day and weather for everyone on it.",
         "displayIconImageAssetId": 86677862512157,
         "created": "2026-11-23T13:29:52.954Z",
+        "updated": "2026-11-23T20:01:10.473Z"
+      },
+      {
+        "id": 2092699315,
+        "productId": 3735190259,
+        "name": "Fly Speed",
+        "isForSale": true,
+        "price": 9,
+        "userBasePriceInRobux": 9,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 792149603,
+          "name": "Rocket Toast",
+          "deprecatedId": 12005171853
+        },
+        "displayName": "Fly Speed",
+        "displayDescription": "Fly up to ten times faster, at the speed you choose.",
+        "displayIconImageAssetId": 75995518156357,
+        "created": "2026-11-23T13:29:56.734Z",
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
@@ -1296,27 +1296,6 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
-        "id": 2096201270,
-        "productId": 3735190545,
-        "name": "Fast Carts",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 792149603,
-          "name": "Rocket Toast",
-          "deprecatedId": 12005171853
-        },
-        "displayName": "Fast Carts",
-        "displayDescription": "Your minecarts go two and a half times faster.",
-        "displayIconImageAssetId": 108147465186845,
-        "created": "2026-11-23T13:30:45.48Z",
-        "updated": "2026-11-23T20:01:10.473Z"
-      },
-      {
         "id": 2093473220,
         "productId": 3735190500,
         "name": "Speed Coil",
@@ -1335,6 +1314,27 @@
         "displayDescription": "Hold it to run twice as fast.",
         "displayIconImageAssetId": 107331968322206,
         "created": "2026-11-23T13:30:37.745Z",
+        "updated": "2026-11-23T20:01:10.473Z"
+      },
+      {
+        "id": 2096201270,
+        "productId": 3735190545,
+        "name": "Fast Carts",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 792149603,
+          "name": "Rocket Toast",
+          "deprecatedId": 12005171853
+        },
+        "displayName": "Fast Carts",
+        "displayDescription": "Your minecarts go two and a half times faster.",
+        "displayIconImageAssetId": 108147465186845,
+        "created": "2026-11-23T13:30:45.48Z",
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {

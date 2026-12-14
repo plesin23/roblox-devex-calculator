@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10770426051,
-  "checked_at": "2026-12-14T18:00:22Z",
+  "checked_at": "2026-12-14T19:55:25Z",
   "chart_entry": {
     "universe_id": 10770426051,
     "name": "Con's Offroad Simulator",
-    "playing": 3402,
+    "playing": 3176,
     "root_place_id": 78552849473967,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7fe11947a9b4b184ee874f388b797c44/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 71
+    "rank_change": -11,
+    "rank": 82
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-7fe11947a9b4b184ee874f388b797c44/150/150/Image/Png/noFilter",
       "maxPlayers": 21,
       "created": "2026-10-11T19:33:56.291Z",
-      "updated": "2026-12-14T17:54:36.481Z",
-      "playing": 3217,
-      "visits": 3087112,
-      "favorites": 23208,
-      "likes": 3733,
-      "dislikes": 465,
+      "updated": "2026-12-14T19:52:44.191Z",
+      "playing": 3112,
+      "visits": 3128378,
+      "favorites": 23333,
+      "likes": 3761,
+      "dislikes": 469,
       "likeRatio": 88.9,
       "peak": 5608,
       "peakAt": 1797188400,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 3055,
+        "avgPlaying": 2906,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        5570,
-        5415,
-        5198,
-        5356,
         4915,
         4496,
         4265,
@@ -112,12 +108,23 @@
         3092,
         3089,
         3178,
-        3310
+        3310,
+        3405,
+        3264,
+        3208,
+        3161
       ],
       "url": "https://www.roblox.com/games/78552849473967",
-      "change1h": 0.5,
-      "change24h": -40.6,
+      "change1h": -5.7,
+      "change24h": -36.6,
       "updates": [
+        {
+          "ts": 1797273000,
+          "playing": 3203,
+          "before": 3152,
+          "after": 3211,
+          "pct": 1.9
+        },
         {
           "ts": 1797257700,
           "playing": 2949,
@@ -180,39 +187,11 @@
           "before": 3601,
           "after": 4084,
           "pct": 13.4
-        },
-        {
-          "ts": 1797141600,
-          "playing": 3497,
-          "before": 4087,
-          "after": 3610,
-          "pct": -11.7
         }
       ]
     }
   },
   "passes": [
-    {
-      "id": 2046045192,
-      "productId": 3720961892,
-      "name": "Class 2 Crawler",
-      "isForSale": true,
-      "price": 240,
-      "userBasePriceInRobux": 240,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "Class 2 Crawler",
-      "displayDescription": "**Class 2 Rock Crawler**\r\n\r\nMeet the ultimate off-road performance machine. The Class 2 Crawler is built to dominate the toughest rocks, climb insane obstacles, and tackle terrain that stops other vehicles in their tracks. With incredible traction, extreme articulation, and unmatched rock-crawling capability, this rig grips the terrain like glue.\r\n\r\nWhen the trails get impossible, the Class 2 Crawler makes them look easy.\r\n\r\n**Maximum grip. Extreme capability. No obstacle off-limits.**",
-      "displayIconImageAssetId": 119552921002229,
-      "created": "2026-10-22T03:24:28.184Z",
-      "updated": "2026-11-28T08:44:19.647Z"
-    },
     {
       "id": 2116692339,
       "productId": 3742209393,
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 123031392865633,
       "created": "2026-12-10T00:17:08.856Z",
       "updated": "2026-12-10T22:37:09.02Z"
+    },
+    {
+      "id": 2046045192,
+      "productId": 3720961892,
+      "name": "Class 2 Crawler",
+      "isForSale": true,
+      "price": 240,
+      "userBasePriceInRobux": 240,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "Class 2 Crawler",
+      "displayDescription": "**Class 2 Rock Crawler**\r\n\r\nMeet the ultimate off-road performance machine. The Class 2 Crawler is built to dominate the toughest rocks, climb insane obstacles, and tackle terrain that stops other vehicles in their tracks. With incredible traction, extreme articulation, and unmatched rock-crawling capability, this rig grips the terrain like glue.\r\n\r\nWhen the trails get impossible, the Class 2 Crawler makes them look easy.\r\n\r\n**Maximum grip. Extreme capability. No obstacle off-limits.**",
+      "displayIconImageAssetId": 119552921002229,
+      "created": "2026-10-22T03:24:28.184Z",
+      "updated": "2026-11-28T08:44:19.647Z"
     },
     {
       "id": 2045061205,
@@ -319,6 +319,27 @@
       "updated": "2026-11-28T08:47:15.705Z"
     },
     {
+      "id": 2070230137,
+      "productId": 3728395303,
+      "name": "Whip Lights",
+      "isForSale": true,
+      "price": 139,
+      "userBasePriceInRobux": 139,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "Whip Lights",
+      "displayDescription": "Glowing LED whip lights on the back corners of every vehicle you drive. Pick the color, height and mode: solid, chase, strobe or rainbow. They bend with speed, bumps and wind, and can carry any of the free flags.",
+      "displayIconImageAssetId": 138411864277350,
+      "created": "2026-11-05T01:26:24.045Z",
+      "updated": "2026-11-28T08:47:21.35Z"
+    },
+    {
       "id": 2064598577,
       "productId": 3727109395,
       "name": "Strawberry Granada",
@@ -359,27 +380,6 @@
       "displayIconImageAssetId": 78374394578986,
       "created": "2026-10-22T02:27:21.357Z",
       "updated": "2026-11-28T08:43:23.674Z"
-    },
-    {
-      "id": 2070230137,
-      "productId": 3728395303,
-      "name": "Whip Lights",
-      "isForSale": true,
-      "price": 139,
-      "userBasePriceInRobux": 139,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "Whip Lights",
-      "displayDescription": "Glowing LED whip lights on the back corners of every vehicle you drive. Pick the color, height and mode: solid, chase, strobe or rainbow. They bend with speed, bumps and wind, and can carry any of the free flags.",
-      "displayIconImageAssetId": 138411864277350,
-      "created": "2026-11-05T01:26:24.045Z",
-      "updated": "2026-11-28T08:47:21.35Z"
     },
     {
       "id": 2044335218,
@@ -424,27 +424,6 @@
       "updated": "2026-11-28T08:44:08.26Z"
     },
     {
-      "id": 2110240375,
-      "productId": 3739224662,
-      "name": "RC Thunder Hawk",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "RC Thunder Hawk",
-      "displayDescription": "Fly the 1:8 Thunder Hawk warbird in Scale RC Vehicles. Includes Club 4S and Sport 6S electric power, working retracts, and four-channel RC controls.",
-      "displayIconImageAssetId": 81827558260837,
-      "created": "2026-12-03T22:03:46.314Z",
-      "updated": "2026-12-10T00:37:29.26Z"
-    },
-    {
       "id": 2075530892,
       "productId": 3730215458,
       "name": "2x CASH",
@@ -464,6 +443,27 @@
       "displayIconImageAssetId": 117829811154229,
       "created": "2026-11-10T16:49:05.894Z",
       "updated": "2026-12-05T19:18:17.477Z"
+    },
+    {
+      "id": 2110240375,
+      "productId": 3739224662,
+      "name": "RC Thunder Hawk",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "RC Thunder Hawk",
+      "displayDescription": "Fly the 1:8 Thunder Hawk warbird in Scale RC Vehicles. Includes Club 4S and Sport 6S electric power, working retracts, and four-channel RC controls.",
+      "displayIconImageAssetId": 81827558260837,
+      "created": "2026-12-03T22:03:46.314Z",
+      "updated": "2026-12-10T00:37:29.26Z"
     },
     {
       "id": 2047628576,
@@ -634,6 +634,27 @@
       "updated": "2026-11-28T08:46:17.078Z"
     },
     {
+      "id": 2062750271,
+      "productId": 3723654664,
+      "name": "RC Action Line 4x4",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "RC Action Line 4x4",
+      "displayDescription": "Permanently unlock the Action Line 4x4 RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
+      "displayIconImageAssetId": 131501802689577,
+      "created": "2026-10-29T20:46:54.695Z",
+      "updated": "2026-11-28T08:46:28.439Z"
+    },
+    {
       "id": 2062270350,
       "productId": 3723654360,
       "name": "RC Apex Crawler",
@@ -653,27 +674,6 @@
       "displayIconImageAssetId": 86243804126147,
       "created": "2026-10-29T20:45:39.047Z",
       "updated": "2026-11-28T08:44:53.806Z"
-    },
-    {
-      "id": 2062384335,
-      "productId": 3723654795,
-      "name": "RC Dentside Prerunner",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "RC Dentside Prerunner",
-      "displayDescription": "Permanently unlock the Dentside Prerunner RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
-      "displayIconImageAssetId": 86160117517962,
-      "created": "2026-10-29T20:47:24.808Z",
-      "updated": "2026-11-28T08:46:34.153Z"
     },
     {
       "id": 2062666285,
@@ -697,27 +697,6 @@
       "updated": "2026-11-28T08:45:32.004Z"
     },
     {
-      "id": 2062750271,
-      "productId": 3723654664,
-      "name": "RC Action Line 4x4",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1108712328,
-        "name": "Con's Quality Offroad Games",
-        "deprecatedId": 11812731236
-      },
-      "displayName": "RC Action Line 4x4",
-      "displayDescription": "Permanently unlock the Action Line 4x4 RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
-      "displayIconImageAssetId": 131501802689577,
-      "created": "2026-10-29T20:46:54.695Z",
-      "updated": "2026-11-28T08:46:28.439Z"
-    },
-    {
       "id": 2062270351,
       "productId": 3723654728,
       "name": "RC Meep 4x4",
@@ -737,6 +716,27 @@
       "displayIconImageAssetId": 114820881888864,
       "created": "2026-10-29T20:47:07.433Z",
       "updated": "2026-11-28T08:45:05.168Z"
+    },
+    {
+      "id": 2062384335,
+      "productId": 3723654795,
+      "name": "RC Dentside Prerunner",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1108712328,
+        "name": "Con's Quality Offroad Games",
+        "deprecatedId": 11812731236
+      },
+      "displayName": "RC Dentside Prerunner",
+      "displayDescription": "Permanently unlock the Dentside Prerunner RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
+      "displayIconImageAssetId": 86160117517962,
+      "created": "2026-10-29T20:47:24.808Z",
+      "updated": "2026-11-28T08:46:34.153Z"
     },
     {
       "id": 2060909191,
@@ -911,27 +911,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2046045192,
-        "productId": 3720961892,
-        "name": "Class 2 Crawler",
-        "isForSale": true,
-        "price": 240,
-        "userBasePriceInRobux": 240,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "Class 2 Crawler",
-        "displayDescription": "**Class 2 Rock Crawler**\r\n\r\nMeet the ultimate off-road performance machine. The Class 2 Crawler is built to dominate the toughest rocks, climb insane obstacles, and tackle terrain that stops other vehicles in their tracks. With incredible traction, extreme articulation, and unmatched rock-crawling capability, this rig grips the terrain like glue.\r\n\r\nWhen the trails get impossible, the Class 2 Crawler makes them look easy.\r\n\r\n**Maximum grip. Extreme capability. No obstacle off-limits.**",
-        "displayIconImageAssetId": 119552921002229,
-        "created": "2026-10-22T03:24:28.184Z",
-        "updated": "2026-11-28T08:44:19.647Z"
-      },
-      {
         "id": 2116692339,
         "productId": 3742209393,
         "name": "Class 3 Crawler",
@@ -951,6 +930,27 @@
         "displayIconImageAssetId": 123031392865633,
         "created": "2026-12-10T00:17:08.856Z",
         "updated": "2026-12-10T22:37:09.02Z"
+      },
+      {
+        "id": 2046045192,
+        "productId": 3720961892,
+        "name": "Class 2 Crawler",
+        "isForSale": true,
+        "price": 240,
+        "userBasePriceInRobux": 240,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "Class 2 Crawler",
+        "displayDescription": "**Class 2 Rock Crawler**\r\n\r\nMeet the ultimate off-road performance machine. The Class 2 Crawler is built to dominate the toughest rocks, climb insane obstacles, and tackle terrain that stops other vehicles in their tracks. With incredible traction, extreme articulation, and unmatched rock-crawling capability, this rig grips the terrain like glue.\r\n\r\nWhen the trails get impossible, the Class 2 Crawler makes them look easy.\r\n\r\n**Maximum grip. Extreme capability. No obstacle off-limits.**",
+        "displayIconImageAssetId": 119552921002229,
+        "created": "2026-10-22T03:24:28.184Z",
+        "updated": "2026-11-28T08:44:19.647Z"
       },
       {
         "id": 2045061205,
@@ -1037,6 +1037,27 @@
         "updated": "2026-11-28T08:47:15.705Z"
       },
       {
+        "id": 2070230137,
+        "productId": 3728395303,
+        "name": "Whip Lights",
+        "isForSale": true,
+        "price": 139,
+        "userBasePriceInRobux": 139,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "Whip Lights",
+        "displayDescription": "Glowing LED whip lights on the back corners of every vehicle you drive. Pick the color, height and mode: solid, chase, strobe or rainbow. They bend with speed, bumps and wind, and can carry any of the free flags.",
+        "displayIconImageAssetId": 138411864277350,
+        "created": "2026-11-05T01:26:24.045Z",
+        "updated": "2026-11-28T08:47:21.35Z"
+      },
+      {
         "id": 2064598577,
         "productId": 3727109395,
         "name": "Strawberry Granada",
@@ -1077,27 +1098,6 @@
         "displayIconImageAssetId": 78374394578986,
         "created": "2026-10-22T02:27:21.357Z",
         "updated": "2026-11-28T08:43:23.674Z"
-      },
-      {
-        "id": 2070230137,
-        "productId": 3728395303,
-        "name": "Whip Lights",
-        "isForSale": true,
-        "price": 139,
-        "userBasePriceInRobux": 139,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "Whip Lights",
-        "displayDescription": "Glowing LED whip lights on the back corners of every vehicle you drive. Pick the color, height and mode: solid, chase, strobe or rainbow. They bend with speed, bumps and wind, and can carry any of the free flags.",
-        "displayIconImageAssetId": 138411864277350,
-        "created": "2026-11-05T01:26:24.045Z",
-        "updated": "2026-11-28T08:47:21.35Z"
       },
       {
         "id": 2044335218,
@@ -1142,27 +1142,6 @@
         "updated": "2026-11-28T08:44:08.26Z"
       },
       {
-        "id": 2110240375,
-        "productId": 3739224662,
-        "name": "RC Thunder Hawk",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "RC Thunder Hawk",
-        "displayDescription": "Fly the 1:8 Thunder Hawk warbird in Scale RC Vehicles. Includes Club 4S and Sport 6S electric power, working retracts, and four-channel RC controls.",
-        "displayIconImageAssetId": 81827558260837,
-        "created": "2026-12-03T22:03:46.314Z",
-        "updated": "2026-12-10T00:37:29.26Z"
-      },
-      {
         "id": 2075530892,
         "productId": 3730215458,
         "name": "2x CASH",
@@ -1182,6 +1161,27 @@
         "displayIconImageAssetId": 117829811154229,
         "created": "2026-11-10T16:49:05.894Z",
         "updated": "2026-12-05T19:18:17.477Z"
+      },
+      {
+        "id": 2110240375,
+        "productId": 3739224662,
+        "name": "RC Thunder Hawk",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "RC Thunder Hawk",
+        "displayDescription": "Fly the 1:8 Thunder Hawk warbird in Scale RC Vehicles. Includes Club 4S and Sport 6S electric power, working retracts, and four-channel RC controls.",
+        "displayIconImageAssetId": 81827558260837,
+        "created": "2026-12-03T22:03:46.314Z",
+        "updated": "2026-12-10T00:37:29.26Z"
       },
       {
         "id": 2047628576,
@@ -1352,6 +1352,27 @@
         "updated": "2026-11-28T08:46:17.078Z"
       },
       {
+        "id": 2062750271,
+        "productId": 3723654664,
+        "name": "RC Action Line 4x4",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "RC Action Line 4x4",
+        "displayDescription": "Permanently unlock the Action Line 4x4 RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
+        "displayIconImageAssetId": 131501802689577,
+        "created": "2026-10-29T20:46:54.695Z",
+        "updated": "2026-11-28T08:46:28.439Z"
+      },
+      {
         "id": 2062270350,
         "productId": 3723654360,
         "name": "RC Apex Crawler",
@@ -1371,27 +1392,6 @@
         "displayIconImageAssetId": 86243804126147,
         "created": "2026-10-29T20:45:39.047Z",
         "updated": "2026-11-28T08:44:53.806Z"
-      },
-      {
-        "id": 2062384335,
-        "productId": 3723654795,
-        "name": "RC Dentside Prerunner",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "RC Dentside Prerunner",
-        "displayDescription": "Permanently unlock the Dentside Prerunner RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
-        "displayIconImageAssetId": 86160117517962,
-        "created": "2026-10-29T20:47:24.808Z",
-        "updated": "2026-11-28T08:46:34.153Z"
       },
       {
         "id": 2062666285,
@@ -1415,27 +1415,6 @@
         "updated": "2026-11-28T08:45:32.004Z"
       },
       {
-        "id": 2062750271,
-        "productId": 3723654664,
-        "name": "RC Action Line 4x4",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1108712328,
-          "name": "Con's Quality Offroad Games",
-          "deprecatedId": 11812731236
-        },
-        "displayName": "RC Action Line 4x4",
-        "displayDescription": "Permanently unlock the Action Line 4x4 RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
-        "displayIconImageAssetId": 131501802689577,
-        "created": "2026-10-29T20:46:54.695Z",
-        "updated": "2026-11-28T08:46:28.439Z"
-      },
-      {
         "id": 2062270351,
         "productId": 3723654728,
         "name": "RC Meep 4x4",
@@ -1455,6 +1434,27 @@
         "displayIconImageAssetId": 114820881888864,
         "created": "2026-10-29T20:47:07.433Z",
         "updated": "2026-11-28T08:45:05.168Z"
+      },
+      {
+        "id": 2062384335,
+        "productId": 3723654795,
+        "name": "RC Dentside Prerunner",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1108712328,
+          "name": "Con's Quality Offroad Games",
+          "deprecatedId": 11812731236
+        },
+        "displayName": "RC Dentside Prerunner",
+        "displayDescription": "Permanently unlock the Dentside Prerunner RC truck outside the RC facility. Standard top speed: 40 MPH. Optional 75 MPH speed upgrade sold separately. Included in RC CAR PASS 1. Every truck is free to try at the RC facility.",
+        "displayIconImageAssetId": 86160117517962,
+        "created": "2026-10-29T20:47:24.808Z",
+        "updated": "2026-11-28T08:46:34.153Z"
       },
       {
         "id": 2060909191,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 1202096104,
-  "checked_at": "2026-12-14T17:56:50Z",
+  "checked_at": "2026-12-14T19:51:30Z",
   "chart_entry": {
     "universe_id": 1202096104,
     "name": "Driving Empire [AIR UPDATE ✈️🚁]",
-    "playing": 30806,
+    "playing": 26398,
     "root_place_id": 3351674303,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 22,
       "created": "2019-06-23T03:39:38.623Z",
       "updated": "2026-12-12T03:40:48.939Z",
-      "playing": 30602,
-      "visits": 3528963640,
-      "favorites": 31901476,
-      "likes": 2593134,
-      "dislikes": 196792,
+      "playing": 26294,
+      "visits": 3529202939,
+      "favorites": 31901605,
+      "likes": 2593219,
+      "dislikes": 196807,
       "likeRatio": 92.9,
       "peak": 67345,
       "peakAt": 1797085800,
@@ -44,7 +44,7 @@
         "lowUsd": 259046,
         "highUsd": 690789,
         "monthlyRobux": 113616582,
-        "avgPlaying": 28080,
+        "avgPlaying": 26955,
         "basis": "Top Earning chart",
         "earningRank": 34,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        44194,
-        42639,
-        40519,
-        37848,
         35257,
         33277,
         30614,
@@ -110,11 +106,15 @@
         31919,
         31828,
         31430,
-        31182
+        31182,
+        30244,
+        29221,
+        27823,
+        26640
       ],
       "url": "https://www.roblox.com/games/3351674303",
-      "change1h": -4.8,
-      "change24h": -31.7,
+      "change1h": -10,
+      "change24h": -30.5,
       "updates": [
         {
           "ts": 1797047100,
@@ -296,27 +296,6 @@
       "updated": "2026-08-05T00:21:03.054Z"
     },
     {
-      "id": 15129360,
-      "productId": 1152760595,
-      "name": "Premium Boost",
-      "isForSale": true,
-      "price": 125,
-      "userBasePriceInRobux": 125,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4999963,
-        "name": "Driving Empire by Voldex",
-        "deprecatedId": 1131446739
-      },
-      "displayName": "Premium Boost",
-      "displayDescription": "Unlock the premium boost customization option for all vehicles!",
-      "displayIconImageAssetId": 101920439380715,
-      "created": "2021-02-20T20:50:26.597Z",
-      "updated": "2026-08-05T01:40:04.576Z"
-    },
-    {
       "id": 7469387,
       "productId": 874732047,
       "name": "Bus Access",
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 109744088780997,
       "created": "2019-11-02T03:02:03.157Z",
       "updated": "2026-08-05T00:28:30.568Z"
+    },
+    {
+      "id": 15129360,
+      "productId": 1152760595,
+      "name": "Premium Boost",
+      "isForSale": true,
+      "price": 125,
+      "userBasePriceInRobux": 125,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4999963,
+        "name": "Driving Empire by Voldex",
+        "deprecatedId": 1131446739
+      },
+      "displayName": "Premium Boost",
+      "displayDescription": "Unlock the premium boost customization option for all vehicles!",
+      "displayIconImageAssetId": 101920439380715,
+      "created": "2021-02-20T20:50:26.597Z",
+      "updated": "2026-08-05T01:40:04.576Z"
     },
     {
       "id": 1729099466,
@@ -762,27 +762,6 @@
         "updated": "2026-08-05T00:21:03.054Z"
       },
       {
-        "id": 15129360,
-        "productId": 1152760595,
-        "name": "Premium Boost",
-        "isForSale": true,
-        "price": 125,
-        "userBasePriceInRobux": 125,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4999963,
-          "name": "Driving Empire by Voldex",
-          "deprecatedId": 1131446739
-        },
-        "displayName": "Premium Boost",
-        "displayDescription": "Unlock the premium boost customization option for all vehicles!",
-        "displayIconImageAssetId": 101920439380715,
-        "created": "2021-02-20T20:50:26.597Z",
-        "updated": "2026-08-05T01:40:04.576Z"
-      },
-      {
         "id": 7469387,
         "productId": 874732047,
         "name": "Bus Access",
@@ -802,6 +781,27 @@
         "displayIconImageAssetId": 109744088780997,
         "created": "2019-11-02T03:02:03.157Z",
         "updated": "2026-08-05T00:28:30.568Z"
+      },
+      {
+        "id": 15129360,
+        "productId": 1152760595,
+        "name": "Premium Boost",
+        "isForSale": true,
+        "price": 125,
+        "userBasePriceInRobux": 125,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4999963,
+          "name": "Driving Empire by Voldex",
+          "deprecatedId": 1131446739
+        },
+        "displayName": "Premium Boost",
+        "displayDescription": "Unlock the premium boost customization option for all vehicles!",
+        "displayIconImageAssetId": 101920439380715,
+        "created": "2021-02-20T20:50:26.597Z",
+        "updated": "2026-08-05T01:40:04.576Z"
       },
       {
         "id": 1729099466,

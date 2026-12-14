@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 2619619496,
-  "checked_at": "2026-12-14T17:58:22Z",
+  "checked_at": "2026-12-14T19:52:44Z",
   "chart_entry": {
     "universe_id": 2619619496,
     "name": "[☃️S18] BedWars",
-    "playing": 15075,
+    "playing": 15372,
     "root_place_id": 6872265039,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6b84dd707b7aeae097f1cd160be5d3c7/150/150/Image/Png/noFilter",
       "maxPlayers": 40,
       "created": "2021-05-27T15:14:38.887Z",
-      "updated": "2026-12-14T13:12:20.002Z",
-      "playing": 15061,
-      "visits": 11906565336,
-      "favorites": 4687165,
-      "likes": 2505846,
-      "dislikes": 538139,
+      "updated": "2026-12-14T19:31:47.961Z",
+      "playing": 15254,
+      "visits": 11906692421,
+      "favorites": 4687195,
+      "likes": 2505871,
+      "dislikes": 538141,
       "likeRatio": 82.3,
       "peak": 36275,
       "peakAt": 1795921200,
@@ -44,7 +44,7 @@
         "lowUsd": 111234,
         "highUsd": 296625,
         "monthlyRobux": 48787035,
-        "avgPlaying": 19660,
+        "avgPlaying": 18383,
         "basis": "Top Earning chart",
         "earningRank": 74,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        30357,
-        30693,
-        30687,
-        30602,
         29690,
         28897,
         27814,
@@ -110,12 +106,23 @@
         14281,
         15071,
         15185,
-        15041
+        15041,
+        15229,
+        15415,
+        15243,
+        15238
       ],
       "url": "https://www.roblox.com/games/6872265039",
-      "change1h": -0.7,
-      "change24h": -50.3,
+      "change1h": -1.3,
+      "change24h": -49.4,
       "updates": [
+        {
+          "ts": 1797277500,
+          "playing": 15238,
+          "before": 15189,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797254100,
           "playing": 16036,
@@ -178,13 +185,6 @@
           "before": 26242,
           "after": 24135,
           "pct": -8
-        },
-        {
-          "ts": 1796437800,
-          "playing": 34454,
-          "before": 31347,
-          "after": 31958,
-          "pct": 1.9
         }
       ]
     }
@@ -233,27 +233,6 @@
       "updated": "2026-11-13T17:30:13.545Z"
     },
     {
-      "id": 33821514,
-      "productId": 1247306522,
-      "name": "Miner",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Miner",
-      "displayDescription": "Killing enemies turns them into stone. The Miner can then break down the stone for valuables resources (scaled by price of enemy's armor + sword). Unable to purchase Axes.",
-      "displayIconImageAssetId": 9071825624,
-      "created": "2022-03-11T20:19:55.303Z",
-      "updated": "2026-11-13T17:31:27.551Z"
-    },
-    {
       "id": 1003723662,
       "productId": 2673707825,
       "name": "Void Knight Kit",
@@ -273,6 +252,27 @@
       "displayIconImageAssetId": 122051208894013,
       "created": "2024-12-13T04:50:57.033Z",
       "updated": "2026-11-13T17:27:50.004Z"
+    },
+    {
+      "id": 33821514,
+      "productId": 1247306522,
+      "name": "Miner",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Miner",
+      "displayDescription": "Killing enemies turns them into stone. The Miner can then break down the stone for valuables resources (scaled by price of enemy's armor + sword). Unable to purchase Axes.",
+      "displayIconImageAssetId": 9071825624,
+      "created": "2022-03-11T20:19:55.303Z",
+      "updated": "2026-11-13T17:31:27.551Z"
     },
     {
       "id": 19551065,
@@ -296,27 +296,6 @@
       "updated": "2026-11-13T17:30:36.544Z"
     },
     {
-      "id": 641095710,
-      "productId": 1676735920,
-      "name": "Eldric",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Eldric",
-      "displayDescription": "Unlockable for free by completing Crypt's Coven (2023 Halloween Event)",
-      "displayIconImageAssetId": 16575306551,
-      "created": "2023-10-27T21:34:39.376Z",
-      "updated": "2026-11-13T17:31:29.54Z"
-    },
-    {
       "id": 20872871,
       "productId": 1195704582,
       "name": "Grim Reaper",
@@ -338,9 +317,9 @@
       "updated": "2026-11-13T17:31:24.542Z"
     },
     {
-      "id": 72590411,
-      "productId": 1298651285,
-      "name": "Evelynn",
+      "id": 641095710,
+      "productId": 1676735920,
+      "name": "Eldric",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -352,11 +331,11 @@
         "name": "[ Content Deleted 5774246 ]",
         "deprecatedId": 1511970384
       },
-      "displayName": "Evelynn",
-      "displayDescription": "Evelynn Kit\r\nDamage enemies to attract nearby spirits. Consume spirits to instantly teleport and gain an attack buff for a short duration.",
-      "displayIconImageAssetId": 10571973600,
-      "created": "2022-08-12T17:53:44.277Z",
-      "updated": "2026-11-13T17:31:31.54Z"
+      "displayName": "Eldric",
+      "displayDescription": "Unlockable for free by completing Crypt's Coven (2023 Halloween Event)",
+      "displayIconImageAssetId": 16575306551,
+      "created": "2023-10-27T21:34:39.376Z",
+      "updated": "2026-11-13T17:31:29.54Z"
     },
     {
       "id": 111620008,
@@ -380,9 +359,9 @@
       "updated": "2026-11-13T17:29:53.544Z"
     },
     {
-      "id": 20645574,
-      "productId": 1194043859,
-      "name": "Lassy",
+      "id": 72590411,
+      "productId": 1298651285,
+      "name": "Evelynn",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -394,11 +373,11 @@
         "name": "[ Content Deleted 5774246 ]",
         "deprecatedId": 1511970384
       },
-      "displayName": "Lassy",
-      "displayDescription": "Wrangle enemies towards you using a lasso.",
-      "displayIconImageAssetId": 7193215236,
-      "created": "2021-08-02T18:22:35.227Z",
-      "updated": "2026-11-13T17:31:24.542Z"
+      "displayName": "Evelynn",
+      "displayDescription": "Evelynn Kit\r\nDamage enemies to attract nearby spirits. Consume spirits to instantly teleport and gain an attack buff for a short duration.",
+      "displayIconImageAssetId": 10571973600,
+      "created": "2022-08-12T17:53:44.277Z",
+      "updated": "2026-11-13T17:31:31.54Z"
     },
     {
       "id": 20245233,
@@ -420,6 +399,27 @@
       "displayIconImageAssetId": 7157181618,
       "created": "2021-07-24T20:19:44.647Z",
       "updated": "2026-11-13T17:31:06.543Z"
+    },
+    {
+      "id": 20645574,
+      "productId": 1194043859,
+      "name": "Lassy",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Lassy",
+      "displayDescription": "Wrangle enemies towards you using a lasso.",
+      "displayIconImageAssetId": 7193215236,
+      "created": "2021-08-02T18:22:35.227Z",
+      "updated": "2026-11-13T17:31:24.542Z"
     },
     {
       "id": 18876495,
@@ -464,27 +464,6 @@
       "updated": "2026-11-13T17:31:33.544Z"
     },
     {
-      "id": 1003867591,
-      "productId": 2673708410,
-      "name": "Hephaestus Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Hephaestus Kit",
-      "displayDescription": "Unlocks the Hephaestus Kit",
-      "displayIconImageAssetId": 110734023854298,
-      "created": "2024-12-13T04:30:15.978Z",
-      "updated": "2026-11-13T17:27:50.004Z"
-    },
-    {
       "id": 28594502,
       "productId": 1236870341,
       "name": "Yuzi",
@@ -506,9 +485,9 @@
       "updated": "2026-11-13T17:31:26.55Z"
     },
     {
-      "id": 255781462,
-      "productId": 1644316096,
-      "name": "Milo",
+      "id": 1003867591,
+      "productId": 2673708410,
+      "name": "Hephaestus Kit",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -520,11 +499,11 @@
         "name": "[ Content Deleted 5774246 ]",
         "deprecatedId": 1511970384
       },
-      "displayName": "Milo",
-      "displayDescription": "Morph into a block and pickpocket your enemies!",
-      "displayIconImageAssetId": 14784482351,
-      "created": "2023-09-16T02:19:07.613Z",
-      "updated": "2026-11-13T17:31:26.55Z"
+      "displayName": "Hephaestus Kit",
+      "displayDescription": "Unlocks the Hephaestus Kit",
+      "displayIconImageAssetId": 110734023854298,
+      "created": "2024-12-13T04:30:15.978Z",
+      "updated": "2026-11-13T17:27:50.004Z"
     },
     {
       "id": 893892894,
@@ -548,27 +527,6 @@
       "updated": "2026-11-13T17:31:35.54Z"
     },
     {
-      "id": 25647124,
-      "productId": 1228115585,
-      "name": "Freiya",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Freiya",
-      "displayDescription": "Damage enemies to unlock your Frost passive. Once unlocked, dealing damage will apply stacks of Frost. At four stacks Frost is consumed and slows the target. Emerald Sword is replaced by the Ice Sword which amplifies Frost.",
-      "displayIconImageAssetId": 8165478991,
-      "created": "2021-12-03T02:08:33.547Z",
-      "updated": "2026-11-13T17:31:26.55Z"
-    },
-    {
       "id": 1105395958,
       "productId": 3239162044,
       "name": "Trixie Kit",
@@ -588,6 +546,48 @@
       "displayIconImageAssetId": 80378344245347,
       "created": "2025-03-14T19:52:23.703Z",
       "updated": "2026-11-13T17:29:53.544Z"
+    },
+    {
+      "id": 255781462,
+      "productId": 1644316096,
+      "name": "Milo",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Milo",
+      "displayDescription": "Morph into a block and pickpocket your enemies!",
+      "displayIconImageAssetId": 14784482351,
+      "created": "2023-09-16T02:19:07.613Z",
+      "updated": "2026-11-13T17:31:26.55Z"
+    },
+    {
+      "id": 25647124,
+      "productId": 1228115585,
+      "name": "Freiya",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Freiya",
+      "displayDescription": "Damage enemies to unlock your Frost passive. Once unlocked, dealing damage will apply stacks of Frost. At four stacks Frost is consumed and slows the target. Emerald Sword is replaced by the Ice Sword which amplifies Frost.",
+      "displayIconImageAssetId": 8165478991,
+      "created": "2021-12-03T02:08:33.547Z",
+      "updated": "2026-11-13T17:31:26.55Z"
     },
     {
       "id": 845519348,
@@ -611,27 +611,6 @@
       "updated": "2026-11-13T17:31:34.548Z"
     },
     {
-      "id": 20030035,
-      "productId": 1190976139,
-      "name": "Pirate Davey",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Pirate Davey",
-      "displayDescription": "Use a TNT Cannon to bombard your enemies.",
-      "displayIconImageAssetId": 7308732953,
-      "created": "2021-07-19T03:59:52.78Z",
-      "updated": "2026-11-13T17:30:55.54Z"
-    },
-    {
       "id": 19275795,
       "productId": 1186222724,
       "name": "Archer",
@@ -651,6 +630,27 @@
       "displayIconImageAssetId": 7308602163,
       "created": "2021-06-27T18:09:48.653Z",
       "updated": "2026-11-13T17:30:27.549Z"
+    },
+    {
+      "id": 20030035,
+      "productId": 1190976139,
+      "name": "Pirate Davey",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Pirate Davey",
+      "displayDescription": "Use a TNT Cannon to bombard your enemies.",
+      "displayIconImageAssetId": 7308732953,
+      "created": "2021-07-19T03:59:52.78Z",
+      "updated": "2026-11-13T17:30:55.54Z"
     },
     {
       "id": 42490369,
@@ -695,48 +695,6 @@
       "updated": "2026-11-13T17:31:38.543Z"
     },
     {
-      "id": 1027096064,
-      "productId": 2696097775,
-      "name": "Skoll Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Skoll Kit",
-      "displayDescription": "",
-      "displayIconImageAssetId": 94878046864832,
-      "created": "2025-01-10T22:17:19.498Z",
-      "updated": "2026-11-13T17:29:51.544Z"
-    },
-    {
-      "id": 24913310,
-      "productId": 1221272434,
-      "name": "Vanessa",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Vanessa",
-      "displayDescription": "Super charge bows to perform a triple shot.",
-      "displayIconImageAssetId": 7987731372,
-      "created": "2021-11-13T17:02:50.513Z",
-      "updated": "2026-11-13T17:31:26.55Z"
-    },
-    {
       "id": 893937811,
       "productId": 1910069645,
       "name": "Kaida Kit",
@@ -756,6 +714,27 @@
       "displayIconImageAssetId": 112131182548100,
       "created": "2024-08-16T04:28:33.777Z",
       "updated": "2026-11-13T17:31:35.54Z"
+    },
+    {
+      "id": 1027096064,
+      "productId": 2696097775,
+      "name": "Skoll Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Skoll Kit",
+      "displayDescription": "",
+      "displayIconImageAssetId": 94878046864832,
+      "created": "2025-01-10T22:17:19.498Z",
+      "updated": "2026-11-13T17:29:51.544Z"
     },
     {
       "id": 21421966,
@@ -779,6 +758,27 @@
       "updated": "2026-09-01T16:54:07.883Z"
     },
     {
+      "id": 24913310,
+      "productId": 1221272434,
+      "name": "Vanessa",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Vanessa",
+      "displayDescription": "Super charge bows to perform a triple shot.",
+      "displayIconImageAssetId": 7987731372,
+      "created": "2021-11-13T17:02:50.513Z",
+      "updated": "2026-11-13T17:31:26.55Z"
+    },
+    {
       "id": 24393543,
       "productId": 1217030295,
       "name": "Axolotl Amy",
@@ -798,48 +798,6 @@
       "displayIconImageAssetId": 7873479307,
       "created": "2021-11-01T20:38:13.267Z",
       "updated": "2026-11-13T17:31:25.547Z"
-    },
-    {
-      "id": 21261740,
-      "productId": 1197297461,
-      "name": "Wizard",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Wizard",
-      "displayDescription": "Use a magical staff to cast lightning strikes and electricity orbs.",
-      "displayIconImageAssetId": 7266093124,
-      "created": "2021-08-16T18:39:32.67Z",
-      "updated": "2026-11-13T17:31:24.542Z"
-    },
-    {
-      "id": 893913917,
-      "productId": 1910069890,
-      "name": "Nazar Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Nazar Kit",
-      "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
-      "displayIconImageAssetId": 127892255975516,
-      "created": "2024-08-16T04:27:53.058Z",
-      "updated": "2026-11-13T17:31:35.54Z"
     },
     {
       "id": 850765902,
@@ -863,9 +821,9 @@
       "updated": "2026-11-13T17:31:34.548Z"
     },
     {
-      "id": 952119163,
-      "productId": 2382655205,
-      "name": "Arachne Kit",
+      "id": 21261740,
+      "productId": 1197297461,
+      "name": "Wizard",
       "isForSale": true,
       "price": 399,
       "userBasePriceInRobux": 399,
@@ -877,11 +835,11 @@
         "name": "[ Content Deleted 5774246 ]",
         "deprecatedId": 1511970384
       },
-      "displayName": "Arachne Kit",
-      "displayDescription": "The Spider Queen uses web bridges to traverse the map and can summon spiderlings from her webs to attack enemies. Enemies are slowed if they run into her webs.",
-      "displayIconImageAssetId": 136744283679998,
-      "created": "2024-10-25T20:57:26.709Z",
-      "updated": "2026-11-13T17:31:37.54Z"
+      "displayName": "Wizard",
+      "displayDescription": "Use a magical staff to cast lightning strikes and electricity orbs.",
+      "displayIconImageAssetId": 7266093124,
+      "created": "2021-08-16T18:39:32.67Z",
+      "updated": "2026-11-13T17:31:24.542Z"
     },
     {
       "id": 169772861,
@@ -905,6 +863,48 @@
       "updated": "2026-11-13T17:30:06.544Z"
     },
     {
+      "id": 952119163,
+      "productId": 2382655205,
+      "name": "Arachne Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Arachne Kit",
+      "displayDescription": "The Spider Queen uses web bridges to traverse the map and can summon spiderlings from her webs to attack enemies. Enemies are slowed if they run into her webs.",
+      "displayIconImageAssetId": 136744283679998,
+      "created": "2024-10-25T20:57:26.709Z",
+      "updated": "2026-11-13T17:31:37.54Z"
+    },
+    {
+      "id": 893913917,
+      "productId": 1910069890,
+      "name": "Nazar Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Nazar Kit",
+      "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
+      "displayIconImageAssetId": 127892255975516,
+      "created": "2024-08-16T04:27:53.058Z",
+      "updated": "2026-11-13T17:31:35.54Z"
+    },
+    {
       "id": 719110861,
       "productId": 1758774566,
       "name": "Lian",
@@ -926,27 +926,6 @@
       "updated": "2026-11-13T17:31:31.54Z"
     },
     {
-      "id": 32610830,
-      "productId": 1245732222,
-      "name": "Clan Pass",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Clan Pass",
-      "displayDescription": "Purchase the clan pass to gain access to clan creates.\r\n\r\n⚠️ All clan leaders before the clan wipe will not need to buy this and will be able to create clans for free ⚠️",
-      "displayIconImageAssetId": 9041601159,
-      "created": "2022-03-06T23:16:19.207Z",
-      "updated": "2026-11-13T17:31:27.551Z"
-    },
-    {
       "id": 1004227635,
       "productId": 2673708694,
       "name": "Bekzat Kit",
@@ -966,6 +945,27 @@
       "displayIconImageAssetId": 111746004829779,
       "created": "2024-12-13T04:29:05.588Z",
       "updated": "2026-11-13T17:27:50.004Z"
+    },
+    {
+      "id": 32610830,
+      "productId": 1245732222,
+      "name": "Clan Pass",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Clan Pass",
+      "displayDescription": "Purchase the clan pass to gain access to clan creates.\r\n\r\n⚠️ All clan leaders before the clan wipe will not need to buy this and will be able to create clans for free ⚠️",
+      "displayIconImageAssetId": 9041601159,
+      "created": "2022-03-06T23:16:19.207Z",
+      "updated": "2026-11-13T17:31:27.551Z"
     },
     {
       "id": 19722364,
@@ -1010,27 +1010,6 @@
       "updated": "2026-11-13T17:30:25.543Z"
     },
     {
-      "id": 1003015617,
-      "productId": 2673708845,
-      "name": "Agni Kit",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5774246,
-        "name": "[ Content Deleted 5774246 ]",
-        "deprecatedId": 1511970384
-      },
-      "displayName": "Agni Kit",
-      "displayDescription": "Unlocks the Agni Kit",
-      "displayIconImageAssetId": 92526653045581,
-      "created": "2024-12-13T04:28:51.285Z",
-      "updated": "2026-11-13T17:27:50.004Z"
-    },
-    {
       "id": 1004557543,
       "productId": 2673707889,
       "name": "Uma Kit",
@@ -1049,6 +1028,27 @@
       "displayDescription": "Unlocks the Uma Kit",
       "displayIconImageAssetId": 136410912696668,
       "created": "2024-12-13T04:51:37.562Z",
+      "updated": "2026-11-13T17:27:50.004Z"
+    },
+    {
+      "id": 1003015617,
+      "productId": 2673708845,
+      "name": "Agni Kit",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5774246,
+        "name": "[ Content Deleted 5774246 ]",
+        "deprecatedId": 1511970384
+      },
+      "displayName": "Agni Kit",
+      "displayDescription": "Unlocks the Agni Kit",
+      "displayIconImageAssetId": 92526653045581,
+      "created": "2024-12-13T04:28:51.285Z",
       "updated": "2026-11-13T17:27:50.004Z"
     },
     {
@@ -1959,27 +1959,6 @@
         "updated": "2026-11-13T17:30:13.545Z"
       },
       {
-        "id": 33821514,
-        "productId": 1247306522,
-        "name": "Miner",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Miner",
-        "displayDescription": "Killing enemies turns them into stone. The Miner can then break down the stone for valuables resources (scaled by price of enemy's armor + sword). Unable to purchase Axes.",
-        "displayIconImageAssetId": 9071825624,
-        "created": "2022-03-11T20:19:55.303Z",
-        "updated": "2026-11-13T17:31:27.551Z"
-      },
-      {
         "id": 1003723662,
         "productId": 2673707825,
         "name": "Void Knight Kit",
@@ -1999,6 +1978,27 @@
         "displayIconImageAssetId": 122051208894013,
         "created": "2024-12-13T04:50:57.033Z",
         "updated": "2026-11-13T17:27:50.004Z"
+      },
+      {
+        "id": 33821514,
+        "productId": 1247306522,
+        "name": "Miner",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Miner",
+        "displayDescription": "Killing enemies turns them into stone. The Miner can then break down the stone for valuables resources (scaled by price of enemy's armor + sword). Unable to purchase Axes.",
+        "displayIconImageAssetId": 9071825624,
+        "created": "2022-03-11T20:19:55.303Z",
+        "updated": "2026-11-13T17:31:27.551Z"
       },
       {
         "id": 19551065,
@@ -2022,27 +2022,6 @@
         "updated": "2026-11-13T17:30:36.544Z"
       },
       {
-        "id": 641095710,
-        "productId": 1676735920,
-        "name": "Eldric",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Eldric",
-        "displayDescription": "Unlockable for free by completing Crypt's Coven (2023 Halloween Event)",
-        "displayIconImageAssetId": 16575306551,
-        "created": "2023-10-27T21:34:39.376Z",
-        "updated": "2026-11-13T17:31:29.54Z"
-      },
-      {
         "id": 20872871,
         "productId": 1195704582,
         "name": "Grim Reaper",
@@ -2064,9 +2043,9 @@
         "updated": "2026-11-13T17:31:24.542Z"
       },
       {
-        "id": 72590411,
-        "productId": 1298651285,
-        "name": "Evelynn",
+        "id": 641095710,
+        "productId": 1676735920,
+        "name": "Eldric",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2078,11 +2057,11 @@
           "name": "[ Content Deleted 5774246 ]",
           "deprecatedId": 1511970384
         },
-        "displayName": "Evelynn",
-        "displayDescription": "Evelynn Kit\r\nDamage enemies to attract nearby spirits. Consume spirits to instantly teleport and gain an attack buff for a short duration.",
-        "displayIconImageAssetId": 10571973600,
-        "created": "2022-08-12T17:53:44.277Z",
-        "updated": "2026-11-13T17:31:31.54Z"
+        "displayName": "Eldric",
+        "displayDescription": "Unlockable for free by completing Crypt's Coven (2023 Halloween Event)",
+        "displayIconImageAssetId": 16575306551,
+        "created": "2023-10-27T21:34:39.376Z",
+        "updated": "2026-11-13T17:31:29.54Z"
       },
       {
         "id": 111620008,
@@ -2106,9 +2085,9 @@
         "updated": "2026-11-13T17:29:53.544Z"
       },
       {
-        "id": 20645574,
-        "productId": 1194043859,
-        "name": "Lassy",
+        "id": 72590411,
+        "productId": 1298651285,
+        "name": "Evelynn",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2120,11 +2099,11 @@
           "name": "[ Content Deleted 5774246 ]",
           "deprecatedId": 1511970384
         },
-        "displayName": "Lassy",
-        "displayDescription": "Wrangle enemies towards you using a lasso.",
-        "displayIconImageAssetId": 7193215236,
-        "created": "2021-08-02T18:22:35.227Z",
-        "updated": "2026-11-13T17:31:24.542Z"
+        "displayName": "Evelynn",
+        "displayDescription": "Evelynn Kit\r\nDamage enemies to attract nearby spirits. Consume spirits to instantly teleport and gain an attack buff for a short duration.",
+        "displayIconImageAssetId": 10571973600,
+        "created": "2022-08-12T17:53:44.277Z",
+        "updated": "2026-11-13T17:31:31.54Z"
       },
       {
         "id": 20245233,
@@ -2146,6 +2125,27 @@
         "displayIconImageAssetId": 7157181618,
         "created": "2021-07-24T20:19:44.647Z",
         "updated": "2026-11-13T17:31:06.543Z"
+      },
+      {
+        "id": 20645574,
+        "productId": 1194043859,
+        "name": "Lassy",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Lassy",
+        "displayDescription": "Wrangle enemies towards you using a lasso.",
+        "displayIconImageAssetId": 7193215236,
+        "created": "2021-08-02T18:22:35.227Z",
+        "updated": "2026-11-13T17:31:24.542Z"
       },
       {
         "id": 18876495,
@@ -2190,27 +2190,6 @@
         "updated": "2026-11-13T17:31:33.544Z"
       },
       {
-        "id": 1003867591,
-        "productId": 2673708410,
-        "name": "Hephaestus Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Hephaestus Kit",
-        "displayDescription": "Unlocks the Hephaestus Kit",
-        "displayIconImageAssetId": 110734023854298,
-        "created": "2024-12-13T04:30:15.978Z",
-        "updated": "2026-11-13T17:27:50.004Z"
-      },
-      {
         "id": 28594502,
         "productId": 1236870341,
         "name": "Yuzi",
@@ -2232,9 +2211,9 @@
         "updated": "2026-11-13T17:31:26.55Z"
       },
       {
-        "id": 255781462,
-        "productId": 1644316096,
-        "name": "Milo",
+        "id": 1003867591,
+        "productId": 2673708410,
+        "name": "Hephaestus Kit",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2246,11 +2225,11 @@
           "name": "[ Content Deleted 5774246 ]",
           "deprecatedId": 1511970384
         },
-        "displayName": "Milo",
-        "displayDescription": "Morph into a block and pickpocket your enemies!",
-        "displayIconImageAssetId": 14784482351,
-        "created": "2023-09-16T02:19:07.613Z",
-        "updated": "2026-11-13T17:31:26.55Z"
+        "displayName": "Hephaestus Kit",
+        "displayDescription": "Unlocks the Hephaestus Kit",
+        "displayIconImageAssetId": 110734023854298,
+        "created": "2024-12-13T04:30:15.978Z",
+        "updated": "2026-11-13T17:27:50.004Z"
       },
       {
         "id": 893892894,
@@ -2274,27 +2253,6 @@
         "updated": "2026-11-13T17:31:35.54Z"
       },
       {
-        "id": 25647124,
-        "productId": 1228115585,
-        "name": "Freiya",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Freiya",
-        "displayDescription": "Damage enemies to unlock your Frost passive. Once unlocked, dealing damage will apply stacks of Frost. At four stacks Frost is consumed and slows the target. Emerald Sword is replaced by the Ice Sword which amplifies Frost.",
-        "displayIconImageAssetId": 8165478991,
-        "created": "2021-12-03T02:08:33.547Z",
-        "updated": "2026-11-13T17:31:26.55Z"
-      },
-      {
         "id": 1105395958,
         "productId": 3239162044,
         "name": "Trixie Kit",
@@ -2314,6 +2272,48 @@
         "displayIconImageAssetId": 80378344245347,
         "created": "2025-03-14T19:52:23.703Z",
         "updated": "2026-11-13T17:29:53.544Z"
+      },
+      {
+        "id": 255781462,
+        "productId": 1644316096,
+        "name": "Milo",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Milo",
+        "displayDescription": "Morph into a block and pickpocket your enemies!",
+        "displayIconImageAssetId": 14784482351,
+        "created": "2023-09-16T02:19:07.613Z",
+        "updated": "2026-11-13T17:31:26.55Z"
+      },
+      {
+        "id": 25647124,
+        "productId": 1228115585,
+        "name": "Freiya",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Freiya",
+        "displayDescription": "Damage enemies to unlock your Frost passive. Once unlocked, dealing damage will apply stacks of Frost. At four stacks Frost is consumed and slows the target. Emerald Sword is replaced by the Ice Sword which amplifies Frost.",
+        "displayIconImageAssetId": 8165478991,
+        "created": "2021-12-03T02:08:33.547Z",
+        "updated": "2026-11-13T17:31:26.55Z"
       },
       {
         "id": 845519348,
@@ -2337,27 +2337,6 @@
         "updated": "2026-11-13T17:31:34.548Z"
       },
       {
-        "id": 20030035,
-        "productId": 1190976139,
-        "name": "Pirate Davey",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Pirate Davey",
-        "displayDescription": "Use a TNT Cannon to bombard your enemies.",
-        "displayIconImageAssetId": 7308732953,
-        "created": "2021-07-19T03:59:52.78Z",
-        "updated": "2026-11-13T17:30:55.54Z"
-      },
-      {
         "id": 19275795,
         "productId": 1186222724,
         "name": "Archer",
@@ -2377,6 +2356,27 @@
         "displayIconImageAssetId": 7308602163,
         "created": "2021-06-27T18:09:48.653Z",
         "updated": "2026-11-13T17:30:27.549Z"
+      },
+      {
+        "id": 20030035,
+        "productId": 1190976139,
+        "name": "Pirate Davey",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Pirate Davey",
+        "displayDescription": "Use a TNT Cannon to bombard your enemies.",
+        "displayIconImageAssetId": 7308732953,
+        "created": "2021-07-19T03:59:52.78Z",
+        "updated": "2026-11-13T17:30:55.54Z"
       },
       {
         "id": 42490369,
@@ -2421,48 +2421,6 @@
         "updated": "2026-11-13T17:31:38.543Z"
       },
       {
-        "id": 1027096064,
-        "productId": 2696097775,
-        "name": "Skoll Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Skoll Kit",
-        "displayDescription": "",
-        "displayIconImageAssetId": 94878046864832,
-        "created": "2025-01-10T22:17:19.498Z",
-        "updated": "2026-11-13T17:29:51.544Z"
-      },
-      {
-        "id": 24913310,
-        "productId": 1221272434,
-        "name": "Vanessa",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Vanessa",
-        "displayDescription": "Super charge bows to perform a triple shot.",
-        "displayIconImageAssetId": 7987731372,
-        "created": "2021-11-13T17:02:50.513Z",
-        "updated": "2026-11-13T17:31:26.55Z"
-      },
-      {
         "id": 893937811,
         "productId": 1910069645,
         "name": "Kaida Kit",
@@ -2482,6 +2440,27 @@
         "displayIconImageAssetId": 112131182548100,
         "created": "2024-08-16T04:28:33.777Z",
         "updated": "2026-11-13T17:31:35.54Z"
+      },
+      {
+        "id": 1027096064,
+        "productId": 2696097775,
+        "name": "Skoll Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Skoll Kit",
+        "displayDescription": "",
+        "displayIconImageAssetId": 94878046864832,
+        "created": "2025-01-10T22:17:19.498Z",
+        "updated": "2026-11-13T17:29:51.544Z"
       },
       {
         "id": 21421966,
@@ -2505,6 +2484,27 @@
         "updated": "2026-09-01T16:54:07.883Z"
       },
       {
+        "id": 24913310,
+        "productId": 1221272434,
+        "name": "Vanessa",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Vanessa",
+        "displayDescription": "Super charge bows to perform a triple shot.",
+        "displayIconImageAssetId": 7987731372,
+        "created": "2021-11-13T17:02:50.513Z",
+        "updated": "2026-11-13T17:31:26.55Z"
+      },
+      {
         "id": 24393543,
         "productId": 1217030295,
         "name": "Axolotl Amy",
@@ -2524,48 +2524,6 @@
         "displayIconImageAssetId": 7873479307,
         "created": "2021-11-01T20:38:13.267Z",
         "updated": "2026-11-13T17:31:25.547Z"
-      },
-      {
-        "id": 21261740,
-        "productId": 1197297461,
-        "name": "Wizard",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Wizard",
-        "displayDescription": "Use a magical staff to cast lightning strikes and electricity orbs.",
-        "displayIconImageAssetId": 7266093124,
-        "created": "2021-08-16T18:39:32.67Z",
-        "updated": "2026-11-13T17:31:24.542Z"
-      },
-      {
-        "id": 893913917,
-        "productId": 1910069890,
-        "name": "Nazar Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Nazar Kit",
-        "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
-        "displayIconImageAssetId": 127892255975516,
-        "created": "2024-08-16T04:27:53.058Z",
-        "updated": "2026-11-13T17:31:35.54Z"
       },
       {
         "id": 850765902,
@@ -2589,9 +2547,9 @@
         "updated": "2026-11-13T17:31:34.548Z"
       },
       {
-        "id": 952119163,
-        "productId": 2382655205,
-        "name": "Arachne Kit",
+        "id": 21261740,
+        "productId": 1197297461,
+        "name": "Wizard",
         "isForSale": true,
         "price": 399,
         "userBasePriceInRobux": 399,
@@ -2603,11 +2561,11 @@
           "name": "[ Content Deleted 5774246 ]",
           "deprecatedId": 1511970384
         },
-        "displayName": "Arachne Kit",
-        "displayDescription": "The Spider Queen uses web bridges to traverse the map and can summon spiderlings from her webs to attack enemies. Enemies are slowed if they run into her webs.",
-        "displayIconImageAssetId": 136744283679998,
-        "created": "2024-10-25T20:57:26.709Z",
-        "updated": "2026-11-13T17:31:37.54Z"
+        "displayName": "Wizard",
+        "displayDescription": "Use a magical staff to cast lightning strikes and electricity orbs.",
+        "displayIconImageAssetId": 7266093124,
+        "created": "2021-08-16T18:39:32.67Z",
+        "updated": "2026-11-13T17:31:24.542Z"
       },
       {
         "id": 169772861,
@@ -2631,6 +2589,48 @@
         "updated": "2026-11-13T17:30:06.544Z"
       },
       {
+        "id": 952119163,
+        "productId": 2382655205,
+        "name": "Arachne Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Arachne Kit",
+        "displayDescription": "The Spider Queen uses web bridges to traverse the map and can summon spiderlings from her webs to attack enemies. Enemies are slowed if they run into her webs.",
+        "displayIconImageAssetId": 136744283679998,
+        "created": "2024-10-25T20:57:26.709Z",
+        "updated": "2026-11-13T17:31:37.54Z"
+      },
+      {
+        "id": 893913917,
+        "productId": 1910069890,
+        "name": "Nazar Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Nazar Kit",
+        "displayDescription": "🧿 Nazar, the Monk - A monastic warrior who stores taken damage as Lifeforce, which he can activate for future healing!",
+        "displayIconImageAssetId": 127892255975516,
+        "created": "2024-08-16T04:27:53.058Z",
+        "updated": "2026-11-13T17:31:35.54Z"
+      },
+      {
         "id": 719110861,
         "productId": 1758774566,
         "name": "Lian",
@@ -2652,27 +2652,6 @@
         "updated": "2026-11-13T17:31:31.54Z"
       },
       {
-        "id": 32610830,
-        "productId": 1245732222,
-        "name": "Clan Pass",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Clan Pass",
-        "displayDescription": "Purchase the clan pass to gain access to clan creates.\r\n\r\n⚠️ All clan leaders before the clan wipe will not need to buy this and will be able to create clans for free ⚠️",
-        "displayIconImageAssetId": 9041601159,
-        "created": "2022-03-06T23:16:19.207Z",
-        "updated": "2026-11-13T17:31:27.551Z"
-      },
-      {
         "id": 1004227635,
         "productId": 2673708694,
         "name": "Bekzat Kit",
@@ -2692,6 +2671,27 @@
         "displayIconImageAssetId": 111746004829779,
         "created": "2024-12-13T04:29:05.588Z",
         "updated": "2026-11-13T17:27:50.004Z"
+      },
+      {
+        "id": 32610830,
+        "productId": 1245732222,
+        "name": "Clan Pass",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Clan Pass",
+        "displayDescription": "Purchase the clan pass to gain access to clan creates.\r\n\r\n⚠️ All clan leaders before the clan wipe will not need to buy this and will be able to create clans for free ⚠️",
+        "displayIconImageAssetId": 9041601159,
+        "created": "2022-03-06T23:16:19.207Z",
+        "updated": "2026-11-13T17:31:27.551Z"
       },
       {
         "id": 19722364,
@@ -2736,27 +2736,6 @@
         "updated": "2026-11-13T17:30:25.543Z"
       },
       {
-        "id": 1003015617,
-        "productId": 2673708845,
-        "name": "Agni Kit",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5774246,
-          "name": "[ Content Deleted 5774246 ]",
-          "deprecatedId": 1511970384
-        },
-        "displayName": "Agni Kit",
-        "displayDescription": "Unlocks the Agni Kit",
-        "displayIconImageAssetId": 92526653045581,
-        "created": "2024-12-13T04:28:51.285Z",
-        "updated": "2026-11-13T17:27:50.004Z"
-      },
-      {
         "id": 1004557543,
         "productId": 2673707889,
         "name": "Uma Kit",
@@ -2775,6 +2754,27 @@
         "displayDescription": "Unlocks the Uma Kit",
         "displayIconImageAssetId": 136410912696668,
         "created": "2024-12-13T04:51:37.562Z",
+        "updated": "2026-11-13T17:27:50.004Z"
+      },
+      {
+        "id": 1003015617,
+        "productId": 2673708845,
+        "name": "Agni Kit",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5774246,
+          "name": "[ Content Deleted 5774246 ]",
+          "deprecatedId": 1511970384
+        },
+        "displayName": "Agni Kit",
+        "displayDescription": "Unlocks the Agni Kit",
+        "displayIconImageAssetId": 92526653045581,
+        "created": "2024-12-13T04:28:51.285Z",
         "updated": "2026-11-13T17:27:50.004Z"
       },
       {

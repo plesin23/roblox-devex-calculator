@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777975337,
-  "checked_at": "2026-12-14T17:57:01Z",
+  "checked_at": "2026-12-14T19:51:52Z",
   "chart_entry": {
     "universe_id": 10777975337,
     "name": "Cross Country 🚗 [Road Trip]",
-    "playing": 27119,
+    "playing": 22281,
     "root_place_id": 89144409092527,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 16,
       "created": "2026-11-20T08:36:24.416Z",
       "updated": "2026-12-14T16:39:02.604Z",
-      "playing": 26995,
-      "visits": 14094748,
-      "favorites": 43694,
-      "likes": 3220,
-      "dislikes": 666,
-      "likeRatio": 82.9,
+      "playing": 22295,
+      "visits": 14328317,
+      "favorites": 44402,
+      "likes": 3282,
+      "dislikes": 681,
+      "likeRatio": 82.8,
       "peak": 30370,
       "peakAt": 1797181200,
       "trackedSince": 1796481900,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 21129,
+        "avgPlaying": 20834,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        29470,
-        28466,
-        27502,
-        25584,
         23361,
         21961,
         20333,
@@ -112,18 +108,22 @@
         28318,
         28161,
         28179,
-        27139
+        27139,
+        26435,
+        25484,
+        23742,
+        22486
       ],
       "url": "https://www.roblox.com/games/89144409092527",
-      "change1h": -4.7,
-      "change24h": -10.1,
+      "change1h": -12.5,
+      "change24h": -12.9,
       "updates": [
         {
           "ts": 1797266700,
           "playing": 28161,
           "before": 27531,
-          "after": 27624,
-          "pct": 0.3
+          "after": 25917,
+          "pct": -5.9
         },
         {
           "ts": 1797231600,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2100424616,
-      "productId": 3735576370,
-      "name": "Cop Class",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5630835,
-        "name": "Albie's Arcade",
-        "deprecatedId": 1456857057
-      },
-      "displayName": "Cop Class",
-      "displayDescription": "Unlocks the Cop class for good, no need to find the Police Cap: tighter aim, quicker reloads, spare pistol magazines. Starts with a Pistol.",
-      "displayIconImageAssetId": 135782023356369,
-      "created": "2026-11-24T07:21:23.939Z",
-      "updated": "2026-12-07T16:43:39.478Z"
-    },
-    {
       "id": 2108951261,
       "productId": 3739104742,
       "name": "Double Barrel",
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 112389164663187,
       "created": "2026-12-03T15:30:51.038Z",
       "updated": "2026-12-09T19:53:42.714Z"
+    },
+    {
+      "id": 2100424616,
+      "productId": 3735576370,
+      "name": "Cop Class",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5630835,
+        "name": "Albie's Arcade",
+        "deprecatedId": 1456857057
+      },
+      "displayName": "Cop Class",
+      "displayDescription": "Unlocks the Cop class for good, no need to find the Police Cap: tighter aim, quicker reloads, spare pistol magazines. Starts with a Pistol.",
+      "displayIconImageAssetId": 135782023356369,
+      "created": "2026-11-24T07:21:23.939Z",
+      "updated": "2026-12-07T16:43:39.478Z"
     },
     {
       "id": 2105262564,
@@ -277,6 +277,27 @@
       "updated": "2026-12-07T16:43:41.914Z"
     },
     {
+      "id": 2098294590,
+      "productId": 3735576285,
+      "name": "Doctor Class",
+      "isForSale": true,
+      "price": 179,
+      "userBasePriceInRobux": 179,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5630835,
+        "name": "Albie's Arcade",
+        "deprecatedId": 1456857057
+      },
+      "displayName": "Doctor Class",
+      "displayDescription": "Unlocks the Doctor class for good: quicker bandages and first aid, more healing, friends you revive come back healthier. Starts with 2 Bandages.",
+      "displayIconImageAssetId": 91456465695028,
+      "created": "2026-11-24T07:21:11.153Z",
+      "updated": "2026-12-07T16:43:44.343Z"
+    },
+    {
       "id": 2100094570,
       "productId": 3735576543,
       "name": "Extra Loadout Slot",
@@ -319,12 +340,12 @@
       "updated": "2026-12-07T16:43:46.861Z"
     },
     {
-      "id": 2098294590,
-      "productId": 3735576285,
-      "name": "Doctor Class",
+      "id": 2100298617,
+      "productId": 3735576402,
+      "name": "Scout Class",
       "isForSale": true,
-      "price": 179,
-      "userBasePriceInRobux": 179,
+      "price": 239,
+      "userBasePriceInRobux": 239,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -333,11 +354,11 @@
         "name": "Albie's Arcade",
         "deprecatedId": 1456857057
       },
-      "displayName": "Doctor Class",
-      "displayDescription": "Unlocks the Doctor class for good: quicker bandages and first aid, more healing, friends you revive come back healthier. Starts with 2 Bandages.",
-      "displayIconImageAssetId": 91456465695028,
-      "created": "2026-11-24T07:21:11.153Z",
-      "updated": "2026-12-07T16:43:44.343Z"
+      "displayName": "Scout Class",
+      "displayDescription": "Unlocks the Scout class for good, no need to find the Ranger Hat: faster sprint, slower hunger, more cash from pickups. Starts with a Flashlight.",
+      "displayIconImageAssetId": 99573567384309,
+      "created": "2026-11-24T07:21:30.29Z",
+      "updated": "2026-12-07T16:43:37.037Z"
     },
     {
       "id": 2098432608,
@@ -359,27 +380,6 @@
       "displayIconImageAssetId": 137371383590403,
       "created": "2026-11-24T07:21:49.504Z",
       "updated": "2026-12-07T16:43:32.151Z"
-    },
-    {
-      "id": 2100298617,
-      "productId": 3735576402,
-      "name": "Scout Class",
-      "isForSale": true,
-      "price": 239,
-      "userBasePriceInRobux": 239,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5630835,
-        "name": "Albie's Arcade",
-        "deprecatedId": 1456857057
-      },
-      "displayName": "Scout Class",
-      "displayDescription": "Unlocks the Scout class for good, no need to find the Ranger Hat: faster sprint, slower hunger, more cash from pickups. Starts with a Flashlight.",
-      "displayIconImageAssetId": 99573567384309,
-      "created": "2026-11-24T07:21:30.29Z",
-      "updated": "2026-12-07T16:43:37.037Z"
     },
     {
       "id": 2100010583,
@@ -449,27 +449,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2100424616,
-        "productId": 3735576370,
-        "name": "Cop Class",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5630835,
-          "name": "Albie's Arcade",
-          "deprecatedId": 1456857057
-        },
-        "displayName": "Cop Class",
-        "displayDescription": "Unlocks the Cop class for good, no need to find the Police Cap: tighter aim, quicker reloads, spare pistol magazines. Starts with a Pistol.",
-        "displayIconImageAssetId": 135782023356369,
-        "created": "2026-11-24T07:21:23.939Z",
-        "updated": "2026-12-07T16:43:39.478Z"
-      },
-      {
         "id": 2108951261,
         "productId": 3739104742,
         "name": "Double Barrel",
@@ -489,6 +468,27 @@
         "displayIconImageAssetId": 112389164663187,
         "created": "2026-12-03T15:30:51.038Z",
         "updated": "2026-12-09T19:53:42.714Z"
+      },
+      {
+        "id": 2100424616,
+        "productId": 3735576370,
+        "name": "Cop Class",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5630835,
+          "name": "Albie's Arcade",
+          "deprecatedId": 1456857057
+        },
+        "displayName": "Cop Class",
+        "displayDescription": "Unlocks the Cop class for good, no need to find the Police Cap: tighter aim, quicker reloads, spare pistol magazines. Starts with a Pistol.",
+        "displayIconImageAssetId": 135782023356369,
+        "created": "2026-11-24T07:21:23.939Z",
+        "updated": "2026-12-07T16:43:39.478Z"
       },
       {
         "id": 2105262564,
@@ -533,6 +533,27 @@
         "updated": "2026-12-07T16:43:41.914Z"
       },
       {
+        "id": 2098294590,
+        "productId": 3735576285,
+        "name": "Doctor Class",
+        "isForSale": true,
+        "price": 179,
+        "userBasePriceInRobux": 179,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5630835,
+          "name": "Albie's Arcade",
+          "deprecatedId": 1456857057
+        },
+        "displayName": "Doctor Class",
+        "displayDescription": "Unlocks the Doctor class for good: quicker bandages and first aid, more healing, friends you revive come back healthier. Starts with 2 Bandages.",
+        "displayIconImageAssetId": 91456465695028,
+        "created": "2026-11-24T07:21:11.153Z",
+        "updated": "2026-12-07T16:43:44.343Z"
+      },
+      {
         "id": 2100094570,
         "productId": 3735576543,
         "name": "Extra Loadout Slot",
@@ -575,12 +596,12 @@
         "updated": "2026-12-07T16:43:46.861Z"
       },
       {
-        "id": 2098294590,
-        "productId": 3735576285,
-        "name": "Doctor Class",
+        "id": 2100298617,
+        "productId": 3735576402,
+        "name": "Scout Class",
         "isForSale": true,
-        "price": 179,
-        "userBasePriceInRobux": 179,
+        "price": 239,
+        "userBasePriceInRobux": 239,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -589,11 +610,11 @@
           "name": "Albie's Arcade",
           "deprecatedId": 1456857057
         },
-        "displayName": "Doctor Class",
-        "displayDescription": "Unlocks the Doctor class for good: quicker bandages and first aid, more healing, friends you revive come back healthier. Starts with 2 Bandages.",
-        "displayIconImageAssetId": 91456465695028,
-        "created": "2026-11-24T07:21:11.153Z",
-        "updated": "2026-12-07T16:43:44.343Z"
+        "displayName": "Scout Class",
+        "displayDescription": "Unlocks the Scout class for good, no need to find the Ranger Hat: faster sprint, slower hunger, more cash from pickups. Starts with a Flashlight.",
+        "displayIconImageAssetId": 99573567384309,
+        "created": "2026-11-24T07:21:30.29Z",
+        "updated": "2026-12-07T16:43:37.037Z"
       },
       {
         "id": 2098432608,
@@ -615,27 +636,6 @@
         "displayIconImageAssetId": 137371383590403,
         "created": "2026-11-24T07:21:49.504Z",
         "updated": "2026-12-07T16:43:32.151Z"
-      },
-      {
-        "id": 2100298617,
-        "productId": 3735576402,
-        "name": "Scout Class",
-        "isForSale": true,
-        "price": 239,
-        "userBasePriceInRobux": 239,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5630835,
-          "name": "Albie's Arcade",
-          "deprecatedId": 1456857057
-        },
-        "displayName": "Scout Class",
-        "displayDescription": "Unlocks the Scout class for good, no need to find the Ranger Hat: faster sprint, slower hunger, more cash from pickups. Starts with a Flashlight.",
-        "displayIconImageAssetId": 99573567384309,
-        "created": "2026-11-24T07:21:30.29Z",
-        "updated": "2026-12-07T16:43:37.037Z"
       },
       {
         "id": 2100010583,

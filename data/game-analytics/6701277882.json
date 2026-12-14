@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 6701277882,
-  "checked_at": "2026-12-14T17:56:04Z",
+  "checked_at": "2026-12-14T19:50:30Z",
   "chart_entry": {
     "universe_id": 6701277882,
     "name": "[🎄UPD] Fish It! 🐟",
-    "playing": 88988,
+    "playing": 84217,
     "root_place_id": 121864768012064,
     "creator": "Fish Atelier",
-    "visits": 4868034440,
+    "visits": 4868150048,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7b4bd7ff31c46e2124ef4df4eb4cf131/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 17
+    "rank_change": -1,
+    "rank": 18
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2024-10-21T00:25:27.823Z",
       "updated": "2026-12-13T02:39:48.633Z",
-      "playing": 88988,
-      "visits": 4868036167,
-      "favorites": 1300724,
-      "likes": 1354117,
-      "dislikes": 280489,
+      "playing": 84262,
+      "visits": 4868151126,
+      "favorites": 1300753,
+      "likes": 1354124,
+      "dislikes": 280492,
       "likeRatio": 82.8,
       "peak": 160564,
       "peakAt": 1797128100,
@@ -44,7 +44,7 @@
         "lowUsd": 163229,
         "highUsd": 435279,
         "monthlyRobux": 71591864,
-        "avgPlaying": 87839,
+        "avgPlaying": 87783,
         "basis": "Top Earning chart",
         "earningRank": 52,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        88778,
-        87862,
-        86592,
-        86364,
         85942,
         82165,
         82132,
@@ -110,11 +106,15 @@
         90496,
         90693,
         90209,
-        89921
+        89921,
+        87802,
+        87079,
+        86179,
+        84510
       ],
       "url": "https://www.roblox.com/games/121864768012064",
-      "change1h": -1.9,
-      "change24h": -0.6,
+      "change1h": -3.2,
+      "change24h": -2.4,
       "updates": [
         {
           "ts": 1797126300,
@@ -233,27 +233,6 @@
       "updated": "2026-11-13T17:29:59.549Z"
     },
     {
-      "id": 957182887,
-      "productId": 2653812031,
-      "name": "Extra Luck 🍀✨",
-      "isForSale": true,
-      "price": 245,
-      "userBasePriceInRobux": 245,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 35102746,
-        "name": "Fish Atelier",
-        "deprecatedId": 7482871684
-      },
-      "displayName": "Extra Luck 🍀✨",
-      "displayDescription": "Grants +80% Fishing Luck, forever!",
-      "displayIconImageAssetId": 138164790234555,
-      "created": "2024-11-01T05:51:11.315Z",
-      "updated": "2026-11-13T17:31:37.54Z"
-    },
-    {
       "id": 1250805291,
       "productId": 3303940712,
       "name": "More Mutations 🌈⭐",
@@ -275,12 +254,12 @@
       "updated": "2026-11-13T17:29:55.551Z"
     },
     {
-      "id": 955704767,
-      "productId": 2657508644,
-      "name": "Sell Anywhere 🌍",
+      "id": 957182887,
+      "productId": 2653812031,
+      "name": "Extra Luck 🍀✨",
       "isForSale": true,
-      "price": 315,
-      "userBasePriceInRobux": 315,
+      "price": 245,
+      "userBasePriceInRobux": 245,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -289,10 +268,10 @@
         "name": "Fish Atelier",
         "deprecatedId": 7482871684
       },
-      "displayName": "Sell Anywhere 🌍",
-      "displayDescription": "Sell your items from anywhere in the world.",
-      "displayIconImageAssetId": 77746468760331,
-      "created": "2024-11-01T05:40:45.624Z",
+      "displayName": "Extra Luck 🍀✨",
+      "displayDescription": "Grants +80% Fishing Luck, forever!",
+      "displayIconImageAssetId": 138164790234555,
+      "created": "2024-11-01T05:51:11.315Z",
       "updated": "2026-11-13T17:31:37.54Z"
     },
     {
@@ -315,6 +294,27 @@
       "displayIconImageAssetId": 118038165281921,
       "created": "2024-11-01T05:47:35.101Z",
       "updated": "2026-08-07T23:56:30.938Z"
+    },
+    {
+      "id": 955704767,
+      "productId": 2657508644,
+      "name": "Sell Anywhere 🌍",
+      "isForSale": true,
+      "price": 315,
+      "userBasePriceInRobux": 315,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35102746,
+        "name": "Fish Atelier",
+        "deprecatedId": 7482871684
+      },
+      "displayName": "Sell Anywhere 🌍",
+      "displayDescription": "Sell your items from anywhere in the world.",
+      "displayIconImageAssetId": 77746468760331,
+      "created": "2024-11-01T05:40:45.624Z",
+      "updated": "2026-11-13T17:31:37.54Z"
     },
     {
       "id": 1011727126,
@@ -380,6 +380,27 @@
       "updated": "2026-11-13T17:29:57.548Z"
     },
     {
+      "id": 1370723345,
+      "productId": 3356867479,
+      "name": "Lightning Pack ⚡",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35102746,
+        "name": "Fish Atelier",
+        "deprecatedId": 7482871684
+      },
+      "displayName": "Lightning Pack ⚡",
+      "displayDescription": "",
+      "displayIconImageAssetId": 102979399089427,
+      "created": "2025-08-02T09:23:50.904Z",
+      "updated": "2026-11-13T17:29:57.548Z"
+    },
+    {
       "id": 1420081646,
       "productId": 3382611930,
       "name": "Mini Hoverboat 🔥",
@@ -420,27 +441,6 @@
       "displayIconImageAssetId": 94880332096143,
       "created": "2025-04-26T23:07:42.468Z",
       "updated": "2026-11-13T17:29:54.541Z"
-    },
-    {
-      "id": 1370723345,
-      "productId": 3356867479,
-      "name": "Lightning Pack ⚡",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 35102746,
-        "name": "Fish Atelier",
-        "deprecatedId": 7482871684
-      },
-      "displayName": "Lightning Pack ⚡",
-      "displayDescription": "",
-      "displayIconImageAssetId": 102979399089427,
-      "created": "2025-08-02T09:23:50.904Z",
-      "updated": "2026-11-13T17:29:57.548Z"
     },
     {
       "id": 1874454875,
@@ -741,27 +741,6 @@
         "updated": "2026-11-13T17:29:59.549Z"
       },
       {
-        "id": 957182887,
-        "productId": 2653812031,
-        "name": "Extra Luck 🍀✨",
-        "isForSale": true,
-        "price": 245,
-        "userBasePriceInRobux": 245,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 35102746,
-          "name": "Fish Atelier",
-          "deprecatedId": 7482871684
-        },
-        "displayName": "Extra Luck 🍀✨",
-        "displayDescription": "Grants +80% Fishing Luck, forever!",
-        "displayIconImageAssetId": 138164790234555,
-        "created": "2024-11-01T05:51:11.315Z",
-        "updated": "2026-11-13T17:31:37.54Z"
-      },
-      {
         "id": 1250805291,
         "productId": 3303940712,
         "name": "More Mutations 🌈⭐",
@@ -783,12 +762,12 @@
         "updated": "2026-11-13T17:29:55.551Z"
       },
       {
-        "id": 955704767,
-        "productId": 2657508644,
-        "name": "Sell Anywhere 🌍",
+        "id": 957182887,
+        "productId": 2653812031,
+        "name": "Extra Luck 🍀✨",
         "isForSale": true,
-        "price": 315,
-        "userBasePriceInRobux": 315,
+        "price": 245,
+        "userBasePriceInRobux": 245,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -797,10 +776,10 @@
           "name": "Fish Atelier",
           "deprecatedId": 7482871684
         },
-        "displayName": "Sell Anywhere 🌍",
-        "displayDescription": "Sell your items from anywhere in the world.",
-        "displayIconImageAssetId": 77746468760331,
-        "created": "2024-11-01T05:40:45.624Z",
+        "displayName": "Extra Luck 🍀✨",
+        "displayDescription": "Grants +80% Fishing Luck, forever!",
+        "displayIconImageAssetId": 138164790234555,
+        "created": "2024-11-01T05:51:11.315Z",
         "updated": "2026-11-13T17:31:37.54Z"
       },
       {
@@ -823,6 +802,27 @@
         "displayIconImageAssetId": 118038165281921,
         "created": "2024-11-01T05:47:35.101Z",
         "updated": "2026-08-07T23:56:30.938Z"
+      },
+      {
+        "id": 955704767,
+        "productId": 2657508644,
+        "name": "Sell Anywhere 🌍",
+        "isForSale": true,
+        "price": 315,
+        "userBasePriceInRobux": 315,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35102746,
+          "name": "Fish Atelier",
+          "deprecatedId": 7482871684
+        },
+        "displayName": "Sell Anywhere 🌍",
+        "displayDescription": "Sell your items from anywhere in the world.",
+        "displayIconImageAssetId": 77746468760331,
+        "created": "2024-11-01T05:40:45.624Z",
+        "updated": "2026-11-13T17:31:37.54Z"
       },
       {
         "id": 1011727126,
@@ -888,6 +888,27 @@
         "updated": "2026-11-13T17:29:57.548Z"
       },
       {
+        "id": 1370723345,
+        "productId": 3356867479,
+        "name": "Lightning Pack ⚡",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35102746,
+          "name": "Fish Atelier",
+          "deprecatedId": 7482871684
+        },
+        "displayName": "Lightning Pack ⚡",
+        "displayDescription": "",
+        "displayIconImageAssetId": 102979399089427,
+        "created": "2025-08-02T09:23:50.904Z",
+        "updated": "2026-11-13T17:29:57.548Z"
+      },
+      {
         "id": 1420081646,
         "productId": 3382611930,
         "name": "Mini Hoverboat 🔥",
@@ -928,27 +949,6 @@
         "displayIconImageAssetId": 94880332096143,
         "created": "2025-04-26T23:07:42.468Z",
         "updated": "2026-11-13T17:29:54.541Z"
-      },
-      {
-        "id": 1370723345,
-        "productId": 3356867479,
-        "name": "Lightning Pack ⚡",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 35102746,
-          "name": "Fish Atelier",
-          "deprecatedId": 7482871684
-        },
-        "displayName": "Lightning Pack ⚡",
-        "displayDescription": "",
-        "displayIconImageAssetId": 102979399089427,
-        "created": "2025-08-02T09:23:50.904Z",
-        "updated": "2026-11-13T17:29:57.548Z"
       },
       {
         "id": 1874454875,

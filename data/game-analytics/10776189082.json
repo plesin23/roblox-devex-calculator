@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776189082,
-  "checked_at": "2026-12-14T17:59:35Z",
+  "checked_at": "2026-12-14T19:54:17Z",
   "chart_entry": {
     "universe_id": 10776189082,
     "name": "[UPD] Ragdoll Streets",
-    "playing": 9003,
+    "playing": 8191,
     "root_place_id": 138682348616613,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 40
+    "rank_change": -4,
+    "rank": 44
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-11-12T18:01:17.595Z",
       "updated": "2026-12-14T07:31:47.462Z",
-      "playing": 8903,
-      "visits": 13334464,
-      "favorites": 315494,
-      "likes": 7498,
-      "dislikes": 4841,
+      "playing": 8058,
+      "visits": 13434902,
+      "favorites": 317418,
+      "likes": 7553,
+      "dislikes": 4869,
       "likeRatio": 60.8,
       "peak": 14836,
       "peakAt": 1797097500,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 8438,
+        "avgPlaying": 8153,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        12588,
-        12699,
-        12163,
-        11503,
         10660,
         10234,
         9531,
@@ -112,11 +108,15 @@
         9045,
         9044,
         9076,
-        9093
+        9093,
+        8983,
+        8946,
+        8632,
+        8256
       ],
       "url": "https://www.roblox.com/games/138682348616613",
-      "change1h": -1.4,
-      "change24h": -30.7,
+      "change1h": -8.6,
+      "change24h": -27.4,
       "updates": [
         {
           "ts": 1797234300,
@@ -214,27 +214,6 @@
       "updated": "2026-11-30T18:14:08.228Z"
     },
     {
-      "id": 2105658402,
-      "productId": 3739010002,
-      "name": "Armoured",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 464168286,
-        "name": "MVP concepts",
-        "deprecatedId": 11748399549
-      },
-      "displayName": "Armoured",
-      "displayDescription": "Heavy armour goes on every time you spawn or revive. Pistols, buckshot and rifles on the chest only bruise you. The .50s go through, your head is open, and you move a little slower. For good, in every server.",
-      "displayIconImageAssetId": 105186025835106,
-      "created": "2026-12-03T10:40:10.001Z",
-      "updated": "2026-12-05T12:01:20.399Z"
-    },
-    {
       "id": 2105142349,
       "productId": 3739010132,
       "name": "Second Gun Slot",
@@ -254,6 +233,27 @@
       "displayIconImageAssetId": 74868506758585,
       "created": "2026-12-03T10:40:31.869Z",
       "updated": "2026-12-05T12:01:31.979Z"
+    },
+    {
+      "id": 2105658402,
+      "productId": 3739010002,
+      "name": "Armoured",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 464168286,
+        "name": "MVP concepts",
+        "deprecatedId": 11748399549
+      },
+      "displayName": "Armoured",
+      "displayDescription": "Heavy armour goes on every time you spawn or revive. Pistols, buckshot and rifles on the chest only bruise you. The .50s go through, your head is open, and you move a little slower. For good, in every server.",
+      "displayIconImageAssetId": 105186025835106,
+      "created": "2026-12-03T10:40:10.001Z",
+      "updated": "2026-12-05T12:01:20.399Z"
     },
     {
       "id": 2092472946,
@@ -386,27 +386,6 @@
         "updated": "2026-11-30T18:14:08.228Z"
       },
       {
-        "id": 2105658402,
-        "productId": 3739010002,
-        "name": "Armoured",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 464168286,
-          "name": "MVP concepts",
-          "deprecatedId": 11748399549
-        },
-        "displayName": "Armoured",
-        "displayDescription": "Heavy armour goes on every time you spawn or revive. Pistols, buckshot and rifles on the chest only bruise you. The .50s go through, your head is open, and you move a little slower. For good, in every server.",
-        "displayIconImageAssetId": 105186025835106,
-        "created": "2026-12-03T10:40:10.001Z",
-        "updated": "2026-12-05T12:01:20.399Z"
-      },
-      {
         "id": 2105142349,
         "productId": 3739010132,
         "name": "Second Gun Slot",
@@ -426,6 +405,27 @@
         "displayIconImageAssetId": 74868506758585,
         "created": "2026-12-03T10:40:31.869Z",
         "updated": "2026-12-05T12:01:31.979Z"
+      },
+      {
+        "id": 2105658402,
+        "productId": 3739010002,
+        "name": "Armoured",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 464168286,
+          "name": "MVP concepts",
+          "deprecatedId": 11748399549
+        },
+        "displayName": "Armoured",
+        "displayDescription": "Heavy armour goes on every time you spawn or revive. Pistols, buckshot and rifles on the chest only bruise you. The .50s go through, your head is open, and you move a little slower. For good, in every server.",
+        "displayIconImageAssetId": 105186025835106,
+        "created": "2026-12-03T10:40:10.001Z",
+        "updated": "2026-12-05T12:01:20.399Z"
       },
       {
         "id": 2092472946,

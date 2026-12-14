@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776505075,
-  "checked_at": "2026-12-14T17:56:13Z",
+  "checked_at": "2026-12-14T19:50:37Z",
   "chart_entry": {
     "universe_id": 10776505075,
     "name": "[UPD] Build an AI",
-    "playing": 65683,
+    "playing": 60603,
     "root_place_id": 125668991074299,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 6,
       "created": "2026-11-14T03:20:32.835Z",
       "updated": "2026-12-14T05:20:09.61Z",
-      "playing": 65621,
-      "visits": 16320773,
-      "favorites": 85837,
-      "likes": 26043,
-      "dislikes": 3447,
+      "playing": 60295,
+      "visits": 16592850,
+      "favorites": 86886,
+      "likes": 26367,
+      "dislikes": 3493,
       "likeRatio": 88.3,
       "peak": 86743,
       "peakAt": 1797183000,
@@ -44,7 +44,7 @@
         "lowUsd": 130250,
         "highUsd": 347332,
         "monthlyRobux": 57127033,
-        "avgPlaying": 51551,
+        "avgPlaying": 49615,
         "basis": "Top Earning chart",
         "earningRank": 64,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        86202,
-        85159,
-        83550,
-        80838,
         76732,
         72364,
         66640,
@@ -110,11 +106,15 @@
         65826,
         65496,
         66230,
-        65935
+        65935,
+        64927,
+        64501,
+        62662,
+        60758
       ],
       "url": "https://www.roblox.com/games/125668991074299",
-      "change1h": -1.2,
-      "change24h": -24.1,
+      "change1h": -6.5,
+      "change24h": -25.4,
       "updates": [
         {
           "ts": 1797219900,
@@ -254,27 +254,6 @@
       "updated": "2026-11-25T10:00:03.685Z"
     },
     {
-      "id": 2099651649,
-      "productId": 3736090298,
-      "name": "Starter Pack",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 462910444,
-        "name": "dog go brrrrr",
-        "deprecatedId": 11919904376
-      },
-      "displayName": "Starter Pack",
-      "displayDescription": "###########################################################################################################################",
-      "displayIconImageAssetId": 83146466634859,
-      "created": "2026-11-25T09:58:11.925Z",
-      "updated": "2026-11-25T09:59:49.949Z"
-    },
-    {
       "id": 2098373670,
       "productId": 3736090276,
       "name": "Express Delivery",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 81911939358383,
       "created": "2026-11-25T09:57:55.634Z",
       "updated": "2026-11-25T09:59:35.858Z"
+    },
+    {
+      "id": 2099651649,
+      "productId": 3736090298,
+      "name": "Starter Pack",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 462910444,
+        "name": "dog go brrrrr",
+        "deprecatedId": 11919904376
+      },
+      "displayName": "Starter Pack",
+      "displayDescription": "###########################################################################################################################",
+      "displayIconImageAssetId": 83146466634859,
+      "created": "2026-11-25T09:58:11.925Z",
+      "updated": "2026-11-25T09:59:49.949Z"
     },
     {
       "id": 2099207690,
@@ -426,27 +426,6 @@
         "updated": "2026-11-25T10:00:03.685Z"
       },
       {
-        "id": 2099651649,
-        "productId": 3736090298,
-        "name": "Starter Pack",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 462910444,
-          "name": "dog go brrrrr",
-          "deprecatedId": 11919904376
-        },
-        "displayName": "Starter Pack",
-        "displayDescription": "###########################################################################################################################",
-        "displayIconImageAssetId": 83146466634859,
-        "created": "2026-11-25T09:58:11.925Z",
-        "updated": "2026-11-25T09:59:49.949Z"
-      },
-      {
         "id": 2098373670,
         "productId": 3736090276,
         "name": "Express Delivery",
@@ -466,6 +445,27 @@
         "displayIconImageAssetId": 81911939358383,
         "created": "2026-11-25T09:57:55.634Z",
         "updated": "2026-11-25T09:59:35.858Z"
+      },
+      {
+        "id": 2099651649,
+        "productId": 3736090298,
+        "name": "Starter Pack",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 462910444,
+          "name": "dog go brrrrr",
+          "deprecatedId": 11919904376
+        },
+        "displayName": "Starter Pack",
+        "displayDescription": "###########################################################################################################################",
+        "displayIconImageAssetId": 83146466634859,
+        "created": "2026-11-25T09:58:11.925Z",
+        "updated": "2026-11-25T09:59:49.949Z"
       },
       {
         "id": 2099207690,

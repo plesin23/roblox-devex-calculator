@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778228406,
-  "checked_at": "2026-12-14T18:00:24Z",
+  "checked_at": "2026-12-14T19:55:44Z",
   "chart_entry": {
     "universe_id": 10778228406,
     "name": "Ragdoll Trampoline Park [Early Access]",
-    "playing": 5872,
+    "playing": 5743,
     "root_place_id": 122988472435721,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-64dc3c19916b39f9b5caafeb4b9250f9/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 72
+    "rank_change": -20,
+    "rank": 92
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 10,
       "created": "2026-11-21T14:19:37.926Z",
       "updated": "2026-12-14T10:17:06.538Z",
-      "playing": 5708,
-      "visits": 15029371,
-      "favorites": 44272,
-      "likes": 6646,
-      "dislikes": 1773,
+      "playing": 5557,
+      "visits": 15128631,
+      "favorites": 44473,
+      "likes": 6678,
+      "dislikes": 1781,
       "likeRatio": 78.9,
       "peak": 14663,
       "peakAt": 1797102000,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5439,
+        "avgPlaying": 4917,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        13738,
-        13744,
-        13559,
-        12716,
         11856,
         10866,
         10183,
@@ -112,11 +108,15 @@
         5437,
         5816,
         5747,
-        5757
+        5757,
+        5902,
+        6096,
+        5733,
+        5710
       ],
       "url": "https://www.roblox.com/games/122988472435721",
-      "change1h": -1.3,
-      "change24h": -57.8,
+      "change1h": -6,
+      "change24h": -55.2,
       "updates": [
         {
           "ts": 1797244200,
@@ -319,48 +319,6 @@
       "updated": "2026-12-02T07:55:03.035Z"
     },
     {
-      "id": 2101985538,
-      "productId": 3736490873,
-      "name": "Chrome Fit",
-      "isForSale": true,
-      "price": 139,
-      "userBasePriceInRobux": 139,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 318289136,
-        "name": "WhiteBoatGames",
-        "deprecatedId": 11827570482
-      },
-      "displayName": "Chrome Fit",
-      "displayDescription": "The whole liquid chrome fit: chrome shirt, chrome pants and chrome cap. 50% off the three together. Yours forever.",
-      "displayIconImageAssetId": 122054519555215,
-      "created": "2026-11-26T10:02:50.166Z",
-      "updated": "2026-11-26T17:11:31.018Z"
-    },
-    {
-      "id": 2100458241,
-      "productId": 3737582513,
-      "name": "2X Crate Luck",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 318289136,
-        "name": "WhiteBoatGames",
-        "deprecatedId": 11827570482
-      },
-      "displayName": "2X Crate Luck",
-      "displayDescription": "Rare, Epic, Legendary, Mythic and Secret crate drops are 2X as likely, forever.",
-      "displayIconImageAssetId": 130806659565982,
-      "created": "2026-11-29T16:04:59.446Z",
-      "updated": "2026-12-03T10:54:09.256Z"
-    },
-    {
       "id": 2118426254,
       "productId": 3742171380,
       "name": "Gingerbread Fit",
@@ -382,6 +340,27 @@
       "updated": "2026-12-11T02:15:48.677Z"
     },
     {
+      "id": 2101985538,
+      "productId": 3736490873,
+      "name": "Chrome Fit",
+      "isForSale": true,
+      "price": 139,
+      "userBasePriceInRobux": 139,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 318289136,
+        "name": "WhiteBoatGames",
+        "deprecatedId": 11827570482
+      },
+      "displayName": "Chrome Fit",
+      "displayDescription": "The whole liquid chrome fit: chrome shirt, chrome pants and chrome cap. 50% off the three together. Yours forever.",
+      "displayIconImageAssetId": 122054519555215,
+      "created": "2026-11-26T10:02:50.166Z",
+      "updated": "2026-11-26T17:11:31.018Z"
+    },
+    {
       "id": 2113009568,
       "productId": 3741934936,
       "name": "Santa Fit",
@@ -401,6 +380,27 @@
       "displayIconImageAssetId": 71666914819098,
       "created": "2026-12-09T08:02:49.246Z",
       "updated": "2026-12-11T02:16:00.619Z"
+    },
+    {
+      "id": 2100458241,
+      "productId": 3737582513,
+      "name": "2X Crate Luck",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 318289136,
+        "name": "WhiteBoatGames",
+        "deprecatedId": 11827570482
+      },
+      "displayName": "2X Crate Luck",
+      "displayDescription": "Rare, Epic, Legendary, Mythic and Secret crate drops are 2X as likely, forever.",
+      "displayIconImageAssetId": 130806659565982,
+      "created": "2026-11-29T16:04:59.446Z",
+      "updated": "2026-12-03T10:54:09.256Z"
     },
     {
       "id": 2113497595,
@@ -554,48 +554,6 @@
         "updated": "2026-12-02T07:55:03.035Z"
       },
       {
-        "id": 2101985538,
-        "productId": 3736490873,
-        "name": "Chrome Fit",
-        "isForSale": true,
-        "price": 139,
-        "userBasePriceInRobux": 139,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 318289136,
-          "name": "WhiteBoatGames",
-          "deprecatedId": 11827570482
-        },
-        "displayName": "Chrome Fit",
-        "displayDescription": "The whole liquid chrome fit: chrome shirt, chrome pants and chrome cap. 50% off the three together. Yours forever.",
-        "displayIconImageAssetId": 122054519555215,
-        "created": "2026-11-26T10:02:50.166Z",
-        "updated": "2026-11-26T17:11:31.018Z"
-      },
-      {
-        "id": 2100458241,
-        "productId": 3737582513,
-        "name": "2X Crate Luck",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 318289136,
-          "name": "WhiteBoatGames",
-          "deprecatedId": 11827570482
-        },
-        "displayName": "2X Crate Luck",
-        "displayDescription": "Rare, Epic, Legendary, Mythic and Secret crate drops are 2X as likely, forever.",
-        "displayIconImageAssetId": 130806659565982,
-        "created": "2026-11-29T16:04:59.446Z",
-        "updated": "2026-12-03T10:54:09.256Z"
-      },
-      {
         "id": 2118426254,
         "productId": 3742171380,
         "name": "Gingerbread Fit",
@@ -617,6 +575,27 @@
         "updated": "2026-12-11T02:15:48.677Z"
       },
       {
+        "id": 2101985538,
+        "productId": 3736490873,
+        "name": "Chrome Fit",
+        "isForSale": true,
+        "price": 139,
+        "userBasePriceInRobux": 139,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 318289136,
+          "name": "WhiteBoatGames",
+          "deprecatedId": 11827570482
+        },
+        "displayName": "Chrome Fit",
+        "displayDescription": "The whole liquid chrome fit: chrome shirt, chrome pants and chrome cap. 50% off the three together. Yours forever.",
+        "displayIconImageAssetId": 122054519555215,
+        "created": "2026-11-26T10:02:50.166Z",
+        "updated": "2026-11-26T17:11:31.018Z"
+      },
+      {
         "id": 2113009568,
         "productId": 3741934936,
         "name": "Santa Fit",
@@ -636,6 +615,27 @@
         "displayIconImageAssetId": 71666914819098,
         "created": "2026-12-09T08:02:49.246Z",
         "updated": "2026-12-11T02:16:00.619Z"
+      },
+      {
+        "id": 2100458241,
+        "productId": 3737582513,
+        "name": "2X Crate Luck",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 318289136,
+          "name": "WhiteBoatGames",
+          "deprecatedId": 11827570482
+        },
+        "displayName": "2X Crate Luck",
+        "displayDescription": "Rare, Epic, Legendary, Mythic and Secret crate drops are 2X as likely, forever.",
+        "displayIconImageAssetId": 130806659565982,
+        "created": "2026-11-29T16:04:59.446Z",
+        "updated": "2026-12-03T10:54:09.256Z"
       },
       {
         "id": 2113497595,

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 4949420752,
-  "checked_at": "2026-12-14T17:58:19Z",
+  "checked_at": "2026-12-14T19:52:39Z",
   "chart_entry": {
     "universe_id": 4949420752,
     "name": "Realistic Street Soccer",
-    "playing": 16307,
+    "playing": 15860,
     "root_place_id": 14315258385,
     "creator": "The Builder's Legion",
-    "visits": 1838414037,
+    "visits": 1838591105,
     "icon_url": "https://tr.rbxcdn.com/180DAY-da0313825baab9d7810793c030c5bd21/150/150/Image/Png/noFilter",
-    "rank_change": null,
-    "rank": 97
+    "rank_change": 10,
+    "rank": 87
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 8,
       "created": "2023-08-04T18:34:38.06Z",
       "updated": "2026-12-12T23:33:15.432Z",
-      "playing": 16292,
-      "visits": 1838419153,
-      "favorites": 890244,
-      "likes": 527612,
-      "dislikes": 96080,
+      "playing": 15815,
+      "visits": 1838596054,
+      "favorites": 890324,
+      "likes": 527649,
+      "dislikes": 96093,
       "likeRatio": 84.6,
       "peak": 21732,
       "peakAt": 1795370400,
@@ -44,7 +44,7 @@
         "lowUsd": 14946,
         "highUsd": 39856,
         "monthlyRobux": 6555328,
-        "avgPlaying": 16292,
+        "avgPlaying": 16259,
         "basis": "Top Earning chart",
         "earningRank": 469,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        3976,
-        3836,
-        6261,
-        16019,
         16273,
         15912,
         15669,
@@ -110,10 +106,14 @@
         16102,
         15535,
         15300,
-        16508
+        16508,
+        16342,
+        16281,
+        16061,
+        15771
       ],
       "url": "https://www.roblox.com/games/14315258385",
-      "change1h": null,
+      "change1h": -3.4,
       "change24h": null,
       "updates": [
         {
@@ -219,27 +219,6 @@
       "updated": "2026-12-12T18:59:37.85Z"
     },
     {
-      "id": 255752745,
-      "productId": 1644328904,
-      "name": "Custom Jersey",
-      "isForSale": true,
-      "price": 20,
-      "userBasePriceInRobux": 20,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 2801805,
-        "name": "The Builder's Legion",
-        "deprecatedId": 117893151
-      },
-      "displayName": "Custom Jersey",
-      "displayDescription": "Pick a custom name and number on your jersey!\r\n\r\nPress the Avatar icon > Jersey to access the jersey customization panel.",
-      "displayIconImageAssetId": 14783934799,
-      "created": "2023-09-16T01:03:48.94Z",
-      "updated": "2026-12-12T18:59:37.976Z"
-    },
-    {
       "id": 984088808,
       "productId": 2667143475,
       "name": "Santa Hat",
@@ -280,6 +259,27 @@
       "displayIconImageAssetId": 108834678726103,
       "created": "2024-11-30T19:48:21.602Z",
       "updated": "2026-12-12T23:00:34.414Z"
+    },
+    {
+      "id": 255752745,
+      "productId": 1644328904,
+      "name": "Custom Jersey",
+      "isForSale": true,
+      "price": 20,
+      "userBasePriceInRobux": 20,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 2801805,
+        "name": "The Builder's Legion",
+        "deprecatedId": 117893151
+      },
+      "displayName": "Custom Jersey",
+      "displayDescription": "Pick a custom name and number on your jersey!\r\n\r\nPress the Avatar icon > Jersey to access the jersey customization panel.",
+      "displayIconImageAssetId": 14783934799,
+      "created": "2023-09-16T01:03:48.94Z",
+      "updated": "2026-12-12T18:59:37.976Z"
     },
     {
       "id": 976742040,
@@ -496,27 +496,6 @@
         "updated": "2026-12-12T18:59:37.85Z"
       },
       {
-        "id": 255752745,
-        "productId": 1644328904,
-        "name": "Custom Jersey",
-        "isForSale": true,
-        "price": 20,
-        "userBasePriceInRobux": 20,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 2801805,
-          "name": "The Builder's Legion",
-          "deprecatedId": 117893151
-        },
-        "displayName": "Custom Jersey",
-        "displayDescription": "Pick a custom name and number on your jersey!\r\n\r\nPress the Avatar icon > Jersey to access the jersey customization panel.",
-        "displayIconImageAssetId": 14783934799,
-        "created": "2023-09-16T01:03:48.94Z",
-        "updated": "2026-12-12T18:59:37.976Z"
-      },
-      {
         "id": 984088808,
         "productId": 2667143475,
         "name": "Santa Hat",
@@ -557,6 +536,27 @@
         "displayIconImageAssetId": 108834678726103,
         "created": "2024-11-30T19:48:21.602Z",
         "updated": "2026-12-12T23:00:34.414Z"
+      },
+      {
+        "id": 255752745,
+        "productId": 1644328904,
+        "name": "Custom Jersey",
+        "isForSale": true,
+        "price": 20,
+        "userBasePriceInRobux": 20,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 2801805,
+          "name": "The Builder's Legion",
+          "deprecatedId": 117893151
+        },
+        "displayName": "Custom Jersey",
+        "displayDescription": "Pick a custom name and number on your jersey!\r\n\r\nPress the Avatar icon > Jersey to access the jersey customization panel.",
+        "displayIconImageAssetId": 14783934799,
+        "created": "2023-09-16T01:03:48.94Z",
+        "updated": "2026-12-12T18:59:37.976Z"
       },
       {
         "id": 976742040,

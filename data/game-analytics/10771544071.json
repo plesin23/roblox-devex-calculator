@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10771544071,
-  "checked_at": "2026-12-14T17:58:46Z",
+  "checked_at": "2026-12-14T19:53:20Z",
   "chart_entry": {
     "universe_id": 10771544071,
     "name": "Ragdoll Wars!",
-    "playing": 11274,
+    "playing": 9896,
     "root_place_id": 123701727018513,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-25c71ea8fbee9caf1f2bbf2be6f9bc3e/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 17
+    "rank_change": -3,
+    "rank": 20
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 1,
       "created": "2026-10-17T17:20:04.226Z",
       "updated": "2026-12-12T20:35:47.959Z",
-      "playing": 11232,
-      "visits": 27575160,
-      "favorites": 145332,
-      "likes": 51155,
-      "dislikes": 3968,
+      "playing": 9850,
+      "visits": 27646599,
+      "favorites": 145599,
+      "likes": 51248,
+      "dislikes": 3984,
       "likeRatio": 92.8,
       "peak": 36028,
       "peakAt": 1797085800,
@@ -44,7 +44,7 @@
         "lowUsd": 81966,
         "highUsd": 218575,
         "monthlyRobux": 35949807,
-        "avgPlaying": 12961,
+        "avgPlaying": 12346,
         "basis": "Top Earning chart",
         "earningRank": 98,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        19337,
-        19097,
-        18228,
-        17583,
         16465,
         15577,
         14556,
@@ -110,11 +106,15 @@
         11955,
         11888,
         11830,
-        11440
+        11440,
+        11168,
+        11078,
+        10333,
+        10003
       ],
       "url": "https://www.roblox.com/games/123701727018513",
-      "change1h": -4.8,
-      "change24h": -41.8,
+      "change1h": -8.8,
+      "change24h": -42.7,
       "updates": [
         {
           "ts": 1797102000,
@@ -198,48 +198,6 @@
       "updated": "2026-11-17T14:09:36.923Z"
     },
     {
-      "id": 2098831386,
-      "productId": 3736986223,
-      "name": "Dinosaur Pack",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1052078678,
-        "name": "Ragdoll Wars Studios",
-        "deprecatedId": 11781053455
-      },
-      "displayName": "Dinosaur Pack",
-      "displayDescription": "",
-      "displayIconImageAssetId": 135768724626485,
-      "created": "2026-11-27T12:57:53.486Z",
-      "updated": "2026-11-28T14:00:38.269Z"
-    },
-    {
-      "id": 2114303301,
-      "productId": 3741816719,
-      "name": "Air Force Pack",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1052078678,
-        "name": "Ragdoll Wars Studios",
-        "deprecatedId": 11781053455
-      },
-      "displayName": "Air Force Pack",
-      "displayDescription": "The strongest aircraft in the game. Includes the Gunship, Stealth Bomber and Attack Helicopter, yours forever.",
-      "displayIconImageAssetId": 129052864448743,
-      "created": "2026-12-09T00:23:57.82Z",
-      "updated": "2026-12-12T13:59:43.383Z"
-    },
-    {
       "id": 2114537279,
       "productId": 3741816425,
       "name": "Mech Pack",
@@ -280,6 +238,48 @@
       "displayIconImageAssetId": 104367887107829,
       "created": "2026-12-09T00:23:36.068Z",
       "updated": "2026-12-12T14:00:57.333Z"
+    },
+    {
+      "id": 2114303301,
+      "productId": 3741816719,
+      "name": "Air Force Pack",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1052078678,
+        "name": "Ragdoll Wars Studios",
+        "deprecatedId": 11781053455
+      },
+      "displayName": "Air Force Pack",
+      "displayDescription": "The strongest aircraft in the game. Includes the Gunship, Stealth Bomber and Attack Helicopter, yours forever.",
+      "displayIconImageAssetId": 129052864448743,
+      "created": "2026-12-09T00:23:57.82Z",
+      "updated": "2026-12-12T13:59:43.383Z"
+    },
+    {
+      "id": 2098831386,
+      "productId": 3736986223,
+      "name": "Dinosaur Pack",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1052078678,
+        "name": "Ragdoll Wars Studios",
+        "deprecatedId": 11781053455
+      },
+      "displayName": "Dinosaur Pack",
+      "displayDescription": "",
+      "displayIconImageAssetId": 135768724626485,
+      "created": "2026-11-27T12:57:53.486Z",
+      "updated": "2026-11-28T14:00:38.269Z"
     },
     {
       "id": 2083430470,
@@ -559,48 +559,6 @@
         "updated": "2026-11-17T14:09:36.923Z"
       },
       {
-        "id": 2098831386,
-        "productId": 3736986223,
-        "name": "Dinosaur Pack",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1052078678,
-          "name": "Ragdoll Wars Studios",
-          "deprecatedId": 11781053455
-        },
-        "displayName": "Dinosaur Pack",
-        "displayDescription": "",
-        "displayIconImageAssetId": 135768724626485,
-        "created": "2026-11-27T12:57:53.486Z",
-        "updated": "2026-11-28T14:00:38.269Z"
-      },
-      {
-        "id": 2114303301,
-        "productId": 3741816719,
-        "name": "Air Force Pack",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1052078678,
-          "name": "Ragdoll Wars Studios",
-          "deprecatedId": 11781053455
-        },
-        "displayName": "Air Force Pack",
-        "displayDescription": "The strongest aircraft in the game. Includes the Gunship, Stealth Bomber and Attack Helicopter, yours forever.",
-        "displayIconImageAssetId": 129052864448743,
-        "created": "2026-12-09T00:23:57.82Z",
-        "updated": "2026-12-12T13:59:43.383Z"
-      },
-      {
         "id": 2114537279,
         "productId": 3741816425,
         "name": "Mech Pack",
@@ -641,6 +599,48 @@
         "displayIconImageAssetId": 104367887107829,
         "created": "2026-12-09T00:23:36.068Z",
         "updated": "2026-12-12T14:00:57.333Z"
+      },
+      {
+        "id": 2114303301,
+        "productId": 3741816719,
+        "name": "Air Force Pack",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1052078678,
+          "name": "Ragdoll Wars Studios",
+          "deprecatedId": 11781053455
+        },
+        "displayName": "Air Force Pack",
+        "displayDescription": "The strongest aircraft in the game. Includes the Gunship, Stealth Bomber and Attack Helicopter, yours forever.",
+        "displayIconImageAssetId": 129052864448743,
+        "created": "2026-12-09T00:23:57.82Z",
+        "updated": "2026-12-12T13:59:43.383Z"
+      },
+      {
+        "id": 2098831386,
+        "productId": 3736986223,
+        "name": "Dinosaur Pack",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1052078678,
+          "name": "Ragdoll Wars Studios",
+          "deprecatedId": 11781053455
+        },
+        "displayName": "Dinosaur Pack",
+        "displayDescription": "",
+        "displayIconImageAssetId": 135768724626485,
+        "created": "2026-11-27T12:57:53.486Z",
+        "updated": "2026-11-28T14:00:38.269Z"
       },
       {
         "id": 2083430470,

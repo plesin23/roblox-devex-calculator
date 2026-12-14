@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776955857,
-  "checked_at": "2026-12-14T17:59:44Z",
+  "checked_at": "2026-12-14T19:54:33Z",
   "chart_entry": {
     "universe_id": 10776955857,
     "name": "[STOCKFISH] Chess Battlegrounds",
-    "playing": 1882,
+    "playing": 1914,
     "root_place_id": 99178169007202,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2782835ff2129b9fa1d33d2e07832c19/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 50
+    "rank_change": -3,
+    "rank": 53
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 15,
       "created": "2026-11-15T18:23:40.064Z",
       "updated": "2026-12-13T12:23:18.037Z",
-      "playing": 1884,
-      "visits": 2724799,
-      "favorites": 208139,
-      "likes": 10154,
-      "dislikes": 4289,
-      "likeRatio": 70.3,
+      "playing": 1956,
+      "visits": 2744172,
+      "favorites": 209452,
+      "likes": 10189,
+      "dislikes": 4324,
+      "likeRatio": 70.2,
       "peak": 2928,
       "peakAt": 1797188400,
       "trackedSince": 1796164200,
@@ -44,7 +44,7 @@
         "lowUsd": 15051,
         "highUsd": 40135,
         "monthlyRobux": 6601214,
-        "avgPlaying": 1943,
+        "avgPlaying": 1875,
         "basis": "Top Earning chart",
         "earningRank": 466,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        2784,
-        2846,
-        2818,
-        2887,
         2769,
         2672,
         2502,
@@ -110,11 +106,15 @@
         1862,
         1868,
         1880,
-        1867
+        1867,
+        2034,
+        2006,
+        1959,
+        1926
       ],
       "url": "https://www.roblox.com/games/99178169007202",
-      "change1h": 1.1,
-      "change24h": -30.1,
+      "change1h": -2.4,
+      "change24h": -30.7,
       "updates": [
         {
           "ts": 1797158700,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 2087896388,
-      "productId": 3731925050,
-      "name": "King",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 527229344,
-        "name": "LocoStudios",
-        "deprecatedId": 10443628705
-      },
-      "displayName": "King",
-      "displayDescription": "Unlocks the King character permanently.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-15T18:45:22.114Z",
-      "updated": "2026-11-15T20:35:12.45Z"
-    },
-    {
       "id": 2114677136,
       "productId": 3741706043,
       "name": "Stockfish",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-08T16:31:03.59Z",
       "updated": "2026-12-08T16:32:03.169Z"
+    },
+    {
+      "id": 2087896388,
+      "productId": 3731925050,
+      "name": "King",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 527229344,
+        "name": "LocoStudios",
+        "deprecatedId": 10443628705
+      },
+      "displayName": "King",
+      "displayDescription": "Unlocks the King character permanently.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-15T18:45:22.114Z",
+      "updated": "2026-11-15T20:35:12.45Z"
     },
     {
       "id": 2100235374,
@@ -300,27 +300,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2087896388,
-        "productId": 3731925050,
-        "name": "King",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 527229344,
-          "name": "LocoStudios",
-          "deprecatedId": 10443628705
-        },
-        "displayName": "King",
-        "displayDescription": "Unlocks the King character permanently.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-15T18:45:22.114Z",
-        "updated": "2026-11-15T20:35:12.45Z"
-      },
-      {
         "id": 2114677136,
         "productId": 3741706043,
         "name": "Stockfish",
@@ -340,6 +319,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-08T16:31:03.59Z",
         "updated": "2026-12-08T16:32:03.169Z"
+      },
+      {
+        "id": 2087896388,
+        "productId": 3731925050,
+        "name": "King",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 527229344,
+          "name": "LocoStudios",
+          "deprecatedId": 10443628705
+        },
+        "displayName": "King",
+        "displayDescription": "Unlocks the King character permanently.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-15T18:45:22.114Z",
+        "updated": "2026-11-15T20:35:12.45Z"
       },
       {
         "id": 2100235374,
