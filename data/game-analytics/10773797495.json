@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773797495,
-  "checked_at": "2026-12-14T12:16:31Z",
+  "checked_at": "2026-12-14T14:27:34Z",
   "chart_entry": {
     "universe_id": 10773797495,
     "name": "[UPD V2.3] Rojek Simulator 🛵",
-    "playing": 7508,
+    "playing": 7144,
     "root_place_id": 132183479688792,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-026e910b5589c69c39ffffd5f34da959/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-10-30T11:23:32.698Z",
-      "updated": "2026-12-14T09:38:39.562Z",
-      "playing": 7723,
-      "visits": 6898817,
-      "favorites": 206776,
-      "likes": 9687,
-      "dislikes": 899,
+      "updated": "2026-12-14T12:51:24.523Z",
+      "playing": 6967,
+      "visits": 6968524,
+      "favorites": 208247,
+      "likes": 9760,
+      "dislikes": 908,
       "likeRatio": 91.5,
       "peak": 13514,
       "peakAt": 1796736600,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5880,
+        "avgPlaying": 5754,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        9357,
-        9477,
-        9136,
-        8471,
         7914,
         7207,
         6182,
@@ -112,18 +108,29 @@
         6804,
         6518,
         6937,
-        7723
+        7723,
+        8064,
+        8091,
+        7971,
+        7266
       ],
       "url": "https://www.roblox.com/games/132183479688792",
-      "change1h": 18.5,
-      "change24h": -16.8,
+      "change1h": -12.8,
+      "change24h": -13.8,
       "updates": [
+        {
+          "ts": 1797252300,
+          "playing": 8064,
+          "before": 6880,
+          "after": 7733,
+          "pct": 12.4
+        },
         {
           "ts": 1797240600,
           "playing": 6758,
           "before": 7344,
-          "after": 6787,
-          "pct": -7.6
+          "after": 6880,
+          "pct": -6.3
         },
         {
           "ts": 1797221700,
@@ -180,13 +187,6 @@
           "before": 8333,
           "after": 10356,
           "pct": 24.3
-        },
-        {
-          "ts": 1797015600,
-          "playing": 4179,
-          "before": 5786,
-          "after": 3416,
-          "pct": -41
         }
       ]
     }
