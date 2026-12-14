@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774617307,
-  "checked_at": "2026-12-14T06:25:10Z",
+  "checked_at": "2026-12-14T09:55:41Z",
   "chart_entry": {
     "universe_id": 10774617307,
     "name": "[🚂] Hideout",
-    "playing": 16273,
+    "playing": 14132,
     "root_place_id": 126585979330205,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0830dc3013ce473605248bfb317bff8e/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 11
+    "rank_change": -1,
+    "rank": 12
   },
   "robloxGame": null,
   "secondary": {
@@ -29,47 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0830dc3013ce473605248bfb317bff8e/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-04T06:17:34.495Z",
-      "updated": "2026-12-14T05:51:06.046Z",
-      "playing": 16271,
-      "visits": 14553362,
-      "favorites": 143576,
-      "likes": 12538,
-      "dislikes": 1844,
+      "updated": "2026-12-14T09:21:49.267Z",
+      "playing": 14120,
+      "visits": 14698029,
+      "favorites": 145005,
+      "likes": 12696,
+      "dislikes": 1869,
       "likeRatio": 87.2,
       "peak": 38878,
       "peakAt": 1797182100,
       "trackedSince": 1796274900,
       "estRevenue": {
-        "monthlyUsd": 26832,
-        "lowUsd": 16099,
-        "highUsd": 42932,
-        "monthlyRobux": 7061175,
-        "avgPlaying": 29419,
+        "monthlyUsd": 26899,
+        "lowUsd": 16140,
+        "highUsd": 43039,
+        "monthlyRobux": 7078740,
+        "avgPlaying": 27384,
         "basis": "Top Earning chart",
-        "earningRank": 438,
+        "earningRank": 437,
         "tiers": {
           "low": {
-            "usd": 16099,
-            "robux": 4236705
+            "usd": 16140,
+            "robux": 4247244
           },
           "typical": {
-            "usd": 26832,
-            "robux": 7061175
+            "usd": 26899,
+            "robux": 7078740
           },
           "high": {
-            "usd": 42932,
-            "robux": 11297879
+            "usd": 43039,
+            "robux": 11325985
           }
         }
       },
       "spark": [
-        28098,
-        28014,
-        28760,
-        29170,
-        30112,
-        30239,
-        30856,
         30848,
         31441,
         31650,
@@ -110,18 +103,32 @@
         15944,
         15848,
         16067,
-        16126
+        16126,
+        16264,
+        15985,
+        15495,
+        14924,
+        15113,
+        14563,
+        14228
       ],
       "url": "https://www.roblox.com/games/126585979330205",
-      "change1h": 1.2,
-      "change24h": -41.6,
+      "change1h": -5.9,
+      "change24h": -54.3,
       "updates": [
+        {
+          "ts": 1797239700,
+          "playing": 14563,
+          "before": 15695,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797226200,
           "playing": 16071,
           "before": 17510,
-          "after": null,
-          "pct": null
+          "after": 15849,
+          "pct": -9.5
         },
         {
           "ts": 1797214500,
@@ -178,13 +185,6 @@
           "before": 23637,
           "after": 26867,
           "pct": 13.7
-        },
-        {
-          "ts": 1797022800,
-          "playing": 22039,
-          "before": 23697,
-          "after": 19989,
-          "pct": -15.6
         }
       ]
     }

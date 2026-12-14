@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776189082,
-  "checked_at": "2026-12-14T06:27:14Z",
+  "checked_at": "2026-12-14T09:57:37Z",
   "chart_entry": {
     "universe_id": 10776189082,
     "name": "[UPD] Ragdoll Streets",
-    "playing": 6364,
+    "playing": 5987,
     "root_place_id": 138682348616613,
     "creator": "",
     "visits": null,
@@ -29,49 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d14d4d6146106fd15787ebde5d8250ae/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-12T18:01:17.595Z",
-      "updated": "2026-12-14T02:31:54.029Z",
-      "playing": 6211,
-      "visits": 12820708,
-      "favorites": 304283,
-      "likes": 7254,
-      "dislikes": 4752,
-      "likeRatio": 60.4,
+      "updated": "2026-12-14T07:31:47.462Z",
+      "playing": 6013,
+      "visits": 12932368,
+      "favorites": 306901,
+      "likes": 7309,
+      "dislikes": 4767,
+      "likeRatio": 60.5,
       "peak": 14836,
       "peakAt": 1797097500,
       "trackedSince": 1795732406,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 10253,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 9645,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        9455,
-        9680,
-        9753,
-        9828,
-        10178,
-        10294,
-        10453,
         10414,
         10617,
         10648,
@@ -112,12 +105,26 @@
         7255,
         6802,
         6577,
-        6365
+        6365,
+        6047,
+        5843,
+        5883,
+        5721,
+        5466,
+        5610,
+        5783
       ],
       "url": "https://www.roblox.com/games/138682348616613",
-      "change1h": -6.2,
-      "change24h": -33,
+      "change1h": 6.6,
+      "change24h": -42.9,
       "updates": [
+        {
+          "ts": 1797234300,
+          "playing": 5883,
+          "before": 6427,
+          "after": 5685,
+          "pct": -11.5
+        },
         {
           "ts": 1797210000,
           "playing": 9189,
@@ -180,13 +187,6 @@
           "before": 9315,
           "after": 9234,
           "pct": -0.9
-        },
-        {
-          "ts": 1796953500,
-          "playing": 7250,
-          "before": 6977,
-          "after": 6851,
-          "pct": -1.8
         }
       ]
     }
