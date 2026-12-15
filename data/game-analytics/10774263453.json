@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774263453,
-  "checked_at": "2026-12-15T18:44:36Z",
+  "checked_at": "2026-12-15T20:44:28Z",
   "chart_entry": {
     "universe_id": 10774263453,
     "name": "My Football Academy Tycoon",
-    "playing": 10559,
+    "playing": 10061,
     "root_place_id": 108014866197729,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-637d9b43384ac44cb5007e634f67268a/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 61
+    "rank_change": -1,
+    "rank": 62
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-637d9b43384ac44cb5007e634f67268a/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-01T21:45:47.235Z",
-      "updated": "2026-12-15T18:26:18.919Z",
-      "playing": 10437,
-      "visits": 4140261,
-      "favorites": 19890,
-      "likes": 3495,
-      "dislikes": 516,
-      "likeRatio": 87.1,
+      "updated": "2026-12-15T20:39:10.033Z",
+      "playing": 10040,
+      "visits": 4193169,
+      "favorites": 20174,
+      "likes": 3535,
+      "dislikes": 520,
+      "likeRatio": 87.2,
       "peak": 12149,
       "peakAt": 1797186600,
       "trackedSince": 1796299200,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 7491,
+        "avgPlaying": 7498,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        10435,
-        10425,
-        10108,
-        10040,
         9807,
         9531,
         9036,
@@ -112,18 +108,29 @@
         10309,
         10352,
         10493,
-        10507
+        10507,
+        10520,
+        10476,
+        10481,
+        10115
       ],
       "url": "https://www.roblox.com/games/108014866197729",
-      "change1h": 0.7,
-      "change24h": -0.7,
+      "change1h": -5,
+      "change24h": 0.1,
       "updates": [
+        {
+          "ts": 1797366600,
+          "playing": 10115,
+          "before": 10449,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797354900,
           "playing": 10261,
           "before": 9431,
-          "after": 10431,
-          "pct": 10.6
+          "after": 10449,
+          "pct": 10.8
         },
         {
           "ts": 1797343200,
@@ -180,13 +187,6 @@
           "before": 11565,
           "after": 7483,
           "pct": -35.3
-        },
-        {
-          "ts": 1797186600,
-          "playing": 12149,
-          "before": null,
-          "after": 11565,
-          "pct": null
         }
       ]
     }
@@ -317,6 +317,27 @@
       "displayIconImageAssetId": 84254336745073,
       "created": "2026-11-08T05:45:30.785Z",
       "updated": "2026-12-04T22:35:32.763Z"
+    },
+    {
+      "id": 2123974578,
+      "productId": 3746403026,
+      "name": "Partidos x3",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 4646371076,
+        "name": "Wolferiuz",
+        "deprecatedId": 4646371076
+      },
+      "displayName": "Partidos x3",
+      "displayDescription": "Los partidos de tu liga local se juegan al triple de rápido, para siempre.",
+      "displayIconImageAssetId": 124917889540447,
+      "created": "2026-12-15T19:21:11.275Z",
+      "updated": "2026-12-15T19:21:50.99Z"
     },
     {
       "id": 2074335516,
@@ -678,6 +699,27 @@
         "displayIconImageAssetId": 84254336745073,
         "created": "2026-11-08T05:45:30.785Z",
         "updated": "2026-12-04T22:35:32.763Z"
+      },
+      {
+        "id": 2123974578,
+        "productId": 3746403026,
+        "name": "Partidos x3",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 4646371076,
+          "name": "Wolferiuz",
+          "deprecatedId": 4646371076
+        },
+        "displayName": "Partidos x3",
+        "displayDescription": "Los partidos de tu liga local se juegan al triple de rápido, para siempre.",
+        "displayIconImageAssetId": 124917889540447,
+        "created": "2026-12-15T19:21:11.275Z",
+        "updated": "2026-12-15T19:21:50.99Z"
       },
       {
         "id": 2074335516,
