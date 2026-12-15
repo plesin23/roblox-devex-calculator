@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778151187,
-  "checked_at": "2026-12-15T06:09:22Z",
+  "checked_at": "2026-12-15T08:31:02Z",
   "chart_entry": {
     "universe_id": 10778151187,
     "name": "Musket Defender",
-    "playing": 6605,
+    "playing": 6616,
     "root_place_id": 115914101861407,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-959aacc47315f48eac45add6e2847da2/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 48
+    "rank_change": -2,
+    "rank": 50
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-959aacc47315f48eac45add6e2847da2/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-21T05:26:41.589Z",
-      "updated": "2026-12-15T06:05:10.832Z",
-      "playing": 6690,
-      "visits": 2088082,
-      "favorites": 80481,
-      "likes": 7064,
-      "dislikes": 710,
+      "updated": "2026-12-15T08:10:40.887Z",
+      "playing": 6644,
+      "visits": 2126065,
+      "favorites": 81544,
+      "likes": 7210,
+      "dislikes": 720,
       "likeRatio": 90.9,
       "peak": 12059,
       "peakAt": 1797083100,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 7192,
+        "avgPlaying": 7247,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        6097,
-        6052,
-        6124,
-        6214,
-        6010,
         5929,
         6451,
         6950,
@@ -112,12 +107,24 @@
         6764,
         6809,
         6812,
-        6549
+        6549,
+        6607,
+        6427,
+        6475,
+        6489,
+        6644
       ],
       "url": "https://www.roblox.com/games/115914101861407",
-      "change1h": -0.7,
-      "change24h": 12,
+      "change1h": 2.6,
+      "change24h": 10.5,
       "updates": [
+        {
+          "ts": 1797315300,
+          "playing": 6709,
+          "before": 6745,
+          "after": 6512,
+          "pct": -3.5
+        },
         {
           "ts": 1797302700,
           "playing": 6661,
@@ -180,13 +187,6 @@
           "before": 9663,
           "after": 8949,
           "pct": -7.4
-        },
-        {
-          "ts": 1797128100,
-          "playing": 9138,
-          "before": 8319,
-          "after": 9657,
-          "pct": 16.1
         }
       ]
     }
