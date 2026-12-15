@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777508357,
-  "checked_at": "2026-12-15T04:00:38Z",
+  "checked_at": "2026-12-15T06:06:59Z",
   "chart_entry": {
     "universe_id": 10777508357,
     "name": "Survive the Liminal Train",
-    "playing": 21470,
+    "playing": 17952,
     "root_place_id": 111362636621019,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cc53f513f8b02a055c93caa5c51cb9de/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 13
+    "rank_change": -4,
+    "rank": 17
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cc53f513f8b02a055c93caa5c51cb9de/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-18T12:07:04.29Z",
-      "updated": "2026-12-15T03:07:22.336Z",
-      "playing": 21317,
-      "visits": 14619081,
-      "favorites": 597071,
-      "likes": 21209,
-      "dislikes": 1990,
+      "updated": "2026-12-15T05:44:09.165Z",
+      "playing": 17871,
+      "visits": 14799987,
+      "favorites": 604400,
+      "likes": 21427,
+      "dislikes": 2009,
       "likeRatio": 91.4,
       "peak": 26639,
       "peakAt": 1797000300,
@@ -44,7 +44,7 @@
         "lowUsd": 22646,
         "highUsd": 60390,
         "monthlyRobux": 9932562,
-        "avgPlaying": 17918,
+        "avgPlaying": 18037,
         "basis": "Top Earning chart",
         "earningRank": 320,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        18150,
-        17696,
-        18499,
-        18099,
         17299,
         17133,
         16253,
@@ -110,18 +106,29 @@
         21204,
         21310,
         21151,
-        21317
+        21317,
+        20211,
+        19706,
+        19162,
+        18230
       ],
       "url": "https://www.roblox.com/games/111362636621019",
-      "change1h": 0,
-      "change24h": 14.8,
+      "change1h": -9.3,
+      "change24h": -1.3,
       "updates": [
+        {
+          "ts": 1797310800,
+          "playing": 19706,
+          "before": 20911,
+          "after": 18905,
+          "pct": -9.6
+        },
         {
           "ts": 1797299100,
           "playing": 19966,
           "before": 16596,
-          "after": 21120,
-          "pct": 27.3
+          "after": 20911,
+          "pct": 26
         },
         {
           "ts": 1797286500,
@@ -178,13 +185,6 @@
           "before": 19706,
           "after": 16666,
           "pct": -15.4
-        },
-        {
-          "ts": 1797097500,
-          "playing": 22567,
-          "before": 24482,
-          "after": 20812,
-          "pct": -15
         }
       ]
     }
@@ -462,6 +462,27 @@
       "displayIconImageAssetId": 116189120793533,
       "created": "2026-11-18T12:12:37.521Z",
       "updated": "2026-11-18T12:47:00.768Z"
+    },
+    {
+      "id": 2125436475,
+      "productId": 3746162340,
+      "name": "Winter Pack",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 87142480,
+        "name": "Lemonal Studios",
+        "deprecatedId": 11924215717
+      },
+      "displayName": "Winter Pack",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-15T06:01:25.896Z",
+      "updated": "2026-12-15T06:01:40.848Z"
     }
   ],
   "errors": [],
@@ -739,6 +760,27 @@
         "displayIconImageAssetId": 116189120793533,
         "created": "2026-11-18T12:12:37.521Z",
         "updated": "2026-11-18T12:47:00.768Z"
+      },
+      {
+        "id": 2125436475,
+        "productId": 3746162340,
+        "name": "Winter Pack",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 87142480,
+          "name": "Lemonal Studios",
+          "deprecatedId": 11924215717
+        },
+        "displayName": "Winter Pack",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-15T06:01:25.896Z",
+        "updated": "2026-12-15T06:01:40.848Z"
       }
     ],
     "nextPageToken": ""
