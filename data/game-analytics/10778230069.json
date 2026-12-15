@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "universe_id": 10778230069,
-  "checked_at": "2026-12-15T13:00:34Z",
+  "checked_at": "2026-12-15T15:11:15Z",
   "chart_entry": {
     "universe_id": 10778230069,
-    "name": "ChessBox [VR]",
-    "playing": 3318,
+    "name": "ChessBox [UPD 3]",
+    "playing": 3602,
     "root_place_id": 80635699394381,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-a38e3b4c753fcd4c795787afb52b262d/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 42
+    "rank_change": 1,
+    "rank": 41
   },
   "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10778230069,
       "placeId": 80635699394381,
-      "name": "ChessBox [VR]",
+      "name": "ChessBox [UPD 3]",
       "creator": {
         "id": 636215702,
         "name": "ChessBlox Offical",
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-a38e3b4c753fcd4c795787afb52b262d/150/150/Image/Png/noFilter",
       "maxPlayers": 32,
       "created": "2026-11-21T14:28:20.315Z",
-      "updated": "2026-12-14T08:06:26.068Z",
-      "playing": 3393,
-      "visits": 6318948,
-      "favorites": 29095,
-      "likes": 10184,
-      "dislikes": 2322,
+      "updated": "2026-12-15T13:57:19.68Z",
+      "playing": 3597,
+      "visits": 6356848,
+      "favorites": 29228,
+      "likes": 10224,
+      "dislikes": 2332,
       "likeRatio": 81.4,
       "peak": 6355,
       "peakAt": 1796737500,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 2967,
+        "avgPlaying": 2953,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        3784,
-        3844,
-        3884,
-        3806,
         3529,
         3525,
         3336,
@@ -112,12 +108,23 @@
         2522,
         2879,
         3077,
-        3393
+        3393,
+        3451,
+        3696,
+        3768,
+        3778
       ],
       "url": "https://www.roblox.com/games/80635699394381",
-      "change1h": 17.9,
-      "change24h": -5.4,
+      "change1h": -2,
+      "change24h": -1.7,
       "updates": [
+        {
+          "ts": 1797343200,
+          "playing": 3696,
+          "before": 3020,
+          "after": 3722,
+          "pct": 23.2
+        },
         {
           "ts": 1797236100,
           "playing": 2282,
@@ -180,13 +187,6 @@
           "before": 4802,
           "after": 3797,
           "pct": -20.9
-        },
-        {
-          "ts": 1796807700,
-          "playing": 3654,
-          "before": 3641,
-          "after": 4387,
-          "pct": 20.5
         }
       ]
     }
