@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10778875696,
-  "checked_at": "2026-12-15T08:31:03Z",
+  "checked_at": "2026-12-15T11:07:00Z",
   "chart_entry": {
     "universe_id": 10778875696,
     "name": "ROB RUSH",
-    "playing": 3993,
+    "playing": 6617,
     "root_place_id": 134478737307892,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7318ebace5fbfb04402417ce5fd93008/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 51
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-7318ebace5fbfb04402417ce5fd93008/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-11-24T18:45:13.995Z",
-      "updated": "2026-12-14T17:59:28.286Z",
-      "playing": 4056,
-      "visits": 7991928,
-      "favorites": 298066,
-      "likes": 9386,
-      "dislikes": 3200,
+      "updated": "2026-12-15T10:12:47.585Z",
+      "playing": 6676,
+      "visits": 8104704,
+      "favorites": 300809,
+      "likes": 9478,
+      "dislikes": 3223,
       "likeRatio": 74.6,
       "peak": 10242,
       "peakAt": 1797096600,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5805,
+        "avgPlaying": 5826,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,11 +65,6 @@
         }
       },
       "spark": [
-        4217,
-        4420,
-        4877,
-        5578,
-        6189,
         6511,
         6727,
         6769,
@@ -112,12 +107,24 @@
         3387,
         3589,
         3831,
-        4056
+        4056,
+        4312,
+        4485,
+        4988,
+        5746,
+        6576
       ],
       "url": "https://www.roblox.com/games/134478737307892",
-      "change1h": 13,
-      "change24h": 0.1,
+      "change1h": 33.8,
+      "change24h": 7.9,
       "updates": [
+        {
+          "ts": 1797329700,
+          "playing": 4912,
+          "before": 4162,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797268500,
           "playing": 8651,
@@ -180,13 +187,6 @@
           "before": null,
           "after": 1901,
           "pct": null
-        },
-        {
-          "ts": 1796729400,
-          "playing": 1600,
-          "before": 1249,
-          "after": 1926,
-          "pct": 54.2
         }
       ]
     }
@@ -233,6 +233,69 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-06T23:59:45.055Z",
       "updated": "2026-12-07T00:07:36.344Z"
+    },
+    {
+      "id": 2120966186,
+      "productId": 3746203221,
+      "name": "Syndicate",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 371134111,
+        "name": "Polsia Studio",
+        "deprecatedId": 11735838791
+      },
+      "displayName": "Syndicate",
+      "displayDescription": "Permanent Syndicate title and exclusive mask style. One bonus of $50,000 in-game cash per account. Cash follows normal cycle rules.",
+      "displayIconImageAssetId": 79216499975825,
+      "created": "2026-12-15T09:03:38.473Z",
+      "updated": "2026-12-15T09:03:38.473Z"
+    },
+    {
+      "id": 2120750107,
+      "productId": 3746203216,
+      "name": "Commander",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 371134111,
+        "name": "Polsia Studio",
+        "deprecatedId": 11735838791
+      },
+      "displayName": "Commander",
+      "displayDescription": "Permanent Commander title and police uniform style. Includes five in-game Sergeant badges once per account. Collect at home in Looty Sands. Normal role requirements still apply.",
+      "displayIconImageAssetId": 113988122309856,
+      "created": "2026-12-15T09:03:36.862Z",
+      "updated": "2026-12-15T09:03:36.862Z"
+    },
+    {
+      "id": 2120654244,
+      "productId": 3746203197,
+      "name": "First Score",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 371134111,
+        "name": "Polsia Studio",
+        "deprecatedId": 11735838791
+      },
+      "displayName": "First Score",
+      "displayDescription": "Permanent First Score title. One welcome bonus per account of $20,000 in-game cash and a Bag Mk2. Collect gear at home in Looty Sands. Cash and gear follow normal cycle rules.",
+      "displayIconImageAssetId": 132154191395413,
+      "created": "2026-12-15T09:03:30.401Z",
+      "updated": "2026-12-15T09:03:30.401Z"
     }
   ],
   "errors": [],
@@ -279,6 +342,69 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-06T23:59:45.055Z",
         "updated": "2026-12-07T00:07:36.344Z"
+      },
+      {
+        "id": 2120966186,
+        "productId": 3746203221,
+        "name": "Syndicate",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 371134111,
+          "name": "Polsia Studio",
+          "deprecatedId": 11735838791
+        },
+        "displayName": "Syndicate",
+        "displayDescription": "Permanent Syndicate title and exclusive mask style. One bonus of $50,000 in-game cash per account. Cash follows normal cycle rules.",
+        "displayIconImageAssetId": 79216499975825,
+        "created": "2026-12-15T09:03:38.473Z",
+        "updated": "2026-12-15T09:03:38.473Z"
+      },
+      {
+        "id": 2120750107,
+        "productId": 3746203216,
+        "name": "Commander",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 371134111,
+          "name": "Polsia Studio",
+          "deprecatedId": 11735838791
+        },
+        "displayName": "Commander",
+        "displayDescription": "Permanent Commander title and police uniform style. Includes five in-game Sergeant badges once per account. Collect at home in Looty Sands. Normal role requirements still apply.",
+        "displayIconImageAssetId": 113988122309856,
+        "created": "2026-12-15T09:03:36.862Z",
+        "updated": "2026-12-15T09:03:36.862Z"
+      },
+      {
+        "id": 2120654244,
+        "productId": 3746203197,
+        "name": "First Score",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 371134111,
+          "name": "Polsia Studio",
+          "deprecatedId": 11735838791
+        },
+        "displayName": "First Score",
+        "displayDescription": "Permanent First Score title. One welcome bonus per account of $20,000 in-game cash and a Bag Mk2. Collect gear at home in Looty Sands. Cash and gear follow normal cycle rules.",
+        "displayIconImageAssetId": 132154191395413,
+        "created": "2026-12-15T09:03:30.401Z",
+        "updated": "2026-12-15T09:03:30.401Z"
       }
     ],
     "nextPageToken": ""
