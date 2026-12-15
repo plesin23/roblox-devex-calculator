@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 9978329815,
-  "checked_at": "2026-12-14T16:15:00Z",
+  "checked_at": "2026-12-15T02:09:50Z",
   "chart_entry": {
     "universe_id": 9978329815,
     "name": "Mukbang Game [Testing]🍜🍧!",
-    "playing": 14436,
+    "playing": 15665,
     "root_place_id": 74188431054457,
     "creator": "sorynn22",
-    "visits": 643853011,
+    "visits": 644494699,
     "icon_url": "https://tr.rbxcdn.com/180DAY-47e83967afe9ffbe59f91cb46458ef43/150/150/Image/Png/noFilter",
-    "rank_change": -6,
-    "rank": 93
+    "rank_change": null,
+    "rank": 86
   },
   "robloxGame": null,
   "secondary": {
@@ -30,59 +30,39 @@
       "maxPlayers": 25,
       "created": "2026-04-02T17:40:56.404Z",
       "updated": "2026-12-12T04:12:48.154Z",
-      "playing": 14462,
-      "visits": 643857463,
-      "favorites": 1289616,
-      "likes": 334410,
-      "dislikes": 27312,
+      "playing": 15884,
+      "visits": 644498128,
+      "favorites": 1290479,
+      "likes": 334596,
+      "dislikes": 27332,
       "likeRatio": 92.4,
       "peak": 28711,
       "peakAt": 1797084000,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 51368,
-        "lowUsd": 30821,
-        "highUsd": 82188,
-        "monthlyRobux": 13517824,
-        "avgPlaying": 16074,
+        "monthlyUsd": 53040,
+        "lowUsd": 31824,
+        "highUsd": 84864,
+        "monthlyRobux": 13957951,
+        "avgPlaying": 14484,
         "basis": "Top Earning chart",
-        "earningRank": 241,
+        "earningRank": 234,
         "tiers": {
           "low": {
-            "usd": 30821,
-            "robux": 8110694
+            "usd": 31824,
+            "robux": 8374771
           },
           "typical": {
-            "usd": 51368,
-            "robux": 13517824
+            "usd": 53040,
+            "robux": 13957951
           },
           "high": {
-            "usd": 82188,
-            "robux": 21628518
+            "usd": 84864,
+            "robux": 22332721
           }
         }
       },
       "spark": [
-        21508,
-        20988,
-        20775,
-        20376,
-        19710,
-        19001,
-        18296,
-        17067,
-        16365,
-        15342,
-        14726,
-        14018,
-        13677,
-        13633,
-        13700,
-        14125,
-        16061,
-        16249,
-        16421,
-        16523,
         16506,
         16902,
         17123,
@@ -110,11 +90,31 @@
         16888,
         15928,
         15063,
-        14698
+        14698,
+        14363,
+        14020,
+        13736,
+        13744,
+        13137,
+        12366,
+        11846,
+        11749,
+        11264,
+        11076,
+        11178,
+        10995,
+        11454,
+        11566,
+        11696,
+        12878,
+        14702,
+        15237,
+        15530,
+        15871
       ],
       "url": "https://www.roblox.com/games/74188431054457",
-      "change1h": -5.7,
-      "change24h": -32.7,
+      "change1h": 4.3,
+      "change24h": -2.9,
       "updates": [
         {
           "ts": 1797048900,
@@ -275,27 +275,6 @@
       "updated": "2026-08-20T18:46:04.874Z"
     },
     {
-      "id": 1908846739,
-      "productId": 3609149920,
-      "name": "Premium Sashimi Set",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 10095844386,
-        "name": "sorynn22",
-        "deprecatedId": 10095844386
-      },
-      "displayName": "Premium Sashimi Set",
-      "displayDescription": "Have the freshest cut of fish along with King Tentacles in Mukbang Game :D",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-07-10T00:12:22.496Z",
-      "updated": "2026-08-20T18:46:04.874Z"
-    },
-    {
       "id": 1900261406,
       "productId": 3609149755,
       "name": "Party Host",
@@ -314,6 +293,27 @@
       "displayDescription": "Host a party in the Party Room!\r\n\r\nKey features:\r\n- Invite your friends in your Party Room\r\n- Be the only one in the room who can clear the Party table",
       "displayIconImageAssetId": 74345631900397,
       "created": "2026-07-03T14:16:03.944Z",
+      "updated": "2026-08-20T18:46:04.874Z"
+    },
+    {
+      "id": 1908846739,
+      "productId": 3609149920,
+      "name": "Premium Sashimi Set",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 10095844386,
+        "name": "sorynn22",
+        "deprecatedId": 10095844386
+      },
+      "displayName": "Premium Sashimi Set",
+      "displayDescription": "Have the freshest cut of fish along with King Tentacles in Mukbang Game :D",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-07-10T00:12:22.496Z",
       "updated": "2026-08-20T18:46:04.874Z"
     },
     {
@@ -422,27 +422,6 @@
       "updated": "2026-08-12T14:02:35.072Z"
     },
     {
-      "id": 1874487207,
-      "productId": 3605303847,
-      "name": "2x Bites",
-      "isForSale": true,
-      "price": 250,
-      "userBasePriceInRobux": 250,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 10095844386,
-        "name": "sorynn22",
-        "deprecatedId": 10095844386
-      },
-      "displayName": "2x Bites",
-      "displayDescription": "Earn 2x amount of Bite points each time you bite on the yummers food 🫶",
-      "displayIconImageAssetId": 90960530743689,
-      "created": "2026-06-17T17:02:24.636Z",
-      "updated": "2026-11-13T17:30:18.545Z"
-    },
-    {
       "id": 1878703093,
       "productId": 3605303802,
       "name": "2x Cash",
@@ -462,6 +441,27 @@
       "displayIconImageAssetId": 134932299152672,
       "created": "2026-06-17T17:00:55.578Z",
       "updated": "2026-11-13T17:30:19.544Z"
+    },
+    {
+      "id": 1874487207,
+      "productId": 3605303847,
+      "name": "2x Bites",
+      "isForSale": true,
+      "price": 250,
+      "userBasePriceInRobux": 250,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 10095844386,
+        "name": "sorynn22",
+        "deprecatedId": 10095844386
+      },
+      "displayName": "2x Bites",
+      "displayDescription": "Earn 2x amount of Bite points each time you bite on the yummers food 🫶",
+      "displayIconImageAssetId": 90960530743689,
+      "created": "2026-06-17T17:02:24.636Z",
+      "updated": "2026-11-13T17:30:18.545Z"
     },
     {
       "id": 1917914754,
@@ -615,27 +615,6 @@
         "updated": "2026-08-20T18:46:04.874Z"
       },
       {
-        "id": 1908846739,
-        "productId": 3609149920,
-        "name": "Premium Sashimi Set",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 10095844386,
-          "name": "sorynn22",
-          "deprecatedId": 10095844386
-        },
-        "displayName": "Premium Sashimi Set",
-        "displayDescription": "Have the freshest cut of fish along with King Tentacles in Mukbang Game :D",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-07-10T00:12:22.496Z",
-        "updated": "2026-08-20T18:46:04.874Z"
-      },
-      {
         "id": 1900261406,
         "productId": 3609149755,
         "name": "Party Host",
@@ -654,6 +633,27 @@
         "displayDescription": "Host a party in the Party Room!\r\n\r\nKey features:\r\n- Invite your friends in your Party Room\r\n- Be the only one in the room who can clear the Party table",
         "displayIconImageAssetId": 74345631900397,
         "created": "2026-07-03T14:16:03.944Z",
+        "updated": "2026-08-20T18:46:04.874Z"
+      },
+      {
+        "id": 1908846739,
+        "productId": 3609149920,
+        "name": "Premium Sashimi Set",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 10095844386,
+          "name": "sorynn22",
+          "deprecatedId": 10095844386
+        },
+        "displayName": "Premium Sashimi Set",
+        "displayDescription": "Have the freshest cut of fish along with King Tentacles in Mukbang Game :D",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-07-10T00:12:22.496Z",
         "updated": "2026-08-20T18:46:04.874Z"
       },
       {
@@ -762,27 +762,6 @@
         "updated": "2026-08-12T14:02:35.072Z"
       },
       {
-        "id": 1874487207,
-        "productId": 3605303847,
-        "name": "2x Bites",
-        "isForSale": true,
-        "price": 250,
-        "userBasePriceInRobux": 250,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 10095844386,
-          "name": "sorynn22",
-          "deprecatedId": 10095844386
-        },
-        "displayName": "2x Bites",
-        "displayDescription": "Earn 2x amount of Bite points each time you bite on the yummers food 🫶",
-        "displayIconImageAssetId": 90960530743689,
-        "created": "2026-06-17T17:02:24.636Z",
-        "updated": "2026-11-13T17:30:18.545Z"
-      },
-      {
         "id": 1878703093,
         "productId": 3605303802,
         "name": "2x Cash",
@@ -802,6 +781,27 @@
         "displayIconImageAssetId": 134932299152672,
         "created": "2026-06-17T17:00:55.578Z",
         "updated": "2026-11-13T17:30:19.544Z"
+      },
+      {
+        "id": 1874487207,
+        "productId": 3605303847,
+        "name": "2x Bites",
+        "isForSale": true,
+        "price": 250,
+        "userBasePriceInRobux": 250,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 10095844386,
+          "name": "sorynn22",
+          "deprecatedId": 10095844386
+        },
+        "displayName": "2x Bites",
+        "displayDescription": "Earn 2x amount of Bite points each time you bite on the yummers food 🫶",
+        "displayIconImageAssetId": 90960530743689,
+        "created": "2026-06-17T17:02:24.636Z",
+        "updated": "2026-11-13T17:30:18.545Z"
       },
       {
         "id": 1917914754,
