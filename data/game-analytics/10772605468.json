@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10772605468,
-  "checked_at": "2026-12-15T11:07:42Z",
+  "checked_at": "2026-12-15T13:01:42Z",
   "chart_entry": {
     "universe_id": 10772605468,
     "name": "My Gun Store [BETA]",
-    "playing": 3718,
+    "playing": 5062,
     "root_place_id": 125425582099552,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ee07a9bca41a4f455b1cb95528e2af2c/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 82
+    "rank_change": -2,
+    "rank": 84
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10772605468,
+    "rootPlaceId": 125425582099552,
+    "name": "My Gun Store [BETA]",
+    "description": "Build, paint and sell toy guns in your own store!\n\n🔧 Build toy guns from parts\n🔭 Add attachments like scopes and grips\n🎨 Paint them in cool colours\n💰 Sell them to customers for cash\n🏪 Upgrade your store and unlock new guns\n\nHow big can your gun store grow?\n\nAll guns are toy foam blasters.\n\nEarly access - expect bugs",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 35823574,
+      "name": "Klimsin Entertainment",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": true,
+    "copyingAllowed": false,
+    "playing": 5090,
+    "visits": 4769075,
+    "maxPlayers": 6,
+    "created": "2026-10-23T18:55:15.975Z",
+    "updated": "2026-12-15T11:44:57.09Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Tycoon",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 46957,
+    "canonicalUrlPath": "/games/125425582099552/My-Gun-Store",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10772605468,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-ee07a9bca41a4f455b1cb95528e2af2c/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-23T18:55:15.975Z",
-      "updated": "2026-12-13T20:26:19.916Z",
-      "playing": 3801,
-      "visits": 4743448,
-      "favorites": 46750,
-      "likes": 28656,
-      "dislikes": 775,
+      "updated": "2026-12-15T11:44:57.09Z",
+      "playing": 5142,
+      "visits": 4770179,
+      "favorites": 46964,
+      "likes": 28795,
+      "dislikes": 780,
       "likeRatio": 97.4,
       "peak": 11062,
       "peakAt": 1797087600,
@@ -44,7 +84,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5040,
+        "avgPlaying": 4971,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +105,6 @@
         }
       },
       "spark": [
-        4716,
-        5253,
-        5690,
-        6011,
         6258,
         6211,
         6364,
@@ -112,12 +148,23 @@
         3458,
         3487,
         3611,
-        3720
+        3720,
+        3936,
+        4454,
+        4751,
+        5142
       ],
       "url": "https://www.roblox.com/games/125425582099552",
-      "change1h": 6.7,
-      "change24h": -19.1,
+      "change1h": 15.4,
+      "change24h": -14.5,
       "updates": [
+        {
+          "ts": 1797336000,
+          "playing": 4454,
+          "before": 3639,
+          "after": 4847,
+          "pct": 33.2
+        },
         {
           "ts": 1797190200,
           "playing": 7482,
@@ -180,13 +227,6 @@
           "before": 7824,
           "after": 6556,
           "pct": -16.2
-        },
-        {
-          "ts": 1797021900,
-          "playing": 8020,
-          "before": 8694,
-          "after": 7824,
-          "pct": -10
         }
       ]
     }
