@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777195569,
-  "checked_at": "2026-12-15T15:11:34Z",
+  "checked_at": "2026-12-15T17:02:18Z",
   "chart_entry": {
     "universe_id": 10777195569,
     "name": "Ink. [HORROR🎄]",
-    "playing": 3470,
+    "playing": 3634,
     "root_place_id": 102560655645041,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-13851ac338f406182a5b8cf9d472f046/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 56
+    "rank_change": -1,
+    "rank": 57
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 30,
       "created": "2026-11-16T20:39:57.086Z",
       "updated": "2026-12-14T22:59:18.008Z",
-      "playing": 3457,
-      "visits": 2338687,
-      "favorites": 32367,
-      "likes": 1873,
-      "dislikes": 341,
-      "likeRatio": 84.6,
+      "playing": 3613,
+      "visits": 2379507,
+      "favorites": 32770,
+      "likes": 1890,
+      "dislikes": 350,
+      "likeRatio": 84.4,
       "peak": 5118,
       "peakAt": 1797191100,
       "trackedSince": 1796558306,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 3238,
+        "avgPlaying": 3223,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        3366,
-        3711,
-        3896,
-        4136,
         4372,
         4230,
         4534,
@@ -112,11 +108,15 @@
         2813,
         3077,
         3428,
-        3430
+        3430,
+        3464,
+        3555,
+        3627,
+        3669
       ],
       "url": "https://www.roblox.com/games/102560655645041",
-      "change1h": 4.9,
-      "change24h": -2.5,
+      "change1h": 1.6,
+      "change24h": -12.6,
       "updates": [
         {
           "ts": 1797290100,
@@ -179,27 +179,6 @@
   },
   "passes": [
     {
-      "id": 2101919113,
-      "productId": 3736244609,
-      "name": "Mouse Detector",
-      "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 754250198,
-        "name": "RnchStudios",
-        "deprecatedId": 11958549732
-      },
-      "displayName": "Mouse Detector",
-      "displayDescription": "Tells you when he's close, or coming.",
-      "displayIconImageAssetId": 78674781326556,
-      "created": "2026-11-25T21:21:40.366Z",
-      "updated": "2026-12-09T20:39:38.788Z"
-    },
-    {
       "id": 2110968029,
       "productId": 3740107967,
       "name": "All Passes Bundle",
@@ -219,6 +198,27 @@
       "displayIconImageAssetId": 140016965191299,
       "created": "2026-12-05T12:20:43.52Z",
       "updated": "2026-12-09T20:39:55.458Z"
+    },
+    {
+      "id": 2101919113,
+      "productId": 3736244609,
+      "name": "Mouse Detector",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 754250198,
+        "name": "RnchStudios",
+        "deprecatedId": 11958549732
+      },
+      "displayName": "Mouse Detector",
+      "displayDescription": "Tells you when he's close, or coming.",
+      "displayIconImageAssetId": 78674781326556,
+      "created": "2026-11-25T21:21:40.366Z",
+      "updated": "2026-12-09T20:39:38.788Z"
     },
     {
       "id": 2120794685,
@@ -284,27 +284,6 @@
       "updated": "2026-12-09T20:39:38.095Z"
     },
     {
-      "id": 2108861902,
-      "productId": 3739110271,
-      "name": "Shove players",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 754250198,
-        "name": "RnchStudios",
-        "deprecatedId": 11958549732
-      },
-      "displayName": "Shove players",
-      "displayDescription": "Shove other players. ",
-      "displayIconImageAssetId": 131325836684134,
-      "created": "2026-12-03T15:48:02.764Z",
-      "updated": "2026-12-09T20:39:46.091Z"
-    },
-    {
       "id": 2102315026,
       "productId": 3736246628,
       "name": "Infinite Sprint",
@@ -324,6 +303,27 @@
       "displayIconImageAssetId": 91205085689219,
       "created": "2026-11-25T21:27:42.125Z",
       "updated": "2026-12-09T20:39:28.554Z"
+    },
+    {
+      "id": 2108861902,
+      "productId": 3739110271,
+      "name": "Shove players",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 754250198,
+        "name": "RnchStudios",
+        "deprecatedId": 11958549732
+      },
+      "displayName": "Shove players",
+      "displayDescription": "Shove other players. ",
+      "displayIconImageAssetId": 131325836684134,
+      "created": "2026-12-03T15:48:02.764Z",
+      "updated": "2026-12-09T20:39:46.091Z"
     },
     {
       "id": 2099711875,
@@ -393,27 +393,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2101919113,
-        "productId": 3736244609,
-        "name": "Mouse Detector",
-        "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 754250198,
-          "name": "RnchStudios",
-          "deprecatedId": 11958549732
-        },
-        "displayName": "Mouse Detector",
-        "displayDescription": "Tells you when he's close, or coming.",
-        "displayIconImageAssetId": 78674781326556,
-        "created": "2026-11-25T21:21:40.366Z",
-        "updated": "2026-12-09T20:39:38.788Z"
-      },
-      {
         "id": 2110968029,
         "productId": 3740107967,
         "name": "All Passes Bundle",
@@ -433,6 +412,27 @@
         "displayIconImageAssetId": 140016965191299,
         "created": "2026-12-05T12:20:43.52Z",
         "updated": "2026-12-09T20:39:55.458Z"
+      },
+      {
+        "id": 2101919113,
+        "productId": 3736244609,
+        "name": "Mouse Detector",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 754250198,
+          "name": "RnchStudios",
+          "deprecatedId": 11958549732
+        },
+        "displayName": "Mouse Detector",
+        "displayDescription": "Tells you when he's close, or coming.",
+        "displayIconImageAssetId": 78674781326556,
+        "created": "2026-11-25T21:21:40.366Z",
+        "updated": "2026-12-09T20:39:38.788Z"
       },
       {
         "id": 2120794685,
@@ -498,27 +498,6 @@
         "updated": "2026-12-09T20:39:38.095Z"
       },
       {
-        "id": 2108861902,
-        "productId": 3739110271,
-        "name": "Shove players",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 754250198,
-          "name": "RnchStudios",
-          "deprecatedId": 11958549732
-        },
-        "displayName": "Shove players",
-        "displayDescription": "Shove other players. ",
-        "displayIconImageAssetId": 131325836684134,
-        "created": "2026-12-03T15:48:02.764Z",
-        "updated": "2026-12-09T20:39:46.091Z"
-      },
-      {
         "id": 2102315026,
         "productId": 3736246628,
         "name": "Infinite Sprint",
@@ -538,6 +517,27 @@
         "displayIconImageAssetId": 91205085689219,
         "created": "2026-11-25T21:27:42.125Z",
         "updated": "2026-12-09T20:39:28.554Z"
+      },
+      {
+        "id": 2108861902,
+        "productId": 3739110271,
+        "name": "Shove players",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 754250198,
+          "name": "RnchStudios",
+          "deprecatedId": 11958549732
+        },
+        "displayName": "Shove players",
+        "displayDescription": "Shove other players. ",
+        "displayIconImageAssetId": 131325836684134,
+        "created": "2026-12-03T15:48:02.764Z",
+        "updated": "2026-12-09T20:39:46.091Z"
       },
       {
         "id": 2099711875,

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10771508240,
-  "checked_at": "2026-12-15T15:10:39Z",
+  "checked_at": "2026-12-15T17:01:11Z",
   "chart_entry": {
     "universe_id": 10771508240,
     "name": "[DAY 15 🎁] Simple Drift",
-    "playing": 5267,
+    "playing": 5670,
     "root_place_id": 72708474319092,
-    "creator": "",
-    "visits": null,
+    "creator": "Drift and Have Fun!",
+    "visits": 16240044,
     "icon_url": "https://tr.rbxcdn.com/180DAY-251b489b527f800c30ed88db52ebc3e2/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 43
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-251b489b527f800c30ed88db52ebc3e2/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-10-17T14:39:29.752Z",
-      "updated": "2026-12-15T15:06:55.289Z",
-      "playing": 5259,
-      "visits": 16175333,
-      "favorites": 508998,
-      "likes": 12670,
-      "dislikes": 1877,
+      "updated": "2026-12-15T16:57:44.584Z",
+      "playing": 5580,
+      "visits": 16241483,
+      "favorites": 514304,
+      "likes": 12720,
+      "dislikes": 1883,
       "likeRatio": 87.1,
       "peak": 9639,
       "peakAt": 1797091200,
@@ -44,7 +44,7 @@
         "lowUsd": 19628,
         "highUsd": 52342,
         "monthlyRobux": 8608886,
-        "avgPlaying": 3596,
+        "avgPlaying": 3566,
         "basis": "Top Earning chart",
         "earningRank": 365,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        5716,
-        5865,
-        5903,
-        6101,
         5952,
         5932,
         5908,
@@ -110,18 +106,29 @@
         4652,
         4877,
         5034,
-        5370
+        5370,
+        5381,
+        5537,
+        5581,
+        5580
       ],
       "url": "https://www.roblox.com/games/72708474319092",
-      "change1h": 4.6,
-      "change24h": -5.3,
+      "change1h": 0.8,
+      "change24h": -8.5,
       "updates": [
+        {
+          "ts": 1797353100,
+          "playing": 5548,
+          "before": 5240,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797341400,
           "playing": 4652,
           "before": 3870,
-          "after": 5067,
-          "pct": 30.9
+          "after": 5240,
+          "pct": 35.4
         },
         {
           "ts": 1797310800,
@@ -178,13 +185,6 @@
           "before": 3510,
           "after": 3172,
           "pct": -9.6
-        },
-        {
-          "ts": 1797198300,
-          "playing": 4393,
-          "before": 6552,
-          "after": 3510,
-          "pct": -46.4
         }
       ]
     }
@@ -233,27 +233,6 @@
       "updated": "2026-11-30T00:00:02.915Z"
     },
     {
-      "id": 2064303730,
-      "productId": 3727243083,
-      "name": "Style Pack",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 73856425,
-        "name": "Drift and Have Fun!",
-        "deprecatedId": 11746031100
-      },
-      "displayName": "Style Pack",
-      "displayDescription": "Every tire smoke, exhaust flame and headlight color, every flame style, all underglow modes, Jet Burner flames, Rainbow and Two-Tone smoke, horn sounds and your own plate. On every car you own, forever.",
-      "displayIconImageAssetId": 125503777810478,
-      "created": "2026-11-02T14:52:39.124Z",
-      "updated": "2026-12-13T19:19:20.176Z"
-    },
-    {
       "id": 2064840589,
       "productId": 3727243098,
       "name": "Exhaust Flame Color",
@@ -273,6 +252,27 @@
       "displayIconImageAssetId": 91800162781705,
       "created": "2026-11-02T14:52:39.598Z",
       "updated": "2026-11-30T00:00:03.509Z"
+    },
+    {
+      "id": 2064303730,
+      "productId": 3727243083,
+      "name": "Style Pack",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 73856425,
+        "name": "Drift and Have Fun!",
+        "deprecatedId": 11746031100
+      },
+      "displayName": "Style Pack",
+      "displayDescription": "Every tire smoke, exhaust flame and headlight color, every flame style, all underglow modes, Jet Burner flames, Rainbow and Two-Tone smoke, horn sounds and your own plate. On every car you own, forever.",
+      "displayIconImageAssetId": 125503777810478,
+      "created": "2026-11-02T14:52:39.124Z",
+      "updated": "2026-12-13T19:19:20.176Z"
     },
     {
       "id": 2064832551,
@@ -462,6 +462,27 @@
       "displayIconImageAssetId": 111815454969318,
       "created": "2026-12-09T14:32:12.436Z",
       "updated": "2026-12-09T14:57:07.103Z"
+    },
+    {
+      "id": 2123944534,
+      "productId": 3746317490,
+      "name": "Red Carpet",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 73856425,
+        "name": "Drift and Have Fun!",
+        "deprecatedId": 11746031100
+      },
+      "displayName": "Red Carpet",
+      "displayDescription": "Step out of your car in Simple Drift and a red carpet rolls out with camera flashes popping around you, for good. Everyone nearby sees it. Turn it off in Settings.",
+      "displayIconImageAssetId": 114173594796579,
+      "created": "2026-12-15T15:37:53.959Z",
+      "updated": "2026-12-15T15:48:06.289Z"
     },
     {
       "id": 2120802369,
@@ -720,27 +741,6 @@
         "updated": "2026-11-30T00:00:02.915Z"
       },
       {
-        "id": 2064303730,
-        "productId": 3727243083,
-        "name": "Style Pack",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 73856425,
-          "name": "Drift and Have Fun!",
-          "deprecatedId": 11746031100
-        },
-        "displayName": "Style Pack",
-        "displayDescription": "Every tire smoke, exhaust flame and headlight color, every flame style, all underglow modes, Jet Burner flames, Rainbow and Two-Tone smoke, horn sounds and your own plate. On every car you own, forever.",
-        "displayIconImageAssetId": 125503777810478,
-        "created": "2026-11-02T14:52:39.124Z",
-        "updated": "2026-12-13T19:19:20.176Z"
-      },
-      {
         "id": 2064840589,
         "productId": 3727243098,
         "name": "Exhaust Flame Color",
@@ -760,6 +760,27 @@
         "displayIconImageAssetId": 91800162781705,
         "created": "2026-11-02T14:52:39.598Z",
         "updated": "2026-11-30T00:00:03.509Z"
+      },
+      {
+        "id": 2064303730,
+        "productId": 3727243083,
+        "name": "Style Pack",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 73856425,
+          "name": "Drift and Have Fun!",
+          "deprecatedId": 11746031100
+        },
+        "displayName": "Style Pack",
+        "displayDescription": "Every tire smoke, exhaust flame and headlight color, every flame style, all underglow modes, Jet Burner flames, Rainbow and Two-Tone smoke, horn sounds and your own plate. On every car you own, forever.",
+        "displayIconImageAssetId": 125503777810478,
+        "created": "2026-11-02T14:52:39.124Z",
+        "updated": "2026-12-13T19:19:20.176Z"
       },
       {
         "id": 2064832551,
@@ -949,6 +970,27 @@
         "displayIconImageAssetId": 111815454969318,
         "created": "2026-12-09T14:32:12.436Z",
         "updated": "2026-12-09T14:57:07.103Z"
+      },
+      {
+        "id": 2123944534,
+        "productId": 3746317490,
+        "name": "Red Carpet",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 73856425,
+          "name": "Drift and Have Fun!",
+          "deprecatedId": 11746031100
+        },
+        "displayName": "Red Carpet",
+        "displayDescription": "Step out of your car in Simple Drift and a red carpet rolls out with camera flashes popping around you, for good. Everyone nearby sees it. Turn it off in Settings.",
+        "displayIconImageAssetId": 114173594796579,
+        "created": "2026-12-15T15:37:53.959Z",
+        "updated": "2026-12-15T15:48:06.289Z"
       },
       {
         "id": 2120802369,

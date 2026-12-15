@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774189829,
-  "checked_at": "2026-12-15T15:11:51Z",
+  "checked_at": "2026-12-15T17:02:40Z",
   "chart_entry": {
     "universe_id": 10774189829,
     "name": "Football Superstar",
-    "playing": 7443,
+    "playing": 7435,
     "root_place_id": 138761000050894,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 8,
       "created": "2026-11-01T14:08:32.434Z",
       "updated": "2026-12-14T21:47:40.194Z",
-      "playing": 7429,
-      "visits": 3053323,
-      "favorites": 85093,
-      "likes": 33700,
-      "dislikes": 1979,
+      "playing": 7436,
+      "visits": 3089283,
+      "favorites": 86134,
+      "likes": 34151,
+      "dislikes": 2002,
       "likeRatio": 94.5,
       "peak": 7548,
       "peakAt": 1797346800,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5485,
+        "avgPlaying": 5810,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        5897,
-        5889,
-        5943,
-        5875,
         5395,
         5534,
         5446,
@@ -112,11 +108,15 @@
         6711,
         7001,
         7371,
-        7548
+        7548,
+        7385,
+        7423,
+        7416,
+        7432
       ],
       "url": "https://www.roblox.com/games/138761000050894",
-      "change1h": 3.1,
-      "change24h": 12.4,
+      "change1h": 0.2,
+      "change24h": null,
       "updates": [
         {
           "ts": 1797285600,
@@ -298,27 +298,6 @@
       "updated": "2026-12-04T21:40:53.872Z"
     },
     {
-      "id": 2085026273,
-      "productId": 3730711474,
-      "name": "Calendar Sim",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 921303029,
-        "name": "Best Breads Games",
-        "deprecatedId": 11724850310
-      },
-      "displayName": "Calendar Sim",
-      "displayDescription": "Allows you to pick any date in the calendar and the game will simulate all days and matches prior to the day you've chosen. Stops for transfer offers and important decisions.",
-      "displayIconImageAssetId": 140237082084709,
-      "created": "2026-11-12T20:38:15.988Z",
-      "updated": "2026-11-24T15:11:36.165Z"
-    },
-    {
       "id": 2117250980,
       "productId": 3742524907,
       "name": "Legend Locker",
@@ -340,12 +319,12 @@
       "updated": "2026-12-10T15:03:42.599Z"
     },
     {
-      "id": 2099980944,
-      "productId": 3735742405,
-      "name": "Pro Coach",
+      "id": 2085026273,
+      "productId": 3730711474,
+      "name": "Calendar Sim",
       "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -354,11 +333,11 @@
         "name": "Best Breads Games",
         "deprecatedId": 11724850310
       },
-      "displayName": "Pro Coach",
-      "displayDescription": "Grants +50% skill XP",
-      "displayIconImageAssetId": 126391608300965,
-      "created": "2026-11-24T15:30:15.696Z",
-      "updated": "2026-11-24T15:31:09.147Z"
+      "displayName": "Calendar Sim",
+      "displayDescription": "Allows you to pick any date in the calendar and the game will simulate all days and matches prior to the day you've chosen. Stops for transfer offers and important decisions.",
+      "displayIconImageAssetId": 140237082084709,
+      "created": "2026-11-12T20:38:15.988Z",
+      "updated": "2026-11-24T15:11:36.165Z"
     },
     {
       "id": 2117676904,
@@ -380,6 +359,27 @@
       "displayIconImageAssetId": 138096887159122,
       "created": "2026-12-10T15:02:41.195Z",
       "updated": "2026-12-10T15:02:59.115Z"
+    },
+    {
+      "id": 2099980944,
+      "productId": 3735742405,
+      "name": "Pro Coach",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 921303029,
+        "name": "Best Breads Games",
+        "deprecatedId": 11724850310
+      },
+      "displayName": "Pro Coach",
+      "displayDescription": "Grants +50% skill XP",
+      "displayIconImageAssetId": 126391608300965,
+      "created": "2026-11-24T15:30:15.696Z",
+      "updated": "2026-11-24T15:31:09.147Z"
     },
     {
       "id": 2085878268,
@@ -445,27 +445,6 @@
       "updated": "2026-11-28T11:49:48.554Z"
     },
     {
-      "id": 2085206280,
-      "productId": 3730711162,
-      "name": "+3 Career Slots",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 921303029,
-        "name": "Best Breads Games",
-        "deprecatedId": 11724850310
-      },
-      "displayName": "+3 Career Slots",
-      "displayDescription": "Gives you additional three career slots.",
-      "displayIconImageAssetId": 122544448481846,
-      "created": "2026-11-12T20:36:57.86Z",
-      "updated": "2026-11-24T15:11:49.439Z"
-    },
-    {
       "id": 2098957239,
       "productId": 3736927347,
       "name": "All Celebrations",
@@ -485,6 +464,27 @@
       "displayIconImageAssetId": 102136219851239,
       "created": "2026-11-27T10:17:36.613Z",
       "updated": "2026-12-04T21:41:15.487Z"
+    },
+    {
+      "id": 2085206280,
+      "productId": 3730711162,
+      "name": "+3 Career Slots",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 921303029,
+        "name": "Best Breads Games",
+        "deprecatedId": 11724850310
+      },
+      "displayName": "+3 Career Slots",
+      "displayDescription": "Gives you additional three career slots.",
+      "displayIconImageAssetId": 122544448481846,
+      "created": "2026-11-12T20:36:57.86Z",
+      "updated": "2026-11-24T15:11:49.439Z"
     }
   ],
   "errors": [],
@@ -596,27 +596,6 @@
         "updated": "2026-12-04T21:40:53.872Z"
       },
       {
-        "id": 2085026273,
-        "productId": 3730711474,
-        "name": "Calendar Sim",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 921303029,
-          "name": "Best Breads Games",
-          "deprecatedId": 11724850310
-        },
-        "displayName": "Calendar Sim",
-        "displayDescription": "Allows you to pick any date in the calendar and the game will simulate all days and matches prior to the day you've chosen. Stops for transfer offers and important decisions.",
-        "displayIconImageAssetId": 140237082084709,
-        "created": "2026-11-12T20:38:15.988Z",
-        "updated": "2026-11-24T15:11:36.165Z"
-      },
-      {
         "id": 2117250980,
         "productId": 3742524907,
         "name": "Legend Locker",
@@ -638,12 +617,12 @@
         "updated": "2026-12-10T15:03:42.599Z"
       },
       {
-        "id": 2099980944,
-        "productId": 3735742405,
-        "name": "Pro Coach",
+        "id": 2085026273,
+        "productId": 3730711474,
+        "name": "Calendar Sim",
         "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -652,11 +631,11 @@
           "name": "Best Breads Games",
           "deprecatedId": 11724850310
         },
-        "displayName": "Pro Coach",
-        "displayDescription": "Grants +50% skill XP",
-        "displayIconImageAssetId": 126391608300965,
-        "created": "2026-11-24T15:30:15.696Z",
-        "updated": "2026-11-24T15:31:09.147Z"
+        "displayName": "Calendar Sim",
+        "displayDescription": "Allows you to pick any date in the calendar and the game will simulate all days and matches prior to the day you've chosen. Stops for transfer offers and important decisions.",
+        "displayIconImageAssetId": 140237082084709,
+        "created": "2026-11-12T20:38:15.988Z",
+        "updated": "2026-11-24T15:11:36.165Z"
       },
       {
         "id": 2117676904,
@@ -678,6 +657,27 @@
         "displayIconImageAssetId": 138096887159122,
         "created": "2026-12-10T15:02:41.195Z",
         "updated": "2026-12-10T15:02:59.115Z"
+      },
+      {
+        "id": 2099980944,
+        "productId": 3735742405,
+        "name": "Pro Coach",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 921303029,
+          "name": "Best Breads Games",
+          "deprecatedId": 11724850310
+        },
+        "displayName": "Pro Coach",
+        "displayDescription": "Grants +50% skill XP",
+        "displayIconImageAssetId": 126391608300965,
+        "created": "2026-11-24T15:30:15.696Z",
+        "updated": "2026-11-24T15:31:09.147Z"
       },
       {
         "id": 2085878268,
@@ -743,27 +743,6 @@
         "updated": "2026-11-28T11:49:48.554Z"
       },
       {
-        "id": 2085206280,
-        "productId": 3730711162,
-        "name": "+3 Career Slots",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 921303029,
-          "name": "Best Breads Games",
-          "deprecatedId": 11724850310
-        },
-        "displayName": "+3 Career Slots",
-        "displayDescription": "Gives you additional three career slots.",
-        "displayIconImageAssetId": 122544448481846,
-        "created": "2026-11-12T20:36:57.86Z",
-        "updated": "2026-11-24T15:11:49.439Z"
-      },
-      {
         "id": 2098957239,
         "productId": 3736927347,
         "name": "All Celebrations",
@@ -783,6 +762,27 @@
         "displayIconImageAssetId": 102136219851239,
         "created": "2026-11-27T10:17:36.613Z",
         "updated": "2026-12-04T21:41:15.487Z"
+      },
+      {
+        "id": 2085206280,
+        "productId": 3730711162,
+        "name": "+3 Career Slots",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 921303029,
+          "name": "Best Breads Games",
+          "deprecatedId": 11724850310
+        },
+        "displayName": "+3 Career Slots",
+        "displayDescription": "Gives you additional three career slots.",
+        "displayIconImageAssetId": 122544448481846,
+        "created": "2026-11-12T20:36:57.86Z",
+        "updated": "2026-11-24T15:11:49.439Z"
       }
     ],
     "nextPageToken": ""

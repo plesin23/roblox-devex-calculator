@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10774945867,
-  "checked_at": "2026-12-15T15:11:36Z",
+  "checked_at": "2026-12-15T17:02:22Z",
   "chart_entry": {
     "universe_id": 10774945867,
     "name": "[💧] Flood a House",
-    "playing": 16302,
+    "playing": 15230,
     "root_place_id": 137903283126131,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-40372c47a3d7570eb4c5d1871074221e/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 57
+    "rank_change": -2,
+    "rank": 59
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 16,
       "created": "2026-11-06T12:52:49.925Z",
       "updated": "2026-12-12T21:59:24.731Z",
-      "playing": 15836,
-      "visits": 24631744,
-      "favorites": 447863,
-      "likes": 51594,
-      "dislikes": 1931,
+      "playing": 15048,
+      "visits": 24800256,
+      "favorites": 451462,
+      "likes": 51800,
+      "dislikes": 1936,
       "likeRatio": 96.4,
       "peak": 38724,
       "peakAt": 1797086700,
@@ -44,7 +44,7 @@
         "lowUsd": 47146,
         "highUsd": 125723,
         "monthlyRobux": 20678136,
-        "avgPlaying": 14548,
+        "avgPlaying": 14198,
         "basis": "Top Earning chart",
         "earningRank": 163,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        18517,
-        19063,
-        18989,
-        19148,
         19171,
         18437,
         18195,
@@ -110,11 +106,15 @@
         18538,
         18583,
         17838,
-        16555
+        16555,
+        14846,
+        14561,
+        15241,
+        15259
       ],
       "url": "https://www.roblox.com/games/137903283126131",
-      "change1h": -11.6,
-      "change24h": -15.5,
+      "change1h": 3.3,
+      "change24h": -21.4,
       "updates": [
         {
           "ts": 1797112800,
@@ -317,27 +317,6 @@
       "updated": "2026-11-20T13:16:17.539Z"
     },
     {
-      "id": 2108225209,
-      "productId": 3738681137,
-      "name": "Instant Hatch",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4430841,
-        "name": "Broken Wand Studios",
-        "deprecatedId": 774552492
-      },
-      "displayName": "Instant Hatch",
-      "displayDescription": "Eggs instantly hatch",
-      "displayIconImageAssetId": 103940088115844,
-      "created": "2026-12-02T20:04:04.815Z",
-      "updated": "2026-12-08T18:45:38.26Z"
-    },
-    {
       "id": 2108938390,
       "productId": 3738681288,
       "name": "Lucky Eggs",
@@ -357,6 +336,27 @@
       "displayIconImageAssetId": 115866697659606,
       "created": "2026-12-02T20:04:28.512Z",
       "updated": "2026-12-08T18:45:42.674Z"
+    },
+    {
+      "id": 2108225209,
+      "productId": 3738681137,
+      "name": "Instant Hatch",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4430841,
+        "name": "Broken Wand Studios",
+        "deprecatedId": 774552492
+      },
+      "displayName": "Instant Hatch",
+      "displayDescription": "Eggs instantly hatch",
+      "displayIconImageAssetId": 103940088115844,
+      "created": "2026-12-02T20:04:04.815Z",
+      "updated": "2026-12-08T18:45:38.26Z"
     }
   ],
   "errors": [],
@@ -531,27 +531,6 @@
         "updated": "2026-11-20T13:16:17.539Z"
       },
       {
-        "id": 2108225209,
-        "productId": 3738681137,
-        "name": "Instant Hatch",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4430841,
-          "name": "Broken Wand Studios",
-          "deprecatedId": 774552492
-        },
-        "displayName": "Instant Hatch",
-        "displayDescription": "Eggs instantly hatch",
-        "displayIconImageAssetId": 103940088115844,
-        "created": "2026-12-02T20:04:04.815Z",
-        "updated": "2026-12-08T18:45:38.26Z"
-      },
-      {
         "id": 2108938390,
         "productId": 3738681288,
         "name": "Lucky Eggs",
@@ -571,6 +550,27 @@
         "displayIconImageAssetId": 115866697659606,
         "created": "2026-12-02T20:04:28.512Z",
         "updated": "2026-12-08T18:45:42.674Z"
+      },
+      {
+        "id": 2108225209,
+        "productId": 3738681137,
+        "name": "Instant Hatch",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4430841,
+          "name": "Broken Wand Studios",
+          "deprecatedId": 774552492
+        },
+        "displayName": "Instant Hatch",
+        "displayDescription": "Eggs instantly hatch",
+        "displayIconImageAssetId": 103940088115844,
+        "created": "2026-12-02T20:04:04.815Z",
+        "updated": "2026-12-08T18:45:38.26Z"
       }
     ],
     "nextPageToken": ""

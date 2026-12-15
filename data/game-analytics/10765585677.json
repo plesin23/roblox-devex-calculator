@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10765585677,
-  "checked_at": "2026-12-15T15:11:48Z",
+  "checked_at": "2026-12-15T17:02:45Z",
   "chart_entry": {
     "universe_id": 10765585677,
     "name": "[🧪] Make Anything!",
-    "playing": 7289,
+    "playing": 8361,
     "root_place_id": 98460615002477,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-22bc1bfc7c23b4b3502095885a764445/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 66
+    "rank_change": -4,
+    "rank": 70
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2026-09-07T18:06:44.986Z",
       "updated": "2026-12-15T01:03:10.223Z",
-      "playing": 7279,
-      "visits": 6239949,
-      "favorites": 29351,
-      "likes": 24494,
-      "dislikes": 956,
+      "playing": 8311,
+      "visits": 6332196,
+      "favorites": 29776,
+      "likes": 24725,
+      "dislikes": 969,
       "likeRatio": 96.2,
       "peak": 16034,
       "peakAt": 1797184800,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 6139,
+        "avgPlaying": 6226,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,10 +65,6 @@
         }
       },
       "spark": [
-        6336,
-        7206,
-        7581,
-        7355,
         7358,
         7547,
         7532,
@@ -112,11 +108,15 @@
         7450,
         7302,
         7168,
-        7450
+        7450,
+        7463,
+        8652,
+        8436,
+        8323
       ],
       "url": "https://www.roblox.com/games/98460615002477",
-      "change1h": 0.9,
-      "change24h": 14.3,
+      "change1h": -3.9,
+      "change24h": 13,
       "updates": [
         {
           "ts": 1797291900,
@@ -221,27 +221,6 @@
       "updated": "2026-12-10T10:30:44.406Z"
     },
     {
-      "id": 2098975923,
-      "productId": 3737347333,
-      "name": "Space Board",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 11636647369,
-        "name": "justsubway07",
-        "deprecatedId": 11636647369
-      },
-      "displayName": "Space Board",
-      "displayDescription": "A deep purple board with rockets, planets and aliens drifting behind your things. Forever.",
-      "displayIconImageAssetId": 71871205487448,
-      "created": "2026-11-28T17:22:47.014Z",
-      "updated": "2026-11-28T17:31:15.508Z"
-    },
-    {
       "id": 2099275900,
       "productId": 3737347325,
       "name": "Ocean Board",
@@ -261,6 +240,27 @@
       "displayIconImageAssetId": 105881406279274,
       "created": "2026-11-28T17:22:45.709Z",
       "updated": "2026-11-28T17:31:03.548Z"
+    },
+    {
+      "id": 2098975923,
+      "productId": 3737347333,
+      "name": "Space Board",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 11636647369,
+        "name": "justsubway07",
+        "deprecatedId": 11636647369
+      },
+      "displayName": "Space Board",
+      "displayDescription": "A deep purple board with rockets, planets and aliens drifting behind your things. Forever.",
+      "displayIconImageAssetId": 71871205487448,
+      "created": "2026-11-28T17:22:47.014Z",
+      "updated": "2026-11-28T17:31:15.508Z"
     },
     {
       "id": 2100043903,
@@ -603,27 +603,6 @@
         "updated": "2026-12-10T10:30:44.406Z"
       },
       {
-        "id": 2098975923,
-        "productId": 3737347333,
-        "name": "Space Board",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 11636647369,
-          "name": "justsubway07",
-          "deprecatedId": 11636647369
-        },
-        "displayName": "Space Board",
-        "displayDescription": "A deep purple board with rockets, planets and aliens drifting behind your things. Forever.",
-        "displayIconImageAssetId": 71871205487448,
-        "created": "2026-11-28T17:22:47.014Z",
-        "updated": "2026-11-28T17:31:15.508Z"
-      },
-      {
         "id": 2099275900,
         "productId": 3737347325,
         "name": "Ocean Board",
@@ -643,6 +622,27 @@
         "displayIconImageAssetId": 105881406279274,
         "created": "2026-11-28T17:22:45.709Z",
         "updated": "2026-11-28T17:31:03.548Z"
+      },
+      {
+        "id": 2098975923,
+        "productId": 3737347333,
+        "name": "Space Board",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 11636647369,
+          "name": "justsubway07",
+          "deprecatedId": 11636647369
+        },
+        "displayName": "Space Board",
+        "displayDescription": "A deep purple board with rockets, planets and aliens drifting behind your things. Forever.",
+        "displayIconImageAssetId": 71871205487448,
+        "created": "2026-11-28T17:22:47.014Z",
+        "updated": "2026-11-28T17:31:15.508Z"
       },
       {
         "id": 2100043903,

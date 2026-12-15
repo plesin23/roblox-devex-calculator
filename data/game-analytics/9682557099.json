@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 9682557099,
-  "checked_at": "2026-12-15T15:12:01Z",
+  "checked_at": "2026-12-15T17:02:59Z",
   "chart_entry": {
     "universe_id": 9682557099,
     "name": "Sanity [HORROR]",
-    "playing": 3316,
+    "playing": 3607,
     "root_place_id": 117117966311665,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f36a2a2b3a6fe42e1a2dfaa24e13e0a5/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 74
+    "rank_change": -3,
+    "rank": 77
   },
   "robloxGame": null,
   "secondary": {
@@ -30,36 +30,36 @@
       "maxPlayers": 30,
       "created": "2026-02-06T10:49:06.713Z",
       "updated": "2026-12-13T11:08:40.358Z",
-      "playing": 3292,
-      "visits": 1397658,
-      "favorites": 19418,
-      "likes": 4582,
-      "dislikes": 626,
+      "playing": 3540,
+      "visits": 1425330,
+      "favorites": 19664,
+      "likes": 4635,
+      "dislikes": 632,
       "likeRatio": 88,
       "peak": 4343,
       "peakAt": 1797188400,
       "trackedSince": 1797188400,
       "estRevenue": {
-        "monthlyUsd": 24104,
-        "lowUsd": 9642,
-        "highUsd": 60261,
-        "monthlyRobux": 6343271,
-        "avgPlaying": 2621,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 2688,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9642,
-            "robux": 2537308,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24104,
-            "robux": 6343271,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60261,
-            "robux": 15858177,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
@@ -106,10 +106,14 @@
         2515,
         2808,
         3097,
-        3227
+        3227,
+        3194,
+        3357,
+        3499,
+        3490
       ],
       "url": "https://www.roblox.com/games/117117966311665",
-      "change1h": 12.4,
+      "change1h": 5.5,
       "change24h": null,
       "updates": []
     }
@@ -200,27 +204,6 @@
       "updated": "2026-11-15T13:59:05.516Z"
     },
     {
-      "id": 1805076377,
-      "productId": 3579825385,
-      "name": "Extra Lives +5",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12851441,
-        "name": "Revertable",
-        "deprecatedId": 3047787782
-      },
-      "displayName": "Extra Lives +5",
-      "displayDescription": "This gamepass gives you a permanent +5 lives for all chapters.",
-      "displayIconImageAssetId": 81445876811111,
-      "created": "2026-04-22T16:29:32.15Z",
-      "updated": "2026-11-15T14:00:01.734Z"
-    },
-    {
       "id": 2121328586,
       "productId": 3744379363,
       "name": "Push Tool",
@@ -242,12 +225,12 @@
       "updated": "2026-12-13T11:46:56.373Z"
     },
     {
-      "id": 1804244393,
-      "productId": 3579826207,
-      "name": "Next Chapter Support",
+      "id": 1805076377,
+      "productId": 3579825385,
+      "name": "Extra Lives +5",
       "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -256,11 +239,11 @@
         "name": "Revertable",
         "deprecatedId": 3047787782
       },
-      "displayName": "Next Chapter Support",
-      "displayDescription": "Thank you for supporting our future chapters.",
-      "displayIconImageAssetId": 117178456406794,
-      "created": "2026-04-22T16:32:21.29Z",
-      "updated": "2026-10-29T08:15:01.597Z"
+      "displayName": "Extra Lives +5",
+      "displayDescription": "This gamepass gives you a permanent +5 lives for all chapters.",
+      "displayIconImageAssetId": 81445876811111,
+      "created": "2026-04-22T16:29:32.15Z",
+      "updated": "2026-11-15T14:00:01.734Z"
     },
     {
       "id": 2120620498,
@@ -282,6 +265,27 @@
       "displayIconImageAssetId": 113590910149146,
       "created": "2026-12-12T21:41:48.428Z",
       "updated": "2026-12-13T11:46:41.354Z"
+    },
+    {
+      "id": 1804244393,
+      "productId": 3579826207,
+      "name": "Next Chapter Support",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12851441,
+        "name": "Revertable",
+        "deprecatedId": 3047787782
+      },
+      "displayName": "Next Chapter Support",
+      "displayDescription": "Thank you for supporting our future chapters.",
+      "displayIconImageAssetId": 117178456406794,
+      "created": "2026-04-22T16:32:21.29Z",
+      "updated": "2026-10-29T08:15:01.597Z"
     },
     {
       "id": 2099489666,
@@ -393,27 +397,6 @@
         "updated": "2026-11-15T13:59:05.516Z"
       },
       {
-        "id": 1805076377,
-        "productId": 3579825385,
-        "name": "Extra Lives +5",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12851441,
-          "name": "Revertable",
-          "deprecatedId": 3047787782
-        },
-        "displayName": "Extra Lives +5",
-        "displayDescription": "This gamepass gives you a permanent +5 lives for all chapters.",
-        "displayIconImageAssetId": 81445876811111,
-        "created": "2026-04-22T16:29:32.15Z",
-        "updated": "2026-11-15T14:00:01.734Z"
-      },
-      {
         "id": 2121328586,
         "productId": 3744379363,
         "name": "Push Tool",
@@ -435,12 +418,12 @@
         "updated": "2026-12-13T11:46:56.373Z"
       },
       {
-        "id": 1804244393,
-        "productId": 3579826207,
-        "name": "Next Chapter Support",
+        "id": 1805076377,
+        "productId": 3579825385,
+        "name": "Extra Lives +5",
         "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -449,11 +432,11 @@
           "name": "Revertable",
           "deprecatedId": 3047787782
         },
-        "displayName": "Next Chapter Support",
-        "displayDescription": "Thank you for supporting our future chapters.",
-        "displayIconImageAssetId": 117178456406794,
-        "created": "2026-04-22T16:32:21.29Z",
-        "updated": "2026-10-29T08:15:01.597Z"
+        "displayName": "Extra Lives +5",
+        "displayDescription": "This gamepass gives you a permanent +5 lives for all chapters.",
+        "displayIconImageAssetId": 81445876811111,
+        "created": "2026-04-22T16:29:32.15Z",
+        "updated": "2026-11-15T14:00:01.734Z"
       },
       {
         "id": 2120620498,
@@ -475,6 +458,27 @@
         "displayIconImageAssetId": 113590910149146,
         "created": "2026-12-12T21:41:48.428Z",
         "updated": "2026-12-13T11:46:41.354Z"
+      },
+      {
+        "id": 1804244393,
+        "productId": 3579826207,
+        "name": "Next Chapter Support",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12851441,
+          "name": "Revertable",
+          "deprecatedId": 3047787782
+        },
+        "displayName": "Next Chapter Support",
+        "displayDescription": "Thank you for supporting our future chapters.",
+        "displayIconImageAssetId": 117178456406794,
+        "created": "2026-04-22T16:32:21.29Z",
+        "updated": "2026-10-29T08:15:01.597Z"
       },
       {
         "id": 2099489666,

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10780711325,
-  "checked_at": "2026-12-15T15:09:25Z",
+  "checked_at": "2026-12-15T16:59:39Z",
   "chart_entry": {
     "universe_id": 10780711325,
     "name": "Bike Engine [NEW]",
-    "playing": 18885,
+    "playing": 20855,
     "root_place_id": 127201779012941,
-    "creator": "",
-    "visits": null,
+    "creator": "BikeNG",
+    "visits": 9231445,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9983b5fb514a18f0c031e62b9e9d3504/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 20
+    "rank_change": 1,
+    "rank": 19
   },
   "robloxGame": null,
   "secondary": {
@@ -29,22 +29,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9983b5fb514a18f0c031e62b9e9d3504/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-12-03T09:45:52.842Z",
-      "updated": "2026-12-15T14:15:08.169Z",
-      "playing": 18910,
-      "visits": 8798997,
-      "favorites": 34331,
-      "likes": 2611,
-      "dislikes": 664,
+      "updated": "2026-12-15T16:58:07.045Z",
+      "playing": 20751,
+      "visits": 9239239,
+      "favorites": 36232,
+      "likes": 2771,
+      "dislikes": 707,
       "likeRatio": 79.7,
-      "peak": 19644,
-      "peakAt": 1797345000,
+      "peak": 20762,
+      "peakAt": 1797353100,
       "trackedSince": 1796733000,
       "estRevenue": {
         "monthlyUsd": 24456,
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 11896,
+        "avgPlaying": 12515,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,59 +65,66 @@
         }
       },
       "spark": [
-        11163,
-        12791,
-        13348,
-        13636,
-        13963,
-        14326,
-        14154,
-        14203,
-        13525,
-        13180,
-        12990,
-        12693,
-        12310,
-        12333,
-        12325,
-        12511,
-        12770,
-        14608,
-        14903,
-        13956,
-        13310,
-        13049,
-        12384,
-        11213,
-        10278,
-        9317,
-        8721,
-        7810,
-        7135,
+        13860,
+        14452,
+        14217,
+        14361,
+        13916,
+        13284,
+        13257,
+        12938,
+        12294,
+        12186,
+        12205,
+        12339,
+        12299,
+        13285,
+        14557,
+        14510,
+        13648,
+        13295,
+        12544,
+        11834,
+        10699,
+        9859,
+        8895,
+        8215,
+        7516,
         6857,
-        6355,
-        6209,
-        6081,
-        6044,
-        6105,
-        5834,
-        6102,
-        6375,
-        6992,
-        7584,
-        9630,
-        16335,
-        18155,
-        18685,
-        19307,
-        19545,
-        19644,
-        19254
+        6521,
+        6332,
+        6031,
+        6038,
+        6095,
+        5941,
+        5993,
+        6353,
+        6741,
+        7420,
+        7956,
+        12741,
+        17610,
+        18423,
+        18876,
+        19500,
+        19326,
+        19375,
+        19182,
+        19411,
+        19992,
+        20762
       ],
       "url": "https://www.roblox.com/games/127201779012941",
-      "change1h": -2.2,
-      "change24h": 85.9,
+      "change1h": 4,
+      "change24h": 52.2,
       "updates": [
+        {
+          "ts": 1797351300,
+          "playing": 19992,
+          "before": 19386,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797335100,
           "playing": 12741,
@@ -178,13 +185,6 @@
           "ts": 1797063300,
           "playing": 1883,
           "before": null,
-          "after": null,
-          "pct": null
-        },
-        {
-          "ts": 1796985900,
-          "playing": 1444,
-          "before": 1217,
           "after": null,
           "pct": null
         }
@@ -256,6 +256,48 @@
       "updated": "2026-12-07T11:30:51.516Z"
     },
     {
+      "id": 2122185744,
+      "productId": 3744056244,
+      "name": "Surge",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "Surge",
+      "displayDescription": "Unlock the Surge electric dirt bike. Snap into wheelies, carve tight turns and land big jumps. Equip it in your Garage.",
+      "displayIconImageAssetId": 73281581602936,
+      "created": "2026-12-12T14:09:47.882Z",
+      "updated": "2026-12-12T17:41:04.548Z"
+    },
+    {
+      "id": 2110869098,
+      "productId": 3740639043,
+      "name": "Infinite Rocket Booster",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "Infinite Rocket Booster",
+      "displayDescription": "Rocket thrust on any bike, even in the air, with no cooldown. Includes the Rocket Booster.",
+      "displayIconImageAssetId": 120098945003872,
+      "created": "2026-12-06T13:03:36.176Z",
+      "updated": "2026-12-07T11:30:34.593Z"
+    },
+    {
       "id": 2107315794,
       "productId": 3739722255,
       "name": "Mega Pack",
@@ -298,48 +340,6 @@
       "updated": "2026-12-06T23:21:41.404Z"
     },
     {
-      "id": 2110869098,
-      "productId": 3740639043,
-      "name": "Infinite Rocket Booster",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "Infinite Rocket Booster",
-      "displayDescription": "Rocket thrust on any bike, even in the air, with no cooldown. Includes the Rocket Booster.",
-      "displayIconImageAssetId": 120098945003872,
-      "created": "2026-12-06T13:03:36.176Z",
-      "updated": "2026-12-07T11:30:34.593Z"
-    },
-    {
-      "id": 2111139043,
-      "productId": 3740639039,
-      "name": "Infinite Nitro",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "Infinite Nitro",
-      "displayDescription": "Nitro on every bike with no cooldown. Includes Nitro.",
-      "displayIconImageAssetId": 107819073968859,
-      "created": "2026-12-06T13:03:34.834Z",
-      "updated": "2026-12-07T11:30:35.335Z"
-    },
-    {
       "id": 2120866013,
       "productId": 3744115545,
       "name": "Skyrift",
@@ -361,12 +361,12 @@
       "updated": "2026-12-12T17:42:25.586Z"
     },
     {
-      "id": 2122185744,
-      "productId": 3744056244,
-      "name": "Surge",
+      "id": 2111139043,
+      "productId": 3740639039,
+      "name": "Infinite Nitro",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -375,11 +375,11 @@
         "name": "BikeNG",
         "deprecatedId": 12108225517
       },
-      "displayName": "Surge",
-      "displayDescription": "Unlock the Surge electric dirt bike. Snap into wheelies, carve tight turns and land big jumps. Equip it in your Garage.",
-      "displayIconImageAssetId": 73281581602936,
-      "created": "2026-12-12T14:09:47.882Z",
-      "updated": "2026-12-12T17:41:04.548Z"
+      "displayName": "Infinite Nitro",
+      "displayDescription": "Nitro on every bike with no cooldown. Includes Nitro.",
+      "displayIconImageAssetId": 107819073968859,
+      "created": "2026-12-06T13:03:34.834Z",
+      "updated": "2026-12-07T11:30:35.335Z"
     },
     {
       "id": 2109458184,
@@ -424,27 +424,6 @@
       "updated": "2026-12-06T23:21:33.834Z"
     },
     {
-      "id": 2107785187,
-      "productId": 3740640630,
-      "name": "Replay Speeds",
-      "isForSale": true,
-      "price": 5,
-      "userBasePriceInRobux": 5,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "Replay Speeds",
-      "displayDescription": "Slow motion and fast forward in replays: 0.1x, 0.25x, 0.5x and 2x.",
-      "displayIconImageAssetId": 113820169535912,
-      "created": "2026-12-06T13:09:29.184Z",
-      "updated": "2026-12-06T23:21:40.085Z"
-    },
-    {
       "id": 2118422701,
       "productId": 3743347998,
       "name": "Vantex R7 Sol",
@@ -464,6 +443,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-11T19:27:37.795Z",
       "updated": "2026-12-12T14:09:33.427Z"
+    },
+    {
+      "id": 2107785187,
+      "productId": 3740640630,
+      "name": "Replay Speeds",
+      "isForSale": true,
+      "price": 5,
+      "userBasePriceInRobux": 5,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "Replay Speeds",
+      "displayDescription": "Slow motion and fast forward in replays: 0.1x, 0.25x, 0.5x and 2x.",
+      "displayIconImageAssetId": 113820169535912,
+      "created": "2026-12-06T13:09:29.184Z",
+      "updated": "2026-12-06T23:21:40.085Z"
     },
     {
       "id": 2111499019,
@@ -487,6 +487,27 @@
       "updated": "2026-12-06T23:21:38.212Z"
     },
     {
+      "id": 2109008311,
+      "productId": 3740640597,
+      "name": "Underglow",
+      "isForSale": true,
+      "price": 25,
+      "userBasePriceInRobux": 25,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "Underglow",
+      "displayDescription": "Neon underglow on every bike, in any colour.",
+      "displayIconImageAssetId": 136911706725731,
+      "created": "2026-12-06T13:09:22.34Z",
+      "updated": "2026-12-06T23:21:36.414Z"
+    },
+    {
       "id": 2111487083,
       "productId": 3740639063,
       "name": "2x Cash",
@@ -508,12 +529,12 @@
       "updated": "2026-12-06T23:21:34.476Z"
     },
     {
-      "id": 2109008311,
-      "productId": 3740640597,
-      "name": "Underglow",
+      "id": 2117450597,
+      "productId": 3743348001,
+      "name": "VANTEX R7 Rage Helmet",
       "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -522,11 +543,11 @@
         "name": "BikeNG",
         "deprecatedId": 12108225517
       },
-      "displayName": "Underglow",
-      "displayDescription": "Neon underglow on every bike, in any colour.",
-      "displayIconImageAssetId": 136911706725731,
-      "created": "2026-12-06T13:09:22.34Z",
-      "updated": "2026-12-06T23:21:36.414Z"
+      "displayName": "VANTEX R7 Rage Helmet",
+      "displayDescription": "Unlocks the animated VANTEX R7 Rage helmet with glowing red eyes. Equip it in Garage > Gear.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-11T19:27:38.235Z",
+      "updated": "2026-12-11T19:27:38.235Z"
     },
     {
       "id": 2110693177,
@@ -571,12 +592,12 @@
       "updated": "2026-12-06T23:20:44.595Z"
     },
     {
-      "id": 2117450597,
-      "productId": 3743348001,
-      "name": "VANTEX R7 Rage Helmet",
+      "id": 2111237072,
+      "productId": 3740640604,
+      "name": "Tyre Smoke Colours",
       "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
+      "price": 25,
+      "userBasePriceInRobux": 25,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -585,11 +606,11 @@
         "name": "BikeNG",
         "deprecatedId": 12108225517
       },
-      "displayName": "VANTEX R7 Rage Helmet",
-      "displayDescription": "Unlocks the animated VANTEX R7 Rage helmet with glowing red eyes. Equip it in Garage > Gear.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-11T19:27:38.235Z",
-      "updated": "2026-12-11T19:27:38.235Z"
+      "displayName": "Tyre Smoke Colours",
+      "displayDescription": "Pick the colour of your tyre smoke.",
+      "displayIconImageAssetId": 117281495705606,
+      "created": "2026-12-06T13:09:23.792Z",
+      "updated": "2026-12-06T23:21:36.994Z"
     },
     {
       "id": 2108960372,
@@ -611,27 +632,6 @@
       "displayIconImageAssetId": 83066975174241,
       "created": "2026-12-06T13:09:21.086Z",
       "updated": "2026-12-06T23:21:35.795Z"
-    },
-    {
-      "id": 2111237072,
-      "productId": 3740640604,
-      "name": "Tyre Smoke Colours",
-      "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "Tyre Smoke Colours",
-      "displayDescription": "Pick the colour of your tyre smoke.",
-      "displayIconImageAssetId": 117281495705606,
-      "created": "2026-12-06T13:09:23.792Z",
-      "updated": "2026-12-06T23:21:36.994Z"
     },
     {
       "id": 2110567487,
@@ -806,6 +806,48 @@
         "updated": "2026-12-07T11:30:51.516Z"
       },
       {
+        "id": 2122185744,
+        "productId": 3744056244,
+        "name": "Surge",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "Surge",
+        "displayDescription": "Unlock the Surge electric dirt bike. Snap into wheelies, carve tight turns and land big jumps. Equip it in your Garage.",
+        "displayIconImageAssetId": 73281581602936,
+        "created": "2026-12-12T14:09:47.882Z",
+        "updated": "2026-12-12T17:41:04.548Z"
+      },
+      {
+        "id": 2110869098,
+        "productId": 3740639043,
+        "name": "Infinite Rocket Booster",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "Infinite Rocket Booster",
+        "displayDescription": "Rocket thrust on any bike, even in the air, with no cooldown. Includes the Rocket Booster.",
+        "displayIconImageAssetId": 120098945003872,
+        "created": "2026-12-06T13:03:36.176Z",
+        "updated": "2026-12-07T11:30:34.593Z"
+      },
+      {
         "id": 2107315794,
         "productId": 3739722255,
         "name": "Mega Pack",
@@ -848,48 +890,6 @@
         "updated": "2026-12-06T23:21:41.404Z"
       },
       {
-        "id": 2110869098,
-        "productId": 3740639043,
-        "name": "Infinite Rocket Booster",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "Infinite Rocket Booster",
-        "displayDescription": "Rocket thrust on any bike, even in the air, with no cooldown. Includes the Rocket Booster.",
-        "displayIconImageAssetId": 120098945003872,
-        "created": "2026-12-06T13:03:36.176Z",
-        "updated": "2026-12-07T11:30:34.593Z"
-      },
-      {
-        "id": 2111139043,
-        "productId": 3740639039,
-        "name": "Infinite Nitro",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "Infinite Nitro",
-        "displayDescription": "Nitro on every bike with no cooldown. Includes Nitro.",
-        "displayIconImageAssetId": 107819073968859,
-        "created": "2026-12-06T13:03:34.834Z",
-        "updated": "2026-12-07T11:30:35.335Z"
-      },
-      {
         "id": 2120866013,
         "productId": 3744115545,
         "name": "Skyrift",
@@ -911,12 +911,12 @@
         "updated": "2026-12-12T17:42:25.586Z"
       },
       {
-        "id": 2122185744,
-        "productId": 3744056244,
-        "name": "Surge",
+        "id": 2111139043,
+        "productId": 3740639039,
+        "name": "Infinite Nitro",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -925,11 +925,11 @@
           "name": "BikeNG",
           "deprecatedId": 12108225517
         },
-        "displayName": "Surge",
-        "displayDescription": "Unlock the Surge electric dirt bike. Snap into wheelies, carve tight turns and land big jumps. Equip it in your Garage.",
-        "displayIconImageAssetId": 73281581602936,
-        "created": "2026-12-12T14:09:47.882Z",
-        "updated": "2026-12-12T17:41:04.548Z"
+        "displayName": "Infinite Nitro",
+        "displayDescription": "Nitro on every bike with no cooldown. Includes Nitro.",
+        "displayIconImageAssetId": 107819073968859,
+        "created": "2026-12-06T13:03:34.834Z",
+        "updated": "2026-12-07T11:30:35.335Z"
       },
       {
         "id": 2109458184,
@@ -974,27 +974,6 @@
         "updated": "2026-12-06T23:21:33.834Z"
       },
       {
-        "id": 2107785187,
-        "productId": 3740640630,
-        "name": "Replay Speeds",
-        "isForSale": true,
-        "price": 5,
-        "userBasePriceInRobux": 5,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "Replay Speeds",
-        "displayDescription": "Slow motion and fast forward in replays: 0.1x, 0.25x, 0.5x and 2x.",
-        "displayIconImageAssetId": 113820169535912,
-        "created": "2026-12-06T13:09:29.184Z",
-        "updated": "2026-12-06T23:21:40.085Z"
-      },
-      {
         "id": 2118422701,
         "productId": 3743347998,
         "name": "Vantex R7 Sol",
@@ -1014,6 +993,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-11T19:27:37.795Z",
         "updated": "2026-12-12T14:09:33.427Z"
+      },
+      {
+        "id": 2107785187,
+        "productId": 3740640630,
+        "name": "Replay Speeds",
+        "isForSale": true,
+        "price": 5,
+        "userBasePriceInRobux": 5,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "Replay Speeds",
+        "displayDescription": "Slow motion and fast forward in replays: 0.1x, 0.25x, 0.5x and 2x.",
+        "displayIconImageAssetId": 113820169535912,
+        "created": "2026-12-06T13:09:29.184Z",
+        "updated": "2026-12-06T23:21:40.085Z"
       },
       {
         "id": 2111499019,
@@ -1037,6 +1037,27 @@
         "updated": "2026-12-06T23:21:38.212Z"
       },
       {
+        "id": 2109008311,
+        "productId": 3740640597,
+        "name": "Underglow",
+        "isForSale": true,
+        "price": 25,
+        "userBasePriceInRobux": 25,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "Underglow",
+        "displayDescription": "Neon underglow on every bike, in any colour.",
+        "displayIconImageAssetId": 136911706725731,
+        "created": "2026-12-06T13:09:22.34Z",
+        "updated": "2026-12-06T23:21:36.414Z"
+      },
+      {
         "id": 2111487083,
         "productId": 3740639063,
         "name": "2x Cash",
@@ -1058,12 +1079,12 @@
         "updated": "2026-12-06T23:21:34.476Z"
       },
       {
-        "id": 2109008311,
-        "productId": 3740640597,
-        "name": "Underglow",
+        "id": 2117450597,
+        "productId": 3743348001,
+        "name": "VANTEX R7 Rage Helmet",
         "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1072,11 +1093,11 @@
           "name": "BikeNG",
           "deprecatedId": 12108225517
         },
-        "displayName": "Underglow",
-        "displayDescription": "Neon underglow on every bike, in any colour.",
-        "displayIconImageAssetId": 136911706725731,
-        "created": "2026-12-06T13:09:22.34Z",
-        "updated": "2026-12-06T23:21:36.414Z"
+        "displayName": "VANTEX R7 Rage Helmet",
+        "displayDescription": "Unlocks the animated VANTEX R7 Rage helmet with glowing red eyes. Equip it in Garage > Gear.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-11T19:27:38.235Z",
+        "updated": "2026-12-11T19:27:38.235Z"
       },
       {
         "id": 2110693177,
@@ -1121,12 +1142,12 @@
         "updated": "2026-12-06T23:20:44.595Z"
       },
       {
-        "id": 2117450597,
-        "productId": 3743348001,
-        "name": "VANTEX R7 Rage Helmet",
+        "id": 2111237072,
+        "productId": 3740640604,
+        "name": "Tyre Smoke Colours",
         "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
+        "price": 25,
+        "userBasePriceInRobux": 25,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1135,11 +1156,11 @@
           "name": "BikeNG",
           "deprecatedId": 12108225517
         },
-        "displayName": "VANTEX R7 Rage Helmet",
-        "displayDescription": "Unlocks the animated VANTEX R7 Rage helmet with glowing red eyes. Equip it in Garage > Gear.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-11T19:27:38.235Z",
-        "updated": "2026-12-11T19:27:38.235Z"
+        "displayName": "Tyre Smoke Colours",
+        "displayDescription": "Pick the colour of your tyre smoke.",
+        "displayIconImageAssetId": 117281495705606,
+        "created": "2026-12-06T13:09:23.792Z",
+        "updated": "2026-12-06T23:21:36.994Z"
       },
       {
         "id": 2108960372,
@@ -1161,27 +1182,6 @@
         "displayIconImageAssetId": 83066975174241,
         "created": "2026-12-06T13:09:21.086Z",
         "updated": "2026-12-06T23:21:35.795Z"
-      },
-      {
-        "id": 2111237072,
-        "productId": 3740640604,
-        "name": "Tyre Smoke Colours",
-        "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "Tyre Smoke Colours",
-        "displayDescription": "Pick the colour of your tyre smoke.",
-        "displayIconImageAssetId": 117281495705606,
-        "created": "2026-12-06T13:09:23.792Z",
-        "updated": "2026-12-06T23:21:36.994Z"
       },
       {
         "id": 2110567487,

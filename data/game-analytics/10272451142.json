@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10272451142,
-  "checked_at": "2026-12-15T15:12:15Z",
+  "checked_at": "2026-12-15T17:03:22Z",
   "chart_entry": {
     "universe_id": 10272451142,
     "name": "[🎁] Rush | Highway Racing (BETA)",
-    "playing": 1242,
+    "playing": 1423,
     "root_place_id": 126449877295308,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-12c5d2621503334d344ed4f759c4c333/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 83
+    "rank_change": -5,
+    "rank": 88
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-06-05T00:47:53.363Z",
       "updated": "2026-12-14T19:23:10.169Z",
-      "playing": 1237,
-      "visits": 2358194,
-      "favorites": 96272,
-      "likes": 6394,
-      "dislikes": 523,
+      "playing": 1405,
+      "visits": 2371549,
+      "favorites": 96899,
+      "likes": 6436,
+      "dislikes": 527,
       "likeRatio": 92.4,
       "peak": 2455,
       "peakAt": 1797101100,
@@ -44,7 +44,7 @@
         "lowUsd": 22046,
         "highUsd": 58791,
         "monthlyRobux": 9669509,
-        "avgPlaying": 1230,
+        "avgPlaying": 1215,
         "basis": "Top Earning chart",
         "earningRank": 328,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        1391,
-        1445,
-        1560,
-        1523,
         1467,
         1493,
         1491,
@@ -110,11 +106,15 @@
         979,
         1148,
         1164,
-        1227
+        1227,
+        1267,
+        1277,
+        1370,
+        1401
       ],
       "url": "https://www.roblox.com/games/126449877295308",
-      "change1h": 4.4,
-      "change24h": -11.1,
+      "change1h": 10,
+      "change24h": -7.7,
       "updates": [
         {
           "ts": 1797271200,
@@ -233,27 +233,6 @@
       "updated": "2026-12-07T05:13:43.987Z"
     },
     {
-      "id": 2075044522,
-      "productId": 3729860255,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 500,
-      "userBasePriceInRobux": 500,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 35913789,
-        "name": "Rift Studios-",
-        "deprecatedId": 8366050999
-      },
-      "displayName": "VIP",
-      "displayDescription": "50% more cash from cutting runs and races, plus the VIP tag.",
-      "displayIconImageAssetId": 135439368844953,
-      "created": "2026-11-08T23:56:29.222Z",
-      "updated": "2026-11-09T00:20:17.374Z"
-    },
-    {
       "id": 2098352302,
       "productId": 3737639001,
       "name": "Customization+",
@@ -273,6 +252,27 @@
       "displayIconImageAssetId": 130018437823082,
       "created": "2026-11-29T20:16:22.568Z",
       "updated": "2026-11-29T23:14:50.924Z"
+    },
+    {
+      "id": 2075044522,
+      "productId": 3729860255,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 500,
+      "userBasePriceInRobux": 500,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35913789,
+        "name": "Rift Studios-",
+        "deprecatedId": 8366050999
+      },
+      "displayName": "VIP",
+      "displayDescription": "50% more cash from cutting runs and races, plus the VIP tag.",
+      "displayIconImageAssetId": 135439368844953,
+      "created": "2026-11-08T23:56:29.222Z",
+      "updated": "2026-11-09T00:20:17.374Z"
     },
     {
       "id": 2088550631,
@@ -762,27 +762,6 @@
         "updated": "2026-12-07T05:13:43.987Z"
       },
       {
-        "id": 2075044522,
-        "productId": 3729860255,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 500,
-        "userBasePriceInRobux": 500,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 35913789,
-          "name": "Rift Studios-",
-          "deprecatedId": 8366050999
-        },
-        "displayName": "VIP",
-        "displayDescription": "50% more cash from cutting runs and races, plus the VIP tag.",
-        "displayIconImageAssetId": 135439368844953,
-        "created": "2026-11-08T23:56:29.222Z",
-        "updated": "2026-11-09T00:20:17.374Z"
-      },
-      {
         "id": 2098352302,
         "productId": 3737639001,
         "name": "Customization+",
@@ -802,6 +781,27 @@
         "displayIconImageAssetId": 130018437823082,
         "created": "2026-11-29T20:16:22.568Z",
         "updated": "2026-11-29T23:14:50.924Z"
+      },
+      {
+        "id": 2075044522,
+        "productId": 3729860255,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 500,
+        "userBasePriceInRobux": 500,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35913789,
+          "name": "Rift Studios-",
+          "deprecatedId": 8366050999
+        },
+        "displayName": "VIP",
+        "displayDescription": "50% more cash from cutting runs and races, plus the VIP tag.",
+        "displayIconImageAssetId": 135439368844953,
+        "created": "2026-11-08T23:56:29.222Z",
+        "updated": "2026-11-09T00:20:17.374Z"
       },
       {
         "id": 2088550631,

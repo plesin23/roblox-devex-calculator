@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777723589,
-  "checked_at": "2026-12-15T15:11:02Z",
+  "checked_at": "2026-12-15T17:01:41Z",
   "chart_entry": {
     "universe_id": 10777723589,
     "name": "[⚔️BACK] Unstable SMP FFA",
-    "playing": 9504,
+    "playing": 9659,
     "root_place_id": 127400920673809,
-    "creator": "",
-    "visits": null,
+    "creator": "(US) Unstable Studios",
+    "visits": 7211430,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4f44e92fb93e30b0ffa9dfc68d1decab/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 29
+    "rank_change": -3,
+    "rank": 32
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4f44e92fb93e30b0ffa9dfc68d1decab/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-19T00:28:29.858Z",
-      "updated": "2026-12-15T12:30:43.948Z",
-      "playing": 9464,
-      "visits": 7132542,
-      "favorites": 13301,
-      "likes": 6328,
-      "dislikes": 910,
+      "updated": "2026-12-15T16:41:25.52Z",
+      "playing": 9681,
+      "visits": 7212971,
+      "favorites": 13452,
+      "likes": 6389,
+      "dislikes": 920,
       "likeRatio": 87.4,
       "peak": 13238,
       "peakAt": 1797183900,
@@ -44,7 +44,7 @@
         "lowUsd": 21901,
         "highUsd": 58403,
         "monthlyRobux": 9605825,
-        "avgPlaying": 7443,
+        "avgPlaying": 7334,
         "basis": "Top Earning chart",
         "earningRank": 330,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        10959,
-        11390,
-        11200,
-        10833,
         10468,
         10130,
         9733,
@@ -110,17 +106,28 @@
         9616,
         9576,
         9806,
-        9639
+        9639,
+        9482,
+        9875,
+        9833,
+        9681
       ],
       "url": "https://www.roblox.com/games/127400920673809",
-      "change1h": -1.7,
-      "change24h": -12.5,
+      "change1h": -2,
+      "change24h": -10.6,
       "updates": [
+        {
+          "ts": 1797353100,
+          "playing": 9688,
+          "before": 9652,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797336900,
           "playing": 8302,
           "before": 7482,
-          "after": 9383,
+          "after": 9384,
           "pct": 25.4
         },
         {
@@ -178,13 +185,6 @@
           "before": 6630,
           "after": 7623,
           "pct": 15
-        },
-        {
-          "ts": 1796473800,
-          "playing": 5738,
-          "before": 5314,
-          "after": 5550,
-          "pct": 4.4
         }
       ]
     }
@@ -317,27 +317,6 @@
       "updated": "2026-12-04T15:26:03.43Z"
     },
     {
-      "id": 2107195464,
-      "productId": 3739574146,
-      "name": "The Invisible Knight Kit",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1089508294,
-        "name": "(US) Unstable Studios",
-        "deprecatedId": 12116652936
-      },
-      "displayName": "The Invisible Knight Kit",
-      "displayDescription": "Play Wemmbu's secret identity: permanently invisible, only your armour and the item in your hand give you away.",
-      "displayIconImageAssetId": 79354221512146,
-      "created": "2026-12-04T15:19:53.995Z",
-      "updated": "2026-12-04T15:25:36.339Z"
-    },
-    {
       "id": 2108526917,
       "productId": 3739574354,
       "name": "Unlock Tritagonists",
@@ -357,6 +336,27 @@
       "displayIconImageAssetId": 100082069264323,
       "created": "2026-12-04T15:20:41.628Z",
       "updated": "2026-12-04T15:26:04.699Z"
+    },
+    {
+      "id": 2107195464,
+      "productId": 3739574146,
+      "name": "The Invisible Knight Kit",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1089508294,
+        "name": "(US) Unstable Studios",
+        "deprecatedId": 12116652936
+      },
+      "displayName": "The Invisible Knight Kit",
+      "displayDescription": "Play Wemmbu's secret identity: permanently invisible, only your armour and the item in your hand give you away.",
+      "displayIconImageAssetId": 79354221512146,
+      "created": "2026-12-04T15:19:53.995Z",
+      "updated": "2026-12-04T15:25:36.339Z"
     },
     {
       "id": 2110814958,
@@ -464,27 +464,6 @@
       "updated": "2026-12-04T15:25:40.263Z"
     },
     {
-      "id": 2109384010,
-      "productId": 3739574267,
-      "name": "Custom Death Messages",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1089508294,
-        "name": "(US) Unstable Studios",
-        "deprecatedId": 12116652936
-      },
-      "displayName": "Custom Death Messages",
-      "displayDescription": "Write the message everyone sees when you kill someone.",
-      "displayIconImageAssetId": 78920189447965,
-      "created": "2026-12-04T15:20:22.569Z",
-      "updated": "2026-12-04T15:26:02.239Z"
-    },
-    {
       "id": 2108580856,
       "productId": 3739574469,
       "name": "Netherite Throwing Disc",
@@ -504,6 +483,27 @@
       "displayIconImageAssetId": 82345593921630,
       "created": "2026-12-04T15:21:03.13Z",
       "updated": "2026-12-04T15:26:26.933Z"
+    },
+    {
+      "id": 2109384010,
+      "productId": 3739574267,
+      "name": "Custom Death Messages",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1089508294,
+        "name": "(US) Unstable Studios",
+        "deprecatedId": 12116652936
+      },
+      "displayName": "Custom Death Messages",
+      "displayDescription": "Write the message everyone sees when you kill someone.",
+      "displayIconImageAssetId": 78920189447965,
+      "created": "2026-12-04T15:20:22.569Z",
+      "updated": "2026-12-04T15:26:02.239Z"
     },
     {
       "id": 2108688827,
@@ -548,27 +548,6 @@
       "updated": "2026-12-04T15:26:22.111Z"
     },
     {
-      "id": 2109246037,
-      "productId": 3739574251,
-      "name": "Custom Shield",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1089508294,
-        "name": "(US) Unstable Studios",
-        "deprecatedId": 12116652936
-      },
-      "displayName": "Custom Shield",
-      "displayDescription": "Put your own banner on your shield: a base colour and up to six patterns in any of the 16 dyes, just like Minecraft.",
-      "displayIconImageAssetId": 134573747469837,
-      "created": "2026-12-04T15:20:19.296Z",
-      "updated": "2026-12-04T15:25:59.599Z"
-    },
-    {
       "id": 2111436887,
       "productId": 3739574390,
       "name": "Iron Throwing Disc",
@@ -588,6 +567,27 @@
       "displayIconImageAssetId": 109111638543154,
       "created": "2026-12-04T15:20:47.587Z",
       "updated": "2026-12-04T15:26:23.269Z"
+    },
+    {
+      "id": 2109246037,
+      "productId": 3739574251,
+      "name": "Custom Shield",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1089508294,
+        "name": "(US) Unstable Studios",
+        "deprecatedId": 12116652936
+      },
+      "displayName": "Custom Shield",
+      "displayDescription": "Put your own banner on your shield: a base colour and up to six patterns in any of the 16 dyes, just like Minecraft.",
+      "displayIconImageAssetId": 134573747469837,
+      "created": "2026-12-04T15:20:19.296Z",
+      "updated": "2026-12-04T15:25:59.599Z"
     },
     {
       "id": 2107830886,
@@ -762,27 +762,6 @@
         "updated": "2026-12-04T15:26:03.43Z"
       },
       {
-        "id": 2107195464,
-        "productId": 3739574146,
-        "name": "The Invisible Knight Kit",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1089508294,
-          "name": "(US) Unstable Studios",
-          "deprecatedId": 12116652936
-        },
-        "displayName": "The Invisible Knight Kit",
-        "displayDescription": "Play Wemmbu's secret identity: permanently invisible, only your armour and the item in your hand give you away.",
-        "displayIconImageAssetId": 79354221512146,
-        "created": "2026-12-04T15:19:53.995Z",
-        "updated": "2026-12-04T15:25:36.339Z"
-      },
-      {
         "id": 2108526917,
         "productId": 3739574354,
         "name": "Unlock Tritagonists",
@@ -802,6 +781,27 @@
         "displayIconImageAssetId": 100082069264323,
         "created": "2026-12-04T15:20:41.628Z",
         "updated": "2026-12-04T15:26:04.699Z"
+      },
+      {
+        "id": 2107195464,
+        "productId": 3739574146,
+        "name": "The Invisible Knight Kit",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1089508294,
+          "name": "(US) Unstable Studios",
+          "deprecatedId": 12116652936
+        },
+        "displayName": "The Invisible Knight Kit",
+        "displayDescription": "Play Wemmbu's secret identity: permanently invisible, only your armour and the item in your hand give you away.",
+        "displayIconImageAssetId": 79354221512146,
+        "created": "2026-12-04T15:19:53.995Z",
+        "updated": "2026-12-04T15:25:36.339Z"
       },
       {
         "id": 2110814958,
@@ -909,27 +909,6 @@
         "updated": "2026-12-04T15:25:40.263Z"
       },
       {
-        "id": 2109384010,
-        "productId": 3739574267,
-        "name": "Custom Death Messages",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1089508294,
-          "name": "(US) Unstable Studios",
-          "deprecatedId": 12116652936
-        },
-        "displayName": "Custom Death Messages",
-        "displayDescription": "Write the message everyone sees when you kill someone.",
-        "displayIconImageAssetId": 78920189447965,
-        "created": "2026-12-04T15:20:22.569Z",
-        "updated": "2026-12-04T15:26:02.239Z"
-      },
-      {
         "id": 2108580856,
         "productId": 3739574469,
         "name": "Netherite Throwing Disc",
@@ -949,6 +928,27 @@
         "displayIconImageAssetId": 82345593921630,
         "created": "2026-12-04T15:21:03.13Z",
         "updated": "2026-12-04T15:26:26.933Z"
+      },
+      {
+        "id": 2109384010,
+        "productId": 3739574267,
+        "name": "Custom Death Messages",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1089508294,
+          "name": "(US) Unstable Studios",
+          "deprecatedId": 12116652936
+        },
+        "displayName": "Custom Death Messages",
+        "displayDescription": "Write the message everyone sees when you kill someone.",
+        "displayIconImageAssetId": 78920189447965,
+        "created": "2026-12-04T15:20:22.569Z",
+        "updated": "2026-12-04T15:26:02.239Z"
       },
       {
         "id": 2108688827,
@@ -993,27 +993,6 @@
         "updated": "2026-12-04T15:26:22.111Z"
       },
       {
-        "id": 2109246037,
-        "productId": 3739574251,
-        "name": "Custom Shield",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1089508294,
-          "name": "(US) Unstable Studios",
-          "deprecatedId": 12116652936
-        },
-        "displayName": "Custom Shield",
-        "displayDescription": "Put your own banner on your shield: a base colour and up to six patterns in any of the 16 dyes, just like Minecraft.",
-        "displayIconImageAssetId": 134573747469837,
-        "created": "2026-12-04T15:20:19.296Z",
-        "updated": "2026-12-04T15:25:59.599Z"
-      },
-      {
         "id": 2111436887,
         "productId": 3739574390,
         "name": "Iron Throwing Disc",
@@ -1033,6 +1012,27 @@
         "displayIconImageAssetId": 109111638543154,
         "created": "2026-12-04T15:20:47.587Z",
         "updated": "2026-12-04T15:26:23.269Z"
+      },
+      {
+        "id": 2109246037,
+        "productId": 3739574251,
+        "name": "Custom Shield",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1089508294,
+          "name": "(US) Unstable Studios",
+          "deprecatedId": 12116652936
+        },
+        "displayName": "Custom Shield",
+        "displayDescription": "Put your own banner on your shield: a base colour and up to six patterns in any of the 16 dyes, just like Minecraft.",
+        "displayIconImageAssetId": 134573747469837,
+        "created": "2026-12-04T15:20:19.296Z",
+        "updated": "2026-12-04T15:25:59.599Z"
       },
       {
         "id": 2107830886,
