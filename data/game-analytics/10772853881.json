@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10772853881,
-  "checked_at": "2026-12-16T04:09:23Z",
+  "checked_at": "2026-12-16T05:08:17Z",
   "chart_entry": {
     "universe_id": 10772853881,
     "name": "[❄️UPD] Ride an E-Scooter ",
-    "playing": 1508,
+    "playing": 1228,
     "root_place_id": 139937308216582,
-    "creator": "",
-    "visits": null,
+    "creator": "luxweck",
+    "visits": 3085816,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7519d672c88acb2d65f360788030f1ac/150/150/Image/Png/noFilter",
-    "rank_change": 3,
-    "rank": 73
+    "rank_change": 1,
+    "rank": 72
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10772853881,
+    "rootPlaceId": 139937308216582,
+    "name": "[❄️UPD] Ride an E-Scooter ",
+    "description": "👋 Welcome to Ride an E-Scooter !\n\nHow to Play:\n🛴 Ride electric scooters around the map\n🔥 Pull wheelies and land crazy tricks\n💰 Earn money from riding, wheelies and tricks\n🛒 Collect new scooters\n⬆️ Tune and customise your scooter: paint, wraps, trails, underglow\n🚓 Escape the police when they chase you\n🏆 Beat the best trick score of the server, or of the whole world!\n\n🎮 Supports Desktop, Console, Mobile, and Tablet players\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 10980659845,
+      "name": "luxweck",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 1228,
+    "visits": 3085816,
+    "maxPlayers": 10,
+    "created": "2026-10-25T02:19:27.079Z",
+    "updated": "2026-12-16T04:40:03.017Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Vehicle Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 198642,
+    "canonicalUrlPath": "/games/139937308216582/Ride-an-E-Scooter",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10772853881,
@@ -29,44 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-7519d672c88acb2d65f360788030f1ac/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-25T02:19:27.079Z",
-      "updated": "2026-12-15T21:37:18.234Z",
-      "playing": 1478,
-      "visits": 3075739,
-      "favorites": 198106,
-      "likes": 1944,
-      "dislikes": 332,
+      "updated": "2026-12-16T04:40:03.017Z",
+      "playing": 1170,
+      "visits": 3086378,
+      "favorites": 198679,
+      "likes": 1946,
+      "dislikes": 333,
       "likeRatio": 85.4,
       "peak": 4520,
       "peakAt": 1797188400,
       "trackedSince": 1796574600,
       "estRevenue": {
-        "monthlyUsd": 21469,
-        "lowUsd": 8587,
-        "highUsd": 53672,
-        "monthlyRobux": 5649654,
-        "avgPlaying": 2334,
+        "monthlyUsd": 21543,
+        "lowUsd": 8617,
+        "highUsd": 53857,
+        "monthlyRobux": 5669163,
+        "avgPlaying": 2342,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 8587,
-            "robux": 2259861,
+            "usd": 8617,
+            "robux": 2267665,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 21469,
-            "robux": 5649654,
+            "usd": 21543,
+            "robux": 5669163,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 53672,
-            "robux": 14124134,
+            "usd": 53857,
+            "robux": 14172908,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        1194,
-        1057,
         998,
         975,
         1021,
@@ -112,12 +150,21 @@
         2591,
         2159,
         1793,
-        1542
+        1542,
+        1369,
+        1276
       ],
       "url": "https://www.roblox.com/games/139937308216582",
-      "change1h": -24.7,
-      "change24h": 23.2,
+      "change1h": -21.6,
+      "change24h": 12.4,
       "updates": [
+        {
+          "ts": 1797396300,
+          "playing": 1217,
+          "before": 2122,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797371100,
           "playing": 2809,
@@ -180,13 +227,6 @@
           "before": 1261,
           "after": 968,
           "pct": -23.2
-        },
-        {
-          "ts": 1796718600,
-          "playing": 444,
-          "before": 368,
-          "after": 553,
-          "pct": 50.5
         }
       ]
     }

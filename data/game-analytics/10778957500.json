@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10778957500,
-  "checked_at": "2026-12-16T04:07:52Z",
+  "checked_at": "2026-12-16T05:06:52Z",
   "chart_entry": {
     "universe_id": 10778957500,
     "name": "For Glory (Ragdoll Gladiators)",
-    "playing": 2602,
+    "playing": 2373,
     "root_place_id": 80945940470127,
-    "creator": "",
-    "visits": null,
+    "creator": "Performative Turtles",
+    "visits": 2497931,
     "icon_url": "https://tr.rbxcdn.com/180DAY-1f49c7c4394bc4c2917b561f24920ccd/150/150/Image/Png/noFilter",
-    "rank_change": -2,
+    "rank_change": 0,
     "rank": 37
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10778957500,
+    "rootPlaceId": 80945940470127,
+    "name": "For Glory (Ragdoll Gladiators)",
+    "description": "Your gladiator is a ragdoll. You're in control.\n\nFind your footing, time a block and send a rival tumbling across the arena.\n\nFace Campaign bosses, stack blessings in Odyssey's roguelike runs or duel other players in PvP. Join a clan and earn Glory together.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 653968994,
+      "name": "Performative Turtles",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 2373,
+    "visits": 2497931,
+    "maxPlayers": 20,
+    "created": "2026-11-25T05:41:19.178Z",
+    "updated": "2026-12-16T04:59:52.077Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 49987,
+    "canonicalUrlPath": "/games/80945940470127/For-Glory",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10778957500,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-1f49c7c4394bc4c2917b561f24920ccd/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-25T05:41:19.178Z",
-      "updated": "2026-12-16T03:01:40.462Z",
-      "playing": 2545,
-      "visits": 2485560,
-      "favorites": 49779,
-      "likes": 23699,
-      "dislikes": 1678,
+      "updated": "2026-12-16T04:59:52.077Z",
+      "playing": 2325,
+      "visits": 2498603,
+      "favorites": 50004,
+      "likes": 23825,
+      "dislikes": 1681,
       "likeRatio": 93.4,
       "peak": 5098,
       "peakAt": 1797192000,
@@ -44,7 +84,7 @@
         "lowUsd": 27573,
         "highUsd": 73527,
         "monthlyRobux": 12093209,
-        "avgPlaying": 3012,
+        "avgPlaying": 3008,
         "basis": "Top Earning chart",
         "earningRank": 267,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        2550,
-        2578,
         2336,
         2337,
         2275,
@@ -110,12 +148,21 @@
         3231,
         2931,
         2783,
-        2609
+        2609,
+        2412,
+        2396
       ],
       "url": "https://www.roblox.com/games/80945940470127",
-      "change1h": -10,
-      "change24h": -4,
+      "change1h": -10.9,
+      "change24h": -9.8,
       "updates": [
+        {
+          "ts": 1797397200,
+          "playing": 2396,
+          "before": 2817,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797373800,
           "playing": 3348,
@@ -178,13 +225,6 @@
           "before": 4058,
           "after": 4602,
           "pct": 13.4
-        },
-        {
-          "ts": 1797156900,
-          "playing": 2968,
-          "before": 2661,
-          "after": 3451,
-          "pct": 29.7
         }
       ]
     }
