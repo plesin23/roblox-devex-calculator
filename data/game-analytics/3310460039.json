@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 3310460039,
-  "checked_at": "2026-12-15T15:10:01Z",
+  "checked_at": "2026-12-16T09:22:41Z",
   "chart_entry": {
     "universe_id": 3310460039,
     "name": "🚨BARRY'S PRISON RUN! (OBBY)",
-    "playing": 16531,
+    "playing": 11303,
     "root_place_id": 8712817601,
     "creator": "PlatinumFalls",
-    "visits": 4852427917,
+    "visits": 4853726865,
     "icon_url": "https://tr.rbxcdn.com/180DAY-a9a88dd3aa64379495cb5b18a8e62850/150/150/Image/Png/noFilter",
-    "rank_change": -2,
-    "rank": 95
+    "rank_change": null,
+    "rank": 89
   },
   "robloxGame": null,
   "secondary": {
@@ -30,49 +30,41 @@
       "maxPlayers": 12,
       "created": "2022-02-02T19:57:39.97Z",
       "updated": "2026-10-14T09:24:58.905Z",
-      "playing": 16573,
-      "visits": 4852433559,
-      "favorites": 105326803,
-      "likes": 418082,
-      "dislikes": 267365,
+      "playing": 11285,
+      "visits": 4853730351,
+      "favorites": 105327585,
+      "likes": 418231,
+      "dislikes": 267401,
       "likeRatio": 61,
       "peak": 22669,
       "peakAt": 1797085800,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24456,
-        "lowUsd": 9783,
-        "highUsd": 61141,
-        "monthlyRobux": 6435908,
-        "avgPlaying": 13924,
+        "monthlyUsd": 24401,
+        "lowUsd": 9760,
+        "highUsd": 61002,
+        "monthlyRobux": 6421274,
+        "avgPlaying": 13787,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9783,
-            "robux": 2574363,
+            "usd": 9760,
+            "robux": 2568509,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24456,
-            "robux": 6435908,
+            "usd": 24401,
+            "robux": 6421274,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61141,
-            "robux": 16089770,
+            "usd": 61002,
+            "robux": 16053184,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        19449,
-        19063,
-        19690,
-        19409,
-        20233,
-        20785,
-        21251,
-        21886,
         21703,
         22290,
         22293,
@@ -112,11 +104,19 @@
         16066,
         16370,
         16403,
-        16726
+        16726,
+        16646,
+        16870,
+        16323,
+        15844,
+        11206,
+        10447,
+        10795,
+        11145
       ],
       "url": "https://www.roblox.com/games/8712817601",
-      "change1h": 1.6,
-      "change24h": -4.5,
+      "change1h": 6.5,
+      "change24h": 6.8,
       "updates": []
     }
   },
@@ -185,27 +185,6 @@
       "updated": "2026-12-08T13:33:42.067Z"
     },
     {
-      "id": 31046237,
-      "productId": 1242687541,
-      "name": "GOD BLASTER!",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "GOD BLASTER!",
-      "displayDescription": "Use this awesome ability to destroy anyone who gets in your way!",
-      "displayIconImageAssetId": 134002487071775,
-      "created": "2022-03-01T16:50:27.223Z",
-      "updated": "2026-08-05T04:05:54.446Z"
-    },
-    {
       "id": 31046880,
       "productId": 1242688486,
       "name": "TELEKINESIS!",
@@ -227,6 +206,27 @@
       "updated": "2026-08-05T04:05:54.787Z"
     },
     {
+      "id": 31046237,
+      "productId": 1242687541,
+      "name": "GOD BLASTER!",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "GOD BLASTER!",
+      "displayDescription": "Use this awesome ability to destroy anyone who gets in your way!",
+      "displayIconImageAssetId": 134002487071775,
+      "created": "2022-03-01T16:50:27.223Z",
+      "updated": "2026-08-05T04:05:54.446Z"
+    },
+    {
       "id": 1547745771,
       "productId": 3487267124,
       "name": "GHOST MODE!",
@@ -246,27 +246,6 @@
       "displayIconImageAssetId": 131073653033723,
       "created": "2025-10-23T13:33:21.072Z",
       "updated": "2026-08-09T21:51:37.244Z"
-    },
-    {
-      "id": 1604331342,
-      "productId": 3487268184,
-      "name": "MINI GUN!",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "MINI GUN!",
-      "displayDescription": "I'll be back!",
-      "displayIconImageAssetId": 79846865048519,
-      "created": "2025-11-28T15:40:31.011Z",
-      "updated": "2026-12-08T13:35:36.013Z"
     },
     {
       "id": 1546491113,
@@ -311,6 +290,27 @@
       "updated": "2026-08-05T04:05:54.92Z"
     },
     {
+      "id": 1604331342,
+      "productId": 3487268184,
+      "name": "MINI GUN!",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "MINI GUN!",
+      "displayDescription": "I'll be back!",
+      "displayIconImageAssetId": 79846865048519,
+      "created": "2025-11-28T15:40:31.011Z",
+      "updated": "2026-12-08T13:35:36.013Z"
+    },
+    {
       "id": 210303942,
       "productId": 1584453682,
       "name": "SKI BARRY!",
@@ -330,27 +330,6 @@
       "displayIconImageAssetId": 122905031093485,
       "created": "2023-07-19T13:24:28.73Z",
       "updated": "2026-08-06T06:48:49.029Z"
-    },
-    {
-      "id": 1545287355,
-      "productId": 3487267343,
-      "name": "HELI HAT!",
-      "isForSale": true,
-      "price": 50,
-      "userBasePriceInRobux": 50,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "HELI HAT!",
-      "displayDescription": "Makes your jumps feel super light!",
-      "displayIconImageAssetId": 81400239273471,
-      "created": "2025-10-23T13:36:47.22Z",
-      "updated": "2026-12-10T20:24:54.298Z"
     },
     {
       "id": 1546879196,
@@ -374,12 +353,12 @@
       "updated": "2026-08-09T21:47:51.554Z"
     },
     {
-      "id": 1549347238,
-      "productId": 3488040556,
-      "name": "SUPER FOOD ZOOKA!",
+      "id": 1545287355,
+      "productId": 3487267343,
+      "name": "HELI HAT!",
       "isForSale": true,
-      "price": 100,
-      "userBasePriceInRobux": 100,
+      "price": 50,
+      "userBasePriceInRobux": 50,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -388,19 +367,19 @@
         "name": "PlatinumFalls",
         "deprecatedId": 68816760
       },
-      "displayName": "SUPER FOOD ZOOKA!",
-      "displayDescription": "FOOOOD!",
-      "displayIconImageAssetId": 77603300134647,
-      "created": "2025-10-23T13:26:03.186Z",
-      "updated": "2026-08-09T22:01:25.532Z"
+      "displayName": "HELI HAT!",
+      "displayDescription": "Makes your jumps feel super light!",
+      "displayIconImageAssetId": 81400239273471,
+      "created": "2025-10-23T13:36:47.22Z",
+      "updated": "2026-12-10T20:24:54.298Z"
     },
     {
-      "id": 1635843700,
-      "productId": 3487268392,
-      "name": "UFO",
+      "id": 31045033,
+      "productId": 1242685568,
+      "name": "SPEED COLA!",
       "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
+      "price": 50,
+      "userBasePriceInRobux": 50,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -409,11 +388,11 @@
         "name": "PlatinumFalls",
         "deprecatedId": 68816760
       },
-      "displayName": "UFO",
-      "displayDescription": "",
-      "displayIconImageAssetId": 96076203913854,
-      "created": "2025-12-17T16:40:21.098Z",
-      "updated": "2026-08-10T04:32:12.295Z"
+      "displayName": "SPEED COLA!",
+      "displayDescription": "Use this Power to run really fast.",
+      "displayIconImageAssetId": 122091519209192,
+      "created": "2022-03-01T16:45:16.98Z",
+      "updated": "2026-08-05T04:05:53.688Z"
     },
     {
       "id": 1546299162,
@@ -437,12 +416,12 @@
       "updated": "2026-08-09T21:44:40.097Z"
     },
     {
-      "id": 31045033,
-      "productId": 1242685568,
-      "name": "SPEED COLA!",
+      "id": 1549347238,
+      "productId": 3488040556,
+      "name": "SUPER FOOD ZOOKA!",
       "isForSale": true,
-      "price": 50,
-      "userBasePriceInRobux": 50,
+      "price": 100,
+      "userBasePriceInRobux": 100,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -451,11 +430,53 @@
         "name": "PlatinumFalls",
         "deprecatedId": 68816760
       },
-      "displayName": "SPEED COLA!",
-      "displayDescription": "Use this Power to run really fast.",
-      "displayIconImageAssetId": 122091519209192,
-      "created": "2022-03-01T16:45:16.98Z",
-      "updated": "2026-08-05T04:05:53.688Z"
+      "displayName": "SUPER FOOD ZOOKA!",
+      "displayDescription": "FOOOOD!",
+      "displayIconImageAssetId": 77603300134647,
+      "created": "2025-10-23T13:26:03.186Z",
+      "updated": "2026-08-09T22:01:25.532Z"
+    },
+    {
+      "id": 1549217267,
+      "productId": 3487267753,
+      "name": "BLACK HOLE!",
+      "isForSale": true,
+      "price": 500,
+      "userBasePriceInRobux": 500,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "BLACK HOLE!",
+      "displayDescription": "SCIENCE!",
+      "displayIconImageAssetId": 117051945671345,
+      "created": "2025-10-23T13:45:34.488Z",
+      "updated": "2026-08-09T22:00:37.237Z"
+    },
+    {
+      "id": 1635843700,
+      "productId": 3487268392,
+      "name": "UFO",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "UFO",
+      "displayDescription": "",
+      "displayIconImageAssetId": 96076203913854,
+      "created": "2025-12-17T16:40:21.098Z",
+      "updated": "2026-08-10T04:32:12.295Z"
     },
     {
       "id": 675704565,
@@ -500,48 +521,6 @@
       "updated": "2026-08-09T21:55:38.815Z"
     },
     {
-      "id": 1548851436,
-      "productId": 3487267532,
-      "name": "MONSTER TROLLEY!",
-      "isForSale": true,
-      "price": 100,
-      "userBasePriceInRobux": 100,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "MONSTER TROLLEY!",
-      "displayDescription": "Ride around in a modded trolley!",
-      "displayIconImageAssetId": 83045694985257,
-      "created": "2025-10-23T13:42:07.227Z",
-      "updated": "2026-08-09T21:58:12.139Z"
-    },
-    {
-      "id": 1549217267,
-      "productId": 3487267753,
-      "name": "BLACK HOLE!",
-      "isForSale": true,
-      "price": 500,
-      "userBasePriceInRobux": 500,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 68816760,
-        "name": "PlatinumFalls",
-        "deprecatedId": 68816760
-      },
-      "displayName": "BLACK HOLE!",
-      "displayDescription": "SCIENCE!",
-      "displayIconImageAssetId": 117051945671345,
-      "created": "2025-10-23T13:45:34.488Z",
-      "updated": "2026-08-09T22:00:37.237Z"
-    },
-    {
       "id": 31045985,
       "productId": 1242687076,
       "name": "GRAPPLE GUN!",
@@ -561,6 +540,27 @@
       "displayIconImageAssetId": 102627749663804,
       "created": "2022-03-01T16:49:22.897Z",
       "updated": "2026-12-08T13:35:22.088Z"
+    },
+    {
+      "id": 1548851436,
+      "productId": 3487267532,
+      "name": "MONSTER TROLLEY!",
+      "isForSale": true,
+      "price": 100,
+      "userBasePriceInRobux": 100,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 68816760,
+        "name": "PlatinumFalls",
+        "deprecatedId": 68816760
+      },
+      "displayName": "MONSTER TROLLEY!",
+      "displayDescription": "Ride around in a modded trolley!",
+      "displayIconImageAssetId": 83045694985257,
+      "created": "2025-10-23T13:42:07.227Z",
+      "updated": "2026-08-09T21:58:12.139Z"
     },
     {
       "id": 31045381,
@@ -1008,27 +1008,6 @@
         "updated": "2026-12-08T13:33:42.067Z"
       },
       {
-        "id": 31046237,
-        "productId": 1242687541,
-        "name": "GOD BLASTER!",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "GOD BLASTER!",
-        "displayDescription": "Use this awesome ability to destroy anyone who gets in your way!",
-        "displayIconImageAssetId": 134002487071775,
-        "created": "2022-03-01T16:50:27.223Z",
-        "updated": "2026-08-05T04:05:54.446Z"
-      },
-      {
         "id": 31046880,
         "productId": 1242688486,
         "name": "TELEKINESIS!",
@@ -1050,6 +1029,27 @@
         "updated": "2026-08-05T04:05:54.787Z"
       },
       {
+        "id": 31046237,
+        "productId": 1242687541,
+        "name": "GOD BLASTER!",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "GOD BLASTER!",
+        "displayDescription": "Use this awesome ability to destroy anyone who gets in your way!",
+        "displayIconImageAssetId": 134002487071775,
+        "created": "2022-03-01T16:50:27.223Z",
+        "updated": "2026-08-05T04:05:54.446Z"
+      },
+      {
         "id": 1547745771,
         "productId": 3487267124,
         "name": "GHOST MODE!",
@@ -1069,27 +1069,6 @@
         "displayIconImageAssetId": 131073653033723,
         "created": "2025-10-23T13:33:21.072Z",
         "updated": "2026-08-09T21:51:37.244Z"
-      },
-      {
-        "id": 1604331342,
-        "productId": 3487268184,
-        "name": "MINI GUN!",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "MINI GUN!",
-        "displayDescription": "I'll be back!",
-        "displayIconImageAssetId": 79846865048519,
-        "created": "2025-11-28T15:40:31.011Z",
-        "updated": "2026-12-08T13:35:36.013Z"
       },
       {
         "id": 1546491113,
@@ -1134,6 +1113,27 @@
         "updated": "2026-08-05T04:05:54.92Z"
       },
       {
+        "id": 1604331342,
+        "productId": 3487268184,
+        "name": "MINI GUN!",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "MINI GUN!",
+        "displayDescription": "I'll be back!",
+        "displayIconImageAssetId": 79846865048519,
+        "created": "2025-11-28T15:40:31.011Z",
+        "updated": "2026-12-08T13:35:36.013Z"
+      },
+      {
         "id": 210303942,
         "productId": 1584453682,
         "name": "SKI BARRY!",
@@ -1153,27 +1153,6 @@
         "displayIconImageAssetId": 122905031093485,
         "created": "2023-07-19T13:24:28.73Z",
         "updated": "2026-08-06T06:48:49.029Z"
-      },
-      {
-        "id": 1545287355,
-        "productId": 3487267343,
-        "name": "HELI HAT!",
-        "isForSale": true,
-        "price": 50,
-        "userBasePriceInRobux": 50,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "HELI HAT!",
-        "displayDescription": "Makes your jumps feel super light!",
-        "displayIconImageAssetId": 81400239273471,
-        "created": "2025-10-23T13:36:47.22Z",
-        "updated": "2026-12-10T20:24:54.298Z"
       },
       {
         "id": 1546879196,
@@ -1197,12 +1176,12 @@
         "updated": "2026-08-09T21:47:51.554Z"
       },
       {
-        "id": 1549347238,
-        "productId": 3488040556,
-        "name": "SUPER FOOD ZOOKA!",
+        "id": 1545287355,
+        "productId": 3487267343,
+        "name": "HELI HAT!",
         "isForSale": true,
-        "price": 100,
-        "userBasePriceInRobux": 100,
+        "price": 50,
+        "userBasePriceInRobux": 50,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1211,19 +1190,19 @@
           "name": "PlatinumFalls",
           "deprecatedId": 68816760
         },
-        "displayName": "SUPER FOOD ZOOKA!",
-        "displayDescription": "FOOOOD!",
-        "displayIconImageAssetId": 77603300134647,
-        "created": "2025-10-23T13:26:03.186Z",
-        "updated": "2026-08-09T22:01:25.532Z"
+        "displayName": "HELI HAT!",
+        "displayDescription": "Makes your jumps feel super light!",
+        "displayIconImageAssetId": 81400239273471,
+        "created": "2025-10-23T13:36:47.22Z",
+        "updated": "2026-12-10T20:24:54.298Z"
       },
       {
-        "id": 1635843700,
-        "productId": 3487268392,
-        "name": "UFO",
+        "id": 31045033,
+        "productId": 1242685568,
+        "name": "SPEED COLA!",
         "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
+        "price": 50,
+        "userBasePriceInRobux": 50,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1232,11 +1211,11 @@
           "name": "PlatinumFalls",
           "deprecatedId": 68816760
         },
-        "displayName": "UFO",
-        "displayDescription": "",
-        "displayIconImageAssetId": 96076203913854,
-        "created": "2025-12-17T16:40:21.098Z",
-        "updated": "2026-08-10T04:32:12.295Z"
+        "displayName": "SPEED COLA!",
+        "displayDescription": "Use this Power to run really fast.",
+        "displayIconImageAssetId": 122091519209192,
+        "created": "2022-03-01T16:45:16.98Z",
+        "updated": "2026-08-05T04:05:53.688Z"
       },
       {
         "id": 1546299162,
@@ -1260,12 +1239,12 @@
         "updated": "2026-08-09T21:44:40.097Z"
       },
       {
-        "id": 31045033,
-        "productId": 1242685568,
-        "name": "SPEED COLA!",
+        "id": 1549347238,
+        "productId": 3488040556,
+        "name": "SUPER FOOD ZOOKA!",
         "isForSale": true,
-        "price": 50,
-        "userBasePriceInRobux": 50,
+        "price": 100,
+        "userBasePriceInRobux": 100,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1274,11 +1253,53 @@
           "name": "PlatinumFalls",
           "deprecatedId": 68816760
         },
-        "displayName": "SPEED COLA!",
-        "displayDescription": "Use this Power to run really fast.",
-        "displayIconImageAssetId": 122091519209192,
-        "created": "2022-03-01T16:45:16.98Z",
-        "updated": "2026-08-05T04:05:53.688Z"
+        "displayName": "SUPER FOOD ZOOKA!",
+        "displayDescription": "FOOOOD!",
+        "displayIconImageAssetId": 77603300134647,
+        "created": "2025-10-23T13:26:03.186Z",
+        "updated": "2026-08-09T22:01:25.532Z"
+      },
+      {
+        "id": 1549217267,
+        "productId": 3487267753,
+        "name": "BLACK HOLE!",
+        "isForSale": true,
+        "price": 500,
+        "userBasePriceInRobux": 500,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "BLACK HOLE!",
+        "displayDescription": "SCIENCE!",
+        "displayIconImageAssetId": 117051945671345,
+        "created": "2025-10-23T13:45:34.488Z",
+        "updated": "2026-08-09T22:00:37.237Z"
+      },
+      {
+        "id": 1635843700,
+        "productId": 3487268392,
+        "name": "UFO",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "UFO",
+        "displayDescription": "",
+        "displayIconImageAssetId": 96076203913854,
+        "created": "2025-12-17T16:40:21.098Z",
+        "updated": "2026-08-10T04:32:12.295Z"
       },
       {
         "id": 675704565,
@@ -1323,48 +1344,6 @@
         "updated": "2026-08-09T21:55:38.815Z"
       },
       {
-        "id": 1548851436,
-        "productId": 3487267532,
-        "name": "MONSTER TROLLEY!",
-        "isForSale": true,
-        "price": 100,
-        "userBasePriceInRobux": 100,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "MONSTER TROLLEY!",
-        "displayDescription": "Ride around in a modded trolley!",
-        "displayIconImageAssetId": 83045694985257,
-        "created": "2025-10-23T13:42:07.227Z",
-        "updated": "2026-08-09T21:58:12.139Z"
-      },
-      {
-        "id": 1549217267,
-        "productId": 3487267753,
-        "name": "BLACK HOLE!",
-        "isForSale": true,
-        "price": 500,
-        "userBasePriceInRobux": 500,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 68816760,
-          "name": "PlatinumFalls",
-          "deprecatedId": 68816760
-        },
-        "displayName": "BLACK HOLE!",
-        "displayDescription": "SCIENCE!",
-        "displayIconImageAssetId": 117051945671345,
-        "created": "2025-10-23T13:45:34.488Z",
-        "updated": "2026-08-09T22:00:37.237Z"
-      },
-      {
         "id": 31045985,
         "productId": 1242687076,
         "name": "GRAPPLE GUN!",
@@ -1384,6 +1363,27 @@
         "displayIconImageAssetId": 102627749663804,
         "created": "2022-03-01T16:49:22.897Z",
         "updated": "2026-12-08T13:35:22.088Z"
+      },
+      {
+        "id": 1548851436,
+        "productId": 3487267532,
+        "name": "MONSTER TROLLEY!",
+        "isForSale": true,
+        "price": 100,
+        "userBasePriceInRobux": 100,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 68816760,
+          "name": "PlatinumFalls",
+          "deprecatedId": 68816760
+        },
+        "displayName": "MONSTER TROLLEY!",
+        "displayDescription": "Ride around in a modded trolley!",
+        "displayIconImageAssetId": 83045694985257,
+        "created": "2025-10-23T13:42:07.227Z",
+        "updated": "2026-08-09T21:58:12.139Z"
       },
       {
         "id": 31045381,
