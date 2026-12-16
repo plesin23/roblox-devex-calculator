@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10774390879,
-  "checked_at": "2026-12-16T12:08:57Z",
+  "checked_at": "2026-12-16T13:31:43Z",
   "chart_entry": {
     "universe_id": 10774390879,
     "name": "[⚔️] Roll Knights to Fight",
-    "playing": 4345,
+    "playing": 4633,
     "root_place_id": 73334228007177,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-58c9daa8dcb6eef87063dfa32929386d/150/150/Image/Png/noFilter",
-    "rank_change": -2,
+    "rank_change": 0,
     "rank": 97
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-58c9daa8dcb6eef87063dfa32929386d/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-02T18:05:01.68Z",
-      "updated": "2026-12-16T00:21:37.514Z",
-      "playing": 4442,
-      "visits": 2747831,
-      "favorites": 23199,
-      "likes": 4970,
-      "dislikes": 398,
+      "updated": "2026-12-16T13:17:05.553Z",
+      "playing": 4672,
+      "visits": 2763450,
+      "favorites": 23474,
+      "likes": 4982,
+      "dislikes": 399,
       "likeRatio": 92.6,
       "peak": 6040,
       "peakAt": 1797185591,
@@ -44,7 +44,7 @@
         "lowUsd": 43915,
         "highUsd": 117108,
         "monthlyRobux": 19261153,
-        "avgPlaying": 4241,
+        "avgPlaying": 4256,
         "basis": "Top Earning chart",
         "earningRank": 174,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        4145,
-        5927,
-        4728,
         4778,
         4927,
         5955,
@@ -110,12 +107,22 @@
         3974,
         4085,
         4215,
-        4356
+        4356,
+        4349,
+        4576,
+        4672
       ],
       "url": "https://www.roblox.com/games/73334228007177",
-      "change1h": 7.5,
-      "change24h": null,
+      "change1h": 7.4,
+      "change24h": 0.4,
       "updates": [
+        {
+          "ts": 1797426000,
+          "playing": 4576,
+          "before": 4176,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797382800,
           "playing": 4368,
@@ -177,13 +184,6 @@
           "playing": 5221,
           "before": null,
           "after": 4736,
-          "pct": null
-        },
-        {
-          "ts": 1797105600,
-          "playing": 5927,
-          "before": null,
-          "after": null,
           "pct": null
         }
       ]
@@ -296,27 +296,6 @@
       "updated": "2026-11-28T13:17:31.705Z"
     },
     {
-      "id": 2074238458,
-      "productId": 3728761056,
-      "name": "Auto Buy",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 50866685,
-        "name": "Knighty Knight",
-        "deprecatedId": 11937088903
-      },
-      "displayName": "Auto Buy",
-      "displayDescription": "",
-      "displayIconImageAssetId": 73643412267456,
-      "created": "2026-11-06T08:00:09.31Z",
-      "updated": "2026-11-28T13:17:15.276Z"
-    },
-    {
       "id": 2104774626,
       "productId": 3738138445,
       "name": "2x Raid Tokens",
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 138170958463473,
       "created": "2026-12-01T17:04:57.882Z",
       "updated": "2026-12-01T17:32:49.178Z"
+    },
+    {
+      "id": 2074238458,
+      "productId": 3728761056,
+      "name": "Auto Buy",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 50866685,
+        "name": "Knighty Knight",
+        "deprecatedId": 11937088903
+      },
+      "displayName": "Auto Buy",
+      "displayDescription": "",
+      "displayIconImageAssetId": 73643412267456,
+      "created": "2026-11-06T08:00:09.31Z",
+      "updated": "2026-11-28T13:17:15.276Z"
     },
     {
       "id": 2074460458,
@@ -510,27 +510,6 @@
         "updated": "2026-11-28T13:17:31.705Z"
       },
       {
-        "id": 2074238458,
-        "productId": 3728761056,
-        "name": "Auto Buy",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 50866685,
-          "name": "Knighty Knight",
-          "deprecatedId": 11937088903
-        },
-        "displayName": "Auto Buy",
-        "displayDescription": "",
-        "displayIconImageAssetId": 73643412267456,
-        "created": "2026-11-06T08:00:09.31Z",
-        "updated": "2026-11-28T13:17:15.276Z"
-      },
-      {
         "id": 2104774626,
         "productId": 3738138445,
         "name": "2x Raid Tokens",
@@ -550,6 +529,27 @@
         "displayIconImageAssetId": 138170958463473,
         "created": "2026-12-01T17:04:57.882Z",
         "updated": "2026-12-01T17:32:49.178Z"
+      },
+      {
+        "id": 2074238458,
+        "productId": 3728761056,
+        "name": "Auto Buy",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 50866685,
+          "name": "Knighty Knight",
+          "deprecatedId": 11937088903
+        },
+        "displayName": "Auto Buy",
+        "displayDescription": "",
+        "displayIconImageAssetId": 73643412267456,
+        "created": "2026-11-06T08:00:09.31Z",
+        "updated": "2026-11-28T13:17:15.276Z"
       },
       {
         "id": 2074460458,

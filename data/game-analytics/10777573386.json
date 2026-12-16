@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10777573386,
-  "checked_at": "2026-12-16T12:08:41Z",
+  "checked_at": "2026-12-16T13:31:29Z",
   "chart_entry": {
     "universe_id": 10777573386,
     "name": "[UPD 8] Build a Ball",
-    "playing": 7784,
+    "playing": 7935,
     "root_place_id": 123984778622549,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c25b56e62fff5f1e6b481fac29d9b36d/150/150/Image/Png/noFilter",
-    "rank_change": -3,
+    "rank_change": 0,
     "rank": 86
   },
   "robloxGame": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 6,
       "created": "2026-11-18T19:38:34.672Z",
       "updated": "2026-12-16T09:03:41.145Z",
-      "playing": 7745,
-      "visits": 2700369,
-      "favorites": 8575,
-      "likes": 4829,
-      "dislikes": 621,
+      "playing": 8003,
+      "visits": 2733058,
+      "favorites": 8717,
+      "likes": 4884,
+      "dislikes": 626,
       "likeRatio": 88.6,
       "peak": 9346,
       "peakAt": 1797171300,
@@ -44,7 +44,7 @@
         "lowUsd": 25587,
         "highUsd": 68233,
         "monthlyRobux": 11222495,
-        "avgPlaying": 6038,
+        "avgPlaying": 6087,
         "basis": "Top Earning chart",
         "earningRank": 286,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        7183,
-        7295,
-        7281,
         6996,
         6905,
         6559,
@@ -110,18 +107,21 @@
         6792,
         7056,
         7426,
-        7663
+        7663,
+        7970,
+        8187,
+        8003
       ],
       "url": "https://www.roblox.com/games/123984778622549",
-      "change1h": 6.7,
-      "change24h": 9.2,
+      "change1h": 0.4,
+      "change24h": 9.9,
       "updates": [
         {
           "ts": 1797412500,
           "playing": 6026,
           "before": 5933,
-          "after": 6968,
-          "pct": 17.4
+          "after": 7040,
+          "pct": 18.7
         },
         {
           "ts": 1797326100,
@@ -198,27 +198,6 @@
       "updated": "2026-12-03T07:28:14.658Z"
     },
     {
-      "id": 2110693876,
-      "productId": 3741030234,
-      "name": "2x Cursed Tokens",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 611551889,
-        "name": "I just want 200 CCU",
-        "deprecatedId": 12019930280
-      },
-      "displayName": "2x Cursed Tokens",
-      "displayDescription": "Doubles all Cursed Tokens earned from Cursed World enemies and Boss Raids. Yours forever.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-07T05:46:46.974Z",
-      "updated": "2026-12-07T05:46:46.974Z"
-    },
-    {
       "id": 2097280569,
       "productId": 3733876384,
       "name": "4x Speed",
@@ -238,6 +217,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-11-20T09:02:31.19Z",
       "updated": "2026-11-23T01:00:51.667Z"
+    },
+    {
+      "id": 2110693876,
+      "productId": 3741030234,
+      "name": "2x Cursed Tokens",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 611551889,
+        "name": "I just want 200 CCU",
+        "deprecatedId": 12019930280
+      },
+      "displayName": "2x Cursed Tokens",
+      "displayDescription": "Doubles all Cursed Tokens earned from Cursed World enemies and Boss Raids. Yours forever.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-07T05:46:46.974Z",
+      "updated": "2026-12-07T05:46:46.974Z"
     }
   ],
   "errors": [],
@@ -265,27 +265,6 @@
         "updated": "2026-12-03T07:28:14.658Z"
       },
       {
-        "id": 2110693876,
-        "productId": 3741030234,
-        "name": "2x Cursed Tokens",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 611551889,
-          "name": "I just want 200 CCU",
-          "deprecatedId": 12019930280
-        },
-        "displayName": "2x Cursed Tokens",
-        "displayDescription": "Doubles all Cursed Tokens earned from Cursed World enemies and Boss Raids. Yours forever.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-07T05:46:46.974Z",
-        "updated": "2026-12-07T05:46:46.974Z"
-      },
-      {
         "id": 2097280569,
         "productId": 3733876384,
         "name": "4x Speed",
@@ -305,6 +284,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-11-20T09:02:31.19Z",
         "updated": "2026-11-23T01:00:51.667Z"
+      },
+      {
+        "id": 2110693876,
+        "productId": 3741030234,
+        "name": "2x Cursed Tokens",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 611551889,
+          "name": "I just want 200 CCU",
+          "deprecatedId": 12019930280
+        },
+        "displayName": "2x Cursed Tokens",
+        "displayDescription": "Doubles all Cursed Tokens earned from Cursed World enemies and Boss Raids. Yours forever.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-07T05:46:46.974Z",
+        "updated": "2026-12-07T05:46:46.974Z"
       }
     ],
     "nextPageToken": ""

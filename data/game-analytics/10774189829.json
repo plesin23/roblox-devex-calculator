@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10774189829,
-  "checked_at": "2026-12-16T12:08:14Z",
+  "checked_at": "2026-12-16T13:31:02Z",
   "chart_entry": {
     "universe_id": 10774189829,
     "name": "Football Superstar",
-    "playing": 5021,
+    "playing": 6094,
     "root_place_id": 138761000050894,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0bb1295baee78e99eb635f48647f62db/150/150/Image/Png/noFilter",
-    "rank_change": -5,
+    "rank_change": 0,
     "rank": 69
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0bb1295baee78e99eb635f48647f62db/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-01T14:08:32.434Z",
-      "updated": "2026-12-15T21:57:16.449Z",
-      "playing": 5141,
-      "visits": 3335237,
-      "favorites": 93234,
-      "likes": 36954,
-      "dislikes": 2147,
+      "updated": "2026-12-16T12:22:37.489Z",
+      "playing": 6160,
+      "visits": 3355806,
+      "favorites": 93766,
+      "likes": 37154,
+      "dislikes": 2157,
       "likeRatio": 94.5,
       "peak": 7548,
       "peakAt": 1797346800,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 5500,
+        "avgPlaying": 5477,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        5712,
-        6072,
-        6711,
         7001,
         7371,
         7548,
@@ -112,12 +109,22 @@
         4171,
         4319,
         4476,
-        5021
+        5021,
+        5392,
+        5819,
+        6160
       ],
       "url": "https://www.roblox.com/games/138761000050894",
-      "change1h": 16.7,
-      "change24h": -6.9,
+      "change1h": 14.2,
+      "change24h": -8.2,
       "updates": [
+        {
+          "ts": 1797424200,
+          "playing": 5392,
+          "before": 4374,
+          "after": 5867,
+          "pct": 34.1
+        },
         {
           "ts": 1797369300,
           "playing": 5389,
@@ -180,13 +187,6 @@
           "before": 4009,
           "after": 3558,
           "pct": -11.3
-        },
-        {
-          "ts": 1796931000,
-          "playing": 3507,
-          "before": 3805,
-          "after": 3227,
-          "pct": -15.2
         }
       ]
     }
@@ -319,27 +319,6 @@
       "updated": "2026-12-10T15:03:42.599Z"
     },
     {
-      "id": 2085026273,
-      "productId": 3730711474,
-      "name": "Calendar Sim",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 921303029,
-        "name": "Best Breads Games",
-        "deprecatedId": 11724850310
-      },
-      "displayName": "Calendar Sim",
-      "displayDescription": "Allows you to pick any date in the calendar and the game will simulate all days and matches prior to the day you've chosen. Stops for transfer offers and important decisions.",
-      "displayIconImageAssetId": 140237082084709,
-      "created": "2026-11-12T20:38:15.988Z",
-      "updated": "2026-11-24T15:11:36.165Z"
-    },
-    {
       "id": 2117676904,
       "productId": 3742524549,
       "name": "Retry Pass",
@@ -359,6 +338,27 @@
       "displayIconImageAssetId": 138096887159122,
       "created": "2026-12-10T15:02:41.195Z",
       "updated": "2026-12-10T15:02:59.115Z"
+    },
+    {
+      "id": 2085026273,
+      "productId": 3730711474,
+      "name": "Calendar Sim",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 921303029,
+        "name": "Best Breads Games",
+        "deprecatedId": 11724850310
+      },
+      "displayName": "Calendar Sim",
+      "displayDescription": "Allows you to pick any date in the calendar and the game will simulate all days and matches prior to the day you've chosen. Stops for transfer offers and important decisions.",
+      "displayIconImageAssetId": 140237082084709,
+      "created": "2026-11-12T20:38:15.988Z",
+      "updated": "2026-11-24T15:11:36.165Z"
     },
     {
       "id": 2099980944,
@@ -617,27 +617,6 @@
         "updated": "2026-12-10T15:03:42.599Z"
       },
       {
-        "id": 2085026273,
-        "productId": 3730711474,
-        "name": "Calendar Sim",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 921303029,
-          "name": "Best Breads Games",
-          "deprecatedId": 11724850310
-        },
-        "displayName": "Calendar Sim",
-        "displayDescription": "Allows you to pick any date in the calendar and the game will simulate all days and matches prior to the day you've chosen. Stops for transfer offers and important decisions.",
-        "displayIconImageAssetId": 140237082084709,
-        "created": "2026-11-12T20:38:15.988Z",
-        "updated": "2026-11-24T15:11:36.165Z"
-      },
-      {
         "id": 2117676904,
         "productId": 3742524549,
         "name": "Retry Pass",
@@ -657,6 +636,27 @@
         "displayIconImageAssetId": 138096887159122,
         "created": "2026-12-10T15:02:41.195Z",
         "updated": "2026-12-10T15:02:59.115Z"
+      },
+      {
+        "id": 2085026273,
+        "productId": 3730711474,
+        "name": "Calendar Sim",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 921303029,
+          "name": "Best Breads Games",
+          "deprecatedId": 11724850310
+        },
+        "displayName": "Calendar Sim",
+        "displayDescription": "Allows you to pick any date in the calendar and the game will simulate all days and matches prior to the day you've chosen. Stops for transfer offers and important decisions.",
+        "displayIconImageAssetId": 140237082084709,
+        "created": "2026-11-12T20:38:15.988Z",
+        "updated": "2026-11-24T15:11:36.165Z"
       },
       {
         "id": 2099980944,

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10777010181,
-  "checked_at": "2026-12-16T12:08:02Z",
+  "checked_at": "2026-12-16T13:30:51Z",
   "chart_entry": {
     "universe_id": 10777010181,
     "name": " VARO PVP ⚔️",
-    "playing": 5052,
+    "playing": 5492,
     "root_place_id": 112778548846400,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-efbf2f6286c6e29ff115001fc7117066/150/150/Image/Png/noFilter",
-    "rank_change": -2,
+    "rank_change": 0,
     "rank": 60
   },
   "robloxGame": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 12,
       "created": "2026-11-15T22:41:55.231Z",
       "updated": "2026-12-16T09:58:19.32Z",
-      "playing": 5093,
-      "visits": 2136684,
-      "favorites": 4752,
-      "likes": 838,
-      "dislikes": 288,
-      "likeRatio": 74.4,
+      "playing": 5575,
+      "visits": 2181487,
+      "favorites": 4864,
+      "likes": 852,
+      "dislikes": 291,
+      "likeRatio": 74.5,
       "peak": 5952,
       "peakAt": 1797345000,
       "trackedSince": 1796583767,
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        5146,
-        5331,
-        5587,
         5686,
         5952,
         5851,
@@ -112,11 +109,14 @@
         4575,
         4785,
         4851,
-        5044
+        5044,
+        5270,
+        5306,
+        5575
       ],
       "url": "https://www.roblox.com/games/112778548846400",
-      "change1h": 5.9,
-      "change24h": 0.9,
+      "change1h": 5.8,
+      "change24h": -0.2,
       "updates": [
         {
           "ts": 1797411600,
@@ -361,27 +361,6 @@
       "updated": "2026-12-09T19:50:26.06Z"
     },
     {
-      "id": 2088839452,
-      "productId": 3732378548,
-      "name": "Kit: Trapper",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Kit: Trapper",
-      "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-      "displayIconImageAssetId": 124015872398264,
-      "created": "2026-11-16T16:26:47.466Z",
-      "updated": "2026-12-09T19:50:26.06Z"
-    },
-    {
       "id": 2089877387,
       "productId": 3732378639,
       "name": "All Kits",
@@ -401,6 +380,27 @@
       "displayIconImageAssetId": 125220934450368,
       "created": "2026-11-16T16:27:06.632Z",
       "updated": "2026-12-10T19:57:44.329Z"
+    },
+    {
+      "id": 2088839452,
+      "productId": 3732378548,
+      "name": "Kit: Trapper",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Kit: Trapper",
+      "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+      "displayIconImageAssetId": 124015872398264,
+      "created": "2026-11-16T16:26:47.466Z",
+      "updated": "2026-12-09T19:50:26.06Z"
     },
     {
       "id": 2088683335,
@@ -701,27 +701,6 @@
         "updated": "2026-12-09T19:50:26.06Z"
       },
       {
-        "id": 2088839452,
-        "productId": 3732378548,
-        "name": "Kit: Trapper",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Kit: Trapper",
-        "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-        "displayIconImageAssetId": 124015872398264,
-        "created": "2026-11-16T16:26:47.466Z",
-        "updated": "2026-12-09T19:50:26.06Z"
-      },
-      {
         "id": 2089877387,
         "productId": 3732378639,
         "name": "All Kits",
@@ -741,6 +720,27 @@
         "displayIconImageAssetId": 125220934450368,
         "created": "2026-11-16T16:27:06.632Z",
         "updated": "2026-12-10T19:57:44.329Z"
+      },
+      {
+        "id": 2088839452,
+        "productId": 3732378548,
+        "name": "Kit: Trapper",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Kit: Trapper",
+        "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+        "displayIconImageAssetId": 124015872398264,
+        "created": "2026-11-16T16:26:47.466Z",
+        "updated": "2026-12-09T19:50:26.06Z"
       },
       {
         "id": 2088683335,
