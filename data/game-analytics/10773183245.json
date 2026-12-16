@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773183245,
-  "checked_at": "2026-12-16T13:30:47Z",
+  "checked_at": "2026-12-16T15:13:58Z",
   "chart_entry": {
     "universe_id": 10773183245,
     "name": "Project Intercept (UPDATE)",
-    "playing": 4717,
+    "playing": 5434,
     "root_place_id": 104009400342433,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 57
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773183245,
+    "rootPlaceId": 104009400342433,
+    "name": "Project Intercept (UPDATE)",
+    "description": "Project Intercept\n\nBuild your base. Defend your skies. Strike back.\n\n🛢️ Drill oil and earn cash to grow your island base\n🏭 Build missiles in your Rocket Works factory\n🛡️ Deploy real-world air defenses: C-RAM, Patriot, Iron Dome, THAAD, S-400 and Arrow 3\n🎯 Intercept incoming rockets, cruise missiles, drones and ballistic missiles\n⚔️ Declare war on other commanders and launch strikes on their bases\n☢️ Research the Nuclear Program and build a missile silo\n🎖️ Rank up from Private to General\n🌩️ World events change the battlefield\n\nPlay on PC or mobile. Can your defenses hold?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 866347169,
+      "name": "WeMakeGame!",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 5437,
+    "visits": 2641630,
+    "maxPlayers": 6,
+    "created": "2026-10-26T20:53:59.601Z",
+    "updated": "2026-12-15T13:09:53.746Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 22055,
+    "canonicalUrlPath": "/games/104009400342433/Project-Intercept",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773183245,
@@ -30,11 +70,11 @@
       "maxPlayers": 6,
       "created": "2026-10-26T20:53:59.601Z",
       "updated": "2026-12-15T13:09:53.746Z",
-      "playing": 4705,
-      "visits": 2608903,
-      "favorites": 21826,
-      "likes": 20290,
-      "dislikes": 2634,
+      "playing": 5594,
+      "visits": 2643062,
+      "favorites": 22062,
+      "likes": 20420,
+      "dislikes": 2649,
       "likeRatio": 88.5,
       "peak": 7532,
       "peakAt": 1797187500,
@@ -44,7 +84,7 @@
         "lowUsd": 42072,
         "highUsd": 112193,
         "monthlyRobux": 18452818,
-        "avgPlaying": 4439,
+        "avgPlaying": 4410,
         "basis": "Top Earning chart",
         "earningRank": 181,
         "tiers": {
@@ -63,9 +103,6 @@
         }
       },
       "spark": [
-        5383,
-        5337,
-        5464,
         5515,
         5526,
         5573,
@@ -110,11 +147,14 @@
         4354,
         4411,
         4515,
-        4705
+        4705,
+        4845,
+        4812,
+        5005
       ],
       "url": "https://www.roblox.com/games/104009400342433",
-      "change1h": 6.7,
-      "change24h": -8.8,
+      "change1h": 16.8,
+      "change24h": 2,
       "updates": [
         {
           "ts": 1797337800,
@@ -205,27 +245,6 @@
       "updated": "2026-10-30T21:27:26.41Z"
     },
     {
-      "id": 2068262018,
-      "productId": 3728181378,
-      "name": "STARTER PACK",
-      "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 866347169,
-        "name": "WeMakeGame!",
-        "deprecatedId": 12108918191
-      },
-      "displayName": "STARTER PACK",
-      "displayDescription": "1x patriot, 15K CASH",
-      "displayIconImageAssetId": 131415789247654,
-      "created": "2026-11-04T12:13:14.92Z",
-      "updated": "2026-11-04T12:14:25.129Z"
-    },
-    {
       "id": 2098428497,
       "productId": 3736518328,
       "name": "VIP",
@@ -245,6 +264,27 @@
       "displayIconImageAssetId": 137416992402767,
       "created": "2026-11-26T11:46:23.681Z",
       "updated": "2026-11-28T14:43:06.667Z"
+    },
+    {
+      "id": 2068262018,
+      "productId": 3728181378,
+      "name": "STARTER PACK",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 866347169,
+        "name": "WeMakeGame!",
+        "deprecatedId": 12108918191
+      },
+      "displayName": "STARTER PACK",
+      "displayDescription": "1x patriot, 15K CASH",
+      "displayIconImageAssetId": 131415789247654,
+      "created": "2026-11-04T12:13:14.92Z",
+      "updated": "2026-11-04T12:14:25.129Z"
     },
     {
       "id": 2079380421,
@@ -335,27 +375,6 @@
         "updated": "2026-10-30T21:27:26.41Z"
       },
       {
-        "id": 2068262018,
-        "productId": 3728181378,
-        "name": "STARTER PACK",
-        "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 866347169,
-          "name": "WeMakeGame!",
-          "deprecatedId": 12108918191
-        },
-        "displayName": "STARTER PACK",
-        "displayDescription": "1x patriot, 15K CASH",
-        "displayIconImageAssetId": 131415789247654,
-        "created": "2026-11-04T12:13:14.92Z",
-        "updated": "2026-11-04T12:14:25.129Z"
-      },
-      {
         "id": 2098428497,
         "productId": 3736518328,
         "name": "VIP",
@@ -375,6 +394,27 @@
         "displayIconImageAssetId": 137416992402767,
         "created": "2026-11-26T11:46:23.681Z",
         "updated": "2026-11-28T14:43:06.667Z"
+      },
+      {
+        "id": 2068262018,
+        "productId": 3728181378,
+        "name": "STARTER PACK",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 866347169,
+          "name": "WeMakeGame!",
+          "deprecatedId": 12108918191
+        },
+        "displayName": "STARTER PACK",
+        "displayDescription": "1x patriot, 15K CASH",
+        "displayIconImageAssetId": 131415789247654,
+        "created": "2026-11-04T12:13:14.92Z",
+        "updated": "2026-11-04T12:14:25.129Z"
       },
       {
         "id": 2079380421,

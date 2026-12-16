@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10770696883,
-  "checked_at": "2026-12-16T13:31:34Z",
+  "checked_at": "2026-12-16T15:14:53Z",
   "chart_entry": {
     "universe_id": 10770696883,
     "name": "ProRiders [BETA]🎄❄️",
-    "playing": 3920,
+    "playing": 4355,
     "root_place_id": 131297855122219,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cfb1a1fbb49fae5222729a60633cbf06/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 91
+    "rank_change": -2,
+    "rank": 93
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770696883,
+    "rootPlaceId": 131297855122219,
+    "name": "ProRiders [BETA]🎄❄️",
+    "description": "🛴 ProRiders - the electric scooter life in Kirin Bay\n\nRide real-inspired e-scooters through a living open city: beach, downtown, hills and a motorway with speed cameras.\n\n⚡ What you can do\n• Tune your scooter with real parts: motors, batteries, tyres, brakes, VESC settings (push too far and you can burn the motor!)\n• Race the city routes, pull wheelies, dodge the police\n• Earn money riding, delivering food, and from jobs\n• Use your in-game phone: store, garage, maps, bank, messages, contacts\n• Build your garage, customise colours, LEDs and stickers\n• Play with up to 10 players per server\n\n🚧 BETA VERSION\n\n\nCreated by briz_developer",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 7849093260,
+      "name": "briz_developer",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 4343,
+    "visits": 6179455,
+    "maxPlayers": 10,
+    "created": "2026-10-13T17:54:00.333Z",
+    "updated": "2026-12-16T14:46:56.982Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Vehicle Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 70499,
+    "canonicalUrlPath": "/games/131297855122219/ProRiders",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10770696883,
@@ -29,43 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cfb1a1fbb49fae5222729a60633cbf06/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-10-13T17:54:00.333Z",
-      "updated": "2026-12-14T19:11:48.865Z",
-      "playing": 3908,
-      "visits": 6147408,
-      "favorites": 70208,
-      "likes": 29388,
-      "dislikes": 601,
+      "updated": "2026-12-16T14:46:56.982Z",
+      "playing": 4342,
+      "visits": 6181259,
+      "favorites": 70513,
+      "likes": 29456,
+      "dislikes": 609,
       "likeRatio": 98,
       "peak": 6687,
       "peakAt": 1797188400,
       "trackedSince": 1795985815,
       "estRevenue": {
-        "monthlyUsd": 24910,
-        "lowUsd": 14946,
-        "highUsd": 39856,
-        "monthlyRobux": 6555328,
-        "avgPlaying": 1678,
+        "monthlyUsd": 24968,
+        "lowUsd": 14981,
+        "highUsd": 39949,
+        "monthlyRobux": 6570555,
+        "avgPlaying": 1718,
         "basis": "Top Earning chart",
-        "earningRank": 469,
+        "earningRank": 468,
         "tiers": {
           "low": {
-            "usd": 14946,
-            "robux": 3933197
+            "usd": 14981,
+            "robux": 3942333
           },
           "typical": {
-            "usd": 24910,
-            "robux": 6555328
+            "usd": 24968,
+            "robux": 6570555
           },
           "high": {
-            "usd": 39856,
-            "robux": 10488525
+            "usd": 39949,
+            "robux": 10512888
           }
         }
       },
       "spark": [
-        889,
-        938,
-        1024,
         1148,
         1293,
         1549,
@@ -110,12 +147,22 @@
         2444,
         2868,
         3489,
-        3908
+        3908,
+        4100,
+        4338,
+        4372
       ],
       "url": "https://www.roblox.com/games/131297855122219",
-      "change1h": 36.3,
-      "change24h": 20.4,
+      "change1h": 4.1,
+      "change24h": 4.4,
       "updates": [
+        {
+          "ts": 1797428700,
+          "playing": 4068,
+          "before": 2569,
+          "after": 4289,
+          "pct": 67
+        },
         {
           "ts": 1797273000,
           "playing": 5712,
@@ -177,13 +224,6 @@
           "playing": 331,
           "before": null,
           "after": 333,
-          "pct": null
-        },
-        {
-          "ts": 1796402700,
-          "playing": 1899,
-          "before": null,
-          "after": 1947,
           "pct": null
         }
       ]

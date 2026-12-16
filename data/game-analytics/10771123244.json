@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10771123244,
-  "checked_at": "2026-12-16T13:30:50Z",
+  "checked_at": "2026-12-16T15:14:01Z",
   "chart_entry": {
     "universe_id": 10771123244,
     "name": "Grow a Fruit to Fight!",
-    "playing": 8067,
+    "playing": 7870,
     "root_place_id": 88406859108552,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 59
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10771123244,
+    "rootPlaceId": 88406859108552,
+    "name": "Grow a Fruit to Fight!",
+    "description": "BECOME THE PIRATE KING! 👑\n\n🔥 Welcome to Grow a Fruit to fight 🔥\n\n🌍 Explore a massive world filled with mysteries, dangerous monsters, and powerful bosses!\n\n🍏 Find hidden Fruit Envelopes scattered across the map and discover amazing fruits with incredible powers!\n\n⚡ Eat Devil Fruits to unlock powerful abilities and become a legendary fighter!\n\n⚔️ Defeat monsters and EPIC BOSSES using your incredible fruit powers!\n\n💪 Grow stronger, master your abilities, and become an unstoppable pirate!\n\n👑 YOUR ULTIMATE GOAL: BECOME THE KING OF THE PIRATES!\n\n🌟 ARE YOU READY TO BECOME A LEGEND? 🌟\n\n👍 LIKE the game to show your support!\n\n⭐ FAVORITE the game so you never miss an adventure!\n\n🏴‍☠️ YOUR PIRATE JOURNEY STARTS NOW!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 672041919,
+      "name": "Mazur games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 7868,
+    "visits": 1876548,
+    "maxPlayers": 6,
+    "created": "2026-10-15T22:25:41.043Z",
+    "updated": "2026-12-16T15:04:55.3Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Incremental Simulator",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 60137,
+    "canonicalUrlPath": "/games/88406859108552/Grow-a-Fruit-to-Fight",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10771123244,
@@ -29,44 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-e9869c1608278d47113894677e829c58/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-15T22:25:41.043Z",
-      "updated": "2026-12-16T12:31:43.907Z",
-      "playing": 8102,
-      "visits": 1833964,
-      "favorites": 58995,
-      "likes": 17553,
-      "dislikes": 548,
+      "updated": "2026-12-16T15:04:55.3Z",
+      "playing": 7811,
+      "visits": 1878339,
+      "favorites": 60190,
+      "likes": 17898,
+      "dislikes": 553,
       "likeRatio": 97,
       "peak": 8229,
       "peakAt": 1797346593,
       "trackedSince": 1797316200,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 6045,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 6146,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        5170,
-        5197,
         8180,
         7976,
         7608,
@@ -111,12 +149,22 @@
         6919,
         7262,
         7837,
-        8102
+        8102,
+        8213,
+        8079,
+        8097
       ],
       "url": "https://www.roblox.com/games/88406859108552",
-      "change1h": 11.6,
-      "change24h": null,
+      "change1h": -3.9,
+      "change24h": -4.3,
       "updates": [
+        {
+          "ts": 1797433200,
+          "playing": 8097,
+          "before": 7785,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797415200,
           "playing": 5598,

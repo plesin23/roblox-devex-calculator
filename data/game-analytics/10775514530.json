@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775514530,
-  "checked_at": "2026-12-16T13:30:59Z",
+  "checked_at": "2026-12-16T15:14:15Z",
   "chart_entry": {
     "universe_id": 10775514530,
     "name": "Chess Battle",
-    "playing": 4314,
+    "playing": 4582,
     "root_place_id": 99228700827400,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 67
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10775514530,
+    "rootPlaceId": 99228700827400,
+    "name": "Chess Battle",
+    "description": "Play rated chess games, challenge bots, solve puzzles, and sharpen your skills.\n\n⚔️ Compete against real players in rated online matches\n🤖 Challenge bots from beginner to master\n🧩 Solve chess puzzles and improve your tactics\n📊 Review your games and explore positions with the analysis board\n📖 Discover openings as you play\n🥇 Rank up from Bronze to Grand Master and climb the leaderboards\n\n👶 New to chess? Start with a beginner bot and build your skills one move at a time!\n\n👍 Like and ⭐ Favourite for future updates!\n\n⚠️ WARNING: Cheaters will be permanently banned with no second chances, our anticheat & moderators will catch you.\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 446201216,
+      "name": "Forced En Passant",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 4589,
+    "visits": 7018304,
+    "maxPlayers": 50,
+    "created": "2026-11-09T10:33:42.47Z",
+    "updated": "2026-12-16T08:48:48.964Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Strategy",
+    "genre_l2": "Board & Card Games",
+    "untranslated_genre_l1": "strategy",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 8785,
+    "canonicalUrlPath": "/games/99228700827400/Chess-Battle",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10775514530,
@@ -30,44 +70,41 @@
       "maxPlayers": 50,
       "created": "2026-11-09T10:33:42.47Z",
       "updated": "2026-12-16T08:48:48.964Z",
-      "playing": 4315,
-      "visits": 6961464,
-      "favorites": 8639,
-      "likes": 6086,
-      "dislikes": 945,
+      "playing": 4625,
+      "visits": 7020704,
+      "favorites": 8770,
+      "likes": 6135,
+      "dislikes": 950,
       "likeRatio": 86.6,
       "peak": 5298,
       "peakAt": 1797384600,
       "trackedSince": 1795933800,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 3939,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 3980,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3847,
-        3931,
-        3996,
         4288,
         4490,
         4594,
@@ -112,11 +149,14 @@
         3502,
         3962,
         4181,
-        4315
+        4315,
+        4437,
+        4404,
+        4543
       ],
       "url": "https://www.roblox.com/games/99228700827400",
-      "change1h": 8.9,
-      "change24h": 14,
+      "change1h": 2,
+      "change24h": 12.7,
       "updates": [
         {
           "ts": 1797410700,

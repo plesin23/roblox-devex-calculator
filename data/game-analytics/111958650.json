@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 111958650,
-  "checked_at": "2026-12-16T13:29:17Z",
+  "checked_at": "2026-12-16T15:12:33Z",
   "chart_entry": {
     "universe_id": 111958650,
     "name": "[❄️] Arsenal",
-    "playing": 3834,
+    "playing": 3958,
     "root_place_id": 286090429,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 52
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 111958650,
+    "rootPlaceId": 286090429,
+    "name": "[❄️] Arsenal",
+    "description": "Race to the top through a massive Arsenal of weapons! \n\nConquer the day in fast paced arcade gameplay, from bazookas to spell books, each weapon will keep you guessing on what's next! \n\nEarn BattleBucks and trick out your game with a huge cast of characters, melees, kill effects, skins and more!\n\nJoin the ROLVe group for an in-game chat tag and 25% more BattleBucks and XP!\n\n",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 2613928,
+      "name": "ROLVe",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "Ninja"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3917,
+    "visits": 6348500531,
+    "maxPlayers": 16,
+    "created": "2015-08-18T06:19:03.177Z",
+    "updated": "2026-12-16T12:59:44.299Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "Fighting",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": false,
+    "isFavoritedByUser": false,
+    "favoritedCount": 11537730,
+    "canonicalUrlPath": "/games/286090429/Arsenal",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 111958650,
@@ -30,44 +70,41 @@
       "maxPlayers": 16,
       "created": "2015-08-18T06:19:03.177Z",
       "updated": "2026-12-16T12:59:44.299Z",
-      "playing": 3832,
-      "visits": 6348450610,
-      "favorites": 11537703,
-      "likes": 5136277,
-      "dislikes": 667346,
+      "playing": 3976,
+      "visits": 6348502044,
+      "favorites": 11537731,
+      "likes": 5136300,
+      "dislikes": 667347,
       "likeRatio": 88.5,
       "peak": 5967,
       "peakAt": 1797387449,
       "trackedSince": 1795931636,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 3902,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 3915,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2960,
-        3143,
-        3148,
         3349,
         3488,
         3798,
@@ -112,18 +149,21 @@
         3132,
         3315,
         3460,
-        3663
+        3663,
+        3897,
+        3881,
+        3927
       ],
       "url": "https://www.roblox.com/games/286090429",
-      "change1h": 13.1,
-      "change24h": 17.6,
+      "change1h": 2.4,
+      "change24h": 15.5,
       "updates": [
         {
           "ts": 1797426000,
           "playing": 3584,
           "before": 3074,
-          "after": null,
-          "pct": null
+          "after": 3858,
+          "pct": 25.5
         },
         {
           "ts": 1797381900,
