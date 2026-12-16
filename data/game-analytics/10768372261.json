@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10768372261,
-  "checked_at": "2026-12-16T15:10:54Z",
+  "checked_at": "2026-12-16T16:01:31Z",
   "chart_entry": {
     "universe_id": 10768372261,
     "name": "Patrol Sim",
-    "playing": 34542,
+    "playing": 35811,
     "root_place_id": 99890824883215,
-    "creator": "",
-    "visits": null,
+    "creator": "Blackbox Express",
+    "visits": 28405914,
     "icon_url": "https://tr.rbxcdn.com/180DAY-37f19c79a9001585e4cbeab2528db282/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 7
+    "rank_change": -1,
+    "rank": 8
   },
   "robloxGame": {
     "id": 10768372261,
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 34589,
-    "visits": 28291441,
+    "playing": 35811,
+    "visits": 28405914,
     "maxPlayers": 12,
     "created": "2026-09-27T20:19:28.75Z",
-    "updated": "2026-12-16T15:01:00.777Z",
+    "updated": "2026-12-16T15:58:44.209Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 120926,
+    "favoritedCount": 121362,
     "canonicalUrlPath": "/games/99890824883215/Patrol-Sim",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,42 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-37f19c79a9001585e4cbeab2528db282/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-09-27T20:19:28.75Z",
-      "updated": "2026-12-16T15:01:00.777Z",
-      "playing": 34589,
-      "visits": 28291884,
-      "favorites": 120940,
-      "likes": 37594,
-      "dislikes": 2266,
+      "updated": "2026-12-16T15:58:44.209Z",
+      "playing": 35811,
+      "visits": 28406222,
+      "favorites": 121362,
+      "likes": 37728,
+      "dislikes": 2274,
       "likeRatio": 94.3,
       "peak": 62580,
       "peakAt": 1797184800,
       "trackedSince": 1796147607,
       "estRevenue": {
-        "monthlyUsd": 318347,
-        "lowUsd": 191008,
-        "highUsd": 509355,
-        "monthlyRobux": 83775553,
-        "avgPlaying": 29977,
+        "monthlyUsd": 343140,
+        "lowUsd": 205884,
+        "highUsd": 549023,
+        "monthlyRobux": 90299912,
+        "avgPlaying": 29961,
         "basis": "Top Earning chart",
-        "earningRank": 45,
+        "earningRank": 42,
         "tiers": {
           "low": {
-            "usd": 191008,
-            "robux": 50265332
+            "usd": 205884,
+            "robux": 54179947
           },
           "typical": {
-            "usd": 318347,
-            "robux": 83775553
+            "usd": 343140,
+            "robux": 90299912
           },
           "high": {
-            "usd": 509355,
-            "robux": 134040884
+            "usd": 549023,
+            "robux": 144479858
           }
         }
       },
       "spark": [
-        35262,
-        36822,
         38110,
         38316,
         38441,
@@ -150,12 +148,21 @@
         33323,
         34453,
         34322,
-        34710
+        34710,
+        35241,
+        35811
       ],
       "url": "https://www.roblox.com/games/99890824883215",
-      "change1h": 0.5,
-      "change24h": -0.2,
+      "change1h": 3.2,
+      "change24h": -2.7,
       "updates": [
+        {
+          "ts": 1797435900,
+          "playing": 35632,
+          "before": 33825,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797409800,
           "playing": 19888,
@@ -218,13 +225,6 @@
           "before": 34575,
           "after": 25525,
           "pct": -26.2
-        },
-        {
-          "ts": 1797290100,
-          "playing": 32263,
-          "before": 34662,
-          "after": 34575,
-          "pct": -0.3
         }
       ]
     }
