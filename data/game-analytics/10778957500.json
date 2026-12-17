@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10778957500,
-  "checked_at": "2026-12-17T16:03:43Z",
+  "checked_at": "2026-12-17T17:07:15Z",
   "chart_entry": {
     "universe_id": 10778957500,
     "name": "For Glory (Ragdoll Gladiators)",
-    "playing": 3785,
+    "playing": 4072,
     "root_place_id": 80945940470127,
     "creator": "",
     "visits": null,
@@ -13,182 +13,48 @@
     "rank_change": 0,
     "rank": 39
   },
-  "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10778957500,
-      "placeId": 80945940470127,
-      "name": "For Glory (Ragdoll Gladiators)",
-      "creator": {
-        "id": 653968994,
-        "name": "Performative Turtles",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Action",
-      "icon": "https://tr.rbxcdn.com/180DAY-1f49c7c4394bc4c2917b561f24920ccd/150/150/Image/Png/noFilter",
-      "maxPlayers": 20,
-      "created": "2026-11-25T05:41:19.178Z",
-      "updated": "2026-12-17T13:58:34.762Z",
-      "playing": 3816,
-      "visits": 3096348,
-      "favorites": 58946,
-      "likes": 28236,
-      "dislikes": 1922,
-      "likeRatio": 93.6,
-      "peak": 5098,
-      "peakAt": 1797192000,
-      "trackedSince": 1796930100,
-      "estRevenue": {
-        "monthlyUsd": 52311,
-        "lowUsd": 31386,
-        "highUsd": 83697,
-        "monthlyRobux": 13766003,
-        "avgPlaying": 3075,
-        "basis": "Top Earning chart",
-        "earningRank": 237,
-        "tiers": {
-          "low": {
-            "usd": 31386,
-            "robux": 8259602
-          },
-          "typical": {
-            "usd": 52311,
-            "robux": 13766003
-          },
-          "high": {
-            "usd": 83697,
-            "robux": 22025604
-          }
-        }
-      },
-      "spark": [
-        4136,
-        3971,
-        3934,
-        3798,
-        3781,
-        3940,
-        3789,
-        3748,
-        3609,
-        3530,
-        3434,
-        3472,
-        3382,
-        3418,
-        3461,
-        3150,
-        3143,
-        3027,
-        3016,
-        3064,
-        2963,
-        2881,
-        2823,
-        2642,
-        2490,
-        2405,
-        2333,
-        2217,
-        2288,
-        2264,
-        2302,
-        2187,
-        2178,
-        2203,
-        2135,
-        2284,
-        2366,
-        2467,
-        2680,
-        2945,
-        3060,
-        3156,
-        3291,
-        3369,
-        3360,
-        3586,
-        3728,
-        3765
-      ],
-      "url": "https://www.roblox.com/games/80945940470127",
-      "change1h": 6.4,
-      "change24h": -16.9,
-      "updates": [
-        {
-          "ts": 1797509700,
-          "playing": 2995,
-          "before": 2434,
-          "after": 3368,
-          "pct": 38.4
-        },
-        {
-          "ts": 1797498000,
-          "playing": 2203,
-          "before": 2221,
-          "after": 2416,
-          "pct": 8.8
-        },
-        {
-          "ts": 1797486300,
-          "playing": 2230,
-          "before": 2577,
-          "after": 2221,
-          "pct": -13.8
-        },
-        {
-          "ts": 1797474600,
-          "playing": 2963,
-          "before": 3132,
-          "after": 2577,
-          "pct": -17.7
-        },
-        {
-          "ts": 1797454800,
-          "playing": 3530,
-          "before": 3775,
-          "after": 3386,
-          "pct": -10.3
-        },
-        {
-          "ts": 1797438600,
-          "playing": 4136,
-          "before": 4509,
-          "after": 3883,
-          "pct": -13.9
-        },
-        {
-          "ts": 1797425100,
-          "playing": 3976,
-          "before": 2880,
-          "after": 4495,
-          "pct": 56.1
-        },
-        {
-          "ts": 1797411600,
-          "playing": 2051,
-          "before": 2330,
-          "after": 2679,
-          "pct": 15
-        },
-        {
-          "ts": 1797397200,
-          "playing": 2396,
-          "before": 2817,
-          "after": 2353,
-          "pct": -16.5
-        },
-        {
-          "ts": 1797373800,
-          "playing": 3348,
-          "before": 4017,
-          "after": 3102,
-          "pct": -22.8
-        }
-      ]
-    }
+  "robloxGame": {
+    "id": 10778957500,
+    "rootPlaceId": 80945940470127,
+    "name": "For Glory (Ragdoll Gladiators)",
+    "description": "Your gladiator is a ragdoll. You're in control.\n\nFind your footing, time a block and send a rival tumbling across the arena.\n\nFace Campaign bosses, stack blessings in Odyssey's roguelike runs or duel other players in PvP. Join a clan and earn Glory together.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 653968994,
+      "name": "Performative Turtles",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 4077,
+    "visits": 3118529,
+    "maxPlayers": 20,
+    "created": "2026-11-25T05:41:19.178Z",
+    "updated": "2026-12-17T16:56:10.8Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 59236,
+    "canonicalUrlPath": "/games/80945940470127/For-Glory",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
   },
+  "secondary": null,
   "passes": [
     {
       "id": 2098199542,
@@ -338,7 +204,9 @@
       "updated": "2026-12-14T11:24:47.22Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: The read operation timed out"
+  ],
   "passes_response": {
     "gamePasses": [
       {

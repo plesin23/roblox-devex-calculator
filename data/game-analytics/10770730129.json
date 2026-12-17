@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10770730129,
-  "checked_at": "2026-12-17T16:01:18Z",
+  "checked_at": "2026-12-17T17:04:15Z",
   "chart_entry": {
     "universe_id": 10770730129,
     "name": "Ragdoll Soccer",
-    "playing": 44734,
+    "playing": 51215,
     "root_place_id": 106931373443671,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 38
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770730129,
+    "rootPlaceId": 106931373443671,
+    "name": "Ragdoll Soccer",
+    "description": "Soccer physics engine\n\n- 4v4 quickplay\n- 8v8 pro servers with referees, yellow and red cards, offsides, VAR, extra time, and penalty kicks\n- 4v4 Clubs to climb your way to Division 1\n- 4v4 and 8v8 ranked mode to climb the leaderboards and become the best\n\nWe appreciate your patience while we work on improving our game as it's early in development!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 305006599,
+      "name": "Ragdoll Athletics",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 51314,
+    "visits": 190277166,
+    "maxPlayers": 8,
+    "created": "2026-10-13T22:05:15.803Z",
+    "updated": "2026-12-17T16:51:48.497Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Sports & Racing",
+    "genre_l2": "Sports",
+    "untranslated_genre_l1": "sports_and_racing",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 172736,
+    "canonicalUrlPath": "/games/106931373443671/Ragdoll-Soccer",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10770730129,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4798af331cc87a809121ebaa681d8681/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-13T22:05:15.803Z",
-      "updated": "2026-12-17T15:47:00.409Z",
-      "playing": 44605,
-      "visits": 189930667,
-      "favorites": 172541,
-      "likes": 81575,
-      "dislikes": 21976,
+      "updated": "2026-12-17T16:51:48.497Z",
+      "playing": 51514,
+      "visits": 190286215,
+      "favorites": 172737,
+      "likes": 81660,
+      "dislikes": 21996,
       "likeRatio": 78.8,
       "peak": 81116,
       "peakAt": 1795374000,
@@ -44,7 +84,7 @@
         "lowUsd": 64028,
         "highUsd": 170740,
         "monthlyRobux": 28082285,
-        "avgPlaying": 34891,
+        "avgPlaying": 34939,
         "basis": "Top Earning chart",
         "earningRank": 123,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        46680,
-        49799,
         51620,
         52409,
         53630,
@@ -110,12 +148,21 @@
         38699,
         40655,
         41713,
-        44605
+        44605,
+        47559,
+        51183
       ],
       "url": "https://www.roblox.com/games/106931373443671",
-      "change1h": 9.7,
-      "change24h": 1.9,
+      "change1h": 15.5,
+      "change24h": 3.4,
       "updates": [
+        {
+          "ts": 1797524100,
+          "playing": 46162,
+          "before": 38225,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797512400,
           "playing": 30008,
@@ -178,13 +225,6 @@
           "before": 51697,
           "after": 42109,
           "pct": -18.5
-        },
-        {
-          "ts": 1797356700,
-          "playing": 51722,
-          "before": 45155,
-          "after": 51697,
-          "pct": 14.5
         }
       ]
     }

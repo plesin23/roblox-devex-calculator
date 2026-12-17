@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10768372261,
-  "checked_at": "2026-12-17T16:01:33Z",
+  "checked_at": "2026-12-17T17:04:34Z",
   "chart_entry": {
     "universe_id": 10768372261,
     "name": "Patrol Sim",
-    "playing": 33999,
+    "playing": 35988,
     "root_place_id": 99890824883215,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 8
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10768372261,
+    "rootPlaceId": 99890824883215,
+    "name": "Patrol Sim",
+    "description": "🚔 Be a police officer! Answer 911 calls, light up the sirens, and patrol Miami in first person with your squad.\n\n🚨 Respond to 911 calls and decide how each one ends\n🛑 Pull drivers over, check IDs, and catch the liars\n🏃 Chase suspects on foot or by car, cuff them, and book them\n⭐ Rank up from Cadet to Chief\n🚓 20+ police vehicles with custom lights and sirens\n👮 Customize your officer\n\n🎮 Play with friends on PC, mobile, and controller!\n\nFREE PRIVATE SERVERS!\n\n👍 Like and favorite for updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 481869461,
+      "name": "Blackbox Express",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 35928,
+    "visits": 31128174,
+    "maxPlayers": 12,
+    "created": "2026-09-27T20:19:28.75Z",
+    "updated": "2026-12-17T16:52:56.89Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 132415,
+    "canonicalUrlPath": "/games/99890824883215/Patrol-Sim",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10768372261,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-37f19c79a9001585e4cbeab2528db282/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-09-27T20:19:28.75Z",
-      "updated": "2026-12-17T10:47:49.277Z",
-      "playing": 34222,
-      "visits": 30984884,
-      "favorites": 131891,
-      "likes": 40739,
-      "dislikes": 2463,
+      "updated": "2026-12-17T16:52:56.89Z",
+      "playing": 35935,
+      "visits": 31131374,
+      "favorites": 132418,
+      "likes": 40909,
+      "dislikes": 2481,
       "likeRatio": 94.3,
       "peak": 62580,
       "peakAt": 1797184800,
@@ -44,7 +84,7 @@
         "lowUsd": 205884,
         "highUsd": 549023,
         "monthlyRobux": 90299912,
-        "avgPlaying": 28409,
+        "avgPlaying": 28394,
         "basis": "Top Earning chart",
         "earningRank": 42,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        36033,
-        36011,
         35826,
         35898,
         35969,
@@ -110,12 +148,21 @@
         32677,
         32984,
         33510,
-        34222
+        34222,
+        35616,
+        36240
       ],
       "url": "https://www.roblox.com/games/99890824883215",
-      "change1h": 3.8,
-      "change24h": -4.4,
+      "change1h": 5,
+      "change24h": -0.2,
       "updates": [
+        {
+          "ts": 1797525000,
+          "playing": 35616,
+          "before": 32955,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797498000,
           "playing": 18180,
@@ -178,13 +225,6 @@
           "before": 33341,
           "after": 28413,
           "pct": -14.8
-        },
-        {
-          "ts": 1797374700,
-          "playing": 31619,
-          "before": 32744,
-          "after": 33341,
-          "pct": 1.8
         }
       ]
     }

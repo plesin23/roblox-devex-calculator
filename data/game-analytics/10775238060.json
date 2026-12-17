@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775238060,
-  "checked_at": "2026-12-17T16:04:43Z",
+  "checked_at": "2026-12-17T17:08:31Z",
   "chart_entry": {
     "universe_id": 10775238060,
     "name": "HELMETCAM [UPDATE]",
-    "playing": 1541,
+    "playing": 1582,
     "root_place_id": 124079485347539,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 59
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10775238060,
+    "rootPlaceId": 124079485347539,
+    "name": "HELMETCAM [UPDATE]",
+    "description": "HELMETCAM is a first-person shooter that simulates the perspective of a helmet-mounted camera, featuring realistic gun handling, ragdoll physics, and a medical system.\n\nThe game is currently in development. Maps are still being worked on and may have some issues.\n\nJoin the official community server (linked below) to follow development, stay updated on announcements, and ask questions about the game.\n\nVersion 1.5.0 | In Development",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 16196268,
+      "name": "Aquila Group",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 1580,
+    "visits": 982802,
+    "maxPlayers": 16,
+    "created": "2026-11-07T22:35:05.347Z",
+    "updated": "2026-12-17T15:29:06.974Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 17983,
+    "canonicalUrlPath": "/games/124079485347539/HELMETCAM",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10775238060,
@@ -30,43 +70,41 @@
       "maxPlayers": 16,
       "created": "2026-11-07T22:35:05.347Z",
       "updated": "2026-12-17T15:29:06.974Z",
-      "playing": 1535,
-      "visits": 975030,
-      "favorites": 17896,
-      "likes": 17264,
-      "dislikes": 1986,
+      "playing": 1572,
+      "visits": 983484,
+      "favorites": 18003,
+      "likes": 17387,
+      "dislikes": 1994,
       "likeRatio": 89.7,
       "peak": 1828,
       "peakAt": 1797443100,
       "trackedSince": 1797188400,
       "estRevenue": {
-        "monthlyUsd": 9311,
-        "lowUsd": 3724,
-        "highUsd": 23277,
-        "monthlyRobux": 2450178,
-        "avgPlaying": 1012,
+        "monthlyUsd": 9289,
+        "lowUsd": 3715,
+        "highUsd": 23222,
+        "monthlyRobux": 2444406,
+        "avgPlaying": 1010,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 3724,
-            "robux": 980071,
+            "usd": 3715,
+            "robux": 977762,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 9311,
-            "robux": 2450178,
+            "usd": 9289,
+            "robux": 2444406,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 23277,
-            "robux": 6125444,
+            "usd": 23222,
+            "robux": 6111014,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        1716,
-        1612,
         1785,
         1750,
         1733,
@@ -112,18 +150,20 @@
         1313,
         1312,
         1478,
-        1545
+        1545,
+        1539,
+        1590
       ],
       "url": "https://www.roblox.com/games/124079485347539",
-      "change1h": 17,
-      "change24h": -7.1,
+      "change1h": 3.4,
+      "change24h": -8.6,
       "updates": [
         {
           "ts": 1797521400,
           "playing": 1478,
           "before": 1250,
-          "after": null,
-          "pct": null
+          "after": 1559,
+          "pct": 24.7
         },
         {
           "ts": 1797447600,

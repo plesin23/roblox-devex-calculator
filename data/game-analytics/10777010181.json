@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777010181,
-  "checked_at": "2026-12-17T16:04:51Z",
+  "checked_at": "2026-12-17T17:08:39Z",
   "chart_entry": {
     "universe_id": 10777010181,
     "name": " VARO PVP ⚔️",
-    "playing": 6652,
+    "playing": 6212,
     "root_place_id": 112778548846400,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 64
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10777010181,
+    "rootPlaceId": 112778548846400,
+    "name": " VARO PVP ⚔️",
+    "description": "REALEST JAVA PVP IN ROBLOX. ⚔️\nAuthentic physics, visuals, knockback, crits, shields, Mace, Spears, Crystals, Elytra & much more.\n\n🎄 CHRISTMAS UPDATE NOW LIVE\n\n🎮 GAME MODES\n⚔️ Kit PvP FFA — Pick a kit and jump straight in.\n🏆 Duels — Fight in 1v1, 2v2 & 3v3 battles.\n🏹 Hunger Games — Loot up and be the last one standing.\n\n🎨 CUSTOMIZATION\nTons of skins, weapons, kill effects, capes & custom shield designs.\n\n💻 PC, Mobile & Controller supported — best played on PC (rebindable controls)\n💡 Tip: Match Roblox's Max Frame Rate to your monitor Hz for the smoothest FPS. On mobile, use Graphics 1–2\n\n\n#PVP #KITPVP #UNSTABLE #SMP #MACE #TRIDENT #FFA #FIGHT",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 488002653,
+      "name": "VARO SMP",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 6136,
+    "visits": 2848996,
+    "maxPlayers": 12,
+    "created": "2026-11-15T22:41:55.231Z",
+    "updated": "2026-12-17T16:18:42.661Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 7183,
+    "canonicalUrlPath": "/games/112778548846400/VARO-PVP",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10777010181,
@@ -29,22 +69,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-84ba2697c7533579ae06f847df66aa8b/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-15T22:41:55.231Z",
-      "updated": "2026-12-17T07:57:10.965Z",
-      "playing": 6494,
-      "visits": 2809941,
-      "favorites": 7118,
-      "likes": 1024,
-      "dislikes": 350,
-      "likeRatio": 74.5,
-      "peak": 6595,
-      "peakAt": 1797523200,
+      "updated": "2026-12-17T16:18:42.661Z",
+      "playing": 6108,
+      "visits": 2852301,
+      "favorites": 7187,
+      "likes": 1035,
+      "dislikes": 357,
+      "likeRatio": 74.4,
+      "peak": 6643,
+      "peakAt": 1797524100,
       "trackedSince": 1796583767,
       "estRevenue": {
         "monthlyUsd": 24345,
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 3700,
+        "avgPlaying": 3748,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +105,6 @@
         }
       },
       "spark": [
-        5278,
-        5106,
         4967,
         4506,
         4327,
@@ -112,12 +150,21 @@
         6380,
         6433,
         6417,
-        6595
+        6595,
+        6424,
+        6245
       ],
       "url": "https://www.roblox.com/games/112778548846400",
-      "change1h": 0.9,
-      "change24h": 19.6,
+      "change1h": -8.1,
+      "change24h": 21.3,
       "updates": [
+        {
+          "ts": 1797525000,
+          "playing": 6424,
+          "before": 6348,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797494400,
           "playing": 3215,
@@ -180,13 +227,6 @@
           "before": 1864,
           "after": 1972,
           "pct": 5.8
-        },
-        {
-          "ts": 1797287400,
-          "playing": 1837,
-          "before": 2152,
-          "after": 1897,
-          "pct": -11.8
         }
       ]
     }
