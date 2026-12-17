@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10770730129,
-  "checked_at": "2026-12-17T21:57:51Z",
+  "checked_at": "2026-12-17T22:54:34Z",
   "chart_entry": {
     "universe_id": 10770730129,
     "name": "Ragdoll Soccer",
-    "playing": 44735,
+    "playing": 42570,
     "root_place_id": 106931373443671,
-    "creator": "",
-    "visits": null,
+    "creator": "Ragdoll Athletics",
+    "visits": 192356470,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4798af331cc87a809121ebaa681d8681/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 37
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770730129,
+    "rootPlaceId": 106931373443671,
+    "name": "Ragdoll Soccer",
+    "description": "Soccer physics engine\n\n- 4v4 quickplay\n- 8v8 pro servers with referees, yellow and red cards, offsides, VAR, extra time, and penalty kicks\n- 4v4 Clubs to climb your way to Division 1\n- 4v4 and 8v8 ranked mode to climb the leaderboards and become the best\n\nWe appreciate your patience while we work on improving our game as it's early in development!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 305006599,
+      "name": "Ragdoll Athletics",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 42570,
+    "visits": 192356470,
+    "maxPlayers": 8,
+    "created": "2026-10-13T22:05:15.803Z",
+    "updated": "2026-12-17T22:46:00.828Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Sports & Racing",
+    "genre_l2": "Sports",
+    "untranslated_genre_l1": "sports_and_racing",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 173812,
+    "canonicalUrlPath": "/games/106931373443671/Ragdoll-Soccer",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10770730129,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4798af331cc87a809121ebaa681d8681/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-13T22:05:15.803Z",
-      "updated": "2026-12-17T21:56:49.024Z",
-      "playing": 44769,
-      "visits": 192073871,
-      "favorites": 173651,
-      "likes": 82141,
-      "dislikes": 22094,
+      "updated": "2026-12-17T22:54:11.248Z",
+      "playing": 42570,
+      "visits": 192361220,
+      "favorites": 173813,
+      "likes": 82219,
+      "dislikes": 22113,
       "likeRatio": 78.8,
       "peak": 81116,
       "peakAt": 1795374000,
@@ -44,7 +84,7 @@
         "lowUsd": 62915,
         "highUsd": 167773,
         "monthlyRobux": 27594220,
-        "avgPlaying": 35553,
+        "avgPlaying": 35637,
         "basis": "Top Earning chart",
         "earningRank": 125,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        41120,
-        40492,
         39779,
         41832,
         43529,
@@ -110,18 +148,27 @@
         52946,
         50334,
         48625,
-        45621
+        45621,
+        43298,
+        42885
       ],
       "url": "https://www.roblox.com/games/106931373443671",
-      "change1h": -10.1,
-      "change24h": 4.8,
+      "change1h": -4.9,
+      "change24h": 5.9,
       "updates": [
+        {
+          "ts": 1797547500,
+          "playing": 42885,
+          "before": 49023,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797535800,
           "playing": 55622,
           "before": 53447,
-          "after": 50479,
-          "pct": -5.6
+          "after": 49023,
+          "pct": -8.3
         },
         {
           "ts": 1797524100,
@@ -178,13 +225,6 @@
           "before": 44261,
           "after": 23965,
           "pct": -45.9
-        },
-        {
-          "ts": 1797380100,
-          "playing": 44187,
-          "before": 42109,
-          "after": 44261,
-          "pct": 5.1
         }
       ]
     }
