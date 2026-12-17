@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10772419911,
-  "checked_at": "2026-12-17T06:06:14Z",
+  "checked_at": "2026-12-17T17:58:59Z",
   "chart_entry": {
     "universe_id": 10772419911,
     "name": "[W4🌍] +1 Cat Evolution",
-    "playing": 7901,
+    "playing": 17081,
     "root_place_id": 83855269216949,
-    "creator": "",
-    "visits": null,
+    "creator": "Kitten Evolution",
+    "visits": 10256394,
     "icon_url": "https://tr.rbxcdn.com/180DAY-8187a4c609c6461dd5ea8b186f631f2e/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 95
+    "rank_change": null,
+    "rank": 89
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-8187a4c609c6461dd5ea8b186f631f2e/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-22T15:21:30.204Z",
-      "updated": "2026-12-17T05:43:44.857Z",
-      "playing": 7784,
-      "visits": 9786073,
-      "favorites": 174565,
-      "likes": 14473,
-      "dislikes": 698,
+      "updated": "2026-12-17T16:17:15.618Z",
+      "playing": 17259,
+      "visits": 10259935,
+      "favorites": 182699,
+      "likes": 15073,
+      "dislikes": 726,
       "likeRatio": 95.4,
       "peak": 22932,
       "peakAt": 1797355800,
@@ -44,7 +44,7 @@
         "lowUsd": 23607,
         "highUsd": 62952,
         "monthlyRobux": 10353917,
-        "avgPlaying": 11867,
+        "avgPlaying": 10977,
         "basis": "Top Earning chart",
         "earningRank": 308,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        11887,
-        11668,
-        11502,
         11517,
         11091,
         10985,
@@ -110,18 +107,28 @@
         9071,
         8524,
         8306,
-        7893
+        7893,
+        7750,
+        7451,
+        16184
       ],
       "url": "https://www.roblox.com/games/83855269216949",
-      "change1h": -6,
-      "change24h": -25.2,
+      "change1h": null,
+      "change24h": 18.5,
       "updates": [
+        {
+          "ts": 1797529500,
+          "playing": 16184,
+          "before": null,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797482700,
           "playing": 8860,
           "before": 9545,
-          "after": 8241,
-          "pct": -13.7
+          "after": 7928,
+          "pct": -16.9
         },
         {
           "ts": 1797453900,
@@ -177,13 +184,6 @@
           "playing": 16015,
           "before": 14469,
           "after": null,
-          "pct": null
-        },
-        {
-          "ts": 1797063300,
-          "playing": 14099,
-          "before": null,
-          "after": 14320,
           "pct": null
         }
       ]
@@ -254,27 +254,6 @@
       "updated": "2026-12-13T23:00:53.381Z"
     },
     {
-      "id": 2079368311,
-      "productId": 3730346844,
-      "name": "x2 Power",
-      "isForSale": true,
-      "price": 3,
-      "userBasePriceInRobux": 3,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 921450075,
-        "name": "Kitten Evolution",
-        "deprecatedId": 11942952895
-      },
-      "displayName": "x2 Power",
-      "displayDescription": "Every click gives x2 Power, forever. Only your best Power pass counts.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-11T07:54:06.844Z",
-      "updated": "2026-11-11T16:02:40.383Z"
-    },
-    {
       "id": 2078342326,
       "productId": 3730346866,
       "name": "x2 Wins Pad",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-11-11T07:54:17.45Z",
       "updated": "2026-12-13T23:02:11.965Z"
+    },
+    {
+      "id": 2079368311,
+      "productId": 3730346844,
+      "name": "x2 Power",
+      "isForSale": true,
+      "price": 3,
+      "userBasePriceInRobux": 3,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 921450075,
+        "name": "Kitten Evolution",
+        "deprecatedId": 11942952895
+      },
+      "displayName": "x2 Power",
+      "displayDescription": "Every click gives x2 Power, forever. Only your best Power pass counts.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-11T07:54:06.844Z",
+      "updated": "2026-11-11T16:02:40.383Z"
     },
     {
       "id": 2098840646,
@@ -527,27 +527,6 @@
       "updated": "2026-11-11T08:49:09.604Z"
     },
     {
-      "id": 2079392329,
-      "productId": 3730346860,
-      "name": "+1 Pet Equip",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 921450075,
-        "name": "Kitten Evolution",
-        "deprecatedId": 11942952895
-      },
-      "displayName": "+1 Pet Equip",
-      "displayDescription": "Equip one more pet.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-11T07:54:13.86Z",
-      "updated": "2026-12-13T23:09:25.73Z"
-    },
-    {
       "id": 2120478158,
       "productId": 3745172493,
       "name": "x512 Power",
@@ -566,6 +545,27 @@
       "displayDescription": "Multiplies all the Power you gain by 512! Replaces your lower Power passes.",
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-13T20:38:53.513Z",
+      "updated": "2026-12-13T23:09:25.73Z"
+    },
+    {
+      "id": 2079392329,
+      "productId": 3730346860,
+      "name": "+1 Pet Equip",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 921450075,
+        "name": "Kitten Evolution",
+        "deprecatedId": 11942952895
+      },
+      "displayName": "+1 Pet Equip",
+      "displayDescription": "Equip one more pet.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-11T07:54:13.86Z",
       "updated": "2026-12-13T23:09:25.73Z"
     },
     {
@@ -699,27 +699,6 @@
         "updated": "2026-12-13T23:00:53.381Z"
       },
       {
-        "id": 2079368311,
-        "productId": 3730346844,
-        "name": "x2 Power",
-        "isForSale": true,
-        "price": 3,
-        "userBasePriceInRobux": 3,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 921450075,
-          "name": "Kitten Evolution",
-          "deprecatedId": 11942952895
-        },
-        "displayName": "x2 Power",
-        "displayDescription": "Every click gives x2 Power, forever. Only your best Power pass counts.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-11T07:54:06.844Z",
-        "updated": "2026-11-11T16:02:40.383Z"
-      },
-      {
         "id": 2078342326,
         "productId": 3730346866,
         "name": "x2 Wins Pad",
@@ -739,6 +718,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-11-11T07:54:17.45Z",
         "updated": "2026-12-13T23:02:11.965Z"
+      },
+      {
+        "id": 2079368311,
+        "productId": 3730346844,
+        "name": "x2 Power",
+        "isForSale": true,
+        "price": 3,
+        "userBasePriceInRobux": 3,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 921450075,
+          "name": "Kitten Evolution",
+          "deprecatedId": 11942952895
+        },
+        "displayName": "x2 Power",
+        "displayDescription": "Every click gives x2 Power, forever. Only your best Power pass counts.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-11T07:54:06.844Z",
+        "updated": "2026-11-11T16:02:40.383Z"
       },
       {
         "id": 2098840646,
@@ -972,27 +972,6 @@
         "updated": "2026-11-11T08:49:09.604Z"
       },
       {
-        "id": 2079392329,
-        "productId": 3730346860,
-        "name": "+1 Pet Equip",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 921450075,
-          "name": "Kitten Evolution",
-          "deprecatedId": 11942952895
-        },
-        "displayName": "+1 Pet Equip",
-        "displayDescription": "Equip one more pet.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-11T07:54:13.86Z",
-        "updated": "2026-12-13T23:09:25.73Z"
-      },
-      {
         "id": 2120478158,
         "productId": 3745172493,
         "name": "x512 Power",
@@ -1011,6 +990,27 @@
         "displayDescription": "Multiplies all the Power you gain by 512! Replaces your lower Power passes.",
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-13T20:38:53.513Z",
+        "updated": "2026-12-13T23:09:25.73Z"
+      },
+      {
+        "id": 2079392329,
+        "productId": 3730346860,
+        "name": "+1 Pet Equip",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 921450075,
+          "name": "Kitten Evolution",
+          "deprecatedId": 11942952895
+        },
+        "displayName": "+1 Pet Equip",
+        "displayDescription": "Equip one more pet.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-11T07:54:13.86Z",
         "updated": "2026-12-13T23:09:25.73Z"
       },
       {
