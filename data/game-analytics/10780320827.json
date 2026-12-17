@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10780320827,
-  "checked_at": "2026-12-17T06:03:09Z",
+  "checked_at": "2026-12-17T07:30:54Z",
   "chart_entry": {
     "universe_id": 10780320827,
     "name": "Ragdoll Prison",
-    "playing": 14517,
+    "playing": 14497,
     "root_place_id": 92528719214375,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ee351327b06e1ae20d0e0b26a13d5458/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 11
+    "rank_change": -3,
+    "rank": 14
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-ee351327b06e1ae20d0e0b26a13d5458/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-12-02T00:26:05.406Z",
-      "updated": "2026-12-17T06:02:29.322Z",
-      "playing": 14275,
-      "visits": 8680291,
-      "favorites": 32356,
-      "likes": 7248,
-      "dislikes": 4929,
+      "updated": "2026-12-17T07:29:25.993Z",
+      "playing": 14538,
+      "visits": 8756715,
+      "favorites": 32647,
+      "likes": 7317,
+      "dislikes": 4982,
       "likeRatio": 59.5,
       "peak": 29606,
       "peakAt": 1797342300,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 21996,
+        "avgPlaying": 21718,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        18368,
-        18222,
-        18197,
         17916,
         17443,
         17357,
@@ -112,18 +109,28 @@
         16410,
         15464,
         14832,
-        14447
+        14447,
+        14001,
+        13909,
+        14538
       ],
       "url": "https://www.roblox.com/games/92528719214375",
-      "change1h": -7.7,
-      "change24h": -22.2,
+      "change1h": 3.8,
+      "change24h": -20.1,
       "updates": [
+        {
+          "ts": 1797491700,
+          "playing": 14076,
+          "before": 14883,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797480000,
           "playing": 17459,
           "before": 20524,
-          "after": 15442,
-          "pct": -24.8
+          "after": 14883,
+          "pct": -27.5
         },
         {
           "ts": 1797468300,
@@ -180,13 +187,6 @@
           "before": 21799,
           "after": 22551,
           "pct": 3.4
-        },
-        {
-          "ts": 1797371100,
-          "playing": 22756,
-          "before": 24035,
-          "after": 21799,
-          "pct": -9.3
         }
       ]
     }
