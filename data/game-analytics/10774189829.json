@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774189829,
-  "checked_at": "2026-12-17T15:11:21Z",
+  "checked_at": "2026-12-17T16:05:02Z",
   "chart_entry": {
     "universe_id": 10774189829,
     "name": "Football Superstar",
-    "playing": 6998,
+    "playing": 7112,
     "root_place_id": 138761000050894,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 8,
       "created": "2026-11-01T14:08:32.434Z",
       "updated": "2026-12-17T14:05:22.447Z",
-      "playing": 6985,
-      "visits": 3701619,
-      "favorites": 103792,
-      "likes": 40775,
-      "dislikes": 2312,
+      "playing": 7089,
+      "visits": 3718764,
+      "favorites": 104239,
+      "likes": 40932,
+      "dislikes": 2325,
       "likeRatio": 94.6,
       "peak": 7548,
       "peakAt": 1797346800,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 5119,
+        "avgPlaying": 5109,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        6829,
-        6907,
         6750,
         6839,
         6711,
@@ -112,11 +110,13 @@
         5871,
         6258,
         6651,
-        6965
+        6965,
+        6903,
+        7110
       ],
       "url": "https://www.roblox.com/games/138761000050894",
-      "change1h": 8.3,
-      "change24h": 3.7,
+      "change1h": 1.8,
+      "change24h": 2.6,
       "updates": [
         {
           "ts": 1797508800,
@@ -277,27 +277,6 @@
       "updated": "2026-11-24T15:12:01.608Z"
     },
     {
-      "id": 2100169693,
-      "productId": 3737196306,
-      "name": "Skill Master",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 921303029,
-        "name": "Best Breads Games",
-        "deprecatedId": 11724850310
-      },
-      "displayName": "Skill Master",
-      "displayDescription": "",
-      "displayIconImageAssetId": 90414967765553,
-      "created": "2026-11-28T07:52:58.784Z",
-      "updated": "2026-12-04T21:40:53.872Z"
-    },
-    {
       "id": 2117250980,
       "productId": 3742524907,
       "name": "Legend Locker",
@@ -317,6 +296,27 @@
       "displayIconImageAssetId": 134267663269585,
       "created": "2026-12-10T15:03:26.901Z",
       "updated": "2026-12-10T15:03:42.599Z"
+    },
+    {
+      "id": 2100169693,
+      "productId": 3737196306,
+      "name": "Skill Master",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 921303029,
+        "name": "Best Breads Games",
+        "deprecatedId": 11724850310
+      },
+      "displayName": "Skill Master",
+      "displayDescription": "",
+      "displayIconImageAssetId": 90414967765553,
+      "created": "2026-11-28T07:52:58.784Z",
+      "updated": "2026-12-04T21:40:53.872Z"
     },
     {
       "id": 2117676904,
@@ -382,27 +382,6 @@
       "updated": "2026-11-24T15:31:09.147Z"
     },
     {
-      "id": 2085878268,
-      "productId": 3730712203,
-      "name": "Scout Report",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 921303029,
-        "name": "Best Breads Games",
-        "deprecatedId": 11724850310
-      },
-      "displayName": "Scout Report",
-      "displayDescription": "Shows your real potential and how much it moved over your last 10 matches.",
-      "displayIconImageAssetId": 133240538916091,
-      "created": "2026-11-12T20:42:08.11Z",
-      "updated": "2026-11-12T20:43:07.596Z"
-    },
-    {
       "id": 2113735661,
       "productId": 3742029837,
       "name": "Pro Pack",
@@ -422,6 +401,27 @@
       "displayIconImageAssetId": 115400255805182,
       "created": "2026-12-09T14:14:34.828Z",
       "updated": "2026-12-10T15:02:24.189Z"
+    },
+    {
+      "id": 2085878268,
+      "productId": 3730712203,
+      "name": "Scout Report",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 921303029,
+        "name": "Best Breads Games",
+        "deprecatedId": 11724850310
+      },
+      "displayName": "Scout Report",
+      "displayDescription": "Shows your real potential and how much it moved over your last 10 matches.",
+      "displayIconImageAssetId": 133240538916091,
+      "created": "2026-11-12T20:42:08.11Z",
+      "updated": "2026-11-12T20:43:07.596Z"
     },
     {
       "id": 2101771088,
@@ -575,27 +575,6 @@
         "updated": "2026-11-24T15:12:01.608Z"
       },
       {
-        "id": 2100169693,
-        "productId": 3737196306,
-        "name": "Skill Master",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 921303029,
-          "name": "Best Breads Games",
-          "deprecatedId": 11724850310
-        },
-        "displayName": "Skill Master",
-        "displayDescription": "",
-        "displayIconImageAssetId": 90414967765553,
-        "created": "2026-11-28T07:52:58.784Z",
-        "updated": "2026-12-04T21:40:53.872Z"
-      },
-      {
         "id": 2117250980,
         "productId": 3742524907,
         "name": "Legend Locker",
@@ -615,6 +594,27 @@
         "displayIconImageAssetId": 134267663269585,
         "created": "2026-12-10T15:03:26.901Z",
         "updated": "2026-12-10T15:03:42.599Z"
+      },
+      {
+        "id": 2100169693,
+        "productId": 3737196306,
+        "name": "Skill Master",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 921303029,
+          "name": "Best Breads Games",
+          "deprecatedId": 11724850310
+        },
+        "displayName": "Skill Master",
+        "displayDescription": "",
+        "displayIconImageAssetId": 90414967765553,
+        "created": "2026-11-28T07:52:58.784Z",
+        "updated": "2026-12-04T21:40:53.872Z"
       },
       {
         "id": 2117676904,
@@ -680,27 +680,6 @@
         "updated": "2026-11-24T15:31:09.147Z"
       },
       {
-        "id": 2085878268,
-        "productId": 3730712203,
-        "name": "Scout Report",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 921303029,
-          "name": "Best Breads Games",
-          "deprecatedId": 11724850310
-        },
-        "displayName": "Scout Report",
-        "displayDescription": "Shows your real potential and how much it moved over your last 10 matches.",
-        "displayIconImageAssetId": 133240538916091,
-        "created": "2026-11-12T20:42:08.11Z",
-        "updated": "2026-11-12T20:43:07.596Z"
-      },
-      {
         "id": 2113735661,
         "productId": 3742029837,
         "name": "Pro Pack",
@@ -720,6 +699,27 @@
         "displayIconImageAssetId": 115400255805182,
         "created": "2026-12-09T14:14:34.828Z",
         "updated": "2026-12-10T15:02:24.189Z"
+      },
+      {
+        "id": 2085878268,
+        "productId": 3730712203,
+        "name": "Scout Report",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 921303029,
+          "name": "Best Breads Games",
+          "deprecatedId": 11724850310
+        },
+        "displayName": "Scout Report",
+        "displayDescription": "Shows your real potential and how much it moved over your last 10 matches.",
+        "displayIconImageAssetId": 133240538916091,
+        "created": "2026-11-12T20:42:08.11Z",
+        "updated": "2026-11-12T20:43:07.596Z"
       },
       {
         "id": 2101771088,

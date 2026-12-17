@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779881666,
-  "checked_at": "2026-12-17T15:10:44Z",
+  "checked_at": "2026-12-17T16:04:14Z",
   "chart_entry": {
     "universe_id": 10779881666,
     "name": "[🎄] +1 Upgrade Per Kill PVP",
-    "playing": 9019,
+    "playing": 9364,
     "root_place_id": 86736824138279,
     "creator": "",
     "visits": null,
@@ -30,21 +30,21 @@
       "maxPlayers": 20,
       "created": "2026-11-29T21:40:35.551Z",
       "updated": "2026-12-16T02:04:35.75Z",
-      "playing": 9023,
-      "visits": 2589923,
-      "favorites": 43559,
-      "likes": 1630,
-      "dislikes": 1257,
+      "playing": 9295,
+      "visits": 2623908,
+      "favorites": 44083,
+      "likes": 1645,
+      "dislikes": 1265,
       "likeRatio": 56.5,
-      "peak": 9320,
-      "peakAt": 1797437700,
+      "peak": 9394,
+      "peakAt": 1797522300,
       "trackedSince": 1797096600,
       "estRevenue": {
         "monthlyUsd": 24345,
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 5809,
+        "avgPlaying": 5781,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        9198,
-        9196,
         9193,
         9090,
         8986,
@@ -112,11 +110,13 @@
         8311,
         8687,
         8852,
-        9037
+        9037,
+        9194,
+        9304
       ],
       "url": "https://www.roblox.com/games/86736824138279",
-      "change1h": 2.2,
-      "change24h": 0,
+      "change1h": 2.9,
+      "change24h": 1.1,
       "updates": [
         {
           "ts": 1797387300,
@@ -207,27 +207,6 @@
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
-      "id": 2102263421,
-      "productId": 3737658997,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 379,
-      "userBasePriceInRobux": 379,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 563454676,
-        "name": "Blockiest Studios",
-        "deprecatedId": 12089034805
-      },
-      "displayName": "VIP",
-      "displayDescription": "[VIP] tag, golden name and aura. Custom Kit, 2x Gold, all VIP cosmetics. Daily crate, 2x daily reward, -10% gold items.",
-      "displayIconImageAssetId": 70659661118712,
-      "created": "2026-11-29T21:51:14.607Z",
-      "updated": "2026-12-03T21:48:32.579Z"
-    },
-    {
       "id": 2100200218,
       "productId": 3737659143,
       "name": "Custom Trims",
@@ -246,6 +225,27 @@
       "displayDescription": "Pick your own armor trim for every class. Pattern and material on each piece.",
       "displayIconImageAssetId": 89268355471037,
       "created": "2026-11-29T21:51:52.07Z",
+      "updated": "2026-12-03T21:48:32.579Z"
+    },
+    {
+      "id": 2102263421,
+      "productId": 3737658997,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 379,
+      "userBasePriceInRobux": 379,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 563454676,
+        "name": "Blockiest Studios",
+        "deprecatedId": 12089034805
+      },
+      "displayName": "VIP",
+      "displayDescription": "[VIP] tag, golden name and aura. Custom Kit, 2x Gold, all VIP cosmetics. Daily crate, 2x daily reward, -10% gold items.",
+      "displayIconImageAssetId": 70659661118712,
+      "created": "2026-11-29T21:51:14.607Z",
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
@@ -354,12 +354,12 @@
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
-      "id": 2098352321,
-      "productId": 3737659151,
-      "name": "Skin Studio",
+      "id": 2100002348,
+      "productId": 3737659076,
+      "name": "Extra Perk Slot",
       "isForSale": true,
-      "price": 89,
-      "userBasePriceInRobux": 89,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -368,10 +368,10 @@
         "name": "Blockiest Studios",
         "deprecatedId": 12089034805
       },
-      "displayName": "Skin Studio",
-      "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
-      "displayIconImageAssetId": 120524895565146,
-      "created": "2026-11-29T21:51:54.169Z",
+      "displayName": "Extra Perk Slot",
+      "displayDescription": "One more perk slot, unlocked now. Perks are still bought with gold.",
+      "displayIconImageAssetId": 122301316158526,
+      "created": "2026-11-29T21:51:32.836Z",
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
@@ -396,6 +396,27 @@
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
+      "id": 2098352321,
+      "productId": 3737659151,
+      "name": "Skin Studio",
+      "isForSale": true,
+      "price": 89,
+      "userBasePriceInRobux": 89,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 563454676,
+        "name": "Blockiest Studios",
+        "deprecatedId": 12089034805
+      },
+      "displayName": "Skin Studio",
+      "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
+      "displayIconImageAssetId": 120524895565146,
+      "created": "2026-11-29T21:51:54.169Z",
+      "updated": "2026-12-03T21:48:32.579Z"
+    },
+    {
       "id": 2099624309,
       "productId": 3737659153,
       "name": "Trident Kit",
@@ -414,27 +435,6 @@
       "displayDescription": "Unlocks this class kit, forever. Riptide trident, mace and a water bucket to launch from.",
       "displayIconImageAssetId": 136105722610177,
       "created": "2026-11-29T21:51:55.189Z",
-      "updated": "2026-12-03T21:48:32.579Z"
-    },
-    {
-      "id": 2100002348,
-      "productId": 3737659076,
-      "name": "Extra Perk Slot",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 563454676,
-        "name": "Blockiest Studios",
-        "deprecatedId": 12089034805
-      },
-      "displayName": "Extra Perk Slot",
-      "displayDescription": "One more perk slot, unlocked now. Perks are still bought with gold.",
-      "displayIconImageAssetId": 122301316158526,
-      "created": "2026-11-29T21:51:32.836Z",
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
@@ -547,27 +547,6 @@
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
-        "id": 2102263421,
-        "productId": 3737658997,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 379,
-        "userBasePriceInRobux": 379,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 563454676,
-          "name": "Blockiest Studios",
-          "deprecatedId": 12089034805
-        },
-        "displayName": "VIP",
-        "displayDescription": "[VIP] tag, golden name and aura. Custom Kit, 2x Gold, all VIP cosmetics. Daily crate, 2x daily reward, -10% gold items.",
-        "displayIconImageAssetId": 70659661118712,
-        "created": "2026-11-29T21:51:14.607Z",
-        "updated": "2026-12-03T21:48:32.579Z"
-      },
-      {
         "id": 2100200218,
         "productId": 3737659143,
         "name": "Custom Trims",
@@ -586,6 +565,27 @@
         "displayDescription": "Pick your own armor trim for every class. Pattern and material on each piece.",
         "displayIconImageAssetId": 89268355471037,
         "created": "2026-11-29T21:51:52.07Z",
+        "updated": "2026-12-03T21:48:32.579Z"
+      },
+      {
+        "id": 2102263421,
+        "productId": 3737658997,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 379,
+        "userBasePriceInRobux": 379,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 563454676,
+          "name": "Blockiest Studios",
+          "deprecatedId": 12089034805
+        },
+        "displayName": "VIP",
+        "displayDescription": "[VIP] tag, golden name and aura. Custom Kit, 2x Gold, all VIP cosmetics. Daily crate, 2x daily reward, -10% gold items.",
+        "displayIconImageAssetId": 70659661118712,
+        "created": "2026-11-29T21:51:14.607Z",
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
@@ -694,12 +694,12 @@
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
-        "id": 2098352321,
-        "productId": 3737659151,
-        "name": "Skin Studio",
+        "id": 2100002348,
+        "productId": 3737659076,
+        "name": "Extra Perk Slot",
         "isForSale": true,
-        "price": 89,
-        "userBasePriceInRobux": 89,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -708,10 +708,10 @@
           "name": "Blockiest Studios",
           "deprecatedId": 12089034805
         },
-        "displayName": "Skin Studio",
-        "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
-        "displayIconImageAssetId": 120524895565146,
-        "created": "2026-11-29T21:51:54.169Z",
+        "displayName": "Extra Perk Slot",
+        "displayDescription": "One more perk slot, unlocked now. Perks are still bought with gold.",
+        "displayIconImageAssetId": 122301316158526,
+        "created": "2026-11-29T21:51:32.836Z",
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
@@ -736,6 +736,27 @@
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
+        "id": 2098352321,
+        "productId": 3737659151,
+        "name": "Skin Studio",
+        "isForSale": true,
+        "price": 89,
+        "userBasePriceInRobux": 89,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 563454676,
+          "name": "Blockiest Studios",
+          "deprecatedId": 12089034805
+        },
+        "displayName": "Skin Studio",
+        "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
+        "displayIconImageAssetId": 120524895565146,
+        "created": "2026-11-29T21:51:54.169Z",
+        "updated": "2026-12-03T21:48:32.579Z"
+      },
+      {
         "id": 2099624309,
         "productId": 3737659153,
         "name": "Trident Kit",
@@ -754,27 +775,6 @@
         "displayDescription": "Unlocks this class kit, forever. Riptide trident, mace and a water bucket to launch from.",
         "displayIconImageAssetId": 136105722610177,
         "created": "2026-11-29T21:51:55.189Z",
-        "updated": "2026-12-03T21:48:32.579Z"
-      },
-      {
-        "id": 2100002348,
-        "productId": 3737659076,
-        "name": "Extra Perk Slot",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 563454676,
-          "name": "Blockiest Studios",
-          "deprecatedId": 12089034805
-        },
-        "displayName": "Extra Perk Slot",
-        "displayDescription": "One more perk slot, unlocked now. Perks are still bought with gold.",
-        "displayIconImageAssetId": 122301316158526,
-        "created": "2026-11-29T21:51:32.836Z",
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {

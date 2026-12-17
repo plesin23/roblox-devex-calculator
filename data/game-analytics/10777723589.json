@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777723589,
-  "checked_at": "2026-12-17T15:10:33Z",
+  "checked_at": "2026-12-17T16:04:04Z",
   "chart_entry": {
     "universe_id": 10777723589,
     "name": "[⚔️PVP] Unstable SMP FFA",
-    "playing": 10109,
+    "playing": 10567,
     "root_place_id": 127400920673809,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-11-19T00:28:29.858Z",
       "updated": "2026-12-17T01:21:09.064Z",
-      "playing": 10165,
-      "visits": 8756974,
-      "favorites": 17605,
-      "likes": 7352,
-      "dislikes": 1074,
+      "playing": 10570,
+      "visits": 8798941,
+      "favorites": 17711,
+      "likes": 7379,
+      "dislikes": 1076,
       "likeRatio": 87.3,
       "peak": 13238,
       "peakAt": 1797183900,
@@ -44,7 +44,7 @@
         "lowUsd": 22801,
         "highUsd": 60803,
         "monthlyRobux": 10000484,
-        "avgPlaying": 7526,
+        "avgPlaying": 7508,
         "basis": "Top Earning chart",
         "earningRank": 318,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        10114,
-        10225,
         10233,
         9732,
         9443,
@@ -110,11 +108,13 @@
         10380,
         10395,
         10499,
-        10375
+        10375,
+        10287,
+        10571
       ],
       "url": "https://www.roblox.com/games/127400920673809",
-      "change1h": -1.8,
-      "change24h": 0.1,
+      "change1h": 1.9,
+      "change24h": 3.4,
       "updates": [
         {
           "ts": 1797471000,
@@ -401,27 +401,6 @@
       "updated": "2026-12-04T15:25:41.596Z"
     },
     {
-      "id": 2108700765,
-      "productId": 3739574371,
-      "name": "Unlock Assassins",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1089508294,
-        "name": "(US) Unstable Studios",
-        "deprecatedId": 12116652936
-      },
-      "displayName": "Unlock Assassins",
-      "displayDescription": "Unlocks every assassin kit.",
-      "displayIconImageAssetId": 111266274738406,
-      "created": "2026-12-04T15:20:44.666Z",
-      "updated": "2026-12-04T15:26:07.493Z"
-    },
-    {
       "id": 2107501066,
       "productId": 3739574258,
       "name": "Custom Name Tag",
@@ -441,6 +420,27 @@
       "displayIconImageAssetId": 87112093662921,
       "created": "2026-12-04T15:20:20.945Z",
       "updated": "2026-12-04T15:26:00.84Z"
+    },
+    {
+      "id": 2108700765,
+      "productId": 3739574371,
+      "name": "Unlock Assassins",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1089508294,
+        "name": "(US) Unstable Studios",
+        "deprecatedId": 12116652936
+      },
+      "displayName": "Unlock Assassins",
+      "displayDescription": "Unlocks every assassin kit.",
+      "displayIconImageAssetId": 111266274738406,
+      "created": "2026-12-04T15:20:44.666Z",
+      "updated": "2026-12-04T15:26:07.493Z"
     },
     {
       "id": 2108580856,
@@ -846,27 +846,6 @@
         "updated": "2026-12-04T15:25:41.596Z"
       },
       {
-        "id": 2108700765,
-        "productId": 3739574371,
-        "name": "Unlock Assassins",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1089508294,
-          "name": "(US) Unstable Studios",
-          "deprecatedId": 12116652936
-        },
-        "displayName": "Unlock Assassins",
-        "displayDescription": "Unlocks every assassin kit.",
-        "displayIconImageAssetId": 111266274738406,
-        "created": "2026-12-04T15:20:44.666Z",
-        "updated": "2026-12-04T15:26:07.493Z"
-      },
-      {
         "id": 2107501066,
         "productId": 3739574258,
         "name": "Custom Name Tag",
@@ -886,6 +865,27 @@
         "displayIconImageAssetId": 87112093662921,
         "created": "2026-12-04T15:20:20.945Z",
         "updated": "2026-12-04T15:26:00.84Z"
+      },
+      {
+        "id": 2108700765,
+        "productId": 3739574371,
+        "name": "Unlock Assassins",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1089508294,
+          "name": "(US) Unstable Studios",
+          "deprecatedId": 12116652936
+        },
+        "displayName": "Unlock Assassins",
+        "displayDescription": "Unlocks every assassin kit.",
+        "displayIconImageAssetId": 111266274738406,
+        "created": "2026-12-04T15:20:44.666Z",
+        "updated": "2026-12-04T15:26:07.493Z"
       },
       {
         "id": 2108580856,

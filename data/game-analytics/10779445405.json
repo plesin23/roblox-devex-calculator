@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779445405,
-  "checked_at": "2026-12-17T15:11:46Z",
+  "checked_at": "2026-12-17T16:05:25Z",
   "chart_entry": {
     "universe_id": 10779445405,
     "name": "[🦖DIEGO + D4C] Jojo Ragdoll Sandbox",
-    "playing": 2122,
+    "playing": 2034,
     "root_place_id": 122369160873858,
     "creator": "",
     "visits": null,
@@ -29,44 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-1069222f01a304714411bce3b56a2446/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-11-28T00:50:59.08Z",
-      "updated": "2026-12-17T15:09:53.633Z",
-      "playing": 2119,
-      "visits": 1272595,
-      "favorites": 13731,
-      "likes": 4129,
+      "updated": "2026-12-17T15:57:50.36Z",
+      "playing": 1994,
+      "visits": 1279885,
+      "favorites": 13843,
+      "likes": 4155,
       "dislikes": 546,
-      "likeRatio": 88.3,
+      "likeRatio": 88.4,
       "peak": 3941,
       "peakAt": 1797265800,
       "trackedSince": 1797188400,
       "estRevenue": {
-        "monthlyUsd": 19945,
-        "lowUsd": 7978,
-        "highUsd": 49863,
-        "monthlyRobux": 5248702,
-        "avgPlaying": 2168,
+        "monthlyUsd": 19585,
+        "lowUsd": 7834,
+        "highUsd": 48963,
+        "monthlyRobux": 5154045,
+        "avgPlaying": 2129,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 7978,
-            "robux": 2099481,
+            "usd": 7834,
+            "robux": 2061618,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 19945,
-            "robux": 5248702,
+            "usd": 19585,
+            "robux": 5154045,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 49863,
-            "robux": 13121755,
+            "usd": 48963,
+            "robux": 12885113,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3085,
-        2995,
         2939,
         2784,
         2710,
@@ -112,18 +110,27 @@
         2221,
         2286,
         2252,
-        2100
+        2100,
+        2006,
+        2021
       ],
       "url": "https://www.roblox.com/games/122369160873858",
-      "change1h": -4.8,
-      "change24h": -30.2,
+      "change1h": -5,
+      "change24h": -33.4,
       "updates": [
+        {
+          "ts": 1797523200,
+          "playing": 2021,
+          "before": 2176,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797511500,
           "playing": 2207,
           "before": 1774,
-          "after": 2215,
-          "pct": 24.8
+          "after": 2176,
+          "pct": 22.7
         },
         {
           "ts": 1797475500,
@@ -172,27 +179,6 @@
   },
   "passes": [
     {
-      "id": 2105280712,
-      "productId": 3739184561,
-      "name": "ALL CHARACTERS",
-      "isForSale": true,
-      "price": 1999,
-      "userBasePriceInRobux": 1999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 957235339,
-        "name": "Etapa.",
-        "deprecatedId": 10779408712
-      },
-      "displayName": "ALL CHARACTERS",
-      "displayDescription": "Every released character unlocked, no coins needed",
-      "displayIconImageAssetId": 130645020802207,
-      "created": "2026-12-03T19:50:22.956Z",
-      "updated": "2026-12-06T08:56:12.913Z"
-    },
-    {
       "id": 2099942170,
       "productId": 3737526944,
       "name": "EARLY ACCESS",
@@ -212,6 +198,27 @@
       "displayIconImageAssetId": 123334024131499,
       "created": "2026-11-29T11:08:13.905Z",
       "updated": "2026-12-06T13:52:42.447Z"
+    },
+    {
+      "id": 2105280712,
+      "productId": 3739184561,
+      "name": "ALL CHARACTERS",
+      "isForSale": true,
+      "price": 1999,
+      "userBasePriceInRobux": 1999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 957235339,
+        "name": "Etapa.",
+        "deprecatedId": 10779408712
+      },
+      "displayName": "ALL CHARACTERS",
+      "displayDescription": "Every released character unlocked, no coins needed",
+      "displayIconImageAssetId": 130645020802207,
+      "created": "2026-12-03T19:50:22.956Z",
+      "updated": "2026-12-06T08:56:12.913Z"
     },
     {
       "id": 2116584335,
@@ -428,27 +435,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2105280712,
-        "productId": 3739184561,
-        "name": "ALL CHARACTERS",
-        "isForSale": true,
-        "price": 1999,
-        "userBasePriceInRobux": 1999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 957235339,
-          "name": "Etapa.",
-          "deprecatedId": 10779408712
-        },
-        "displayName": "ALL CHARACTERS",
-        "displayDescription": "Every released character unlocked, no coins needed",
-        "displayIconImageAssetId": 130645020802207,
-        "created": "2026-12-03T19:50:22.956Z",
-        "updated": "2026-12-06T08:56:12.913Z"
-      },
-      {
         "id": 2099942170,
         "productId": 3737526944,
         "name": "EARLY ACCESS",
@@ -468,6 +454,27 @@
         "displayIconImageAssetId": 123334024131499,
         "created": "2026-11-29T11:08:13.905Z",
         "updated": "2026-12-06T13:52:42.447Z"
+      },
+      {
+        "id": 2105280712,
+        "productId": 3739184561,
+        "name": "ALL CHARACTERS",
+        "isForSale": true,
+        "price": 1999,
+        "userBasePriceInRobux": 1999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 957235339,
+          "name": "Etapa.",
+          "deprecatedId": 10779408712
+        },
+        "displayName": "ALL CHARACTERS",
+        "displayDescription": "Every released character unlocked, no coins needed",
+        "displayIconImageAssetId": 130645020802207,
+        "created": "2026-12-03T19:50:22.956Z",
+        "updated": "2026-12-06T08:56:12.913Z"
       },
       {
         "id": 2116584335,

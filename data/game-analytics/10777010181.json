@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777010181,
-  "checked_at": "2026-12-17T15:11:10Z",
+  "checked_at": "2026-12-17T16:04:51Z",
   "chart_entry": {
     "universe_id": 10777010181,
     "name": " VARO PVP ⚔️",
-    "playing": 6341,
+    "playing": 6652,
     "root_place_id": 112778548846400,
     "creator": "",
     "visits": null,
@@ -30,21 +30,21 @@
       "maxPlayers": 12,
       "created": "2026-11-15T22:41:55.231Z",
       "updated": "2026-12-17T07:57:10.965Z",
-      "playing": 6433,
-      "visits": 2775629,
-      "favorites": 7022,
-      "likes": 1019,
-      "dislikes": 349,
+      "playing": 6494,
+      "visits": 2809941,
+      "favorites": 7118,
+      "likes": 1024,
+      "dislikes": 350,
       "likeRatio": 74.5,
-      "peak": 6433,
-      "peakAt": 1797519600,
+      "peak": 6595,
+      "peakAt": 1797523200,
       "trackedSince": 1796583767,
       "estRevenue": {
         "monthlyUsd": 24345,
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 3682,
+        "avgPlaying": 3700,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        5578,
-        5428,
         5278,
         5106,
         4967,
@@ -112,11 +110,13 @@
         5929,
         6201,
         6380,
-        6433
+        6433,
+        6417,
+        6595
       ],
       "url": "https://www.roblox.com/games/112778548846400",
-      "change1h": 3.5,
-      "change24h": 15.6,
+      "change1h": 0.9,
+      "change24h": 19.6,
       "updates": [
         {
           "ts": 1797494400,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2088569407,
-      "productId": 3732378410,
-      "name": "Custom Kit",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Custom Kit",
-      "displayDescription": "Unlocks the Custom Kit Creator: build, save and play your own custom PvP loadout in Free for All and Duels using items from the normal kits (includes preset support!).",
-      "displayIconImageAssetId": 140270282881258,
-      "created": "2026-11-16T16:26:29.69Z",
-      "updated": "2026-12-10T19:57:45.346Z"
-    },
-    {
       "id": 2088575367,
       "productId": 3732378543,
       "name": "Kit: Falcon",
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 98429085800669,
       "created": "2026-11-16T16:26:46.357Z",
       "updated": "2026-12-09T19:50:26.06Z"
+    },
+    {
+      "id": 2088569407,
+      "productId": 3732378410,
+      "name": "Custom Kit",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Custom Kit",
+      "displayDescription": "Unlocks the Custom Kit Creator: build, save and play your own custom PvP loadout in Free for All and Duels using items from the normal kits (includes preset support!).",
+      "displayIconImageAssetId": 140270282881258,
+      "created": "2026-11-16T16:26:29.69Z",
+      "updated": "2026-12-10T19:57:45.346Z"
     },
     {
       "id": 2089709467,
@@ -256,27 +256,6 @@
       "updated": "2026-12-10T21:45:38.006Z"
     },
     {
-      "id": 2114683762,
-      "productId": 3742056218,
-      "name": "🎄 XMAS PACK",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "🎄 XMAS PACK",
-      "displayDescription": "🎄 Limited Holiday Bundle — 21 Exclusive Festive Items (0% combat advantage):\r\n• 9 Holiday Weapon & Item Skins (Festive Greatsword, Holiday Battle Axe, Gift-Box Hammer, Candy Trident, North Pole Spear, Festive Bow, 3D Holiday Shield, Snowglobe Ender Pearl & Gingerbread Totem)\r\n• 3 Christmas Skins\r\n• 4 Christmas Capes\r\n• 4 Christmas Banner Shields\r\n• Holiday Blizzard Kill Effect",
-      "displayIconImageAssetId": 84611373966949,
-      "created": "2026-12-09T15:38:39.312Z",
-      "updated": "2026-12-10T19:57:43.485Z"
-    },
-    {
       "id": 2088845423,
       "productId": 3732378630,
       "name": "Kit: Crystal PvP",
@@ -296,6 +275,27 @@
       "displayIconImageAssetId": 135145584699294,
       "created": "2026-11-16T16:27:04.652Z",
       "updated": "2026-12-09T19:50:26.06Z"
+    },
+    {
+      "id": 2114683762,
+      "productId": 3742056218,
+      "name": "🎄 XMAS PACK",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "🎄 XMAS PACK",
+      "displayDescription": "🎄 Limited Holiday Bundle — 21 Exclusive Festive Items (0% combat advantage):\r\n• 9 Holiday Weapon & Item Skins (Festive Greatsword, Holiday Battle Axe, Gift-Box Hammer, Candy Trident, North Pole Spear, Festive Bow, 3D Holiday Shield, Snowglobe Ender Pearl & Gingerbread Totem)\r\n• 3 Christmas Skins\r\n• 4 Christmas Capes\r\n• 4 Christmas Banner Shields\r\n• Holiday Blizzard Kill Effect",
+      "displayIconImageAssetId": 84611373966949,
+      "created": "2026-12-09T15:38:39.312Z",
+      "updated": "2026-12-10T19:57:43.485Z"
     },
     {
       "id": 2087951340,
@@ -340,27 +340,6 @@
       "updated": "2026-12-09T19:50:26.06Z"
     },
     {
-      "id": 2089973476,
-      "productId": 3732378538,
-      "name": "Kit: Blink",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Kit: Blink",
-      "displayDescription": "Unlocks the Blink kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-      "displayIconImageAssetId": 91753625061978,
-      "created": "2026-11-16T16:26:45.343Z",
-      "updated": "2026-12-09T19:50:26.06Z"
-    },
-    {
       "id": 2089877387,
       "productId": 3732378639,
       "name": "All Kits",
@@ -382,9 +361,9 @@
       "updated": "2026-12-10T19:57:44.329Z"
     },
     {
-      "id": 2088839452,
-      "productId": 3732378548,
-      "name": "Kit: Trapper",
+      "id": 2089973476,
+      "productId": 3732378538,
+      "name": "Kit: Blink",
       "isForSale": true,
       "price": 79,
       "userBasePriceInRobux": 79,
@@ -396,10 +375,10 @@
         "name": "VARO SMP",
         "deprecatedId": 11874790648
       },
-      "displayName": "Kit: Trapper",
-      "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-      "displayIconImageAssetId": 124015872398264,
-      "created": "2026-11-16T16:26:47.466Z",
+      "displayName": "Kit: Blink",
+      "displayDescription": "Unlocks the Blink kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+      "displayIconImageAssetId": 91753625061978,
+      "created": "2026-11-16T16:26:45.343Z",
       "updated": "2026-12-09T19:50:26.06Z"
     },
     {
@@ -424,6 +403,27 @@
       "updated": "2026-12-10T19:57:46.387Z"
     },
     {
+      "id": 2088839452,
+      "productId": 3732378548,
+      "name": "Kit: Trapper",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Kit: Trapper",
+      "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+      "displayIconImageAssetId": 124015872398264,
+      "created": "2026-11-16T16:26:47.466Z",
+      "updated": "2026-12-09T19:50:26.06Z"
+    },
+    {
       "id": 2088755368,
       "productId": 3732378555,
       "name": "Kit: Hunter",
@@ -443,6 +443,27 @@
       "displayIconImageAssetId": 73406669631059,
       "created": "2026-11-16T16:26:48.716Z",
       "updated": "2026-12-09T19:50:26.06Z"
+    },
+    {
+      "id": 2117401030,
+      "productId": 3742550471,
+      "name": "Custom Name Color",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Custom Name Color",
+      "displayDescription": "Unlock 5 unique Solid Name Colors plus Flame and Glacier Gradients everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Cosmetic only.",
+      "displayIconImageAssetId": 114316157479501,
+      "created": "2026-12-10T15:48:00.089Z",
+      "updated": "2026-12-10T21:45:36.664Z"
     },
     {
       "id": 2089217352,
@@ -487,27 +508,6 @@
       "updated": "2026-12-09T19:50:26.06Z"
     },
     {
-      "id": 2117401030,
-      "productId": 3742550471,
-      "name": "Custom Name Color",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Custom Name Color",
-      "displayDescription": "Unlock 5 unique Solid Name Colors plus Flame and Glacier Gradients everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Cosmetic only.",
-      "displayIconImageAssetId": 114316157479501,
-      "created": "2026-12-10T15:48:00.089Z",
-      "updated": "2026-12-10T21:45:36.664Z"
-    },
-    {
       "id": 2117413011,
       "productId": 3742550488,
       "name": "Rainbow Name",
@@ -533,27 +533,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2088569407,
-        "productId": 3732378410,
-        "name": "Custom Kit",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Custom Kit",
-        "displayDescription": "Unlocks the Custom Kit Creator: build, save and play your own custom PvP loadout in Free for All and Duels using items from the normal kits (includes preset support!).",
-        "displayIconImageAssetId": 140270282881258,
-        "created": "2026-11-16T16:26:29.69Z",
-        "updated": "2026-12-10T19:57:45.346Z"
-      },
-      {
         "id": 2088575367,
         "productId": 3732378543,
         "name": "Kit: Falcon",
@@ -573,6 +552,27 @@
         "displayIconImageAssetId": 98429085800669,
         "created": "2026-11-16T16:26:46.357Z",
         "updated": "2026-12-09T19:50:26.06Z"
+      },
+      {
+        "id": 2088569407,
+        "productId": 3732378410,
+        "name": "Custom Kit",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Custom Kit",
+        "displayDescription": "Unlocks the Custom Kit Creator: build, save and play your own custom PvP loadout in Free for All and Duels using items from the normal kits (includes preset support!).",
+        "displayIconImageAssetId": 140270282881258,
+        "created": "2026-11-16T16:26:29.69Z",
+        "updated": "2026-12-10T19:57:45.346Z"
       },
       {
         "id": 2089709467,
@@ -596,27 +596,6 @@
         "updated": "2026-12-10T21:45:38.006Z"
       },
       {
-        "id": 2114683762,
-        "productId": 3742056218,
-        "name": "🎄 XMAS PACK",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "🎄 XMAS PACK",
-        "displayDescription": "🎄 Limited Holiday Bundle — 21 Exclusive Festive Items (0% combat advantage):\r\n• 9 Holiday Weapon & Item Skins (Festive Greatsword, Holiday Battle Axe, Gift-Box Hammer, Candy Trident, North Pole Spear, Festive Bow, 3D Holiday Shield, Snowglobe Ender Pearl & Gingerbread Totem)\r\n• 3 Christmas Skins\r\n• 4 Christmas Capes\r\n• 4 Christmas Banner Shields\r\n• Holiday Blizzard Kill Effect",
-        "displayIconImageAssetId": 84611373966949,
-        "created": "2026-12-09T15:38:39.312Z",
-        "updated": "2026-12-10T19:57:43.485Z"
-      },
-      {
         "id": 2088845423,
         "productId": 3732378630,
         "name": "Kit: Crystal PvP",
@@ -636,6 +615,27 @@
         "displayIconImageAssetId": 135145584699294,
         "created": "2026-11-16T16:27:04.652Z",
         "updated": "2026-12-09T19:50:26.06Z"
+      },
+      {
+        "id": 2114683762,
+        "productId": 3742056218,
+        "name": "🎄 XMAS PACK",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "🎄 XMAS PACK",
+        "displayDescription": "🎄 Limited Holiday Bundle — 21 Exclusive Festive Items (0% combat advantage):\r\n• 9 Holiday Weapon & Item Skins (Festive Greatsword, Holiday Battle Axe, Gift-Box Hammer, Candy Trident, North Pole Spear, Festive Bow, 3D Holiday Shield, Snowglobe Ender Pearl & Gingerbread Totem)\r\n• 3 Christmas Skins\r\n• 4 Christmas Capes\r\n• 4 Christmas Banner Shields\r\n• Holiday Blizzard Kill Effect",
+        "displayIconImageAssetId": 84611373966949,
+        "created": "2026-12-09T15:38:39.312Z",
+        "updated": "2026-12-10T19:57:43.485Z"
       },
       {
         "id": 2087951340,
@@ -680,27 +680,6 @@
         "updated": "2026-12-09T19:50:26.06Z"
       },
       {
-        "id": 2089973476,
-        "productId": 3732378538,
-        "name": "Kit: Blink",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Kit: Blink",
-        "displayDescription": "Unlocks the Blink kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-        "displayIconImageAssetId": 91753625061978,
-        "created": "2026-11-16T16:26:45.343Z",
-        "updated": "2026-12-09T19:50:26.06Z"
-      },
-      {
         "id": 2089877387,
         "productId": 3732378639,
         "name": "All Kits",
@@ -722,9 +701,9 @@
         "updated": "2026-12-10T19:57:44.329Z"
       },
       {
-        "id": 2088839452,
-        "productId": 3732378548,
-        "name": "Kit: Trapper",
+        "id": 2089973476,
+        "productId": 3732378538,
+        "name": "Kit: Blink",
         "isForSale": true,
         "price": 79,
         "userBasePriceInRobux": 79,
@@ -736,10 +715,10 @@
           "name": "VARO SMP",
           "deprecatedId": 11874790648
         },
-        "displayName": "Kit: Trapper",
-        "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-        "displayIconImageAssetId": 124015872398264,
-        "created": "2026-11-16T16:26:47.466Z",
+        "displayName": "Kit: Blink",
+        "displayDescription": "Unlocks the Blink kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+        "displayIconImageAssetId": 91753625061978,
+        "created": "2026-11-16T16:26:45.343Z",
         "updated": "2026-12-09T19:50:26.06Z"
       },
       {
@@ -764,6 +743,27 @@
         "updated": "2026-12-10T19:57:46.387Z"
       },
       {
+        "id": 2088839452,
+        "productId": 3732378548,
+        "name": "Kit: Trapper",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Kit: Trapper",
+        "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+        "displayIconImageAssetId": 124015872398264,
+        "created": "2026-11-16T16:26:47.466Z",
+        "updated": "2026-12-09T19:50:26.06Z"
+      },
+      {
         "id": 2088755368,
         "productId": 3732378555,
         "name": "Kit: Hunter",
@@ -783,6 +783,27 @@
         "displayIconImageAssetId": 73406669631059,
         "created": "2026-11-16T16:26:48.716Z",
         "updated": "2026-12-09T19:50:26.06Z"
+      },
+      {
+        "id": 2117401030,
+        "productId": 3742550471,
+        "name": "Custom Name Color",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Custom Name Color",
+        "displayDescription": "Unlock 5 unique Solid Name Colors plus Flame and Glacier Gradients everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Cosmetic only.",
+        "displayIconImageAssetId": 114316157479501,
+        "created": "2026-12-10T15:48:00.089Z",
+        "updated": "2026-12-10T21:45:36.664Z"
       },
       {
         "id": 2089217352,
@@ -825,27 +846,6 @@
         "displayIconImageAssetId": 113480580616976,
         "created": "2026-11-16T16:27:03.603Z",
         "updated": "2026-12-09T19:50:26.06Z"
-      },
-      {
-        "id": 2117401030,
-        "productId": 3742550471,
-        "name": "Custom Name Color",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Custom Name Color",
-        "displayDescription": "Unlock 5 unique Solid Name Colors plus Flame and Glacier Gradients everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Cosmetic only.",
-        "displayIconImageAssetId": 114316157479501,
-        "created": "2026-12-10T15:48:00.089Z",
-        "updated": "2026-12-10T21:45:36.664Z"
       },
       {
         "id": 2117413011,

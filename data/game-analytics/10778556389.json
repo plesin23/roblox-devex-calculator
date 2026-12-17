@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10778556389,
-  "checked_at": "2026-12-17T15:08:41Z",
+  "checked_at": "2026-12-17T16:02:30Z",
   "chart_entry": {
     "universe_id": 10778556389,
     "name": "Build Your Dreams!  🔨",
-    "playing": 19033,
+    "playing": 19572,
     "root_place_id": 89435993101348,
     "creator": "",
     "visits": null,
@@ -30,21 +30,21 @@
       "maxPlayers": 8,
       "created": "2026-11-22T21:35:30.306Z",
       "updated": "2026-12-16T19:52:18.663Z",
-      "playing": 18894,
-      "visits": 9416213,
-      "favorites": 190626,
-      "likes": 3041,
-      "dislikes": 1095,
+      "playing": 19551,
+      "visits": 9474925,
+      "favorites": 191813,
+      "likes": 3057,
+      "dislikes": 1102,
       "likeRatio": 73.5,
-      "peak": 19217,
-      "peakAt": 1797519600,
+      "peak": 19563,
+      "peakAt": 1797523200,
       "trackedSince": 1796697900,
       "estRevenue": {
         "monthlyUsd": 24345,
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 15164,
+        "avgPlaying": 15148,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        18641,
-        19207,
         19067,
         18850,
         18224,
@@ -112,11 +110,13 @@
         19072,
         18895,
         18773,
-        19217
+        19217,
+        19139,
+        19563
       ],
       "url": "https://www.roblox.com/games/89435993101348",
-      "change1h": -1,
-      "change24h": 1.1,
+      "change1h": 1.7,
+      "change24h": 1.8,
       "updates": [
         {
           "ts": 1797449400,
@@ -291,6 +291,27 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
+      "id": 2096491183,
+      "productId": 3735190313,
+      "name": "Shield",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 792149603,
+        "name": "Rocket Toast",
+        "deprecatedId": 12005171853
+      },
+      "displayName": "Shield",
+      "displayDescription": "Trolls can never pick you, and nobody's TNT, nukes or tornadoes touch your land. Forever.",
+      "displayIconImageAssetId": 113675794403746,
+      "created": "2026-11-23T13:30:08.093Z",
+      "updated": "2026-11-23T20:01:10.473Z"
+    },
+    {
       "id": 2094151272,
       "productId": 3735190645,
       "name": "Dragon Pet",
@@ -333,27 +354,6 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
-      "id": 2096491183,
-      "productId": 3735190313,
-      "name": "Shield",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 792149603,
-        "name": "Rocket Toast",
-        "deprecatedId": 12005171853
-      },
-      "displayName": "Shield",
-      "displayDescription": "Trolls can never pick you, and nobody's TNT, nukes or tornadoes touch your land. Forever.",
-      "displayIconImageAssetId": 113675794403746,
-      "created": "2026-11-23T13:30:08.093Z",
-      "updated": "2026-11-23T20:01:10.473Z"
-    },
-    {
       "id": 2096693142,
       "productId": 3735190442,
       "name": "Flying Carpet",
@@ -375,27 +375,6 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
-      "id": 2096411280,
-      "productId": 3735190392,
-      "name": "Ban Hammer",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 792149603,
-        "name": "Rocket Toast",
-        "deprecatedId": 12005171853
-      },
-      "displayName": "Ban Hammer",
-      "displayDescription": "A huge hammer that sends anyone it hits flying.",
-      "displayIconImageAssetId": 106671793103582,
-      "created": "2026-11-23T13:30:19.28Z",
-      "updated": "2026-11-23T20:01:10.473Z"
-    },
-    {
       "id": 2092741247,
       "productId": 3735190365,
       "name": "Diamond Sword",
@@ -414,6 +393,27 @@
       "displayDescription": "The strongest sword: big hits and a hard push.",
       "displayIconImageAssetId": 80509677005821,
       "created": "2026-11-23T13:30:15.459Z",
+      "updated": "2026-11-23T20:01:10.473Z"
+    },
+    {
+      "id": 2096411280,
+      "productId": 3735190392,
+      "name": "Ban Hammer",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 792149603,
+        "name": "Rocket Toast",
+        "deprecatedId": 12005171853
+      },
+      "displayName": "Ban Hammer",
+      "displayDescription": "A huge hammer that sends anyone it hits flying.",
+      "displayIconImageAssetId": 106671793103582,
+      "created": "2026-11-23T13:30:19.28Z",
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
@@ -543,27 +543,6 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
-      "id": 2096515269,
-      "productId": 3735190230,
-      "name": "Ambience",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 792149603,
-        "name": "Rocket Toast",
-        "deprecatedId": 12005171853
-      },
-      "displayName": "Ambience",
-      "displayDescription": "Set your plot's time of day and weather for everyone on it.",
-      "displayIconImageAssetId": 86677862512157,
-      "created": "2026-11-23T13:29:52.954Z",
-      "updated": "2026-11-23T20:01:10.473Z"
-    },
-    {
       "id": 2092699315,
       "productId": 3735190259,
       "name": "Fly Speed",
@@ -582,6 +561,27 @@
       "displayDescription": "Fly up to ten times faster, at the speed you choose.",
       "displayIconImageAssetId": 75995518156357,
       "created": "2026-11-23T13:29:56.734Z",
+      "updated": "2026-11-23T20:01:10.473Z"
+    },
+    {
+      "id": 2096515269,
+      "productId": 3735190230,
+      "name": "Ambience",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 792149603,
+        "name": "Rocket Toast",
+        "deprecatedId": 12005171853
+      },
+      "displayName": "Ambience",
+      "displayDescription": "Set your plot's time of day and weather for everyone on it.",
+      "displayIconImageAssetId": 86677862512157,
+      "created": "2026-11-23T13:29:52.954Z",
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
@@ -606,27 +606,6 @@
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
-      "id": 2093797375,
-      "productId": 3735190283,
-      "name": "Fly Trails",
-      "isForSale": true,
-      "price": 9,
-      "userBasePriceInRobux": 9,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 792149603,
-        "name": "Rocket Toast",
-        "deprecatedId": 12005171853
-      },
-      "displayName": "Fly Trails",
-      "displayDescription": "Leave a rainbow, sparkles, flames, pixels or galaxy dust behind you as you fly.",
-      "displayIconImageAssetId": 74392945880595,
-      "created": "2026-11-23T13:30:00.636Z",
-      "updated": "2026-11-23T20:01:10.473Z"
-    },
-    {
       "id": 2092705322,
       "productId": 3735190631,
       "name": "Bunny Pet",
@@ -645,6 +624,27 @@
       "displayDescription": "A fluffy bunny that hops after you.",
       "displayIconImageAssetId": 82148554031755,
       "created": "2026-11-23T13:31:03.944Z",
+      "updated": "2026-11-23T20:01:10.473Z"
+    },
+    {
+      "id": 2093797375,
+      "productId": 3735190283,
+      "name": "Fly Trails",
+      "isForSale": true,
+      "price": 9,
+      "userBasePriceInRobux": 9,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 792149603,
+        "name": "Rocket Toast",
+        "deprecatedId": 12005171853
+      },
+      "displayName": "Fly Trails",
+      "displayDescription": "Leave a rainbow, sparkles, flames, pixels or galaxy dust behind you as you fly.",
+      "displayIconImageAssetId": 74392945880595,
+      "created": "2026-11-23T13:30:00.636Z",
       "updated": "2026-11-23T20:01:10.473Z"
     },
     {
@@ -925,6 +925,27 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
+        "id": 2096491183,
+        "productId": 3735190313,
+        "name": "Shield",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 792149603,
+          "name": "Rocket Toast",
+          "deprecatedId": 12005171853
+        },
+        "displayName": "Shield",
+        "displayDescription": "Trolls can never pick you, and nobody's TNT, nukes or tornadoes touch your land. Forever.",
+        "displayIconImageAssetId": 113675794403746,
+        "created": "2026-11-23T13:30:08.093Z",
+        "updated": "2026-11-23T20:01:10.473Z"
+      },
+      {
         "id": 2094151272,
         "productId": 3735190645,
         "name": "Dragon Pet",
@@ -967,27 +988,6 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
-        "id": 2096491183,
-        "productId": 3735190313,
-        "name": "Shield",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 792149603,
-          "name": "Rocket Toast",
-          "deprecatedId": 12005171853
-        },
-        "displayName": "Shield",
-        "displayDescription": "Trolls can never pick you, and nobody's TNT, nukes or tornadoes touch your land. Forever.",
-        "displayIconImageAssetId": 113675794403746,
-        "created": "2026-11-23T13:30:08.093Z",
-        "updated": "2026-11-23T20:01:10.473Z"
-      },
-      {
         "id": 2096693142,
         "productId": 3735190442,
         "name": "Flying Carpet",
@@ -1009,27 +1009,6 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
-        "id": 2096411280,
-        "productId": 3735190392,
-        "name": "Ban Hammer",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 792149603,
-          "name": "Rocket Toast",
-          "deprecatedId": 12005171853
-        },
-        "displayName": "Ban Hammer",
-        "displayDescription": "A huge hammer that sends anyone it hits flying.",
-        "displayIconImageAssetId": 106671793103582,
-        "created": "2026-11-23T13:30:19.28Z",
-        "updated": "2026-11-23T20:01:10.473Z"
-      },
-      {
         "id": 2092741247,
         "productId": 3735190365,
         "name": "Diamond Sword",
@@ -1048,6 +1027,27 @@
         "displayDescription": "The strongest sword: big hits and a hard push.",
         "displayIconImageAssetId": 80509677005821,
         "created": "2026-11-23T13:30:15.459Z",
+        "updated": "2026-11-23T20:01:10.473Z"
+      },
+      {
+        "id": 2096411280,
+        "productId": 3735190392,
+        "name": "Ban Hammer",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 792149603,
+          "name": "Rocket Toast",
+          "deprecatedId": 12005171853
+        },
+        "displayName": "Ban Hammer",
+        "displayDescription": "A huge hammer that sends anyone it hits flying.",
+        "displayIconImageAssetId": 106671793103582,
+        "created": "2026-11-23T13:30:19.28Z",
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
@@ -1177,27 +1177,6 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
-        "id": 2096515269,
-        "productId": 3735190230,
-        "name": "Ambience",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 792149603,
-          "name": "Rocket Toast",
-          "deprecatedId": 12005171853
-        },
-        "displayName": "Ambience",
-        "displayDescription": "Set your plot's time of day and weather for everyone on it.",
-        "displayIconImageAssetId": 86677862512157,
-        "created": "2026-11-23T13:29:52.954Z",
-        "updated": "2026-11-23T20:01:10.473Z"
-      },
-      {
         "id": 2092699315,
         "productId": 3735190259,
         "name": "Fly Speed",
@@ -1216,6 +1195,27 @@
         "displayDescription": "Fly up to ten times faster, at the speed you choose.",
         "displayIconImageAssetId": 75995518156357,
         "created": "2026-11-23T13:29:56.734Z",
+        "updated": "2026-11-23T20:01:10.473Z"
+      },
+      {
+        "id": 2096515269,
+        "productId": 3735190230,
+        "name": "Ambience",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 792149603,
+          "name": "Rocket Toast",
+          "deprecatedId": 12005171853
+        },
+        "displayName": "Ambience",
+        "displayDescription": "Set your plot's time of day and weather for everyone on it.",
+        "displayIconImageAssetId": 86677862512157,
+        "created": "2026-11-23T13:29:52.954Z",
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
@@ -1240,27 +1240,6 @@
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {
-        "id": 2093797375,
-        "productId": 3735190283,
-        "name": "Fly Trails",
-        "isForSale": true,
-        "price": 9,
-        "userBasePriceInRobux": 9,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 792149603,
-          "name": "Rocket Toast",
-          "deprecatedId": 12005171853
-        },
-        "displayName": "Fly Trails",
-        "displayDescription": "Leave a rainbow, sparkles, flames, pixels or galaxy dust behind you as you fly.",
-        "displayIconImageAssetId": 74392945880595,
-        "created": "2026-11-23T13:30:00.636Z",
-        "updated": "2026-11-23T20:01:10.473Z"
-      },
-      {
         "id": 2092705322,
         "productId": 3735190631,
         "name": "Bunny Pet",
@@ -1279,6 +1258,27 @@
         "displayDescription": "A fluffy bunny that hops after you.",
         "displayIconImageAssetId": 82148554031755,
         "created": "2026-11-23T13:31:03.944Z",
+        "updated": "2026-11-23T20:01:10.473Z"
+      },
+      {
+        "id": 2093797375,
+        "productId": 3735190283,
+        "name": "Fly Trails",
+        "isForSale": true,
+        "price": 9,
+        "userBasePriceInRobux": 9,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 792149603,
+          "name": "Rocket Toast",
+          "deprecatedId": 12005171853
+        },
+        "displayName": "Fly Trails",
+        "displayDescription": "Leave a rainbow, sparkles, flames, pixels or galaxy dust behind you as you fly.",
+        "displayIconImageAssetId": 74392945880595,
+        "created": "2026-11-23T13:30:00.636Z",
         "updated": "2026-11-23T20:01:10.473Z"
       },
       {

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10778193214,
-  "checked_at": "2026-12-17T15:11:24Z",
+  "checked_at": "2026-12-17T16:05:06Z",
   "chart_entry": {
     "universe_id": 10778193214,
     "name": "Realistic Dinosaur Playground",
-    "playing": 2910,
+    "playing": 3272,
     "root_place_id": 86654259678980,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 1,
       "created": "2026-11-21T10:50:29.866Z",
       "updated": "2026-12-17T12:26:01.273Z",
-      "playing": 2944,
-      "visits": 2312745,
-      "favorites": 40670,
-      "likes": 2606,
-      "dislikes": 546,
+      "playing": 3272,
+      "visits": 2326824,
+      "favorites": 40788,
+      "likes": 2618,
+      "dislikes": 547,
       "likeRatio": 82.7,
       "peak": 6346,
       "peakAt": 1797290100,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 3383,
+        "avgPlaying": 3323,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        4447,
-        4485,
         4457,
         4676,
         4600,
@@ -112,11 +110,13 @@
         2895,
         2843,
         2841,
-        3003
+        3003,
+        3031,
+        3336
       ],
       "url": "https://www.roblox.com/games/86654259678980",
-      "change1h": 0.4,
-      "change24h": -33.3,
+      "change1h": 9,
+      "change24h": -27,
       "updates": [
         {
           "ts": 1797507900,
@@ -263,27 +263,6 @@
       "updated": "2026-12-17T11:37:27.988Z"
     },
     {
-      "id": 2100188012,
-      "productId": 3737499753,
-      "name": "All Herbivores",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 35947433,
-        "name": "TO THE TOP!!",
-        "deprecatedId": 8407198667
-      },
-      "displayName": "All Herbivores",
-      "displayDescription": "Unlocks every herbivore you can earn, now and forever.",
-      "displayIconImageAssetId": 109277936359848,
-      "created": "2026-11-29T08:13:26.54Z",
-      "updated": "2026-12-17T11:37:26.455Z"
-    },
-    {
       "id": 2101064031,
       "productId": 3737499765,
       "name": "Endless Events",
@@ -303,6 +282,27 @@
       "displayIconImageAssetId": 140540560905555,
       "created": "2026-11-29T08:13:31.102Z",
       "updated": "2026-12-17T11:37:29.503Z"
+    },
+    {
+      "id": 2100188012,
+      "productId": 3737499753,
+      "name": "All Herbivores",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35947433,
+        "name": "TO THE TOP!!",
+        "deprecatedId": 8407198667
+      },
+      "displayName": "All Herbivores",
+      "displayDescription": "Unlocks every herbivore you can earn, now and forever.",
+      "displayIconImageAssetId": 109277936359848,
+      "created": "2026-11-29T08:13:26.54Z",
+      "updated": "2026-12-17T11:37:26.455Z"
     },
     {
       "id": 2099456134,
@@ -414,27 +414,6 @@
         "updated": "2026-12-17T11:37:27.988Z"
       },
       {
-        "id": 2100188012,
-        "productId": 3737499753,
-        "name": "All Herbivores",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 35947433,
-          "name": "TO THE TOP!!",
-          "deprecatedId": 8407198667
-        },
-        "displayName": "All Herbivores",
-        "displayDescription": "Unlocks every herbivore you can earn, now and forever.",
-        "displayIconImageAssetId": 109277936359848,
-        "created": "2026-11-29T08:13:26.54Z",
-        "updated": "2026-12-17T11:37:26.455Z"
-      },
-      {
         "id": 2101064031,
         "productId": 3737499765,
         "name": "Endless Events",
@@ -454,6 +433,27 @@
         "displayIconImageAssetId": 140540560905555,
         "created": "2026-11-29T08:13:31.102Z",
         "updated": "2026-12-17T11:37:29.503Z"
+      },
+      {
+        "id": 2100188012,
+        "productId": 3737499753,
+        "name": "All Herbivores",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35947433,
+          "name": "TO THE TOP!!",
+          "deprecatedId": 8407198667
+        },
+        "displayName": "All Herbivores",
+        "displayDescription": "Unlocks every herbivore you can earn, now and forever.",
+        "displayIconImageAssetId": 109277936359848,
+        "created": "2026-11-29T08:13:26.54Z",
+        "updated": "2026-12-17T11:37:26.455Z"
       },
       {
         "id": 2099456134,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10778887318,
-  "checked_at": "2026-12-17T15:09:07Z",
+  "checked_at": "2026-12-17T16:03:04Z",
   "chart_entry": {
     "universe_id": 10778887318,
     "name": "Realistic Bike Crashes",
-    "playing": 15646,
+    "playing": 15768,
     "root_place_id": 86643068378208,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 20,
       "created": "2026-11-24T19:18:17.192Z",
       "updated": "2026-12-15T21:48:41.731Z",
-      "playing": 15620,
-      "visits": 31692656,
-      "favorites": 59200,
-      "likes": 11944,
-      "dislikes": 3438,
-      "likeRatio": 77.6,
+      "playing": 15549,
+      "visits": 31773956,
+      "favorites": 59372,
+      "likes": 11978,
+      "dislikes": 3444,
+      "likeRatio": 77.7,
       "peak": 36482,
       "peakAt": 1797101100,
       "trackedSince": 1796170641,
@@ -44,7 +44,7 @@
         "lowUsd": 47146,
         "highUsd": 125723,
         "monthlyRobux": 20678136,
-        "avgPlaying": 13801,
+        "avgPlaying": 13719,
         "basis": "Top Earning chart",
         "earningRank": 163,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        16676,
-        16889,
         16749,
         16694,
         16794,
@@ -110,11 +108,13 @@
         16710,
         16041,
         15780,
-        15821
+        15821,
+        15465,
+        15705
       ],
       "url": "https://www.roblox.com/games/86643068378208",
-      "change1h": -2.1,
-      "change24h": -8.7,
+      "change1h": -1.7,
+      "change24h": -7.9,
       "updates": [
         {
           "ts": 1797366600,
@@ -212,27 +212,6 @@
       "updated": "2026-11-24T19:24:45.259Z"
     },
     {
-      "id": 2099189161,
-      "productId": 3735823901,
-      "name": "Apex Pack",
-      "isForSale": true,
-      "price": 899,
-      "userBasePriceInRobux": 899,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Apex Pack",
-      "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
-      "displayIconImageAssetId": 121907793127622,
-      "created": "2026-11-24T19:24:21.449Z",
-      "updated": "2026-12-05T14:51:13.555Z"
-    },
-    {
       "id": 2120372782,
       "productId": 3743617650,
       "name": "Umbra Photon",
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 88860160468171,
       "created": "2026-12-12T02:49:17.926Z",
       "updated": "2026-12-12T18:49:45.345Z"
+    },
+    {
+      "id": 2099189161,
+      "productId": 3735823901,
+      "name": "Apex Pack",
+      "isForSale": true,
+      "price": 899,
+      "userBasePriceInRobux": 899,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "Apex Pack",
+      "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
+      "displayIconImageAssetId": 121907793127622,
+      "created": "2026-11-24T19:24:21.449Z",
+      "updated": "2026-12-05T14:51:13.555Z"
     },
     {
       "id": 2100227115,
@@ -447,27 +447,6 @@
         "updated": "2026-11-24T19:24:45.259Z"
       },
       {
-        "id": 2099189161,
-        "productId": 3735823901,
-        "name": "Apex Pack",
-        "isForSale": true,
-        "price": 899,
-        "userBasePriceInRobux": 899,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Apex Pack",
-        "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
-        "displayIconImageAssetId": 121907793127622,
-        "created": "2026-11-24T19:24:21.449Z",
-        "updated": "2026-12-05T14:51:13.555Z"
-      },
-      {
         "id": 2120372782,
         "productId": 3743617650,
         "name": "Umbra Photon",
@@ -487,6 +466,27 @@
         "displayIconImageAssetId": 88860160468171,
         "created": "2026-12-12T02:49:17.926Z",
         "updated": "2026-12-12T18:49:45.345Z"
+      },
+      {
+        "id": 2099189161,
+        "productId": 3735823901,
+        "name": "Apex Pack",
+        "isForSale": true,
+        "price": 899,
+        "userBasePriceInRobux": 899,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "Apex Pack",
+        "displayDescription": "Three bikes in one game pass: the Umbra Hyperion electric superbike, the Stahlberg Nachtmahr Turbo and the Kazero Tengu 450. Yours for good, never sold for cash.",
+        "displayIconImageAssetId": 121907793127622,
+        "created": "2026-11-24T19:24:21.449Z",
+        "updated": "2026-12-05T14:51:13.555Z"
       },
       {
         "id": 2100227115,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10090256806,
-  "checked_at": "2026-12-17T15:09:34Z",
+  "checked_at": "2026-12-17T16:03:22Z",
   "chart_entry": {
     "universe_id": 10090256806,
     "name": "TTK",
-    "playing": 3114,
+    "playing": 3428,
     "root_place_id": 120189115846709,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-04-27T03:09:10.77Z",
       "updated": "2026-12-16T02:22:52.972Z",
-      "playing": 3199,
-      "visits": 94788133,
-      "favorites": 998920,
-      "likes": 279534,
-      "dislikes": 29049,
+      "playing": 3383,
+      "visits": 94806692,
+      "favorites": 999016,
+      "likes": 279570,
+      "dislikes": 29055,
       "likeRatio": 90.6,
       "peak": 13062,
       "peakAt": 1796430074,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 2736,
+        "avgPlaying": 2724,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        1901,
-        1874,
         1880,
         1885,
         2011,
@@ -112,11 +110,13 @@
         2161,
         2375,
         2813,
-        2940
+        2940,
+        3152,
+        3383
       ],
       "url": "https://www.roblox.com/games/120189115846709",
-      "change1h": 8.8,
-      "change24h": -1.4,
+      "change1h": 5.8,
+      "change24h": -1.5,
       "updates": [
         {
           "ts": 1797388200,
@@ -256,27 +256,6 @@
       "updated": "2026-10-23T00:20:26.714Z"
     },
     {
-      "id": 1862502743,
-      "productId": 3601698142,
-      "name": "Tip 400",
-      "isForSale": true,
-      "price": 400,
-      "userBasePriceInRobux": 400,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 7358272,
-        "name": "Sable Digital",
-        "deprecatedId": 1811589530
-      },
-      "displayName": "Tip 400",
-      "displayDescription": "Support further TTK development.\r\n(Grants no in-game item or ability)",
-      "displayIconImageAssetId": 87678645361154,
-      "created": "2026-06-01T01:54:10.442Z",
-      "updated": "2026-08-12T04:44:17.723Z"
-    },
-    {
       "id": 1862760375,
       "productId": 3601702624,
       "name": "Tip 800",
@@ -296,6 +275,27 @@
       "displayIconImageAssetId": 84703364369897,
       "created": "2026-06-01T02:12:01.218Z",
       "updated": "2026-08-12T04:53:00.339Z"
+    },
+    {
+      "id": 1862502743,
+      "productId": 3601698142,
+      "name": "Tip 400",
+      "isForSale": true,
+      "price": 400,
+      "userBasePriceInRobux": 400,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 7358272,
+        "name": "Sable Digital",
+        "deprecatedId": 1811589530
+      },
+      "displayName": "Tip 400",
+      "displayDescription": "Support further TTK development.\r\n(Grants no in-game item or ability)",
+      "displayIconImageAssetId": 87678645361154,
+      "created": "2026-06-01T01:54:10.442Z",
+      "updated": "2026-08-12T04:44:17.723Z"
     },
     {
       "id": 1862642589,
@@ -470,27 +470,6 @@
         "updated": "2026-10-23T00:20:26.714Z"
       },
       {
-        "id": 1862502743,
-        "productId": 3601698142,
-        "name": "Tip 400",
-        "isForSale": true,
-        "price": 400,
-        "userBasePriceInRobux": 400,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 7358272,
-          "name": "Sable Digital",
-          "deprecatedId": 1811589530
-        },
-        "displayName": "Tip 400",
-        "displayDescription": "Support further TTK development.\r\n(Grants no in-game item or ability)",
-        "displayIconImageAssetId": 87678645361154,
-        "created": "2026-06-01T01:54:10.442Z",
-        "updated": "2026-08-12T04:44:17.723Z"
-      },
-      {
         "id": 1862760375,
         "productId": 3601702624,
         "name": "Tip 800",
@@ -510,6 +489,27 @@
         "displayIconImageAssetId": 84703364369897,
         "created": "2026-06-01T02:12:01.218Z",
         "updated": "2026-08-12T04:53:00.339Z"
+      },
+      {
+        "id": 1862502743,
+        "productId": 3601698142,
+        "name": "Tip 400",
+        "isForSale": true,
+        "price": 400,
+        "userBasePriceInRobux": 400,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 7358272,
+          "name": "Sable Digital",
+          "deprecatedId": 1811589530
+        },
+        "displayName": "Tip 400",
+        "displayDescription": "Support further TTK development.\r\n(Grants no in-game item or ability)",
+        "displayIconImageAssetId": 87678645361154,
+        "created": "2026-06-01T01:54:10.442Z",
+        "updated": "2026-08-12T04:44:17.723Z"
       },
       {
         "id": 1862642589,

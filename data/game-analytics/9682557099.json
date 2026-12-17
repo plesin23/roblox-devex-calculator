@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 9682557099,
-  "checked_at": "2026-12-17T15:11:32Z",
+  "checked_at": "2026-12-17T16:05:12Z",
   "chart_entry": {
     "universe_id": 9682557099,
     "name": "Sanity [HORROR]",
-    "playing": 3455,
+    "playing": 3573,
     "root_place_id": 117117966311665,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2026-02-06T10:49:06.713Z",
       "updated": "2026-12-13T11:08:40.358Z",
-      "playing": 3516,
-      "visits": 1991009,
-      "favorites": 26969,
-      "likes": 6019,
-      "dislikes": 805,
+      "playing": 3590,
+      "visits": 2004774,
+      "favorites": 27129,
+      "likes": 6046,
+      "dislikes": 811,
       "likeRatio": 88.2,
       "peak": 4343,
       "peakAt": 1797188400,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 2866,
+        "avgPlaying": 2862,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        3656,
-        3316,
         3566,
         3447,
         3593,
@@ -112,11 +110,13 @@
         2613,
         2849,
         3191,
-        3447
+        3447,
+        3547,
+        3634
       ],
       "url": "https://www.roblox.com/games/117117966311665",
-      "change1h": 21.8,
-      "change24h": 1.5,
+      "change1h": 4.1,
+      "change24h": 8.3,
       "updates": []
     }
   },
@@ -185,27 +185,6 @@
       "updated": "2026-12-13T11:46:56.373Z"
     },
     {
-      "id": 2101720939,
-      "productId": 3736125292,
-      "name": "Infinite Lives",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12851441,
-        "name": "Revertable",
-        "deprecatedId": 3047787782
-      },
-      "displayName": "Infinite Lives",
-      "displayDescription": "Infinite lives gives you unlimited amount of lives. NOTE: It only works for normal difficulties. it does not apply for hard or nightmare difficulties.",
-      "displayIconImageAssetId": 82294937792003,
-      "created": "2026-11-25T14:21:31Z",
-      "updated": "2026-11-25T14:35:33.358Z"
-    },
-    {
       "id": 1803690454,
       "productId": 3579825477,
       "name": "2X Stamina",
@@ -227,12 +206,12 @@
       "updated": "2026-11-15T13:59:05.516Z"
     },
     {
-      "id": 1805076377,
-      "productId": 3579825385,
-      "name": "Extra Lives +5",
+      "id": 2101720939,
+      "productId": 3736125292,
+      "name": "Infinite Lives",
       "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -241,11 +220,11 @@
         "name": "Revertable",
         "deprecatedId": 3047787782
       },
-      "displayName": "Extra Lives +5",
-      "displayDescription": "This gamepass gives you a permanent +5 lives for all chapters.",
-      "displayIconImageAssetId": 81445876811111,
-      "created": "2026-04-22T16:29:32.15Z",
-      "updated": "2026-11-15T14:00:01.734Z"
+      "displayName": "Infinite Lives",
+      "displayDescription": "Infinite lives gives you unlimited amount of lives. NOTE: It only works for normal difficulties. it does not apply for hard or nightmare difficulties.",
+      "displayIconImageAssetId": 82294937792003,
+      "created": "2026-11-25T14:21:31Z",
+      "updated": "2026-11-25T14:35:33.358Z"
     },
     {
       "id": 2120620498,
@@ -267,6 +246,27 @@
       "displayIconImageAssetId": 113590910149146,
       "created": "2026-12-12T21:41:48.428Z",
       "updated": "2026-12-13T11:46:41.354Z"
+    },
+    {
+      "id": 1805076377,
+      "productId": 3579825385,
+      "name": "Extra Lives +5",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12851441,
+        "name": "Revertable",
+        "deprecatedId": 3047787782
+      },
+      "displayName": "Extra Lives +5",
+      "displayDescription": "This gamepass gives you a permanent +5 lives for all chapters.",
+      "displayIconImageAssetId": 81445876811111,
+      "created": "2026-04-22T16:29:32.15Z",
+      "updated": "2026-11-15T14:00:01.734Z"
     },
     {
       "id": 1804244393,
@@ -378,27 +378,6 @@
         "updated": "2026-12-13T11:46:56.373Z"
       },
       {
-        "id": 2101720939,
-        "productId": 3736125292,
-        "name": "Infinite Lives",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12851441,
-          "name": "Revertable",
-          "deprecatedId": 3047787782
-        },
-        "displayName": "Infinite Lives",
-        "displayDescription": "Infinite lives gives you unlimited amount of lives. NOTE: It only works for normal difficulties. it does not apply for hard or nightmare difficulties.",
-        "displayIconImageAssetId": 82294937792003,
-        "created": "2026-11-25T14:21:31Z",
-        "updated": "2026-11-25T14:35:33.358Z"
-      },
-      {
         "id": 1803690454,
         "productId": 3579825477,
         "name": "2X Stamina",
@@ -420,12 +399,12 @@
         "updated": "2026-11-15T13:59:05.516Z"
       },
       {
-        "id": 1805076377,
-        "productId": 3579825385,
-        "name": "Extra Lives +5",
+        "id": 2101720939,
+        "productId": 3736125292,
+        "name": "Infinite Lives",
         "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -434,11 +413,11 @@
           "name": "Revertable",
           "deprecatedId": 3047787782
         },
-        "displayName": "Extra Lives +5",
-        "displayDescription": "This gamepass gives you a permanent +5 lives for all chapters.",
-        "displayIconImageAssetId": 81445876811111,
-        "created": "2026-04-22T16:29:32.15Z",
-        "updated": "2026-11-15T14:00:01.734Z"
+        "displayName": "Infinite Lives",
+        "displayDescription": "Infinite lives gives you unlimited amount of lives. NOTE: It only works for normal difficulties. it does not apply for hard or nightmare difficulties.",
+        "displayIconImageAssetId": 82294937792003,
+        "created": "2026-11-25T14:21:31Z",
+        "updated": "2026-11-25T14:35:33.358Z"
       },
       {
         "id": 2120620498,
@@ -460,6 +439,27 @@
         "displayIconImageAssetId": 113590910149146,
         "created": "2026-12-12T21:41:48.428Z",
         "updated": "2026-12-13T11:46:41.354Z"
+      },
+      {
+        "id": 1805076377,
+        "productId": 3579825385,
+        "name": "Extra Lives +5",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12851441,
+          "name": "Revertable",
+          "deprecatedId": 3047787782
+        },
+        "displayName": "Extra Lives +5",
+        "displayDescription": "This gamepass gives you a permanent +5 lives for all chapters.",
+        "displayIconImageAssetId": 81445876811111,
+        "created": "2026-04-22T16:29:32.15Z",
+        "updated": "2026-11-15T14:00:01.734Z"
       },
       {
         "id": 1804244393,

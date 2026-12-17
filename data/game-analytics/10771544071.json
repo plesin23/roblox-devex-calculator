@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10771544071,
-  "checked_at": "2026-12-17T15:09:57Z",
+  "checked_at": "2026-12-17T16:03:32Z",
   "chart_entry": {
     "universe_id": 10771544071,
     "name": "Ragdoll Wars!",
-    "playing": 9440,
+    "playing": 9035,
     "root_place_id": 123701727018513,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 1,
       "created": "2026-10-17T17:20:04.226Z",
       "updated": "2026-12-17T03:31:57.946Z",
-      "playing": 9414,
-      "visits": 29831139,
-      "favorites": 153710,
-      "likes": 53363,
-      "dislikes": 4249,
+      "playing": 9044,
+      "visits": 29860767,
+      "favorites": 153805,
+      "likes": 53398,
+      "dislikes": 4250,
       "likeRatio": 92.6,
       "peak": 36028,
       "peakAt": 1797085800,
@@ -44,7 +44,7 @@
         "lowUsd": 137227,
         "highUsd": 365940,
         "monthlyRobux": 60187426,
-        "avgPlaying": 8270,
+        "avgPlaying": 8240,
         "basis": "Top Earning chart",
         "earningRank": 61,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        9715,
-        9467,
         8700,
         8753,
         8740,
@@ -110,11 +108,13 @@
         10176,
         10102,
         9856,
-        9449
+        9449,
+        9208,
+        9008
       ],
       "url": "https://www.roblox.com/games/123701727018513",
-      "change1h": -5.9,
-      "change24h": -2.9,
+      "change1h": -4.3,
+      "change24h": -4.5,
       "updates": [
         {
           "ts": 1797479100,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 2039956549,
-      "productId": 3719999074,
-      "name": "Sandbox Mode",
-      "isForSale": true,
-      "price": 179,
-      "userBasePriceInRobux": 179,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1052078678,
-        "name": "Ragdoll Wars Studios",
-        "deprecatedId": 11781053455
-      },
-      "displayName": "Sandbox Mode",
-      "displayDescription": "No more limits! Spawn as many soldiers, tanks and helicopters as you want, and call in as many airstrikes as you like.",
-      "displayIconImageAssetId": 87801411500687,
-      "created": "2026-10-19T12:52:29.851Z",
-      "updated": "2026-11-17T14:09:36.923Z"
-    },
-    {
       "id": 2114537279,
       "productId": 3741816425,
       "name": "Mech Pack",
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 104367887107829,
       "created": "2026-12-09T00:23:36.068Z",
       "updated": "2026-12-12T14:00:57.333Z"
+    },
+    {
+      "id": 2039956549,
+      "productId": 3719999074,
+      "name": "Sandbox Mode",
+      "isForSale": true,
+      "price": 179,
+      "userBasePriceInRobux": 179,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1052078678,
+        "name": "Ragdoll Wars Studios",
+        "deprecatedId": 11781053455
+      },
+      "displayName": "Sandbox Mode",
+      "displayDescription": "No more limits! Spawn as many soldiers, tanks and helicopters as you want, and call in as many airstrikes as you like.",
+      "displayIconImageAssetId": 87801411500687,
+      "created": "2026-10-19T12:52:29.851Z",
+      "updated": "2026-11-17T14:09:36.923Z"
     },
     {
       "id": 2114303301,
@@ -552,27 +552,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2039956549,
-        "productId": 3719999074,
-        "name": "Sandbox Mode",
-        "isForSale": true,
-        "price": 179,
-        "userBasePriceInRobux": 179,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1052078678,
-          "name": "Ragdoll Wars Studios",
-          "deprecatedId": 11781053455
-        },
-        "displayName": "Sandbox Mode",
-        "displayDescription": "No more limits! Spawn as many soldiers, tanks and helicopters as you want, and call in as many airstrikes as you like.",
-        "displayIconImageAssetId": 87801411500687,
-        "created": "2026-10-19T12:52:29.851Z",
-        "updated": "2026-11-17T14:09:36.923Z"
-      },
-      {
         "id": 2114537279,
         "productId": 3741816425,
         "name": "Mech Pack",
@@ -613,6 +592,27 @@
         "displayIconImageAssetId": 104367887107829,
         "created": "2026-12-09T00:23:36.068Z",
         "updated": "2026-12-12T14:00:57.333Z"
+      },
+      {
+        "id": 2039956549,
+        "productId": 3719999074,
+        "name": "Sandbox Mode",
+        "isForSale": true,
+        "price": 179,
+        "userBasePriceInRobux": 179,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1052078678,
+          "name": "Ragdoll Wars Studios",
+          "deprecatedId": 11781053455
+        },
+        "displayName": "Sandbox Mode",
+        "displayDescription": "No more limits! Spawn as many soldiers, tanks and helicopters as you want, and call in as many airstrikes as you like.",
+        "displayIconImageAssetId": 87801411500687,
+        "created": "2026-10-19T12:52:29.851Z",
+        "updated": "2026-11-17T14:09:36.923Z"
       },
       {
         "id": 2114303301,

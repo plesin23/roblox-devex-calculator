@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777508357,
-  "checked_at": "2026-12-17T15:09:03Z",
+  "checked_at": "2026-12-17T16:03:10Z",
   "chart_entry": {
     "universe_id": 10777508357,
     "name": "[UPDATE] Survive the Liminal Train",
-    "playing": 16225,
+    "playing": 15467,
     "root_place_id": 111362636621019,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2026-11-18T12:07:04.29Z",
       "updated": "2026-12-16T13:33:57.717Z",
-      "playing": 16218,
-      "visits": 19395423,
-      "favorites": 756319,
-      "likes": 26266,
-      "dislikes": 2766,
+      "playing": 15359,
+      "visits": 19465144,
+      "favorites": 758185,
+      "likes": 26328,
+      "dislikes": 2775,
       "likeRatio": 90.5,
       "peak": 26639,
       "peakAt": 1797000300,
@@ -44,7 +44,7 @@
         "lowUsd": 26389,
         "highUsd": 70370,
         "monthlyRobux": 11573977,
-        "avgPlaying": 14752,
+        "avgPlaying": 14611,
         "basis": "Top Earning chart",
         "earningRank": 278,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        18454,
-        18146,
         17568,
         16928,
         16168,
@@ -110,11 +108,13 @@
         17716,
         17468,
         17114,
-        16319
+        16319,
+        16066,
+        15290
       ],
       "url": "https://www.roblox.com/games/111362636621019",
-      "change1h": -6,
-      "change24h": -14.6,
+      "change1h": -5.9,
+      "change24h": -15.4,
       "updates": [
         {
           "ts": 1797428700,
@@ -275,6 +275,27 @@
       "updated": "2026-11-18T12:45:51.318Z"
     },
     {
+      "id": 2125436475,
+      "productId": 3746162340,
+      "name": "Winter Pack",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 87142480,
+        "name": "Lemonal Studios",
+        "deprecatedId": 11924215717
+      },
+      "displayName": "Winter Pack",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-15T06:01:25.896Z",
+      "updated": "2026-12-15T06:01:40.848Z"
+    },
+    {
       "id": 2107806841,
       "productId": 3739420327,
       "name": "heart pack",
@@ -338,27 +359,6 @@
       "updated": "2026-11-20T11:05:15.413Z"
     },
     {
-      "id": 2093793102,
-      "productId": 3733032925,
-      "name": "Boombox Radio",
-      "isForSale": true,
-      "price": 109,
-      "userBasePriceInRobux": 109,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 87142480,
-        "name": "Lemonal Studios",
-        "deprecatedId": 11924215717
-      },
-      "displayName": "Boombox Radio",
-      "displayDescription": "",
-      "displayIconImageAssetId": 93031576652657,
-      "created": "2026-11-18T12:13:39.098Z",
-      "updated": "2026-11-18T12:46:14.971Z"
-    },
-    {
       "id": 2093763012,
       "productId": 3733032993,
       "name": "Drama Pack",
@@ -378,6 +378,27 @@
       "displayIconImageAssetId": 138981368427328,
       "created": "2026-11-18T12:14:06.75Z",
       "updated": "2026-11-20T17:36:13.982Z"
+    },
+    {
+      "id": 2093793102,
+      "productId": 3733032925,
+      "name": "Boombox Radio",
+      "isForSale": true,
+      "price": 109,
+      "userBasePriceInRobux": 109,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 87142480,
+        "name": "Lemonal Studios",
+        "deprecatedId": 11924215717
+      },
+      "displayName": "Boombox Radio",
+      "displayDescription": "",
+      "displayIconImageAssetId": 93031576652657,
+      "created": "2026-11-18T12:13:39.098Z",
+      "updated": "2026-11-18T12:46:14.971Z"
     },
     {
       "id": 2092264885,
@@ -462,27 +483,6 @@
       "displayIconImageAssetId": 116189120793533,
       "created": "2026-11-18T12:12:37.521Z",
       "updated": "2026-11-18T12:47:00.768Z"
-    },
-    {
-      "id": 2125436475,
-      "productId": 3746162340,
-      "name": "Winter Pack",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 87142480,
-        "name": "Lemonal Studios",
-        "deprecatedId": 11924215717
-      },
-      "displayName": "Winter Pack",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-15T06:01:25.896Z",
-      "updated": "2026-12-15T06:01:40.848Z"
     }
   ],
   "errors": [],
@@ -573,6 +573,27 @@
         "updated": "2026-11-18T12:45:51.318Z"
       },
       {
+        "id": 2125436475,
+        "productId": 3746162340,
+        "name": "Winter Pack",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 87142480,
+          "name": "Lemonal Studios",
+          "deprecatedId": 11924215717
+        },
+        "displayName": "Winter Pack",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-15T06:01:25.896Z",
+        "updated": "2026-12-15T06:01:40.848Z"
+      },
+      {
         "id": 2107806841,
         "productId": 3739420327,
         "name": "heart pack",
@@ -636,27 +657,6 @@
         "updated": "2026-11-20T11:05:15.413Z"
       },
       {
-        "id": 2093793102,
-        "productId": 3733032925,
-        "name": "Boombox Radio",
-        "isForSale": true,
-        "price": 109,
-        "userBasePriceInRobux": 109,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 87142480,
-          "name": "Lemonal Studios",
-          "deprecatedId": 11924215717
-        },
-        "displayName": "Boombox Radio",
-        "displayDescription": "",
-        "displayIconImageAssetId": 93031576652657,
-        "created": "2026-11-18T12:13:39.098Z",
-        "updated": "2026-11-18T12:46:14.971Z"
-      },
-      {
         "id": 2093763012,
         "productId": 3733032993,
         "name": "Drama Pack",
@@ -676,6 +676,27 @@
         "displayIconImageAssetId": 138981368427328,
         "created": "2026-11-18T12:14:06.75Z",
         "updated": "2026-11-20T17:36:13.982Z"
+      },
+      {
+        "id": 2093793102,
+        "productId": 3733032925,
+        "name": "Boombox Radio",
+        "isForSale": true,
+        "price": 109,
+        "userBasePriceInRobux": 109,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 87142480,
+          "name": "Lemonal Studios",
+          "deprecatedId": 11924215717
+        },
+        "displayName": "Boombox Radio",
+        "displayDescription": "",
+        "displayIconImageAssetId": 93031576652657,
+        "created": "2026-11-18T12:13:39.098Z",
+        "updated": "2026-11-18T12:46:14.971Z"
       },
       {
         "id": 2092264885,
@@ -760,27 +781,6 @@
         "displayIconImageAssetId": 116189120793533,
         "created": "2026-11-18T12:12:37.521Z",
         "updated": "2026-11-18T12:47:00.768Z"
-      },
-      {
-        "id": 2125436475,
-        "productId": 3746162340,
-        "name": "Winter Pack",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 87142480,
-          "name": "Lemonal Studios",
-          "deprecatedId": 11924215717
-        },
-        "displayName": "Winter Pack",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-15T06:01:25.896Z",
-        "updated": "2026-12-15T06:01:40.848Z"
       }
     ],
     "nextPageToken": ""

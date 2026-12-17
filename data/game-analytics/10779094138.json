@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779094138,
-  "checked_at": "2026-12-17T15:10:40Z",
+  "checked_at": "2026-12-17T16:04:11Z",
   "chart_entry": {
     "universe_id": 10779094138,
     "name": "[VEHICLES] Ragdoll Restaurant",
-    "playing": 13901,
+    "playing": 14103,
     "root_place_id": 124397259633893,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 1,
       "created": "2026-11-26T01:10:01.688Z",
       "updated": "2026-12-17T02:12:02.03Z",
-      "playing": 13826,
-      "visits": 8217778,
-      "favorites": 38901,
-      "likes": 7119,
-      "dislikes": 1027,
+      "playing": 14116,
+      "visits": 8273672,
+      "favorites": 39153,
+      "likes": 7155,
+      "dislikes": 1034,
       "likeRatio": 87.4,
       "peak": 17833,
       "peakAt": 1797097500,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 9733,
+        "avgPlaying": 9840,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        10807,
-        11008,
         10872,
         10681,
         10990,
@@ -112,11 +110,13 @@
         14720,
         14078,
         13994,
-        14050
+        14050,
+        13827,
+        14045
       ],
       "url": "https://www.roblox.com/games/124397259633893",
-      "change1h": -2.4,
-      "change24h": 28.6,
+      "change1h": 0.5,
+      "change24h": 30.5,
       "updates": [
         {
           "ts": 1797474600,
@@ -438,27 +438,6 @@
       "updated": "2026-12-17T02:41:02.801Z"
     },
     {
-      "id": 2108397126,
-      "productId": 3740611439,
-      "name": "Portal Gun",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4491593,
-        "name": "Splitting Point Studios",
-        "deprecatedId": 828882717
-      },
-      "displayName": "Portal Gun",
-      "displayDescription": "Left and right click make two portals. Throw stuff through.",
-      "displayIconImageAssetId": 108050828048215,
-      "created": "2026-12-06T10:34:31.054Z",
-      "updated": "2026-12-17T02:41:02.801Z"
-    },
-    {
       "id": 2100270147,
       "productId": 3736385823,
       "name": "Flamethrower",
@@ -478,6 +457,27 @@
       "displayIconImageAssetId": 80055479455800,
       "created": "2026-11-26T04:35:55.758Z",
       "updated": "2026-12-17T02:41:02.759Z"
+    },
+    {
+      "id": 2108397126,
+      "productId": 3740611439,
+      "name": "Portal Gun",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4491593,
+        "name": "Splitting Point Studios",
+        "deprecatedId": 828882717
+      },
+      "displayName": "Portal Gun",
+      "displayDescription": "Left and right click make two portals. Throw stuff through.",
+      "displayIconImageAssetId": 108050828048215,
+      "created": "2026-12-06T10:34:31.054Z",
+      "updated": "2026-12-17T02:41:02.801Z"
     },
     {
       "id": 2105274531,
@@ -543,27 +543,6 @@
       "updated": "2026-12-17T02:41:02.801Z"
     },
     {
-      "id": 2102021336,
-      "productId": 3736385858,
-      "name": "Arc Taser",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4491593,
-        "name": "Splitting Point Studios",
-        "deprecatedId": 828882717
-      },
-      "displayName": "Arc Taser",
-      "displayDescription": "Darts that shock ragdolls stiff.",
-      "displayIconImageAssetId": 140706809484233,
-      "created": "2026-11-26T04:35:59.554Z",
-      "updated": "2026-12-17T02:41:02.759Z"
-    },
-    {
       "id": 2099436213,
       "productId": 3736385874,
       "name": "Acid Spitter",
@@ -582,6 +561,27 @@
       "displayDescription": "Globs of acid that eat ragdolls away.",
       "displayIconImageAssetId": 89190093905855,
       "created": "2026-11-26T04:36:01.342Z",
+      "updated": "2026-12-17T02:41:02.759Z"
+    },
+    {
+      "id": 2102021336,
+      "productId": 3736385858,
+      "name": "Arc Taser",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4491593,
+        "name": "Splitting Point Studios",
+        "deprecatedId": 828882717
+      },
+      "displayName": "Arc Taser",
+      "displayDescription": "Darts that shock ragdolls stiff.",
+      "displayIconImageAssetId": 140706809484233,
+      "created": "2026-11-26T04:35:59.554Z",
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
@@ -732,27 +732,6 @@
       "updated": "2026-12-17T02:41:02.801Z"
     },
     {
-      "id": 2104587616,
-      "productId": 3740611430,
-      "name": "Tornado Jar",
-      "isForSale": true,
-      "price": 119,
-      "userBasePriceInRobux": 119,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4491593,
-        "name": "Splitting Point Studios",
-        "deprecatedId": 828882717
-      },
-      "displayName": "Tornado Jar",
-      "displayDescription": "Throw it: a mini tornado hoovers up everything nearby.",
-      "displayIconImageAssetId": 114931385700214,
-      "created": "2026-12-06T10:34:27.155Z",
-      "updated": "2026-12-17T02:41:02.801Z"
-    },
-    {
       "id": 2098362199,
       "productId": 3736385760,
       "name": "Premium Props",
@@ -774,12 +753,12 @@
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
-      "id": 2109961866,
-      "productId": 3740611391,
-      "name": "Lightning Whisk",
+      "id": 2104587616,
+      "productId": 3740611430,
+      "name": "Tornado Jar",
       "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
+      "price": 119,
+      "userBasePriceInRobux": 119,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -788,10 +767,10 @@
         "name": "Splitting Point Studios",
         "deprecatedId": 828882717
       },
-      "displayName": "Lightning Whisk",
-      "displayDescription": "A zap that chains through up to 4 bodies nearby.",
-      "displayIconImageAssetId": 86692337448947,
-      "created": "2026-12-06T10:34:06.396Z",
+      "displayName": "Tornado Jar",
+      "displayDescription": "Throw it: a mini tornado hoovers up everything nearby.",
+      "displayIconImageAssetId": 114931385700214,
+      "created": "2026-12-06T10:34:27.155Z",
       "updated": "2026-12-17T02:41:02.801Z"
     },
     {
@@ -814,6 +793,27 @@
       "displayIconImageAssetId": 85888859329493,
       "created": "2026-11-26T04:35:57.702Z",
       "updated": "2026-12-17T02:41:02.759Z"
+    },
+    {
+      "id": 2109961866,
+      "productId": 3740611391,
+      "name": "Lightning Whisk",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4491593,
+        "name": "Splitting Point Studios",
+        "deprecatedId": 828882717
+      },
+      "displayName": "Lightning Whisk",
+      "displayDescription": "A zap that chains through up to 4 bodies nearby.",
+      "displayIconImageAssetId": 86692337448947,
+      "created": "2026-12-06T10:34:06.396Z",
+      "updated": "2026-12-17T02:41:02.801Z"
     },
     {
       "id": 2107578139,
@@ -1177,27 +1177,6 @@
         "updated": "2026-12-17T02:41:02.801Z"
       },
       {
-        "id": 2108397126,
-        "productId": 3740611439,
-        "name": "Portal Gun",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4491593,
-          "name": "Splitting Point Studios",
-          "deprecatedId": 828882717
-        },
-        "displayName": "Portal Gun",
-        "displayDescription": "Left and right click make two portals. Throw stuff through.",
-        "displayIconImageAssetId": 108050828048215,
-        "created": "2026-12-06T10:34:31.054Z",
-        "updated": "2026-12-17T02:41:02.801Z"
-      },
-      {
         "id": 2100270147,
         "productId": 3736385823,
         "name": "Flamethrower",
@@ -1217,6 +1196,27 @@
         "displayIconImageAssetId": 80055479455800,
         "created": "2026-11-26T04:35:55.758Z",
         "updated": "2026-12-17T02:41:02.759Z"
+      },
+      {
+        "id": 2108397126,
+        "productId": 3740611439,
+        "name": "Portal Gun",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4491593,
+          "name": "Splitting Point Studios",
+          "deprecatedId": 828882717
+        },
+        "displayName": "Portal Gun",
+        "displayDescription": "Left and right click make two portals. Throw stuff through.",
+        "displayIconImageAssetId": 108050828048215,
+        "created": "2026-12-06T10:34:31.054Z",
+        "updated": "2026-12-17T02:41:02.801Z"
       },
       {
         "id": 2105274531,
@@ -1282,27 +1282,6 @@
         "updated": "2026-12-17T02:41:02.801Z"
       },
       {
-        "id": 2102021336,
-        "productId": 3736385858,
-        "name": "Arc Taser",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4491593,
-          "name": "Splitting Point Studios",
-          "deprecatedId": 828882717
-        },
-        "displayName": "Arc Taser",
-        "displayDescription": "Darts that shock ragdolls stiff.",
-        "displayIconImageAssetId": 140706809484233,
-        "created": "2026-11-26T04:35:59.554Z",
-        "updated": "2026-12-17T02:41:02.759Z"
-      },
-      {
         "id": 2099436213,
         "productId": 3736385874,
         "name": "Acid Spitter",
@@ -1321,6 +1300,27 @@
         "displayDescription": "Globs of acid that eat ragdolls away.",
         "displayIconImageAssetId": 89190093905855,
         "created": "2026-11-26T04:36:01.342Z",
+        "updated": "2026-12-17T02:41:02.759Z"
+      },
+      {
+        "id": 2102021336,
+        "productId": 3736385858,
+        "name": "Arc Taser",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4491593,
+          "name": "Splitting Point Studios",
+          "deprecatedId": 828882717
+        },
+        "displayName": "Arc Taser",
+        "displayDescription": "Darts that shock ragdolls stiff.",
+        "displayIconImageAssetId": 140706809484233,
+        "created": "2026-11-26T04:35:59.554Z",
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {
@@ -1471,27 +1471,6 @@
         "updated": "2026-12-17T02:41:02.801Z"
       },
       {
-        "id": 2104587616,
-        "productId": 3740611430,
-        "name": "Tornado Jar",
-        "isForSale": true,
-        "price": 119,
-        "userBasePriceInRobux": 119,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4491593,
-          "name": "Splitting Point Studios",
-          "deprecatedId": 828882717
-        },
-        "displayName": "Tornado Jar",
-        "displayDescription": "Throw it: a mini tornado hoovers up everything nearby.",
-        "displayIconImageAssetId": 114931385700214,
-        "created": "2026-12-06T10:34:27.155Z",
-        "updated": "2026-12-17T02:41:02.801Z"
-      },
-      {
         "id": 2098362199,
         "productId": 3736385760,
         "name": "Premium Props",
@@ -1513,12 +1492,12 @@
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {
-        "id": 2109961866,
-        "productId": 3740611391,
-        "name": "Lightning Whisk",
+        "id": 2104587616,
+        "productId": 3740611430,
+        "name": "Tornado Jar",
         "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
+        "price": 119,
+        "userBasePriceInRobux": 119,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1527,10 +1506,10 @@
           "name": "Splitting Point Studios",
           "deprecatedId": 828882717
         },
-        "displayName": "Lightning Whisk",
-        "displayDescription": "A zap that chains through up to 4 bodies nearby.",
-        "displayIconImageAssetId": 86692337448947,
-        "created": "2026-12-06T10:34:06.396Z",
+        "displayName": "Tornado Jar",
+        "displayDescription": "Throw it: a mini tornado hoovers up everything nearby.",
+        "displayIconImageAssetId": 114931385700214,
+        "created": "2026-12-06T10:34:27.155Z",
         "updated": "2026-12-17T02:41:02.801Z"
       },
       {
@@ -1553,6 +1532,27 @@
         "displayIconImageAssetId": 85888859329493,
         "created": "2026-11-26T04:35:57.702Z",
         "updated": "2026-12-17T02:41:02.759Z"
+      },
+      {
+        "id": 2109961866,
+        "productId": 3740611391,
+        "name": "Lightning Whisk",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4491593,
+          "name": "Splitting Point Studios",
+          "deprecatedId": 828882717
+        },
+        "displayName": "Lightning Whisk",
+        "displayDescription": "A zap that chains through up to 4 bodies nearby.",
+        "displayIconImageAssetId": 86692337448947,
+        "created": "2026-12-06T10:34:06.396Z",
+        "updated": "2026-12-17T02:41:02.801Z"
       },
       {
         "id": 2107578139,
