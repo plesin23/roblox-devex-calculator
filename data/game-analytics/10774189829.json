@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774189829,
-  "checked_at": "2026-12-17T11:06:34Z",
+  "checked_at": "2026-12-17T12:03:17Z",
   "chart_entry": {
     "universe_id": 10774189829,
     "name": "Football Superstar",
-    "playing": 3950,
+    "playing": 4516,
     "root_place_id": 138761000050894,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0bb1295baee78e99eb635f48647f62db/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-01T14:08:32.434Z",
-      "updated": "2026-12-17T09:47:20.775Z",
-      "playing": 3957,
-      "visits": 3640826,
-      "favorites": 102099,
-      "likes": 40228,
-      "dislikes": 2285,
+      "updated": "2026-12-17T11:45:36.477Z",
+      "playing": 4645,
+      "visits": 3651661,
+      "favorites": 102415,
+      "likes": 40325,
+      "dislikes": 2288,
       "likeRatio": 94.6,
       "peak": 7548,
       "peakAt": 1797346800,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 5128,
+        "avgPlaying": 5121,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        4476,
-        5021,
         5392,
         5819,
         6160,
@@ -112,12 +110,21 @@
         3342,
         3440,
         3716,
-        3950
+        3950,
+        4163,
+        4573
       ],
       "url": "https://www.roblox.com/games/138761000050894",
-      "change1h": 15,
-      "change24h": -8.4,
+      "change1h": 17.6,
+      "change24h": -7.5,
       "updates": [
+        {
+          "ts": 1797508800,
+          "playing": 4573,
+          "before": 3691,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797491700,
           "playing": 3735,
@@ -180,13 +187,6 @@
           "before": 5680,
           "after": 5264,
           "pct": -7.3
-        },
-        {
-          "ts": 1797076800,
-          "playing": 4273,
-          "before": 3867,
-          "after": 5189,
-          "pct": 34.2
         }
       ]
     }
