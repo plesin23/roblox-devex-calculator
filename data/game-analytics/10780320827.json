@@ -1,59 +1,19 @@
 {
   "schema_version": 1,
   "universe_id": 10780320827,
-  "checked_at": "2026-12-18T14:13:57Z",
+  "checked_at": "2026-12-18T15:05:02Z",
   "chart_entry": {
     "universe_id": 10780320827,
     "name": "[MULTIPLAYER] Ragdoll Prison",
-    "playing": 31767,
+    "playing": 32909,
     "root_place_id": 92528719214375,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ee351327b06e1ae20d0e0b26a13d5458/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 10
+    "rank_change": -1,
+    "rank": 11
   },
-  "robloxGame": {
-    "id": 10780320827,
-    "rootPlaceId": 92528719214375,
-    "name": "[MULTIPLAYER] Ragdoll Prison",
-    "description": "Ragdoll Prison is a single-player, physics-driven prison sandbox. Every punch lands on a wobbly ragdoll that reacts to where it was hit: inmates stagger, see stars, nurse a sore arm and hobble off to the infirmary.\n\nLive the daily routine on Irongate Island: roll call, meals, yard time, work shifts and lights-out. Make friends, hold grudges, join a gang and trade at the commissary. Step out of line and the guards come for you. The alarm rises, solitary waits, and the judge can add days to your sentence.\n\nServe your time... or find a way over the wall.\n\n- Ragdoll brawls with knockouts, bruises and slings\n- Inmates and guards who remember what you did\n- Court, solitary, riots and escape routes\n- Cartoon purple blood (adjustable or off in Settings)\n- PC and mobile controls",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 502476408,
-      "name": "Ragdoll Prison Game",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 31810,
-    "visits": 11518794,
-    "maxPlayers": 1,
-    "created": "2026-12-02T00:26:05.406Z",
-    "updated": "2026-12-18T12:58:27.3Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Simulation",
-    "genre_l2": "Physics Sim",
-    "untranslated_genre_l1": "simulation",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 42555,
-    "canonicalUrlPath": "/games/92528719214375/Ragdoll-Prison",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10780320827,
@@ -70,21 +30,21 @@
       "maxPlayers": 1,
       "created": "2026-12-02T00:26:05.406Z",
       "updated": "2026-12-18T12:58:27.3Z",
-      "playing": 31912,
-      "visits": 11521856,
-      "favorites": 42560,
-      "likes": 9558,
-      "dislikes": 6421,
-      "likeRatio": 59.8,
-      "peak": 31912,
-      "peakAt": 1797603237,
+      "playing": 32926,
+      "visits": 11623693,
+      "favorites": 42800,
+      "likes": 9662,
+      "dislikes": 6480,
+      "likeRatio": 59.9,
+      "peak": 32966,
+      "peakAt": 1797606000,
       "trackedSince": 1797096600,
       "estRevenue": {
         "monthlyUsd": 24512,
         "lowUsd": 9805,
         "highUsd": 61281,
         "monthlyRobux": 6450606,
-        "avgPlaying": 23613,
+        "avgPlaying": 23748,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +65,6 @@
         }
       },
       "spark": [
-        29186,
-        28512,
         28267,
         28385,
         28956,
@@ -152,11 +110,13 @@
         25048,
         26874,
         29493,
-        31379
+        31379,
+        32296,
+        32966
       ],
       "url": "https://www.roblox.com/games/92528719214375",
-      "change1h": 13.7,
-      "change24h": 10,
+      "change1h": 4.9,
+      "change24h": 15.5,
       "updates": [
         {
           "ts": 1797591600,
@@ -296,27 +256,6 @@
       "updated": "2026-12-10T17:57:37.905Z"
     },
     {
-      "id": 2117970636,
-      "productId": 3742364551,
-      "name": "Private Lawyer",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 502476408,
-        "name": "Ragdoll Prison Game",
-        "deprecatedId": 12119731005
-      },
-      "displayName": "Private Lawyer",
-      "displayDescription": "Your own lawyer takes every trial, for good: the best odds each time. Sold at your trial, after the odds are shown.",
-      "displayIconImageAssetId": 129535423683376,
-      "created": "2026-12-10T08:27:43.355Z",
-      "updated": "2026-12-10T17:57:37.905Z"
-    },
-    {
       "id": 2123828534,
       "productId": 3746347351,
       "name": "Creator Mode",
@@ -336,6 +275,27 @@
       "displayIconImageAssetId": 128060246081229,
       "created": "2026-12-15T17:03:38.541Z",
       "updated": "2026-12-18T08:55:42.493Z"
+    },
+    {
+      "id": 2117970636,
+      "productId": 3742364551,
+      "name": "Private Lawyer",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 502476408,
+        "name": "Ragdoll Prison Game",
+        "deprecatedId": 12119731005
+      },
+      "displayName": "Private Lawyer",
+      "displayDescription": "Your own lawyer takes every trial, for good: the best odds each time. Sold at your trial, after the odds are shown.",
+      "displayIconImageAssetId": 129535423683376,
+      "created": "2026-12-10T08:27:43.355Z",
+      "updated": "2026-12-10T17:57:37.905Z"
     },
     {
       "id": 2107944124,
@@ -825,27 +785,6 @@
         "updated": "2026-12-10T17:57:37.905Z"
       },
       {
-        "id": 2117970636,
-        "productId": 3742364551,
-        "name": "Private Lawyer",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 502476408,
-          "name": "Ragdoll Prison Game",
-          "deprecatedId": 12119731005
-        },
-        "displayName": "Private Lawyer",
-        "displayDescription": "Your own lawyer takes every trial, for good: the best odds each time. Sold at your trial, after the odds are shown.",
-        "displayIconImageAssetId": 129535423683376,
-        "created": "2026-12-10T08:27:43.355Z",
-        "updated": "2026-12-10T17:57:37.905Z"
-      },
-      {
         "id": 2123828534,
         "productId": 3746347351,
         "name": "Creator Mode",
@@ -865,6 +804,27 @@
         "displayIconImageAssetId": 128060246081229,
         "created": "2026-12-15T17:03:38.541Z",
         "updated": "2026-12-18T08:55:42.493Z"
+      },
+      {
+        "id": 2117970636,
+        "productId": 3742364551,
+        "name": "Private Lawyer",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 502476408,
+          "name": "Ragdoll Prison Game",
+          "deprecatedId": 12119731005
+        },
+        "displayName": "Private Lawyer",
+        "displayDescription": "Your own lawyer takes every trial, for good: the best odds each time. Sold at your trial, after the odds are shown.",
+        "displayIconImageAssetId": 129535423683376,
+        "created": "2026-12-10T08:27:43.355Z",
+        "updated": "2026-12-10T17:57:37.905Z"
       },
       {
         "id": 2107944124,

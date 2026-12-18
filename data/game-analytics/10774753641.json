@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774753641,
-  "checked_at": "2026-12-18T14:15:22Z",
+  "checked_at": "2026-12-18T15:06:29Z",
   "chart_entry": {
     "universe_id": 10774753641,
     "name": "Silent Killer Simulator",
-    "playing": 11131,
+    "playing": 12326,
     "root_place_id": 120256203702735,
     "creator": "",
     "visits": null,
@@ -13,47 +13,7 @@
     "rank_change": 0,
     "rank": 62
   },
-  "robloxGame": {
-    "id": 10774753641,
-    "rootPlaceId": 120256203702735,
-    "name": "Silent Killer Simulator",
-    "description": "You're hired to assassinate specific individuals, Good Luck Agent...\n\n\nA Hitman simulation experience",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 529847425,
-      "name": "RomeX Labs",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": true
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 11141,
-    "visits": 40590875,
-    "maxPlayers": 25,
-    "created": "2026-11-05T03:24:38.555Z",
-    "updated": "2026-12-18T09:59:10.994Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Shooter",
-    "genre_l2": "",
-    "untranslated_genre_l1": "shooter",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 186808,
-    "canonicalUrlPath": "/games/120256203702735/Silent-Killer-Simulator",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10774753641,
@@ -69,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-684d7b0b56bf40d22c6eceb6421181cd/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-05T03:24:38.555Z",
-      "updated": "2026-12-18T09:59:10.994Z",
-      "playing": 11261,
-      "visits": 40593195,
-      "favorites": 186816,
-      "likes": 38400,
-      "dislikes": 7334,
+      "updated": "2026-12-18T14:19:12.648Z",
+      "playing": 12266,
+      "visits": 40633510,
+      "favorites": 186964,
+      "likes": 38428,
+      "dislikes": 7338,
       "likeRatio": 84,
       "peak": 38110,
       "peakAt": 1796500800,
@@ -84,7 +44,7 @@
         "lowUsd": 47146,
         "highUsd": 125723,
         "monthlyRobux": 20678136,
-        "avgPlaying": 10003,
+        "avgPlaying": 10023,
         "basis": "Top Earning chart",
         "earningRank": 163,
         "tiers": {
@@ -103,8 +63,6 @@
         }
       },
       "spark": [
-        11309,
-        11951,
         12227,
         12422,
         12982,
@@ -150,12 +108,21 @@
         8194,
         9139,
         10351,
-        11025
+        11025,
+        11523,
+        12359
       ],
       "url": "https://www.roblox.com/games/120256203702735",
-      "change1h": 15.8,
-      "change24h": 3,
+      "change1h": 11.3,
+      "change24h": 2.6,
       "updates": [
+        {
+          "ts": 1797604200,
+          "playing": 11523,
+          "before": 9221,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797582600,
           "playing": 5825,
@@ -218,13 +185,6 @@
           "before": 16201,
           "after": 18484,
           "pct": 14.1
-        },
-        {
-          "ts": 1797030900,
-          "playing": 22216,
-          "before": 23683,
-          "after": 22305,
-          "pct": -5.8
         }
       ]
     }
@@ -672,27 +632,6 @@
       "updated": "2026-11-29T17:28:26.51Z"
     },
     {
-      "id": 2094198454,
-      "productId": 3734788243,
-      "name": "Airstrike",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Airstrike",
-      "displayDescription": "Call in jets once every job. Mark the spot, then stand well back: a line of bombs lands four seconds later.",
-      "displayIconImageAssetId": 95293551009474,
-      "created": "2026-11-22T18:03:05.404Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2102070598,
       "productId": 3737028989,
       "name": "Running Shoes",
@@ -714,12 +653,12 @@
       "updated": "2026-11-27T17:22:59.177Z"
     },
     {
-      "id": 2100049496,
-      "productId": 3737028301,
-      "name": "Silenced Pistol",
+      "id": 2094198454,
+      "productId": 3734788243,
+      "name": "Airstrike",
       "isForSale": true,
-      "price": 35,
-      "userBasePriceInRobux": 35,
+      "price": 999,
+      "userBasePriceInRobux": 999,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -728,11 +667,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Silenced Pistol",
-      "displayDescription": "The Silenced Pistol, yours in every run at any level. Quiet enough that the next room never hears it.",
-      "displayIconImageAssetId": 123957078190569,
-      "created": "2026-11-27T16:49:10.339Z",
-      "updated": "2026-11-27T17:20:55.855Z"
+      "displayName": "Airstrike",
+      "displayDescription": "Call in jets once every job. Mark the spot, then stand well back: a line of bombs lands four seconds later.",
+      "displayIconImageAssetId": 95293551009474,
+      "created": "2026-11-22T18:03:05.404Z",
+      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2101722664,
@@ -754,6 +693,27 @@
       "displayIconImageAssetId": 88282497974721,
       "created": "2026-11-27T16:48:32.392Z",
       "updated": "2026-11-27T17:21:33.518Z"
+    },
+    {
+      "id": 2100049496,
+      "productId": 3737028301,
+      "name": "Silenced Pistol",
+      "isForSale": true,
+      "price": 35,
+      "userBasePriceInRobux": 35,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Silenced Pistol",
+      "displayDescription": "The Silenced Pistol, yours in every run at any level. Quiet enough that the next room never hears it.",
+      "displayIconImageAssetId": 123957078190569,
+      "created": "2026-11-27T16:49:10.339Z",
+      "updated": "2026-11-27T17:20:55.855Z"
     },
     {
       "id": 2099419497,
@@ -882,6 +842,27 @@
       "updated": "2026-11-27T17:25:29.96Z"
     },
     {
+      "id": 2099689564,
+      "productId": 3737029442,
+      "name": "Ghost Steps",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Ghost Steps",
+      "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
+      "displayIconImageAssetId": 100003073213883,
+      "created": "2026-11-27T16:55:49.222Z",
+      "updated": "2026-11-27T17:25:37.181Z"
+    },
+    {
       "id": 2098195499,
       "productId": 3737029505,
       "name": "Quiet Barrel",
@@ -903,12 +884,12 @@
       "updated": "2026-11-27T17:25:45.505Z"
     },
     {
-      "id": 2099689564,
-      "productId": 3737029442,
-      "name": "Ghost Steps",
+      "id": 2098345444,
+      "productId": 3737028425,
+      "name": "M4A1",
       "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -917,11 +898,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Ghost Steps",
-      "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
-      "displayIconImageAssetId": 100003073213883,
-      "created": "2026-11-27T16:55:49.222Z",
-      "updated": "2026-11-27T17:25:37.181Z"
+      "displayName": "M4A1",
+      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+      "displayIconImageAssetId": 94681184805665,
+      "created": "2026-11-27T16:49:46.153Z",
+      "updated": "2026-11-27T17:22:03.87Z"
     },
     {
       "id": 2099791491,
@@ -945,12 +926,12 @@
       "updated": "2026-11-27T17:24:08.418Z"
     },
     {
-      "id": 2098345444,
-      "productId": 3737028425,
-      "name": "M4A1",
+      "id": 2098418195,
+      "productId": 3737600535,
+      "name": "M249 SAW",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 599,
+      "userBasePriceInRobux": 599,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -959,11 +940,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "M4A1",
-      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-      "displayIconImageAssetId": 94681184805665,
-      "created": "2026-11-27T16:49:46.153Z",
-      "updated": "2026-11-27T17:22:03.87Z"
+      "displayName": "M249 SAW",
+      "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
+      "displayIconImageAssetId": 85025944139336,
+      "created": "2026-11-29T17:27:07.215Z",
+      "updated": "2026-11-29T17:28:44.069Z"
     },
     {
       "id": 2099251418,
@@ -1008,27 +989,6 @@
       "updated": "2026-11-27T17:20:48.087Z"
     },
     {
-      "id": 2098418195,
-      "productId": 3737600535,
-      "name": "M249 SAW",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "M249 SAW",
-      "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
-      "displayIconImageAssetId": 85025944139336,
-      "created": "2026-11-29T17:27:07.215Z",
-      "updated": "2026-11-29T17:28:44.069Z"
-    },
-    {
       "id": 2099035383,
       "productId": 3737029561,
       "name": "Bargainer",
@@ -1050,27 +1010,6 @@
       "updated": "2026-11-27T17:25:52.979Z"
     },
     {
-      "id": 2099887352,
-      "productId": 3737029003,
-      "name": "Soft Soles",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Soft Soles",
-      "displayDescription": "Soft Soles at their top level for good, whatever your level. +25% speed while crouched.",
-      "displayIconImageAssetId": 128816102547868,
-      "created": "2026-11-27T16:53:02.926Z",
-      "updated": "2026-11-27T17:23:06.593Z"
-    },
-    {
       "id": 2101975417,
       "productId": 3737600363,
       "name": "Mk 14 EBR",
@@ -1090,6 +1029,27 @@
       "displayIconImageAssetId": 76322183748596,
       "created": "2026-11-29T17:26:27.027Z",
       "updated": "2026-11-29T17:28:12.358Z"
+    },
+    {
+      "id": 2099887352,
+      "productId": 3737029003,
+      "name": "Soft Soles",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Soft Soles",
+      "displayDescription": "Soft Soles at their top level for good, whatever your level. +25% speed while crouched.",
+      "displayIconImageAssetId": 128816102547868,
+      "created": "2026-11-27T16:53:02.926Z",
+      "updated": "2026-11-27T17:23:06.593Z"
     },
     {
       "id": 2099593429,
@@ -1197,6 +1157,27 @@
       "updated": "2026-11-27T17:23:53.41Z"
     },
     {
+      "id": 2096666396,
+      "productId": 3734797601,
+      "name": "Pencil Killer",
+      "isForSale": true,
+      "price": 444,
+      "userBasePriceInRobux": 444,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Pencil Killer",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-22T18:26:29.736Z",
+      "updated": "2026-11-25T22:41:07.594Z"
+    },
+    {
       "id": 2099215397,
       "productId": 3737028355,
       "name": "SPAS-12",
@@ -1258,27 +1239,6 @@
       "displayIconImageAssetId": 132183966169731,
       "created": "2026-11-27T16:55:00.798Z",
       "updated": "2026-11-27T17:24:49.363Z"
-    },
-    {
-      "id": 2096666396,
-      "productId": 3734797601,
-      "name": "Pencil Killer",
-      "isForSale": true,
-      "price": 444,
-      "userBasePriceInRobux": 444,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Pencil Killer",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-22T18:26:29.736Z",
-      "updated": "2026-11-25T22:41:07.594Z"
     },
     {
       "id": 2111350327,
@@ -1789,27 +1749,6 @@
         "updated": "2026-11-29T17:28:26.51Z"
       },
       {
-        "id": 2094198454,
-        "productId": 3734788243,
-        "name": "Airstrike",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Airstrike",
-        "displayDescription": "Call in jets once every job. Mark the spot, then stand well back: a line of bombs lands four seconds later.",
-        "displayIconImageAssetId": 95293551009474,
-        "created": "2026-11-22T18:03:05.404Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2102070598,
         "productId": 3737028989,
         "name": "Running Shoes",
@@ -1831,12 +1770,12 @@
         "updated": "2026-11-27T17:22:59.177Z"
       },
       {
-        "id": 2100049496,
-        "productId": 3737028301,
-        "name": "Silenced Pistol",
+        "id": 2094198454,
+        "productId": 3734788243,
+        "name": "Airstrike",
         "isForSale": true,
-        "price": 35,
-        "userBasePriceInRobux": 35,
+        "price": 999,
+        "userBasePriceInRobux": 999,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1845,11 +1784,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Silenced Pistol",
-        "displayDescription": "The Silenced Pistol, yours in every run at any level. Quiet enough that the next room never hears it.",
-        "displayIconImageAssetId": 123957078190569,
-        "created": "2026-11-27T16:49:10.339Z",
-        "updated": "2026-11-27T17:20:55.855Z"
+        "displayName": "Airstrike",
+        "displayDescription": "Call in jets once every job. Mark the spot, then stand well back: a line of bombs lands four seconds later.",
+        "displayIconImageAssetId": 95293551009474,
+        "created": "2026-11-22T18:03:05.404Z",
+        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2101722664,
@@ -1871,6 +1810,27 @@
         "displayIconImageAssetId": 88282497974721,
         "created": "2026-11-27T16:48:32.392Z",
         "updated": "2026-11-27T17:21:33.518Z"
+      },
+      {
+        "id": 2100049496,
+        "productId": 3737028301,
+        "name": "Silenced Pistol",
+        "isForSale": true,
+        "price": 35,
+        "userBasePriceInRobux": 35,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Silenced Pistol",
+        "displayDescription": "The Silenced Pistol, yours in every run at any level. Quiet enough that the next room never hears it.",
+        "displayIconImageAssetId": 123957078190569,
+        "created": "2026-11-27T16:49:10.339Z",
+        "updated": "2026-11-27T17:20:55.855Z"
       },
       {
         "id": 2099419497,
@@ -1999,6 +1959,27 @@
         "updated": "2026-11-27T17:25:29.96Z"
       },
       {
+        "id": 2099689564,
+        "productId": 3737029442,
+        "name": "Ghost Steps",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Ghost Steps",
+        "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
+        "displayIconImageAssetId": 100003073213883,
+        "created": "2026-11-27T16:55:49.222Z",
+        "updated": "2026-11-27T17:25:37.181Z"
+      },
+      {
         "id": 2098195499,
         "productId": 3737029505,
         "name": "Quiet Barrel",
@@ -2020,12 +2001,12 @@
         "updated": "2026-11-27T17:25:45.505Z"
       },
       {
-        "id": 2099689564,
-        "productId": 3737029442,
-        "name": "Ghost Steps",
+        "id": 2098345444,
+        "productId": 3737028425,
+        "name": "M4A1",
         "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2034,11 +2015,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Ghost Steps",
-        "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
-        "displayIconImageAssetId": 100003073213883,
-        "created": "2026-11-27T16:55:49.222Z",
-        "updated": "2026-11-27T17:25:37.181Z"
+        "displayName": "M4A1",
+        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+        "displayIconImageAssetId": 94681184805665,
+        "created": "2026-11-27T16:49:46.153Z",
+        "updated": "2026-11-27T17:22:03.87Z"
       },
       {
         "id": 2099791491,
@@ -2062,12 +2043,12 @@
         "updated": "2026-11-27T17:24:08.418Z"
       },
       {
-        "id": 2098345444,
-        "productId": 3737028425,
-        "name": "M4A1",
+        "id": 2098418195,
+        "productId": 3737600535,
+        "name": "M249 SAW",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 599,
+        "userBasePriceInRobux": 599,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2076,11 +2057,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "M4A1",
-        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-        "displayIconImageAssetId": 94681184805665,
-        "created": "2026-11-27T16:49:46.153Z",
-        "updated": "2026-11-27T17:22:03.87Z"
+        "displayName": "M249 SAW",
+        "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
+        "displayIconImageAssetId": 85025944139336,
+        "created": "2026-11-29T17:27:07.215Z",
+        "updated": "2026-11-29T17:28:44.069Z"
       },
       {
         "id": 2099251418,
@@ -2125,27 +2106,6 @@
         "updated": "2026-11-27T17:20:48.087Z"
       },
       {
-        "id": 2098418195,
-        "productId": 3737600535,
-        "name": "M249 SAW",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "M249 SAW",
-        "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
-        "displayIconImageAssetId": 85025944139336,
-        "created": "2026-11-29T17:27:07.215Z",
-        "updated": "2026-11-29T17:28:44.069Z"
-      },
-      {
         "id": 2099035383,
         "productId": 3737029561,
         "name": "Bargainer",
@@ -2167,27 +2127,6 @@
         "updated": "2026-11-27T17:25:52.979Z"
       },
       {
-        "id": 2099887352,
-        "productId": 3737029003,
-        "name": "Soft Soles",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Soft Soles",
-        "displayDescription": "Soft Soles at their top level for good, whatever your level. +25% speed while crouched.",
-        "displayIconImageAssetId": 128816102547868,
-        "created": "2026-11-27T16:53:02.926Z",
-        "updated": "2026-11-27T17:23:06.593Z"
-      },
-      {
         "id": 2101975417,
         "productId": 3737600363,
         "name": "Mk 14 EBR",
@@ -2207,6 +2146,27 @@
         "displayIconImageAssetId": 76322183748596,
         "created": "2026-11-29T17:26:27.027Z",
         "updated": "2026-11-29T17:28:12.358Z"
+      },
+      {
+        "id": 2099887352,
+        "productId": 3737029003,
+        "name": "Soft Soles",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Soft Soles",
+        "displayDescription": "Soft Soles at their top level for good, whatever your level. +25% speed while crouched.",
+        "displayIconImageAssetId": 128816102547868,
+        "created": "2026-11-27T16:53:02.926Z",
+        "updated": "2026-11-27T17:23:06.593Z"
       },
       {
         "id": 2099593429,
@@ -2314,6 +2274,27 @@
         "updated": "2026-11-27T17:23:53.41Z"
       },
       {
+        "id": 2096666396,
+        "productId": 3734797601,
+        "name": "Pencil Killer",
+        "isForSale": true,
+        "price": 444,
+        "userBasePriceInRobux": 444,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Pencil Killer",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-22T18:26:29.736Z",
+        "updated": "2026-11-25T22:41:07.594Z"
+      },
+      {
         "id": 2099215397,
         "productId": 3737028355,
         "name": "SPAS-12",
@@ -2375,27 +2356,6 @@
         "displayIconImageAssetId": 132183966169731,
         "created": "2026-11-27T16:55:00.798Z",
         "updated": "2026-11-27T17:24:49.363Z"
-      },
-      {
-        "id": 2096666396,
-        "productId": 3734797601,
-        "name": "Pencil Killer",
-        "isForSale": true,
-        "price": 444,
-        "userBasePriceInRobux": 444,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Pencil Killer",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-22T18:26:29.736Z",
-        "updated": "2026-11-25T22:41:07.594Z"
       },
       {
         "id": 2111350327,

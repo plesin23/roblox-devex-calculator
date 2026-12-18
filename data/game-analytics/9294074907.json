@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 9294074907,
-  "checked_at": "2026-12-18T14:14:18Z",
+  "checked_at": "2026-12-18T15:05:29Z",
   "chart_entry": {
     "universe_id": 9294074907,
     "name": "[FPS] One Tap",
-    "playing": 24430,
+    "playing": 23627,
     "root_place_id": 90568084448279,
     "creator": "",
     "visits": null,
@@ -13,47 +13,7 @@
     "rank_change": 0,
     "rank": 86
   },
-  "robloxGame": {
-    "id": 9294074907,
-    "rootPlaceId": 90568084448279,
-    "name": "[FPS] One Tap",
-    "description": "Boom Headshot!\n\nOne Tap is a fast-paced FPS sniper FFA arena, no teams, just pure chaos! \n\n🎯 One-shot snipers\n🔫 Two-Shot Secondaries (One to the head)\n🔪 Melee Weapons\n🏆 Streaks, trick shots, clean kills and more!\n\n🔓 Progress & Customization\n\n-Unlock 70+ weapon skins (more coming soon)\n-Roll cases to earn rare & limited cosmetics\n-Equip kill effects, name tags, and skins\n-Earn rewards from levels, daily, and quests\n\n🎮 Platform Support\n\nPC 💻 | Mobile 📱 | Tablet | Console 🎮\n(Xbox & PlayStation supported)\n\n👍 Enjoying the game?\nLeave a thumbs-up, it helps a lot!\n\n⚠️ NOTICE:\nCheating, exploiting, or farming with alts will result in a permanent ban. No appeals.",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 1047647644,
-      "name": "Stringless Banjo",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 24586,
-    "visits": 759622094,
-    "maxPlayers": 8,
-    "created": "2025-12-04T00:44:19.27Z",
-    "updated": "2026-12-17T00:42:25.453Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR6",
-    "genre": "All",
-    "genre_l1": "Shooter",
-    "genre_l2": "Deathmatch Shooter",
-    "untranslated_genre_l1": "shooter",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 852830,
-    "canonicalUrlPath": "/games/90568084448279/One-Tap",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 9294074907,
@@ -70,11 +30,11 @@
       "maxPlayers": 8,
       "created": "2025-12-04T00:44:19.27Z",
       "updated": "2026-12-17T00:42:25.453Z",
-      "playing": 24586,
-      "visits": 759626792,
-      "favorites": 852834,
-      "likes": 261910,
-      "dislikes": 35722,
+      "playing": 23665,
+      "visits": 759759159,
+      "favorites": 852964,
+      "likes": 261933,
+      "dislikes": 35723,
       "likeRatio": 88,
       "peak": 27833,
       "peakAt": 1797082200,
@@ -84,7 +44,7 @@
         "lowUsd": 9805,
         "highUsd": 61281,
         "monthlyRobux": 6450606,
-        "avgPlaying": 16314,
+        "avgPlaying": 16419,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +65,6 @@
         }
       },
       "spark": [
-        21563,
-        21509,
         20716,
         20670,
         20254,
@@ -152,11 +110,13 @@
         22089,
         23536,
         24166,
-        24228
+        24228,
+        24607,
+        24005
       ],
       "url": "https://www.roblox.com/games/90568084448279",
-      "change1h": 2.7,
-      "change24h": 13.7,
+      "change1h": -2.3,
+      "change24h": 10,
       "updates": [
         {
           "ts": 1797468300,
@@ -254,27 +214,6 @@
       "updated": "2026-08-10T06:16:40.024Z"
     },
     {
-      "id": 1647434885,
-      "productId": 3493641144,
-      "name": "2x Case Luck",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1047647644,
-        "name": "Stringless Banjo",
-        "deprecatedId": 10035775015
-      },
-      "displayName": "2x Case Luck",
-      "displayDescription": "",
-      "displayIconImageAssetId": 128625042989986,
-      "created": "2025-12-29T02:50:22.866Z",
-      "updated": "2026-08-10T06:16:53.031Z"
-    },
-    {
       "id": 1647856647,
       "productId": 3493640979,
       "name": "2x Level XP",
@@ -294,6 +233,27 @@
       "displayIconImageAssetId": 126925465702985,
       "created": "2025-12-29T02:50:42.932Z",
       "updated": "2026-08-10T06:20:40.206Z"
+    },
+    {
+      "id": 1647434885,
+      "productId": 3493641144,
+      "name": "2x Case Luck",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1047647644,
+        "name": "Stringless Banjo",
+        "deprecatedId": 10035775015
+      },
+      "displayName": "2x Case Luck",
+      "displayDescription": "",
+      "displayIconImageAssetId": 128625042989986,
+      "created": "2025-12-29T02:50:22.866Z",
+      "updated": "2026-08-10T06:16:53.031Z"
     },
     {
       "id": 1647434878,
@@ -342,27 +302,6 @@
         "updated": "2026-08-10T06:16:40.024Z"
       },
       {
-        "id": 1647434885,
-        "productId": 3493641144,
-        "name": "2x Case Luck",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1047647644,
-          "name": "Stringless Banjo",
-          "deprecatedId": 10035775015
-        },
-        "displayName": "2x Case Luck",
-        "displayDescription": "",
-        "displayIconImageAssetId": 128625042989986,
-        "created": "2025-12-29T02:50:22.866Z",
-        "updated": "2026-08-10T06:16:53.031Z"
-      },
-      {
         "id": 1647856647,
         "productId": 3493640979,
         "name": "2x Level XP",
@@ -382,6 +321,27 @@
         "displayIconImageAssetId": 126925465702985,
         "created": "2025-12-29T02:50:42.932Z",
         "updated": "2026-08-10T06:20:40.206Z"
+      },
+      {
+        "id": 1647434885,
+        "productId": 3493641144,
+        "name": "2x Case Luck",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1047647644,
+          "name": "Stringless Banjo",
+          "deprecatedId": 10035775015
+        },
+        "displayName": "2x Case Luck",
+        "displayDescription": "",
+        "displayIconImageAssetId": 128625042989986,
+        "created": "2025-12-29T02:50:22.866Z",
+        "updated": "2026-08-10T06:16:53.031Z"
       },
       {
         "id": 1647434878,

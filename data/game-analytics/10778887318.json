@@ -1,59 +1,19 @@
 {
   "schema_version": 1,
   "universe_id": 10778887318,
-  "checked_at": "2026-12-18T14:15:11Z",
+  "checked_at": "2026-12-18T15:06:17Z",
   "chart_entry": {
     "universe_id": 10778887318,
     "name": "Realistic Bike Crashes",
-    "playing": 18190,
+    "playing": 18103,
     "root_place_id": 86643068378208,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-68fff4298ed77205ef44f3dff70cbb54/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 25
+    "rank_change": -5,
+    "rank": 30
   },
-  "robloxGame": {
-    "id": 10778887318,
-    "rootPlaceId": 86643068378208,
-    "name": "Realistic Bike Crashes",
-    "description": "👋 Welcome to Realistic Bike Crashes!\n\nHow to Play:\n🏍️ Ride across a huge open world – highway, mountains, trails and more\n💥 Crash HARD – fly off your bike and ragdoll down the road\n🔧 Real bike damage – bend bars, snap parts and pop your tyres\n🤸 Wheelies, backflips, tailwhips, supermans and more\n💰 Chain tricks into combos to multiply your cash\n🏁 Unlock 10+ bikes (Dirt, Electric, BMX, Sport, Cruiser)\n🚗 Weave through AI traffic for near-miss bonuses\n🚓 Outrun the cops – survive the wanted stars and cash in your bounty\n📱 Use your phone map to teleport around the world\n🎁 Claim daily and playtime rewards\n\n🎮 Supports Desktop, Console, Mobile, and Tablet players\n",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 110039414,
-      "name": "Realistic Bike Studios",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 18204,
-    "visits": 33514311,
-    "maxPlayers": 20,
-    "created": "2026-11-24T19:18:17.192Z",
-    "updated": "2026-12-15T21:48:41.731Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR6",
-    "genre": "All",
-    "genre_l1": "Simulation",
-    "genre_l2": "Vehicle Sim",
-    "untranslated_genre_l1": "simulation",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 63160,
-    "canonicalUrlPath": "/games/86643068378208/Realistic-Bike-Crashes",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10778887318,
@@ -70,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2026-11-24T19:18:17.192Z",
       "updated": "2026-12-15T21:48:41.731Z",
-      "playing": 18134,
-      "visits": 33518997,
-      "favorites": 63167,
-      "likes": 12614,
-      "dislikes": 3619,
+      "playing": 17942,
+      "visits": 33608327,
+      "favorites": 63306,
+      "likes": 12641,
+      "dislikes": 3634,
       "likeRatio": 77.7,
       "peak": 36482,
       "peakAt": 1797101100,
@@ -84,7 +44,7 @@
         "lowUsd": 45920,
         "highUsd": 122453,
         "monthlyRobux": 20140326,
-        "avgPlaying": 13602,
+        "avgPlaying": 13705,
         "basis": "Top Earning chart",
         "earningRank": 167,
         "tiers": {
@@ -103,8 +63,6 @@
         }
       },
       "spark": [
-        15780,
-        15821,
         15465,
         15705,
         15831,
@@ -150,11 +108,13 @@
         16448,
         17448,
         18209,
-        18206
+        18206,
+        18052,
+        18048
       ],
       "url": "https://www.roblox.com/games/86643068378208",
-      "change1h": 1.8,
-      "change24h": 13.7,
+      "change1h": -1.5,
+      "change24h": 13.4,
       "updates": [
         {
           "ts": 1797366600,
@@ -231,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 2102188276,
-      "productId": 3735824076,
-      "name": "Tyrant Mk II",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 110039414,
-        "name": "Realistic Bike Studios",
-        "deprecatedId": 11835139075
-      },
-      "displayName": "Tyrant Mk II",
-      "displayDescription": "Limited time. A jet hover bike: takes off, hovers and flies, with a rocket boost on the road and in the air. Yours for good.",
-      "displayIconImageAssetId": 124268794993093,
-      "created": "2026-11-24T19:24:45.259Z",
-      "updated": "2026-11-24T19:24:45.259Z"
-    },
-    {
       "id": 2120372782,
       "productId": 3743617650,
       "name": "Umbra Photon",
@@ -271,6 +210,27 @@
       "displayIconImageAssetId": 88860160468171,
       "created": "2026-12-12T02:49:17.926Z",
       "updated": "2026-12-12T18:49:45.345Z"
+    },
+    {
+      "id": 2102188276,
+      "productId": 3735824076,
+      "name": "Tyrant Mk II",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 110039414,
+        "name": "Realistic Bike Studios",
+        "deprecatedId": 11835139075
+      },
+      "displayName": "Tyrant Mk II",
+      "displayDescription": "Limited time. A jet hover bike: takes off, hovers and flies, with a rocket boost on the road and in the air. Yours for good.",
+      "displayIconImageAssetId": 124268794993093,
+      "created": "2026-11-24T19:24:45.259Z",
+      "updated": "2026-11-24T19:24:45.259Z"
     },
     {
       "id": 2099189161,
@@ -294,12 +254,12 @@
       "updated": "2026-12-05T14:51:13.555Z"
     },
     {
-      "id": 2100227115,
-      "productId": 3735824082,
-      "name": "Vellora Corsa GP",
+      "id": 2098349123,
+      "productId": 3735824112,
+      "name": "Rocket Booster",
       "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -308,11 +268,11 @@
         "name": "Realistic Bike Studios",
         "deprecatedId": 11835139075
       },
-      "displayName": "Vellora Corsa GP",
-      "displayDescription": "Limited time. A grand prix race bike: 262 flat out, with the sharpest handling in the game. Yours for good.",
-      "displayIconImageAssetId": 76327000270377,
-      "created": "2026-11-24T19:24:46.552Z",
-      "updated": "2026-11-24T19:24:46.552Z"
+      "displayName": "Rocket Booster",
+      "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
+      "displayIconImageAssetId": 95783118503033,
+      "created": "2026-11-24T19:24:51.529Z",
+      "updated": "2026-11-24T19:24:51.529Z"
     },
     {
       "id": 2098937128,
@@ -336,12 +296,12 @@
       "updated": "2026-12-02T00:36:54.44Z"
     },
     {
-      "id": 2098349123,
-      "productId": 3735824112,
-      "name": "Rocket Booster",
+      "id": 2100227115,
+      "productId": 3735824082,
+      "name": "Vellora Corsa GP",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 499,
+      "userBasePriceInRobux": 499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -350,11 +310,11 @@
         "name": "Realistic Bike Studios",
         "deprecatedId": 11835139075
       },
-      "displayName": "Rocket Booster",
-      "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
-      "displayIconImageAssetId": 95783118503033,
-      "created": "2026-11-24T19:24:51.529Z",
-      "updated": "2026-11-24T19:24:51.529Z"
+      "displayName": "Vellora Corsa GP",
+      "displayDescription": "Limited time. A grand prix race bike: 262 flat out, with the sharpest handling in the game. Yours for good.",
+      "displayIconImageAssetId": 76327000270377,
+      "created": "2026-11-24T19:24:46.552Z",
+      "updated": "2026-11-24T19:24:46.552Z"
     },
     {
       "id": 2098697108,
@@ -466,27 +426,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2102188276,
-        "productId": 3735824076,
-        "name": "Tyrant Mk II",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 110039414,
-          "name": "Realistic Bike Studios",
-          "deprecatedId": 11835139075
-        },
-        "displayName": "Tyrant Mk II",
-        "displayDescription": "Limited time. A jet hover bike: takes off, hovers and flies, with a rocket boost on the road and in the air. Yours for good.",
-        "displayIconImageAssetId": 124268794993093,
-        "created": "2026-11-24T19:24:45.259Z",
-        "updated": "2026-11-24T19:24:45.259Z"
-      },
-      {
         "id": 2120372782,
         "productId": 3743617650,
         "name": "Umbra Photon",
@@ -506,6 +445,27 @@
         "displayIconImageAssetId": 88860160468171,
         "created": "2026-12-12T02:49:17.926Z",
         "updated": "2026-12-12T18:49:45.345Z"
+      },
+      {
+        "id": 2102188276,
+        "productId": 3735824076,
+        "name": "Tyrant Mk II",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 110039414,
+          "name": "Realistic Bike Studios",
+          "deprecatedId": 11835139075
+        },
+        "displayName": "Tyrant Mk II",
+        "displayDescription": "Limited time. A jet hover bike: takes off, hovers and flies, with a rocket boost on the road and in the air. Yours for good.",
+        "displayIconImageAssetId": 124268794993093,
+        "created": "2026-11-24T19:24:45.259Z",
+        "updated": "2026-11-24T19:24:45.259Z"
       },
       {
         "id": 2099189161,
@@ -529,12 +489,12 @@
         "updated": "2026-12-05T14:51:13.555Z"
       },
       {
-        "id": 2100227115,
-        "productId": 3735824082,
-        "name": "Vellora Corsa GP",
+        "id": 2098349123,
+        "productId": 3735824112,
+        "name": "Rocket Booster",
         "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -543,11 +503,11 @@
           "name": "Realistic Bike Studios",
           "deprecatedId": 11835139075
         },
-        "displayName": "Vellora Corsa GP",
-        "displayDescription": "Limited time. A grand prix race bike: 262 flat out, with the sharpest handling in the game. Yours for good.",
-        "displayIconImageAssetId": 76327000270377,
-        "created": "2026-11-24T19:24:46.552Z",
-        "updated": "2026-11-24T19:24:46.552Z"
+        "displayName": "Rocket Booster",
+        "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
+        "displayIconImageAssetId": 95783118503033,
+        "created": "2026-11-24T19:24:51.529Z",
+        "updated": "2026-11-24T19:24:51.529Z"
       },
       {
         "id": 2098937128,
@@ -571,12 +531,12 @@
         "updated": "2026-12-02T00:36:54.44Z"
       },
       {
-        "id": 2098349123,
-        "productId": 3735824112,
-        "name": "Rocket Booster",
+        "id": 2100227115,
+        "productId": 3735824082,
+        "name": "Vellora Corsa GP",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 499,
+        "userBasePriceInRobux": 499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -585,11 +545,11 @@
           "name": "Realistic Bike Studios",
           "deprecatedId": 11835139075
         },
-        "displayName": "Rocket Booster",
-        "displayDescription": "Hold ROCKET for seconds of rocket thrust on any bike, even in the air. It accelerates for you and refills by itself.",
-        "displayIconImageAssetId": 95783118503033,
-        "created": "2026-11-24T19:24:51.529Z",
-        "updated": "2026-11-24T19:24:51.529Z"
+        "displayName": "Vellora Corsa GP",
+        "displayDescription": "Limited time. A grand prix race bike: 262 flat out, with the sharpest handling in the game. Yours for good.",
+        "displayIconImageAssetId": 76327000270377,
+        "created": "2026-11-24T19:24:46.552Z",
+        "updated": "2026-11-24T19:24:46.552Z"
       },
       {
         "id": 2098697108,

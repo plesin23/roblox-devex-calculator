@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775233577,
-  "checked_at": "2026-12-18T14:14:00Z",
+  "checked_at": "2026-12-18T15:05:10Z",
   "chart_entry": {
     "universe_id": 10775233577,
     "name": "Grow Wings!",
-    "playing": 30885,
+    "playing": 29492,
     "root_place_id": 135213262003668,
     "creator": "",
     "visits": null,
@@ -13,47 +13,7 @@
     "rank_change": 0,
     "rank": 40
   },
-  "robloxGame": {
-    "id": 10775233577,
-    "rootPlaceId": 135213262003668,
-    "name": "Grow Wings!",
-    "description": "🪽 Start with tiny wings. Grow them HUGE!\n\nWelcome to Grow Wings! Bounce into the sky, catch amazing pets, and unlock their wings! From little birds to mighty dragons, what will YOU discover above the clouds?\n\n🐦 Catch flying pets and bring them home!\n🪶 Collect feathers to grow BIGGER wings!\n⚡ Unlock new wings and awesome abilities!\n☁️ Fly higher to explore floating islands!\n🐉 Discover sky whales, phoenixes, and rare dragons!\n🌪️ Barrel roll into rivals in mid-air!\n⛈️ Brave the storms to find secret pets!\n\nYour next amazing catch could be just above the clouds. How high can you fly? 🚀",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 887447000,
-      "name": "Scute Studios",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 30861,
-    "visits": 32667720,
-    "maxPlayers": 8,
-    "created": "2026-11-07T22:03:09.51Z",
-    "updated": "2026-12-18T12:03:05.89Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Simulation",
-    "genre_l2": "",
-    "untranslated_genre_l1": "simulation",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 1229710,
-    "canonicalUrlPath": "/games/135213262003668/Grow-Wings",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10775233577,
@@ -70,11 +30,11 @@
       "maxPlayers": 8,
       "created": "2026-11-07T22:03:09.51Z",
       "updated": "2026-12-18T12:03:05.89Z",
-      "playing": 30801,
-      "visits": 32670464,
-      "favorites": 1229815,
-      "likes": 146082,
-      "dislikes": 5504,
+      "playing": 29469,
+      "visits": 32756465,
+      "favorites": 1233205,
+      "likes": 146262,
+      "dislikes": 5510,
       "likeRatio": 96.4,
       "peak": 78857,
       "peakAt": 1797096600,
@@ -84,7 +44,7 @@
         "lowUsd": 159884,
         "highUsd": 426359,
         "monthlyRobux": 70124767,
-        "avgPlaying": 22236,
+        "avgPlaying": 22177,
         "basis": "Top Earning chart",
         "earningRank": 53,
         "tiers": {
@@ -103,8 +63,6 @@
         }
       },
       "spark": [
-        32372,
-        30770,
         29370,
         27754,
         26917,
@@ -150,18 +108,20 @@
         27486,
         29206,
         30827,
-        31294
+        31294,
+        30484,
+        29665
       ],
       "url": "https://www.roblox.com/games/135213262003668",
-      "change1h": 1,
-      "change24h": -5,
+      "change1h": -5.8,
+      "change24h": -4.2,
       "updates": [
         {
           "ts": 1797595200,
           "playing": 26330,
           "before": 22906,
-          "after": 29603,
-          "pct": 29.2
+          "after": 29817,
+          "pct": 30.2
         },
         {
           "ts": 1797583500,
@@ -231,6 +191,27 @@
   },
   "passes": [
     {
+      "id": 2120480828,
+      "productId": 3743625974,
+      "name": "2x Feathers",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 887447000,
+        "name": "Scute Studios",
+        "deprecatedId": 9059711136
+      },
+      "displayName": "2x Feathers",
+      "displayDescription": "Permanently double every feather you pick up.",
+      "displayIconImageAssetId": 123237048836030,
+      "created": "2026-12-12T03:01:41.158Z",
+      "updated": "2026-12-13T12:16:35.289Z"
+    },
+    {
       "id": 2088261736,
       "productId": 3731578195,
       "name": "Lucky Wings",
@@ -271,27 +252,6 @@
       "displayIconImageAssetId": 70843771463061,
       "created": "2026-11-15T03:03:10.122Z",
       "updated": "2026-12-15T12:54:20.076Z"
-    },
-    {
-      "id": 2120480828,
-      "productId": 3743625974,
-      "name": "2x Feathers",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 887447000,
-        "name": "Scute Studios",
-        "deprecatedId": 9059711136
-      },
-      "displayName": "2x Feathers",
-      "displayDescription": "Permanently double every feather you pick up.",
-      "displayIconImageAssetId": 123237048836030,
-      "created": "2026-12-12T03:01:41.158Z",
-      "updated": "2026-12-13T12:16:35.289Z"
     },
     {
       "id": 2088285749,
@@ -340,6 +300,27 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2120480828,
+        "productId": 3743625974,
+        "name": "2x Feathers",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 887447000,
+          "name": "Scute Studios",
+          "deprecatedId": 9059711136
+        },
+        "displayName": "2x Feathers",
+        "displayDescription": "Permanently double every feather you pick up.",
+        "displayIconImageAssetId": 123237048836030,
+        "created": "2026-12-12T03:01:41.158Z",
+        "updated": "2026-12-13T12:16:35.289Z"
+      },
+      {
         "id": 2088261736,
         "productId": 3731578195,
         "name": "Lucky Wings",
@@ -380,27 +361,6 @@
         "displayIconImageAssetId": 70843771463061,
         "created": "2026-11-15T03:03:10.122Z",
         "updated": "2026-12-15T12:54:20.076Z"
-      },
-      {
-        "id": 2120480828,
-        "productId": 3743625974,
-        "name": "2x Feathers",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 887447000,
-          "name": "Scute Studios",
-          "deprecatedId": 9059711136
-        },
-        "displayName": "2x Feathers",
-        "displayDescription": "Permanently double every feather you pick up.",
-        "displayIconImageAssetId": 123237048836030,
-        "created": "2026-12-12T03:01:41.158Z",
-        "updated": "2026-12-13T12:16:35.289Z"
       },
       {
         "id": 2088285749,
