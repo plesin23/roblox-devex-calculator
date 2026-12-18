@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10767975875,
-  "checked_at": "2026-12-17T23:55:42Z",
+  "checked_at": "2026-12-18T01:31:08Z",
   "chart_entry": {
     "universe_id": 10767975875,
     "name": "Tiny Snipers",
-    "playing": 5435,
+    "playing": 6074,
     "root_place_id": 76740361051685,
     "creator": "",
     "visits": null,
@@ -30,43 +30,41 @@
       "maxPlayers": 10,
       "created": "2026-09-25T12:06:16.378Z",
       "updated": "2026-12-17T13:20:51.061Z",
-      "playing": 5793,
-      "visits": 18083759,
-      "favorites": 443304,
-      "likes": 26570,
-      "dislikes": 3633,
+      "playing": 6107,
+      "visits": 18132077,
+      "favorites": 444425,
+      "likes": 26638,
+      "dislikes": 3646,
       "likeRatio": 88,
       "peak": 7428,
       "peakAt": 1795372200,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 5857,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 5869,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        4442,
-        4609,
         4949,
         5240,
         5747,
@@ -112,10 +110,12 @@
         5556,
         5204,
         5053,
-        5447
+        5447,
+        5823,
+        5928
       ],
       "url": "https://www.roblox.com/games/76740361051685",
-      "change1h": 12.4,
+      "change1h": 3.4,
       "change24h": null,
       "updates": [
         {
@@ -655,6 +655,27 @@
       "updated": "2026-10-20T00:59:27.593Z"
     },
     {
+      "id": 2124078694,
+      "productId": 3746569431,
+      "name": "Snowglobe Bundle",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 967343167,
+        "name": "Strafe Jump",
+        "deprecatedId": 11802652589
+      },
+      "displayName": "Snowglobe Bundle",
+      "displayDescription": "The Snowglobe Barrett and M9 Bayonet.",
+      "displayIconImageAssetId": 104678336134342,
+      "created": "2026-12-16T02:08:28.577Z",
+      "updated": "2026-12-18T00:00:13.171Z"
+    },
+    {
       "id": 2075895059,
       "productId": 3729078497,
       "name": "Aurora Daydream Bundle",
@@ -800,27 +821,6 @@
       "displayIconImageAssetId": 124712200535438,
       "created": "2026-10-03T00:56:18.686Z",
       "updated": "2026-10-20T01:00:43.4Z"
-    },
-    {
-      "id": 2124078694,
-      "productId": 3746569431,
-      "name": "Snowglobe Bundle",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 967343167,
-        "name": "Strafe Jump",
-        "deprecatedId": 11802652589
-      },
-      "displayName": "Snowglobe Bundle",
-      "displayDescription": "The Snowglobe Barrett and M9 Bayonet.",
-      "displayIconImageAssetId": 104678336134342,
-      "created": "2026-12-16T02:08:28.577Z",
-      "updated": "2026-12-16T02:08:28.577Z"
     },
     {
       "id": 2099834183,
@@ -1415,6 +1415,27 @@
         "updated": "2026-10-20T00:59:27.593Z"
       },
       {
+        "id": 2124078694,
+        "productId": 3746569431,
+        "name": "Snowglobe Bundle",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 967343167,
+          "name": "Strafe Jump",
+          "deprecatedId": 11802652589
+        },
+        "displayName": "Snowglobe Bundle",
+        "displayDescription": "The Snowglobe Barrett and M9 Bayonet.",
+        "displayIconImageAssetId": 104678336134342,
+        "created": "2026-12-16T02:08:28.577Z",
+        "updated": "2026-12-18T00:00:13.171Z"
+      },
+      {
         "id": 2075895059,
         "productId": 3729078497,
         "name": "Aurora Daydream Bundle",
@@ -1560,27 +1581,6 @@
         "displayIconImageAssetId": 124712200535438,
         "created": "2026-10-03T00:56:18.686Z",
         "updated": "2026-10-20T01:00:43.4Z"
-      },
-      {
-        "id": 2124078694,
-        "productId": 3746569431,
-        "name": "Snowglobe Bundle",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 967343167,
-          "name": "Strafe Jump",
-          "deprecatedId": 11802652589
-        },
-        "displayName": "Snowglobe Bundle",
-        "displayDescription": "The Snowglobe Barrett and M9 Bayonet.",
-        "displayIconImageAssetId": 104678336134342,
-        "created": "2026-12-16T02:08:28.577Z",
-        "updated": "2026-12-16T02:08:28.577Z"
       },
       {
         "id": 2099834183,

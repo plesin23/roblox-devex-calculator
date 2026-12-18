@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 7660436108,
-  "checked_at": "2026-12-17T23:53:18Z",
+  "checked_at": "2026-12-18T01:28:54Z",
   "chart_entry": {
     "universe_id": 7660436108,
-    "name": "[🌟5X Event🔥 ] Anime Crusaders X",
-    "playing": 33502,
+    "name": "[MAINTEANCE] Anime Crusaders X",
+    "playing": 29692,
     "root_place_id": 107573139811370,
     "creator": "",
     "visits": null,
@@ -18,7 +18,7 @@
     "game": {
       "universeId": 7660436108,
       "placeId": 107573139811370,
-      "name": "[🌟5X Event🔥 ] Anime Crusaders X",
+      "name": "[MAINTEANCE] Anime Crusaders X",
       "creator": {
         "id": 35139043,
         "name": "32x",
@@ -29,42 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-50432f42eff74af5d632fa998b157d8e/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2025-05-07T22:35:01.237Z",
-      "updated": "2026-12-17T19:51:40.991Z",
-      "playing": 33493,
-      "visits": 207053166,
-      "favorites": 1760540,
-      "likes": 464352,
-      "dislikes": 9515,
+      "updated": "2026-12-18T00:59:26.116Z",
+      "playing": 29730,
+      "visits": 207167906,
+      "favorites": 1760958,
+      "likes": 464447,
+      "dislikes": 9516,
       "likeRatio": 98,
       "peak": 144711,
       "peakAt": 1795983300,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 352247,
-        "lowUsd": 211348,
-        "highUsd": 563595,
-        "monthlyRobux": 92696482,
-        "avgPlaying": 38093,
-        "basis": "Top Earning chart",
-        "earningRank": 41,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 37694,
+        "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 211348,
-            "robux": 55617889
+            "usd": 9783,
+            "robux": 2574363,
+            "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 352247,
-            "robux": 92696482
+            "usd": 24456,
+            "robux": 6435908,
+            "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 563595,
-            "robux": 148314371
+            "usd": 61141,
+            "robux": 16089770,
+            "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        39660,
-        39794,
         39392,
         39052,
         38825,
@@ -110,12 +110,21 @@
         34452,
         33981,
         33766,
-        33605
+        33605,
+        33418,
+        29737
       ],
       "url": "https://www.roblox.com/games/107573139811370",
-      "change1h": -0.9,
-      "change24h": -14.8,
+      "change1h": -8.6,
+      "change24h": -24.2,
       "updates": [
+        {
+          "ts": 1797556500,
+          "playing": 29737,
+          "before": 33697,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797455700,
           "playing": 41707,
@@ -178,13 +187,6 @@
           "before": 79079,
           "after": 77742,
           "pct": -1.7
-        },
-        {
-          "ts": 1796764500,
-          "playing": 86059,
-          "before": 89774,
-          "after": 82551,
-          "pct": -8
         }
       ]
     }
