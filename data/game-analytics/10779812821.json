@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10779812821,
-  "checked_at": "2026-12-18T15:06:59Z",
+  "checked_at": "2026-12-18T16:01:41Z",
   "chart_entry": {
     "universe_id": 10779812821,
     "name": "Feed a Million People [BETA]",
-    "playing": 17543,
+    "playing": 17610,
     "root_place_id": 102015885395477,
-    "creator": "",
-    "visits": null,
+    "creator": "Carousel Games",
+    "visits": 2074642,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6753c6f6bea22fde9baafce7da6e97bf/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 27
+    "rank_change": 2,
+    "rank": 25
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10779812821,
+    "rootPlaceId": 102015885395477,
+    "name": "Feed a Million People [BETA]",
+    "description": "The world has collapsed, and 1,000,000 survivors are counting on YOU!\n\n🍲 Cook meals, stir your ingredients, and feed hungry survivors!\n💰 Upgrade your kitchen and serve more people!\n🔫 Defend your base against dangerous enemies at night!\n🏚️ Start with a tiny kitchen and build humanity's last hope.\n\nCan you feed 1,000,000 people?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 33887184,
+      "name": "Carousel Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 17687,
+    "visits": 2074690,
+    "maxPlayers": 16,
+    "created": "2026-11-29T15:49:17.692Z",
+    "updated": "2026-12-18T12:50:35.79Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Incremental Simulator",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 31839,
+    "canonicalUrlPath": "/games/102015885395477/Feed-a-Million-People",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10779812821,
@@ -30,43 +70,41 @@
       "maxPlayers": 16,
       "created": "2026-11-29T15:49:17.692Z",
       "updated": "2026-12-18T12:50:35.79Z",
-      "playing": 17491,
-      "visits": 2029475,
-      "favorites": 31408,
-      "likes": 12227,
-      "dislikes": 744,
+      "playing": 17527,
+      "visits": 2076647,
+      "favorites": 31854,
+      "likes": 12480,
+      "dislikes": 754,
       "likeRatio": 94.3,
       "peak": 17563,
       "peakAt": 1797606000,
       "trackedSince": 1797281100,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 10229,
+        "monthlyUsd": 24568,
+        "lowUsd": 9827,
+        "highUsd": 61421,
+        "monthlyRobux": 6465369,
+        "avgPlaying": 10469,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9827,
+            "robux": 2586148,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24568,
+            "robux": 6465369,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61421,
+            "robux": 16163424,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        11014,
-        11183,
         11345,
         11541,
         11323,
@@ -112,18 +150,20 @@
         15091,
         16039,
         16898,
-        17563
+        17563,
+        17557,
+        17527
       ],
       "url": "https://www.roblox.com/games/102015885395477",
-      "change1h": 9.1,
-      "change24h": 61,
+      "change1h": -0.2,
+      "change24h": 56.7,
       "updates": [
         {
           "ts": 1797596100,
           "playing": 12229,
           "before": 9748,
-          "after": 15391,
-          "pct": 57.9
+          "after": 15568,
+          "pct": 59.7
         },
         {
           "ts": 1797561900,
