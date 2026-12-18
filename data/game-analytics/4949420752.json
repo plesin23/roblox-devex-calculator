@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 4949420752,
-  "checked_at": "2026-12-18T01:30:15Z",
+  "checked_at": "2026-12-18T21:00:54Z",
   "chart_entry": {
     "universe_id": 4949420752,
     "name": "Realistic Street Soccer",
-    "playing": 14774,
+    "playing": 16032,
     "root_place_id": 14315258385,
     "creator": "The Builder's Legion",
-    "visits": 1843671324,
+    "visits": 1844932677,
     "icon_url": "https://tr.rbxcdn.com/180DAY-da0313825baab9d7810793c030c5bd21/150/150/Image/Png/noFilter",
-    "rank_change": -4,
-    "rank": 96
+    "rank_change": null,
+    "rank": 97
   },
   "robloxGame": null,
   "secondary": {
@@ -30,42 +30,39 @@
       "maxPlayers": 8,
       "created": "2023-08-04T18:34:38.06Z",
       "updated": "2026-12-12T23:33:15.432Z",
-      "playing": 14715,
-      "visits": 1843675674,
-      "favorites": 892642,
-      "likes": 528829,
-      "dislikes": 96261,
+      "playing": 15801,
+      "visits": 1844938373,
+      "favorites": 893229,
+      "likes": 529090,
+      "dislikes": 96306,
       "likeRatio": 84.6,
       "peak": 21732,
       "peakAt": 1795370400,
       "trackedSince": 1795190400,
       "estRevenue": {
-        "monthlyUsd": 27307,
-        "lowUsd": 16384,
-        "highUsd": 43690,
-        "monthlyRobux": 7185922,
-        "avgPlaying": 14747,
+        "monthlyUsd": 27169,
+        "lowUsd": 16302,
+        "highUsd": 43471,
+        "monthlyRobux": 7149850,
+        "avgPlaying": 14143,
         "basis": "Top Earning chart",
-        "earningRank": 431,
+        "earningRank": 433,
         "tiers": {
           "low": {
-            "usd": 16384,
-            "robux": 4311553
+            "usd": 16302,
+            "robux": 4289910
           },
           "typical": {
-            "usd": 27307,
-            "robux": 7185922
+            "usd": 27169,
+            "robux": 7149850
           },
           "high": {
-            "usd": 43690,
-            "robux": 11497476
+            "usd": 43471,
+            "robux": 11439761
           }
         }
       },
       "spark": [
-        13259,
-        12944,
-        13041,
         13891,
         14946,
         15259,
@@ -110,11 +107,14 @@
         13533,
         14168,
         14743,
-        14721
+        14721,
+        14394,
+        13909,
+        16264
       ],
       "url": "https://www.roblox.com/games/14315258385",
-      "change1h": 1.4,
-      "change24h": 4.7,
+      "change1h": null,
+      "change24h": 8.2,
       "updates": [
         {
           "ts": 1797128100,
@@ -135,27 +135,6 @@
   },
   "passes": [
     {
-      "id": 234885672,
-      "productId": 1614918097,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 2801805,
-        "name": "The Builder's Legion",
-        "deprecatedId": 117893151
-      },
-      "displayName": "VIP",
-      "displayDescription": "2x Coins!\r\n2x EXP!\r\nGolden Tag in the chat!\r\nGolden overhead UI in the lobby!\r\nMore features coming soon!",
-      "displayIconImageAssetId": 15541064469,
-      "created": "2023-08-17T02:41:20.427Z",
-      "updated": "2026-12-15T18:52:37.511Z"
-    },
-    {
       "id": 984088808,
       "productId": 2667143475,
       "name": "Santa Hat",
@@ -175,6 +154,27 @@
       "displayIconImageAssetId": 95369835977544,
       "created": "2024-11-30T19:50:07.282Z",
       "updated": "2026-12-12T23:00:22.984Z"
+    },
+    {
+      "id": 234885672,
+      "productId": 1614918097,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 2801805,
+        "name": "The Builder's Legion",
+        "deprecatedId": 117893151
+      },
+      "displayName": "VIP",
+      "displayDescription": "2x Coins!\r\n2x EXP!\r\nGolden Tag in the chat!\r\nGolden overhead UI in the lobby!\r\nMore features coming soon!",
+      "displayIconImageAssetId": 15541064469,
+      "created": "2023-08-17T02:41:20.427Z",
+      "updated": "2026-12-15T18:52:37.511Z"
     },
     {
       "id": 252525072,
@@ -412,27 +412,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 234885672,
-        "productId": 1614918097,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 2801805,
-          "name": "The Builder's Legion",
-          "deprecatedId": 117893151
-        },
-        "displayName": "VIP",
-        "displayDescription": "2x Coins!\r\n2x EXP!\r\nGolden Tag in the chat!\r\nGolden overhead UI in the lobby!\r\nMore features coming soon!",
-        "displayIconImageAssetId": 15541064469,
-        "created": "2023-08-17T02:41:20.427Z",
-        "updated": "2026-12-15T18:52:37.511Z"
-      },
-      {
         "id": 984088808,
         "productId": 2667143475,
         "name": "Santa Hat",
@@ -452,6 +431,27 @@
         "displayIconImageAssetId": 95369835977544,
         "created": "2024-11-30T19:50:07.282Z",
         "updated": "2026-12-12T23:00:22.984Z"
+      },
+      {
+        "id": 234885672,
+        "productId": 1614918097,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 2801805,
+          "name": "The Builder's Legion",
+          "deprecatedId": 117893151
+        },
+        "displayName": "VIP",
+        "displayDescription": "2x Coins!\r\n2x EXP!\r\nGolden Tag in the chat!\r\nGolden overhead UI in the lobby!\r\nMore features coming soon!",
+        "displayIconImageAssetId": 15541064469,
+        "created": "2023-08-17T02:41:20.427Z",
+        "updated": "2026-12-15T18:52:37.511Z"
       },
       {
         "id": 252525072,
