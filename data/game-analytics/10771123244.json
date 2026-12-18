@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10771123244,
-  "checked_at": "2026-12-18T13:24:29Z",
+  "checked_at": "2026-12-18T14:16:54Z",
   "chart_entry": {
     "universe_id": 10771123244,
     "name": "Grow a Fruit to Fight!",
-    "playing": 8441,
+    "playing": 8779,
     "root_place_id": 88406859108552,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-e9869c1608278d47113894677e829c58/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 67
+    "rank_change": -1,
+    "rank": 68
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10771123244,
+    "rootPlaceId": 88406859108552,
+    "name": "Grow a Fruit to Fight!",
+    "description": "BECOME THE LEGEND! 👑\n\n🔥 Welcome to Grow a Fruit to fight 🔥\n\n🌍 Explore a massive world filled with mysteries, dangerous monsters, and powerful bosses!\n\n🍏 Find hidden Fruit Envelopes scattered across the map and discover amazing fruits with incredible powers!\n\n⚡ Eat Devil Fruits to unlock powerful abilities and become a legendary fighter!\n\n⚔️ Defeat monsters and EPIC BOSSES using your incredible fruit powers!\n\n💪 Grow stronger, master your abilities, and become an unstoppable pirate!\n\n👑 YOUR ULTIMATE GOAL: BECOME THE LEGEND OF THE WORLD!\n\n🌟 ARE YOU READY TO BECOME A LEGEND? 🌟\n\n👍 LIKE the game to show your support!\n\n⭐ FAVORITE the game so you never miss an adventure!\n\nYOUR ADVENTURE  STARTS NOW!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 672041919,
+      "name": "Mazur games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 8827,
+    "visits": 2764005,
+    "maxPlayers": 6,
+    "created": "2026-10-15T22:25:41.043Z",
+    "updated": "2026-12-18T14:08:42.722Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Incremental Simulator",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 82034,
+    "canonicalUrlPath": "/games/88406859108552/Grow-a-Fruit-to-Fight",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10771123244,
@@ -29,22 +69,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-e9869c1608278d47113894677e829c58/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-10-15T22:25:41.043Z",
-      "updated": "2026-12-17T23:00:17.838Z",
-      "playing": 8654,
-      "visits": 2741796,
-      "favorites": 81496,
-      "likes": 24720,
-      "dislikes": 703,
+      "updated": "2026-12-18T14:08:42.722Z",
+      "playing": 8895,
+      "visits": 2765527,
+      "favorites": 82071,
+      "likes": 24902,
+      "dislikes": 707,
       "likeRatio": 97.2,
-      "peak": 8654,
-      "peakAt": 1797600269,
+      "peak": 8895,
+      "peakAt": 1797603300,
       "trackedSince": 1797316200,
       "estRevenue": {
         "monthlyUsd": 29534,
         "lowUsd": 17721,
         "highUsd": 47255,
         "monthlyRobux": 7772154,
-        "avgPlaying": 6017,
+        "avgPlaying": 6036,
         "basis": "Top Earning chart",
         "earningRank": 401,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        7924,
-        7751,
         7754,
         7807,
         7390,
@@ -110,12 +148,21 @@
         7062,
         7544,
         7905,
-        8329
+        8329,
+        8859,
+        8895
       ],
       "url": "https://www.roblox.com/games/88406859108552",
-      "change1h": 13,
-      "change24h": 10.5,
+      "change1h": 6.8,
+      "change24h": 14.8,
       "updates": [
+        {
+          "ts": 1797603300,
+          "playing": 8895,
+          "before": 7818,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797544800,
           "playing": 4819,
@@ -178,13 +225,6 @@
           "before": 5561,
           "after": 5634,
           "pct": 1.3
-        },
-        {
-          "ts": 1797363000,
-          "playing": 5773,
-          "before": 6863,
-          "after": 5406,
-          "pct": -21.2
         }
       ]
     }

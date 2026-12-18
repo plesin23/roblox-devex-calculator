@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777400233,
-  "checked_at": "2026-12-18T13:23:29Z",
+  "checked_at": "2026-12-18T14:15:56Z",
   "chart_entry": {
     "universe_id": 10777400233,
     "name": "DON'T BRAKE",
-    "playing": 9823,
+    "playing": 10247,
     "root_place_id": 139648921332261,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 87
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10777400233,
+    "rootPlaceId": 139648921332261,
+    "name": "DON'T BRAKE",
+    "description": "🚨 The CITY update is here!\n\nSolo, duo, trio or 4 players!\n\n🏙️ New map, 4-player mode, new monsters and 3 new vehicles.\n\n🎄 The XMAS event is still going!\nOne race a day to open a box, until December 25.\n\n🎁 Codes: WELCOME and XMAS\n\n💀 You stop? They catch you.\n🤝 Choose your teammate wisely.\n\nSpeed up. Make your shots count. And whatever you do... DON'T BRAKE.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 44039720,
+      "name": "DyNz",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 10099,
+    "visits": 69233206,
+    "maxPlayers": 20,
+    "created": "2026-11-17T20:26:11.381Z",
+    "updated": "2026-12-18T14:07:25.579Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "Escape",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 516616,
+    "canonicalUrlPath": "/games/139648921332261/DONT-BRAKE",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10777400233,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-39110e3b1b954eb9a63a2702d000c260/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-17T20:26:11.381Z",
-      "updated": "2026-12-18T13:18:13.292Z",
-      "playing": 9762,
-      "visits": 69022289,
-      "favorites": 515355,
-      "likes": 20684,
-      "dislikes": 1441,
+      "updated": "2026-12-18T14:11:38.023Z",
+      "playing": 10048,
+      "visits": 69245241,
+      "favorites": 516712,
+      "likes": 20740,
+      "dislikes": 1445,
       "likeRatio": 93.5,
       "peak": 18393,
       "peakAt": 1797093900,
@@ -44,7 +84,7 @@
         "lowUsd": 9805,
         "highUsd": 61281,
         "monthlyRobux": 6450606,
-        "avgPlaying": 6961,
+        "avgPlaying": 7002,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +105,6 @@
         }
       },
       "spark": [
-        8568,
-        8515,
         8540,
         8699,
         8947,
@@ -112,12 +150,21 @@
         7934,
         8364,
         8952,
-        9673
+        9673,
+        10068,
+        10048
       ],
       "url": "https://www.roblox.com/games/139648921332261",
-      "change1h": 13.7,
-      "change24h": 15.3,
+      "change1h": 3.9,
+      "change24h": 18,
       "updates": [
+        {
+          "ts": 1797603300,
+          "playing": 10048,
+          "before": 8782,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797546600,
           "playing": 5405,
@@ -180,13 +227,6 @@
           "before": 9653,
           "after": 7426,
           "pct": -23.1
-        },
-        {
-          "ts": 1797171300,
-          "playing": 16226,
-          "before": 14021,
-          "after": 16623,
-          "pct": 18.6
         }
       ]
     }
