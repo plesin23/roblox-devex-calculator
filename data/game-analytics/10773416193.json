@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773416193,
-  "checked_at": "2026-12-18T21:57:59Z",
+  "checked_at": "2026-12-18T22:57:15Z",
   "chart_entry": {
     "universe_id": 10773416193,
     "name": "Voxel Wars",
-    "playing": 25693,
+    "playing": 23906,
     "root_place_id": 78884249003161,
     "creator": "",
     "visits": null,
@@ -29,42 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-04e8f8614ba7986546667531826ab245/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-28T00:14:37.953Z",
-      "updated": "2026-12-18T21:49:53.007Z",
-      "playing": 25558,
-      "visits": 79712092,
-      "favorites": 267327,
-      "likes": 73251,
-      "dislikes": 15523,
+      "updated": "2026-12-18T22:49:08.617Z",
+      "playing": 23963,
+      "visits": 79801654,
+      "favorites": 267575,
+      "likes": 73336,
+      "dislikes": 15536,
       "likeRatio": 82.5,
       "peak": 42311,
       "peakAt": 1795883064,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 119310,
-        "lowUsd": 71586,
-        "highUsd": 190896,
-        "monthlyRobux": 31397367,
-        "avgPlaying": 30072,
+        "monthlyUsd": 120489,
+        "lowUsd": 72294,
+        "highUsd": 192783,
+        "monthlyRobux": 31707752,
+        "avgPlaying": 30277,
         "basis": "Top Earning chart",
-        "earningRank": 111,
+        "earningRank": 110,
         "tiers": {
           "low": {
-            "usd": 71586,
-            "robux": 18838420
+            "usd": 72294,
+            "robux": 19024651
           },
           "typical": {
-            "usd": 119310,
-            "robux": 31397367
+            "usd": 120489,
+            "robux": 31707752
           },
           "high": {
-            "usd": 190896,
-            "robux": 50235787
+            "usd": 192783,
+            "robux": 50732403
           }
         }
       },
       "spark": [
-        21870,
-        21502,
         20966,
         21543,
         23586,
@@ -110,12 +108,21 @@
         32658,
         31045,
         28727,
-        26422
+        26422,
+        24880,
+        23849
       ],
       "url": "https://www.roblox.com/games/78884249003161",
-      "change1h": -15,
-      "change24h": 13.8,
+      "change1h": -6.2,
+      "change24h": 11.7,
       "updates": [
+        {
+          "ts": 1797633000,
+          "playing": 24330,
+          "before": 29836,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797605100,
           "playing": 40795,
@@ -178,13 +185,6 @@
           "before": 21604,
           "after": 27681,
           "pct": 28.1
-        },
-        {
-          "ts": 1797254100,
-          "playing": 28728,
-          "before": 23961,
-          "after": 28795,
-          "pct": 20.2
         }
       ]
     }

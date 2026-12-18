@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778659040,
-  "checked_at": "2026-12-18T22:00:22Z",
+  "checked_at": "2026-12-18T22:59:36Z",
   "chart_entry": {
     "universe_id": 10778659040,
     "name": "Think Fast! Word Duel",
-    "playing": 7644,
+    "playing": 6420,
     "root_place_id": 73228667647696,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0117a413ce6592c77e6b4a302378f9ad/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 61
+    "rank_change": 1,
+    "rank": 60
   },
   "robloxGame": null,
   "secondary": {
@@ -29,44 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0117a413ce6592c77e6b4a302378f9ad/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-23T12:54:40.012Z",
-      "updated": "2026-12-18T11:57:47.924Z",
-      "playing": 7417,
-      "visits": 10049488,
-      "favorites": 24951,
-      "likes": 11636,
-      "dislikes": 1551,
-      "likeRatio": 88.2,
+      "updated": "2026-12-18T22:07:08.297Z",
+      "playing": 6322,
+      "visits": 10094928,
+      "favorites": 25037,
+      "likes": 11690,
+      "dislikes": 1552,
+      "likeRatio": 88.3,
       "peak": 11830,
       "peakAt": 1797190200,
       "trackedSince": 1796574600,
       "estRevenue": {
-        "monthlyUsd": 24456,
-        "lowUsd": 9783,
-        "highUsd": 61141,
-        "monthlyRobux": 6435908,
-        "avgPlaying": 6013,
+        "monthlyUsd": 24512,
+        "lowUsd": 9805,
+        "highUsd": 61281,
+        "monthlyRobux": 6450606,
+        "avgPlaying": 6072,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9783,
-            "robux": 2574363,
+            "usd": 9805,
+            "robux": 2580243,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24456,
-            "robux": 6435908,
+            "usd": 24512,
+            "robux": 6450606,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61141,
-            "robux": 16089770,
+            "usd": 61281,
+            "robux": 16126516,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        5508,
-        5209,
         5354,
         5779,
         5782,
@@ -112,12 +110,21 @@
         9132,
         8961,
         8528,
-        7897
+        7897,
+        6891,
+        6345
       ],
       "url": "https://www.roblox.com/games/73228667647696",
-      "change1h": -16.9,
-      "change24h": 30.2,
+      "change1h": -14.8,
+      "change24h": 17.3,
       "updates": [
+        {
+          "ts": 1797632100,
+          "playing": 6891,
+          "before": 8644,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797593400,
           "playing": 4527,
@@ -180,13 +187,6 @@
           "before": 2153,
           "after": 2941,
           "pct": 36.6
-        },
-        {
-          "ts": 1796599800,
-          "playing": 2238,
-          "before": null,
-          "after": 1995,
-          "pct": null
         }
       ]
     }
