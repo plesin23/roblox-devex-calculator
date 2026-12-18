@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10771959469,
-  "checked_at": "2026-12-18T22:57:50Z",
+  "checked_at": "2026-12-18T23:54:01Z",
   "chart_entry": {
     "universe_id": 10771959469,
     "name": "CALAMITY [EARLY ACCESS] ",
-    "playing": 17213,
+    "playing": 17082,
     "root_place_id": 113191753203169,
     "creator": "Sushi Deluxe Studios",
-    "visits": 1002863,
+    "visits": 1036242,
     "icon_url": "https://tr.rbxcdn.com/180DAY-25ea75807c343903855b79a089366e6d/150/150/Image/Png/noFilter",
-    "rank_change": 4,
-    "rank": 83
+    "rank_change": -4,
+    "rank": 87
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10771959469,
+    "rootPlaceId": 113191753203169,
+    "name": "CALAMITY [EARLY ACCESS] ",
+    "description": "John Calamity",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 819859458,
+      "name": "Sushi Deluxe Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 17066,
+    "visits": 1036443,
+    "maxPlayers": 15,
+    "created": "2026-10-19T18:37:19.488Z",
+    "updated": "2026-12-18T23:44:36.843Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "RPG",
+    "genre_l2": "Action RPG",
+    "untranslated_genre_l1": "rpg",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 13370,
+    "canonicalUrlPath": "/games/113191753203169/CALAMITY",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10771959469,
@@ -29,42 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-25ea75807c343903855b79a089366e6d/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2026-10-19T18:37:19.488Z",
-      "updated": "2026-12-18T18:46:12.86Z",
-      "playing": 17209,
-      "visits": 1004734,
-      "favorites": 13109,
-      "likes": 7316,
-      "dislikes": 533,
-      "likeRatio": 93.2,
-      "peak": 17214,
-      "peakAt": 1797633900,
+      "updated": "2026-12-18T23:44:36.843Z",
+      "playing": 17066,
+      "visits": 1037866,
+      "favorites": 13381,
+      "likes": 7490,
+      "dislikes": 551,
+      "likeRatio": 93.1,
+      "peak": 17218,
+      "peakAt": 1797636600,
       "trackedSince": 1797525900,
       "estRevenue": {
-        "monthlyUsd": 266474,
-        "lowUsd": 159884,
-        "highUsd": 426359,
-        "monthlyRobux": 70124767,
-        "avgPlaying": 10525,
+        "monthlyUsd": 261114,
+        "lowUsd": 156669,
+        "highUsd": 417783,
+        "monthlyRobux": 68714325,
+        "avgPlaying": 10736,
         "basis": "Top Earning chart",
-        "earningRank": 53,
+        "earningRank": 54,
         "tiers": {
           "low": {
-            "usd": 159884,
-            "robux": 42074860
+            "usd": 156669,
+            "robux": 41228595
           },
           "typical": {
-            "usd": 266474,
-            "robux": 70124767
+            "usd": 261114,
+            "robux": 68714325
           },
           "high": {
-            "usd": 426359,
-            "robux": 112199628
+            "usd": 417783,
+            "robux": 109942920
           }
         }
       },
       "spark": [
-        11920,
-        12241,
         12434,
         12723,
         13056,
@@ -110,12 +148,21 @@
         16344,
         16768,
         17066,
-        17214
+        17214,
+        17139,
+        17056
       ],
       "url": "https://www.roblox.com/games/113191753203169",
-      "change1h": 1.8,
-      "change24h": 45.7,
+      "change1h": -0.8,
+      "change24h": 38.3,
       "updates": [
+        {
+          "ts": 1797637500,
+          "playing": 17056,
+          "before": 16833,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797620400,
           "playing": 13470,

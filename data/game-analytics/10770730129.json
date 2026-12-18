@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10770730129,
-  "checked_at": "2026-12-18T22:56:23Z",
+  "checked_at": "2026-12-18T23:52:40Z",
   "chart_entry": {
     "universe_id": 10770730129,
     "name": "[❄️] Ragdoll Soccer",
-    "playing": 52115,
+    "playing": 49336,
     "root_place_id": 106931373443671,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-68f2388ba36bed2299bd4dd50e680f05/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 37
+    "rank_change": -1,
+    "rank": 38
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770730129,
+    "rootPlaceId": 106931373443671,
+    "name": "[❄️] Ragdoll Soccer",
+    "description": "Soccer physics engine\n\n- 4v4 quickplay\n- 8v8 pro servers with referees, yellow and red cards, offsides, VAR, extra time, and penalty kicks\n- 4v4 Clubs to climb your way to Division 1\n- 4v4 and 8v8 ranked mode to climb the leaderboards and become the best\n\nWe appreciate your patience while we work on improving our game as it's early in development!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 305006599,
+      "name": "Ragdoll Athletics",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 49342,
+    "visits": 199185559,
+    "maxPlayers": 8,
+    "created": "2026-10-13T22:05:15.803Z",
+    "updated": "2026-12-18T23:35:06.898Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Sports & Racing",
+    "genre_l2": "Sports",
+    "untranslated_genre_l1": "sports_and_racing",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 177708,
+    "canonicalUrlPath": "/games/106931373443671/Ragdoll-Soccer",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10770730129,
@@ -29,42 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-68f2388ba36bed2299bd4dd50e680f05/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-13T22:05:15.803Z",
-      "updated": "2026-12-18T22:45:58.927Z",
-      "playing": 52218,
-      "visits": 198870001,
-      "favorites": 177549,
-      "likes": 83939,
-      "dislikes": 22560,
+      "updated": "2026-12-18T23:35:06.898Z",
+      "playing": 49705,
+      "visits": 199191476,
+      "favorites": 177712,
+      "likes": 84030,
+      "dislikes": 22573,
       "likeRatio": 78.8,
       "peak": 81116,
       "peakAt": 1795374000,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 103064,
-        "lowUsd": 61839,
-        "highUsd": 164903,
-        "monthlyRobux": 27122184,
-        "avgPlaying": 40828,
+        "monthlyUsd": 102189,
+        "lowUsd": 61314,
+        "highUsd": 163503,
+        "monthlyRobux": 26891936,
+        "avgPlaying": 41105,
         "basis": "Top Earning chart",
-        "earningRank": 127,
+        "earningRank": 128,
         "tiers": {
           "low": {
-            "usd": 61839,
-            "robux": 16273310
+            "usd": 61314,
+            "robux": 16135162
           },
           "typical": {
-            "usd": 103064,
-            "robux": 27122184
+            "usd": 102189,
+            "robux": 26891936
           },
           "high": {
-            "usd": 164903,
-            "robux": 43395494
+            "usd": 163503,
+            "robux": 43027097
           }
         }
       },
       "spark": [
-        43078,
-        43131,
         45020,
         47081,
         47419,
@@ -110,18 +148,27 @@
         62929,
         60845,
         56950,
-        53195
+        53195,
+        50402,
+        49274
       ],
       "url": "https://www.roblox.com/games/106931373443671",
-      "change1h": -12.3,
-      "change24h": 22.4,
+      "change1h": -4.8,
+      "change24h": 12.6,
       "updates": [
+        {
+          "ts": 1797637500,
+          "playing": 49274,
+          "before": 57844,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797625800,
           "playing": 65071,
           "before": 62134,
-          "after": 59659,
-          "pct": -4
+          "after": 57844,
+          "pct": -6.9
         },
         {
           "ts": 1797614100,
@@ -178,13 +225,6 @@
           "before": 14775,
           "after": 20067,
           "pct": 35.8
-        },
-        {
-          "ts": 1797469200,
-          "playing": 44948,
-          "before": 41747,
-          "after": 40545,
-          "pct": -2.9
         }
       ]
     }

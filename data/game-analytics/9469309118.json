@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 9469309118,
-  "checked_at": "2026-12-18T22:56:50Z",
+  "checked_at": "2026-12-18T23:52:56Z",
   "chart_entry": {
     "universe_id": 9469309118,
     "name": "Build a Bakery 🥐",
-    "playing": 33642,
+    "playing": 34734,
     "root_place_id": 113450637321433,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-8b0bd41dca8d09c61fb9c4492abab8a6/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 60
+    "rank_change": -1,
+    "rank": 61
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 9469309118,
+    "rootPlaceId": 113450637321433,
+    "name": "Build a Bakery 🥐",
+    "description": "Cozy & Chill game, where you discover recipes, bake and build. \n\n[how to play] \n~ Buy ingredients at the stands \n~ Mix dough and batter in your Mixer \n~ Bake it in the Oven \n~ Stock your Display Case and serve customers \n~ Collect cash and upgrade your machines \n~ Discover new recipes and fill your Recipe Book \n~ Hire animal helpers to bake and sell for you \n~ Expand and decorate your bakery  \n\n👥 Visit your friends' bakeries and buy their treats!  \n\n👍 Click the notification bell to follow for updates!\n~ Made by Bertik, Olikus and Sameek ~",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 1044434315,
+      "name": "Baking Community",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 34888,
+    "visits": 43436499,
+    "maxPlayers": 6,
+    "created": "2025-12-30T20:13:47.783Z",
+    "updated": "2026-12-18T23:26:46.865Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Tycoon",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 1526835,
+    "canonicalUrlPath": "/games/113450637321433/Build-a-Bakery",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 9469309118,
@@ -29,10 +69,10 @@
       "icon": "https://tr.rbxcdn.com/180DAY-8b0bd41dca8d09c61fb9c4492abab8a6/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2025-12-30T20:13:47.783Z",
-      "updated": "2026-12-18T22:54:24.263Z",
-      "playing": 33677,
-      "visits": 43352396,
-      "favorites": 1524856,
+      "updated": "2026-12-18T23:26:46.865Z",
+      "playing": 34888,
+      "visits": 43438424,
+      "favorites": 1526849,
       "likes": 101802,
       "dislikes": 2083,
       "likeRatio": 98,
@@ -40,31 +80,29 @@
       "peakAt": 1797177600,
       "trackedSince": 1795661100,
       "estRevenue": {
-        "monthlyUsd": 196934,
-        "lowUsd": 118161,
-        "highUsd": 315095,
-        "monthlyRobux": 51824812,
-        "avgPlaying": 42443,
+        "monthlyUsd": 193921,
+        "lowUsd": 116353,
+        "highUsd": 310274,
+        "monthlyRobux": 51031869,
+        "avgPlaying": 42462,
         "basis": "Top Earning chart",
-        "earningRank": 70,
+        "earningRank": 71,
         "tiers": {
           "low": {
-            "usd": 118161,
-            "robux": 31094887
+            "usd": 116353,
+            "robux": 30619122
           },
           "typical": {
-            "usd": 196934,
-            "robux": 51824812
+            "usd": 193921,
+            "robux": 51031869
           },
           "high": {
-            "usd": 315095,
-            "robux": 82919699
+            "usd": 310274,
+            "robux": 81650991
           }
         }
       },
       "spark": [
-        33127,
-        33984,
         36801,
         38576,
         40431,
@@ -110,12 +148,21 @@
         35238,
         34895,
         34107,
-        33590
+        33590,
+        33636,
+        34477
       ],
       "url": "https://www.roblox.com/games/113450637321433",
-      "change1h": -2,
-      "change24h": 2.4,
+      "change1h": 3.6,
+      "change24h": -1.7,
       "updates": [
+        {
+          "ts": 1797634800,
+          "playing": 33625,
+          "before": 34996,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797591600,
           "playing": 39004,
@@ -178,13 +225,6 @@
           "before": 27450,
           "after": 25426,
           "pct": -7.4
-        },
-        {
-          "ts": 1796846400,
-          "playing": 25377,
-          "before": 28178,
-          "after": 23897,
-          "pct": -15.2
         }
       ]
     }

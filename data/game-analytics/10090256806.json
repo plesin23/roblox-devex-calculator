@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10090256806,
-  "checked_at": "2026-12-18T22:58:43Z",
+  "checked_at": "2026-12-18T23:54:46Z",
   "chart_entry": {
     "universe_id": 10090256806,
     "name": "TTK 🎄🎁 [NEW MAP]",
-    "playing": 3834,
+    "playing": 3569,
     "root_place_id": 120189115846709,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-b10794b3637a6290035f4b424df49412/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 73
+    "rank_change": -1,
+    "rank": 74
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10090256806,
+    "rootPlaceId": 120189115846709,
+    "name": "TTK 🎄🎁 [NEW MAP]",
+    "description": "CHRISTMAS PART ONE. MORE COMING.\n\nGo into Settings->Experimental for Bodycam(ish) mode\nPress P for Helmetcam Mode\nGo to Settings->Gameplay for Transparent Optics (Both eyes open)\nOtherwise the game is a fairly standard free-aiming controller.\n\nThis is the quickplay iteration of a game that ultimately will be intended for more intentional squad-based PvP and PvE/roomclearing. This FPS engine has been in the works for years starting with ARES VR.\n\n- 2027 plans:\n- War-scale modes\n- PvE\n- Stealth story mode\n- Ranked\n\nWeekly updates.\n\nThe Game Awards 2026 nominee for Best User Creation. First Roblox game to be TGA nominated ever!\nInnovation Awards 2026 winner for Innovation in Tech.\n\nhttps://devforum.roblox.com/t/ttk-our-very-early-tactical-fps/4664539\n\nControls\nFire: M1\nAim: M2\nCrouch: C\nLean left / right: Q / E\nSwap weapon: Number\n\nLEAD DEVS: PoptartNoahh, CanyonJack.\nBans/detection are randomly delayed\n\nPreviously TTK Testing. We're still testing many things!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 7358272,
+      "name": "Sable Digital",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 3573,
+    "visits": 95460284,
+    "maxPlayers": 12,
+    "created": "2026-04-27T03:09:10.77Z",
+    "updated": "2026-12-18T23:35:24.245Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 1002521,
+    "canonicalUrlPath": "/games/120189115846709/TTK",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10090256806,
@@ -29,44 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-b10794b3637a6290035f4b424df49412/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-04-27T03:09:10.77Z",
-      "updated": "2026-12-18T22:17:46.216Z",
-      "playing": 3881,
-      "visits": 95438221,
-      "favorites": 1002385,
-      "likes": 280654,
-      "dislikes": 29192,
+      "updated": "2026-12-18T23:35:24.245Z",
+      "playing": 3605,
+      "visits": 95461402,
+      "favorites": 1002523,
+      "likes": 280697,
+      "dislikes": 29200,
       "likeRatio": 90.6,
       "peak": 13062,
       "peakAt": 1796430074,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 3005,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 3064,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        3684,
-        3645,
         3663,
         3604,
         3655,
@@ -112,12 +150,21 @@
         4940,
         4836,
         4691,
-        4519
+        4519,
+        3808,
+        3706
       ],
       "url": "https://www.roblox.com/games/120189115846709",
-      "change1h": -14.4,
-      "change24h": 42.5,
+      "change1h": -7.1,
+      "change24h": 32.1,
       "updates": [
+        {
+          "ts": 1797637500,
+          "playing": 3706,
+          "before": 4359,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797618600,
           "playing": 3143,
@@ -180,13 +227,6 @@
           "before": 4211,
           "after": 3794,
           "pct": -9.9
-        },
-        {
-          "ts": 1796882400,
-          "playing": 2561,
-          "before": 2970,
-          "after": 2473,
-          "pct": -16.7
         }
       ]
     }

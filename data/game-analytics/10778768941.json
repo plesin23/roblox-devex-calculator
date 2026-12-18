@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10778768941,
-  "checked_at": "2026-12-18T22:58:13Z",
+  "checked_at": "2026-12-18T23:55:05Z",
   "chart_entry": {
     "universe_id": 10778768941,
     "name": "Destroy Planets for Powers!",
-    "playing": 15005,
+    "playing": 13315,
     "root_place_id": 77455314188256,
-    "creator": "",
-    "visits": null,
+    "creator": "Busted Bricks Studios",
+    "visits": 2102601,
     "icon_url": "https://tr.rbxcdn.com/180DAY-eb77590f4c4da7b42a93d5b1631c6778/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 35
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10778768941,
+    "rootPlaceId": 77455314188256,
+    "name": "Destroy Planets for Powers!",
+    "description": "Welcome to Destroy Planets for Powers! 🌍\n\nYou start with a punching bag and your bare fists. Can you get strong enough to punch an entire planet apart? 💥\n\n🥊 Train on punching bags to build Power\n🪨 Smash planets and collect Ore\n🚀 Upgrade your spaceship and get stronger punching bags\n🕳️ Unlock powers like Meteor Smash and Black Hole\n🌌 Rank up and explore new galaxies  \n\n👍 LIKE & FAVORITE FOR UPDATES!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 252738393,
+      "name": "Busted Bricks Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 13315,
+    "visits": 2102601,
+    "maxPlayers": 5,
+    "created": "2026-11-24T02:08:49.919Z",
+    "updated": "2026-12-18T23:35:14.63Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Incremental Simulator",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 13188,
+    "canonicalUrlPath": "/games/77455314188256/Destroy-Planets-for-Powers",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10778768941,
@@ -29,44 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-eb77590f4c4da7b42a93d5b1631c6778/150/150/Image/Png/noFilter",
       "maxPlayers": 5,
       "created": "2026-11-24T02:08:49.919Z",
-      "updated": "2026-12-18T14:18:16.755Z",
-      "playing": 15091,
-      "visits": 2067252,
-      "favorites": 12970,
-      "likes": 2144,
-      "dislikes": 354,
-      "likeRatio": 85.8,
-      "peak": 15091,
-      "peakAt": 1797634693,
+      "updated": "2026-12-18T23:35:14.63Z",
+      "playing": 12912,
+      "visits": 2104565,
+      "favorites": 13196,
+      "likes": 2195,
+      "dislikes": 359,
+      "likeRatio": 85.9,
+      "peak": 15574,
+      "peakAt": 1797635700,
       "trackedSince": 1797276600,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 9631,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 9748,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        13219,
-        11620,
         9075,
         7822,
         7224,
@@ -112,12 +150,21 @@
         13442,
         13573,
         13710,
-        14648
+        14648,
+        15574,
+        13835
       ],
       "url": "https://www.roblox.com/games/77455314188256",
-      "change1h": 9.8,
-      "change24h": 17.7,
+      "change1h": -14.4,
+      "change24h": 21.9,
       "updates": [
+        {
+          "ts": 1797636600,
+          "playing": 14947,
+          "before": 13931,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797604200,
           "playing": 12608,
@@ -180,13 +227,6 @@
           "before": 4524,
           "after": 3292,
           "pct": -27.2
-        },
-        {
-          "ts": 1797290100,
-          "playing": 8006,
-          "before": 6090,
-          "after": 4524,
-          "pct": -25.7
         }
       ]
     }

@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10780320827,
-  "checked_at": "2026-12-18T22:56:41Z",
+  "checked_at": "2026-12-18T23:52:58Z",
   "chart_entry": {
     "universe_id": 10780320827,
     "name": "[MULTIPLAYER] Ragdoll Prison",
-    "playing": 36181,
+    "playing": 33852,
     "root_place_id": 92528719214375,
-    "creator": "",
-    "visits": null,
+    "creator": "Ragdoll Prison Game",
+    "visits": 12743801,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ee351327b06e1ae20d0e0b26a13d5458/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 11
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10780320827,
+    "rootPlaceId": 92528719214375,
+    "name": "[MULTIPLAYER] Ragdoll Prison",
+    "description": "Ragdoll Prison is a single-player, physics-driven prison sandbox. Every punch lands on a wobbly ragdoll that reacts to where it was hit: inmates stagger, see stars, nurse a sore arm and hobble off to the infirmary.\n\nLive the daily routine on Irongate Island: roll call, meals, yard time, work shifts and lights-out. Make friends, hold grudges, join a gang and trade at the commissary. Step out of line and the guards come for you. The alarm rises, solitary waits, and the judge can add days to your sentence.\n\nServe your time... or find a way over the wall.\n\n- Ragdoll brawls with knockouts, bruises and slings\n- Inmates and guards who remember what you did\n- Court, solitary, riots and escape routes\n- Cartoon purple blood (adjustable or off in Settings)\n- PC and mobile controls",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 502476408,
+      "name": "Ragdoll Prison Game",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 33852,
+    "visits": 12743801,
+    "maxPlayers": 1,
+    "created": "2026-12-02T00:26:05.406Z",
+    "updated": "2026-12-18T21:13:36.248Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Physics Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 46224,
+    "canonicalUrlPath": "/games/92528719214375/Ragdoll-Prison",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10780320827,
@@ -30,43 +70,41 @@
       "maxPlayers": 1,
       "created": "2026-12-02T00:26:05.406Z",
       "updated": "2026-12-18T21:13:36.248Z",
-      "playing": 36349,
-      "visits": 12620735,
-      "favorites": 45799,
-      "likes": 10542,
-      "dislikes": 7046,
+      "playing": 33655,
+      "visits": 12747429,
+      "favorites": 46235,
+      "likes": 10639,
+      "dislikes": 7127,
       "likeRatio": 59.9,
       "peak": 37486,
       "peakAt": 1797622200,
       "trackedSince": 1797096600,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 26146,
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 26492,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9783,
+            "robux": 2574363,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24456,
+            "robux": 6435908,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61141,
+            "robux": 16089770,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        27302,
-        25791,
         22999,
         22741,
         22498,
@@ -112,18 +150,20 @@
         37097,
         35988,
         34916,
-        35625
+        35625,
+        36600,
+        34370
       ],
       "url": "https://www.roblox.com/games/92528719214375",
-      "change1h": 1.9,
-      "change24h": 37.1,
+      "change1h": -7.4,
+      "change24h": 37.5,
       "updates": [
         {
           "ts": 1797628500,
           "playing": 37097,
           "before": 36678,
-          "after": 35678,
-          "pct": -2.7
+          "after": 35734,
+          "pct": -2.6
         },
         {
           "ts": 1797610500,

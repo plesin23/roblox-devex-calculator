@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10779163602,
-  "checked_at": "2026-12-18T22:59:26Z",
+  "checked_at": "2026-12-18T23:55:29Z",
   "chart_entry": {
     "universe_id": 10779163602,
     "name": "[⚔️] LifeSteal PVP!",
-    "playing": 5632,
+    "playing": 5032,
     "root_place_id": 71223500468569,
-    "creator": "",
-    "visits": null,
+    "creator": "Kofi Games",
+    "visits": 5632896,
     "icon_url": "https://tr.rbxcdn.com/180DAY-e7c0186c2f9938c4053db7d3cab9aa2c/150/150/Image/Png/noFilter",
     "rank_change": 2,
-    "rank": 53
+    "rank": 51
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10779163602,
+    "rootPlaceId": 71223500468569,
+    "name": "[⚔️] LifeSteal PVP!",
+    "description": "⚔️ Welcome to Lifesteal PvP!\n\nHow to Play: \n⚔️ Kill other players and steal their hearts\n❤️ Collect more hearts and become stronger\n💰 Earn money and unlock better gear\n📚 Discover powerful custom enchantments\n🔑 Open crates and collect rare items\n✨ Unlock exclusive skins and customize your character\n🏆 Climb the leaderboards and become the best!\n\n🎮 Play on PC, mobile, or tablet!\n\nThis is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 118486652,
+      "name": "Kofi Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 5032,
+    "visits": 5632896,
+    "maxPlayers": 25,
+    "created": "2026-11-26T13:27:24.614Z",
+    "updated": "2026-12-18T23:41:21.565Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 16905,
+    "canonicalUrlPath": "/games/71223500468569/LifeSteal-PVP",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10779163602,
@@ -29,42 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-e7c0186c2f9938c4053db7d3cab9aa2c/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-26T13:27:24.614Z",
-      "updated": "2026-12-18T18:32:44.385Z",
-      "playing": 5563,
-      "visits": 5612395,
-      "favorites": 16845,
-      "likes": 11135,
-      "dislikes": 3382,
-      "likeRatio": 76.7,
+      "updated": "2026-12-18T23:41:21.565Z",
+      "playing": 5063,
+      "visits": 5633828,
+      "favorites": 16910,
+      "likes": 11202,
+      "dislikes": 3393,
+      "likeRatio": 76.8,
       "peak": 12661,
       "peakAt": 1797615000,
       "trackedSince": 1796583739,
       "estRevenue": {
-        "monthlyUsd": 69702,
-        "lowUsd": 41821,
-        "highUsd": 111523,
-        "monthlyRobux": 18342634,
-        "avgPlaying": 5965,
+        "monthlyUsd": 69288,
+        "lowUsd": 41573,
+        "highUsd": 110861,
+        "monthlyRobux": 18233707,
+        "avgPlaying": 6022,
         "basis": "Top Earning chart",
-        "earningRank": 182,
+        "earningRank": 183,
         "tiers": {
           "low": {
-            "usd": 41821,
-            "robux": 11005581
+            "usd": 41573,
+            "robux": 10940224
           },
           "typical": {
-            "usd": 69702,
-            "robux": 18342634
+            "usd": 69288,
+            "robux": 18233707
           },
           "high": {
-            "usd": 111523,
-            "robux": 29348215
+            "usd": 110861,
+            "robux": 29173931
           }
         }
       },
       "spark": [
-        3580,
-        3410,
         3381,
         3481,
         3568,
@@ -110,12 +148,21 @@
         7676,
         6864,
         6339,
-        5797
+        5797,
+        5284,
+        5031
       ],
       "url": "https://www.roblox.com/games/71223500468569",
-      "change1h": -14.6,
-      "change24h": 50.9,
+      "change1h": -9,
+      "change24h": 49.4,
       "updates": [
+        {
+          "ts": 1797637500,
+          "playing": 5031,
+          "before": 6541,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797613200,
           "playing": 10217,
@@ -178,13 +225,6 @@
           "before": 4200,
           "after": 3682,
           "pct": -12.3
-        },
-        {
-          "ts": 1797009300,
-          "playing": 10292,
-          "before": 9427,
-          "after": 7803,
-          "pct": -17.2
         }
       ]
     }
