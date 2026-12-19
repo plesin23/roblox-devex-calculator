@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 66654135,
-  "checked_at": "2026-12-19T15:54:06Z",
+  "checked_at": "2026-12-19T16:57:26Z",
   "chart_entry": {
     "universe_id": 66654135,
     "name": "Murder Mystery 2",
-    "playing": 432482,
+    "playing": 462832,
     "root_place_id": 142823291,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2014-01-18T10:07:51.557Z",
       "updated": "2026-12-19T04:33:36.223Z",
-      "playing": 434189,
-      "visits": 32912948167,
-      "favorites": 25171916,
-      "likes": 11076555,
-      "dislikes": 1124887,
+      "playing": 462367,
+      "visits": 32915006769,
+      "favorites": 25172748,
+      "likes": 11076880,
+      "dislikes": 1124953,
       "likeRatio": 90.8,
       "peak": 670138,
       "peakAt": 1797634800,
@@ -44,7 +44,7 @@
         "lowUsd": 487628,
         "highUsd": 1300342,
         "monthlyRobux": 213872103,
-        "avgPlaying": 381066,
+        "avgPlaying": 392423,
         "basis": "Top Earning chart",
         "earningRank": 19,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        233452,
-        239574,
         243270,
         252133,
         263155,
@@ -110,11 +108,13 @@
         347067,
         387008,
         407600,
-        430205
+        430205,
+        450123,
+        460330
       ],
       "url": "https://www.roblox.com/games/142823291",
-      "change1h": 8.8,
-      "change24h": 88.4,
+      "change1h": 4.8,
+      "change24h": 91.3,
       "updates": [
         {
           "ts": 1797655500,
@@ -169,27 +169,6 @@
     }
   },
   "passes": [
-    {
-      "id": 2036403000,
-      "productId": 3719028433,
-      "name": "BUNDLE: Mortal",
-      "isForSale": true,
-      "price": 3399,
-      "userBasePriceInRobux": 3399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 1848960,
-        "name": "Nikilis",
-        "deprecatedId": 1848960
-      },
-      "displayName": "BUNDLE: Mortal",
-      "displayDescription": "=== Available for a LIMITED TIME! ===\r\n+ Exclusive GODLY knife!\r\n+ Exclusive GODLY effect!\r\n+ Exclusive GODLY gun!\r\n[ WARNING: Do not delete the game-pass. You can purchase a second copy of the knife in the in-game shop. ]",
-      "displayIconImageAssetId": 75603555445983,
-      "created": "2026-10-16T19:19:39.712Z",
-      "updated": "2026-10-18T18:59:56.675Z"
-    },
     {
       "id": 429957,
       "productId": 82889166,
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 133374080108211,
       "created": "2026-12-16T23:43:36.129Z",
       "updated": "2026-12-18T20:01:18.812Z"
+    },
+    {
+      "id": 2036403000,
+      "productId": 3719028433,
+      "name": "BUNDLE: Mortal",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 1848960,
+        "name": "Nikilis",
+        "deprecatedId": 1848960
+      },
+      "displayName": "BUNDLE: Mortal",
+      "displayDescription": "=== Available for a LIMITED TIME! ===\r\n+ Exclusive GODLY knife!\r\n+ Exclusive GODLY effect!\r\n+ Exclusive GODLY gun!\r\n[ WARNING: Do not delete the game-pass. You can purchase a second copy of the knife in the in-game shop. ]",
+      "displayIconImageAssetId": 75603555445983,
+      "created": "2026-10-16T19:19:39.712Z",
+      "updated": "2026-12-19T16:04:47.158Z"
     },
     {
       "id": 1927110322,
@@ -1728,27 +1728,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2036403000,
-        "productId": 3719028433,
-        "name": "BUNDLE: Mortal",
-        "isForSale": true,
-        "price": 3399,
-        "userBasePriceInRobux": 3399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 1848960,
-          "name": "Nikilis",
-          "deprecatedId": 1848960
-        },
-        "displayName": "BUNDLE: Mortal",
-        "displayDescription": "=== Available for a LIMITED TIME! ===\r\n+ Exclusive GODLY knife!\r\n+ Exclusive GODLY effect!\r\n+ Exclusive GODLY gun!\r\n[ WARNING: Do not delete the game-pass. You can purchase a second copy of the knife in the in-game shop. ]",
-        "displayIconImageAssetId": 75603555445983,
-        "created": "2026-10-16T19:19:39.712Z",
-        "updated": "2026-10-18T18:59:56.675Z"
-      },
-      {
         "id": 429957,
         "productId": 82889166,
         "name": "Elite",
@@ -1810,6 +1789,27 @@
         "displayIconImageAssetId": 133374080108211,
         "created": "2026-12-16T23:43:36.129Z",
         "updated": "2026-12-18T20:01:18.812Z"
+      },
+      {
+        "id": 2036403000,
+        "productId": 3719028433,
+        "name": "BUNDLE: Mortal",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 1848960,
+          "name": "Nikilis",
+          "deprecatedId": 1848960
+        },
+        "displayName": "BUNDLE: Mortal",
+        "displayDescription": "=== Available for a LIMITED TIME! ===\r\n+ Exclusive GODLY knife!\r\n+ Exclusive GODLY effect!\r\n+ Exclusive GODLY gun!\r\n[ WARNING: Do not delete the game-pass. You can purchase a second copy of the knife in the in-game shop. ]",
+        "displayIconImageAssetId": 75603555445983,
+        "created": "2026-10-16T19:19:39.712Z",
+        "updated": "2026-12-19T16:04:47.158Z"
       },
       {
         "id": 1927110322,
