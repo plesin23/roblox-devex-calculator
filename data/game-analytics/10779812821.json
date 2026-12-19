@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10779812821,
-  "checked_at": "2026-12-19T22:54:18Z",
+  "checked_at": "2026-12-19T23:50:56Z",
   "chart_entry": {
     "universe_id": 10779812821,
     "name": "Feed a Million People [BETA]",
-    "playing": 11506,
+    "playing": 11407,
     "root_place_id": 102015885395477,
-    "creator": "",
-    "visits": null,
+    "creator": "Carousel Games",
+    "visits": 3325594,
     "icon_url": "https://tr.rbxcdn.com/180DAY-e25c07a6032f19c17f13286dc717ef40/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 34
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10779812821,
+    "rootPlaceId": 102015885395477,
+    "name": "Feed a Million People [BETA]",
+    "description": "The world has collapsed, and 1,000,000 survivors are counting on YOU!\n\n🍲 Cook meals, stir your ingredients, and feed hungry survivors!\n💰 Upgrade your kitchen and serve more people!\n🔫 Defend your base against dangerous enemies at night!\n🏚️ Start with a tiny kitchen and build humanity's last hope.\n\nCan you feed 1,000,000 people?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 33887184,
+      "name": "Carousel Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 11407,
+    "visits": 3325594,
+    "maxPlayers": 16,
+    "created": "2026-11-29T15:49:17.692Z",
+    "updated": "2026-12-19T23:38:12.154Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Incremental Simulator",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 45694,
+    "canonicalUrlPath": "/games/102015885395477/Feed-a-Million-People",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10779812821,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-e25c07a6032f19c17f13286dc717ef40/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-29T15:49:17.692Z",
-      "updated": "2026-12-19T20:04:45.157Z",
-      "playing": 11536,
-      "visits": 3297053,
-      "favorites": 45158,
-      "likes": 18395,
-      "dislikes": 1074,
+      "updated": "2026-12-19T23:38:12.154Z",
+      "playing": 11254,
+      "visits": 3326992,
+      "favorites": 45709,
+      "likes": 18571,
+      "dislikes": 1080,
       "likeRatio": 94.5,
       "peak": 17563,
       "peakAt": 1797606000,
@@ -44,7 +84,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 13295,
+        "avgPlaying": 13261,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +105,6 @@
         }
       },
       "spark": [
-        12841,
-        12440,
         11088,
         10768,
         10508,
@@ -112,12 +150,21 @@
         12143,
         11769,
         11550,
-        11577
+        11577,
+        11696,
+        11459
       ],
       "url": "https://www.roblox.com/games/102015885395477",
-      "change1h": -0.8,
-      "change24h": -10.7,
+      "change1h": -2.8,
+      "change24h": -9.5,
       "updates": [
+        {
+          "ts": 1797722100,
+          "playing": 11696,
+          "before": 12155,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797705000,
           "playing": 14648,
@@ -180,13 +227,6 @@
           "before": 11594,
           "after": 10160,
           "pct": -12.4
-        },
-        {
-          "ts": 1797467400,
-          "playing": 6368,
-          "before": 7468,
-          "after": 6334,
-          "pct": -15.2
         }
       ]
     }
@@ -197,8 +237,8 @@
       "productId": 3737596024,
       "name": "Rocket Launcher",
       "isForSale": true,
-      "price": 179,
-      "userBasePriceInRobux": 179,
+      "price": 249,
+      "userBasePriceInRobux": 249,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -211,7 +251,7 @@
       "displayDescription": "An RPG-7 for the watch towers. Press Q (Y on a controller) to swap to it: one rocket, a big blast that takes out a whole crowd of zombies, then a reload.",
       "displayIconImageAssetId": 122019121746295,
       "created": "2026-11-29T17:07:23.912Z",
-      "updated": "2026-12-13T14:34:38.793Z"
+      "updated": "2026-12-19T23:20:51.816Z"
     },
     {
       "id": 2102077485,
@@ -285,8 +325,8 @@
         "productId": 3737596024,
         "name": "Rocket Launcher",
         "isForSale": true,
-        "price": 179,
-        "userBasePriceInRobux": 179,
+        "price": 249,
+        "userBasePriceInRobux": 249,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -299,7 +339,7 @@
         "displayDescription": "An RPG-7 for the watch towers. Press Q (Y on a controller) to swap to it: one rocket, a big blast that takes out a whole crowd of zombies, then a reload.",
         "displayIconImageAssetId": 122019121746295,
         "created": "2026-11-29T17:07:23.912Z",
-        "updated": "2026-12-13T14:34:38.793Z"
+        "updated": "2026-12-19T23:20:51.816Z"
       },
       {
         "id": 2102077485,
