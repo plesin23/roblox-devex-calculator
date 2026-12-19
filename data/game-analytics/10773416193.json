@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10773416193,
-  "checked_at": "2026-12-19T13:57:30Z",
+  "checked_at": "2026-12-19T14:55:18Z",
   "chart_entry": {
     "universe_id": 10773416193,
     "name": "Voxel Wars",
-    "playing": 42651,
+    "playing": 41781,
     "root_place_id": 78884249003161,
     "creator": "Voxel Front",
-    "visits": 81689811,
+    "visits": 81851023,
     "icon_url": "https://tr.rbxcdn.com/180DAY-04e8f8614ba7986546667531826ab245/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 18
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 42611,
-    "visits": 81689811,
+    "playing": 41781,
+    "visits": 81851023,
     "maxPlayers": 30,
     "created": "2026-10-28T00:14:37.953Z",
-    "updated": "2026-12-19T11:16:18.114Z",
+    "updated": "2026-12-19T14:38:02.594Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "shooter",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 271639,
+    "favoritedCount": 271984,
     "canonicalUrlPath": "/games/78884249003161/Voxel-Wars",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,22 +69,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-04e8f8614ba7986546667531826ab245/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-28T00:14:37.953Z",
-      "updated": "2026-12-19T11:16:18.114Z",
-      "playing": 42680,
-      "visits": 81694350,
-      "favorites": 271647,
-      "likes": 74521,
-      "dislikes": 15759,
+      "updated": "2026-12-19T14:38:02.594Z",
+      "playing": 41781,
+      "visits": 81855017,
+      "favorites": 271989,
+      "likes": 74611,
+      "dislikes": 15781,
       "likeRatio": 82.5,
-      "peak": 42680,
-      "peakAt": 1797688650,
+      "peak": 42727,
+      "peakAt": 1797688800,
       "trackedSince": 1795177980,
       "estRevenue": {
         "monthlyUsd": 119310,
         "lowUsd": 71586,
         "highUsd": 190896,
         "monthlyRobux": 31397367,
-        "avgPlaying": 33392,
+        "avgPlaying": 33484,
         "basis": "Top Earning chart",
         "earningRank": 111,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        40108,
-        40795,
         39536,
         39340,
         38947,
@@ -150,18 +148,27 @@
         39099,
         40529,
         41374,
-        42370
+        42370,
+        42508,
+        42180
       ],
       "url": "https://www.roblox.com/games/78884249003161",
-      "change1h": 3.1,
-      "change24h": 6.6,
+      "change1h": -2.1,
+      "change24h": 3.8,
       "updates": [
+        {
+          "ts": 1797691500,
+          "playing": 42180,
+          "before": 40911,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797679800,
           "playing": 36247,
           "before": 34117,
-          "after": 40471,
-          "pct": 18.6
+          "after": 40911,
+          "pct": 19.9
         },
         {
           "ts": 1797668100,
@@ -218,13 +225,6 @@
           "before": 23683,
           "after": 25596,
           "pct": 8.1
-        },
-        {
-          "ts": 1797456600,
-          "playing": 21649,
-          "before": 27767,
-          "after": 20911,
-          "pct": -24.7
         }
       ]
     }
