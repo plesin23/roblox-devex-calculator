@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10776754936,
-  "checked_at": "2026-12-19T01:31:29Z",
+  "checked_at": "2026-12-19T03:07:00Z",
   "chart_entry": {
     "universe_id": 10776754936,
     "name": "There is an Exit [MAZE 2]",
-    "playing": 2471,
+    "playing": 2566,
     "root_place_id": 77279272891983,
     "creator": "",
     "visits": null,
@@ -29,45 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6f43f779a14e5c297ddcc906e8888319/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-14T23:49:37.414Z",
-      "updated": "2026-12-18T17:52:10.619Z",
-      "playing": 2493,
-      "visits": 2703271,
-      "favorites": 34708,
-      "likes": 3755,
-      "dislikes": 1441,
-      "likeRatio": 72.3,
+      "updated": "2026-12-19T01:36:28.799Z",
+      "playing": 2511,
+      "visits": 2730836,
+      "favorites": 35007,
+      "likes": 3779,
+      "dislikes": 1443,
+      "likeRatio": 72.4,
       "peak": 3681,
       "peakAt": 1797621555,
       "trackedSince": 1796805000,
       "estRevenue": {
-        "monthlyUsd": 24203,
-        "lowUsd": 9681,
-        "highUsd": 60507,
-        "monthlyRobux": 6369114,
-        "avgPlaying": 2631,
+        "monthlyUsd": 24166,
+        "lowUsd": 9666,
+        "highUsd": 60414,
+        "monthlyRobux": 6359357,
+        "avgPlaying": 2627,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9681,
-            "robux": 2547646,
+            "usd": 9666,
+            "robux": 2543743,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24203,
-            "robux": 6369114,
+            "usd": 24166,
+            "robux": 6359357,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60507,
-            "robux": 15922784,
+            "usd": 60414,
+            "robux": 15898393,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2997,
-        2749,
-        2837,
         2627,
         2564,
         2474,
@@ -112,12 +109,22 @@
         2827,
         2508,
         2585,
-        2493
+        2493,
+        2681,
+        2562,
+        2617
       ],
       "url": "https://www.roblox.com/games/77279272891983",
-      "change1h": -0.6,
+      "change1h": -6.3,
       "change24h": null,
       "updates": [
+        {
+          "ts": 1797644700,
+          "playing": 2640,
+          "before": 2742,
+          "after": 2635,
+          "pct": -3.9
+        },
         {
           "ts": 1797615000,
           "playing": 3599,
@@ -180,13 +187,6 @@
           "before": 1822,
           "after": 2413,
           "pct": 32.4
-        },
-        {
-          "ts": 1797205500,
-          "playing": 1942,
-          "before": 1935,
-          "after": 1904,
-          "pct": -1.6
         }
       ]
     }
