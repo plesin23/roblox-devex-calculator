@@ -1,24 +1,64 @@
 {
   "schema_version": 1,
   "universe_id": 3317771874,
-  "checked_at": "2026-12-19T16:57:53Z",
+  "checked_at": "2026-12-19T17:50:45Z",
   "chart_entry": {
     "universe_id": 3317771874,
-    "name": "🎄 [RNG] Pet Simulator 99! 🎲",
-    "playing": 97149,
+    "name": "🎅 [SANTA] Pet Simulator 99! 🎁",
+    "playing": 109651,
     "root_place_id": 8737899170,
-    "creator": "",
-    "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-181b4bd2af056c54760b5205740f8bb3/150/150/Image/Png/noFilter",
+    "creator": "BIG Games Pets",
+    "visits": 2812718216,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-06d510592a4c164ca7b10b028ef4532d/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 69
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 3317771874,
+    "rootPlaceId": 8737899170,
+    "name": "🎅 [SANTA] Pet Simulator 99! 🎁",
+    "description": "Create an army of the coolest pets! They will help you get RICH!\n\n✨ Currently 3,000+ pets to collect! 🐾\n\n🧡 Thanks for playing!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 3959677,
+      "name": "BIG Games Pets",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 109229,
+    "visits": 2812718216,
+    "maxPlayers": 10,
+    "created": "2022-02-05T13:30:02.357Z",
+    "updated": "2026-12-19T17:21:16.842Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Incremental Simulator",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 2264292,
+    "canonicalUrlPath": "/games/8737899170/Pet-Simulator-99",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 3317771874,
       "placeId": 8737899170,
-      "name": "🎄 [RNG] Pet Simulator 99! 🎲",
+      "name": "🎅 [SANTA] Pet Simulator 99! 🎁",
       "creator": {
         "id": 3959677,
         "name": "BIG Games Pets",
@@ -26,13 +66,13 @@
         "verified": true
       },
       "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-181b4bd2af056c54760b5205740f8bb3/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-06d510592a4c164ca7b10b028ef4532d/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2022-02-05T13:30:02.357Z",
-      "updated": "2026-12-17T04:22:26.842Z",
-      "playing": 98824,
-      "visits": 2812350933,
-      "favorites": 2264155,
+      "updated": "2026-12-19T17:21:16.842Z",
+      "playing": 109229,
+      "visits": 2812721188,
+      "favorites": 2264292,
       "likes": 3092366,
       "dislikes": 172050,
       "likeRatio": 94.7,
@@ -44,7 +84,7 @@
         "lowUsd": 979702,
         "highUsd": 2612540,
         "monthlyRobux": 429694014,
-        "avgPlaying": 62712,
+        "avgPlaying": 64358,
         "basis": "Top Earning chart",
         "earningRank": 10,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        65919,
-        65618,
         64894,
         64090,
         63399,
@@ -110,12 +148,21 @@
         68793,
         71017,
         76432,
-        85138
+        85138,
+        116191,
+        110297
       ],
       "url": "https://www.roblox.com/games/8737899170",
-      "change1h": 34.5,
-      "change24h": 49.2,
+      "change1h": 28.3,
+      "change24h": 66.5,
       "updates": [
+        {
+          "ts": 1797700500,
+          "playing": 116191,
+          "before": 76873,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797481800,
           "playing": 56351,
@@ -178,13 +225,6 @@
           "before": 113800,
           "after": 102271,
           "pct": -10.1
-        },
-        {
-          "ts": 1796867100,
-          "playing": 205487,
-          "before": 219285,
-          "after": 194110,
-          "pct": -11.5
         }
       ]
     }

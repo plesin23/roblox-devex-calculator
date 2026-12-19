@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10770730129,
-  "checked_at": "2026-12-19T16:58:14Z",
+  "checked_at": "2026-12-19T17:51:07Z",
   "chart_entry": {
     "universe_id": 10770730129,
     "name": "[❄️] Ragdoll Soccer",
-    "playing": 62283,
+    "playing": 65788,
     "root_place_id": 106931373443671,
-    "creator": "",
-    "visits": null,
+    "creator": "Ragdoll Athletics",
+    "visits": 204333536,
     "icon_url": "https://tr.rbxcdn.com/180DAY-68f2388ba36bed2299bd4dd50e680f05/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 38
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770730129,
+    "rootPlaceId": 106931373443671,
+    "name": "[❄️] Ragdoll Soccer",
+    "description": "Soccer physics engine\n\n- 4v4 quickplay\n- 8v8 pro servers with referees, yellow and red cards, offsides, VAR, extra time, and penalty kicks\n- 4v4 Clubs to climb your way to Division 1\n- 4v4 and 8v8 ranked mode to climb the leaderboards and become the best\n\nWe appreciate your patience while we work on improving our game as it's early in development!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 305006599,
+      "name": "Ragdoll Athletics",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 65788,
+    "visits": 204334197,
+    "maxPlayers": 8,
+    "created": "2026-10-13T22:05:15.803Z",
+    "updated": "2026-12-19T17:46:11.219Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Sports & Racing",
+    "genre_l2": "Sports",
+    "untranslated_genre_l1": "sports_and_racing",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 180851,
+    "canonicalUrlPath": "/games/106931373443671/Ragdoll-Soccer",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10770730129,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-68f2388ba36bed2299bd4dd50e680f05/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-13T22:05:15.803Z",
-      "updated": "2026-12-19T08:07:46.753Z",
-      "playing": 62542,
-      "visits": 203926390,
-      "favorites": 180578,
-      "likes": 85290,
-      "dislikes": 22910,
+      "updated": "2026-12-19T17:46:11.219Z",
+      "playing": 65788,
+      "visits": 204338574,
+      "favorites": 180854,
+      "likes": 85397,
+      "dislikes": 22927,
       "likeRatio": 78.8,
       "peak": 81116,
       "peakAt": 1795374000,
@@ -44,7 +84,7 @@
         "lowUsd": 61314,
         "highUsd": 163503,
         "monthlyRobux": 26891936,
-        "avgPlaying": 46533,
+        "avgPlaying": 46715,
         "basis": "Top Earning chart",
         "earningRank": 128,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        57318,
-        58048,
         59001,
         59574,
         65881,
@@ -110,12 +148,21 @@
         52295,
         55131,
         59448,
-        61640
+        61640,
+        64348,
+        65491
       ],
       "url": "https://www.roblox.com/games/106931373443671",
-      "change1h": 7.4,
-      "change24h": 12.1,
+      "change1h": 6.7,
+      "change24h": 13.3,
       "updates": [
+        {
+          "ts": 1797701400,
+          "playing": 65411,
+          "before": 57604,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797663600,
           "playing": 24737,
@@ -178,13 +225,6 @@
           "before": 53447,
           "after": 49023,
           "pct": -8.3
-        },
-        {
-          "ts": 1797524100,
-          "playing": 46162,
-          "before": 38225,
-          "after": 53447,
-          "pct": 39.8
         }
       ]
     }
