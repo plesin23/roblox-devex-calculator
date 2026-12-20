@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 4777817887,
-  "checked_at": "2026-12-20T22:06:27Z",
+  "checked_at": "2026-12-20T23:05:52Z",
   "chart_entry": {
     "universe_id": 4777817887,
     "name": "Blade Ball",
-    "playing": 16448,
+    "playing": 15172,
     "root_place_id": 13772394625,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 47
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 4777817887,
+    "rootPlaceId": 13772394625,
+    "name": "Blade Ball",
+    "description": "⚡  In this game of focus, timing, and strategy, your skill is tested as a deflectable homing ball hunts players with increasing speed. But there's more than what meets the eye.\n\n🔥  Gain new abilities and upgrade them to compliment your playstyle. Rise through the ranks by mastering your skill, and stand out with a variety of iconic weapon skins and finisher effects.\n\n🏆 Shoot for the leaderboard or play casually! The choice is yours.\n \nCONTROLS:\nBLOCK - F/R1/Tap Screen/Tap UI Button/Left Click\nABILITY - Q/ButtonX/Tap UI Button/Right Click\nSHIFTLOCK - Shift/Button-Y/Tap UI Button\nEMOTE - R/L1/Tap UI Button\n\ntags: minigame, battle game, pvp, multiplayer, abilities, dodgeball, sports, mobile, console, xbox, pc",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 12836673,
+      "name": "Wiggity.",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "Ninja"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 15082,
+    "visits": 6602732454,
+    "maxPlayers": 16,
+    "created": "2023-06-17T00:05:26.103Z",
+    "updated": "2026-12-20T22:49:16.883Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "Fighting",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": false,
+    "isFavoritedByUser": false,
+    "favoritedCount": 13237062,
+    "canonicalUrlPath": "/games/13772394625/Blade-Ball",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 4777817887,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-446a53a9922d72b6bf0b700ec858bc17/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2023-06-17T00:05:26.103Z",
-      "updated": "2026-12-20T11:28:41.2Z",
-      "playing": 16421,
-      "visits": 6602664257,
-      "favorites": 13237006,
-      "likes": 8554447,
-      "dislikes": 600043,
+      "updated": "2026-12-20T22:49:16.883Z",
+      "playing": 15074,
+      "visits": 6602735199,
+      "favorites": 13237065,
+      "likes": 8554497,
+      "dislikes": 600049,
       "likeRatio": 93.4,
       "peak": 26988,
       "peakAt": 1797105600,
@@ -44,7 +84,7 @@
         "lowUsd": 437363,
         "highUsd": 1166301,
         "monthlyRobux": 191825761,
-        "avgPlaying": 17588,
+        "avgPlaying": 17551,
         "basis": "Top Earning chart",
         "earningRank": 21,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        16832,
-        16023,
         15540,
         15530,
         15876,
@@ -110,12 +148,21 @@
         18920,
         18290,
         17467,
-        16688
+        16688,
+        15884,
+        15196
       ],
       "url": "https://www.roblox.com/games/13772394625",
-      "change1h": -10.2,
-      "change24h": -7.3,
+      "change1h": -9.7,
+      "change24h": -5.9,
       "updates": [
+        {
+          "ts": 1797807600,
+          "playing": 15196,
+          "before": 17606,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797766200,
           "playing": 18445,
@@ -178,13 +225,6 @@
           "before": 18480,
           "after": 15601,
           "pct": -15.6
-        },
-        {
-          "ts": 1796490900,
-          "playing": 25821,
-          "before": 21733,
-          "after": 24128,
-          "pct": 11
         }
       ]
     }
