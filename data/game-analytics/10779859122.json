@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10779859122,
-  "checked_at": "2026-12-20T18:05:10Z",
+  "checked_at": "2026-12-20T19:10:24Z",
   "chart_entry": {
     "universe_id": 10779859122,
     "name": "Thrift Off!",
-    "playing": 77134,
+    "playing": 85126,
     "root_place_id": 111608858745844,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-34b487725100fee75319d16372b3487a/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 26
+    "rank_change": 8,
+    "rank": 18
   },
   "robloxGame": null,
   "secondary": {
@@ -30,21 +30,21 @@
       "maxPlayers": 12,
       "created": "2026-11-29T19:39:37.849Z",
       "updated": "2026-12-20T16:19:17.063Z",
-      "playing": 77617,
-      "visits": 6340796,
-      "favorites": 83952,
-      "likes": 16985,
-      "dislikes": 1081,
+      "playing": 84884,
+      "visits": 6618868,
+      "favorites": 86061,
+      "likes": 17470,
+      "dislikes": 1120,
       "likeRatio": 94,
-      "peak": 77617,
-      "peakAt": 1797789910,
+      "peak": 84884,
+      "peakAt": 1797793824,
       "trackedSince": 1797543900,
       "estRevenue": {
         "monthlyUsd": 41386,
         "lowUsd": 24831,
         "highUsd": 66217,
         "monthlyRobux": 10890950,
-        "avgPlaying": 54078,
+        "avgPlaying": 55474,
         "basis": "Top Earning chart",
         "earningRank": 294,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        52184,
-        55346,
         56854,
         57892,
         58455,
@@ -110,11 +108,13 @@
         71762,
         73613,
         74305,
-        76149
+        76149,
+        80127,
+        84409
       ],
       "url": "https://www.roblox.com/games/111608858745844",
-      "change1h": 5.4,
-      "change24h": 52.3,
+      "change1h": 7.9,
+      "change24h": 51,
       "updates": [
         {
           "ts": 1797773400,
@@ -170,27 +170,6 @@
   },
   "passes": [
     {
-      "id": 2108275120,
-      "productId": 3739673351,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 783933330,
-        "name": "Thrift Alchemy",
-        "deprecatedId": 12119479985
-      },
-      "displayName": "VIP",
-      "displayDescription": "A gold VIP rail of pieces nobody else can find, new every restock, +250 cash a day, the VIP Edit, a VIP tag and VIP backgrounds.",
-      "displayIconImageAssetId": 80625699597679,
-      "created": "2026-12-04T18:53:09.615Z",
-      "updated": "2026-12-10T13:41:27.263Z"
-    },
-    {
       "id": 2107921282,
       "productId": 3739673360,
       "name": "Lucky Thrifter",
@@ -210,6 +189,27 @@
       "displayIconImageAssetId": 88463363746217,
       "created": "2026-12-04T18:53:10.948Z",
       "updated": "2026-12-10T19:06:03.722Z"
+    },
+    {
+      "id": 2108275120,
+      "productId": 3739673351,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 783933330,
+        "name": "Thrift Alchemy",
+        "deprecatedId": 12119479985
+      },
+      "displayName": "VIP",
+      "displayDescription": "A gold VIP rail of pieces nobody else can find, new every restock, +250 cash a day, the VIP Edit, a VIP tag and VIP backgrounds.",
+      "displayIconImageAssetId": 80625699597679,
+      "created": "2026-12-04T18:53:09.615Z",
+      "updated": "2026-12-10T13:41:27.263Z"
     },
     {
       "id": 2107477222,
@@ -300,27 +300,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2108275120,
-        "productId": 3739673351,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 783933330,
-          "name": "Thrift Alchemy",
-          "deprecatedId": 12119479985
-        },
-        "displayName": "VIP",
-        "displayDescription": "A gold VIP rail of pieces nobody else can find, new every restock, +250 cash a day, the VIP Edit, a VIP tag and VIP backgrounds.",
-        "displayIconImageAssetId": 80625699597679,
-        "created": "2026-12-04T18:53:09.615Z",
-        "updated": "2026-12-10T13:41:27.263Z"
-      },
-      {
         "id": 2107921282,
         "productId": 3739673360,
         "name": "Lucky Thrifter",
@@ -340,6 +319,27 @@
         "displayIconImageAssetId": 88463363746217,
         "created": "2026-12-04T18:53:10.948Z",
         "updated": "2026-12-10T19:06:03.722Z"
+      },
+      {
+        "id": 2108275120,
+        "productId": 3739673351,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 783933330,
+          "name": "Thrift Alchemy",
+          "deprecatedId": 12119479985
+        },
+        "displayName": "VIP",
+        "displayDescription": "A gold VIP rail of pieces nobody else can find, new every restock, +250 cash a day, the VIP Edit, a VIP tag and VIP backgrounds.",
+        "displayIconImageAssetId": 80625699597679,
+        "created": "2026-12-04T18:53:09.615Z",
+        "updated": "2026-12-10T13:41:27.263Z"
       },
       {
         "id": 2107477222,

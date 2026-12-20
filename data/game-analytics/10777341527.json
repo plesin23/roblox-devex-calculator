@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777341527,
-  "checked_at": "2026-12-20T18:08:16Z",
+  "checked_at": "2026-12-20T19:13:21Z",
   "chart_entry": {
     "universe_id": 10777341527,
     "name": "[❄️] Build an Army!",
-    "playing": 13738,
+    "playing": 13230,
     "root_place_id": 85665362410523,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-875dfa598fcfa42baa1be5afc2a9778e/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 45
+    "rank_change": 8,
+    "rank": 37
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-875dfa598fcfa42baa1be5afc2a9778e/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-17T13:18:11.213Z",
-      "updated": "2026-12-20T17:34:12.113Z",
-      "playing": 13727,
-      "visits": 4348586,
-      "favorites": 188256,
-      "likes": 21685,
-      "dislikes": 497,
+      "updated": "2026-12-20T18:58:39.804Z",
+      "playing": 13339,
+      "visits": 4387361,
+      "favorites": 189561,
+      "likes": 22183,
+      "dislikes": 505,
       "likeRatio": 97.8,
       "peak": 26828,
       "peakAt": 1797769800,
@@ -44,7 +44,7 @@
         "lowUsd": 21546,
         "highUsd": 57457,
         "monthlyRobux": 9450082,
-        "avgPlaying": 12175,
+        "avgPlaying": 12280,
         "basis": "Top Earning chart",
         "earningRank": 335,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        10783,
-        10535,
         10085,
         9929,
         9675,
@@ -110,18 +108,20 @@
         14608,
         14499,
         14312,
-        13659
+        13659,
+        13300,
+        13175
       ],
       "url": "https://www.roblox.com/games/85665362410523",
-      "change1h": -7.3,
-      "change24h": 25.3,
+      "change1h": -2.1,
+      "change24h": 28.3,
       "updates": [
         {
           "ts": 1797787800,
           "playing": 14312,
           "before": 14767,
-          "after": null,
-          "pct": null
+          "after": 13447,
+          "pct": -8.9
         },
         {
           "ts": 1797765300,
@@ -254,27 +254,6 @@
       "updated": "2026-12-17T00:05:25.82Z"
     },
     {
-      "id": 2099448641,
-      "productId": 3736585340,
-      "name": "4x Luck",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 760491811,
-        "name": "Build the strongest Military",
-        "deprecatedId": 12044757006
-      },
-      "displayName": "4x Luck",
-      "displayDescription": "Permanent 4x luck on every roll. Stacks with 2x Luck for 8x.",
-      "displayIconImageAssetId": 106420346208990,
-      "created": "2026-11-26T15:40:23.961Z",
-      "updated": "2026-12-17T00:13:53.316Z"
-    },
-    {
       "id": 2100887897,
       "productId": 3736248126,
       "name": "Nuke [PERMANENT]",
@@ -296,12 +275,12 @@
       "updated": "2026-11-28T15:16:08.283Z"
     },
     {
-      "id": 2101697838,
-      "productId": 3736585272,
-      "name": "2x Luck",
+      "id": 2099448641,
+      "productId": 3736585340,
+      "name": "4x Luck",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -310,11 +289,11 @@
         "name": "Build the strongest Military",
         "deprecatedId": 12044757006
       },
-      "displayName": "2x Luck",
-      "displayDescription": "Permanent 2x luck on every roll. Stacks with 4x Luck for 8x.",
-      "displayIconImageAssetId": 78752272266355,
-      "created": "2026-11-26T15:40:10.309Z",
-      "updated": "2026-11-28T15:16:08.283Z"
+      "displayName": "4x Luck",
+      "displayDescription": "Permanent 4x luck on every roll. Stacks with 2x Luck for 8x.",
+      "displayIconImageAssetId": 106420346208990,
+      "created": "2026-11-26T15:40:23.961Z",
+      "updated": "2026-12-17T00:13:53.316Z"
     },
     {
       "id": 2110888305,
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 96592277234246,
       "created": "2026-12-07T16:10:12.489Z",
       "updated": "2026-12-17T00:05:24.831Z"
+    },
+    {
+      "id": 2101697838,
+      "productId": 3736585272,
+      "name": "2x Luck",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 760491811,
+        "name": "Build the strongest Military",
+        "deprecatedId": 12044757006
+      },
+      "displayName": "2x Luck",
+      "displayDescription": "Permanent 2x luck on every roll. Stacks with 4x Luck for 8x.",
+      "displayIconImageAssetId": 78752272266355,
+      "created": "2026-11-26T15:40:10.309Z",
+      "updated": "2026-11-28T15:16:08.283Z"
     },
     {
       "id": 2100276571,
@@ -426,27 +426,6 @@
         "updated": "2026-12-17T00:05:25.82Z"
       },
       {
-        "id": 2099448641,
-        "productId": 3736585340,
-        "name": "4x Luck",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 760491811,
-          "name": "Build the strongest Military",
-          "deprecatedId": 12044757006
-        },
-        "displayName": "4x Luck",
-        "displayDescription": "Permanent 4x luck on every roll. Stacks with 2x Luck for 8x.",
-        "displayIconImageAssetId": 106420346208990,
-        "created": "2026-11-26T15:40:23.961Z",
-        "updated": "2026-12-17T00:13:53.316Z"
-      },
-      {
         "id": 2100887897,
         "productId": 3736248126,
         "name": "Nuke [PERMANENT]",
@@ -468,12 +447,12 @@
         "updated": "2026-11-28T15:16:08.283Z"
       },
       {
-        "id": 2101697838,
-        "productId": 3736585272,
-        "name": "2x Luck",
+        "id": 2099448641,
+        "productId": 3736585340,
+        "name": "4x Luck",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -482,11 +461,11 @@
           "name": "Build the strongest Military",
           "deprecatedId": 12044757006
         },
-        "displayName": "2x Luck",
-        "displayDescription": "Permanent 2x luck on every roll. Stacks with 4x Luck for 8x.",
-        "displayIconImageAssetId": 78752272266355,
-        "created": "2026-11-26T15:40:10.309Z",
-        "updated": "2026-11-28T15:16:08.283Z"
+        "displayName": "4x Luck",
+        "displayDescription": "Permanent 4x luck on every roll. Stacks with 2x Luck for 8x.",
+        "displayIconImageAssetId": 106420346208990,
+        "created": "2026-11-26T15:40:23.961Z",
+        "updated": "2026-12-17T00:13:53.316Z"
       },
       {
         "id": 2110888305,
@@ -508,6 +487,27 @@
         "displayIconImageAssetId": 96592277234246,
         "created": "2026-12-07T16:10:12.489Z",
         "updated": "2026-12-17T00:05:24.831Z"
+      },
+      {
+        "id": 2101697838,
+        "productId": 3736585272,
+        "name": "2x Luck",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 760491811,
+          "name": "Build the strongest Military",
+          "deprecatedId": 12044757006
+        },
+        "displayName": "2x Luck",
+        "displayDescription": "Permanent 2x luck on every roll. Stacks with 4x Luck for 8x.",
+        "displayIconImageAssetId": 78752272266355,
+        "created": "2026-11-26T15:40:10.309Z",
+        "updated": "2026-11-28T15:16:08.283Z"
       },
       {
         "id": 2100276571,

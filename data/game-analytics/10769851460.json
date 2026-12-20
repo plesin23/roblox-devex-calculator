@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10769851460,
-  "checked_at": "2026-12-20T18:07:03Z",
+  "checked_at": "2026-12-20T19:12:11Z",
   "chart_entry": {
     "universe_id": 10769851460,
     "name": "[🎄WORKSHOP] Criminal Simulator 💰",
-    "playing": 22730,
+    "playing": 22683,
     "root_place_id": 83048653078891,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 16,
       "created": "2026-10-08T11:17:45.729Z",
       "updated": "2026-12-20T01:40:44.627Z",
-      "playing": 22689,
-      "visits": 78625161,
-      "favorites": 899224,
-      "likes": 163960,
-      "dislikes": 11050,
+      "playing": 22622,
+      "visits": 78691097,
+      "favorites": 899692,
+      "likes": 164070,
+      "dislikes": 11057,
       "likeRatio": 93.7,
       "peak": 46201,
       "peakAt": 1796583600,
@@ -44,7 +44,7 @@
         "lowUsd": 125965,
         "highUsd": 335907,
         "monthlyRobux": 55247807,
-        "avgPlaying": 20781,
+        "avgPlaying": 20760,
         "basis": "Top Earning chart",
         "earningRank": 66,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        23973,
-        23590,
         23278,
         22606,
         22223,
@@ -110,11 +108,13 @@
         22844,
         22876,
         22942,
-        22864
+        22864,
+        22893,
+        22612
       ],
       "url": "https://www.roblox.com/games/83048653078891",
-      "change1h": -0.8,
-      "change24h": -6.7,
+      "change1h": -1.4,
+      "change24h": -4.3,
       "updates": [
         {
           "ts": 1797731100,
@@ -254,27 +254,6 @@
       "updated": "2026-11-13T23:51:20.608Z"
     },
     {
-      "id": 2027180775,
-      "productId": 3717879840,
-      "name": "Hacker",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 206554150,
-        "name": "Pigged Out Studios",
-        "deprecatedId": 11794503947
-      },
-      "displayName": "Hacker",
-      "displayDescription": "Unlocks Hacker Forever!",
-      "displayIconImageAssetId": 116095920787809,
-      "created": "2026-10-11T08:31:59.206Z",
-      "updated": "2026-12-04T02:00:36.297Z"
-    },
-    {
       "id": 2026424763,
       "productId": 3717879893,
       "name": "Car Thief",
@@ -296,12 +275,12 @@
       "updated": "2026-12-04T02:00:36.074Z"
     },
     {
-      "id": 2025482766,
-      "productId": 3717879566,
-      "name": "Balance Checker",
+      "id": 2027180775,
+      "productId": 3717879840,
+      "name": "Hacker",
       "isForSale": true,
-      "price": 50,
-      "userBasePriceInRobux": 50,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -310,11 +289,11 @@
         "name": "Pigged Out Studios",
         "deprecatedId": 11794503947
       },
-      "displayName": "Balance Checker",
-      "displayDescription": "Adds a Card Balance checker to your Card Swiper!",
-      "displayIconImageAssetId": 119019293205598,
-      "created": "2026-10-11T08:29:53.922Z",
-      "updated": "2026-10-23T12:50:29.788Z"
+      "displayName": "Hacker",
+      "displayDescription": "Unlocks Hacker Forever!",
+      "displayIconImageAssetId": 116095920787809,
+      "created": "2026-10-11T08:31:59.206Z",
+      "updated": "2026-12-04T02:00:36.297Z"
     },
     {
       "id": 2025111044,
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 127554201961538,
       "created": "2026-10-12T00:01:18.723Z",
       "updated": "2026-12-04T02:00:36.297Z"
+    },
+    {
+      "id": 2025482766,
+      "productId": 3717879566,
+      "name": "Balance Checker",
+      "isForSale": true,
+      "price": 50,
+      "userBasePriceInRobux": 50,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 206554150,
+        "name": "Pigged Out Studios",
+        "deprecatedId": 11794503947
+      },
+      "displayName": "Balance Checker",
+      "displayDescription": "Adds a Card Balance checker to your Card Swiper!",
+      "displayIconImageAssetId": 119019293205598,
+      "created": "2026-10-11T08:29:53.922Z",
+      "updated": "2026-10-23T12:50:29.788Z"
     },
     {
       "id": 2089982572,
@@ -741,27 +741,6 @@
         "updated": "2026-11-13T23:51:20.608Z"
       },
       {
-        "id": 2027180775,
-        "productId": 3717879840,
-        "name": "Hacker",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 206554150,
-          "name": "Pigged Out Studios",
-          "deprecatedId": 11794503947
-        },
-        "displayName": "Hacker",
-        "displayDescription": "Unlocks Hacker Forever!",
-        "displayIconImageAssetId": 116095920787809,
-        "created": "2026-10-11T08:31:59.206Z",
-        "updated": "2026-12-04T02:00:36.297Z"
-      },
-      {
         "id": 2026424763,
         "productId": 3717879893,
         "name": "Car Thief",
@@ -783,12 +762,12 @@
         "updated": "2026-12-04T02:00:36.074Z"
       },
       {
-        "id": 2025482766,
-        "productId": 3717879566,
-        "name": "Balance Checker",
+        "id": 2027180775,
+        "productId": 3717879840,
+        "name": "Hacker",
         "isForSale": true,
-        "price": 50,
-        "userBasePriceInRobux": 50,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -797,11 +776,11 @@
           "name": "Pigged Out Studios",
           "deprecatedId": 11794503947
         },
-        "displayName": "Balance Checker",
-        "displayDescription": "Adds a Card Balance checker to your Card Swiper!",
-        "displayIconImageAssetId": 119019293205598,
-        "created": "2026-10-11T08:29:53.922Z",
-        "updated": "2026-10-23T12:50:29.788Z"
+        "displayName": "Hacker",
+        "displayDescription": "Unlocks Hacker Forever!",
+        "displayIconImageAssetId": 116095920787809,
+        "created": "2026-10-11T08:31:59.206Z",
+        "updated": "2026-12-04T02:00:36.297Z"
       },
       {
         "id": 2025111044,
@@ -823,6 +802,27 @@
         "displayIconImageAssetId": 127554201961538,
         "created": "2026-10-12T00:01:18.723Z",
         "updated": "2026-12-04T02:00:36.297Z"
+      },
+      {
+        "id": 2025482766,
+        "productId": 3717879566,
+        "name": "Balance Checker",
+        "isForSale": true,
+        "price": 50,
+        "userBasePriceInRobux": 50,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 206554150,
+          "name": "Pigged Out Studios",
+          "deprecatedId": 11794503947
+        },
+        "displayName": "Balance Checker",
+        "displayDescription": "Adds a Card Balance checker to your Card Swiper!",
+        "displayIconImageAssetId": 119019293205598,
+        "created": "2026-10-11T08:29:53.922Z",
+        "updated": "2026-10-23T12:50:29.788Z"
       },
       {
         "id": 2089982572,

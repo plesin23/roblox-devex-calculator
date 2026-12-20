@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777010181,
-  "checked_at": "2026-12-20T18:08:21Z",
+  "checked_at": "2026-12-20T19:13:33Z",
   "chart_entry": {
     "universe_id": 10777010181,
     "name": " VARO PVP ⚔️",
-    "playing": 6460,
+    "playing": 5527,
     "root_place_id": 112778548846400,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-84ba2697c7533579ae06f847df66aa8b/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 51
+    "rank_change": 3,
+    "rank": 48
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-11-15T22:41:55.231Z",
       "updated": "2026-12-20T17:12:52.747Z",
-      "playing": 6253,
-      "visits": 5136677,
-      "favorites": 14648,
-      "likes": 1702,
-      "dislikes": 614,
+      "playing": 5397,
+      "visits": 5173800,
+      "favorites": 14749,
+      "likes": 1714,
+      "dislikes": 618,
       "likeRatio": 73.5,
       "peak": 8166,
       "peakAt": 1797774300,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 5684,
+        "avgPlaying": 5660,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        6507,
-        6360,
         5699,
         5318,
         4678,
@@ -112,18 +110,20 @@
         7546,
         7139,
         6857,
-        6532
+        6532,
+        5946,
+        5610
       ],
       "url": "https://www.roblox.com/games/112778548846400",
-      "change1h": -10.6,
-      "change24h": -5.7,
+      "change1h": -12.8,
+      "change24h": -8.7,
       "updates": [
         {
           "ts": 1797786900,
           "playing": 6992,
           "before": 7708,
-          "after": null,
-          "pct": null
+          "after": 6210,
+          "pct": -19.4
         },
         {
           "ts": 1797651000,
@@ -340,27 +340,6 @@
       "updated": "2026-12-09T19:50:26.06Z"
     },
     {
-      "id": 2089877387,
-      "productId": 3732378639,
-      "name": "All Kits",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "All Kits",
-      "displayDescription": "Instantly unlocks all 7 quest PvP kits (Blink, Falcon, Trapper, Hunter, Viper, Crystal PvP & TNT Minecart PvP) in Free for All and Duels forever! Every kit can also be unlocked for free via quests.",
-      "displayIconImageAssetId": 125220934450368,
-      "created": "2026-11-16T16:27:06.632Z",
-      "updated": "2026-12-10T19:57:44.329Z"
-    },
-    {
       "id": 2088683335,
       "productId": 3732378416,
       "name": "Custom Weapon Name",
@@ -382,6 +361,27 @@
       "updated": "2026-12-10T19:57:46.387Z"
     },
     {
+      "id": 2089877387,
+      "productId": 3732378639,
+      "name": "All Kits",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "All Kits",
+      "displayDescription": "Instantly unlocks all 7 quest PvP kits (Blink, Falcon, Trapper, Hunter, Viper, Crystal PvP & TNT Minecart PvP) in Free for All and Duels forever! Every kit can also be unlocked for free via quests.",
+      "displayIconImageAssetId": 125220934450368,
+      "created": "2026-11-16T16:27:06.632Z",
+      "updated": "2026-12-10T19:57:44.329Z"
+    },
+    {
       "id": 2089973476,
       "productId": 3732378538,
       "name": "Kit: Blink",
@@ -401,6 +401,27 @@
       "displayIconImageAssetId": 91753625061978,
       "created": "2026-11-16T16:26:45.343Z",
       "updated": "2026-12-09T19:50:26.06Z"
+    },
+    {
+      "id": 2089217352,
+      "productId": 3732378399,
+      "name": "Kill Effect Pack",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Kill Effect Pack",
+      "displayDescription": "Six punchy Minecraft kill effects (Meteor Strike, Firework Show, Wind Burst, Soul Harvest, Shatter & Monster) made of authentic Minecraft particles and sounds. Pick one in the Locker; plays on every confirmed kill! Cosmetic only.",
+      "displayIconImageAssetId": 73172071952439,
+      "created": "2026-11-16T16:26:27.692Z",
+      "updated": "2026-12-10T19:57:43.883Z"
     },
     {
       "id": 2088839452,
@@ -466,12 +487,12 @@
       "updated": "2026-12-09T19:50:26.06Z"
     },
     {
-      "id": 2089217352,
-      "productId": 3732378399,
-      "name": "Kill Effect Pack",
+      "id": 2089133501,
+      "productId": 3732378625,
+      "name": "Kit: Viper",
       "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -480,11 +501,11 @@
         "name": "VARO SMP",
         "deprecatedId": 11874790648
       },
-      "displayName": "Kill Effect Pack",
-      "displayDescription": "Six punchy Minecraft kill effects (Meteor Strike, Firework Show, Wind Burst, Soul Harvest, Shatter & Monster) made of authentic Minecraft particles and sounds. Pick one in the Locker; plays on every confirmed kill! Cosmetic only.",
-      "displayIconImageAssetId": 73172071952439,
-      "created": "2026-11-16T16:26:27.692Z",
-      "updated": "2026-12-10T19:57:43.883Z"
+      "displayName": "Kit: Viper",
+      "displayDescription": "Unlocks the Viper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+      "displayIconImageAssetId": 113480580616976,
+      "created": "2026-11-16T16:27:03.603Z",
+      "updated": "2026-12-09T19:50:26.06Z"
     },
     {
       "id": 2117413011,
@@ -506,27 +527,6 @@
       "displayIconImageAssetId": 138099478435435,
       "created": "2026-12-10T15:48:01.087Z",
       "updated": "2026-12-10T21:45:37.291Z"
-    },
-    {
-      "id": 2089133501,
-      "productId": 3732378625,
-      "name": "Kit: Viper",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Kit: Viper",
-      "displayDescription": "Unlocks the Viper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-      "displayIconImageAssetId": 113480580616976,
-      "created": "2026-11-16T16:27:03.603Z",
-      "updated": "2026-12-09T19:50:26.06Z"
     },
     {
       "id": 2129398380,
@@ -701,27 +701,6 @@
         "updated": "2026-12-09T19:50:26.06Z"
       },
       {
-        "id": 2089877387,
-        "productId": 3732378639,
-        "name": "All Kits",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "All Kits",
-        "displayDescription": "Instantly unlocks all 7 quest PvP kits (Blink, Falcon, Trapper, Hunter, Viper, Crystal PvP & TNT Minecart PvP) in Free for All and Duels forever! Every kit can also be unlocked for free via quests.",
-        "displayIconImageAssetId": 125220934450368,
-        "created": "2026-11-16T16:27:06.632Z",
-        "updated": "2026-12-10T19:57:44.329Z"
-      },
-      {
         "id": 2088683335,
         "productId": 3732378416,
         "name": "Custom Weapon Name",
@@ -743,6 +722,27 @@
         "updated": "2026-12-10T19:57:46.387Z"
       },
       {
+        "id": 2089877387,
+        "productId": 3732378639,
+        "name": "All Kits",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "All Kits",
+        "displayDescription": "Instantly unlocks all 7 quest PvP kits (Blink, Falcon, Trapper, Hunter, Viper, Crystal PvP & TNT Minecart PvP) in Free for All and Duels forever! Every kit can also be unlocked for free via quests.",
+        "displayIconImageAssetId": 125220934450368,
+        "created": "2026-11-16T16:27:06.632Z",
+        "updated": "2026-12-10T19:57:44.329Z"
+      },
+      {
         "id": 2089973476,
         "productId": 3732378538,
         "name": "Kit: Blink",
@@ -762,6 +762,27 @@
         "displayIconImageAssetId": 91753625061978,
         "created": "2026-11-16T16:26:45.343Z",
         "updated": "2026-12-09T19:50:26.06Z"
+      },
+      {
+        "id": 2089217352,
+        "productId": 3732378399,
+        "name": "Kill Effect Pack",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Kill Effect Pack",
+        "displayDescription": "Six punchy Minecraft kill effects (Meteor Strike, Firework Show, Wind Burst, Soul Harvest, Shatter & Monster) made of authentic Minecraft particles and sounds. Pick one in the Locker; plays on every confirmed kill! Cosmetic only.",
+        "displayIconImageAssetId": 73172071952439,
+        "created": "2026-11-16T16:26:27.692Z",
+        "updated": "2026-12-10T19:57:43.883Z"
       },
       {
         "id": 2088839452,
@@ -827,12 +848,12 @@
         "updated": "2026-12-09T19:50:26.06Z"
       },
       {
-        "id": 2089217352,
-        "productId": 3732378399,
-        "name": "Kill Effect Pack",
+        "id": 2089133501,
+        "productId": 3732378625,
+        "name": "Kit: Viper",
         "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -841,11 +862,11 @@
           "name": "VARO SMP",
           "deprecatedId": 11874790648
         },
-        "displayName": "Kill Effect Pack",
-        "displayDescription": "Six punchy Minecraft kill effects (Meteor Strike, Firework Show, Wind Burst, Soul Harvest, Shatter & Monster) made of authentic Minecraft particles and sounds. Pick one in the Locker; plays on every confirmed kill! Cosmetic only.",
-        "displayIconImageAssetId": 73172071952439,
-        "created": "2026-11-16T16:26:27.692Z",
-        "updated": "2026-12-10T19:57:43.883Z"
+        "displayName": "Kit: Viper",
+        "displayDescription": "Unlocks the Viper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+        "displayIconImageAssetId": 113480580616976,
+        "created": "2026-11-16T16:27:03.603Z",
+        "updated": "2026-12-09T19:50:26.06Z"
       },
       {
         "id": 2117413011,
@@ -867,27 +888,6 @@
         "displayIconImageAssetId": 138099478435435,
         "created": "2026-12-10T15:48:01.087Z",
         "updated": "2026-12-10T21:45:37.291Z"
-      },
-      {
-        "id": 2089133501,
-        "productId": 3732378625,
-        "name": "Kit: Viper",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Kit: Viper",
-        "displayDescription": "Unlocks the Viper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-        "displayIconImageAssetId": 113480580616976,
-        "created": "2026-11-16T16:27:03.603Z",
-        "updated": "2026-12-09T19:50:26.06Z"
       },
       {
         "id": 2129398380,

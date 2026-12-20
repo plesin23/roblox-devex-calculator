@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10779029179,
-  "checked_at": "2026-12-20T18:07:15Z",
+  "checked_at": "2026-12-20T19:12:31Z",
   "chart_entry": {
     "universe_id": 10779029179,
     "name": "Be a Cheater [FPS]",
-    "playing": 10899,
+    "playing": 10613,
     "root_place_id": 87138572800156,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c8dd17e6aa168044bc2c05bdd653ff2b/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 14
+    "rank_change": 2,
+    "rank": 12
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 4,
       "created": "2026-11-25T17:14:52.797Z",
       "updated": "2026-12-19T19:09:38.999Z",
-      "playing": 10830,
-      "visits": 3074734,
-      "favorites": 166568,
-      "likes": 29542,
-      "dislikes": 1240,
+      "playing": 10583,
+      "visits": 3128847,
+      "favorites": 169327,
+      "likes": 30092,
+      "dislikes": 1262,
       "likeRatio": 96,
       "peak": 11134,
       "peakAt": 1797788700,
@@ -44,7 +44,7 @@
         "lowUsd": 15633,
         "highUsd": 41689,
         "monthlyRobux": 6856734,
-        "avgPlaying": 8245,
+        "avgPlaying": 8261,
         "basis": "Top Earning chart",
         "earningRank": 450,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        10758,
-        11112,
         10972,
         10731,
         10660,
@@ -110,11 +108,13 @@
         10855,
         11000,
         10994,
-        10937
+        10937,
+        10679,
+        10628
       ],
       "url": "https://www.roblox.com/games/87138572800156",
-      "change1h": -1.5,
-      "change24h": 4.1,
+      "change1h": -2.1,
+      "change24h": -4,
       "updates": [
         {
           "ts": 1797707700,
@@ -216,8 +216,8 @@
       "productId": 3741270104,
       "name": "VIP Client",
       "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -230,7 +230,7 @@
       "displayDescription": "VIP CLIENT for good: +50% credits and +50% Cheat Pass XP from every match, an exclusive gold Kill Effect and Tracer, a free case every day, and a gold [VIP] tag in chat, the kill feed, parties and duels.",
       "displayIconImageAssetId": 117967548472372,
       "created": "2026-12-07T18:52:10.854Z",
-      "updated": "2026-12-08T15:44:05.871Z"
+      "updated": "2026-12-20T18:33:09.038Z"
     },
     {
       "id": 2109290757,
@@ -254,27 +254,6 @@
       "updated": "2026-12-07T21:23:06.053Z"
     },
     {
-      "id": 2107947904,
-      "productId": 3740994645,
-      "name": "Heavy Rifle",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1026301506,
-        "name": "Kaboom Studios.",
-        "deprecatedId": 10646486323
-      },
-      "displayName": "Heavy Rifle",
-      "displayDescription": "A battle rifle that hits twice as hard as the Assault Rifle, yours for good.",
-      "displayIconImageAssetId": 80489887869038,
-      "created": "2026-12-07T03:06:52.831Z",
-      "updated": "2026-12-07T21:23:06.254Z"
-    },
-    {
       "id": 2107905893,
       "productId": 3740994656,
       "name": "Negev",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 122721776788932,
       "created": "2026-12-07T03:06:53.789Z",
       "updated": "2026-12-07T21:23:06.461Z"
+    },
+    {
+      "id": 2107947904,
+      "productId": 3740994645,
+      "name": "Heavy Rifle",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "Heavy Rifle",
+      "displayDescription": "A battle rifle that hits twice as hard as the Assault Rifle, yours for good.",
+      "displayIconImageAssetId": 80489887869038,
+      "created": "2026-12-07T03:06:52.831Z",
+      "updated": "2026-12-07T21:23:06.254Z"
     },
     {
       "id": 2105440869,
@@ -359,12 +359,12 @@
       "updated": "2026-12-07T21:23:07.05Z"
     },
     {
-      "id": 2123794596,
-      "productId": 3746289976,
-      "name": "Client Designer",
+      "id": 2130485343,
+      "productId": 3748928886,
+      "name": "Turbo Roll",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -373,19 +373,124 @@
         "name": "Kaboom Studios.",
         "deprecatedId": 10646486323
       },
-      "displayName": "Client Designer",
-      "displayDescription": "Design your own cheat client for good: pick every colour, motion, line weight and font of your lock-on, FOV ring, boxes, chams and hitbox, and save 5 looks. Cosmetic only, no power.",
-      "displayIconImageAssetId": 104937592435937,
-      "created": "2026-12-15T14:20:57.957Z",
-      "updated": "2026-12-17T23:53:03.682Z"
+      "displayName": "Turbo Roll",
+      "displayDescription": "Roll 5 or 10 Mod Chips at once for Gun Mods, and stop on the rarity you pick. Yours for good. Chips are not included, and the odds stay the same.",
+      "displayIconImageAssetId": 111721593753888,
+      "created": "2026-12-20T18:33:08.796Z",
+      "updated": "2026-12-20T18:59:13.781Z"
+    },
+    {
+      "id": 2130623089,
+      "productId": 3748928872,
+      "name": "StatTrack All Skins",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "StatTrack All Skins",
+      "displayDescription": "Every skin you own counts its kills with a StatTrack counter, and so does every skin you get later. Yours for good. Cosmetic only: never changes your damage.",
+      "displayIconImageAssetId": 71439275049002,
+      "created": "2026-12-20T18:33:07.745Z",
+      "updated": "2026-12-20T18:59:14.284Z"
+    },
+    {
+      "id": 2132567024,
+      "productId": 3748928866,
+      "name": "Mod Slot 3",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "Mod Slot 3",
+      "displayDescription": "Opens the 3rd Mod Chip slot on every gun, for good. A 3rd chip adds a quarter of its bonus. PvE only. Also opens free at 5,000 lifetime Keys.",
+      "displayIconImageAssetId": 83009604102580,
+      "created": "2026-12-20T18:33:07.029Z",
+      "updated": "2026-12-20T18:59:13.294Z"
+    },
+    {
+      "id": 2132639016,
+      "productId": 3748928862,
+      "name": "Mod Slot 2",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "Mod Slot 2",
+      "displayDescription": "Opens the 2nd Mod Chip slot on every gun, for good. Your best chip counts in full, the 2nd adds half its bonus. PvE only. Also opens free at 500 lifetime Keys.",
+      "displayIconImageAssetId": 132483573902715,
+      "created": "2026-12-20T18:33:06.303Z",
+      "updated": "2026-12-20T18:59:12.786Z"
+    },
+    {
+      "id": 2132434962,
+      "productId": 3748928856,
+      "name": "Key Tripler",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "Key Tripler",
+      "displayDescription": "Every Prestige pays 3x Keys, for good. 3x is the most a Prestige pays: Keys boosts add nothing on top.",
+      "displayIconImageAssetId": 113090123574660,
+      "created": "2026-12-20T18:33:05.581Z",
+      "updated": "2026-12-20T18:59:12.268Z"
+    },
+    {
+      "id": 2130407149,
+      "productId": 3748928845,
+      "name": "Botnet II",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "Botnet II",
+      "displayDescription": "Your Auto-Farm earns 3x the rate and keeps paying for up to 24 hours while you're away. Replaces Botnet's bonus; the two don't add up.",
+      "displayIconImageAssetId": 90723331844518,
+      "created": "2026-12-20T18:33:04.467Z",
+      "updated": "2026-12-20T18:59:09.503Z"
     },
     {
       "id": 2125726616,
       "productId": 3746289984,
       "name": "StatTrack Designer",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -398,7 +503,28 @@
       "displayDescription": "Design your own StatTrack counter: font, colours, border, tick, streak and milestone effects. Apply and save looks on any copy that counts kills. Cosmetic only: never changes your kill count.",
       "displayIconImageAssetId": 89206027020881,
       "created": "2026-12-15T14:20:59.546Z",
-      "updated": "2026-12-17T23:53:05.06Z"
+      "updated": "2026-12-20T18:33:07.968Z"
+    },
+    {
+      "id": 2123794596,
+      "productId": 3746289976,
+      "name": "Client Designer",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "Client Designer",
+      "displayDescription": "Open up your cheat client for good: 5 save slots, animated effects, and the full Crosshair Studio with every shape, colour, thickness, gap, dot and recoil. Cosmetic only, no power.",
+      "displayIconImageAssetId": 104937592435937,
+      "created": "2026-12-15T14:20:57.957Z",
+      "updated": "2026-12-20T18:33:04.752Z"
     },
     {
       "id": 2111176275,
@@ -556,8 +682,8 @@
         "productId": 3741270104,
         "name": "VIP Client",
         "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -570,7 +696,7 @@
         "displayDescription": "VIP CLIENT for good: +50% credits and +50% Cheat Pass XP from every match, an exclusive gold Kill Effect and Tracer, a free case every day, and a gold [VIP] tag in chat, the kill feed, parties and duels.",
         "displayIconImageAssetId": 117967548472372,
         "created": "2026-12-07T18:52:10.854Z",
-        "updated": "2026-12-08T15:44:05.871Z"
+        "updated": "2026-12-20T18:33:09.038Z"
       },
       {
         "id": 2109290757,
@@ -594,27 +720,6 @@
         "updated": "2026-12-07T21:23:06.053Z"
       },
       {
-        "id": 2107947904,
-        "productId": 3740994645,
-        "name": "Heavy Rifle",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1026301506,
-          "name": "Kaboom Studios.",
-          "deprecatedId": 10646486323
-        },
-        "displayName": "Heavy Rifle",
-        "displayDescription": "A battle rifle that hits twice as hard as the Assault Rifle, yours for good.",
-        "displayIconImageAssetId": 80489887869038,
-        "created": "2026-12-07T03:06:52.831Z",
-        "updated": "2026-12-07T21:23:06.254Z"
-      },
-      {
         "id": 2107905893,
         "productId": 3740994656,
         "name": "Negev",
@@ -634,6 +739,27 @@
         "displayIconImageAssetId": 122721776788932,
         "created": "2026-12-07T03:06:53.789Z",
         "updated": "2026-12-07T21:23:06.461Z"
+      },
+      {
+        "id": 2107947904,
+        "productId": 3740994645,
+        "name": "Heavy Rifle",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "Heavy Rifle",
+        "displayDescription": "A battle rifle that hits twice as hard as the Assault Rifle, yours for good.",
+        "displayIconImageAssetId": 80489887869038,
+        "created": "2026-12-07T03:06:52.831Z",
+        "updated": "2026-12-07T21:23:06.254Z"
       },
       {
         "id": 2105440869,
@@ -699,12 +825,12 @@
         "updated": "2026-12-07T21:23:07.05Z"
       },
       {
-        "id": 2123794596,
-        "productId": 3746289976,
-        "name": "Client Designer",
+        "id": 2130485343,
+        "productId": 3748928886,
+        "name": "Turbo Roll",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -713,19 +839,124 @@
           "name": "Kaboom Studios.",
           "deprecatedId": 10646486323
         },
-        "displayName": "Client Designer",
-        "displayDescription": "Design your own cheat client for good: pick every colour, motion, line weight and font of your lock-on, FOV ring, boxes, chams and hitbox, and save 5 looks. Cosmetic only, no power.",
-        "displayIconImageAssetId": 104937592435937,
-        "created": "2026-12-15T14:20:57.957Z",
-        "updated": "2026-12-17T23:53:03.682Z"
+        "displayName": "Turbo Roll",
+        "displayDescription": "Roll 5 or 10 Mod Chips at once for Gun Mods, and stop on the rarity you pick. Yours for good. Chips are not included, and the odds stay the same.",
+        "displayIconImageAssetId": 111721593753888,
+        "created": "2026-12-20T18:33:08.796Z",
+        "updated": "2026-12-20T18:59:13.781Z"
+      },
+      {
+        "id": 2130623089,
+        "productId": 3748928872,
+        "name": "StatTrack All Skins",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "StatTrack All Skins",
+        "displayDescription": "Every skin you own counts its kills with a StatTrack counter, and so does every skin you get later. Yours for good. Cosmetic only: never changes your damage.",
+        "displayIconImageAssetId": 71439275049002,
+        "created": "2026-12-20T18:33:07.745Z",
+        "updated": "2026-12-20T18:59:14.284Z"
+      },
+      {
+        "id": 2132567024,
+        "productId": 3748928866,
+        "name": "Mod Slot 3",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "Mod Slot 3",
+        "displayDescription": "Opens the 3rd Mod Chip slot on every gun, for good. A 3rd chip adds a quarter of its bonus. PvE only. Also opens free at 5,000 lifetime Keys.",
+        "displayIconImageAssetId": 83009604102580,
+        "created": "2026-12-20T18:33:07.029Z",
+        "updated": "2026-12-20T18:59:13.294Z"
+      },
+      {
+        "id": 2132639016,
+        "productId": 3748928862,
+        "name": "Mod Slot 2",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "Mod Slot 2",
+        "displayDescription": "Opens the 2nd Mod Chip slot on every gun, for good. Your best chip counts in full, the 2nd adds half its bonus. PvE only. Also opens free at 500 lifetime Keys.",
+        "displayIconImageAssetId": 132483573902715,
+        "created": "2026-12-20T18:33:06.303Z",
+        "updated": "2026-12-20T18:59:12.786Z"
+      },
+      {
+        "id": 2132434962,
+        "productId": 3748928856,
+        "name": "Key Tripler",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "Key Tripler",
+        "displayDescription": "Every Prestige pays 3x Keys, for good. 3x is the most a Prestige pays: Keys boosts add nothing on top.",
+        "displayIconImageAssetId": 113090123574660,
+        "created": "2026-12-20T18:33:05.581Z",
+        "updated": "2026-12-20T18:59:12.268Z"
+      },
+      {
+        "id": 2130407149,
+        "productId": 3748928845,
+        "name": "Botnet II",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "Botnet II",
+        "displayDescription": "Your Auto-Farm earns 3x the rate and keeps paying for up to 24 hours while you're away. Replaces Botnet's bonus; the two don't add up.",
+        "displayIconImageAssetId": 90723331844518,
+        "created": "2026-12-20T18:33:04.467Z",
+        "updated": "2026-12-20T18:59:09.503Z"
       },
       {
         "id": 2125726616,
         "productId": 3746289984,
         "name": "StatTrack Designer",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -738,7 +969,28 @@
         "displayDescription": "Design your own StatTrack counter: font, colours, border, tick, streak and milestone effects. Apply and save looks on any copy that counts kills. Cosmetic only: never changes your kill count.",
         "displayIconImageAssetId": 89206027020881,
         "created": "2026-12-15T14:20:59.546Z",
-        "updated": "2026-12-17T23:53:05.06Z"
+        "updated": "2026-12-20T18:33:07.968Z"
+      },
+      {
+        "id": 2123794596,
+        "productId": 3746289976,
+        "name": "Client Designer",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "Client Designer",
+        "displayDescription": "Open up your cheat client for good: 5 save slots, animated effects, and the full Crosshair Studio with every shape, colour, thickness, gap, dot and recoil. Cosmetic only, no power.",
+        "displayIconImageAssetId": 104937592435937,
+        "created": "2026-12-15T14:20:57.957Z",
+        "updated": "2026-12-20T18:33:04.752Z"
       },
       {
         "id": 2111176275,

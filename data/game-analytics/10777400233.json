@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777400233,
-  "checked_at": "2026-12-20T18:07:57Z",
+  "checked_at": "2026-12-20T19:13:10Z",
   "chart_entry": {
     "universe_id": 10777400233,
     "name": "DON'T BRAKE",
-    "playing": 11811,
+    "playing": 10289,
     "root_place_id": 139648921332261,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-39110e3b1b954eb9a63a2702d000c260/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-17T20:26:11.381Z",
-      "updated": "2026-12-20T18:05:42.593Z",
-      "playing": 11631,
-      "visits": 82256812,
-      "favorites": 600425,
-      "likes": 24336,
-      "dislikes": 1668,
+      "updated": "2026-12-20T19:12:49.899Z",
+      "playing": 10170,
+      "visits": 82555607,
+      "favorites": 602443,
+      "likes": 24437,
+      "dislikes": 1673,
       "likeRatio": 93.6,
       "peak": 18393,
       "peakAt": 1797093900,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 10106,
+        "avgPlaying": 10022,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        13486,
-        13159,
         12713,
         11896,
         11263,
@@ -112,18 +110,27 @@
         12345,
         12142,
         11844,
-        11800
+        11800,
+        11419,
+        10803
       ],
       "url": "https://www.roblox.com/games/139648921332261",
-      "change1h": 0.7,
-      "change24h": -15.6,
+      "change1h": -11.5,
+      "change24h": -21,
       "updates": [
+        {
+          "ts": 1797793200,
+          "playing": 10803,
+          "before": 11802,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797781500,
           "playing": 11860,
           "before": 11855,
-          "after": 11939,
-          "pct": 0.7
+          "after": 11802,
+          "pct": -0.5
         },
         {
           "ts": 1797735600,
@@ -180,13 +187,6 @@
           "before": 10036,
           "after": 7138,
           "pct": -28.9
-        },
-        {
-          "ts": 1797615000,
-          "playing": 10801,
-          "before": 10777,
-          "after": 10036,
-          "pct": -6.9
         }
       ]
     }

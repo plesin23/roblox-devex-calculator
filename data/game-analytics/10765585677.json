@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10765585677,
-  "checked_at": "2026-12-20T18:08:31Z",
+  "checked_at": "2026-12-20T19:13:46Z",
   "chart_entry": {
     "universe_id": 10765585677,
     "name": "[🧪] Make Anything!",
-    "playing": 13084,
+    "playing": 11427,
     "root_place_id": 98460615002477,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6833566f03a12b85fa144d50cb86807e/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 58
+    "rank_change": 2,
+    "rank": 56
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2026-09-07T18:06:44.986Z",
       "updated": "2026-12-20T12:10:24.828Z",
-      "playing": 12953,
-      "visits": 12015139,
-      "favorites": 54489,
-      "likes": 39296,
-      "dislikes": 1535,
+      "playing": 11125,
+      "visits": 12096033,
+      "favorites": 54668,
+      "likes": 39497,
+      "dislikes": 1542,
       "likeRatio": 96.2,
       "peak": 16399,
       "peakAt": 1797707700,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 10762,
+        "avgPlaying": 10750,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        12299,
-        14206,
         16259,
         13879,
         13260,
@@ -112,11 +110,13 @@
         13552,
         13264,
         13360,
-        13273
+        13273,
+        12928,
+        11959
       ],
       "url": "https://www.roblox.com/games/98460615002477",
-      "change1h": -2.8,
-      "change24h": -0.9,
+      "change1h": -13.5,
+      "change24h": -32.2,
       "updates": [
         {
           "ts": 1797768900,
@@ -249,27 +249,6 @@
       "updated": "2026-12-10T10:30:44.406Z"
     },
     {
-      "id": 2099275900,
-      "productId": 3737347325,
-      "name": "Ocean Board",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 11636647369,
-        "name": "justsubway07",
-        "deprecatedId": 11636647369
-      },
-      "displayName": "Ocean Board",
-      "displayDescription": "A sea-blue board with fish, dolphins and whales drifting behind your things. Forever.",
-      "displayIconImageAssetId": 105881406279274,
-      "created": "2026-11-28T17:22:45.709Z",
-      "updated": "2026-11-28T17:31:03.548Z"
-    },
-    {
       "id": 2098975923,
       "productId": 3737347333,
       "name": "Space Board",
@@ -310,6 +289,27 @@
       "displayIconImageAssetId": 94228626335038,
       "created": "2026-11-28T17:22:48.264Z",
       "updated": "2026-11-28T17:31:28.309Z"
+    },
+    {
+      "id": 2099275900,
+      "productId": 3737347325,
+      "name": "Ocean Board",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 11636647369,
+        "name": "justsubway07",
+        "deprecatedId": 11636647369
+      },
+      "displayName": "Ocean Board",
+      "displayDescription": "A sea-blue board with fish, dolphins and whales drifting behind your things. Forever.",
+      "displayIconImageAssetId": 105881406279274,
+      "created": "2026-11-28T17:22:45.709Z",
+      "updated": "2026-11-28T17:31:03.548Z"
     },
     {
       "id": 2036408370,
@@ -631,27 +631,6 @@
         "updated": "2026-12-10T10:30:44.406Z"
       },
       {
-        "id": 2099275900,
-        "productId": 3737347325,
-        "name": "Ocean Board",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 11636647369,
-          "name": "justsubway07",
-          "deprecatedId": 11636647369
-        },
-        "displayName": "Ocean Board",
-        "displayDescription": "A sea-blue board with fish, dolphins and whales drifting behind your things. Forever.",
-        "displayIconImageAssetId": 105881406279274,
-        "created": "2026-11-28T17:22:45.709Z",
-        "updated": "2026-11-28T17:31:03.548Z"
-      },
-      {
         "id": 2098975923,
         "productId": 3737347333,
         "name": "Space Board",
@@ -692,6 +671,27 @@
         "displayIconImageAssetId": 94228626335038,
         "created": "2026-11-28T17:22:48.264Z",
         "updated": "2026-11-28T17:31:28.309Z"
+      },
+      {
+        "id": 2099275900,
+        "productId": 3737347325,
+        "name": "Ocean Board",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 11636647369,
+          "name": "justsubway07",
+          "deprecatedId": 11636647369
+        },
+        "displayName": "Ocean Board",
+        "displayDescription": "A sea-blue board with fish, dolphins and whales drifting behind your things. Forever.",
+        "displayIconImageAssetId": 105881406279274,
+        "created": "2026-11-28T17:22:45.709Z",
+        "updated": "2026-11-28T17:31:03.548Z"
       },
       {
         "id": 2036408370,

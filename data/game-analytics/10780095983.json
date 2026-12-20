@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10780095983,
-  "checked_at": "2026-12-20T18:06:11Z",
+  "checked_at": "2026-12-20T19:11:31Z",
   "chart_entry": {
     "universe_id": 10780095983,
     "name": "Horror One Block [GUNS]",
-    "playing": 35581,
+    "playing": 33103,
     "root_place_id": 83267598392288,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-1ec4da228c31c1498648e26ceb12baa5/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 24
+    "rank_change": 1,
+    "rank": 23
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 25,
       "created": "2026-11-30T21:18:42.549Z",
       "updated": "2026-12-20T04:56:56.23Z",
-      "playing": 35448,
-      "visits": 28290783,
-      "favorites": 409976,
-      "likes": 17377,
-      "dislikes": 2818,
-      "likeRatio": 86,
+      "playing": 32701,
+      "visits": 28436951,
+      "favorites": 411964,
+      "likes": 17478,
+      "dislikes": 2832,
+      "likeRatio": 86.1,
       "peak": 49179,
       "peakAt": 1797184800,
       "trackedSince": 1796600700,
@@ -44,7 +44,7 @@
         "lowUsd": 22570,
         "highUsd": 60186,
         "monthlyRobux": 9898932,
-        "avgPlaying": 32228,
+        "avgPlaying": 32100,
         "basis": "Top Earning chart",
         "earningRank": 321,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        37385,
-        37344,
         37595,
         36211,
         33829,
@@ -110,11 +108,13 @@
         35442,
         35971,
         35584,
-        35704
+        35704,
+        34052,
+        33589
       ],
       "url": "https://www.roblox.com/games/83267598392288",
-      "change1h": -1.5,
-      "change24h": -12.1,
+      "change1h": -6.4,
+      "change24h": -10.2,
       "updates": [
         {
           "ts": 1797742800,
@@ -296,27 +296,6 @@
       "updated": "2026-12-14T10:40:11.821Z"
     },
     {
-      "id": 2121198648,
-      "productId": 3745577651,
-      "name": "VIP ",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 126178198,
-        "name": "Splitting Point | Block Games",
-        "deprecatedId": 11006415788
-      },
-      "displayName": "VIP ",
-      "displayDescription": "",
-      "displayIconImageAssetId": 77922560688797,
-      "created": "2026-12-14T08:48:58.594Z",
-      "updated": "2026-12-14T10:40:35.486Z"
-    },
-    {
       "id": 2122393074,
       "productId": 3745577947,
       "name": "2x Emeralds ",
@@ -338,27 +317,6 @@
       "updated": "2026-12-14T10:40:44.131Z"
     },
     {
-      "id": 2109006625,
-      "productId": 3739822787,
-      "name": "Flamethrower",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 126178198,
-        "name": "Splitting Point | Block Games",
-        "deprecatedId": 11006415788
-      },
-      "displayName": "Flamethrower",
-      "displayDescription": "PERMANENT - Own the Flamethrower forever. Equip it from LOADOUT in the lobby.",
-      "displayIconImageAssetId": 86931078783773,
-      "created": "2026-12-05T00:08:05.27Z",
-      "updated": "2026-12-14T10:40:18.243Z"
-    },
-    {
       "id": 2129534083,
       "productId": 3748335455,
       "name": "Fire Mage",
@@ -378,6 +336,48 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-19T18:55:21.768Z",
       "updated": "2026-12-19T19:06:12.333Z"
+    },
+    {
+      "id": 2121198648,
+      "productId": 3745577651,
+      "name": "VIP ",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 126178198,
+        "name": "Splitting Point | Block Games",
+        "deprecatedId": 11006415788
+      },
+      "displayName": "VIP ",
+      "displayDescription": "",
+      "displayIconImageAssetId": 77922560688797,
+      "created": "2026-12-14T08:48:58.594Z",
+      "updated": "2026-12-14T10:40:35.486Z"
+    },
+    {
+      "id": 2109006625,
+      "productId": 3739822787,
+      "name": "Flamethrower",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 126178198,
+        "name": "Splitting Point | Block Games",
+        "deprecatedId": 11006415788
+      },
+      "displayName": "Flamethrower",
+      "displayDescription": "PERMANENT - Own the Flamethrower forever. Equip it from LOADOUT in the lobby.",
+      "displayIconImageAssetId": 86931078783773,
+      "created": "2026-12-05T00:08:05.27Z",
+      "updated": "2026-12-14T10:40:18.243Z"
     },
     {
       "id": 2120828007,
@@ -552,27 +552,6 @@
         "updated": "2026-12-14T10:40:11.821Z"
       },
       {
-        "id": 2121198648,
-        "productId": 3745577651,
-        "name": "VIP ",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 126178198,
-          "name": "Splitting Point | Block Games",
-          "deprecatedId": 11006415788
-        },
-        "displayName": "VIP ",
-        "displayDescription": "",
-        "displayIconImageAssetId": 77922560688797,
-        "created": "2026-12-14T08:48:58.594Z",
-        "updated": "2026-12-14T10:40:35.486Z"
-      },
-      {
         "id": 2122393074,
         "productId": 3745577947,
         "name": "2x Emeralds ",
@@ -594,27 +573,6 @@
         "updated": "2026-12-14T10:40:44.131Z"
       },
       {
-        "id": 2109006625,
-        "productId": 3739822787,
-        "name": "Flamethrower",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 126178198,
-          "name": "Splitting Point | Block Games",
-          "deprecatedId": 11006415788
-        },
-        "displayName": "Flamethrower",
-        "displayDescription": "PERMANENT - Own the Flamethrower forever. Equip it from LOADOUT in the lobby.",
-        "displayIconImageAssetId": 86931078783773,
-        "created": "2026-12-05T00:08:05.27Z",
-        "updated": "2026-12-14T10:40:18.243Z"
-      },
-      {
         "id": 2129534083,
         "productId": 3748335455,
         "name": "Fire Mage",
@@ -634,6 +592,48 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-19T18:55:21.768Z",
         "updated": "2026-12-19T19:06:12.333Z"
+      },
+      {
+        "id": 2121198648,
+        "productId": 3745577651,
+        "name": "VIP ",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 126178198,
+          "name": "Splitting Point | Block Games",
+          "deprecatedId": 11006415788
+        },
+        "displayName": "VIP ",
+        "displayDescription": "",
+        "displayIconImageAssetId": 77922560688797,
+        "created": "2026-12-14T08:48:58.594Z",
+        "updated": "2026-12-14T10:40:35.486Z"
+      },
+      {
+        "id": 2109006625,
+        "productId": 3739822787,
+        "name": "Flamethrower",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 126178198,
+          "name": "Splitting Point | Block Games",
+          "deprecatedId": 11006415788
+        },
+        "displayName": "Flamethrower",
+        "displayDescription": "PERMANENT - Own the Flamethrower forever. Equip it from LOADOUT in the lobby.",
+        "displayIconImageAssetId": 86931078783773,
+        "created": "2026-12-05T00:08:05.27Z",
+        "updated": "2026-12-14T10:40:18.243Z"
       },
       {
         "id": 2120828007,

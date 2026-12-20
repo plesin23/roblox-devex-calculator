@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 9682557099,
-  "checked_at": "2026-12-20T18:09:03Z",
+  "checked_at": "2026-12-20T19:14:15Z",
   "chart_entry": {
     "universe_id": 9682557099,
     "name": "Sanity [HORROR]",
-    "playing": 5145,
+    "playing": 5155,
     "root_place_id": 117117966311665,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f36a2a2b3a6fe42e1a2dfaa24e13e0a5/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 77
+    "rank_change": 3,
+    "rank": 74
   },
   "robloxGame": null,
   "secondary": {
@@ -30,21 +30,21 @@
       "maxPlayers": 30,
       "created": "2026-02-06T10:49:06.713Z",
       "updated": "2026-12-19T22:07:22.632Z",
-      "playing": 5025,
-      "visits": 3191151,
-      "favorites": 41946,
-      "likes": 8794,
-      "dislikes": 1176,
+      "playing": 5221,
+      "visits": 3216456,
+      "favorites": 42277,
+      "likes": 8857,
+      "dislikes": 1182,
       "likeRatio": 88.2,
-      "peak": 5181,
-      "peakAt": 1797789600,
+      "peak": 5221,
+      "peakAt": 1797794055,
       "trackedSince": 1797188400,
       "estRevenue": {
         "monthlyUsd": 24401,
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 3817,
+        "avgPlaying": 3842,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        4643,
-        4759,
         4517,
         4725,
         4592,
@@ -112,11 +110,13 @@
         4910,
         4928,
         5070,
-        5181
+        5181,
+        5010,
+        5090
       ],
       "url": "https://www.roblox.com/games/117117966311665",
-      "change1h": -0.9,
-      "change24h": 8.9,
+      "change1h": 5.3,
+      "change24h": 12.1,
       "updates": [
         {
           "ts": 1797718500,
@@ -129,27 +129,6 @@
     }
   },
   "passes": [
-    {
-      "id": 1805833304,
-      "productId": 3579825724,
-      "name": "Advanced Flashlight",
-      "isForSale": true,
-      "price": 9,
-      "userBasePriceInRobux": 9,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12851441,
-        "name": "Revertable",
-        "deprecatedId": 3047787782
-      },
-      "displayName": "Advanced Flashlight",
-      "displayDescription": "Advanced Flashlight gives you an option to switch between a normal distance and a far distance which can make your visibility a lot better in darker areas.",
-      "displayIconImageAssetId": 73698346152137,
-      "created": "2026-04-22T16:28:17.31Z",
-      "updated": "2026-11-04T18:15:53.975Z"
-    },
     {
       "id": 2061376399,
       "productId": 3723484747,
@@ -170,6 +149,27 @@
       "displayIconImageAssetId": 70991342731536,
       "created": "2026-10-29T08:05:05.565Z",
       "updated": "2026-11-15T13:59:48.949Z"
+    },
+    {
+      "id": 1805833304,
+      "productId": 3579825724,
+      "name": "Advanced Flashlight",
+      "isForSale": true,
+      "price": 9,
+      "userBasePriceInRobux": 9,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12851441,
+        "name": "Revertable",
+        "deprecatedId": 3047787782
+      },
+      "displayName": "Advanced Flashlight",
+      "displayDescription": "Advanced Flashlight gives you an option to switch between a normal distance and a far distance which can make your visibility a lot better in darker areas.",
+      "displayIconImageAssetId": 73698346152137,
+      "created": "2026-04-22T16:28:17.31Z",
+      "updated": "2026-11-04T18:15:53.975Z"
     },
     {
       "id": 2121328586,
@@ -193,27 +193,6 @@
       "updated": "2026-12-13T11:46:56.373Z"
     },
     {
-      "id": 1803690454,
-      "productId": 3579825477,
-      "name": "2X Stamina",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12851441,
-        "name": "Revertable",
-        "deprecatedId": 3047787782
-      },
-      "displayName": "2X Stamina",
-      "displayDescription": "2x Stamina allows you to run way further without getting exhausted as much. this also increases the rate at which your stamina regens. A true sport!",
-      "displayIconImageAssetId": 116419247355424,
-      "created": "2026-04-22T16:28:45.996Z",
-      "updated": "2026-11-15T13:59:05.516Z"
-    },
-    {
       "id": 2101720939,
       "productId": 3736125292,
       "name": "Infinite Lives",
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 82294937792003,
       "created": "2026-11-25T14:21:31Z",
       "updated": "2026-11-25T14:35:33.358Z"
+    },
+    {
+      "id": 1803690454,
+      "productId": 3579825477,
+      "name": "2X Stamina",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12851441,
+        "name": "Revertable",
+        "deprecatedId": 3047787782
+      },
+      "displayName": "2X Stamina",
+      "displayDescription": "2x Stamina allows you to run way further without getting exhausted as much. this also increases the rate at which your stamina regens. A true sport!",
+      "displayIconImageAssetId": 116419247355424,
+      "created": "2026-04-22T16:28:45.996Z",
+      "updated": "2026-11-15T13:59:05.516Z"
     },
     {
       "id": 2120620498,
@@ -323,27 +323,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 1805833304,
-        "productId": 3579825724,
-        "name": "Advanced Flashlight",
-        "isForSale": true,
-        "price": 9,
-        "userBasePriceInRobux": 9,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12851441,
-          "name": "Revertable",
-          "deprecatedId": 3047787782
-        },
-        "displayName": "Advanced Flashlight",
-        "displayDescription": "Advanced Flashlight gives you an option to switch between a normal distance and a far distance which can make your visibility a lot better in darker areas.",
-        "displayIconImageAssetId": 73698346152137,
-        "created": "2026-04-22T16:28:17.31Z",
-        "updated": "2026-11-04T18:15:53.975Z"
-      },
-      {
         "id": 2061376399,
         "productId": 3723484747,
         "name": "Hunter's Eye",
@@ -363,6 +342,27 @@
         "displayIconImageAssetId": 70991342731536,
         "created": "2026-10-29T08:05:05.565Z",
         "updated": "2026-11-15T13:59:48.949Z"
+      },
+      {
+        "id": 1805833304,
+        "productId": 3579825724,
+        "name": "Advanced Flashlight",
+        "isForSale": true,
+        "price": 9,
+        "userBasePriceInRobux": 9,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12851441,
+          "name": "Revertable",
+          "deprecatedId": 3047787782
+        },
+        "displayName": "Advanced Flashlight",
+        "displayDescription": "Advanced Flashlight gives you an option to switch between a normal distance and a far distance which can make your visibility a lot better in darker areas.",
+        "displayIconImageAssetId": 73698346152137,
+        "created": "2026-04-22T16:28:17.31Z",
+        "updated": "2026-11-04T18:15:53.975Z"
       },
       {
         "id": 2121328586,
@@ -386,27 +386,6 @@
         "updated": "2026-12-13T11:46:56.373Z"
       },
       {
-        "id": 1803690454,
-        "productId": 3579825477,
-        "name": "2X Stamina",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12851441,
-          "name": "Revertable",
-          "deprecatedId": 3047787782
-        },
-        "displayName": "2X Stamina",
-        "displayDescription": "2x Stamina allows you to run way further without getting exhausted as much. this also increases the rate at which your stamina regens. A true sport!",
-        "displayIconImageAssetId": 116419247355424,
-        "created": "2026-04-22T16:28:45.996Z",
-        "updated": "2026-11-15T13:59:05.516Z"
-      },
-      {
         "id": 2101720939,
         "productId": 3736125292,
         "name": "Infinite Lives",
@@ -426,6 +405,27 @@
         "displayIconImageAssetId": 82294937792003,
         "created": "2026-11-25T14:21:31Z",
         "updated": "2026-11-25T14:35:33.358Z"
+      },
+      {
+        "id": 1803690454,
+        "productId": 3579825477,
+        "name": "2X Stamina",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12851441,
+          "name": "Revertable",
+          "deprecatedId": 3047787782
+        },
+        "displayName": "2X Stamina",
+        "displayDescription": "2x Stamina allows you to run way further without getting exhausted as much. this also increases the rate at which your stamina regens. A true sport!",
+        "displayIconImageAssetId": 116419247355424,
+        "created": "2026-04-22T16:28:45.996Z",
+        "updated": "2026-11-15T13:59:05.516Z"
       },
       {
         "id": 2120620498,

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776217266,
-  "checked_at": "2026-12-20T18:08:22Z",
+  "checked_at": "2026-12-20T19:13:37Z",
   "chart_entry": {
     "universe_id": 10776217266,
     "name": "portal tag",
-    "playing": 17003,
+    "playing": 16387,
     "root_place_id": 106379752368282,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-8a29d7cda9c1a1e58f4feb22fa8dab63/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 52
+    "rank_change": 1,
+    "rank": 51
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 12,
       "created": "2026-11-12T20:51:41.366Z",
       "updated": "2026-12-20T08:06:33.403Z",
-      "playing": 16855,
-      "visits": 10615808,
-      "favorites": 32806,
-      "likes": 7381,
-      "dislikes": 4576,
-      "likeRatio": 61.7,
+      "playing": 16198,
+      "visits": 10732340,
+      "favorites": 33202,
+      "likes": 7464,
+      "dislikes": 4610,
+      "likeRatio": 61.8,
       "peak": 17433,
       "peakAt": 1797786000,
       "trackedSince": 1797165000,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 13109,
+        "avgPlaying": 13160,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        16578,
-        16742,
         16057,
         15574,
         14561,
@@ -112,11 +110,13 @@
         16988,
         17433,
         17110,
-        17092
+        17092,
+        17150,
+        16761
       ],
       "url": "https://www.roblox.com/games/106379752368282",
-      "change1h": -3.2,
-      "change24h": 7.9,
+      "change1h": -6.1,
+      "change24h": 0.7,
       "updates": [
         {
           "ts": 1797737400,
@@ -235,27 +235,6 @@
       "updated": "2026-12-18T21:04:02.54Z"
     },
     {
-      "id": 2120316120,
-      "productId": 3745159855,
-      "name": "Dragon Portal Skin",
-      "isForSale": true,
-      "price": 105,
-      "userBasePriceInRobux": 105,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 139161117,
-        "name": "USHER OF A NEW ERA STUDIOS",
-        "deprecatedId": 11985351389
-      },
-      "displayName": "Dragon Portal Skin",
-      "displayDescription": "The Dragon skin on every portal you shoot. Yours forever. Never in a crate.",
-      "displayIconImageAssetId": 101774863897329,
-      "created": "2026-12-13T20:16:02.878Z",
-      "updated": "2026-12-18T21:04:12.71Z"
-    },
-    {
       "id": 2113923266,
       "productId": 3741800531,
       "name": "Overload",
@@ -275,27 +254,6 @@
       "displayIconImageAssetId": 112402457695755,
       "created": "2026-12-08T23:09:26.333Z",
       "updated": "2026-12-18T21:04:02.835Z"
-    },
-    {
-      "id": 2113087246,
-      "productId": 3741800584,
-      "name": "Radar",
-      "isForSale": true,
-      "price": 90,
-      "userBasePriceInRobux": 90,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 139161117,
-        "name": "USHER OF A NEW ERA STUDIOS",
-        "deprecatedId": 11985351389
-      },
-      "displayName": "Radar",
-      "displayDescription": "See the closest chaser (as a runner) or runner (as a chaser) through walls.",
-      "displayIconImageAssetId": 126977344294166,
-      "created": "2026-12-08T23:09:36.932Z",
-      "updated": "2026-12-18T21:04:11.81Z"
     },
     {
       "id": 2113105237,
@@ -338,6 +296,48 @@
       "displayIconImageAssetId": 103725126314198,
       "created": "2026-11-14T19:27:40.884Z",
       "updated": "2026-12-18T21:03:54.622Z"
+    },
+    {
+      "id": 2120316120,
+      "productId": 3745159855,
+      "name": "Dragon Portal Skin",
+      "isForSale": true,
+      "price": 105,
+      "userBasePriceInRobux": 105,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "Dragon Portal Skin",
+      "displayDescription": "The Dragon skin on every portal you shoot. Yours forever. Never in a crate.",
+      "displayIconImageAssetId": 101774863897329,
+      "created": "2026-12-13T20:16:02.878Z",
+      "updated": "2026-12-18T21:04:12.71Z"
+    },
+    {
+      "id": 2113087246,
+      "productId": 3741800584,
+      "name": "Radar",
+      "isForSale": true,
+      "price": 90,
+      "userBasePriceInRobux": 90,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "Radar",
+      "displayDescription": "See the closest chaser (as a runner) or runner (as a chaser) through walls.",
+      "displayIconImageAssetId": 126977344294166,
+      "created": "2026-12-08T23:09:36.932Z",
+      "updated": "2026-12-18T21:04:11.81Z"
     },
     {
       "id": 2089143369,
@@ -449,27 +449,6 @@
         "updated": "2026-12-18T21:04:02.54Z"
       },
       {
-        "id": 2120316120,
-        "productId": 3745159855,
-        "name": "Dragon Portal Skin",
-        "isForSale": true,
-        "price": 105,
-        "userBasePriceInRobux": 105,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 139161117,
-          "name": "USHER OF A NEW ERA STUDIOS",
-          "deprecatedId": 11985351389
-        },
-        "displayName": "Dragon Portal Skin",
-        "displayDescription": "The Dragon skin on every portal you shoot. Yours forever. Never in a crate.",
-        "displayIconImageAssetId": 101774863897329,
-        "created": "2026-12-13T20:16:02.878Z",
-        "updated": "2026-12-18T21:04:12.71Z"
-      },
-      {
         "id": 2113923266,
         "productId": 3741800531,
         "name": "Overload",
@@ -489,27 +468,6 @@
         "displayIconImageAssetId": 112402457695755,
         "created": "2026-12-08T23:09:26.333Z",
         "updated": "2026-12-18T21:04:02.835Z"
-      },
-      {
-        "id": 2113087246,
-        "productId": 3741800584,
-        "name": "Radar",
-        "isForSale": true,
-        "price": 90,
-        "userBasePriceInRobux": 90,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 139161117,
-          "name": "USHER OF A NEW ERA STUDIOS",
-          "deprecatedId": 11985351389
-        },
-        "displayName": "Radar",
-        "displayDescription": "See the closest chaser (as a runner) or runner (as a chaser) through walls.",
-        "displayIconImageAssetId": 126977344294166,
-        "created": "2026-12-08T23:09:36.932Z",
-        "updated": "2026-12-18T21:04:11.81Z"
       },
       {
         "id": 2113105237,
@@ -552,6 +510,48 @@
         "displayIconImageAssetId": 103725126314198,
         "created": "2026-11-14T19:27:40.884Z",
         "updated": "2026-12-18T21:03:54.622Z"
+      },
+      {
+        "id": 2120316120,
+        "productId": 3745159855,
+        "name": "Dragon Portal Skin",
+        "isForSale": true,
+        "price": 105,
+        "userBasePriceInRobux": 105,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "Dragon Portal Skin",
+        "displayDescription": "The Dragon skin on every portal you shoot. Yours forever. Never in a crate.",
+        "displayIconImageAssetId": 101774863897329,
+        "created": "2026-12-13T20:16:02.878Z",
+        "updated": "2026-12-18T21:04:12.71Z"
+      },
+      {
+        "id": 2113087246,
+        "productId": 3741800584,
+        "name": "Radar",
+        "isForSale": true,
+        "price": 90,
+        "userBasePriceInRobux": 90,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "Radar",
+        "displayDescription": "See the closest chaser (as a runner) or runner (as a chaser) through walls.",
+        "displayIconImageAssetId": 126977344294166,
+        "created": "2026-12-08T23:09:36.932Z",
+        "updated": "2026-12-18T21:04:11.81Z"
       },
       {
         "id": 2089143369,

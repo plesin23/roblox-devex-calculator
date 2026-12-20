@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 5753515186,
-  "checked_at": "2026-12-20T18:08:58Z",
+  "checked_at": "2026-12-20T19:14:10Z",
   "chart_entry": {
     "universe_id": 5753515186,
     "name": "The Eastern War [REVAMP]",
-    "playing": 2970,
+    "playing": 2858,
     "root_place_id": 16740784399,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d25550f4979745141a3b2ecf53d03555/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 74
+    "rank_change": 3,
+    "rank": 71
   },
   "robloxGame": null,
   "secondary": {
@@ -30,21 +30,21 @@
       "maxPlayers": 10,
       "created": "2024-03-14T13:07:35.93Z",
       "updated": "2026-12-20T16:26:22.673Z",
-      "playing": 2992,
-      "visits": 69205428,
-      "favorites": 376869,
-      "likes": 72238,
-      "dislikes": 28178,
+      "playing": 2895,
+      "visits": 69217997,
+      "favorites": 377058,
+      "likes": 72259,
+      "dislikes": 28189,
       "likeRatio": 71.9,
-      "peak": 2992,
-      "peakAt": 1797790138,
+      "peak": 3023,
+      "peakAt": 1797790500,
       "trackedSince": 1797356349,
       "estRevenue": {
         "monthlyUsd": 29695,
         "lowUsd": 17817,
         "highUsd": 47512,
         "monthlyRobux": 7814510,
-        "avgPlaying": 2149,
+        "avgPlaying": 2190,
         "basis": "Top Earning chart",
         "earningRank": 399,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        2203,
-        2294,
         2105,
         1589,
         1529,
@@ -110,10 +108,12 @@
         2693,
         2804,
         2856,
-        2966
+        2966,
+        2981,
+        2909
       ],
       "url": "https://www.roblox.com/games/16740784399",
-      "change1h": 5.7,
+      "change1h": -4.2,
       "change24h": null,
       "updates": [
         {
@@ -303,27 +303,6 @@
       "updated": "2026-12-10T23:16:29.935Z"
     },
     {
-      "id": 894541765,
-      "productId": 1909945236,
-      "name": "Coalition Expansion ",
-      "isForSale": true,
-      "price": 250,
-      "userBasePriceInRobux": 250,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34003483,
-        "name": "Military Productions,",
-        "deprecatedId": 5664957745
-      },
-      "displayName": "Coalition Expansion ",
-      "displayDescription": "Heavy armour for the Coalition, straight from the deployment menu.\n\nINCLUDES\n- Challenger 2 main battle tank\n- CV9040 IFV\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOUTSKIRTS OF ADEN + YEHVIKA // COALITION ONLY\nNo refunds.",
-      "displayIconImageAssetId": 71575284751923,
-      "created": "2024-08-16T18:53:52.457Z",
-      "updated": "2026-12-20T18:08:23.661Z"
-    },
-    {
       "id": 2123596875,
       "productId": 3746442311,
       "name": "CIA SAC Kit",
@@ -345,12 +324,12 @@
       "updated": "2026-12-15T21:41:17.951Z"
     },
     {
-      "id": 761756767,
-      "productId": 1788488732,
-      "name": "AT4 Anti Tank Kit",
+      "id": 894541765,
+      "productId": 1909945236,
+      "name": "Coalition Expansion ",
       "isForSale": true,
-      "price": 350,
-      "userBasePriceInRobux": 350,
+      "price": 250,
+      "userBasePriceInRobux": 250,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -359,11 +338,11 @@
         "name": "Military Productions,",
         "deprecatedId": 5664957745
       },
-      "displayName": "AT4 Anti Tank Kit",
-      "displayDescription": "Stop armour in its tracks.\n\nINCLUDES\n- AT4 anti-tank launcher\n- Uniform that carries the AT4 on your back\n\nALL MAPS // BOTH TEAMS\nNo refunds.",
-      "displayIconImageAssetId": 80589559000378,
-      "created": "2024-03-28T15:16:22.788Z",
-      "updated": "2026-12-10T23:16:29.217Z"
+      "displayName": "Coalition Expansion ",
+      "displayDescription": "Heavy armour for the Coalition, straight from the deployment menu.\n\nINCLUDES\n- Challenger 2 main battle tank\n- CV9040 IFV\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOUTSKIRTS OF ADEN + YEHVIKA // COALITION ONLY\nNo refunds.",
+      "displayIconImageAssetId": 71575284751923,
+      "created": "2024-08-16T18:53:52.457Z",
+      "updated": "2026-12-20T18:08:23.661Z"
     },
     {
       "id": 761738830,
@@ -385,6 +364,27 @@
       "displayIconImageAssetId": 89441078331537,
       "created": "2024-03-28T15:15:01.965Z",
       "updated": "2026-12-10T23:16:30.274Z"
+    },
+    {
+      "id": 761756767,
+      "productId": 1788488732,
+      "name": "AT4 Anti Tank Kit",
+      "isForSale": true,
+      "price": 350,
+      "userBasePriceInRobux": 350,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34003483,
+        "name": "Military Productions,",
+        "deprecatedId": 5664957745
+      },
+      "displayName": "AT4 Anti Tank Kit",
+      "displayDescription": "Stop armour in its tracks.\n\nINCLUDES\n- AT4 anti-tank launcher\n- Uniform that carries the AT4 on your back\n\nALL MAPS // BOTH TEAMS\nNo refunds.",
+      "displayIconImageAssetId": 80589559000378,
+      "created": "2024-03-28T15:16:22.788Z",
+      "updated": "2026-12-10T23:16:29.217Z"
     },
     {
       "id": 1415154585,
@@ -471,27 +471,6 @@
       "updated": "2026-12-10T23:16:14.534Z"
     },
     {
-      "id": 762293625,
-      "productId": 1788602362,
-      "name": "MARSOC KIT",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34003483,
-        "name": "Military Productions,",
-        "deprecatedId": 5664957745
-      },
-      "displayName": "MARSOC KIT",
-      "displayDescription": "MARSOC operator kit for the Rifleman class.\n\nINCLUDES\n- MARSOC uniform\n- M4 SOPMOD with EOTech\n- Glock 19\n- Dressing\n\nALL MAPS // COALITION ONLY\nNo refunds.",
-      "displayIconImageAssetId": 126964518843181,
-      "created": "2024-03-28T18:05:40.349Z",
-      "updated": "2026-12-10T23:16:43.026Z"
-    },
-    {
       "id": 836211723,
       "productId": 1850460889,
       "name": "73rd SF Kit",
@@ -511,6 +490,27 @@
       "displayIconImageAssetId": 104862303511468,
       "created": "2024-06-15T12:25:38.001Z",
       "updated": "2026-12-10T23:16:28.839Z"
+    },
+    {
+      "id": 762293625,
+      "productId": 1788602362,
+      "name": "MARSOC KIT",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34003483,
+        "name": "Military Productions,",
+        "deprecatedId": 5664957745
+      },
+      "displayName": "MARSOC KIT",
+      "displayDescription": "MARSOC operator kit for the Rifleman class.\n\nINCLUDES\n- MARSOC uniform\n- M4 SOPMOD with EOTech\n- Glock 19\n- Dressing\n\nALL MAPS // COALITION ONLY\nNo refunds.",
+      "displayIconImageAssetId": 126964518843181,
+      "created": "2024-03-28T18:05:40.349Z",
+      "updated": "2026-12-10T23:16:43.026Z"
     },
     {
       "id": 798109268,
@@ -558,9 +558,9 @@
       "id": 2129017275,
       "productId": 3748873746,
       "name": "Allegiance Expansion",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 250,
+      "userBasePriceInRobux": 250,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -570,10 +570,10 @@
         "deprecatedId": 5664957745
       },
       "displayName": "Allegiance Expansion",
-      "displayDescription": "",
-      "displayIconImageAssetId": 72840021203634,
+      "displayDescription": "Heavy armour for the Allegiance, straight from the deployment menu.\n\nINCLUDES\n- T-80BV main battle tank\n- BMP-3 infantry fighting vehicle\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOutskirts of Aden and Yehvika. Allegiance only.\nNo refunds.",
+      "displayIconImageAssetId": 102176379949964,
       "created": "2026-12-20T16:37:47.618Z",
-      "updated": "2026-12-20T17:55:55.199Z"
+      "updated": "2026-12-20T18:59:25.176Z"
     },
     {
       "id": 1420201515,
@@ -748,27 +748,6 @@
         "updated": "2026-12-10T23:16:29.935Z"
       },
       {
-        "id": 894541765,
-        "productId": 1909945236,
-        "name": "Coalition Expansion ",
-        "isForSale": true,
-        "price": 250,
-        "userBasePriceInRobux": 250,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34003483,
-          "name": "Military Productions,",
-          "deprecatedId": 5664957745
-        },
-        "displayName": "Coalition Expansion ",
-        "displayDescription": "Heavy armour for the Coalition, straight from the deployment menu.\n\nINCLUDES\n- Challenger 2 main battle tank\n- CV9040 IFV\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOUTSKIRTS OF ADEN + YEHVIKA // COALITION ONLY\nNo refunds.",
-        "displayIconImageAssetId": 71575284751923,
-        "created": "2024-08-16T18:53:52.457Z",
-        "updated": "2026-12-20T18:08:23.661Z"
-      },
-      {
         "id": 2123596875,
         "productId": 3746442311,
         "name": "CIA SAC Kit",
@@ -790,12 +769,12 @@
         "updated": "2026-12-15T21:41:17.951Z"
       },
       {
-        "id": 761756767,
-        "productId": 1788488732,
-        "name": "AT4 Anti Tank Kit",
+        "id": 894541765,
+        "productId": 1909945236,
+        "name": "Coalition Expansion ",
         "isForSale": true,
-        "price": 350,
-        "userBasePriceInRobux": 350,
+        "price": 250,
+        "userBasePriceInRobux": 250,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -804,11 +783,11 @@
           "name": "Military Productions,",
           "deprecatedId": 5664957745
         },
-        "displayName": "AT4 Anti Tank Kit",
-        "displayDescription": "Stop armour in its tracks.\n\nINCLUDES\n- AT4 anti-tank launcher\n- Uniform that carries the AT4 on your back\n\nALL MAPS // BOTH TEAMS\nNo refunds.",
-        "displayIconImageAssetId": 80589559000378,
-        "created": "2024-03-28T15:16:22.788Z",
-        "updated": "2026-12-10T23:16:29.217Z"
+        "displayName": "Coalition Expansion ",
+        "displayDescription": "Heavy armour for the Coalition, straight from the deployment menu.\n\nINCLUDES\n- Challenger 2 main battle tank\n- CV9040 IFV\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOUTSKIRTS OF ADEN + YEHVIKA // COALITION ONLY\nNo refunds.",
+        "displayIconImageAssetId": 71575284751923,
+        "created": "2024-08-16T18:53:52.457Z",
+        "updated": "2026-12-20T18:08:23.661Z"
       },
       {
         "id": 761738830,
@@ -830,6 +809,27 @@
         "displayIconImageAssetId": 89441078331537,
         "created": "2024-03-28T15:15:01.965Z",
         "updated": "2026-12-10T23:16:30.274Z"
+      },
+      {
+        "id": 761756767,
+        "productId": 1788488732,
+        "name": "AT4 Anti Tank Kit",
+        "isForSale": true,
+        "price": 350,
+        "userBasePriceInRobux": 350,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34003483,
+          "name": "Military Productions,",
+          "deprecatedId": 5664957745
+        },
+        "displayName": "AT4 Anti Tank Kit",
+        "displayDescription": "Stop armour in its tracks.\n\nINCLUDES\n- AT4 anti-tank launcher\n- Uniform that carries the AT4 on your back\n\nALL MAPS // BOTH TEAMS\nNo refunds.",
+        "displayIconImageAssetId": 80589559000378,
+        "created": "2024-03-28T15:16:22.788Z",
+        "updated": "2026-12-10T23:16:29.217Z"
       },
       {
         "id": 1415154585,
@@ -916,27 +916,6 @@
         "updated": "2026-12-10T23:16:14.534Z"
       },
       {
-        "id": 762293625,
-        "productId": 1788602362,
-        "name": "MARSOC KIT",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34003483,
-          "name": "Military Productions,",
-          "deprecatedId": 5664957745
-        },
-        "displayName": "MARSOC KIT",
-        "displayDescription": "MARSOC operator kit for the Rifleman class.\n\nINCLUDES\n- MARSOC uniform\n- M4 SOPMOD with EOTech\n- Glock 19\n- Dressing\n\nALL MAPS // COALITION ONLY\nNo refunds.",
-        "displayIconImageAssetId": 126964518843181,
-        "created": "2024-03-28T18:05:40.349Z",
-        "updated": "2026-12-10T23:16:43.026Z"
-      },
-      {
         "id": 836211723,
         "productId": 1850460889,
         "name": "73rd SF Kit",
@@ -956,6 +935,27 @@
         "displayIconImageAssetId": 104862303511468,
         "created": "2024-06-15T12:25:38.001Z",
         "updated": "2026-12-10T23:16:28.839Z"
+      },
+      {
+        "id": 762293625,
+        "productId": 1788602362,
+        "name": "MARSOC KIT",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34003483,
+          "name": "Military Productions,",
+          "deprecatedId": 5664957745
+        },
+        "displayName": "MARSOC KIT",
+        "displayDescription": "MARSOC operator kit for the Rifleman class.\n\nINCLUDES\n- MARSOC uniform\n- M4 SOPMOD with EOTech\n- Glock 19\n- Dressing\n\nALL MAPS // COALITION ONLY\nNo refunds.",
+        "displayIconImageAssetId": 126964518843181,
+        "created": "2024-03-28T18:05:40.349Z",
+        "updated": "2026-12-10T23:16:43.026Z"
       },
       {
         "id": 798109268,
@@ -1003,9 +1003,9 @@
         "id": 2129017275,
         "productId": 3748873746,
         "name": "Allegiance Expansion",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 250,
+        "userBasePriceInRobux": 250,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1015,10 +1015,10 @@
           "deprecatedId": 5664957745
         },
         "displayName": "Allegiance Expansion",
-        "displayDescription": "",
-        "displayIconImageAssetId": 72840021203634,
+        "displayDescription": "Heavy armour for the Allegiance, straight from the deployment menu.\n\nINCLUDES\n- T-80BV main battle tank\n- BMP-3 infantry fighting vehicle\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOutskirts of Aden and Yehvika. Allegiance only.\nNo refunds.",
+        "displayIconImageAssetId": 102176379949964,
         "created": "2026-12-20T16:37:47.618Z",
-        "updated": "2026-12-20T17:55:55.199Z"
+        "updated": "2026-12-20T18:59:25.176Z"
       },
       {
         "id": 1420201515,

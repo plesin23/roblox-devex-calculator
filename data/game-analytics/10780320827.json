@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10780320827,
-  "checked_at": "2026-12-20T18:05:30Z",
+  "checked_at": "2026-12-20T19:10:49Z",
   "chart_entry": {
     "universe_id": 10780320827,
     "name": "Ragdoll Prison (MULTIPLAYER)",
-    "playing": 53695,
+    "playing": 52938,
     "root_place_id": 92528719214375,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ee351327b06e1ae20d0e0b26a13d5458/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 4
+    "rank_change": 1,
+    "rank": 3
   },
   "robloxGame": null,
   "secondary": {
@@ -30,21 +30,21 @@
       "maxPlayers": 1,
       "created": "2026-12-02T00:26:05.406Z",
       "updated": "2026-12-20T09:23:31.917Z",
-      "playing": 53829,
-      "visits": 18627934,
-      "favorites": 65769,
-      "likes": 15327,
-      "dislikes": 9615,
+      "playing": 52717,
+      "visits": 18835454,
+      "favorites": 66418,
+      "likes": 15495,
+      "dislikes": 9699,
       "likeRatio": 61.5,
-      "peak": 54083,
-      "peakAt": 1797789600,
+      "peak": 54330,
+      "peakAt": 1797792300,
       "trackedSince": 1797096600,
       "estRevenue": {
         "monthlyUsd": 24401,
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 41885,
+        "avgPlaying": 42044,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        52828,
-        52772,
         52867,
         51954,
         49801,
@@ -112,11 +110,13 @@
         51557,
         52487,
         53193,
-        54083
+        54083,
+        54311,
+        53654
       ],
       "url": "https://www.roblox.com/games/92528719214375",
-      "change1h": 2.6,
-      "change24h": 1.6,
+      "change1h": -2.1,
+      "change24h": 0.7,
       "updates": [
         {
           "ts": 1797757200,
@@ -256,6 +256,27 @@
       "updated": "2026-12-18T08:55:42.493Z"
     },
     {
+      "id": 2124083522,
+      "productId": 3746971002,
+      "name": "Arsenal",
+      "isForSale": true,
+      "price": 1399,
+      "userBasePriceInRobux": 1399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 502476408,
+        "name": "Ragdoll Prison Game",
+        "deprecatedId": 12119731005
+      },
+      "displayName": "Arsenal",
+      "displayDescription": "Every weapon pass, now and in the future. Pick each weapon up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-17T00:29:54.573Z",
+      "updated": "2026-12-18T15:16:46.901Z"
+    },
+    {
       "id": 2109635069,
       "productId": 3739128870,
       "name": "VIP Cell",
@@ -298,69 +319,6 @@
       "updated": "2026-12-10T17:57:37.905Z"
     },
     {
-      "id": 2107944124,
-      "productId": 3739128994,
-      "name": "Smuggler Pack",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 502476408,
-        "name": "Ragdoll Prison Game",
-        "deprecatedId": 12119731005
-      },
-      "displayName": "Smuggler Pack",
-      "displayDescription": "Every sentence starts with contraband already in your pockets: a shiv, a bandage and a commissary token. You get the first set the moment you buy it.",
-      "displayIconImageAssetId": 103049470603642,
-      "created": "2026-12-03T16:51:22.943Z",
-      "updated": "2026-12-10T17:57:37.905Z"
-    },
-    {
-      "id": 2124083522,
-      "productId": 3746971002,
-      "name": "Arsenal",
-      "isForSale": true,
-      "price": 1399,
-      "userBasePriceInRobux": 1399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 502476408,
-        "name": "Ragdoll Prison Game",
-        "deprecatedId": 12119731005
-      },
-      "displayName": "Arsenal",
-      "displayDescription": "Every weapon pass, now and in the future. Pick each weapon up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-17T00:29:54.573Z",
-      "updated": "2026-12-18T15:16:46.901Z"
-    },
-    {
-      "id": 2127776341,
-      "productId": 3746971126,
-      "name": "One Punch",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 502476408,
-        "name": "Ragdoll Prison Game",
-        "deprecatedId": 12119731005
-      },
-      "displayName": "One Punch",
-      "displayDescription": "Single-player only (not in Online). One punch knocks anyone down.",
-      "displayIconImageAssetId": 139042616841745,
-      "created": "2026-12-17T00:30:20.79Z",
-      "updated": "2026-12-18T15:16:46.901Z"
-    },
-    {
       "id": 2123927449,
       "productId": 3746971135,
       "name": "Super Strength",
@@ -382,9 +340,9 @@
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
-      "id": 2109563051,
-      "productId": 3739129196,
-      "name": "Double Pay",
+      "id": 2107944124,
+      "productId": 3739128994,
+      "name": "Smuggler Pack",
       "isForSale": true,
       "price": 99,
       "userBasePriceInRobux": 99,
@@ -396,31 +354,10 @@
         "name": "Ragdoll Prison Game",
         "deprecatedId": 12119731005
       },
-      "displayName": "Double Pay",
-      "displayDescription": "Work duty pays double: every finished shift and overtime takes twice as many hours off your sentence and earns twice the commissary tokens.",
-      "displayIconImageAssetId": 112903628415476,
-      "created": "2026-12-03T16:52:01.8Z",
-      "updated": "2026-12-10T17:57:37.905Z"
-    },
-    {
-      "id": 2109401168,
-      "productId": 3739129096,
-      "name": "Big Stash",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 502476408,
-        "name": "Ragdoll Prison Game",
-        "deprecatedId": 12119731005
-      },
-      "displayName": "Big Stash",
-      "displayDescription": "Your mattress hides up to 10 items instead of 4. More room for shivs, tools and tokens when the guards toss your cell.",
-      "displayIconImageAssetId": 111945241916140,
-      "created": "2026-12-03T16:51:42.523Z",
+      "displayName": "Smuggler Pack",
+      "displayDescription": "Every sentence starts with contraband already in your pockets: a shiv, a bandage and a commissary token. You get the first set the moment you buy it.",
+      "displayIconImageAssetId": 103049470603642,
+      "created": "2026-12-03T16:51:22.943Z",
       "updated": "2026-12-10T17:57:37.905Z"
     },
     {
@@ -445,12 +382,12 @@
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
-      "id": 2126803052,
-      "productId": 3746970560,
-      "name": "Shiv",
+      "id": 2127776341,
+      "productId": 3746971126,
+      "name": "One Punch",
       "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
+      "price": 69,
+      "userBasePriceInRobux": 69,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -459,11 +396,32 @@
         "name": "Ragdoll Prison Game",
         "deprecatedId": 12119731005
       },
-      "displayName": "Shiv",
-      "displayDescription": "Your own shiv, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 104935325271563,
-      "created": "2026-12-17T00:28:10.484Z",
+      "displayName": "One Punch",
+      "displayDescription": "Single-player only (not in Online). One punch knocks anyone down.",
+      "displayIconImageAssetId": 139042616841745,
+      "created": "2026-12-17T00:30:20.79Z",
       "updated": "2026-12-18T15:16:46.901Z"
+    },
+    {
+      "id": 2109563051,
+      "productId": 3739129196,
+      "name": "Double Pay",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 502476408,
+        "name": "Ragdoll Prison Game",
+        "deprecatedId": 12119731005
+      },
+      "displayName": "Double Pay",
+      "displayDescription": "Work duty pays double: every finished shift and overtime takes twice as many hours off your sentence and earns twice the commissary tokens.",
+      "displayIconImageAssetId": 112903628415476,
+      "created": "2026-12-03T16:52:01.8Z",
+      "updated": "2026-12-10T17:57:37.905Z"
     },
     {
       "id": 2126245130,
@@ -508,12 +466,12 @@
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
-      "id": 2128028307,
-      "productId": 3746970744,
-      "name": "Taser",
+      "id": 2109401168,
+      "productId": 3739129096,
+      "name": "Big Stash",
       "isForSale": true,
-      "price": 45,
-      "userBasePriceInRobux": 45,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -522,11 +480,11 @@
         "name": "Ragdoll Prison Game",
         "deprecatedId": 12119731005
       },
-      "displayName": "Taser",
-      "displayDescription": "Your own taser, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 101603454220713,
-      "created": "2026-12-17T00:29:03.577Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "displayName": "Big Stash",
+      "displayDescription": "Your mattress hides up to 10 items instead of 4. More room for shivs, tools and tokens when the guards toss your cell.",
+      "displayIconImageAssetId": 111945241916140,
+      "created": "2026-12-03T16:51:42.523Z",
+      "updated": "2026-12-10T17:57:37.905Z"
     },
     {
       "id": 2125591677,
@@ -550,12 +508,12 @@
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
-      "id": 2123683881,
-      "productId": 3746970733,
-      "name": "Riot Shield",
+      "id": 2126803052,
+      "productId": 3746970560,
+      "name": "Shiv",
       "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
+      "price": 25,
+      "userBasePriceInRobux": 25,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -564,10 +522,10 @@
         "name": "Ragdoll Prison Game",
         "deprecatedId": 12119731005
       },
-      "displayName": "Riot Shield",
-      "displayDescription": "Your own riot shield, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 131746035280908,
-      "created": "2026-12-17T00:29:00.709Z",
+      "displayName": "Shiv",
+      "displayDescription": "Your own shiv, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+      "displayIconImageAssetId": 104935325271563,
+      "created": "2026-12-17T00:28:10.484Z",
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
@@ -592,12 +550,12 @@
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
-      "id": 2126671022,
-      "productId": 3746970757,
-      "name": "Pepper Spray Cannon",
+      "id": 2128028307,
+      "productId": 3746970744,
+      "name": "Taser",
       "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
+      "price": 45,
+      "userBasePriceInRobux": 45,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -606,10 +564,31 @@
         "name": "Ragdoll Prison Game",
         "deprecatedId": 12119731005
       },
-      "displayName": "Pepper Spray Cannon",
-      "displayDescription": "Your own pepper spray cannon, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 96603871247689,
-      "created": "2026-12-17T00:29:06.441Z",
+      "displayName": "Taser",
+      "displayDescription": "Your own taser, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+      "displayIconImageAssetId": 101603454220713,
+      "created": "2026-12-17T00:29:03.577Z",
+      "updated": "2026-12-18T15:16:46.901Z"
+    },
+    {
+      "id": 2123683881,
+      "productId": 3746970733,
+      "name": "Riot Shield",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 502476408,
+        "name": "Ragdoll Prison Game",
+        "deprecatedId": 12119731005
+      },
+      "displayName": "Riot Shield",
+      "displayDescription": "Your own riot shield, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+      "displayIconImageAssetId": 131746035280908,
+      "created": "2026-12-17T00:29:00.709Z",
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
@@ -634,12 +613,12 @@
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
-      "id": 2123857337,
-      "productId": 3746970728,
-      "name": "Lunch Tray Launcher",
+      "id": 2126671022,
+      "productId": 3746970757,
+      "name": "Pepper Spray Cannon",
       "isForSale": true,
-      "price": 35,
-      "userBasePriceInRobux": 35,
+      "price": 49,
+      "userBasePriceInRobux": 49,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -648,10 +627,10 @@
         "name": "Ragdoll Prison Game",
         "deprecatedId": 12119731005
       },
-      "displayName": "Lunch Tray Launcher",
-      "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 98021936873239,
-      "created": "2026-12-17T00:28:57.985Z",
+      "displayName": "Pepper Spray Cannon",
+      "displayDescription": "Your own pepper spray cannon, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+      "displayIconImageAssetId": 96603871247689,
+      "created": "2026-12-17T00:29:06.441Z",
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
@@ -673,6 +652,27 @@
       "displayDescription": "Your own soap bar grenade, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
       "displayIconImageAssetId": 86824591577099,
       "created": "2026-12-17T00:28:33.163Z",
+      "updated": "2026-12-18T15:16:46.901Z"
+    },
+    {
+      "id": 2123857337,
+      "productId": 3746970728,
+      "name": "Lunch Tray Launcher",
+      "isForSale": true,
+      "price": 35,
+      "userBasePriceInRobux": 35,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 502476408,
+        "name": "Ragdoll Prison Game",
+        "deprecatedId": 12119731005
+      },
+      "displayName": "Lunch Tray Launcher",
+      "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+      "displayIconImageAssetId": 98021936873239,
+      "created": "2026-12-17T00:28:57.985Z",
       "updated": "2026-12-18T15:16:46.901Z"
     },
     {
@@ -785,6 +785,27 @@
         "updated": "2026-12-18T08:55:42.493Z"
       },
       {
+        "id": 2124083522,
+        "productId": 3746971002,
+        "name": "Arsenal",
+        "isForSale": true,
+        "price": 1399,
+        "userBasePriceInRobux": 1399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 502476408,
+          "name": "Ragdoll Prison Game",
+          "deprecatedId": 12119731005
+        },
+        "displayName": "Arsenal",
+        "displayDescription": "Every weapon pass, now and in the future. Pick each weapon up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-17T00:29:54.573Z",
+        "updated": "2026-12-18T15:16:46.901Z"
+      },
+      {
         "id": 2109635069,
         "productId": 3739128870,
         "name": "VIP Cell",
@@ -827,69 +848,6 @@
         "updated": "2026-12-10T17:57:37.905Z"
       },
       {
-        "id": 2107944124,
-        "productId": 3739128994,
-        "name": "Smuggler Pack",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 502476408,
-          "name": "Ragdoll Prison Game",
-          "deprecatedId": 12119731005
-        },
-        "displayName": "Smuggler Pack",
-        "displayDescription": "Every sentence starts with contraband already in your pockets: a shiv, a bandage and a commissary token. You get the first set the moment you buy it.",
-        "displayIconImageAssetId": 103049470603642,
-        "created": "2026-12-03T16:51:22.943Z",
-        "updated": "2026-12-10T17:57:37.905Z"
-      },
-      {
-        "id": 2124083522,
-        "productId": 3746971002,
-        "name": "Arsenal",
-        "isForSale": true,
-        "price": 1399,
-        "userBasePriceInRobux": 1399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 502476408,
-          "name": "Ragdoll Prison Game",
-          "deprecatedId": 12119731005
-        },
-        "displayName": "Arsenal",
-        "displayDescription": "Every weapon pass, now and in the future. Pick each weapon up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-17T00:29:54.573Z",
-        "updated": "2026-12-18T15:16:46.901Z"
-      },
-      {
-        "id": 2127776341,
-        "productId": 3746971126,
-        "name": "One Punch",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 502476408,
-          "name": "Ragdoll Prison Game",
-          "deprecatedId": 12119731005
-        },
-        "displayName": "One Punch",
-        "displayDescription": "Single-player only (not in Online). One punch knocks anyone down.",
-        "displayIconImageAssetId": 139042616841745,
-        "created": "2026-12-17T00:30:20.79Z",
-        "updated": "2026-12-18T15:16:46.901Z"
-      },
-      {
         "id": 2123927449,
         "productId": 3746971135,
         "name": "Super Strength",
@@ -911,9 +869,9 @@
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {
-        "id": 2109563051,
-        "productId": 3739129196,
-        "name": "Double Pay",
+        "id": 2107944124,
+        "productId": 3739128994,
+        "name": "Smuggler Pack",
         "isForSale": true,
         "price": 99,
         "userBasePriceInRobux": 99,
@@ -925,31 +883,10 @@
           "name": "Ragdoll Prison Game",
           "deprecatedId": 12119731005
         },
-        "displayName": "Double Pay",
-        "displayDescription": "Work duty pays double: every finished shift and overtime takes twice as many hours off your sentence and earns twice the commissary tokens.",
-        "displayIconImageAssetId": 112903628415476,
-        "created": "2026-12-03T16:52:01.8Z",
-        "updated": "2026-12-10T17:57:37.905Z"
-      },
-      {
-        "id": 2109401168,
-        "productId": 3739129096,
-        "name": "Big Stash",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 502476408,
-          "name": "Ragdoll Prison Game",
-          "deprecatedId": 12119731005
-        },
-        "displayName": "Big Stash",
-        "displayDescription": "Your mattress hides up to 10 items instead of 4. More room for shivs, tools and tokens when the guards toss your cell.",
-        "displayIconImageAssetId": 111945241916140,
-        "created": "2026-12-03T16:51:42.523Z",
+        "displayName": "Smuggler Pack",
+        "displayDescription": "Every sentence starts with contraband already in your pockets: a shiv, a bandage and a commissary token. You get the first set the moment you buy it.",
+        "displayIconImageAssetId": 103049470603642,
+        "created": "2026-12-03T16:51:22.943Z",
         "updated": "2026-12-10T17:57:37.905Z"
       },
       {
@@ -974,12 +911,12 @@
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {
-        "id": 2126803052,
-        "productId": 3746970560,
-        "name": "Shiv",
+        "id": 2127776341,
+        "productId": 3746971126,
+        "name": "One Punch",
         "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
+        "price": 69,
+        "userBasePriceInRobux": 69,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -988,11 +925,32 @@
           "name": "Ragdoll Prison Game",
           "deprecatedId": 12119731005
         },
-        "displayName": "Shiv",
-        "displayDescription": "Your own shiv, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 104935325271563,
-        "created": "2026-12-17T00:28:10.484Z",
+        "displayName": "One Punch",
+        "displayDescription": "Single-player only (not in Online). One punch knocks anyone down.",
+        "displayIconImageAssetId": 139042616841745,
+        "created": "2026-12-17T00:30:20.79Z",
         "updated": "2026-12-18T15:16:46.901Z"
+      },
+      {
+        "id": 2109563051,
+        "productId": 3739129196,
+        "name": "Double Pay",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 502476408,
+          "name": "Ragdoll Prison Game",
+          "deprecatedId": 12119731005
+        },
+        "displayName": "Double Pay",
+        "displayDescription": "Work duty pays double: every finished shift and overtime takes twice as many hours off your sentence and earns twice the commissary tokens.",
+        "displayIconImageAssetId": 112903628415476,
+        "created": "2026-12-03T16:52:01.8Z",
+        "updated": "2026-12-10T17:57:37.905Z"
       },
       {
         "id": 2126245130,
@@ -1037,12 +995,12 @@
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {
-        "id": 2128028307,
-        "productId": 3746970744,
-        "name": "Taser",
+        "id": 2109401168,
+        "productId": 3739129096,
+        "name": "Big Stash",
         "isForSale": true,
-        "price": 45,
-        "userBasePriceInRobux": 45,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1051,11 +1009,11 @@
           "name": "Ragdoll Prison Game",
           "deprecatedId": 12119731005
         },
-        "displayName": "Taser",
-        "displayDescription": "Your own taser, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 101603454220713,
-        "created": "2026-12-17T00:29:03.577Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "displayName": "Big Stash",
+        "displayDescription": "Your mattress hides up to 10 items instead of 4. More room for shivs, tools and tokens when the guards toss your cell.",
+        "displayIconImageAssetId": 111945241916140,
+        "created": "2026-12-03T16:51:42.523Z",
+        "updated": "2026-12-10T17:57:37.905Z"
       },
       {
         "id": 2125591677,
@@ -1079,12 +1037,12 @@
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {
-        "id": 2123683881,
-        "productId": 3746970733,
-        "name": "Riot Shield",
+        "id": 2126803052,
+        "productId": 3746970560,
+        "name": "Shiv",
         "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
+        "price": 25,
+        "userBasePriceInRobux": 25,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1093,10 +1051,10 @@
           "name": "Ragdoll Prison Game",
           "deprecatedId": 12119731005
         },
-        "displayName": "Riot Shield",
-        "displayDescription": "Your own riot shield, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 131746035280908,
-        "created": "2026-12-17T00:29:00.709Z",
+        "displayName": "Shiv",
+        "displayDescription": "Your own shiv, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+        "displayIconImageAssetId": 104935325271563,
+        "created": "2026-12-17T00:28:10.484Z",
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {
@@ -1121,12 +1079,12 @@
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {
-        "id": 2126671022,
-        "productId": 3746970757,
-        "name": "Pepper Spray Cannon",
+        "id": 2128028307,
+        "productId": 3746970744,
+        "name": "Taser",
         "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
+        "price": 45,
+        "userBasePriceInRobux": 45,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1135,10 +1093,31 @@
           "name": "Ragdoll Prison Game",
           "deprecatedId": 12119731005
         },
-        "displayName": "Pepper Spray Cannon",
-        "displayDescription": "Your own pepper spray cannon, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 96603871247689,
-        "created": "2026-12-17T00:29:06.441Z",
+        "displayName": "Taser",
+        "displayDescription": "Your own taser, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+        "displayIconImageAssetId": 101603454220713,
+        "created": "2026-12-17T00:29:03.577Z",
+        "updated": "2026-12-18T15:16:46.901Z"
+      },
+      {
+        "id": 2123683881,
+        "productId": 3746970733,
+        "name": "Riot Shield",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 502476408,
+          "name": "Ragdoll Prison Game",
+          "deprecatedId": 12119731005
+        },
+        "displayName": "Riot Shield",
+        "displayDescription": "Your own riot shield, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+        "displayIconImageAssetId": 131746035280908,
+        "created": "2026-12-17T00:29:00.709Z",
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {
@@ -1163,12 +1142,12 @@
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {
-        "id": 2123857337,
-        "productId": 3746970728,
-        "name": "Lunch Tray Launcher",
+        "id": 2126671022,
+        "productId": 3746970757,
+        "name": "Pepper Spray Cannon",
         "isForSale": true,
-        "price": 35,
-        "userBasePriceInRobux": 35,
+        "price": 49,
+        "userBasePriceInRobux": 49,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1177,10 +1156,10 @@
           "name": "Ragdoll Prison Game",
           "deprecatedId": 12119731005
         },
-        "displayName": "Lunch Tray Launcher",
-        "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 98021936873239,
-        "created": "2026-12-17T00:28:57.985Z",
+        "displayName": "Pepper Spray Cannon",
+        "displayDescription": "Your own pepper spray cannon, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+        "displayIconImageAssetId": 96603871247689,
+        "created": "2026-12-17T00:29:06.441Z",
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {
@@ -1202,6 +1181,27 @@
         "displayDescription": "Your own soap bar grenade, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
         "displayIconImageAssetId": 86824591577099,
         "created": "2026-12-17T00:28:33.163Z",
+        "updated": "2026-12-18T15:16:46.901Z"
+      },
+      {
+        "id": 2123857337,
+        "productId": 3746970728,
+        "name": "Lunch Tray Launcher",
+        "isForSale": true,
+        "price": 35,
+        "userBasePriceInRobux": 35,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 502476408,
+          "name": "Ragdoll Prison Game",
+          "deprecatedId": 12119731005
+        },
+        "displayName": "Lunch Tray Launcher",
+        "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+        "displayIconImageAssetId": 98021936873239,
+        "created": "2026-12-17T00:28:57.985Z",
         "updated": "2026-12-18T15:16:46.901Z"
       },
       {

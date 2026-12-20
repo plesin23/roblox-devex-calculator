@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 5203828273,
-  "checked_at": "2026-12-20T18:05:01Z",
+  "checked_at": "2026-12-20T19:10:17Z",
   "chart_entry": {
     "universe_id": 5203828273,
     "name": "[ADVENT 🎁] Dress To Impress",
-    "playing": 90832,
+    "playing": 107411,
     "root_place_id": 15101393044,
     "creator": "",
     "visits": null,
@@ -29,10 +29,10 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c90c97d5495579df0d8329458aaa5f1f/150/150/Image/Png/noFilter",
       "maxPlayers": 13,
       "created": "2023-10-18T09:11:36.563Z",
-      "updated": "2026-12-20T16:57:02.492Z",
-      "playing": 90815,
-      "visits": 11534083859,
-      "favorites": 7964526,
+      "updated": "2026-12-20T19:07:46.636Z",
+      "playing": 109758,
+      "visits": 11534574602,
+      "favorites": 7965171,
       "likes": 4131146,
       "dislikes": 432020,
       "likeRatio": 90.5,
@@ -44,7 +44,7 @@
         "lowUsd": 979702,
         "highUsd": 2612540,
         "monthlyRobux": 429694014,
-        "avgPlaying": 68309,
+        "avgPlaying": 68730,
         "basis": "Top Earning chart",
         "earningRank": 10,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        91218,
-        97605,
         104511,
         99859,
         96236,
@@ -110,18 +108,27 @@
         89119,
         89637,
         90107,
-        91024
+        91024,
+        91713,
+        99533
       ],
       "url": "https://www.roblox.com/games/15101393044",
-      "change1h": 1.3,
-      "change24h": -3.4,
+      "change1h": 20.8,
+      "change24h": 5.1,
       "updates": [
+        {
+          "ts": 1797792300,
+          "playing": 93194,
+          "before": 89410,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797779700,
           "playing": 82572,
           "before": 72127,
-          "after": 88710,
-          "pct": 23
+          "after": 88874,
+          "pct": 23.2
         },
         {
           "ts": 1797729300,
@@ -178,39 +185,11 @@
           "before": 60409,
           "after": 43060,
           "pct": -28.7
-        },
-        {
-          "ts": 1797543000,
-          "playing": 81349,
-          "before": 89187,
-          "after": 72206,
-          "pct": -19
         }
       ]
     }
   },
   "passes": [
-    {
-      "id": 2118392570,
-      "productId": 3743304916,
-      "name": "Royal Regalia",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17264167,
-        "name": "Dress To Impress Group",
-        "deprecatedId": 4452561620
-      },
-      "displayName": "Royal Regalia",
-      "displayDescription": "Queen Set ",
-      "displayIconImageAssetId": 139558008181003,
-      "created": "2026-12-11T17:55:05.339Z",
-      "updated": "2026-12-12T15:11:54.463Z"
-    },
     {
       "id": 647191068,
       "productId": 1683662864,
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 97865739400423,
       "created": "2023-11-07T13:40:15.71Z",
       "updated": "2026-11-25T15:02:26.966Z"
+    },
+    {
+      "id": 2118392570,
+      "productId": 3743304916,
+      "name": "Royal Regalia",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17264167,
+        "name": "Dress To Impress Group",
+        "deprecatedId": 4452561620
+      },
+      "displayName": "Royal Regalia",
+      "displayDescription": "Queen Set ",
+      "displayIconImageAssetId": 139558008181003,
+      "created": "2026-12-11T17:55:05.339Z",
+      "updated": "2026-12-12T15:11:54.463Z"
     },
     {
       "id": 646065677,
@@ -338,27 +338,6 @@
       "updated": "2026-12-01T17:13:57.64Z"
     },
     {
-      "id": 1526122083,
-      "productId": 3431711771,
-      "name": "Haunting Beauty",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17264167,
-        "name": "Dress To Impress Group",
-        "deprecatedId": 4452561620
-      },
-      "displayName": "Haunting Beauty",
-      "displayDescription": "Unlock the Haunting Beauty! ",
-      "displayIconImageAssetId": 87851907265854,
-      "created": "2025-10-09T22:32:58.018Z",
-      "updated": "2026-12-01T17:14:06.716Z"
-    },
-    {
       "id": 659850359,
       "productId": 1690657037,
       "name": "Moonlight Butterfly",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 87425833629081,
       "created": "2024-09-28T22:28:58.42Z",
       "updated": "2026-11-25T15:02:26.966Z"
+    },
+    {
+      "id": 1526122083,
+      "productId": 3431711771,
+      "name": "Haunting Beauty",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17264167,
+        "name": "Dress To Impress Group",
+        "deprecatedId": 4452561620
+      },
+      "displayName": "Haunting Beauty",
+      "displayDescription": "Unlock the Haunting Beauty! ",
+      "displayIconImageAssetId": 87851907265854,
+      "created": "2025-10-09T22:32:58.018Z",
+      "updated": "2026-12-01T17:14:06.716Z"
     },
     {
       "id": 1055701288,
@@ -531,27 +531,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2118392570,
-        "productId": 3743304916,
-        "name": "Royal Regalia",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17264167,
-          "name": "Dress To Impress Group",
-          "deprecatedId": 4452561620
-        },
-        "displayName": "Royal Regalia",
-        "displayDescription": "Queen Set ",
-        "displayIconImageAssetId": 139558008181003,
-        "created": "2026-12-11T17:55:05.339Z",
-        "updated": "2026-12-12T15:11:54.463Z"
-      },
-      {
         "id": 647191068,
         "productId": 1683662864,
         "name": "VIP Pass",
@@ -571,6 +550,27 @@
         "displayIconImageAssetId": 97865739400423,
         "created": "2023-11-07T13:40:15.71Z",
         "updated": "2026-11-25T15:02:26.966Z"
+      },
+      {
+        "id": 2118392570,
+        "productId": 3743304916,
+        "name": "Royal Regalia",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17264167,
+          "name": "Dress To Impress Group",
+          "deprecatedId": 4452561620
+        },
+        "displayName": "Royal Regalia",
+        "displayDescription": "Queen Set ",
+        "displayIconImageAssetId": 139558008181003,
+        "created": "2026-12-11T17:55:05.339Z",
+        "updated": "2026-12-12T15:11:54.463Z"
       },
       {
         "id": 646065677,
@@ -678,27 +678,6 @@
         "updated": "2026-12-01T17:13:57.64Z"
       },
       {
-        "id": 1526122083,
-        "productId": 3431711771,
-        "name": "Haunting Beauty",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17264167,
-          "name": "Dress To Impress Group",
-          "deprecatedId": 4452561620
-        },
-        "displayName": "Haunting Beauty",
-        "displayDescription": "Unlock the Haunting Beauty! ",
-        "displayIconImageAssetId": 87851907265854,
-        "created": "2025-10-09T22:32:58.018Z",
-        "updated": "2026-12-01T17:14:06.716Z"
-      },
-      {
         "id": 659850359,
         "productId": 1690657037,
         "name": "Moonlight Butterfly",
@@ -739,6 +718,27 @@
         "displayIconImageAssetId": 87425833629081,
         "created": "2024-09-28T22:28:58.42Z",
         "updated": "2026-11-25T15:02:26.966Z"
+      },
+      {
+        "id": 1526122083,
+        "productId": 3431711771,
+        "name": "Haunting Beauty",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17264167,
+          "name": "Dress To Impress Group",
+          "deprecatedId": 4452561620
+        },
+        "displayName": "Haunting Beauty",
+        "displayDescription": "Unlock the Haunting Beauty! ",
+        "displayIconImageAssetId": 87851907265854,
+        "created": "2025-10-09T22:32:58.018Z",
+        "updated": "2026-12-01T17:14:06.716Z"
       },
       {
         "id": 1055701288,

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10779881666,
-  "checked_at": "2026-12-20T18:08:29Z",
+  "checked_at": "2026-12-20T19:13:44Z",
   "chart_entry": {
     "universe_id": 10779881666,
     "name": "[🎄] +1 Upgrade Per Kill PVP",
-    "playing": 7146,
+    "playing": 6552,
     "root_place_id": 86736824138279,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-a7ab580c76052a030e73b79cc133ff05/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 56
+    "rank_change": 1,
+    "rank": 55
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-a7ab580c76052a030e73b79cc133ff05/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-29T21:40:35.551Z",
-      "updated": "2026-12-20T17:53:22.348Z",
-      "playing": 7053,
-      "visits": 4689944,
-      "favorites": 75589,
-      "likes": 2610,
-      "dislikes": 1937,
+      "updated": "2026-12-20T18:12:56.44Z",
+      "playing": 6441,
+      "visits": 4722966,
+      "favorites": 75977,
+      "likes": 2630,
+      "dislikes": 1950,
       "likeRatio": 57.4,
       "peak": 10829,
       "peakAt": 1797696900,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 6218,
+        "avgPlaying": 6130,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        9450,
-        8980,
         8564,
         7842,
         7236,
@@ -112,18 +110,20 @@
         7541,
         7515,
         7237,
-        7154
+        7154,
+        6897,
+        6648
       ],
       "url": "https://www.roblox.com/games/86736824138279",
-      "change1h": -3.5,
-      "change24h": -26.2,
+      "change1h": -6.7,
+      "change24h": -27.2,
       "updates": [
         {
           "ts": 1797786900,
           "playing": 7308,
           "before": 7586,
-          "after": null,
-          "pct": null
+          "after": 6985,
+          "pct": -7.9
         },
         {
           "ts": 1797770700,
@@ -235,27 +235,6 @@
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
-      "id": 2102263421,
-      "productId": 3737658997,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 379,
-      "userBasePriceInRobux": 379,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 563454676,
-        "name": "Blockiest Studios",
-        "deprecatedId": 12089034805
-      },
-      "displayName": "VIP",
-      "displayDescription": "[VIP] tag, golden name and aura. Custom Kit, 2x Gold, all VIP cosmetics. Daily crate, 2x daily reward, -10% gold items.",
-      "displayIconImageAssetId": 70659661118712,
-      "created": "2026-11-29T21:51:14.607Z",
-      "updated": "2026-12-03T21:48:32.579Z"
-    },
-    {
       "id": 2099936349,
       "productId": 3737659145,
       "name": "All 6 Class Kits",
@@ -277,6 +256,27 @@
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
+      "id": 2102263421,
+      "productId": 3737658997,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 379,
+      "userBasePriceInRobux": 379,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 563454676,
+        "name": "Blockiest Studios",
+        "deprecatedId": 12089034805
+      },
+      "displayName": "VIP",
+      "displayDescription": "[VIP] tag, golden name and aura. Custom Kit, 2x Gold, all VIP cosmetics. Daily crate, 2x daily reward, -10% gold items.",
+      "displayIconImageAssetId": 70659661118712,
+      "created": "2026-11-29T21:51:14.607Z",
+      "updated": "2026-12-03T21:48:32.579Z"
+    },
+    {
       "id": 2099414237,
       "productId": 3737659087,
       "name": "Disc Kit",
@@ -295,48 +295,6 @@
       "displayDescription": "Unlocks this class kit, forever. Throwing disc, sword, spear and wind charges.",
       "displayIconImageAssetId": 125180144213292,
       "created": "2026-11-29T21:51:35.837Z",
-      "updated": "2026-12-03T21:48:32.579Z"
-    },
-    {
-      "id": 2099768212,
-      "productId": 3737659077,
-      "name": "2x Gold + 2x XP Forever",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 563454676,
-        "name": "Blockiest Studios",
-        "deprecatedId": 12089034805
-      },
-      "displayName": "2x Gold + 2x XP Forever",
-      "displayDescription": "Both 2x passes together. Cheaper than buying both.",
-      "displayIconImageAssetId": 119542420211654,
-      "created": "2026-11-29T21:51:33.835Z",
-      "updated": "2026-12-03T21:48:32.579Z"
-    },
-    {
-      "id": 2098832287,
-      "productId": 3737659211,
-      "name": "Spear Kit",
-      "isForSale": true,
-      "price": 89,
-      "userBasePriceInRobux": 89,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 563454676,
-        "name": "Blockiest Studios",
-        "deprecatedId": 12089034805
-      },
-      "displayName": "Spear Kit",
-      "displayDescription": "Unlocks this class kit, forever. Lunge spear, sword and shield, with Swiftness splash potions.",
-      "displayIconImageAssetId": 104837890155038,
-      "created": "2026-11-29T21:52:10.989Z",
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
@@ -379,6 +337,48 @@
       "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
       "displayIconImageAssetId": 120524895565146,
       "created": "2026-11-29T21:51:54.169Z",
+      "updated": "2026-12-03T21:48:32.579Z"
+    },
+    {
+      "id": 2099768212,
+      "productId": 3737659077,
+      "name": "2x Gold + 2x XP Forever",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 563454676,
+        "name": "Blockiest Studios",
+        "deprecatedId": 12089034805
+      },
+      "displayName": "2x Gold + 2x XP Forever",
+      "displayDescription": "Both 2x passes together. Cheaper than buying both.",
+      "displayIconImageAssetId": 119542420211654,
+      "created": "2026-11-29T21:51:33.835Z",
+      "updated": "2026-12-03T21:48:32.579Z"
+    },
+    {
+      "id": 2098832287,
+      "productId": 3737659211,
+      "name": "Spear Kit",
+      "isForSale": true,
+      "price": 89,
+      "userBasePriceInRobux": 89,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 563454676,
+        "name": "Blockiest Studios",
+        "deprecatedId": 12089034805
+      },
+      "displayName": "Spear Kit",
+      "displayDescription": "Unlocks this class kit, forever. Lunge spear, sword and shield, with Swiftness splash potions.",
+      "displayIconImageAssetId": 104837890155038,
+      "created": "2026-11-29T21:52:10.989Z",
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
@@ -466,27 +466,6 @@
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
-      "id": 2098190495,
-      "productId": 3737659158,
-      "name": "Cart Kit",
-      "isForSale": true,
-      "price": 89,
-      "userBasePriceInRobux": 89,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 563454676,
-        "name": "Blockiest Studios",
-        "deprecatedId": 12089034805
-      },
-      "displayName": "Cart Kit",
-      "displayDescription": "Unlocks this class kit, forever. Rails and TNT minecarts, a Flame bow and a crossbow.",
-      "displayIconImageAssetId": 110764582812912,
-      "created": "2026-11-29T21:51:56.192Z",
-      "updated": "2026-12-03T21:48:32.579Z"
-    },
-    {
       "id": 2100482226,
       "productId": 3737659214,
       "name": "Stealth Kit",
@@ -505,6 +484,27 @@
       "displayDescription": "Unlocks this class kit, forever. Breach and Density maces, shield and Invisibility potions.",
       "displayIconImageAssetId": 77499427815425,
       "created": "2026-11-29T21:52:12.031Z",
+      "updated": "2026-12-03T21:48:32.579Z"
+    },
+    {
+      "id": 2098190495,
+      "productId": 3737659158,
+      "name": "Cart Kit",
+      "isForSale": true,
+      "price": 89,
+      "userBasePriceInRobux": 89,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 563454676,
+        "name": "Blockiest Studios",
+        "deprecatedId": 12089034805
+      },
+      "displayName": "Cart Kit",
+      "displayDescription": "Unlocks this class kit, forever. Rails and TNT minecarts, a Flame bow and a crossbow.",
+      "displayIconImageAssetId": 110764582812912,
+      "created": "2026-11-29T21:51:56.192Z",
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
@@ -575,27 +575,6 @@
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
-        "id": 2102263421,
-        "productId": 3737658997,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 379,
-        "userBasePriceInRobux": 379,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 563454676,
-          "name": "Blockiest Studios",
-          "deprecatedId": 12089034805
-        },
-        "displayName": "VIP",
-        "displayDescription": "[VIP] tag, golden name and aura. Custom Kit, 2x Gold, all VIP cosmetics. Daily crate, 2x daily reward, -10% gold items.",
-        "displayIconImageAssetId": 70659661118712,
-        "created": "2026-11-29T21:51:14.607Z",
-        "updated": "2026-12-03T21:48:32.579Z"
-      },
-      {
         "id": 2099936349,
         "productId": 3737659145,
         "name": "All 6 Class Kits",
@@ -617,6 +596,27 @@
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
+        "id": 2102263421,
+        "productId": 3737658997,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 379,
+        "userBasePriceInRobux": 379,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 563454676,
+          "name": "Blockiest Studios",
+          "deprecatedId": 12089034805
+        },
+        "displayName": "VIP",
+        "displayDescription": "[VIP] tag, golden name and aura. Custom Kit, 2x Gold, all VIP cosmetics. Daily crate, 2x daily reward, -10% gold items.",
+        "displayIconImageAssetId": 70659661118712,
+        "created": "2026-11-29T21:51:14.607Z",
+        "updated": "2026-12-03T21:48:32.579Z"
+      },
+      {
         "id": 2099414237,
         "productId": 3737659087,
         "name": "Disc Kit",
@@ -635,48 +635,6 @@
         "displayDescription": "Unlocks this class kit, forever. Throwing disc, sword, spear and wind charges.",
         "displayIconImageAssetId": 125180144213292,
         "created": "2026-11-29T21:51:35.837Z",
-        "updated": "2026-12-03T21:48:32.579Z"
-      },
-      {
-        "id": 2099768212,
-        "productId": 3737659077,
-        "name": "2x Gold + 2x XP Forever",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 563454676,
-          "name": "Blockiest Studios",
-          "deprecatedId": 12089034805
-        },
-        "displayName": "2x Gold + 2x XP Forever",
-        "displayDescription": "Both 2x passes together. Cheaper than buying both.",
-        "displayIconImageAssetId": 119542420211654,
-        "created": "2026-11-29T21:51:33.835Z",
-        "updated": "2026-12-03T21:48:32.579Z"
-      },
-      {
-        "id": 2098832287,
-        "productId": 3737659211,
-        "name": "Spear Kit",
-        "isForSale": true,
-        "price": 89,
-        "userBasePriceInRobux": 89,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 563454676,
-          "name": "Blockiest Studios",
-          "deprecatedId": 12089034805
-        },
-        "displayName": "Spear Kit",
-        "displayDescription": "Unlocks this class kit, forever. Lunge spear, sword and shield, with Swiftness splash potions.",
-        "displayIconImageAssetId": 104837890155038,
-        "created": "2026-11-29T21:52:10.989Z",
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
@@ -719,6 +677,48 @@
         "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
         "displayIconImageAssetId": 120524895565146,
         "created": "2026-11-29T21:51:54.169Z",
+        "updated": "2026-12-03T21:48:32.579Z"
+      },
+      {
+        "id": 2099768212,
+        "productId": 3737659077,
+        "name": "2x Gold + 2x XP Forever",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 563454676,
+          "name": "Blockiest Studios",
+          "deprecatedId": 12089034805
+        },
+        "displayName": "2x Gold + 2x XP Forever",
+        "displayDescription": "Both 2x passes together. Cheaper than buying both.",
+        "displayIconImageAssetId": 119542420211654,
+        "created": "2026-11-29T21:51:33.835Z",
+        "updated": "2026-12-03T21:48:32.579Z"
+      },
+      {
+        "id": 2098832287,
+        "productId": 3737659211,
+        "name": "Spear Kit",
+        "isForSale": true,
+        "price": 89,
+        "userBasePriceInRobux": 89,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 563454676,
+          "name": "Blockiest Studios",
+          "deprecatedId": 12089034805
+        },
+        "displayName": "Spear Kit",
+        "displayDescription": "Unlocks this class kit, forever. Lunge spear, sword and shield, with Swiftness splash potions.",
+        "displayIconImageAssetId": 104837890155038,
+        "created": "2026-11-29T21:52:10.989Z",
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
@@ -806,27 +806,6 @@
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
-        "id": 2098190495,
-        "productId": 3737659158,
-        "name": "Cart Kit",
-        "isForSale": true,
-        "price": 89,
-        "userBasePriceInRobux": 89,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 563454676,
-          "name": "Blockiest Studios",
-          "deprecatedId": 12089034805
-        },
-        "displayName": "Cart Kit",
-        "displayDescription": "Unlocks this class kit, forever. Rails and TNT minecarts, a Flame bow and a crossbow.",
-        "displayIconImageAssetId": 110764582812912,
-        "created": "2026-11-29T21:51:56.192Z",
-        "updated": "2026-12-03T21:48:32.579Z"
-      },
-      {
         "id": 2100482226,
         "productId": 3737659214,
         "name": "Stealth Kit",
@@ -845,6 +824,27 @@
         "displayDescription": "Unlocks this class kit, forever. Breach and Density maces, shield and Invisibility potions.",
         "displayIconImageAssetId": 77499427815425,
         "created": "2026-11-29T21:52:12.031Z",
+        "updated": "2026-12-03T21:48:32.579Z"
+      },
+      {
+        "id": 2098190495,
+        "productId": 3737659158,
+        "name": "Cart Kit",
+        "isForSale": true,
+        "price": 89,
+        "userBasePriceInRobux": 89,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 563454676,
+          "name": "Blockiest Studios",
+          "deprecatedId": 12089034805
+        },
+        "displayName": "Cart Kit",
+        "displayDescription": "Unlocks this class kit, forever. Rails and TNT minecarts, a Flame bow and a crossbow.",
+        "displayIconImageAssetId": 110764582812912,
+        "created": "2026-11-29T21:51:56.192Z",
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {

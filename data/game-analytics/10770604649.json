@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10770604649,
-  "checked_at": "2026-12-20T18:06:53Z",
+  "checked_at": "2026-12-20T19:12:06Z",
   "chart_entry": {
     "universe_id": 10770604649,
     "name": "BloxNG [CRASH PHYSICS] 💥",
-    "playing": 23508,
+    "playing": 22819,
     "root_place_id": 83784149502814,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 10,
       "created": "2026-10-13T00:35:20.674Z",
       "updated": "2026-12-19T23:43:22.41Z",
-      "playing": 23531,
-      "visits": 121951537,
-      "favorites": 298191,
-      "likes": 86616,
-      "dislikes": 9236,
+      "playing": 22849,
+      "visits": 122118577,
+      "favorites": 298558,
+      "likes": 86692,
+      "dislikes": 9252,
       "likeRatio": 90.4,
       "peak": 71756,
       "peakAt": 1795804200,
@@ -44,7 +44,7 @@
         "lowUsd": 156669,
         "highUsd": 417783,
         "monthlyRobux": 68714325,
-        "avgPlaying": 19406,
+        "avgPlaying": 19109,
         "basis": "Top Earning chart",
         "earningRank": 54,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        32173,
-        28261,
         26278,
         24739,
         23398,
@@ -110,11 +108,13 @@
         23117,
         23634,
         23747,
-        23819
+        23819,
+        23466,
+        23243
       ],
       "url": "https://www.roblox.com/games/83784149502814",
-      "change1h": -0.4,
-      "change24h": -21.9,
+      "change1h": -2.3,
+      "change24h": -17.7,
       "updates": [
         {
           "ts": 1797723000,
@@ -296,27 +296,6 @@
       "updated": "2026-11-08T00:48:52.782Z"
     },
     {
-      "id": 2098423469,
-      "productId": 3737019953,
-      "name": "Monster Truck",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "Monster Truck",
-      "displayDescription": "",
-      "displayIconImageAssetId": 72710027501629,
-      "created": "2026-11-27T16:02:32.762Z",
-      "updated": "2026-11-27T17:57:16.689Z"
-    },
-    {
       "id": 2120914125,
       "productId": 3744203616,
       "name": "Brannock Rampart",
@@ -338,12 +317,12 @@
       "updated": "2026-12-12T18:25:33.566Z"
     },
     {
-      "id": 2074676302,
-      "productId": 3728699166,
-      "name": "Ventara GP26",
+      "id": 2098423469,
+      "productId": 3737019953,
+      "name": "Monster Truck",
       "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
+      "price": 699,
+      "userBasePriceInRobux": 699,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -352,11 +331,32 @@
         "name": "Deform Dynamics",
         "deprecatedId": 11803077021
       },
-      "displayName": "Ventara GP26",
-      "displayDescription": "An open-wheel Grand Prix car: 1,000 hp, 800 kg and 0-60 mph in 2.4 s. Yours for good, in your garage.",
-      "displayIconImageAssetId": 76276532577636,
-      "created": "2026-11-06T02:34:43.254Z",
-      "updated": "2026-11-08T00:48:23.364Z"
+      "displayName": "Monster Truck",
+      "displayDescription": "",
+      "displayIconImageAssetId": 72710027501629,
+      "created": "2026-11-27T16:02:32.762Z",
+      "updated": "2026-11-27T17:57:16.689Z"
+    },
+    {
+      "id": 2074946321,
+      "productId": 3728698914,
+      "name": "Nitro",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Nitro",
+      "displayDescription": "A shot of nitrous in any car you drive: hold SHIFT (or the NITRO button) for extra push. It refills by itself.",
+      "displayIconImageAssetId": 108336548537752,
+      "created": "2026-11-06T02:33:50.047Z",
+      "updated": "2026-11-08T00:50:29.061Z"
     },
     {
       "id": 2075462304,
@@ -380,6 +380,27 @@
       "updated": "2026-11-07T01:55:38.638Z"
     },
     {
+      "id": 2074676302,
+      "productId": 3728699166,
+      "name": "Ventara GP26",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Ventara GP26",
+      "displayDescription": "An open-wheel Grand Prix car: 1,000 hp, 800 kg and 0-60 mph in 2.4 s. Yours for good, in your garage.",
+      "displayIconImageAssetId": 76276532577636,
+      "created": "2026-11-06T02:34:43.254Z",
+      "updated": "2026-11-08T00:48:23.364Z"
+    },
+    {
       "id": 2096880757,
       "productId": 3733939836,
       "name": "Emergency Pack",
@@ -399,27 +420,6 @@
       "displayIconImageAssetId": 128763487610432,
       "created": "2026-11-20T15:17:49.095Z",
       "updated": "2026-12-12T17:54:04.693Z"
-    },
-    {
-      "id": 2074946321,
-      "productId": 3728698914,
-      "name": "Nitro",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "Nitro",
-      "displayDescription": "A shot of nitrous in any car you drive: hold SHIFT (or the NITRO button) for extra push. It refills by itself.",
-      "displayIconImageAssetId": 108336548537752,
-      "created": "2026-11-06T02:33:50.047Z",
-      "updated": "2026-11-08T00:50:29.061Z"
     },
     {
       "id": 2076194274,
@@ -678,27 +678,6 @@
         "updated": "2026-11-08T00:48:52.782Z"
       },
       {
-        "id": 2098423469,
-        "productId": 3737019953,
-        "name": "Monster Truck",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "Monster Truck",
-        "displayDescription": "",
-        "displayIconImageAssetId": 72710027501629,
-        "created": "2026-11-27T16:02:32.762Z",
-        "updated": "2026-11-27T17:57:16.689Z"
-      },
-      {
         "id": 2120914125,
         "productId": 3744203616,
         "name": "Brannock Rampart",
@@ -720,12 +699,12 @@
         "updated": "2026-12-12T18:25:33.566Z"
       },
       {
-        "id": 2074676302,
-        "productId": 3728699166,
-        "name": "Ventara GP26",
+        "id": 2098423469,
+        "productId": 3737019953,
+        "name": "Monster Truck",
         "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
+        "price": 699,
+        "userBasePriceInRobux": 699,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -734,11 +713,32 @@
           "name": "Deform Dynamics",
           "deprecatedId": 11803077021
         },
-        "displayName": "Ventara GP26",
-        "displayDescription": "An open-wheel Grand Prix car: 1,000 hp, 800 kg and 0-60 mph in 2.4 s. Yours for good, in your garage.",
-        "displayIconImageAssetId": 76276532577636,
-        "created": "2026-11-06T02:34:43.254Z",
-        "updated": "2026-11-08T00:48:23.364Z"
+        "displayName": "Monster Truck",
+        "displayDescription": "",
+        "displayIconImageAssetId": 72710027501629,
+        "created": "2026-11-27T16:02:32.762Z",
+        "updated": "2026-11-27T17:57:16.689Z"
+      },
+      {
+        "id": 2074946321,
+        "productId": 3728698914,
+        "name": "Nitro",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Nitro",
+        "displayDescription": "A shot of nitrous in any car you drive: hold SHIFT (or the NITRO button) for extra push. It refills by itself.",
+        "displayIconImageAssetId": 108336548537752,
+        "created": "2026-11-06T02:33:50.047Z",
+        "updated": "2026-11-08T00:50:29.061Z"
       },
       {
         "id": 2075462304,
@@ -762,6 +762,27 @@
         "updated": "2026-11-07T01:55:38.638Z"
       },
       {
+        "id": 2074676302,
+        "productId": 3728699166,
+        "name": "Ventara GP26",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Ventara GP26",
+        "displayDescription": "An open-wheel Grand Prix car: 1,000 hp, 800 kg and 0-60 mph in 2.4 s. Yours for good, in your garage.",
+        "displayIconImageAssetId": 76276532577636,
+        "created": "2026-11-06T02:34:43.254Z",
+        "updated": "2026-11-08T00:48:23.364Z"
+      },
+      {
         "id": 2096880757,
         "productId": 3733939836,
         "name": "Emergency Pack",
@@ -781,27 +802,6 @@
         "displayIconImageAssetId": 128763487610432,
         "created": "2026-11-20T15:17:49.095Z",
         "updated": "2026-12-12T17:54:04.693Z"
-      },
-      {
-        "id": 2074946321,
-        "productId": 3728698914,
-        "name": "Nitro",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "Nitro",
-        "displayDescription": "A shot of nitrous in any car you drive: hold SHIFT (or the NITRO button) for extra push. It refills by itself.",
-        "displayIconImageAssetId": 108336548537752,
-        "created": "2026-11-06T02:33:50.047Z",
-        "updated": "2026-11-08T00:50:29.061Z"
       },
       {
         "id": 2076194274,
