@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
   "universe_id": 10773907070,
-  "checked_at": "2026-12-20T01:24:58Z",
+  "checked_at": "2026-12-20T02:05:12Z",
   "chart_entry": {
     "universe_id": 10773907070,
     "name": "RoChess!",
-    "playing": 16446,
+    "playing": 16941,
     "root_place_id": 130878180532794,
-    "creator": "",
-    "visits": null,
+    "creator": "1 Elo Chess",
+    "visits": 72041954,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-4b6ef8506db705f63e3227ba4af0e962/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 28
   },
@@ -28,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4b6ef8506db705f63e3227ba4af0e962/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-10-31T00:31:58.935Z",
-      "updated": "2026-12-19T16:13:18.748Z",
-      "playing": 16554,
-      "visits": 71916884,
-      "favorites": 86184,
-      "likes": 24203,
-      "dislikes": 8521,
+      "updated": "2026-12-20T02:00:05.36Z",
+      "playing": 16870,
+      "visits": 72049365,
+      "favorites": 86396,
+      "likes": 24249,
+      "dislikes": 8534,
       "likeRatio": 74,
       "peak": 18603,
       "peakAt": 1797709500,
@@ -43,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 16284,
+        "avgPlaying": 16258,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -64,7 +65,6 @@
         }
       },
       "spark": [
-        8961,
         8850,
         9170,
         9749,
@@ -111,12 +111,20 @@
         17675,
         14589,
         14503,
-        16476
+        16476,
+        16874
       ],
       "url": "https://www.roblox.com/games/130878180532794",
       "change1h": null,
-      "change24h": -0.3,
+      "change24h": -2.7,
       "updates": [
+        {
+          "ts": 1797732000,
+          "playing": 16874,
+          "before": 15410,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797611400,
           "playing": 16377,
@@ -179,13 +187,6 @@
           "before": 12209,
           "after": 13106,
           "pct": 7.3
-        },
-        {
-          "ts": 1797012900,
-          "playing": 11557,
-          "before": 11541,
-          "after": 11932,
-          "pct": 3.4
         }
       ]
     }
