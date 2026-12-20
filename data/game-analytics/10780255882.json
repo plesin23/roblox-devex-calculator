@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10780255882,
-  "checked_at": "2026-12-20T11:57:28Z",
+  "checked_at": "2026-12-20T13:22:05Z",
   "chart_entry": {
     "universe_id": 10780255882,
     "name": "[MULTIPLAYER] Ragdoll X",
-    "playing": 5202,
+    "playing": 6166,
     "root_place_id": 109547537975097,
-    "creator": "Pigeoon games",
-    "visits": 3083626,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3d2feb1055902fe4f1af2107f7db7e78/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 83
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3d2feb1055902fe4f1af2107f7db7e78/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-12-01T19:47:27.685Z",
-      "updated": "2026-12-20T02:40:17.199Z",
-      "playing": 5223,
-      "visits": 3086473,
-      "favorites": 11980,
-      "likes": 2028,
-      "dislikes": 654,
+      "updated": "2026-12-20T12:52:00.994Z",
+      "playing": 6323,
+      "visits": 3142891,
+      "favorites": 12141,
+      "likes": 2053,
+      "dislikes": 664,
       "likeRatio": 75.6,
       "peak": 9058,
       "peakAt": 1797702300,
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        5526,
-        5729,
-        6142,
         6575,
         7503,
         8034,
@@ -112,12 +109,22 @@
         5143,
         4966,
         4841,
-        5135
+        5135,
+        5510,
+        5733,
+        6139
       ],
       "url": "https://www.roblox.com/games/109547537975097",
-      "change1h": 3,
-      "change24h": -2.7,
+      "change1h": 14.8,
+      "change24h": 2.9,
       "updates": [
+        {
+          "ts": 1797771600,
+          "playing": 5952,
+          "before": 5192,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797728400,
           "playing": 6304,
@@ -188,10 +195,10 @@
     {
       "id": 2121642252,
       "productId": 3745117147,
-      "name": "Unlock everything ",
+      "name": "Vip",
       "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -200,11 +207,11 @@
         "name": "Pigeoon games",
         "deprecatedId": 10830042920
       },
-      "displayName": "Unlock everything ",
+      "displayName": "Vip",
       "displayDescription": "",
       "displayIconImageAssetId": 80357064064056,
       "created": "2026-12-13T18:59:27.651Z",
-      "updated": "2026-12-17T09:12:14.848Z"
+      "updated": "2026-12-20T12:42:46.666Z"
     },
     {
       "id": 2114621839,
@@ -501,6 +508,27 @@
       "updated": "2026-12-17T21:19:53.025Z"
     },
     {
+      "id": 2130166880,
+      "productId": 3748760308,
+      "name": "Pixel blood",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 968379011,
+        "name": "Pigeoon games",
+        "deprecatedId": 10830042920
+      },
+      "displayName": "Pixel blood",
+      "displayDescription": "",
+      "displayIconImageAssetId": 139515924950156,
+      "created": "2026-12-20T12:20:11.225Z",
+      "updated": "2026-12-20T12:20:56.425Z"
+    },
+    {
       "id": 2129468238,
       "productId": 3748311162,
       "name": "Unlock Everything P",
@@ -570,10 +598,10 @@
       {
         "id": 2121642252,
         "productId": 3745117147,
-        "name": "Unlock everything ",
+        "name": "Vip",
         "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -582,11 +610,11 @@
           "name": "Pigeoon games",
           "deprecatedId": 10830042920
         },
-        "displayName": "Unlock everything ",
+        "displayName": "Vip",
         "displayDescription": "",
         "displayIconImageAssetId": 80357064064056,
         "created": "2026-12-13T18:59:27.651Z",
-        "updated": "2026-12-17T09:12:14.848Z"
+        "updated": "2026-12-20T12:42:46.666Z"
       },
       {
         "id": 2114621839,
@@ -881,6 +909,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-17T01:07:38.461Z",
         "updated": "2026-12-17T21:19:53.025Z"
+      },
+      {
+        "id": 2130166880,
+        "productId": 3748760308,
+        "name": "Pixel blood",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 968379011,
+          "name": "Pigeoon games",
+          "deprecatedId": 10830042920
+        },
+        "displayName": "Pixel blood",
+        "displayDescription": "",
+        "displayIconImageAssetId": 139515924950156,
+        "created": "2026-12-20T12:20:11.225Z",
+        "updated": "2026-12-20T12:20:56.425Z"
       },
       {
         "id": 2129468238,
