@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10779812821,
-  "checked_at": "2026-12-20T02:05:29Z",
+  "checked_at": "2026-12-20T03:03:45Z",
   "chart_entry": {
     "universe_id": 10779812821,
     "name": "Feed a Million People [BETA]",
-    "playing": 9438,
+    "playing": 10397,
     "root_place_id": 102015885395477,
-    "creator": "Carousel Games",
-    "visits": 3381248,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-e25c07a6032f19c17f13286dc717ef40/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 34
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-e25c07a6032f19c17f13286dc717ef40/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-29T15:49:17.692Z",
-      "updated": "2026-12-20T01:10:33.419Z",
-      "playing": 9474,
-      "visits": 3382590,
-      "favorites": 46426,
-      "likes": 18888,
-      "dislikes": 1103,
+      "updated": "2026-12-20T02:46:50.365Z",
+      "playing": 10340,
+      "visits": 3409945,
+      "favorites": 46753,
+      "likes": 19035,
+      "dislikes": 1108,
       "likeRatio": 94.5,
       "peak": 17563,
       "peakAt": 1797606000,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 13130,
+        "avgPlaying": 13070,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        11472,
-        11913,
         11939,
         11736,
         12050,
@@ -112,18 +110,27 @@
         9434,
         9178,
         9257,
-        9469
+        9469,
+        9783,
+        10380
       ],
       "url": "https://www.roblox.com/games/102015885395477",
-      "change1h": 3.2,
-      "change24h": -14.2,
+      "change1h": 9.2,
+      "change24h": -13.2,
       "updates": [
+        {
+          "ts": 1797733800,
+          "playing": 9783,
+          "before": 9845,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797722100,
           "playing": 11696,
           "before": 12155,
-          "after": 9863,
-          "pct": -18.9
+          "after": 9845,
+          "pct": -19
         },
         {
           "ts": 1797705000,
@@ -180,13 +187,6 @@
           "before": 9909,
           "after": 8630,
           "pct": -12.9
-        },
-        {
-          "ts": 1797536700,
-          "playing": 10909,
-          "before": 11594,
-          "after": 10160,
-          "pct": -12.4
         }
       ]
     }
@@ -254,6 +254,27 @@
       "displayIconImageAssetId": 89548066233724,
       "created": "2026-12-11T00:24:00.896Z",
       "updated": "2026-12-11T12:46:50.486Z"
+    },
+    {
+      "id": 2128654572,
+      "productId": 3748566264,
+      "name": "Plasma Gun",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33887184,
+        "name": "Carousel Games",
+        "deprecatedId": 5580128988
+      },
+      "displayName": "Plasma Gun",
+      "displayDescription": "A prototype beam gun for the watch towers. Hold the trigger to burn zombies down: the ones it kills burst and hurt everything around them. No ammo to run out of, but it overheats, so let it vent.",
+      "displayIconImageAssetId": 88803483540325,
+      "created": "2026-12-20T02:37:00.573Z",
+      "updated": "2026-12-20T02:37:00.573Z"
     },
     {
       "id": 2132565649,
@@ -342,6 +363,27 @@
         "displayIconImageAssetId": 89548066233724,
         "created": "2026-12-11T00:24:00.896Z",
         "updated": "2026-12-11T12:46:50.486Z"
+      },
+      {
+        "id": 2128654572,
+        "productId": 3748566264,
+        "name": "Plasma Gun",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33887184,
+          "name": "Carousel Games",
+          "deprecatedId": 5580128988
+        },
+        "displayName": "Plasma Gun",
+        "displayDescription": "A prototype beam gun for the watch towers. Hold the trigger to burn zombies down: the ones it kills burst and hurt everything around them. No ammo to run out of, but it overheats, so let it vent.",
+        "displayIconImageAssetId": 88803483540325,
+        "created": "2026-12-20T02:37:00.573Z",
+        "updated": "2026-12-20T02:37:00.573Z"
       },
       {
         "id": 2132565649,

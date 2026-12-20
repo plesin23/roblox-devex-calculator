@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10777508357,
-  "checked_at": "2026-12-20T02:05:48Z",
+  "checked_at": "2026-12-20T03:04:06Z",
   "chart_entry": {
     "universe_id": 10777508357,
     "name": "[UPDATE] Survive the Liminal Train",
-    "playing": 11756,
+    "playing": 13263,
     "root_place_id": 111362636621019,
-    "creator": "Lemonal Studios",
-    "visits": 22944056,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3a42c5e3dfc5206af48a108c6904c74e/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 93
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3a42c5e3dfc5206af48a108c6904c74e/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-18T12:07:04.29Z",
-      "updated": "2026-12-20T00:32:40.906Z",
-      "playing": 11919,
-      "visits": 22947582,
-      "favorites": 854926,
-      "likes": 29399,
-      "dislikes": 3289,
+      "updated": "2026-12-20T02:48:01.751Z",
+      "playing": 13271,
+      "visits": 23006049,
+      "favorites": 856664,
+      "likes": 29466,
+      "dislikes": 3294,
       "likeRatio": 89.9,
       "peak": 26639,
       "peakAt": 1797000300,
@@ -44,7 +44,7 @@
         "lowUsd": 29488,
         "highUsd": 78635,
         "monthlyRobux": 12933437,
-        "avgPlaying": 12124,
+        "avgPlaying": 12080,
         "basis": "Top Earning chart",
         "earningRank": 251,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        13780,
-        14236,
         14241,
         14238,
         14632,
@@ -110,12 +108,21 @@
         9516,
         10266,
         10974,
-        11748
+        11748,
+        12422,
+        13262
       ],
       "url": "https://www.roblox.com/games/111362636621019",
-      "change1h": 16.1,
-      "change24h": -9.1,
+      "change1h": 13,
+      "change24h": -6.8,
       "updates": [
+        {
+          "ts": 1797735600,
+          "playing": 13262,
+          "before": 10809,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797720300,
           "playing": 8244,
@@ -178,13 +185,6 @@
           "before": 18287,
           "after": 19129,
           "pct": 4.6
-        },
-        {
-          "ts": 1797415200,
-          "playing": 15329,
-          "before": 15564,
-          "after": 17420,
-          "pct": 11.9
         }
       ]
     }
@@ -231,27 +231,6 @@
       "displayIconImageAssetId": 112669810935396,
       "created": "2026-11-18T12:14:33.071Z",
       "updated": "2026-11-20T17:41:23.939Z"
-    },
-    {
-      "id": 2125436475,
-      "productId": 3746162340,
-      "name": "Winter Pack",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 87142480,
-        "name": "Lemonal Studios",
-        "deprecatedId": 11924215717
-      },
-      "displayName": "Winter Pack",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-15T06:01:25.896Z",
-      "updated": "2026-12-15T06:01:40.848Z"
     },
     {
       "id": 2092587101,
@@ -483,6 +462,27 @@
       "displayIconImageAssetId": 116189120793533,
       "created": "2026-11-18T12:12:37.521Z",
       "updated": "2026-11-18T12:47:00.768Z"
+    },
+    {
+      "id": 2125436475,
+      "productId": 3746162340,
+      "name": "Winter Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 87142480,
+        "name": "Lemonal Studios",
+        "deprecatedId": 11924215717
+      },
+      "displayName": "Winter Pack",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-15T06:01:25.896Z",
+      "updated": "2026-12-20T02:40:32.666Z"
     }
   ],
   "errors": [],
@@ -529,27 +529,6 @@
         "displayIconImageAssetId": 112669810935396,
         "created": "2026-11-18T12:14:33.071Z",
         "updated": "2026-11-20T17:41:23.939Z"
-      },
-      {
-        "id": 2125436475,
-        "productId": 3746162340,
-        "name": "Winter Pack",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 87142480,
-          "name": "Lemonal Studios",
-          "deprecatedId": 11924215717
-        },
-        "displayName": "Winter Pack",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-15T06:01:25.896Z",
-        "updated": "2026-12-15T06:01:40.848Z"
       },
       {
         "id": 2092587101,
@@ -781,6 +760,27 @@
         "displayIconImageAssetId": 116189120793533,
         "created": "2026-11-18T12:12:37.521Z",
         "updated": "2026-11-18T12:47:00.768Z"
+      },
+      {
+        "id": 2125436475,
+        "productId": 3746162340,
+        "name": "Winter Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 87142480,
+          "name": "Lemonal Studios",
+          "deprecatedId": 11924215717
+        },
+        "displayName": "Winter Pack",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-15T06:01:25.896Z",
+        "updated": "2026-12-20T02:40:32.666Z"
       }
     ],
     "nextPageToken": ""
