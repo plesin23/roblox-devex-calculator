@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10767012496,
-  "checked_at": "2026-12-20T19:56:48Z",
+  "checked_at": "2026-12-20T21:18:22Z",
   "chart_entry": {
     "universe_id": 10767012496,
     "name": "Turbo Soccer ⚽ [🎁CHRISTMAS]",
-    "playing": 23833,
+    "playing": 20420,
     "root_place_id": 101880234193261,
     "creator": "Turbo Soccer",
-    "visits": 344771477,
+    "visits": 345122885,
     "icon_url": "https://tr.rbxcdn.com/180DAY-edccc8d51a4842ccaa2e6dd0dd0ec8d5/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 77
+    "rank_change": -3,
+    "rank": 80
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2026-09-19T05:05:58.49Z",
       "updated": "2026-12-20T04:59:25.672Z",
-      "playing": 23840,
-      "visits": 344780624,
-      "favorites": 388006,
-      "likes": 245608,
-      "dislikes": 17743,
+      "playing": 20158,
+      "visits": 345133776,
+      "favorites": 388293,
+      "likes": 245818,
+      "dislikes": 17758,
       "likeRatio": 93.3,
       "peak": 34375,
       "peakAt": 1796499900,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 16734,
+        "avgPlaying": 16552,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        15833,
-        14666,
-        12052,
         9898,
         8968,
         7567,
@@ -112,11 +109,14 @@
         23854,
         24700,
         24926,
-        23818
+        23818,
+        22720,
+        21765,
+        20192
       ],
       "url": "https://www.roblox.com/games/101880234193261",
-      "change1h": -4.8,
-      "change24h": -3.5,
+      "change1h": -11.3,
+      "change24h": -9.5,
       "updates": [
         {
           "ts": 1797699600,
@@ -192,9 +192,7 @@
     }
   },
   "passes": [],
-  "errors": [],
-  "passes_response": {
-    "gamePasses": [],
-    "nextPageToken": null
-  }
+  "errors": [
+    "Game Passes: HTTP Error 503: Service Unavailable"
+  ]
 }

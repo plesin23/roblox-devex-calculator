@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10777400233,
-  "checked_at": "2026-12-20T19:58:08Z",
+  "checked_at": "2026-12-20T21:20:00Z",
   "chart_entry": {
     "universe_id": 10777400233,
     "name": "DON'T BRAKE",
-    "playing": 9505,
+    "playing": 8014,
     "root_place_id": 139648921332261,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-39110e3b1b954eb9a63a2702d000c260/150/150/Image/Png/noFilter",
-    "rank_change": 2,
+    "rank_change": 0,
     "rank": 95
   },
   "robloxGame": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-39110e3b1b954eb9a63a2702d000c260/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-11-17T20:26:11.381Z",
-      "updated": "2026-12-20T19:54:56.045Z",
-      "playing": 9281,
-      "visits": 82736763,
-      "favorites": 603726,
-      "likes": 24505,
-      "dislikes": 1675,
+      "updated": "2026-12-20T21:14:52.713Z",
+      "playing": 7907,
+      "visits": 83020471,
+      "favorites": 605859,
+      "likes": 24588,
+      "dislikes": 1679,
       "likeRatio": 93.6,
       "peak": 18393,
       "peakAt": 1797093900,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 9916,
+        "avgPlaying": 9773,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        11756,
-        11076,
-        9990,
         9185,
         8484,
         7938,
@@ -112,18 +109,21 @@
         11493,
         11256,
         10119,
-        9565
+        9565,
+        9070,
+        8687,
+        8042
       ],
       "url": "https://www.roblox.com/games/139648921332261",
-      "change1h": -14.1,
-      "change24h": -22,
+      "change1h": -12.8,
+      "change24h": -20.9,
       "updates": [
         {
           "ts": 1797793200,
           "playing": 10803,
           "before": 11802,
-          "after": null,
-          "pct": null
+          "after": 9173,
+          "pct": -22.3
         },
         {
           "ts": 1797781500,
@@ -191,54 +191,8 @@
       ]
     }
   },
-  "passes": [
-    {
-      "id": 2093312947,
-      "productId": 3732905959,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 44039720,
-        "name": "DyNz",
-        "deprecatedId": 44039720
-      },
-      "displayName": "VIP",
-      "displayDescription": "x2 coins every race, 25,000 free coins right away, a golden name in the lobby, and 3 exclusive bikes you customize (kit, colors, number). Don't Brake.",
-      "displayIconImageAssetId": 103754875626284,
-      "created": "2026-11-17T20:37:54.838Z",
-      "updated": "2026-12-17T05:15:29.297Z"
-    }
-  ],
-  "errors": [],
-  "passes_response": {
-    "gamePasses": [
-      {
-        "id": 2093312947,
-        "productId": 3732905959,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 44039720,
-          "name": "DyNz",
-          "deprecatedId": 44039720
-        },
-        "displayName": "VIP",
-        "displayDescription": "x2 coins every race, 25,000 free coins right away, a golden name in the lobby, and 3 exclusive bikes you customize (kit, colors, number). Don't Brake.",
-        "displayIconImageAssetId": 103754875626284,
-        "created": "2026-11-17T20:37:54.838Z",
-        "updated": "2026-12-17T05:15:29.297Z"
-      }
-    ],
-    "nextPageToken": ""
-  }
+  "passes": [],
+  "errors": [
+    "Game Passes: HTTP Error 503: Service Unavailable"
+  ]
 }

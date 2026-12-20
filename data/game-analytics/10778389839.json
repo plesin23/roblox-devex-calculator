@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778389839,
-  "checked_at": "2026-12-20T19:59:19Z",
+  "checked_at": "2026-12-20T21:21:15Z",
   "chart_entry": {
     "universe_id": 10778389839,
     "name": "Tame A CatBoy!",
-    "playing": 12594,
+    "playing": 12433,
     "root_place_id": 82236937626744,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-64c6fa86ee41ee56485eadf267448c6e/150/150/Image/Png/noFilter",
     "rank_change": -1,
-    "rank": 81
+    "rank": 82
   },
   "robloxGame": null,
   "secondary": {
@@ -30,21 +30,21 @@
       "maxPlayers": 5,
       "created": "2026-11-22T05:34:15.951Z",
       "updated": "2026-12-19T22:36:36.042Z",
-      "playing": 12509,
-      "visits": 4602207,
-      "favorites": 47006,
-      "likes": 5716,
-      "dislikes": 1304,
+      "playing": 12445,
+      "visits": 4657016,
+      "favorites": 47534,
+      "likes": 5795,
+      "dislikes": 1321,
       "likeRatio": 81.4,
-      "peak": 12509,
-      "peakAt": 1797796759,
+      "peak": 12695,
+      "peakAt": 1797799500,
       "trackedSince": 1797091200,
       "estRevenue": {
         "monthlyUsd": 43810,
         "lowUsd": 26286,
         "highUsd": 70096,
         "monthlyRobux": 11528891,
-        "avgPlaying": 8729,
+        "avgPlaying": 8889,
         "basis": "Top Earning chart",
         "earningRank": 279,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        9513,
-        9633,
-        9576,
         9445,
         9115,
         8849,
@@ -110,11 +107,14 @@
         11805,
         12143,
         12461,
-        12486
+        12486,
+        12540,
+        12695,
+        12479
       ],
       "url": "https://www.roblox.com/games/82236937626744",
-      "change1h": 2.8,
-      "change24h": 31.9,
+      "change1h": -0.8,
+      "change24h": 30,
       "updates": [
         {
           "ts": 1797718500,
@@ -175,96 +175,8 @@
       ]
     }
   },
-  "passes": [
-    {
-      "id": 2092595979,
-      "productId": 3734555360,
-      "name": "x2 Training Power",
-      "isForSale": true,
-      "price": 119,
-      "userBasePriceInRobux": 119,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 539718780,
-        "name": "SweetMochi",
-        "deprecatedId": 12040185033
-      },
-      "displayName": "x2 Training Power",
-      "displayDescription": "Earn double training power",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-22T09:33:32.252Z",
-      "updated": "2026-11-25T05:12:32.738Z"
-    },
-    {
-      "id": 2093657958,
-      "productId": 3734555353,
-      "name": "x2 Cash",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 539718780,
-        "name": "SweetMochi",
-        "deprecatedId": 12040185033
-      },
-      "displayName": "x2 Cash",
-      "displayDescription": "Earn double cash",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-22T09:33:31.435Z",
-      "updated": "2026-11-25T05:12:32.236Z"
-    }
-  ],
-  "errors": [],
-  "passes_response": {
-    "gamePasses": [
-      {
-        "id": 2092595979,
-        "productId": 3734555360,
-        "name": "x2 Training Power",
-        "isForSale": true,
-        "price": 119,
-        "userBasePriceInRobux": 119,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 539718780,
-          "name": "SweetMochi",
-          "deprecatedId": 12040185033
-        },
-        "displayName": "x2 Training Power",
-        "displayDescription": "Earn double training power",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-22T09:33:32.252Z",
-        "updated": "2026-11-25T05:12:32.738Z"
-      },
-      {
-        "id": 2093657958,
-        "productId": 3734555353,
-        "name": "x2 Cash",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 539718780,
-          "name": "SweetMochi",
-          "deprecatedId": 12040185033
-        },
-        "displayName": "x2 Cash",
-        "displayDescription": "Earn double cash",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-22T09:33:31.435Z",
-        "updated": "2026-11-25T05:12:32.236Z"
-      }
-    ],
-    "nextPageToken": ""
-  }
+  "passes": [],
+  "errors": [
+    "Game Passes: HTTP Error 503: Service Unavailable"
+  ]
 }
