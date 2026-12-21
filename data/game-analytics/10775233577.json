@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10775233577,
-  "checked_at": "2026-12-21T20:03:28Z",
+  "checked_at": "2026-12-21T21:05:33Z",
   "chart_entry": {
     "universe_id": 10775233577,
     "name": "Grow Wings!",
-    "playing": 13854,
+    "playing": 12570,
     "root_place_id": 135213262003668,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-a87ff2aa7a1d6d8f45d15a1720d87c31/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 78
+    "rank_change": -1,
+    "rank": 79
   },
   "robloxGame": {
     "id": 10775233577,
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 13867,
-    "visits": 38487922,
+    "playing": 12442,
+    "visits": 38529001,
     "maxPlayers": 8,
     "created": "2026-11-07T22:03:09.51Z",
-    "updated": "2026-12-21T11:09:53.661Z",
+    "updated": "2026-12-21T20:43:06.088Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 1407402,
+    "favoritedCount": 1408299,
     "canonicalUrlPath": "/games/135213262003668/Grow-Wings",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,42 +69,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-a87ff2aa7a1d6d8f45d15a1720d87c31/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-07T22:03:09.51Z",
-      "updated": "2026-12-21T11:09:53.661Z",
-      "playing": 13673,
-      "visits": 38490439,
-      "favorites": 1407448,
-      "likes": 158645,
-      "dislikes": 6104,
+      "updated": "2026-12-21T20:43:06.088Z",
+      "playing": 12476,
+      "visits": 38530901,
+      "favorites": 1408353,
+      "likes": 158752,
+      "dislikes": 6110,
       "likeRatio": 96.3,
       "peak": 78857,
       "peakAt": 1797096600,
       "trackedSince": 1796114700,
       "estRevenue": {
-        "monthlyUsd": 217083,
-        "lowUsd": 130250,
-        "highUsd": 347332,
-        "monthlyRobux": 57127033,
-        "avgPlaying": 16954,
+        "monthlyUsd": 213455,
+        "lowUsd": 128073,
+        "highUsd": 341528,
+        "monthlyRobux": 56172336,
+        "avgPlaying": 16844,
         "basis": "Top Earning chart",
-        "earningRank": 64,
+        "earningRank": 65,
         "tiers": {
           "low": {
-            "usd": 130250,
-            "robux": 34276220
+            "usd": 128073,
+            "robux": 33703402
           },
           "typical": {
-            "usd": 217083,
-            "robux": 57127033
+            "usd": 213455,
+            "robux": 56172336
           },
           "high": {
-            "usd": 347332,
-            "robux": 91403253
+            "usd": 341528,
+            "robux": 89875738
           }
         }
       },
       "spark": [
-        15965,
-        15102,
         14419,
         13923,
         13400,
@@ -150,12 +148,21 @@
         15692,
         15041,
         14273,
-        13812
+        13812,
+        13126,
+        12505
       ],
       "url": "https://www.roblox.com/games/135213262003668",
-      "change1h": -9.1,
-      "change24h": -19.4,
+      "change1h": -9.7,
+      "change24h": -17.4,
       "updates": [
+        {
+          "ts": 1797885000,
+          "playing": 13126,
+          "before": 15214,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797844500,
           "playing": 15778,
@@ -218,13 +225,6 @@
           "before": 26791,
           "after": 30937,
           "pct": 15.5
-        },
-        {
-          "ts": 1797666300,
-          "playing": 26376,
-          "before": 26396,
-          "after": 26772,
-          "pct": 1.4
         }
       ]
     }

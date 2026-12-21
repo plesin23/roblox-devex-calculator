@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 3808081382,
-  "checked_at": "2026-12-21T18:01:43Z",
+  "checked_at": "2026-12-21T21:02:47Z",
   "chart_entry": {
     "universe_id": 3808081382,
     "name": "The Strongest Battlegrounds",
-    "playing": 79284,
+    "playing": 162817,
     "root_place_id": 10449761463,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7b7874f4274e0a0ea39a3957c419d7ff/150/150/Image/Png/noFilter",
-    "rank_change": 0,
+    "rank_change": null,
     "rank": 13
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 3808081382,
+    "rootPlaceId": 10449761463,
+    "name": "The Strongest Battlegrounds",
+    "description": "Train & fight others to be the strongest.\n\n📱💻🎮 You can play on any device. (CONSOLE, PC, MOBILE)\n⭐ Please consider liking and favoriting the game for more updates.\n\n🖥️ Controls\nG - ultimate mode\nF - block\nQ - dash\nQ (while ragdolled) - ragdoll cancel/evasive\nDouble Tap W - run\nLeft Click - punch\nB - emote wheel\n\n🏆 \"Best Fighting Experience\" Innovation Awards '24\n\nThis game includes randomized rewards (emotes and spins). All items have an equal chance of being obtained. No duplicates are possible.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 12013007,
+      "name": "Yielding Arts",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "Ninja"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 163025,
+    "visits": 19879117078,
+    "maxPlayers": 15,
+    "created": "2022-08-02T09:26:24.09Z",
+    "updated": "2026-12-21T20:55:50.151Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "Fighting",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": false,
+    "isFavoritedByUser": false,
+    "favoritedCount": 7936763,
+    "canonicalUrlPath": "/games/10449761463/The-Strongest-Battlegrounds",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 3808081382,
@@ -29,22 +69,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-7b7874f4274e0a0ea39a3957c419d7ff/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2022-08-02T09:26:24.09Z",
-      "updated": "2026-12-21T15:31:03.518Z",
-      "playing": 79412,
-      "visits": 19878482092,
-      "favorites": 7926700,
-      "likes": 5419039,
-      "dislikes": 1054652,
+      "updated": "2026-12-21T20:55:50.151Z",
+      "playing": 163025,
+      "visits": 19879111692,
+      "favorites": 7936769,
+      "likes": 5419429,
+      "dislikes": 1054601,
       "likeRatio": 83.7,
-      "peak": 83020,
-      "peakAt": 1797736500,
+      "peak": 163025,
+      "peakAt": 1797886967,
       "trackedSince": 1795177980,
       "estRevenue": {
         "monthlyUsd": 393829,
         "lowUsd": 236297,
         "highUsd": 630126,
         "monthlyRobux": 103639195,
-        "avgPlaying": 66572,
+        "avgPlaying": 66478,
         "basis": "Top Earning chart",
         "earningRank": 37,
         "tiers": {
@@ -63,9 +103,6 @@
         }
       },
       "spark": [
-        75344,
-        74719,
-        72592,
         70521,
         68000,
         65517,
@@ -110,18 +147,28 @@
         77851,
         78254,
         78809,
-        79412
+        79412,
+        79966,
+        7,
+        162771
       ],
       "url": "https://www.roblox.com/games/10449761463",
-      "change1h": 1.5,
-      "change24h": 3.9,
+      "change1h": null,
+      "change24h": 148.8,
       "updates": [
+        {
+          "ts": 1797885900,
+          "playing": 139628,
+          "before": 56720,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797867900,
           "playing": 77400,
           "before": 76545,
-          "after": 78323,
-          "pct": 2.3
+          "after": 72516,
+          "pct": -5.3
         },
         {
           "ts": 1797840000,
@@ -178,13 +225,6 @@
           "before": 39769,
           "after": 32607,
           "pct": -18
-        },
-        {
-          "ts": 1796014800,
-          "playing": 38159,
-          "before": 42574,
-          "after": 35157,
-          "pct": -17.4
         }
       ]
     }
