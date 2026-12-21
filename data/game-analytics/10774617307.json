@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10774617307,
-  "checked_at": "2026-12-21T13:31:46Z",
+  "checked_at": "2026-12-21T15:13:53Z",
   "chart_entry": {
     "universe_id": 10774617307,
     "name": "[🎄ENDLESS] Hideout",
-    "playing": 28713,
+    "playing": 32988,
     "root_place_id": 126585979330205,
-    "creator": "SleepyGiant Games",
-    "visits": 25620430,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9fa6c1db7442e51e456fafa26eb4ff54/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 44
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9fa6c1db7442e51e456fafa26eb4ff54/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-04T06:17:34.495Z",
-      "updated": "2026-12-21T12:35:13.401Z",
-      "playing": 28713,
-      "visits": 25619761,
-      "favorites": 277440,
-      "likes": 25416,
-      "dislikes": 3367,
+      "updated": "2026-12-21T15:13:22.236Z",
+      "playing": 32989,
+      "visits": 25774005,
+      "favorites": 278582,
+      "likes": 25551,
+      "dislikes": 3386,
       "likeRatio": 88.3,
       "peak": 40245,
       "peakAt": 1797777900,
@@ -44,7 +44,7 @@
         "lowUsd": 18367,
         "highUsd": 48978,
         "monthlyRobux": 8055625,
-        "avgPlaying": 27313,
+        "avgPlaying": 26898,
         "basis": "Top Earning chart",
         "earningRank": 388,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        39645,
-        40123,
-        40109,
         39188,
         38831,
         38571,
@@ -110,18 +107,21 @@
         22326,
         23740,
         26236,
-        28713
+        28713,
+        30735,
+        32119,
+        33288
       ],
       "url": "https://www.roblox.com/games/126585979330205",
-      "change1h": 20.9,
-      "change24h": -25.3,
+      "change1h": 6.4,
+      "change24h": -16.3,
       "updates": [
         {
           "ts": 1797857100,
           "playing": 24974,
           "before": 20685,
-          "after": null,
-          "pct": null
+          "after": 30566,
+          "pct": 47.8
         },
         {
           "ts": 1797825600,
@@ -464,6 +464,132 @@
       "updated": "2026-12-21T12:37:22.786Z"
     },
     {
+      "id": 2128794179,
+      "productId": 3749458377,
+      "name": "Ember Smoke",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Ember Smoke",
+      "displayDescription": "A glowing ember plume from your train's chimney in runs you host. Amber, Frost or Rose.",
+      "displayIconImageAssetId": 120466013230405,
+      "created": "2026-12-21T15:10:04.146Z",
+      "updated": "2026-12-21T15:10:04.146Z"
+    },
+    {
+      "id": 2130744347,
+      "productId": 3749458359,
+      "name": "Conductor's Plate",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Conductor's Plate",
+      "displayDescription": "A brass name plate with your best day, on the player list, the leaderboards and above your head.",
+      "displayIconImageAssetId": 127935742151239,
+      "created": "2026-12-21T15:10:02.179Z",
+      "updated": "2026-12-21T15:10:02.179Z"
+    },
+    {
+      "id": 2129650462,
+      "productId": 3749458330,
+      "name": "Golden Revive",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Golden Revive",
+      "displayDescription": "When you revive a crewmate: a golden burst, a chime and a gold crew toast. Lifesaver count on your Results.",
+      "displayIconImageAssetId": 77108485545175,
+      "created": "2026-12-21T15:10:00.226Z",
+      "updated": "2026-12-21T15:10:00.226Z"
+    },
+    {
+      "id": 2132237626,
+      "productId": 3749458309,
+      "name": "Veteran's Kit",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Veteran's Kit",
+      "displayDescription": "Every run you start with canned beans, a bandage, a flare and a battery beside your class kit.",
+      "displayIconImageAssetId": 116855317681912,
+      "created": "2026-12-21T15:09:58.169Z",
+      "updated": "2026-12-21T15:09:58.169Z"
+    },
+    {
+      "id": 2130498401,
+      "productId": 3749458292,
+      "name": "Thermal Liner",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Thermal Liner",
+      "displayDescription": "A warm lining under your clothes: you lose warmth slower in the cold, every run.",
+      "displayIconImageAssetId": 93461590652206,
+      "created": "2026-12-21T15:09:56.285Z",
+      "updated": "2026-12-21T15:09:56.285Z"
+    },
+    {
+      "id": 2128224393,
+      "productId": 3749458283,
+      "name": "Pack Mule",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Pack Mule",
+      "displayDescription": "Your sack holds 24 items (includes the Bigger Sack's slots).",
+      "displayIconImageAssetId": 122341792886804,
+      "created": "2026-12-21T15:09:55.123Z",
+      "updated": "2026-12-21T15:09:55.123Z"
+    },
+    {
       "id": 2121641459,
       "productId": 3744742360,
       "name": "Royal Carriage Hideout",
@@ -760,6 +886,132 @@
         "displayIconImageAssetId": 139698793299503,
         "created": "2026-12-21T04:32:40.193Z",
         "updated": "2026-12-21T12:37:22.786Z"
+      },
+      {
+        "id": 2128794179,
+        "productId": 3749458377,
+        "name": "Ember Smoke",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Ember Smoke",
+        "displayDescription": "A glowing ember plume from your train's chimney in runs you host. Amber, Frost or Rose.",
+        "displayIconImageAssetId": 120466013230405,
+        "created": "2026-12-21T15:10:04.146Z",
+        "updated": "2026-12-21T15:10:04.146Z"
+      },
+      {
+        "id": 2130744347,
+        "productId": 3749458359,
+        "name": "Conductor's Plate",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Conductor's Plate",
+        "displayDescription": "A brass name plate with your best day, on the player list, the leaderboards and above your head.",
+        "displayIconImageAssetId": 127935742151239,
+        "created": "2026-12-21T15:10:02.179Z",
+        "updated": "2026-12-21T15:10:02.179Z"
+      },
+      {
+        "id": 2129650462,
+        "productId": 3749458330,
+        "name": "Golden Revive",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Golden Revive",
+        "displayDescription": "When you revive a crewmate: a golden burst, a chime and a gold crew toast. Lifesaver count on your Results.",
+        "displayIconImageAssetId": 77108485545175,
+        "created": "2026-12-21T15:10:00.226Z",
+        "updated": "2026-12-21T15:10:00.226Z"
+      },
+      {
+        "id": 2132237626,
+        "productId": 3749458309,
+        "name": "Veteran's Kit",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Veteran's Kit",
+        "displayDescription": "Every run you start with canned beans, a bandage, a flare and a battery beside your class kit.",
+        "displayIconImageAssetId": 116855317681912,
+        "created": "2026-12-21T15:09:58.169Z",
+        "updated": "2026-12-21T15:09:58.169Z"
+      },
+      {
+        "id": 2130498401,
+        "productId": 3749458292,
+        "name": "Thermal Liner",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Thermal Liner",
+        "displayDescription": "A warm lining under your clothes: you lose warmth slower in the cold, every run.",
+        "displayIconImageAssetId": 93461590652206,
+        "created": "2026-12-21T15:09:56.285Z",
+        "updated": "2026-12-21T15:09:56.285Z"
+      },
+      {
+        "id": 2128224393,
+        "productId": 3749458283,
+        "name": "Pack Mule",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Pack Mule",
+        "displayDescription": "Your sack holds 24 items (includes the Bigger Sack's slots).",
+        "displayIconImageAssetId": 122341792886804,
+        "created": "2026-12-21T15:09:55.123Z",
+        "updated": "2026-12-21T15:09:55.123Z"
       },
       {
         "id": 2121641459,
