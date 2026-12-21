@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 1176784616,
-  "checked_at": "2026-12-21T16:11:44Z",
+  "checked_at": "2026-12-21T17:12:03Z",
   "chart_entry": {
     "universe_id": 1176784616,
     "name": "Tower Defense Simulator",
-    "playing": 19390,
+    "playing": 20961,
     "root_place_id": 3260590327,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 50,
       "created": "2019-06-05T04:21:45.977Z",
       "updated": "2026-12-18T21:29:55.085Z",
-      "playing": 19373,
-      "visits": 5144042764,
-      "favorites": 3565446,
-      "likes": 2104344,
-      "dislikes": 131611,
+      "playing": 20966,
+      "visits": 5144150356,
+      "favorites": 3565471,
+      "likes": 2104370,
+      "dislikes": 131610,
       "likeRatio": 94.1,
       "peak": 71918,
       "peakAt": 1797616441,
@@ -44,7 +44,7 @@
         "lowUsd": 346751,
         "highUsd": 924670,
         "monthlyRobux": 152083912,
-        "avgPlaying": 16468,
+        "avgPlaying": 16429,
         "basis": "Top Earning chart",
         "earningRank": 26,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        22087,
-        23536,
         22875,
         22435,
         21846,
@@ -110,11 +108,13 @@
         18982,
         19078,
         19205,
-        19266
+        19266,
+        19651,
+        21655
       ],
       "url": "https://www.roblox.com/games/3260590327",
-      "change1h": 1.6,
-      "change24h": -11.3,
+      "change1h": 8.2,
+      "change24h": -9.6,
       "updates": [
         {
           "ts": 1797630300,
@@ -485,6 +485,27 @@
       "updated": "2026-11-25T16:58:12.3Z"
     },
     {
+      "id": 7838041,
+      "productId": 944422377,
+      "name": "💥 Mortar",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4914494,
+        "name": "Paradoxum Games",
+        "deprecatedId": 1073920071
+      },
+      "displayName": "💥 Mortar",
+      "displayDescription": "Achieve level 75 or get the Mortar early with this gamepass!",
+      "displayIconImageAssetId": 6784386304,
+      "created": "2019-12-23T05:08:20.11Z",
+      "updated": "2026-11-25T16:58:11.946Z"
+    },
+    {
       "id": 224102025,
       "productId": 1600893829,
       "name": "Unwavering Tides Bundle",
@@ -527,12 +548,12 @@
       "updated": "2026-11-25T16:58:11.946Z"
     },
     {
-      "id": 7838041,
-      "productId": 944422377,
-      "name": "💥 Mortar",
+      "id": 65949871,
+      "productId": 1290756183,
+      "name": "Resize Your Player!",
       "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
+      "price": 70,
+      "userBasePriceInRobux": 70,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -541,10 +562,10 @@
         "name": "Paradoxum Games",
         "deprecatedId": 1073920071
       },
-      "displayName": "💥 Mortar",
-      "displayDescription": "Achieve level 75 or get the Mortar early with this gamepass!",
-      "displayIconImageAssetId": 6784386304,
-      "created": "2019-12-23T05:08:20.11Z",
+      "displayName": "Resize Your Player!",
+      "displayDescription": "Become enemy sized! Options can be accessed in the \"settings\" panel.",
+      "displayIconImageAssetId": 10402584980,
+      "created": "2022-07-26T22:11:31.187Z",
       "updated": "2026-11-25T16:58:11.946Z"
     },
     {
@@ -588,27 +609,6 @@
       "displayIconImageAssetId": 13850136409,
       "created": "2023-06-22T16:12:47.977Z",
       "updated": "2026-11-25T16:58:11.82Z"
-    },
-    {
-      "id": 65949871,
-      "productId": 1290756183,
-      "name": "Resize Your Player!",
-      "isForSale": true,
-      "price": 70,
-      "userBasePriceInRobux": 70,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4914494,
-        "name": "Paradoxum Games",
-        "deprecatedId": 1073920071
-      },
-      "displayName": "Resize Your Player!",
-      "displayDescription": "Become enemy sized! Options can be accessed in the \"settings\" panel.",
-      "displayIconImageAssetId": 10402584980,
-      "created": "2022-07-26T22:11:31.187Z",
-      "updated": "2026-11-25T16:58:11.946Z"
     },
     {
       "id": 6757455,
@@ -1560,6 +1560,27 @@
         "updated": "2026-11-25T16:58:12.3Z"
       },
       {
+        "id": 7838041,
+        "productId": 944422377,
+        "name": "💥 Mortar",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4914494,
+          "name": "Paradoxum Games",
+          "deprecatedId": 1073920071
+        },
+        "displayName": "💥 Mortar",
+        "displayDescription": "Achieve level 75 or get the Mortar early with this gamepass!",
+        "displayIconImageAssetId": 6784386304,
+        "created": "2019-12-23T05:08:20.11Z",
+        "updated": "2026-11-25T16:58:11.946Z"
+      },
+      {
         "id": 224102025,
         "productId": 1600893829,
         "name": "Unwavering Tides Bundle",
@@ -1602,12 +1623,12 @@
         "updated": "2026-11-25T16:58:11.946Z"
       },
       {
-        "id": 7838041,
-        "productId": 944422377,
-        "name": "💥 Mortar",
+        "id": 65949871,
+        "productId": 1290756183,
+        "name": "Resize Your Player!",
         "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
+        "price": 70,
+        "userBasePriceInRobux": 70,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1616,10 +1637,10 @@
           "name": "Paradoxum Games",
           "deprecatedId": 1073920071
         },
-        "displayName": "💥 Mortar",
-        "displayDescription": "Achieve level 75 or get the Mortar early with this gamepass!",
-        "displayIconImageAssetId": 6784386304,
-        "created": "2019-12-23T05:08:20.11Z",
+        "displayName": "Resize Your Player!",
+        "displayDescription": "Become enemy sized! Options can be accessed in the \"settings\" panel.",
+        "displayIconImageAssetId": 10402584980,
+        "created": "2022-07-26T22:11:31.187Z",
         "updated": "2026-11-25T16:58:11.946Z"
       },
       {
@@ -1663,27 +1684,6 @@
         "displayIconImageAssetId": 13850136409,
         "created": "2023-06-22T16:12:47.977Z",
         "updated": "2026-11-25T16:58:11.82Z"
-      },
-      {
-        "id": 65949871,
-        "productId": 1290756183,
-        "name": "Resize Your Player!",
-        "isForSale": true,
-        "price": 70,
-        "userBasePriceInRobux": 70,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4914494,
-          "name": "Paradoxum Games",
-          "deprecatedId": 1073920071
-        },
-        "displayName": "Resize Your Player!",
-        "displayDescription": "Become enemy sized! Options can be accessed in the \"settings\" panel.",
-        "displayIconImageAssetId": 10402584980,
-        "created": "2022-07-26T22:11:31.187Z",
-        "updated": "2026-11-25T16:58:11.946Z"
       },
       {
         "id": 6757455,

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10777148863,
-  "checked_at": "2026-12-21T16:13:33Z",
+  "checked_at": "2026-12-21T17:13:57Z",
   "chart_entry": {
     "universe_id": 10777148863,
     "name": "Survival Games",
-    "playing": 3579,
+    "playing": 3725,
     "root_place_id": 124321724131587,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-403fd64061c746f9ff3c9445a08d9cfd/150/150/Image/Png/noFilter",
-    "rank_change": null,
+    "rank_change": 0,
     "rank": 80
   },
   "robloxGame": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 50,
       "created": "2026-11-16T18:05:47.737Z",
       "updated": "2026-12-21T03:50:25.54Z",
-      "playing": 3590,
-      "visits": 6038900,
-      "favorites": 105224,
-      "likes": 17135,
-      "dislikes": 1689,
+      "playing": 3746,
+      "visits": 6075686,
+      "favorites": 106112,
+      "likes": 17286,
+      "dislikes": 1704,
       "likeRatio": 91,
       "peak": 3834,
       "peakAt": 1797810300,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 3089,
+        "avgPlaying": 3187,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        1643,
-        1656,
         1523,
         1590,
         1498,
@@ -112,10 +110,12 @@
         2537,
         3387,
         3536,
-        3536
+        3536,
+        3587,
+        3788
       ],
       "url": "https://www.roblox.com/games/124321724131587",
-      "change1h": 5,
+      "change1h": 4.3,
       "change24h": null,
       "updates": [
         {
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2110531501,
-      "productId": 3739808247,
-      "name": "ASSASSIN",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 776424660,
-        "name": "Hook Inc",
-        "deprecatedId": 11781053188
-      },
-      "displayName": "ASSASSIN",
-      "displayDescription": "Unlock the ASSASSIN class: daggers cut deeper, deepest from behind. Level it up with coins.",
-      "displayIconImageAssetId": 106354584047191,
-      "created": "2026-12-04T23:37:02.491Z",
-      "updated": "2026-12-05T02:37:35.972Z"
-    },
-    {
       "id": 2109090617,
       "productId": 3739808242,
       "name": "HUNTER",
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 89135011222484,
       "created": "2026-12-04T23:37:01.521Z",
       "updated": "2026-12-05T02:37:35.607Z"
+    },
+    {
+      "id": 2110531501,
+      "productId": 3739808247,
+      "name": "ASSASSIN",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 776424660,
+        "name": "Hook Inc",
+        "deprecatedId": 11781053188
+      },
+      "displayName": "ASSASSIN",
+      "displayDescription": "Unlock the ASSASSIN class: daggers cut deeper, deepest from behind. Level it up with coins.",
+      "displayIconImageAssetId": 106354584047191,
+      "created": "2026-12-04T23:37:02.491Z",
+      "updated": "2026-12-05T02:37:35.972Z"
     },
     {
       "id": 2132498686,
@@ -260,27 +260,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2110531501,
-        "productId": 3739808247,
-        "name": "ASSASSIN",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 776424660,
-          "name": "Hook Inc",
-          "deprecatedId": 11781053188
-        },
-        "displayName": "ASSASSIN",
-        "displayDescription": "Unlock the ASSASSIN class: daggers cut deeper, deepest from behind. Level it up with coins.",
-        "displayIconImageAssetId": 106354584047191,
-        "created": "2026-12-04T23:37:02.491Z",
-        "updated": "2026-12-05T02:37:35.972Z"
-      },
-      {
         "id": 2109090617,
         "productId": 3739808242,
         "name": "HUNTER",
@@ -300,6 +279,27 @@
         "displayIconImageAssetId": 89135011222484,
         "created": "2026-12-04T23:37:01.521Z",
         "updated": "2026-12-05T02:37:35.607Z"
+      },
+      {
+        "id": 2110531501,
+        "productId": 3739808247,
+        "name": "ASSASSIN",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 776424660,
+          "name": "Hook Inc",
+          "deprecatedId": 11781053188
+        },
+        "displayName": "ASSASSIN",
+        "displayDescription": "Unlock the ASSASSIN class: daggers cut deeper, deepest from behind. Level it up with coins.",
+        "displayIconImageAssetId": 106354584047191,
+        "created": "2026-12-04T23:37:02.491Z",
+        "updated": "2026-12-05T02:37:35.972Z"
       },
       {
         "id": 2132498686,

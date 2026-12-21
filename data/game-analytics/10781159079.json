@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10781159079,
-  "checked_at": "2026-12-21T16:10:19Z",
+  "checked_at": "2026-12-21T17:10:30Z",
   "chart_entry": {
     "universe_id": 10781159079,
     "name": "Siren: INVASION",
-    "playing": 42027,
+    "playing": 43359,
     "root_place_id": 100439867534934,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f42701b51f4605f73d1b0c93d62f25f7/150/150/Image/Png/noFilter",
-    "rank_change": -2,
+    "rank_change": 0,
     "rank": 8
   },
   "robloxGame": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 80,
       "created": "2026-12-04T21:02:06.462Z",
       "updated": "2026-12-21T15:50:40.729Z",
-      "playing": 42578,
-      "visits": 14922154,
-      "favorites": 765027,
-      "likes": 11041,
-      "dislikes": 2152,
+      "playing": 43405,
+      "visits": 15090858,
+      "favorites": 771281,
+      "likes": 11172,
+      "dislikes": 2169,
       "likeRatio": 83.7,
       "peak": 63146,
       "peakAt": 1797690600,
@@ -44,7 +44,7 @@
         "lowUsd": 56058,
         "highUsd": 149488,
         "monthlyRobux": 24586812,
-        "avgPlaying": 33214,
+        "avgPlaying": 33032,
         "basis": "Top Earning chart",
         "earningRank": 139,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        50701,
-        49921,
         48967,
         46622,
         44501,
@@ -110,18 +108,20 @@
         42165,
         42558,
         41819,
-        41936
+        41936,
+        43354,
+        43141
       ],
       "url": "https://www.roblox.com/games/100439867534934",
-      "change1h": 1.4,
-      "change24h": -16,
+      "change1h": 1.9,
+      "change24h": -13,
       "updates": [
         {
           "ts": 1797868800,
           "playing": 41936,
           "before": 41995,
-          "after": null,
-          "pct": null
+          "after": 43070,
+          "pct": 2.6
         },
         {
           "ts": 1797811200,
@@ -191,6 +191,27 @@
   },
   "passes": [
     {
+      "id": 2110767195,
+      "productId": 3740701211,
+      "name": "Jet [PERMANENT]",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 126535656,
+        "name": "Dark x Clofe",
+        "deprecatedId": 9132001893
+      },
+      "displayName": "Jet [PERMANENT]",
+      "displayDescription": "The fighter jet for Military: gun + rockets",
+      "displayIconImageAssetId": 75093581393378,
+      "created": "2026-12-06T16:26:55.528Z",
+      "updated": "2026-12-06T17:00:55.847Z"
+    },
+    {
       "id": 2109708206,
       "productId": 3739741902,
       "name": "Early Siren Entity",
@@ -252,27 +273,6 @@
       "displayIconImageAssetId": 92706095383719,
       "created": "2026-12-06T17:01:04.794Z",
       "updated": "2026-12-06T17:47:07.242Z"
-    },
-    {
-      "id": 2110767195,
-      "productId": 3740701211,
-      "name": "Jet [PERMANENT]",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 126535656,
-        "name": "Dark x Clofe",
-        "deprecatedId": 9132001893
-      },
-      "displayName": "Jet [PERMANENT]",
-      "displayDescription": "The fighter jet for Military: gun + rockets",
-      "displayIconImageAssetId": 75093581393378,
-      "created": "2026-12-06T16:26:55.528Z",
-      "updated": "2026-12-06T17:00:55.847Z"
     },
     {
       "id": 2110959310,
@@ -384,6 +384,27 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2110767195,
+        "productId": 3740701211,
+        "name": "Jet [PERMANENT]",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 126535656,
+          "name": "Dark x Clofe",
+          "deprecatedId": 9132001893
+        },
+        "displayName": "Jet [PERMANENT]",
+        "displayDescription": "The fighter jet for Military: gun + rockets",
+        "displayIconImageAssetId": 75093581393378,
+        "created": "2026-12-06T16:26:55.528Z",
+        "updated": "2026-12-06T17:00:55.847Z"
+      },
+      {
         "id": 2109708206,
         "productId": 3739741902,
         "name": "Early Siren Entity",
@@ -445,27 +466,6 @@
         "displayIconImageAssetId": 92706095383719,
         "created": "2026-12-06T17:01:04.794Z",
         "updated": "2026-12-06T17:47:07.242Z"
-      },
-      {
-        "id": 2110767195,
-        "productId": 3740701211,
-        "name": "Jet [PERMANENT]",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 126535656,
-          "name": "Dark x Clofe",
-          "deprecatedId": 9132001893
-        },
-        "displayName": "Jet [PERMANENT]",
-        "displayDescription": "The fighter jet for Military: gun + rockets",
-        "displayIconImageAssetId": 75093581393378,
-        "created": "2026-12-06T16:26:55.528Z",
-        "updated": "2026-12-06T17:00:55.847Z"
       },
       {
         "id": 2110959310,

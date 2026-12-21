@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10779881666,
-  "checked_at": "2026-12-21T16:13:04Z",
+  "checked_at": "2026-12-21T17:13:28Z",
   "chart_entry": {
     "universe_id": 10779881666,
     "name": "[🎄] +1 Upgrade Per Kill PVP",
-    "playing": 7004,
+    "playing": 6927,
     "root_place_id": 86736824138279,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-a7ab580c76052a030e73b79cc133ff05/150/150/Image/Png/noFilter",
-    "rank_change": -5,
+    "rank_change": 0,
     "rank": 62
   },
   "robloxGame": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2026-11-29T21:40:35.551Z",
       "updated": "2026-12-20T18:12:56.44Z",
-      "playing": 7020,
-      "visits": 5124621,
-      "favorites": 81784,
-      "likes": 2832,
-      "dislikes": 2077,
+      "playing": 6903,
+      "visits": 5158256,
+      "favorites": 82188,
+      "likes": 2848,
+      "dislikes": 2086,
       "likeRatio": 57.7,
       "peak": 10829,
       "peakAt": 1797696900,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 4535,
+        "avgPlaying": 4565,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        7541,
-        7515,
         7237,
         7154,
         6897,
@@ -112,11 +110,13 @@
         6632,
         6683,
         6920,
-        6937
+        6937,
+        7145,
+        6916
       ],
       "url": "https://www.roblox.com/games/86736824138279",
-      "change1h": 1.5,
-      "change24h": -6.8,
+      "change1h": -1.7,
+      "change24h": -5.5,
       "updates": [
         {
           "ts": 1797786900,
@@ -214,27 +214,6 @@
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
-      "id": 2100200218,
-      "productId": 3737659143,
-      "name": "Custom Trims",
-      "isForSale": true,
-      "price": 139,
-      "userBasePriceInRobux": 139,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 563454676,
-        "name": "Blockiest Studios",
-        "deprecatedId": 12089034805
-      },
-      "displayName": "Custom Trims",
-      "displayDescription": "Pick your own armor trim for every class. Pattern and material on each piece.",
-      "displayIconImageAssetId": 89268355471037,
-      "created": "2026-11-29T21:51:52.07Z",
-      "updated": "2026-12-03T21:48:32.579Z"
-    },
-    {
       "id": 2099936349,
       "productId": 3737659145,
       "name": "All 6 Class Kits",
@@ -253,6 +232,27 @@
       "displayDescription": "Unlocks all 6 class kits, forever. Cheaper than buying them one by one.",
       "displayIconImageAssetId": 87581479324730,
       "created": "2026-11-29T21:51:53.119Z",
+      "updated": "2026-12-03T21:48:32.579Z"
+    },
+    {
+      "id": 2100200218,
+      "productId": 3737659143,
+      "name": "Custom Trims",
+      "isForSale": true,
+      "price": 139,
+      "userBasePriceInRobux": 139,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 563454676,
+        "name": "Blockiest Studios",
+        "deprecatedId": 12089034805
+      },
+      "displayName": "Custom Trims",
+      "displayDescription": "Pick your own armor trim for every class. Pattern and material on each piece.",
+      "displayIconImageAssetId": 89268355471037,
+      "created": "2026-11-29T21:51:52.07Z",
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
@@ -319,27 +319,6 @@
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
-      "id": 2098352321,
-      "productId": 3737659151,
-      "name": "Skin Studio",
-      "isForSale": true,
-      "price": 89,
-      "userBasePriceInRobux": 89,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 563454676,
-        "name": "Blockiest Studios",
-        "deprecatedId": 12089034805
-      },
-      "displayName": "Skin Studio",
-      "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
-      "displayIconImageAssetId": 120524895565146,
-      "created": "2026-11-29T21:51:54.169Z",
-      "updated": "2026-12-03T21:48:32.579Z"
-    },
-    {
       "id": 2100206256,
       "productId": 3737659063,
       "name": "2x Gold Forever",
@@ -358,6 +337,27 @@
       "displayDescription": "Double gold from kills, forever.",
       "displayIconImageAssetId": 108151841909814,
       "created": "2026-11-29T21:51:30.825Z",
+      "updated": "2026-12-03T21:48:32.579Z"
+    },
+    {
+      "id": 2098352321,
+      "productId": 3737659151,
+      "name": "Skin Studio",
+      "isForSale": true,
+      "price": 89,
+      "userBasePriceInRobux": 89,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 563454676,
+        "name": "Blockiest Studios",
+        "deprecatedId": 12089034805
+      },
+      "displayName": "Skin Studio",
+      "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
+      "displayIconImageAssetId": 120524895565146,
+      "created": "2026-11-29T21:51:54.169Z",
       "updated": "2026-12-03T21:48:32.579Z"
     },
     {
@@ -554,27 +554,6 @@
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
-        "id": 2100200218,
-        "productId": 3737659143,
-        "name": "Custom Trims",
-        "isForSale": true,
-        "price": 139,
-        "userBasePriceInRobux": 139,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 563454676,
-          "name": "Blockiest Studios",
-          "deprecatedId": 12089034805
-        },
-        "displayName": "Custom Trims",
-        "displayDescription": "Pick your own armor trim for every class. Pattern and material on each piece.",
-        "displayIconImageAssetId": 89268355471037,
-        "created": "2026-11-29T21:51:52.07Z",
-        "updated": "2026-12-03T21:48:32.579Z"
-      },
-      {
         "id": 2099936349,
         "productId": 3737659145,
         "name": "All 6 Class Kits",
@@ -593,6 +572,27 @@
         "displayDescription": "Unlocks all 6 class kits, forever. Cheaper than buying them one by one.",
         "displayIconImageAssetId": 87581479324730,
         "created": "2026-11-29T21:51:53.119Z",
+        "updated": "2026-12-03T21:48:32.579Z"
+      },
+      {
+        "id": 2100200218,
+        "productId": 3737659143,
+        "name": "Custom Trims",
+        "isForSale": true,
+        "price": 139,
+        "userBasePriceInRobux": 139,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 563454676,
+          "name": "Blockiest Studios",
+          "deprecatedId": 12089034805
+        },
+        "displayName": "Custom Trims",
+        "displayDescription": "Pick your own armor trim for every class. Pattern and material on each piece.",
+        "displayIconImageAssetId": 89268355471037,
+        "created": "2026-11-29T21:51:52.07Z",
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
@@ -659,27 +659,6 @@
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {
-        "id": 2098352321,
-        "productId": 3737659151,
-        "name": "Skin Studio",
-        "isForSale": true,
-        "price": 89,
-        "userBasePriceInRobux": 89,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 563454676,
-          "name": "Blockiest Studios",
-          "deprecatedId": 12089034805
-        },
-        "displayName": "Skin Studio",
-        "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
-        "displayIconImageAssetId": 120524895565146,
-        "created": "2026-11-29T21:51:54.169Z",
-        "updated": "2026-12-03T21:48:32.579Z"
-      },
-      {
         "id": 2100206256,
         "productId": 3737659063,
         "name": "2x Gold Forever",
@@ -698,6 +677,27 @@
         "displayDescription": "Double gold from kills, forever.",
         "displayIconImageAssetId": 108151841909814,
         "created": "2026-11-29T21:51:30.825Z",
+        "updated": "2026-12-03T21:48:32.579Z"
+      },
+      {
+        "id": 2098352321,
+        "productId": 3737659151,
+        "name": "Skin Studio",
+        "isForSale": true,
+        "price": 89,
+        "userBasePriceInRobux": 89,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 563454676,
+          "name": "Blockiest Studios",
+          "deprecatedId": 12089034805
+        },
+        "displayName": "Skin Studio",
+        "displayDescription": "Paint your own skin, pixel by pixel. Wear it instead of a ready skin.",
+        "displayIconImageAssetId": 120524895565146,
+        "created": "2026-11-29T21:51:54.169Z",
         "updated": "2026-12-03T21:48:32.579Z"
       },
       {

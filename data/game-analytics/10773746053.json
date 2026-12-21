@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10773746053,
-  "checked_at": "2026-12-21T16:13:34Z",
+  "checked_at": "2026-12-21T17:13:59Z",
   "chart_entry": {
     "universe_id": 10773746053,
     "name": "Backrooms: 1000+ Levels",
-    "playing": 1568,
+    "playing": 1545,
     "root_place_id": 72100677148649,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-bdb8647734df5dca784f63749bd79f25/150/150/Image/Png/noFilter",
-    "rank_change": -4,
+    "rank_change": 0,
     "rank": 81
   },
   "robloxGame": null,
@@ -30,43 +30,41 @@
       "maxPlayers": 12,
       "created": "2026-10-30T01:59:19.175Z",
       "updated": "2026-12-21T14:26:19.802Z",
-      "playing": 1552,
-      "visits": 855434,
-      "favorites": 70462,
-      "likes": 5750,
-      "dislikes": 1989,
+      "playing": 1556,
+      "visits": 861017,
+      "favorites": 70798,
+      "likes": 5768,
+      "dislikes": 1999,
       "likeRatio": 74.3,
       "peak": 2834,
       "peakAt": 1797709500,
       "trackedSince": 1797579000,
       "estRevenue": {
-        "monthlyUsd": 14614,
-        "lowUsd": 5846,
-        "highUsd": 36535,
-        "monthlyRobux": 3845774,
-        "avgPlaying": 1589,
+        "monthlyUsd": 14463,
+        "lowUsd": 5785,
+        "highUsd": 36157,
+        "monthlyRobux": 3806036,
+        "avgPlaying": 1572,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 5846,
-            "robux": 1538310,
+            "usd": 5785,
+            "robux": 1522414,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 14614,
-            "robux": 3845774,
+            "usd": 14463,
+            "robux": 3806036,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 36535,
-            "robux": 9614435,
+            "usd": 36157,
+            "robux": 9515089,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2062,
-        2023,
         2081,
         2113,
         2109,
@@ -112,18 +110,20 @@
         1449,
         1483,
         1519,
-        1611
+        1611,
+        1586,
+        1592
       ],
       "url": "https://www.roblox.com/games/72100677148649",
-      "change1h": 3.1,
-      "change24h": -21.4,
+      "change1h": 0.3,
+      "change24h": -25.1,
       "updates": [
         {
           "ts": 1797862500,
           "playing": 1421,
           "before": 1264,
-          "after": 1514,
-          "pct": 19.8
+          "after": 1539,
+          "pct": 21.8
         },
         {
           "ts": 1797832800,
@@ -235,6 +235,27 @@
       "updated": "2026-12-14T18:14:33.576Z"
     },
     {
+      "id": 2120651108,
+      "productId": 3744652528,
+      "name": "2X Money",
+      "isForSale": true,
+      "price": 262,
+      "userBasePriceInRobux": 262,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 413492975,
+        "name": "D.B.P Studios",
+        "deprecatedId": 11907781422
+      },
+      "displayName": "2X Money",
+      "displayDescription": "All the Cash you earn is doubled, for good: new levels, finds, kills and story rewards. Stacks with VIP. Cash packs, codes and the daily reward are not doubled.\r\n\r\nArt by @BioKrierg",
+      "displayIconImageAssetId": 96758502335824,
+      "created": "2026-12-13T03:59:01.351Z",
+      "updated": "2026-12-15T15:26:52.554Z"
+    },
+    {
       "id": 2121073566,
       "productId": 3745811944,
       "name": "Christmas Starter Pack",
@@ -277,27 +298,6 @@
       "updated": "2026-12-15T15:27:20.438Z"
     },
     {
-      "id": 2120651108,
-      "productId": 3744652528,
-      "name": "2X Money",
-      "isForSale": true,
-      "price": 262,
-      "userBasePriceInRobux": 262,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 413492975,
-        "name": "D.B.P Studios",
-        "deprecatedId": 11907781422
-      },
-      "displayName": "2X Money",
-      "displayDescription": "All the Cash you earn is doubled, for good: new levels, finds, kills and story rewards. Stacks with VIP. Cash packs, codes and the daily reward are not doubled.\r\n\r\nArt by @BioKrierg",
-      "displayIconImageAssetId": 96758502335824,
-      "created": "2026-12-13T03:59:01.351Z",
-      "updated": "2026-12-15T15:26:52.554Z"
-    },
-    {
       "id": 2094024459,
       "productId": 3734840755,
       "name": "VIP",
@@ -319,27 +319,6 @@
       "updated": "2026-12-15T15:25:49.424Z"
     },
     {
-      "id": 2096484487,
-      "productId": 3734840351,
-      "name": "2X EXP",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 413492975,
-        "name": "D.B.P Studios",
-        "deprecatedId": 11907781422
-      },
-      "displayName": "2X EXP",
-      "displayDescription": "",
-      "displayIconImageAssetId": 81297084266488,
-      "created": "2026-11-22T20:07:59.03Z",
-      "updated": "2026-12-14T18:14:06.012Z"
-    },
-    {
       "id": 2118002822,
       "productId": 3743382598,
       "name": "M.E.G. Explorer",
@@ -359,6 +338,27 @@
       "displayIconImageAssetId": 120594123902574,
       "created": "2026-12-11T20:34:19.268Z",
       "updated": "2026-12-11T20:34:19.268Z"
+    },
+    {
+      "id": 2096484487,
+      "productId": 3734840351,
+      "name": "2X EXP",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 413492975,
+        "name": "D.B.P Studios",
+        "deprecatedId": 11907781422
+      },
+      "displayName": "2X EXP",
+      "displayDescription": "",
+      "displayIconImageAssetId": 81297084266488,
+      "created": "2026-11-22T20:07:59.03Z",
+      "updated": "2026-12-14T18:14:06.012Z"
     },
     {
       "id": 2100450155,
@@ -449,6 +449,27 @@
         "updated": "2026-12-14T18:14:33.576Z"
       },
       {
+        "id": 2120651108,
+        "productId": 3744652528,
+        "name": "2X Money",
+        "isForSale": true,
+        "price": 262,
+        "userBasePriceInRobux": 262,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 413492975,
+          "name": "D.B.P Studios",
+          "deprecatedId": 11907781422
+        },
+        "displayName": "2X Money",
+        "displayDescription": "All the Cash you earn is doubled, for good: new levels, finds, kills and story rewards. Stacks with VIP. Cash packs, codes and the daily reward are not doubled.\r\n\r\nArt by @BioKrierg",
+        "displayIconImageAssetId": 96758502335824,
+        "created": "2026-12-13T03:59:01.351Z",
+        "updated": "2026-12-15T15:26:52.554Z"
+      },
+      {
         "id": 2121073566,
         "productId": 3745811944,
         "name": "Christmas Starter Pack",
@@ -491,27 +512,6 @@
         "updated": "2026-12-15T15:27:20.438Z"
       },
       {
-        "id": 2120651108,
-        "productId": 3744652528,
-        "name": "2X Money",
-        "isForSale": true,
-        "price": 262,
-        "userBasePriceInRobux": 262,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 413492975,
-          "name": "D.B.P Studios",
-          "deprecatedId": 11907781422
-        },
-        "displayName": "2X Money",
-        "displayDescription": "All the Cash you earn is doubled, for good: new levels, finds, kills and story rewards. Stacks with VIP. Cash packs, codes and the daily reward are not doubled.\r\n\r\nArt by @BioKrierg",
-        "displayIconImageAssetId": 96758502335824,
-        "created": "2026-12-13T03:59:01.351Z",
-        "updated": "2026-12-15T15:26:52.554Z"
-      },
-      {
         "id": 2094024459,
         "productId": 3734840755,
         "name": "VIP",
@@ -533,27 +533,6 @@
         "updated": "2026-12-15T15:25:49.424Z"
       },
       {
-        "id": 2096484487,
-        "productId": 3734840351,
-        "name": "2X EXP",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 413492975,
-          "name": "D.B.P Studios",
-          "deprecatedId": 11907781422
-        },
-        "displayName": "2X EXP",
-        "displayDescription": "",
-        "displayIconImageAssetId": 81297084266488,
-        "created": "2026-11-22T20:07:59.03Z",
-        "updated": "2026-12-14T18:14:06.012Z"
-      },
-      {
         "id": 2118002822,
         "productId": 3743382598,
         "name": "M.E.G. Explorer",
@@ -573,6 +552,27 @@
         "displayIconImageAssetId": 120594123902574,
         "created": "2026-12-11T20:34:19.268Z",
         "updated": "2026-12-11T20:34:19.268Z"
+      },
+      {
+        "id": 2096484487,
+        "productId": 3734840351,
+        "name": "2X EXP",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 413492975,
+          "name": "D.B.P Studios",
+          "deprecatedId": 11907781422
+        },
+        "displayName": "2X EXP",
+        "displayDescription": "",
+        "displayIconImageAssetId": 81297084266488,
+        "created": "2026-11-22T20:07:59.03Z",
+        "updated": "2026-12-14T18:14:06.012Z"
       },
       {
         "id": 2100450155,

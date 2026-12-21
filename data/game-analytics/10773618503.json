@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773618503,
-  "checked_at": "2026-12-21T16:09:18Z",
+  "checked_at": "2026-12-21T17:09:27Z",
   "chart_entry": {
     "universe_id": 10773618503,
     "name": "Hyper Realistic Ragdoll",
-    "playing": 122564,
+    "playing": 125339,
     "root_place_id": 101277003916102,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 1,
       "created": "2026-10-29T08:44:13.696Z",
       "updated": "2026-12-20T20:09:59.518Z",
-      "playing": 122573,
-      "visits": 272123587,
-      "favorites": 672647,
-      "likes": 221220,
-      "dislikes": 20490,
+      "playing": 125406,
+      "visits": 272604748,
+      "favorites": 673492,
+      "likes": 221575,
+      "dislikes": 20514,
       "likeRatio": 91.5,
       "peak": 178531,
       "peakAt": 1795973400,
@@ -44,7 +44,7 @@
         "lowUsd": 125965,
         "highUsd": 335907,
         "monthlyRobux": 55247807,
-        "avgPlaying": 92398,
+        "avgPlaying": 92610,
         "basis": "Top Earning chart",
         "earningRank": 66,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        128067,
-        128904,
         129026,
         128192,
         127487,
@@ -110,11 +108,13 @@
         113121,
         116955,
         119328,
-        122492
+        122492,
+        125194,
+        126036
       ],
       "url": "https://www.roblox.com/games/101277003916102",
-      "change1h": 4.6,
-      "change24h": -3.4,
+      "change1h": 1.7,
+      "change24h": -2.8,
       "updates": [
         {
           "ts": 1797791400,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 2060819016,
-      "productId": 3723524232,
-      "name": "Everything Pass",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "Everything Pass",
-      "displayDescription": "All tools and all events, plus every other pass. Does not include vehicles.",
-      "displayIconImageAssetId": 83073035546781,
-      "created": "2026-10-29T11:37:09.434Z",
-      "updated": "2026-12-14T17:57:47.65Z"
-    },
-    {
       "id": 2099981168,
       "productId": 3735854604,
       "name": "Ultimate Pass",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 119445599711174,
       "created": "2026-11-24T20:46:34.129Z",
       "updated": "2026-12-14T17:57:48.648Z"
+    },
+    {
+      "id": 2060819016,
+      "productId": 3723524232,
+      "name": "Everything Pass",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "Everything Pass",
+      "displayDescription": "All tools and all events, plus every other pass. Does not include vehicles.",
+      "displayIconImageAssetId": 83073035546781,
+      "created": "2026-10-29T11:37:09.434Z",
+      "updated": "2026-12-14T17:57:47.65Z"
     },
     {
       "id": 2099822273,
@@ -485,27 +485,6 @@
       "updated": "2026-12-14T17:57:33.955Z"
     },
     {
-      "id": 2057495833,
-      "productId": 3723524165,
-      "name": "All Guns",
-      "isForSale": true,
-      "price": 179,
-      "userBasePriceInRobux": 179,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "All Guns",
-      "displayDescription": "Unlocks every gun you earn by playing now, forever, new ones included. Special tools are sold separately.",
-      "displayIconImageAssetId": 105855666406583,
-      "created": "2026-10-29T11:36:57.317Z",
-      "updated": "2026-12-14T17:57:30.821Z"
-    },
-    {
       "id": 2058677777,
       "productId": 3723524220,
       "name": "Endless Events",
@@ -525,6 +504,27 @@
       "displayIconImageAssetId": 116732437200512,
       "created": "2026-10-29T11:37:08.118Z",
       "updated": "2026-12-14T17:57:36.166Z"
+    },
+    {
+      "id": 2057495833,
+      "productId": 3723524165,
+      "name": "All Guns",
+      "isForSale": true,
+      "price": 179,
+      "userBasePriceInRobux": 179,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "All Guns",
+      "displayDescription": "Unlocks every gun you earn by playing now, forever, new ones included. Special tools are sold separately.",
+      "displayIconImageAssetId": 105855666406583,
+      "created": "2026-10-29T11:36:57.317Z",
+      "updated": "2026-12-14T17:57:30.821Z"
     },
     {
       "id": 2078834454,
@@ -741,27 +741,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2060819016,
-        "productId": 3723524232,
-        "name": "Everything Pass",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "Everything Pass",
-        "displayDescription": "All tools and all events, plus every other pass. Does not include vehicles.",
-        "displayIconImageAssetId": 83073035546781,
-        "created": "2026-10-29T11:37:09.434Z",
-        "updated": "2026-12-14T17:57:47.65Z"
-      },
-      {
         "id": 2099981168,
         "productId": 3735854604,
         "name": "Ultimate Pass",
@@ -781,6 +760,27 @@
         "displayIconImageAssetId": 119445599711174,
         "created": "2026-11-24T20:46:34.129Z",
         "updated": "2026-12-14T17:57:48.648Z"
+      },
+      {
+        "id": 2060819016,
+        "productId": 3723524232,
+        "name": "Everything Pass",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "Everything Pass",
+        "displayDescription": "All tools and all events, plus every other pass. Does not include vehicles.",
+        "displayIconImageAssetId": 83073035546781,
+        "created": "2026-10-29T11:37:09.434Z",
+        "updated": "2026-12-14T17:57:47.65Z"
       },
       {
         "id": 2099822273,
@@ -1035,27 +1035,6 @@
         "updated": "2026-12-14T17:57:33.955Z"
       },
       {
-        "id": 2057495833,
-        "productId": 3723524165,
-        "name": "All Guns",
-        "isForSale": true,
-        "price": 179,
-        "userBasePriceInRobux": 179,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "All Guns",
-        "displayDescription": "Unlocks every gun you earn by playing now, forever, new ones included. Special tools are sold separately.",
-        "displayIconImageAssetId": 105855666406583,
-        "created": "2026-10-29T11:36:57.317Z",
-        "updated": "2026-12-14T17:57:30.821Z"
-      },
-      {
         "id": 2058677777,
         "productId": 3723524220,
         "name": "Endless Events",
@@ -1075,6 +1054,27 @@
         "displayIconImageAssetId": 116732437200512,
         "created": "2026-10-29T11:37:08.118Z",
         "updated": "2026-12-14T17:57:36.166Z"
+      },
+      {
+        "id": 2057495833,
+        "productId": 3723524165,
+        "name": "All Guns",
+        "isForSale": true,
+        "price": 179,
+        "userBasePriceInRobux": 179,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "All Guns",
+        "displayDescription": "Unlocks every gun you earn by playing now, forever, new ones included. Special tools are sold separately.",
+        "displayIconImageAssetId": 105855666406583,
+        "created": "2026-10-29T11:36:57.317Z",
+        "updated": "2026-12-14T17:57:30.821Z"
       },
       {
         "id": 2078834454,

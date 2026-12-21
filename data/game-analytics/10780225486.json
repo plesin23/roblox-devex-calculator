@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10780225486,
-  "checked_at": "2026-12-21T16:12:54Z",
+  "checked_at": "2026-12-21T17:13:18Z",
   "chart_entry": {
     "universe_id": 10780225486,
     "name": "❄️The Purge",
-    "playing": 5265,
+    "playing": 6093,
     "root_place_id": 104699343486922,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-fcd88e2159c8f4ec45db1337259f3fac/150/150/Image/Png/noFilter",
-    "rank_change": 4,
+    "rank_change": 0,
     "rank": 56
   },
   "robloxGame": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 65,
       "created": "2026-12-01T16:36:29.794Z",
       "updated": "2026-12-20T20:30:39.727Z",
-      "playing": 5289,
-      "visits": 2917286,
-      "favorites": 34129,
-      "likes": 2666,
-      "dislikes": 1010,
-      "likeRatio": 72.5,
+      "playing": 6080,
+      "visits": 2943686,
+      "favorites": 34342,
+      "likes": 2688,
+      "dislikes": 1017,
+      "likeRatio": 72.6,
       "peak": 7521,
       "peakAt": 1797795900,
       "trackedSince": 1797314400,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 5297,
+        "avgPlaying": 5336,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        4904,
-        5227,
         5405,
         5846,
         6178,
@@ -112,11 +110,13 @@
         4223,
         4668,
         5094,
-        5199
+        5199,
+        5399,
+        6036
       ],
       "url": "https://www.roblox.com/games/104699343486922",
-      "change1h": 9.5,
-      "change24h": 9.2,
+      "change1h": 15,
+      "change24h": 13.6,
       "updates": [
         {
           "ts": 1797799500,
@@ -193,27 +193,6 @@
   },
   "passes": [
     {
-      "id": 2109709766,
-      "productId": 3740470661,
-      "name": "VIP Bundle",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34541080,
-        "name": "Xenware Studios",
-        "deprecatedId": 6228263167
-      },
-      "displayName": "VIP Bundle",
-      "displayDescription": "2x souls every match. 2x death tokens every match. 3 VIP-only emotes, a VIP-only grave, and a VIP chat tag (you can turn it off).",
-      "displayIconImageAssetId": 99111255414906,
-      "created": "2026-12-06T01:04:45.727Z",
-      "updated": "2026-12-13T23:57:04.713Z"
-    },
-    {
       "id": 2126832428,
       "productId": 3746589602,
       "name": "Unlimited Pushes",
@@ -233,6 +212,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-16T03:10:31.263Z",
       "updated": "2026-12-16T03:10:57.794Z"
+    },
+    {
+      "id": 2109709766,
+      "productId": 3740470661,
+      "name": "VIP Bundle",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34541080,
+        "name": "Xenware Studios",
+        "deprecatedId": 6228263167
+      },
+      "displayName": "VIP Bundle",
+      "displayDescription": "2x souls every match. 2x death tokens every match. 3 VIP-only emotes, a VIP-only grave, and a VIP chat tag (you can turn it off).",
+      "displayIconImageAssetId": 99111255414906,
+      "created": "2026-12-06T01:04:45.727Z",
+      "updated": "2026-12-13T23:57:04.713Z"
     },
     {
       "id": 2108253056,
@@ -323,27 +323,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2109709766,
-        "productId": 3740470661,
-        "name": "VIP Bundle",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34541080,
-          "name": "Xenware Studios",
-          "deprecatedId": 6228263167
-        },
-        "displayName": "VIP Bundle",
-        "displayDescription": "2x souls every match. 2x death tokens every match. 3 VIP-only emotes, a VIP-only grave, and a VIP chat tag (you can turn it off).",
-        "displayIconImageAssetId": 99111255414906,
-        "created": "2026-12-06T01:04:45.727Z",
-        "updated": "2026-12-13T23:57:04.713Z"
-      },
-      {
         "id": 2126832428,
         "productId": 3746589602,
         "name": "Unlimited Pushes",
@@ -363,6 +342,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-16T03:10:31.263Z",
         "updated": "2026-12-16T03:10:57.794Z"
+      },
+      {
+        "id": 2109709766,
+        "productId": 3740470661,
+        "name": "VIP Bundle",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34541080,
+          "name": "Xenware Studios",
+          "deprecatedId": 6228263167
+        },
+        "displayName": "VIP Bundle",
+        "displayDescription": "2x souls every match. 2x death tokens every match. 3 VIP-only emotes, a VIP-only grave, and a VIP chat tag (you can turn it off).",
+        "displayIconImageAssetId": 99111255414906,
+        "created": "2026-12-06T01:04:45.727Z",
+        "updated": "2026-12-13T23:57:04.713Z"
       },
       {
         "id": 2108253056,

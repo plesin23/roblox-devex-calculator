@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10780711325,
-  "checked_at": "2026-12-21T16:11:30Z",
+  "checked_at": "2026-12-21T17:11:49Z",
   "chart_entry": {
     "universe_id": 10780711325,
     "name": "[ UPD🎄] Bike Engine",
-    "playing": 21899,
+    "playing": 22104,
     "root_place_id": 127201779012941,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9983b5fb514a18f0c031e62b9e9d3504/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-12-03T09:45:52.842Z",
-      "updated": "2026-12-21T16:08:42.623Z",
-      "playing": 22037,
-      "visits": 39253358,
-      "favorites": 480014,
-      "likes": 56873,
-      "dislikes": 3071,
+      "updated": "2026-12-21T16:45:50.809Z",
+      "playing": 22154,
+      "visits": 39536650,
+      "favorites": 483879,
+      "likes": 57995,
+      "dislikes": 3091,
       "likeRatio": 94.9,
       "peak": 25576,
       "peakAt": 1797382800,
@@ -44,7 +44,7 @@
         "lowUsd": 35249,
         "highUsd": 93997,
         "monthlyRobux": 15460042,
-        "avgPlaying": 17194,
+        "avgPlaying": 17255,
         "basis": "Top Earning chart",
         "earningRank": 213,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        21780,
-        22463,
         22651,
         22099,
         22087,
@@ -110,18 +108,27 @@
         20098,
         21151,
         21341,
-        21517
+        21517,
+        22389,
+        22477
       ],
       "url": "https://www.roblox.com/games/127201779012941",
-      "change1h": 3.7,
-      "change24h": 2,
+      "change1h": 0.5,
+      "change24h": -1.3,
       "updates": [
+        {
+          "ts": 1797870600,
+          "playing": 22389,
+          "before": 20616,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797858900,
           "playing": 17623,
           "before": 14313,
-          "after": 20508,
-          "pct": 43.3
+          "after": 20616,
+          "pct": 44
         },
         {
           "ts": 1797808500,
@@ -178,13 +185,6 @@
           "before": 11274,
           "after": 16701,
           "pct": 48.1
-        },
-        {
-          "ts": 1797546600,
-          "playing": 16926,
-          "before": 17730,
-          "after": 18611,
-          "pct": 5
         }
       ]
     }
@@ -275,27 +275,6 @@
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
-      "id": 2109368986,
-      "productId": 3741097407,
-      "name": "Nitro",
-      "isForSale": true,
-      "price": 12,
-      "userBasePriceInRobux": 12,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "Nitro",
-      "displayDescription": "Hold to boost on any bike. The tank recharges after each burn.",
-      "displayIconImageAssetId": 110259330805170,
-      "created": "2026-12-07T11:30:51.516Z",
-      "updated": "2026-12-16T08:50:17.046Z"
-    },
-    {
       "id": 2110869098,
       "productId": 3740639043,
       "name": "Infinite Rocket Booster",
@@ -314,6 +293,27 @@
       "displayDescription": "Rocket thrust on any bike, even in the air, with no cooldown. Includes the Rocket Booster.",
       "displayIconImageAssetId": 120098945003872,
       "created": "2026-12-06T13:03:36.176Z",
+      "updated": "2026-12-16T08:50:17.046Z"
+    },
+    {
+      "id": 2109368986,
+      "productId": 3741097407,
+      "name": "Nitro",
+      "isForSale": true,
+      "price": 12,
+      "userBasePriceInRobux": 12,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "Nitro",
+      "displayDescription": "Hold to boost on any bike. The tank recharges after each burn.",
+      "displayIconImageAssetId": 110259330805170,
+      "created": "2026-12-07T11:30:51.516Z",
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
@@ -380,27 +380,6 @@
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
-      "id": 2118422701,
-      "productId": 3743347998,
-      "name": "Vantex R7 Sol",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "Vantex R7 Sol",
-      "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-11T19:27:37.795Z",
-      "updated": "2026-12-16T08:50:17.046Z"
-    },
-    {
       "id": 2107785187,
       "productId": 3740640630,
       "name": "Replay Speeds",
@@ -422,27 +401,6 @@
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
-      "id": 2108864942,
-      "productId": 3740639055,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "VIP",
-      "displayDescription": "+20% Cash from everything, a VIP tag by your Cash and in chat, and a golden name.",
-      "displayIconImageAssetId": 90815210010220,
-      "created": "2026-12-06T13:03:38.734Z",
-      "updated": "2026-12-16T08:50:17.046Z"
-    },
-    {
       "id": 2109458184,
       "productId": 3740639048,
       "name": "Performance Pack",
@@ -461,6 +419,48 @@
       "displayDescription": "+15% power and +10% top speed on every bike. Stacks with garage upgrades.",
       "displayIconImageAssetId": 110414109847424,
       "created": "2026-12-06T13:03:37.414Z",
+      "updated": "2026-12-16T08:50:17.046Z"
+    },
+    {
+      "id": 2118422701,
+      "productId": 3743347998,
+      "name": "Vantex R7 Sol",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "Vantex R7 Sol",
+      "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-11T19:27:37.795Z",
+      "updated": "2026-12-16T08:50:17.046Z"
+    },
+    {
+      "id": 2108864942,
+      "productId": 3740639055,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "VIP",
+      "displayDescription": "+20% Cash from everything, a VIP tag by your Cash and in chat, and a golden name.",
+      "displayIconImageAssetId": 90815210010220,
+      "created": "2026-12-06T13:03:38.734Z",
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
@@ -867,27 +867,6 @@
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
-        "id": 2109368986,
-        "productId": 3741097407,
-        "name": "Nitro",
-        "isForSale": true,
-        "price": 12,
-        "userBasePriceInRobux": 12,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "Nitro",
-        "displayDescription": "Hold to boost on any bike. The tank recharges after each burn.",
-        "displayIconImageAssetId": 110259330805170,
-        "created": "2026-12-07T11:30:51.516Z",
-        "updated": "2026-12-16T08:50:17.046Z"
-      },
-      {
         "id": 2110869098,
         "productId": 3740639043,
         "name": "Infinite Rocket Booster",
@@ -906,6 +885,27 @@
         "displayDescription": "Rocket thrust on any bike, even in the air, with no cooldown. Includes the Rocket Booster.",
         "displayIconImageAssetId": 120098945003872,
         "created": "2026-12-06T13:03:36.176Z",
+        "updated": "2026-12-16T08:50:17.046Z"
+      },
+      {
+        "id": 2109368986,
+        "productId": 3741097407,
+        "name": "Nitro",
+        "isForSale": true,
+        "price": 12,
+        "userBasePriceInRobux": 12,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "Nitro",
+        "displayDescription": "Hold to boost on any bike. The tank recharges after each burn.",
+        "displayIconImageAssetId": 110259330805170,
+        "created": "2026-12-07T11:30:51.516Z",
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
@@ -972,27 +972,6 @@
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
-        "id": 2118422701,
-        "productId": 3743347998,
-        "name": "Vantex R7 Sol",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "Vantex R7 Sol",
-        "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-11T19:27:37.795Z",
-        "updated": "2026-12-16T08:50:17.046Z"
-      },
-      {
         "id": 2107785187,
         "productId": 3740640630,
         "name": "Replay Speeds",
@@ -1014,27 +993,6 @@
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
-        "id": 2108864942,
-        "productId": 3740639055,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "VIP",
-        "displayDescription": "+20% Cash from everything, a VIP tag by your Cash and in chat, and a golden name.",
-        "displayIconImageAssetId": 90815210010220,
-        "created": "2026-12-06T13:03:38.734Z",
-        "updated": "2026-12-16T08:50:17.046Z"
-      },
-      {
         "id": 2109458184,
         "productId": 3740639048,
         "name": "Performance Pack",
@@ -1053,6 +1011,48 @@
         "displayDescription": "+15% power and +10% top speed on every bike. Stacks with garage upgrades.",
         "displayIconImageAssetId": 110414109847424,
         "created": "2026-12-06T13:03:37.414Z",
+        "updated": "2026-12-16T08:50:17.046Z"
+      },
+      {
+        "id": 2118422701,
+        "productId": 3743347998,
+        "name": "Vantex R7 Sol",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "Vantex R7 Sol",
+        "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-11T19:27:37.795Z",
+        "updated": "2026-12-16T08:50:17.046Z"
+      },
+      {
+        "id": 2108864942,
+        "productId": 3740639055,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "VIP",
+        "displayDescription": "+20% Cash from everything, a VIP tag by your Cash and in chat, and a golden name.",
+        "displayIconImageAssetId": 90815210010220,
+        "created": "2026-12-06T13:03:38.734Z",
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {

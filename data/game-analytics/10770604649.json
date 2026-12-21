@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10770604649,
-  "checked_at": "2026-12-21T16:11:47Z",
+  "checked_at": "2026-12-21T17:12:07Z",
   "chart_entry": {
     "universe_id": 10770604649,
     "name": "BloxNG [CRASH PHYSICS] 💥",
-    "playing": 19180,
+    "playing": 20027,
     "root_place_id": 83784149502814,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 10,
       "created": "2026-10-13T00:35:20.674Z",
       "updated": "2026-12-19T23:43:22.41Z",
-      "playing": 19108,
-      "visits": 124113383,
-      "favorites": 303297,
-      "likes": 87709,
-      "dislikes": 9390,
+      "playing": 20064,
+      "visits": 124245297,
+      "favorites": 303618,
+      "likes": 87771,
+      "dislikes": 9396,
       "likeRatio": 90.3,
       "peak": 71756,
       "peakAt": 1795804200,
@@ -44,7 +44,7 @@
         "lowUsd": 156669,
         "highUsd": 417783,
         "monthlyRobux": 68714325,
-        "avgPlaying": 15744,
+        "avgPlaying": 15651,
         "basis": "Top Earning chart",
         "earningRank": 54,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        23117,
-        23634,
         23747,
         23819,
         23466,
@@ -110,11 +108,13 @@
         16829,
         17242,
         18133,
-        19121
+        19121,
+        19749,
+        20244
       ],
       "url": "https://www.roblox.com/games/83784149502814",
-      "change1h": 8.3,
-      "change24h": -16.7,
+      "change1h": 5,
+      "change24h": -15,
       "updates": [
         {
           "ts": 1797723000,
@@ -275,27 +275,6 @@
       "updated": "2026-11-27T17:57:06.647Z"
     },
     {
-      "id": 2120914125,
-      "productId": 3744203616,
-      "name": "Brannock Rampart",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "Brannock Rampart",
-      "displayDescription": "Ramp truck!",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-12T17:48:32.077Z",
-      "updated": "2026-12-12T18:25:33.566Z"
-    },
-    {
       "id": 2074412327,
       "productId": 3728699154,
       "name": "Supercar Pack",
@@ -315,6 +294,27 @@
       "displayIconImageAssetId": 119898358735111,
       "created": "2026-11-06T02:34:41.137Z",
       "updated": "2026-11-08T00:48:52.782Z"
+    },
+    {
+      "id": 2120914125,
+      "productId": 3744203616,
+      "name": "Brannock Rampart",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Brannock Rampart",
+      "displayDescription": "Ramp truck!",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-12T17:48:32.077Z",
+      "updated": "2026-12-12T18:25:33.566Z"
     },
     {
       "id": 2098423469,
@@ -380,27 +380,6 @@
       "updated": "2026-11-07T01:55:38.638Z"
     },
     {
-      "id": 2076194274,
-      "productId": 3728699026,
-      "name": "Rocket Boosters",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "Rocket Boosters",
-      "displayDescription": "Strap rockets to any car you drive: CTRL (or the ROCKETS button) for 3 seconds of rocket thrust, and everyone sees the flames.",
-      "displayIconImageAssetId": 111268437718666,
-      "created": "2026-11-06T02:34:14.818Z",
-      "updated": "2026-11-07T01:55:46.169Z"
-    },
-    {
       "id": 2074676302,
       "productId": 3728699166,
       "name": "Ventara GP26",
@@ -441,6 +420,27 @@
       "displayIconImageAssetId": 108336548537752,
       "created": "2026-11-06T02:33:50.047Z",
       "updated": "2026-11-08T00:50:29.061Z"
+    },
+    {
+      "id": 2076194274,
+      "productId": 3728699026,
+      "name": "Rocket Boosters",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Rocket Boosters",
+      "displayDescription": "Strap rockets to any car you drive: CTRL (or the ROCKETS button) for 3 seconds of rocket thrust, and everyone sees the flames.",
+      "displayIconImageAssetId": 111268437718666,
+      "created": "2026-11-06T02:34:14.818Z",
+      "updated": "2026-11-07T01:55:46.169Z"
     },
     {
       "id": 2076248288,
@@ -485,27 +485,6 @@
       "updated": "2026-12-12T18:25:45.359Z"
     },
     {
-      "id": 2093980851,
-      "productId": 3733939797,
-      "name": "Pangoni Huraya",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "Pangoni Huraya",
-      "displayDescription": "",
-      "displayIconImageAssetId": 71561654695698,
-      "created": "2026-11-20T15:17:31.511Z",
-      "updated": "2026-11-20T16:43:02.656Z"
-    },
-    {
       "id": 2074304327,
       "productId": 3728699047,
       "name": "VIP",
@@ -525,6 +504,27 @@
       "displayIconImageAssetId": 70986817229264,
       "created": "2026-11-06T02:34:17.875Z",
       "updated": "2026-11-15T06:30:39.285Z"
+    },
+    {
+      "id": 2093980851,
+      "productId": 3733939797,
+      "name": "Pangoni Huraya",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Pangoni Huraya",
+      "displayDescription": "",
+      "displayIconImageAssetId": 71561654695698,
+      "created": "2026-11-20T15:17:31.511Z",
+      "updated": "2026-11-20T16:43:02.656Z"
     },
     {
       "id": 2074412326,
@@ -657,27 +657,6 @@
         "updated": "2026-11-27T17:57:06.647Z"
       },
       {
-        "id": 2120914125,
-        "productId": 3744203616,
-        "name": "Brannock Rampart",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "Brannock Rampart",
-        "displayDescription": "Ramp truck!",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-12T17:48:32.077Z",
-        "updated": "2026-12-12T18:25:33.566Z"
-      },
-      {
         "id": 2074412327,
         "productId": 3728699154,
         "name": "Supercar Pack",
@@ -697,6 +676,27 @@
         "displayIconImageAssetId": 119898358735111,
         "created": "2026-11-06T02:34:41.137Z",
         "updated": "2026-11-08T00:48:52.782Z"
+      },
+      {
+        "id": 2120914125,
+        "productId": 3744203616,
+        "name": "Brannock Rampart",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Brannock Rampart",
+        "displayDescription": "Ramp truck!",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-12T17:48:32.077Z",
+        "updated": "2026-12-12T18:25:33.566Z"
       },
       {
         "id": 2098423469,
@@ -762,27 +762,6 @@
         "updated": "2026-11-07T01:55:38.638Z"
       },
       {
-        "id": 2076194274,
-        "productId": 3728699026,
-        "name": "Rocket Boosters",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "Rocket Boosters",
-        "displayDescription": "Strap rockets to any car you drive: CTRL (or the ROCKETS button) for 3 seconds of rocket thrust, and everyone sees the flames.",
-        "displayIconImageAssetId": 111268437718666,
-        "created": "2026-11-06T02:34:14.818Z",
-        "updated": "2026-11-07T01:55:46.169Z"
-      },
-      {
         "id": 2074676302,
         "productId": 3728699166,
         "name": "Ventara GP26",
@@ -823,6 +802,27 @@
         "displayIconImageAssetId": 108336548537752,
         "created": "2026-11-06T02:33:50.047Z",
         "updated": "2026-11-08T00:50:29.061Z"
+      },
+      {
+        "id": 2076194274,
+        "productId": 3728699026,
+        "name": "Rocket Boosters",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Rocket Boosters",
+        "displayDescription": "Strap rockets to any car you drive: CTRL (or the ROCKETS button) for 3 seconds of rocket thrust, and everyone sees the flames.",
+        "displayIconImageAssetId": 111268437718666,
+        "created": "2026-11-06T02:34:14.818Z",
+        "updated": "2026-11-07T01:55:46.169Z"
       },
       {
         "id": 2076248288,
@@ -867,27 +867,6 @@
         "updated": "2026-12-12T18:25:45.359Z"
       },
       {
-        "id": 2093980851,
-        "productId": 3733939797,
-        "name": "Pangoni Huraya",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "Pangoni Huraya",
-        "displayDescription": "",
-        "displayIconImageAssetId": 71561654695698,
-        "created": "2026-11-20T15:17:31.511Z",
-        "updated": "2026-11-20T16:43:02.656Z"
-      },
-      {
         "id": 2074304327,
         "productId": 3728699047,
         "name": "VIP",
@@ -907,6 +886,27 @@
         "displayIconImageAssetId": 70986817229264,
         "created": "2026-11-06T02:34:17.875Z",
         "updated": "2026-11-15T06:30:39.285Z"
+      },
+      {
+        "id": 2093980851,
+        "productId": 3733939797,
+        "name": "Pangoni Huraya",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Pangoni Huraya",
+        "displayDescription": "",
+        "displayIconImageAssetId": 71561654695698,
+        "created": "2026-11-20T15:17:31.511Z",
+        "updated": "2026-11-20T16:43:02.656Z"
       },
       {
         "id": 2074412326,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 1202096104,
-  "checked_at": "2026-12-21T16:09:45Z",
+  "checked_at": "2026-12-21T17:09:58Z",
   "chart_entry": {
     "universe_id": 1202096104,
     "name": "Driving Empire [🎁WINTERFEST EVENT🎄]",
-    "playing": 63140,
+    "playing": 61870,
     "root_place_id": 3351674303,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 22,
       "created": "2019-06-23T03:39:38.623Z",
       "updated": "2026-12-18T23:10:15.486Z",
-      "playing": 63272,
-      "visits": 3559242341,
-      "favorites": 31919791,
-      "likes": 2602883,
-      "dislikes": 197765,
+      "playing": 61892,
+      "visits": 3559544094,
+      "favorites": 31919954,
+      "likes": 2602982,
+      "dislikes": 197770,
       "likeRatio": 92.9,
       "peak": 82432,
       "peakAt": 1797697800,
@@ -44,7 +44,7 @@
         "lowUsd": 319914,
         "highUsd": 853104,
         "monthlyRobux": 140313198,
-        "avgPlaying": 50247,
+        "avgPlaying": 49877,
         "basis": "Top Earning chart",
         "earningRank": 28,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        72592,
-        71842,
         71328,
         70510,
         68197,
@@ -110,10 +108,12 @@
         59613,
         61212,
         62311,
-        63386
+        63386,
+        63714,
+        62501
       ],
       "url": "https://www.roblox.com/games/3351674303",
-      "change1h": 3,
+      "change1h": -2.1,
       "change24h": -13.6,
       "updates": [
         {
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 1725503296,
-      "productId": 3554948786,
-      "name": "Luxury Gamepass",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4999963,
-        "name": "Driving Empire by Voldex",
-        "deprecatedId": 1131446739
-      },
-      "displayName": "Luxury Gamepass",
-      "displayDescription": "Exclusive access to purchase luxury vehicles with in-game cash!\r\n\r\nThis grants you:\r\n- Penthouse (for free)\r\n- Ability to purchase New Super Yacht\r\n- Ability to purchase exclusive luxury vehicles",
-      "displayIconImageAssetId": 111202901852948,
-      "created": "2026-02-24T22:54:44.817Z",
-      "updated": "2026-08-10T13:39:23.585Z"
-    },
-    {
       "id": 9593474,
       "productId": 989608248,
       "name": "Track Pass",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 83719044305253,
       "created": "2020-05-18T19:18:43.783Z",
       "updated": "2026-08-05T00:48:24.174Z"
+    },
+    {
+      "id": 1725503296,
+      "productId": 3554948786,
+      "name": "Luxury Gamepass",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4999963,
+        "name": "Driving Empire by Voldex",
+        "deprecatedId": 1131446739
+      },
+      "displayName": "Luxury Gamepass",
+      "displayDescription": "Exclusive access to purchase luxury vehicles with in-game cash!\r\n\r\nThis grants you:\r\n- Penthouse (for free)\r\n- Ability to purchase New Super Yacht\r\n- Ability to purchase exclusive luxury vehicles",
+      "displayIconImageAssetId": 111202901852948,
+      "created": "2026-02-24T22:54:44.817Z",
+      "updated": "2026-08-10T13:39:23.585Z"
     },
     {
       "id": 9614957,
@@ -296,27 +296,6 @@
       "updated": "2026-08-05T00:21:03.054Z"
     },
     {
-      "id": 7469387,
-      "productId": 874732047,
-      "name": "Bus Access",
-      "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4999963,
-        "name": "Driving Empire by Voldex",
-        "deprecatedId": 1131446739
-      },
-      "displayName": "Bus Access",
-      "displayDescription": "Gain access to the school bus! ",
-      "displayIconImageAssetId": 109744088780997,
-      "created": "2019-11-02T03:02:03.157Z",
-      "updated": "2026-08-05T00:28:30.568Z"
-    },
-    {
       "id": 15129360,
       "productId": 1152760595,
       "name": "Premium Boost",
@@ -336,6 +315,27 @@
       "displayIconImageAssetId": 101920439380715,
       "created": "2021-02-20T20:50:26.597Z",
       "updated": "2026-08-05T01:40:04.576Z"
+    },
+    {
+      "id": 7469387,
+      "productId": 874732047,
+      "name": "Bus Access",
+      "isForSale": true,
+      "price": 25,
+      "userBasePriceInRobux": 25,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4999963,
+        "name": "Driving Empire by Voldex",
+        "deprecatedId": 1131446739
+      },
+      "displayName": "Bus Access",
+      "displayDescription": "Gain access to the school bus! ",
+      "displayIconImageAssetId": 109744088780997,
+      "created": "2019-11-02T03:02:03.157Z",
+      "updated": "2026-08-05T00:28:30.568Z"
     },
     {
       "id": 1729099466,
@@ -657,27 +657,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 1725503296,
-        "productId": 3554948786,
-        "name": "Luxury Gamepass",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4999963,
-          "name": "Driving Empire by Voldex",
-          "deprecatedId": 1131446739
-        },
-        "displayName": "Luxury Gamepass",
-        "displayDescription": "Exclusive access to purchase luxury vehicles with in-game cash!\r\n\r\nThis grants you:\r\n- Penthouse (for free)\r\n- Ability to purchase New Super Yacht\r\n- Ability to purchase exclusive luxury vehicles",
-        "displayIconImageAssetId": 111202901852948,
-        "created": "2026-02-24T22:54:44.817Z",
-        "updated": "2026-08-10T13:39:23.585Z"
-      },
-      {
         "id": 9593474,
         "productId": 989608248,
         "name": "Track Pass",
@@ -697,6 +676,27 @@
         "displayIconImageAssetId": 83719044305253,
         "created": "2020-05-18T19:18:43.783Z",
         "updated": "2026-08-05T00:48:24.174Z"
+      },
+      {
+        "id": 1725503296,
+        "productId": 3554948786,
+        "name": "Luxury Gamepass",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4999963,
+          "name": "Driving Empire by Voldex",
+          "deprecatedId": 1131446739
+        },
+        "displayName": "Luxury Gamepass",
+        "displayDescription": "Exclusive access to purchase luxury vehicles with in-game cash!\r\n\r\nThis grants you:\r\n- Penthouse (for free)\r\n- Ability to purchase New Super Yacht\r\n- Ability to purchase exclusive luxury vehicles",
+        "displayIconImageAssetId": 111202901852948,
+        "created": "2026-02-24T22:54:44.817Z",
+        "updated": "2026-08-10T13:39:23.585Z"
       },
       {
         "id": 9614957,
@@ -762,27 +762,6 @@
         "updated": "2026-08-05T00:21:03.054Z"
       },
       {
-        "id": 7469387,
-        "productId": 874732047,
-        "name": "Bus Access",
-        "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4999963,
-          "name": "Driving Empire by Voldex",
-          "deprecatedId": 1131446739
-        },
-        "displayName": "Bus Access",
-        "displayDescription": "Gain access to the school bus! ",
-        "displayIconImageAssetId": 109744088780997,
-        "created": "2019-11-02T03:02:03.157Z",
-        "updated": "2026-08-05T00:28:30.568Z"
-      },
-      {
         "id": 15129360,
         "productId": 1152760595,
         "name": "Premium Boost",
@@ -802,6 +781,27 @@
         "displayIconImageAssetId": 101920439380715,
         "created": "2021-02-20T20:50:26.597Z",
         "updated": "2026-08-05T01:40:04.576Z"
+      },
+      {
+        "id": 7469387,
+        "productId": 874732047,
+        "name": "Bus Access",
+        "isForSale": true,
+        "price": 25,
+        "userBasePriceInRobux": 25,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4999963,
+          "name": "Driving Empire by Voldex",
+          "deprecatedId": 1131446739
+        },
+        "displayName": "Bus Access",
+        "displayDescription": "Gain access to the school bus! ",
+        "displayIconImageAssetId": 109744088780997,
+        "created": "2019-11-02T03:02:03.157Z",
+        "updated": "2026-08-05T00:28:30.568Z"
       },
       {
         "id": 1729099466,
