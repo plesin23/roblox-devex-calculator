@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10781159079,
-  "checked_at": "2026-12-21T15:13:31Z",
+  "checked_at": "2026-12-21T16:10:19Z",
   "chart_entry": {
     "universe_id": 10781159079,
     "name": "Siren: INVASION",
-    "playing": 41938,
+    "playing": 42027,
     "root_place_id": 100439867534934,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f42701b51f4605f73d1b0c93d62f25f7/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 6
+    "rank_change": -2,
+    "rank": 8
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-f42701b51f4605f73d1b0c93d62f25f7/150/150/Image/Png/noFilter",
       "maxPlayers": 80,
       "created": "2026-12-04T21:02:06.462Z",
-      "updated": "2026-12-21T10:20:47.506Z",
-      "playing": 41977,
-      "visits": 14766741,
-      "favorites": 759231,
-      "likes": 10928,
-      "dislikes": 2136,
-      "likeRatio": 83.6,
+      "updated": "2026-12-21T15:50:40.729Z",
+      "playing": 42578,
+      "visits": 14922154,
+      "favorites": 765027,
+      "likes": 11041,
+      "dislikes": 2152,
+      "likeRatio": 83.7,
       "peak": 63146,
       "peakAt": 1797690600,
       "trackedSince": 1797408000,
@@ -44,7 +44,7 @@
         "lowUsd": 56058,
         "highUsd": 149488,
         "monthlyRobux": 24586812,
-        "avgPlaying": 33658,
+        "avgPlaying": 33214,
         "basis": "Top Earning chart",
         "earningRank": 139,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        51407,
-        50422,
         50701,
         49921,
         48967,
@@ -110,12 +108,21 @@
         42158,
         42329,
         42165,
-        42558
+        42558,
+        41819,
+        41936
       ],
       "url": "https://www.roblox.com/games/100439867534934",
-      "change1h": 0.3,
-      "change24h": -19.9,
+      "change1h": 1.4,
+      "change24h": -16,
       "updates": [
+        {
+          "ts": 1797868800,
+          "playing": 41936,
+          "before": 41995,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797811200,
           "playing": 25571,
@@ -178,13 +185,6 @@
           "before": 41767,
           "after": 39964,
           "pct": -4.3
-        },
-        {
-          "ts": 1797595200,
-          "playing": 36116,
-          "before": 28342,
-          "after": 41767,
-          "pct": 47.4
         }
       ]
     }
@@ -210,27 +210,6 @@
       "displayIconImageAssetId": 72172361248658,
       "created": "2026-12-04T21:16:08.223Z",
       "updated": "2026-12-19T22:26:56.192Z"
-    },
-    {
-      "id": 2110767195,
-      "productId": 3740701211,
-      "name": "Jet [PERMANENT]",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 126535656,
-        "name": "Dark x Clofe",
-        "deprecatedId": 9132001893
-      },
-      "displayName": "Jet [PERMANENT]",
-      "displayDescription": "The fighter jet for Military: gun + rockets",
-      "displayIconImageAssetId": 75093581393378,
-      "created": "2026-12-06T16:26:55.528Z",
-      "updated": "2026-12-06T17:00:55.847Z"
     },
     {
       "id": 2109350238,
@@ -273,6 +252,27 @@
       "displayIconImageAssetId": 92706095383719,
       "created": "2026-12-06T17:01:04.794Z",
       "updated": "2026-12-06T17:47:07.242Z"
+    },
+    {
+      "id": 2110767195,
+      "productId": 3740701211,
+      "name": "Jet [PERMANENT]",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 126535656,
+        "name": "Dark x Clofe",
+        "deprecatedId": 9132001893
+      },
+      "displayName": "Jet [PERMANENT]",
+      "displayDescription": "The fighter jet for Military: gun + rockets",
+      "displayIconImageAssetId": 75093581393378,
+      "created": "2026-12-06T16:26:55.528Z",
+      "updated": "2026-12-06T17:00:55.847Z"
     },
     {
       "id": 2110959310,
@@ -405,27 +405,6 @@
         "updated": "2026-12-19T22:26:56.192Z"
       },
       {
-        "id": 2110767195,
-        "productId": 3740701211,
-        "name": "Jet [PERMANENT]",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 126535656,
-          "name": "Dark x Clofe",
-          "deprecatedId": 9132001893
-        },
-        "displayName": "Jet [PERMANENT]",
-        "displayDescription": "The fighter jet for Military: gun + rockets",
-        "displayIconImageAssetId": 75093581393378,
-        "created": "2026-12-06T16:26:55.528Z",
-        "updated": "2026-12-06T17:00:55.847Z"
-      },
-      {
         "id": 2109350238,
         "productId": 3740701120,
         "name": "Missile Helicopter [PERMANENT]",
@@ -466,6 +445,27 @@
         "displayIconImageAssetId": 92706095383719,
         "created": "2026-12-06T17:01:04.794Z",
         "updated": "2026-12-06T17:47:07.242Z"
+      },
+      {
+        "id": 2110767195,
+        "productId": 3740701211,
+        "name": "Jet [PERMANENT]",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 126535656,
+          "name": "Dark x Clofe",
+          "deprecatedId": 9132001893
+        },
+        "displayName": "Jet [PERMANENT]",
+        "displayDescription": "The fighter jet for Military: gun + rockets",
+        "displayIconImageAssetId": 75093581393378,
+        "created": "2026-12-06T16:26:55.528Z",
+        "updated": "2026-12-06T17:00:55.847Z"
       },
       {
         "id": 2110959310,

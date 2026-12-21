@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 9584852943,
-  "checked_at": "2026-12-21T15:14:46Z",
+  "checked_at": "2026-12-21T16:11:25Z",
   "chart_entry": {
     "universe_id": 9584852943,
     "name": "[W4] +1 Speed Keyboard Escape | Candy & Chocolate",
-    "playing": 21355,
+    "playing": 21979,
     "root_place_id": 95082159892680,
     "creator": "",
     "visits": null,
@@ -30,9 +30,9 @@
       "maxPlayers": 22,
       "created": "2026-01-18T17:49:45.993Z",
       "updated": "2026-12-21T14:37:34.069Z",
-      "playing": 21280,
-      "visits": 6823631356,
-      "favorites": 7419700,
+      "playing": 21835,
+      "visits": 6823791370,
+      "favorites": 7419788,
       "likes": 10163099,
       "dislikes": 354070,
       "likeRatio": 96.6,
@@ -44,7 +44,7 @@
         "lowUsd": 111234,
         "highUsd": 296625,
         "monthlyRobux": 48787035,
-        "avgPlaying": 17189,
+        "avgPlaying": 16890,
         "basis": "Top Earning chart",
         "earningRank": 74,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        27365,
-        27296,
         26681,
         26592,
         25906,
@@ -110,18 +108,20 @@
         23361,
         23335,
         21938,
-        20744
+        20744,
+        21218,
+        21040
       ],
       "url": "https://www.roblox.com/games/95082159892680",
-      "change1h": -4,
-      "change24h": -24.3,
+      "change1h": 2.6,
+      "change24h": -20.7,
       "updates": [
         {
           "ts": 1797856200,
           "playing": 22565,
           "before": 17927,
-          "after": 22569,
-          "pct": 25.9
+          "after": 22366,
+          "pct": 24.8
         },
         {
           "ts": 1797724800,
@@ -380,27 +380,6 @@
       "updated": "2026-08-27T19:05:23.816Z"
     },
     {
-      "id": 1963812500,
-      "productId": 3710124012,
-      "name": "Orange Trail",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1074557114,
-        "name": "SecretVerse Studio",
-        "deprecatedId": 9856165412
-      },
-      "displayName": "Orange Trail",
-      "displayDescription": "Trail for Galaxy 2",
-      "displayIconImageAssetId": 94148318839243,
-      "created": "2026-08-27T18:47:36.275Z",
-      "updated": "2026-08-27T19:01:22.451Z"
-    },
-    {
       "id": 1995224341,
       "productId": 3714485519,
       "name": "Premium Trade Booth",
@@ -441,6 +420,27 @@
       "displayIconImageAssetId": 88202754639403,
       "created": "2026-09-09T08:31:57.298Z",
       "updated": "2026-09-12T17:19:41.916Z"
+    },
+    {
+      "id": 1963812500,
+      "productId": 3710124012,
+      "name": "Orange Trail",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1074557114,
+        "name": "SecretVerse Studio",
+        "deprecatedId": 9856165412
+      },
+      "displayName": "Orange Trail",
+      "displayDescription": "Trail for Galaxy 2",
+      "displayIconImageAssetId": 94148318839243,
+      "created": "2026-08-27T18:47:36.275Z",
+      "updated": "2026-08-27T19:01:22.451Z"
     },
     {
       "id": 1965390463,
@@ -1749,27 +1749,6 @@
         "updated": "2026-08-27T19:05:23.816Z"
       },
       {
-        "id": 1963812500,
-        "productId": 3710124012,
-        "name": "Orange Trail",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1074557114,
-          "name": "SecretVerse Studio",
-          "deprecatedId": 9856165412
-        },
-        "displayName": "Orange Trail",
-        "displayDescription": "Trail for Galaxy 2",
-        "displayIconImageAssetId": 94148318839243,
-        "created": "2026-08-27T18:47:36.275Z",
-        "updated": "2026-08-27T19:01:22.451Z"
-      },
-      {
         "id": 1995224341,
         "productId": 3714485519,
         "name": "Premium Trade Booth",
@@ -1810,6 +1789,27 @@
         "displayIconImageAssetId": 88202754639403,
         "created": "2026-09-09T08:31:57.298Z",
         "updated": "2026-09-12T17:19:41.916Z"
+      },
+      {
+        "id": 1963812500,
+        "productId": 3710124012,
+        "name": "Orange Trail",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1074557114,
+          "name": "SecretVerse Studio",
+          "deprecatedId": 9856165412
+        },
+        "displayName": "Orange Trail",
+        "displayDescription": "Trail for Galaxy 2",
+        "displayIconImageAssetId": 94148318839243,
+        "created": "2026-08-27T18:47:36.275Z",
+        "updated": "2026-08-27T19:01:22.451Z"
       },
       {
         "id": 1965390463,

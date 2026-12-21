@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 6701277882,
-  "checked_at": "2026-12-21T15:12:41Z",
+  "checked_at": "2026-12-21T16:09:25Z",
   "chart_entry": {
     "universe_id": 6701277882,
     "name": "[🍬UPD] Fish It! 🐟",
-    "playing": 91288,
+    "playing": 91789,
     "root_place_id": 121864768012064,
     "creator": "Fish Atelier",
-    "visits": 4879584303,
+    "visits": 4879655074,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2788d0396a81dd2115754df92aa74d85/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 19
+    "rank_change": -1,
+    "rank": 20
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 20,
       "created": "2024-10-21T00:25:27.823Z",
       "updated": "2026-12-20T04:12:05.736Z",
-      "playing": 91288,
-      "visits": 4879585641,
-      "favorites": 1303962,
-      "likes": 1355174,
-      "dislikes": 280639,
+      "playing": 91770,
+      "visits": 4879656253,
+      "favorites": 1303995,
+      "likes": 1355184,
+      "dislikes": 280637,
       "likeRatio": 82.8,
       "peak": 160564,
       "peakAt": 1797128100,
@@ -44,7 +44,7 @@
         "lowUsd": 195732,
         "highUsd": 521951,
         "monthlyRobux": 85847222,
-        "avgPlaying": 89939,
+        "avgPlaying": 89945,
         "basis": "Top Earning chart",
         "earningRank": 44,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        91035,
-        91330,
         91640,
         91792,
         91479,
@@ -110,11 +108,13 @@
         91052,
         90842,
         91140,
-        91209
+        91209,
+        91463,
+        91692
       ],
       "url": "https://www.roblox.com/games/121864768012064",
-      "change1h": 0.4,
-      "change24h": 0.5,
+      "change1h": 0.5,
+      "change24h": 0.3,
       "updates": [
         {
           "ts": 1797729300,
@@ -359,27 +359,6 @@
       "updated": "2026-11-13T17:31:37.54Z"
     },
     {
-      "id": 1370723345,
-      "productId": 3356867479,
-      "name": "Lightning Pack ⚡",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 35102746,
-        "name": "Fish Atelier",
-        "deprecatedId": 7482871684
-      },
-      "displayName": "Lightning Pack ⚡",
-      "displayDescription": "",
-      "displayIconImageAssetId": 102979399089427,
-      "created": "2025-08-02T09:23:50.904Z",
-      "updated": "2026-11-13T17:29:57.548Z"
-    },
-    {
       "id": 1420081646,
       "productId": 3382611930,
       "name": "Mini Hoverboat 🔥",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 138736798066898,
       "created": "2025-08-24T15:38:07.823Z",
       "updated": "2026-08-09T12:38:36.004Z"
+    },
+    {
+      "id": 1370723345,
+      "productId": 3356867479,
+      "name": "Lightning Pack ⚡",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35102746,
+        "name": "Fish Atelier",
+        "deprecatedId": 7482871684
+      },
+      "displayName": "Lightning Pack ⚡",
+      "displayDescription": "",
+      "displayIconImageAssetId": 102979399089427,
+      "created": "2025-08-02T09:23:50.904Z",
+      "updated": "2026-11-13T17:29:57.548Z"
     },
     {
       "id": 1181618549,
@@ -867,27 +867,6 @@
         "updated": "2026-11-13T17:31:37.54Z"
       },
       {
-        "id": 1370723345,
-        "productId": 3356867479,
-        "name": "Lightning Pack ⚡",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 35102746,
-          "name": "Fish Atelier",
-          "deprecatedId": 7482871684
-        },
-        "displayName": "Lightning Pack ⚡",
-        "displayDescription": "",
-        "displayIconImageAssetId": 102979399089427,
-        "created": "2025-08-02T09:23:50.904Z",
-        "updated": "2026-11-13T17:29:57.548Z"
-      },
-      {
         "id": 1420081646,
         "productId": 3382611930,
         "name": "Mini Hoverboat 🔥",
@@ -907,6 +886,27 @@
         "displayIconImageAssetId": 138736798066898,
         "created": "2025-08-24T15:38:07.823Z",
         "updated": "2026-08-09T12:38:36.004Z"
+      },
+      {
+        "id": 1370723345,
+        "productId": 3356867479,
+        "name": "Lightning Pack ⚡",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35102746,
+          "name": "Fish Atelier",
+          "deprecatedId": 7482871684
+        },
+        "displayName": "Lightning Pack ⚡",
+        "displayDescription": "",
+        "displayIconImageAssetId": 102979399089427,
+        "created": "2025-08-02T09:23:50.904Z",
+        "updated": "2026-11-13T17:29:57.548Z"
       },
       {
         "id": 1181618549,

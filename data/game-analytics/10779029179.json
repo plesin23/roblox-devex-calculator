@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10779029179,
-  "checked_at": "2026-12-21T15:14:57Z",
+  "checked_at": "2026-12-21T16:11:42Z",
   "chart_entry": {
     "universe_id": 10779029179,
     "name": "Be a Cheater [FPS]",
-    "playing": 9705,
+    "playing": 10115,
     "root_place_id": 87138572800156,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c8dd17e6aa168044bc2c05bdd653ff2b/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 10
+    "rank_change": -1,
+    "rank": 11
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c8dd17e6aa168044bc2c05bdd653ff2b/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-25T17:14:52.797Z",
-      "updated": "2026-12-21T02:28:14.287Z",
-      "playing": 9744,
-      "visits": 3745062,
-      "favorites": 203546,
-      "likes": 36915,
-      "dislikes": 1527,
+      "updated": "2026-12-21T15:22:13.14Z",
+      "playing": 10177,
+      "visits": 3783840,
+      "favorites": 205753,
+      "likes": 37296,
+      "dislikes": 1539,
       "likeRatio": 96,
       "peak": 11469,
       "peakAt": 1797796800,
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        10369,
-        10728,
         10855,
         11000,
         10994,
@@ -110,12 +108,21 @@
         8686,
         9225,
         9404,
-        9587
+        9587,
+        9870,
+        10176
       ],
       "url": "https://www.roblox.com/games/87138572800156",
-      "change1h": 5.2,
-      "change24h": -4.3,
+      "change1h": 4.4,
+      "change24h": -5,
       "updates": [
+        {
+          "ts": 1797867000,
+          "playing": 9870,
+          "before": 9028,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797820200,
           "playing": 6327,
@@ -373,48 +380,6 @@
       "updated": "2026-12-07T21:23:06.859Z"
     },
     {
-      "id": 2130485343,
-      "productId": 3748928886,
-      "name": "Turbo Roll",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1026301506,
-        "name": "Kaboom Studios.",
-        "deprecatedId": 10646486323
-      },
-      "displayName": "Turbo Roll",
-      "displayDescription": "Roll 5 or 10 Mod Chips at once for Gun Mods, and stop on the rarity you pick. Yours for good. Chips are not included, and the odds stay the same.",
-      "displayIconImageAssetId": 111721593753888,
-      "created": "2026-12-20T18:33:08.796Z",
-      "updated": "2026-12-20T18:59:13.781Z"
-    },
-    {
-      "id": 2130623089,
-      "productId": 3748928872,
-      "name": "StatTrack All Skins",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1026301506,
-        "name": "Kaboom Studios.",
-        "deprecatedId": 10646486323
-      },
-      "displayName": "StatTrack All Skins",
-      "displayDescription": "Every skin you own counts its kills with a StatTrack counter, and so does every skin you get later. Yours for good. Cosmetic only: never changes your damage.",
-      "displayIconImageAssetId": 71439275049002,
-      "created": "2026-12-20T18:33:07.745Z",
-      "updated": "2026-12-20T18:59:14.284Z"
-    },
-    {
       "id": 2132567024,
       "productId": 3748928866,
       "name": "Mod Slot 3",
@@ -455,6 +420,48 @@
       "displayIconImageAssetId": 132483573902715,
       "created": "2026-12-20T18:33:06.303Z",
       "updated": "2026-12-20T18:59:12.786Z"
+    },
+    {
+      "id": 2130623089,
+      "productId": 3748928872,
+      "name": "StatTrack All Skins",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "StatTrack All Skins",
+      "displayDescription": "Every skin you own counts its kills with a StatTrack counter, and so does every skin you get later. Yours for good. Cosmetic only: never changes your damage.",
+      "displayIconImageAssetId": 71439275049002,
+      "created": "2026-12-20T18:33:07.745Z",
+      "updated": "2026-12-20T18:59:14.284Z"
+    },
+    {
+      "id": 2130485343,
+      "productId": 3748928886,
+      "name": "Turbo Roll",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "Turbo Roll",
+      "displayDescription": "Roll 5 or 10 Mod Chips at once for Gun Mods, and stop on the rarity you pick. Yours for good. Chips are not included, and the odds stay the same.",
+      "displayIconImageAssetId": 111721593753888,
+      "created": "2026-12-20T18:33:08.796Z",
+      "updated": "2026-12-20T18:59:13.781Z"
     },
     {
       "id": 2132434962,
@@ -839,48 +846,6 @@
         "updated": "2026-12-07T21:23:06.859Z"
       },
       {
-        "id": 2130485343,
-        "productId": 3748928886,
-        "name": "Turbo Roll",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1026301506,
-          "name": "Kaboom Studios.",
-          "deprecatedId": 10646486323
-        },
-        "displayName": "Turbo Roll",
-        "displayDescription": "Roll 5 or 10 Mod Chips at once for Gun Mods, and stop on the rarity you pick. Yours for good. Chips are not included, and the odds stay the same.",
-        "displayIconImageAssetId": 111721593753888,
-        "created": "2026-12-20T18:33:08.796Z",
-        "updated": "2026-12-20T18:59:13.781Z"
-      },
-      {
-        "id": 2130623089,
-        "productId": 3748928872,
-        "name": "StatTrack All Skins",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1026301506,
-          "name": "Kaboom Studios.",
-          "deprecatedId": 10646486323
-        },
-        "displayName": "StatTrack All Skins",
-        "displayDescription": "Every skin you own counts its kills with a StatTrack counter, and so does every skin you get later. Yours for good. Cosmetic only: never changes your damage.",
-        "displayIconImageAssetId": 71439275049002,
-        "created": "2026-12-20T18:33:07.745Z",
-        "updated": "2026-12-20T18:59:14.284Z"
-      },
-      {
         "id": 2132567024,
         "productId": 3748928866,
         "name": "Mod Slot 3",
@@ -921,6 +886,48 @@
         "displayIconImageAssetId": 132483573902715,
         "created": "2026-12-20T18:33:06.303Z",
         "updated": "2026-12-20T18:59:12.786Z"
+      },
+      {
+        "id": 2130623089,
+        "productId": 3748928872,
+        "name": "StatTrack All Skins",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "StatTrack All Skins",
+        "displayDescription": "Every skin you own counts its kills with a StatTrack counter, and so does every skin you get later. Yours for good. Cosmetic only: never changes your damage.",
+        "displayIconImageAssetId": 71439275049002,
+        "created": "2026-12-20T18:33:07.745Z",
+        "updated": "2026-12-20T18:59:14.284Z"
+      },
+      {
+        "id": 2130485343,
+        "productId": 3748928886,
+        "name": "Turbo Roll",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "Turbo Roll",
+        "displayDescription": "Roll 5 or 10 Mod Chips at once for Gun Mods, and stop on the rarity you pick. Yours for good. Chips are not included, and the odds stay the same.",
+        "displayIconImageAssetId": 111721593753888,
+        "created": "2026-12-20T18:33:08.796Z",
+        "updated": "2026-12-20T18:59:13.781Z"
       },
       {
         "id": 2132434962,

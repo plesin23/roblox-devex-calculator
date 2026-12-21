@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774617307,
-  "checked_at": "2026-12-21T15:13:53Z",
+  "checked_at": "2026-12-21T16:10:40Z",
   "chart_entry": {
     "universe_id": 10774617307,
     "name": "[🎄ENDLESS] Hideout",
-    "playing": 32988,
+    "playing": 33126,
     "root_place_id": 126585979330205,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9fa6c1db7442e51e456fafa26eb4ff54/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-04T06:17:34.495Z",
-      "updated": "2026-12-21T15:13:22.236Z",
-      "playing": 32989,
-      "visits": 25774005,
-      "favorites": 278582,
-      "likes": 25551,
-      "dislikes": 3386,
+      "updated": "2026-12-21T15:45:50.044Z",
+      "playing": 33161,
+      "visits": 25858948,
+      "favorites": 279277,
+      "likes": 25633,
+      "dislikes": 3397,
       "likeRatio": 88.3,
       "peak": 40245,
       "peakAt": 1797777900,
@@ -44,7 +44,7 @@
         "lowUsd": 18367,
         "highUsd": 48978,
         "monthlyRobux": 8055625,
-        "avgPlaying": 26898,
+        "avgPlaying": 26610,
         "basis": "Top Earning chart",
         "earningRank": 388,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        39188,
-        38831,
         38571,
         38030,
         37465,
@@ -110,18 +108,27 @@
         28713,
         30735,
         32119,
-        33288
+        33288,
+        33040,
+        33349
       ],
       "url": "https://www.roblox.com/games/126585979330205",
-      "change1h": 6.4,
-      "change24h": -16.3,
+      "change1h": 0.5,
+      "change24h": -14,
       "updates": [
+        {
+          "ts": 1797868800,
+          "playing": 33349,
+          "before": 31144,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797857100,
           "playing": 24974,
           "before": 20685,
-          "after": 30566,
-          "pct": 47.8
+          "after": 31144,
+          "pct": 50.6
         },
         {
           "ts": 1797825600,
@@ -178,13 +185,6 @@
           "before": 22693,
           "after": 22043,
           "pct": -2.9
-        },
-        {
-          "ts": 1797444900,
-          "playing": 24975,
-          "before": 25846,
-          "after": 22960,
-          "pct": -11.2
         }
       ]
     }
@@ -296,27 +296,6 @@
       "updated": "2026-12-10T15:09:04.548Z"
     },
     {
-      "id": 2114219065,
-      "productId": 3741713070,
-      "name": "Observation Lounge",
-      "isForSale": true,
-      "price": 1000,
-      "userBasePriceInRobux": 1000,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Observation Lounge",
-      "displayDescription": "A lounge car for the whole crew. The first spare passenger car your crew couples becomes a lounge: a skylight, sofas, a telescope and a record player. Comfort only.",
-      "displayIconImageAssetId": 79548709830862,
-      "created": "2026-12-08T16:50:05.034Z",
-      "updated": "2026-12-09T00:02:00.176Z"
-    },
-    {
       "id": 2089433240,
       "productId": 3732291871,
       "name": "VIP",
@@ -338,12 +317,12 @@
       "updated": "2026-12-06T20:12:27.838Z"
     },
     {
-      "id": 2099749841,
-      "productId": 3737310436,
-      "name": "Winter Lodge Hideout",
+      "id": 2114219065,
+      "productId": 3741713070,
+      "name": "Observation Lounge",
       "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
+      "price": 1000,
+      "userBasePriceInRobux": 1000,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -352,11 +331,11 @@
         "name": "SleepyGiant Games",
         "deprecatedId": 11778121582
       },
-      "displayName": "Winter Lodge Hideout",
-      "displayDescription": "In runs you host, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
-      "displayIconImageAssetId": 76683747605738,
-      "created": "2026-11-28T14:21:07.537Z",
-      "updated": "2026-12-10T15:09:01.242Z"
+      "displayName": "Observation Lounge",
+      "displayDescription": "A lounge car for the whole crew. The first spare passenger car your crew couples becomes a lounge: a skylight, sofas, a telescope and a record player. Comfort only.",
+      "displayIconImageAssetId": 79548709830862,
+      "created": "2026-12-08T16:50:05.034Z",
+      "updated": "2026-12-09T00:02:00.176Z"
     },
     {
       "id": 2114266698,
@@ -378,6 +357,27 @@
       "displayIconImageAssetId": 113533970358105,
       "created": "2026-12-08T07:57:15.528Z",
       "updated": "2026-12-10T15:09:08.093Z"
+    },
+    {
+      "id": 2099749841,
+      "productId": 3737310436,
+      "name": "Winter Lodge Hideout",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Winter Lodge Hideout",
+      "displayDescription": "In runs you host, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
+      "displayIconImageAssetId": 76683747605738,
+      "created": "2026-11-28T14:21:07.537Z",
+      "updated": "2026-12-10T15:09:01.242Z"
     },
     {
       "id": 2088554413,
@@ -720,27 +720,6 @@
         "updated": "2026-12-10T15:09:04.548Z"
       },
       {
-        "id": 2114219065,
-        "productId": 3741713070,
-        "name": "Observation Lounge",
-        "isForSale": true,
-        "price": 1000,
-        "userBasePriceInRobux": 1000,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Observation Lounge",
-        "displayDescription": "A lounge car for the whole crew. The first spare passenger car your crew couples becomes a lounge: a skylight, sofas, a telescope and a record player. Comfort only.",
-        "displayIconImageAssetId": 79548709830862,
-        "created": "2026-12-08T16:50:05.034Z",
-        "updated": "2026-12-09T00:02:00.176Z"
-      },
-      {
         "id": 2089433240,
         "productId": 3732291871,
         "name": "VIP",
@@ -762,12 +741,12 @@
         "updated": "2026-12-06T20:12:27.838Z"
       },
       {
-        "id": 2099749841,
-        "productId": 3737310436,
-        "name": "Winter Lodge Hideout",
+        "id": 2114219065,
+        "productId": 3741713070,
+        "name": "Observation Lounge",
         "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
+        "price": 1000,
+        "userBasePriceInRobux": 1000,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -776,11 +755,11 @@
           "name": "SleepyGiant Games",
           "deprecatedId": 11778121582
         },
-        "displayName": "Winter Lodge Hideout",
-        "displayDescription": "In runs you host, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
-        "displayIconImageAssetId": 76683747605738,
-        "created": "2026-11-28T14:21:07.537Z",
-        "updated": "2026-12-10T15:09:01.242Z"
+        "displayName": "Observation Lounge",
+        "displayDescription": "A lounge car for the whole crew. The first spare passenger car your crew couples becomes a lounge: a skylight, sofas, a telescope and a record player. Comfort only.",
+        "displayIconImageAssetId": 79548709830862,
+        "created": "2026-12-08T16:50:05.034Z",
+        "updated": "2026-12-09T00:02:00.176Z"
       },
       {
         "id": 2114266698,
@@ -802,6 +781,27 @@
         "displayIconImageAssetId": 113533970358105,
         "created": "2026-12-08T07:57:15.528Z",
         "updated": "2026-12-10T15:09:08.093Z"
+      },
+      {
+        "id": 2099749841,
+        "productId": 3737310436,
+        "name": "Winter Lodge Hideout",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Winter Lodge Hideout",
+        "displayDescription": "In runs you host, your Living car starts dressed as a Winter Lodge: armchair, lantern chandelier, plaid rug and 9 more pieces. For the whole crew.",
+        "displayIconImageAssetId": 76683747605738,
+        "created": "2026-11-28T14:21:07.537Z",
+        "updated": "2026-12-10T15:09:01.242Z"
       },
       {
         "id": 2088554413,

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10781882949,
-  "checked_at": "2026-12-21T15:14:03Z",
+  "checked_at": "2026-12-21T16:10:46Z",
   "chart_entry": {
     "universe_id": 10781882949,
     "name": "THE BLEAK",
-    "playing": 27512,
+    "playing": 29964,
     "root_place_id": 127962920034579,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-540072d3b786e1715d3477a131bebd5d/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 29
+    "rank_change": 5,
+    "rank": 24
   },
   "robloxGame": null,
   "secondary": {
@@ -29,22 +29,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-540072d3b786e1715d3477a131bebd5d/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-12-06T17:44:58.205Z",
-      "updated": "2026-12-21T15:07:33.605Z",
-      "playing": 27658,
-      "visits": 2664692,
-      "favorites": 35722,
-      "likes": 8577,
-      "dislikes": 665,
-      "likeRatio": 92.8,
-      "peak": 27658,
-      "peakAt": 1797866043,
+      "updated": "2026-12-21T16:08:00.346Z",
+      "playing": 30170,
+      "visits": 2787569,
+      "favorites": 36793,
+      "likes": 8921,
+      "dislikes": 705,
+      "likeRatio": 92.7,
+      "peak": 30170,
+      "peakAt": 1797869446,
       "trackedSince": 1797703200,
       "estRevenue": {
         "monthlyUsd": 24401,
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 15692,
+        "avgPlaying": 16441,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        11370,
-        12006,
         12984,
         14255,
         14645,
@@ -112,18 +110,20 @@
         22934,
         24190,
         25574,
-        26980
+        26980,
+        28387,
+        29658
       ],
       "url": "https://www.roblox.com/games/127962920034579",
-      "change1h": 11.4,
-      "change24h": 144.3,
+      "change1h": 9.1,
+      "change24h": 144.8,
       "updates": [
         {
           "ts": 1797863400,
           "playing": 25574,
           "before": 20011,
-          "after": null,
-          "pct": null
+          "after": 28130,
+          "pct": 40.6
         },
         {
           "ts": 1797851700,
@@ -172,27 +172,6 @@
   },
   "passes": [
     {
-      "id": 2111204129,
-      "productId": 3741125727,
-      "name": "Suit Color",
-      "isForSale": true,
-      "price": 29,
-      "userBasePriceInRobux": 29,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 190525292,
-        "name": "Sime Interactive",
-        "deprecatedId": 12034826474
-      },
-      "displayName": "Suit Color",
-      "displayDescription": "Paint your suit any color, any time.",
-      "displayIconImageAssetId": 123426830774987,
-      "created": "2026-12-07T12:43:46.977Z",
-      "updated": "2026-12-17T19:16:08.642Z"
-    },
-    {
       "id": 2113293205,
       "productId": 3741773673,
       "name": "Taser Holster",
@@ -212,6 +191,27 @@
       "displayIconImageAssetId": 72909308142955,
       "created": "2026-12-08T21:01:42.236Z",
       "updated": "2026-12-17T19:21:06.8Z"
+    },
+    {
+      "id": 2111204129,
+      "productId": 3741125727,
+      "name": "Suit Color",
+      "isForSale": true,
+      "price": 29,
+      "userBasePriceInRobux": 29,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 190525292,
+        "name": "Sime Interactive",
+        "deprecatedId": 12034826474
+      },
+      "displayName": "Suit Color",
+      "displayDescription": "Paint your suit any color, any time.",
+      "displayIconImageAssetId": 123426830774987,
+      "created": "2026-12-07T12:43:46.977Z",
+      "updated": "2026-12-17T19:16:08.642Z"
     },
     {
       "id": 2107881439,
@@ -323,27 +323,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2111204129,
-        "productId": 3741125727,
-        "name": "Suit Color",
-        "isForSale": true,
-        "price": 29,
-        "userBasePriceInRobux": 29,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 190525292,
-          "name": "Sime Interactive",
-          "deprecatedId": 12034826474
-        },
-        "displayName": "Suit Color",
-        "displayDescription": "Paint your suit any color, any time.",
-        "displayIconImageAssetId": 123426830774987,
-        "created": "2026-12-07T12:43:46.977Z",
-        "updated": "2026-12-17T19:16:08.642Z"
-      },
-      {
         "id": 2113293205,
         "productId": 3741773673,
         "name": "Taser Holster",
@@ -363,6 +342,27 @@
         "displayIconImageAssetId": 72909308142955,
         "created": "2026-12-08T21:01:42.236Z",
         "updated": "2026-12-17T19:21:06.8Z"
+      },
+      {
+        "id": 2111204129,
+        "productId": 3741125727,
+        "name": "Suit Color",
+        "isForSale": true,
+        "price": 29,
+        "userBasePriceInRobux": 29,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 190525292,
+          "name": "Sime Interactive",
+          "deprecatedId": 12034826474
+        },
+        "displayName": "Suit Color",
+        "displayDescription": "Paint your suit any color, any time.",
+        "displayIconImageAssetId": 123426830774987,
+        "created": "2026-12-07T12:43:46.977Z",
+        "updated": "2026-12-17T19:16:08.642Z"
       },
       {
         "id": 2107881439,

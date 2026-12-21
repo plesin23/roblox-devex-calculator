@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10780060534,
-  "checked_at": "2026-12-21T15:16:27Z",
+  "checked_at": "2026-12-21T16:13:14Z",
   "chart_entry": {
     "universe_id": 10780060534,
     "name": "[UPDATE] Build an engine",
-    "playing": 6990,
+    "playing": 7101,
     "root_place_id": 134447305906678,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ae892e591714e5637ecc2b6ba812036e/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 62
+    "rank_change": -6,
+    "rank": 68
   },
   "robloxGame": null,
   "secondary": {
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-ae892e591714e5637ecc2b6ba812036e/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-30T18:38:31.82Z",
-      "updated": "2026-12-21T11:33:34.087Z",
-      "playing": 6988,
-      "visits": 1305428,
-      "favorites": 8855,
-      "likes": 978,
-      "dislikes": 434,
-      "likeRatio": 69.3,
+      "updated": "2026-12-21T15:47:10.353Z",
+      "playing": 7146,
+      "visits": 1324469,
+      "favorites": 8945,
+      "likes": 982,
+      "dislikes": 438,
+      "likeRatio": 69.2,
       "peak": 7870,
       "peakAt": 1797792300,
       "trackedSince": 1797548400,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 5573,
+        "avgPlaying": 5574,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,59 +65,66 @@
         }
       },
       "spark": [
-        7558,
-        7725,
-        7780,
+        7660,
+        7812,
+        7724,
+        7840,
+        7852,
+        7759,
+        7728,
         7807,
-        7741,
-        7779,
-        7870,
-        7753,
-        7821,
-        7778,
-        7679,
-        7295,
-        6979,
-        6551,
-        6386,
-        5977,
-        5498,
-        4876,
-        4501,
-        4214,
-        4259,
-        4230,
+        7702,
+        7445,
+        7158,
+        6822,
+        6499,
+        6214,
+        5730,
+        5141,
+        4677,
+        4319,
+        4222,
+        4254,
+        4300,
+        4123,
+        3995,
+        4008,
+        3871,
+        3731,
+        3769,
+        3692,
+        3800,
+        3755,
+        3979,
+        4062,
+        4122,
+        4070,
+        4111,
         4132,
-        4104,
-        3958,
-        3890,
-        3885,
-        3753,
-        3670,
-        3802,
-        3832,
-        3817,
-        4038,
-        4195,
-        4151,
-        4182,
-        4116,
-        4174,
-        4508,
-        4716,
-        5084,
-        5485,
-        5780,
-        6150,
-        6473,
-        6768,
-        6907,
-        6988
+        4379,
+        4638,
+        4935,
+        5081,
+        5633,
+        5960,
+        6320,
+        6493,
+        6779,
+        6968,
+        7044,
+        7082
       ],
       "url": "https://www.roblox.com/games/134447305906678",
-      "change1h": 3.3,
-      "change24h": -7.8,
+      "change1h": 2.3,
+      "change24h": -7.5,
       "updates": [
+        {
+          "ts": 1797867900,
+          "playing": 7032,
+          "before": 6553,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797847200,
           "playing": 4132,
@@ -180,13 +187,6 @@
           "before": 4129,
           "after": 4440,
           "pct": 7.5
-        },
-        {
-          "ts": 1797608700,
-          "playing": 4101,
-          "before": null,
-          "after": 4041,
-          "pct": null
         }
       ]
     }
@@ -212,6 +212,27 @@
       "displayIconImageAssetId": 78156837106425,
       "created": "2026-12-01T10:07:08.235Z",
       "updated": "2026-12-13T09:57:01.368Z"
+    },
+    {
+      "id": 2132708820,
+      "productId": 3747760768,
+      "name": "Auto Open",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 129448481,
+        "name": "Steven1864",
+        "deprecatedId": 129448481
+      },
+      "displayName": "Auto Open",
+      "displayDescription": "Opens crates automatically, one after another, with your coins. After every crate it fits the best parts on your engine by itself. Waits when you run out of coins and goes on when you have enough.",
+      "displayIconImageAssetId": 73071584898500,
+      "created": "2026-12-18T22:38:58.514Z",
+      "updated": "2026-12-19T00:35:11.925Z"
     },
     {
       "id": 2105104363,
@@ -256,12 +277,12 @@
       "updated": "2026-12-13T09:57:01.368Z"
     },
     {
-      "id": 2132708820,
-      "productId": 3747760768,
-      "name": "Auto Open",
+      "id": 2129999248,
+      "productId": 3748864344,
+      "name": "2x Garage Points",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -270,11 +291,11 @@
         "name": "Steven1864",
         "deprecatedId": 129448481
       },
-      "displayName": "Auto Open",
-      "displayDescription": "Opens crates automatically, one after another, with your coins. After every crate it fits the best parts on your engine by itself. Waits when you run out of coins and goes on when you have enough.",
-      "displayIconImageAssetId": 73071584898500,
-      "created": "2026-12-18T22:38:58.514Z",
-      "updated": "2026-12-19T00:35:11.925Z"
+      "displayName": "2x Garage Points",
+      "displayDescription": "Earn twice as many Garage Points every time you start a New Garage. Includes bonus points from More Points upgrades. Your rebirth count stays the same.",
+      "displayIconImageAssetId": 133587875964505,
+      "created": "2026-12-20T16:16:36.236Z",
+      "updated": "2026-12-20T16:19:03.589Z"
     },
     {
       "id": 2105812342,
@@ -298,12 +319,12 @@
       "updated": "2026-12-15T16:49:11.241Z"
     },
     {
-      "id": 2129999248,
-      "productId": 3748864344,
-      "name": "2x Garage Points",
+      "id": 2128914287,
+      "productId": 3749466172,
+      "name": "Auto Merge",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 179,
+      "userBasePriceInRobux": 179,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -312,11 +333,11 @@
         "name": "Steven1864",
         "deprecatedId": 129448481
       },
-      "displayName": "2x Garage Points",
-      "displayDescription": "Earn twice as many Garage Points every time you start a New Garage. Includes bonus points from More Points upgrades. Your rebirth count stays the same.",
-      "displayIconImageAssetId": 133587875964505,
-      "created": "2026-12-20T16:16:36.236Z",
-      "updated": "2026-12-20T16:19:03.589Z"
+      "displayName": "Auto Merge",
+      "displayDescription": "Automatically merge spare parts after each crate or batch. Four of one rarity make one of the next, up to Mythic. Targets weaker slots and merges cylinder kits separately. Switch between Auto Merge and Auto Sell in Crates. Auto Open is optional.",
+      "displayIconImageAssetId": 103660462696427,
+      "created": "2026-12-21T15:26:54.373Z",
+      "updated": "2026-12-21T15:39:34.497Z"
     }
   ],
   "errors": [],
@@ -342,6 +363,27 @@
         "displayIconImageAssetId": 78156837106425,
         "created": "2026-12-01T10:07:08.235Z",
         "updated": "2026-12-13T09:57:01.368Z"
+      },
+      {
+        "id": 2132708820,
+        "productId": 3747760768,
+        "name": "Auto Open",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 129448481,
+          "name": "Steven1864",
+          "deprecatedId": 129448481
+        },
+        "displayName": "Auto Open",
+        "displayDescription": "Opens crates automatically, one after another, with your coins. After every crate it fits the best parts on your engine by itself. Waits when you run out of coins and goes on when you have enough.",
+        "displayIconImageAssetId": 73071584898500,
+        "created": "2026-12-18T22:38:58.514Z",
+        "updated": "2026-12-19T00:35:11.925Z"
       },
       {
         "id": 2105104363,
@@ -386,12 +428,12 @@
         "updated": "2026-12-13T09:57:01.368Z"
       },
       {
-        "id": 2132708820,
-        "productId": 3747760768,
-        "name": "Auto Open",
+        "id": 2129999248,
+        "productId": 3748864344,
+        "name": "2x Garage Points",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -400,11 +442,11 @@
           "name": "Steven1864",
           "deprecatedId": 129448481
         },
-        "displayName": "Auto Open",
-        "displayDescription": "Opens crates automatically, one after another, with your coins. After every crate it fits the best parts on your engine by itself. Waits when you run out of coins and goes on when you have enough.",
-        "displayIconImageAssetId": 73071584898500,
-        "created": "2026-12-18T22:38:58.514Z",
-        "updated": "2026-12-19T00:35:11.925Z"
+        "displayName": "2x Garage Points",
+        "displayDescription": "Earn twice as many Garage Points every time you start a New Garage. Includes bonus points from More Points upgrades. Your rebirth count stays the same.",
+        "displayIconImageAssetId": 133587875964505,
+        "created": "2026-12-20T16:16:36.236Z",
+        "updated": "2026-12-20T16:19:03.589Z"
       },
       {
         "id": 2105812342,
@@ -428,12 +470,12 @@
         "updated": "2026-12-15T16:49:11.241Z"
       },
       {
-        "id": 2129999248,
-        "productId": 3748864344,
-        "name": "2x Garage Points",
+        "id": 2128914287,
+        "productId": 3749466172,
+        "name": "Auto Merge",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 179,
+        "userBasePriceInRobux": 179,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -442,11 +484,11 @@
           "name": "Steven1864",
           "deprecatedId": 129448481
         },
-        "displayName": "2x Garage Points",
-        "displayDescription": "Earn twice as many Garage Points every time you start a New Garage. Includes bonus points from More Points upgrades. Your rebirth count stays the same.",
-        "displayIconImageAssetId": 133587875964505,
-        "created": "2026-12-20T16:16:36.236Z",
-        "updated": "2026-12-20T16:19:03.589Z"
+        "displayName": "Auto Merge",
+        "displayDescription": "Automatically merge spare parts after each crate or batch. Four of one rarity make one of the next, up to Mythic. Targets weaker slots and merges cylinder kits separately. Switch between Auto Merge and Auto Sell in Crates. Auto Open is optional.",
+        "displayIconImageAssetId": 103660462696427,
+        "created": "2026-12-21T15:26:54.373Z",
+        "updated": "2026-12-21T15:39:34.497Z"
       }
     ],
     "nextPageToken": ""

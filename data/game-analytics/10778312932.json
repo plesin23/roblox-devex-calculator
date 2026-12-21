@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778312932,
-  "checked_at": "2026-12-21T15:13:52Z",
+  "checked_at": "2026-12-21T16:10:38Z",
   "chart_entry": {
     "universe_id": 10778312932,
     "name": "[🎄] Real Plane Damage [CRASH PHYSICS]",
-    "playing": 33170,
+    "playing": 33244,
     "root_place_id": 91523653293303,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-352c971000e7ae1646d29ce8c3fac01d/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 4
+    "rank_change": -1,
+    "rank": 5
   },
   "robloxGame": null,
   "secondary": {
@@ -30,12 +30,12 @@
       "maxPlayers": 24,
       "created": "2026-11-21T21:32:00.018Z",
       "updated": "2026-12-21T09:23:03.835Z",
-      "playing": 33177,
-      "visits": 29896414,
-      "favorites": 79883,
-      "likes": 22041,
-      "dislikes": 2538,
-      "likeRatio": 89.7,
+      "playing": 33268,
+      "visits": 30056184,
+      "favorites": 80139,
+      "likes": 22152,
+      "dislikes": 2558,
+      "likeRatio": 89.6,
       "peak": 46650,
       "peakAt": 1797688644,
       "trackedSince": 1796729400,
@@ -44,7 +44,7 @@
         "lowUsd": 59297,
         "highUsd": 158124,
         "monthlyRobux": 26007310,
-        "avgPlaying": 27599,
+        "avgPlaying": 27305,
         "basis": "Top Earning chart",
         "earningRank": 132,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        39532,
-        39425,
         39303,
         38793,
         38626,
@@ -110,11 +108,13 @@
         32630,
         33327,
         32945,
-        33100
+        33100,
+        33346,
+        33674
       ],
       "url": "https://www.roblox.com/games/91523653293303",
-      "change1h": 0.9,
-      "change24h": -16.8,
+      "change1h": 0.3,
+      "change24h": -15.4,
       "updates": [
         {
           "ts": 1797845400,
@@ -422,27 +422,6 @@
       "updated": "2026-12-08T02:13:35.706Z"
     },
     {
-      "id": 2105062319,
-      "productId": 3737964917,
-      "name": "Brute A-10",
-      "isForSale": true,
-      "price": 159,
-      "userBasePriceInRobux": 159,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 521640,
-        "name": "Real Rally Racing",
-        "deprecatedId": 24375230
-      },
-      "displayName": "Brute A-10",
-      "displayDescription": "Real Plane Damage: Brute A-10",
-      "displayIconImageAssetId": 130968145207946,
-      "created": "2026-12-01T06:48:55.923Z",
-      "updated": "2026-12-19T06:18:00.845Z"
-    },
-    {
       "id": 2103970342,
       "productId": 3737964953,
       "name": "Colossus 380",
@@ -462,6 +441,27 @@
       "displayIconImageAssetId": 130868897661827,
       "created": "2026-12-01T06:49:11.681Z",
       "updated": "2026-12-12T08:28:46.374Z"
+    },
+    {
+      "id": 2105062319,
+      "productId": 3737964917,
+      "name": "Brute A-10",
+      "isForSale": true,
+      "price": 159,
+      "userBasePriceInRobux": 159,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 521640,
+        "name": "Real Rally Racing",
+        "deprecatedId": 24375230
+      },
+      "displayName": "Brute A-10",
+      "displayDescription": "Real Plane Damage: Brute A-10",
+      "displayIconImageAssetId": 130968145207946,
+      "created": "2026-12-01T06:48:55.923Z",
+      "updated": "2026-12-19T06:18:00.845Z"
     },
     {
       "id": 2101825345,
@@ -506,27 +506,6 @@
       "updated": "2026-12-09T18:37:41.042Z"
     },
     {
-      "id": 2105896329,
-      "productId": 3737964899,
-      "name": "Shuttle 737",
-      "isForSale": true,
-      "price": 59,
-      "userBasePriceInRobux": 59,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 521640,
-        "name": "Real Rally Racing",
-        "deprecatedId": 24375230
-      },
-      "displayName": "Shuttle 737",
-      "displayDescription": "Real Plane Damage: Shuttle 737",
-      "displayIconImageAssetId": 78983986250954,
-      "created": "2026-12-01T06:48:48.826Z",
-      "updated": "2026-12-19T06:17:36.154Z"
-    },
-    {
       "id": 2098610010,
       "productId": 3737465604,
       "name": "Ocelot F-14",
@@ -567,6 +546,27 @@
       "displayIconImageAssetId": 136305455101000,
       "created": "2026-11-27T21:46:18.383Z",
       "updated": "2026-12-19T06:17:57.323Z"
+    },
+    {
+      "id": 2105896329,
+      "productId": 3737964899,
+      "name": "Shuttle 737",
+      "isForSale": true,
+      "price": 59,
+      "userBasePriceInRobux": 59,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 521640,
+        "name": "Real Rally Racing",
+        "deprecatedId": 24375230
+      },
+      "displayName": "Shuttle 737",
+      "displayDescription": "Real Plane Damage: Shuttle 737",
+      "displayIconImageAssetId": 78983986250954,
+      "created": "2026-12-01T06:48:48.826Z",
+      "updated": "2026-12-19T06:17:36.154Z"
     },
     {
       "id": 2105356882,
@@ -611,27 +611,6 @@
       "updated": "2026-12-12T08:28:43.526Z"
     },
     {
-      "id": 2105974328,
-      "productId": 3737964948,
-      "name": "Longbow B-52",
-      "isForSale": true,
-      "price": 269,
-      "userBasePriceInRobux": 269,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 521640,
-        "name": "Real Rally Racing",
-        "deprecatedId": 24375230
-      },
-      "displayName": "Longbow B-52",
-      "displayDescription": "Real Plane Damage: Longbow B-52",
-      "displayIconImageAssetId": 136263374641819,
-      "created": "2026-12-01T06:49:09.356Z",
-      "updated": "2026-12-12T08:28:45.421Z"
-    },
-    {
       "id": 2097227585,
       "productId": 3734472078,
       "name": "Rainbow Smoke",
@@ -651,6 +630,27 @@
       "displayIconImageAssetId": 93684780730362,
       "created": "2026-11-22T05:05:15.568Z",
       "updated": "2026-12-19T06:18:14.881Z"
+    },
+    {
+      "id": 2105974328,
+      "productId": 3737964948,
+      "name": "Longbow B-52",
+      "isForSale": true,
+      "price": 269,
+      "userBasePriceInRobux": 269,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 521640,
+        "name": "Real Rally Racing",
+        "deprecatedId": 24375230
+      },
+      "displayName": "Longbow B-52",
+      "displayDescription": "Real Plane Damage: Longbow B-52",
+      "displayIconImageAssetId": 136263374641819,
+      "created": "2026-12-01T06:49:09.356Z",
+      "updated": "2026-12-12T08:28:45.421Z"
     },
     {
       "id": 2104666337,
@@ -695,27 +695,6 @@
       "updated": "2026-12-09T12:36:49.85Z"
     },
     {
-      "id": 2108074445,
-      "productId": 3738296764,
-      "name": "Zephyr R",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 521640,
-        "name": "Real Rally Racing",
-        "deprecatedId": 24375230
-      },
-      "displayName": "Zephyr R",
-      "displayDescription": "Real Plane Damage: Zephyr R",
-      "displayIconImageAssetId": 76749005730397,
-      "created": "2026-12-02T01:10:31.738Z",
-      "updated": "2026-12-09T18:37:43.768Z"
-    },
-    {
       "id": 2099588086,
       "productId": 3737465565,
       "name": "Spitfire Mk IX",
@@ -756,6 +735,27 @@
       "displayIconImageAssetId": 84792913503970,
       "created": "2026-12-02T01:10:30.533Z",
       "updated": "2026-12-09T18:37:42.822Z"
+    },
+    {
+      "id": 2108074445,
+      "productId": 3738296764,
+      "name": "Zephyr R",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 521640,
+        "name": "Real Rally Racing",
+        "deprecatedId": 24375230
+      },
+      "displayName": "Zephyr R",
+      "displayDescription": "Real Plane Damage: Zephyr R",
+      "displayIconImageAssetId": 76749005730397,
+      "created": "2026-12-02T01:10:31.738Z",
+      "updated": "2026-12-09T18:37:43.768Z"
     },
     {
       "id": 2104582329,
@@ -968,12 +968,12 @@
       "updated": "2026-12-12T08:28:41.644Z"
     },
     {
-      "id": 2104672323,
-      "productId": 3737964921,
-      "name": "Bastion B-17",
+      "id": 2105572918,
+      "productId": 3738296768,
+      "name": "Heron GR3",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 139,
+      "userBasePriceInRobux": 139,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -982,11 +982,11 @@
         "name": "Real Rally Racing",
         "deprecatedId": 24375230
       },
-      "displayName": "Bastion B-17",
-      "displayDescription": "Real Plane Damage: Bastion B-17",
-      "displayIconImageAssetId": 117916544706486,
-      "created": "2026-12-01T06:48:58.423Z",
-      "updated": "2026-12-08T02:13:21.942Z"
+      "displayName": "Heron GR3",
+      "displayDescription": "Real Plane Damage: Heron GR3",
+      "displayIconImageAssetId": 77002134207779,
+      "created": "2026-12-02T01:10:32.933Z",
+      "updated": "2026-12-08T02:13:44.86Z"
     },
     {
       "id": 2108530380,
@@ -1008,6 +1008,27 @@
       "displayIconImageAssetId": 122600593184004,
       "created": "2026-12-02T01:10:02.288Z",
       "updated": "2026-12-08T02:13:30.086Z"
+    },
+    {
+      "id": 2104672323,
+      "productId": 3737964921,
+      "name": "Bastion B-17",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 521640,
+        "name": "Real Rally Racing",
+        "deprecatedId": 24375230
+      },
+      "displayName": "Bastion B-17",
+      "displayDescription": "Real Plane Damage: Bastion B-17",
+      "displayIconImageAssetId": 117916544706486,
+      "created": "2026-12-01T06:48:58.423Z",
+      "updated": "2026-12-08T02:13:21.942Z"
     },
     {
       "id": 2100416085,
@@ -1071,27 +1092,6 @@
       "displayIconImageAssetId": 84809582797210,
       "created": "2026-11-29T04:13:53.907Z",
       "updated": "2026-12-12T08:28:40.731Z"
-    },
-    {
-      "id": 2105572918,
-      "productId": 3738296768,
-      "name": "Heron GR3",
-      "isForSale": true,
-      "price": 139,
-      "userBasePriceInRobux": 139,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 521640,
-        "name": "Real Rally Racing",
-        "deprecatedId": 24375230
-      },
-      "displayName": "Heron GR3",
-      "displayDescription": "Real Plane Damage: Heron GR3",
-      "displayIconImageAssetId": 77002134207779,
-      "created": "2026-12-02T01:10:32.933Z",
-      "updated": "2026-12-08T02:13:44.86Z"
     },
     {
       "id": 2104354973,
@@ -1812,27 +1812,6 @@
         "updated": "2026-12-08T02:13:35.706Z"
       },
       {
-        "id": 2105062319,
-        "productId": 3737964917,
-        "name": "Brute A-10",
-        "isForSale": true,
-        "price": 159,
-        "userBasePriceInRobux": 159,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 521640,
-          "name": "Real Rally Racing",
-          "deprecatedId": 24375230
-        },
-        "displayName": "Brute A-10",
-        "displayDescription": "Real Plane Damage: Brute A-10",
-        "displayIconImageAssetId": 130968145207946,
-        "created": "2026-12-01T06:48:55.923Z",
-        "updated": "2026-12-19T06:18:00.845Z"
-      },
-      {
         "id": 2103970342,
         "productId": 3737964953,
         "name": "Colossus 380",
@@ -1852,6 +1831,27 @@
         "displayIconImageAssetId": 130868897661827,
         "created": "2026-12-01T06:49:11.681Z",
         "updated": "2026-12-12T08:28:46.374Z"
+      },
+      {
+        "id": 2105062319,
+        "productId": 3737964917,
+        "name": "Brute A-10",
+        "isForSale": true,
+        "price": 159,
+        "userBasePriceInRobux": 159,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 521640,
+          "name": "Real Rally Racing",
+          "deprecatedId": 24375230
+        },
+        "displayName": "Brute A-10",
+        "displayDescription": "Real Plane Damage: Brute A-10",
+        "displayIconImageAssetId": 130968145207946,
+        "created": "2026-12-01T06:48:55.923Z",
+        "updated": "2026-12-19T06:18:00.845Z"
       },
       {
         "id": 2101825345,
@@ -1896,27 +1896,6 @@
         "updated": "2026-12-09T18:37:41.042Z"
       },
       {
-        "id": 2105896329,
-        "productId": 3737964899,
-        "name": "Shuttle 737",
-        "isForSale": true,
-        "price": 59,
-        "userBasePriceInRobux": 59,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 521640,
-          "name": "Real Rally Racing",
-          "deprecatedId": 24375230
-        },
-        "displayName": "Shuttle 737",
-        "displayDescription": "Real Plane Damage: Shuttle 737",
-        "displayIconImageAssetId": 78983986250954,
-        "created": "2026-12-01T06:48:48.826Z",
-        "updated": "2026-12-19T06:17:36.154Z"
-      },
-      {
         "id": 2098610010,
         "productId": 3737465604,
         "name": "Ocelot F-14",
@@ -1957,6 +1936,27 @@
         "displayIconImageAssetId": 136305455101000,
         "created": "2026-11-27T21:46:18.383Z",
         "updated": "2026-12-19T06:17:57.323Z"
+      },
+      {
+        "id": 2105896329,
+        "productId": 3737964899,
+        "name": "Shuttle 737",
+        "isForSale": true,
+        "price": 59,
+        "userBasePriceInRobux": 59,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 521640,
+          "name": "Real Rally Racing",
+          "deprecatedId": 24375230
+        },
+        "displayName": "Shuttle 737",
+        "displayDescription": "Real Plane Damage: Shuttle 737",
+        "displayIconImageAssetId": 78983986250954,
+        "created": "2026-12-01T06:48:48.826Z",
+        "updated": "2026-12-19T06:17:36.154Z"
       },
       {
         "id": 2105356882,
@@ -2001,27 +2001,6 @@
         "updated": "2026-12-12T08:28:43.526Z"
       },
       {
-        "id": 2105974328,
-        "productId": 3737964948,
-        "name": "Longbow B-52",
-        "isForSale": true,
-        "price": 269,
-        "userBasePriceInRobux": 269,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 521640,
-          "name": "Real Rally Racing",
-          "deprecatedId": 24375230
-        },
-        "displayName": "Longbow B-52",
-        "displayDescription": "Real Plane Damage: Longbow B-52",
-        "displayIconImageAssetId": 136263374641819,
-        "created": "2026-12-01T06:49:09.356Z",
-        "updated": "2026-12-12T08:28:45.421Z"
-      },
-      {
         "id": 2097227585,
         "productId": 3734472078,
         "name": "Rainbow Smoke",
@@ -2041,6 +2020,27 @@
         "displayIconImageAssetId": 93684780730362,
         "created": "2026-11-22T05:05:15.568Z",
         "updated": "2026-12-19T06:18:14.881Z"
+      },
+      {
+        "id": 2105974328,
+        "productId": 3737964948,
+        "name": "Longbow B-52",
+        "isForSale": true,
+        "price": 269,
+        "userBasePriceInRobux": 269,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 521640,
+          "name": "Real Rally Racing",
+          "deprecatedId": 24375230
+        },
+        "displayName": "Longbow B-52",
+        "displayDescription": "Real Plane Damage: Longbow B-52",
+        "displayIconImageAssetId": 136263374641819,
+        "created": "2026-12-01T06:49:09.356Z",
+        "updated": "2026-12-12T08:28:45.421Z"
       },
       {
         "id": 2104666337,
@@ -2085,27 +2085,6 @@
         "updated": "2026-12-09T12:36:49.85Z"
       },
       {
-        "id": 2108074445,
-        "productId": 3738296764,
-        "name": "Zephyr R",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 521640,
-          "name": "Real Rally Racing",
-          "deprecatedId": 24375230
-        },
-        "displayName": "Zephyr R",
-        "displayDescription": "Real Plane Damage: Zephyr R",
-        "displayIconImageAssetId": 76749005730397,
-        "created": "2026-12-02T01:10:31.738Z",
-        "updated": "2026-12-09T18:37:43.768Z"
-      },
-      {
         "id": 2099588086,
         "productId": 3737465565,
         "name": "Spitfire Mk IX",
@@ -2146,6 +2125,27 @@
         "displayIconImageAssetId": 84792913503970,
         "created": "2026-12-02T01:10:30.533Z",
         "updated": "2026-12-09T18:37:42.822Z"
+      },
+      {
+        "id": 2108074445,
+        "productId": 3738296764,
+        "name": "Zephyr R",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 521640,
+          "name": "Real Rally Racing",
+          "deprecatedId": 24375230
+        },
+        "displayName": "Zephyr R",
+        "displayDescription": "Real Plane Damage: Zephyr R",
+        "displayIconImageAssetId": 76749005730397,
+        "created": "2026-12-02T01:10:31.738Z",
+        "updated": "2026-12-09T18:37:43.768Z"
       },
       {
         "id": 2104582329,
@@ -2358,12 +2358,12 @@
         "updated": "2026-12-12T08:28:41.644Z"
       },
       {
-        "id": 2104672323,
-        "productId": 3737964921,
-        "name": "Bastion B-17",
+        "id": 2105572918,
+        "productId": 3738296768,
+        "name": "Heron GR3",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 139,
+        "userBasePriceInRobux": 139,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2372,11 +2372,11 @@
           "name": "Real Rally Racing",
           "deprecatedId": 24375230
         },
-        "displayName": "Bastion B-17",
-        "displayDescription": "Real Plane Damage: Bastion B-17",
-        "displayIconImageAssetId": 117916544706486,
-        "created": "2026-12-01T06:48:58.423Z",
-        "updated": "2026-12-08T02:13:21.942Z"
+        "displayName": "Heron GR3",
+        "displayDescription": "Real Plane Damage: Heron GR3",
+        "displayIconImageAssetId": 77002134207779,
+        "created": "2026-12-02T01:10:32.933Z",
+        "updated": "2026-12-08T02:13:44.86Z"
       },
       {
         "id": 2108530380,
@@ -2398,6 +2398,27 @@
         "displayIconImageAssetId": 122600593184004,
         "created": "2026-12-02T01:10:02.288Z",
         "updated": "2026-12-08T02:13:30.086Z"
+      },
+      {
+        "id": 2104672323,
+        "productId": 3737964921,
+        "name": "Bastion B-17",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 521640,
+          "name": "Real Rally Racing",
+          "deprecatedId": 24375230
+        },
+        "displayName": "Bastion B-17",
+        "displayDescription": "Real Plane Damage: Bastion B-17",
+        "displayIconImageAssetId": 117916544706486,
+        "created": "2026-12-01T06:48:58.423Z",
+        "updated": "2026-12-08T02:13:21.942Z"
       },
       {
         "id": 2100416085,
@@ -2461,27 +2482,6 @@
         "displayIconImageAssetId": 84809582797210,
         "created": "2026-11-29T04:13:53.907Z",
         "updated": "2026-12-12T08:28:40.731Z"
-      },
-      {
-        "id": 2105572918,
-        "productId": 3738296768,
-        "name": "Heron GR3",
-        "isForSale": true,
-        "price": 139,
-        "userBasePriceInRobux": 139,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 521640,
-          "name": "Real Rally Racing",
-          "deprecatedId": 24375230
-        },
-        "displayName": "Heron GR3",
-        "displayDescription": "Real Plane Damage: Heron GR3",
-        "displayIconImageAssetId": 77002134207779,
-        "created": "2026-12-02T01:10:32.933Z",
-        "updated": "2026-12-08T02:13:44.86Z"
       },
       {
         "id": 2104354973,

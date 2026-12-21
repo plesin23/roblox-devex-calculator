@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10732236937,
-  "checked_at": "2026-12-21T15:13:50Z",
+  "checked_at": "2026-12-21T16:10:22Z",
   "chart_entry": {
     "universe_id": 10732236937,
     "name": "Kaiju Alpha",
-    "playing": 35488,
+    "playing": 41652,
     "root_place_id": 127403135954624,
     "creator": "SULU OPPA",
-    "visits": 80074416,
+    "visits": 80154389,
     "icon_url": "https://tr.rbxcdn.com/180DAY-84275d57e14498c1c59f7e00cf2f9467/150/150/Image/Png/noFilter",
-    "rank_change": null,
-    "rank": 62
+    "rank_change": 7,
+    "rank": 55
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-84275d57e14498c1c59f7e00cf2f9467/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-08-17T16:05:06.335Z",
-      "updated": "2026-12-21T15:12:49.987Z",
-      "playing": 36452,
-      "visits": 80076739,
-      "favorites": 138246,
-      "likes": 88419,
-      "dislikes": 6954,
+      "updated": "2026-12-21T16:06:36.255Z",
+      "playing": 35547,
+      "visits": 80161350,
+      "favorites": 138452,
+      "likes": 88670,
+      "dislikes": 6996,
       "likeRatio": 92.7,
       "peak": 44659,
       "peakAt": 1797797700,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 21881,
+        "avgPlaying": 24255,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        3114,
-        3096,
         3237,
         3301,
         3534,
@@ -112,12 +110,21 @@
         18222,
         17782,
         16410,
-        10210
+        10210,
+        40753,
+        40992
       ],
       "url": "https://www.roblox.com/games/127403135954624",
-      "change1h": null,
+      "change1h": -2.5,
       "change24h": null,
       "updates": [
+        {
+          "ts": 1797867000,
+          "playing": 40753,
+          "before": 36452,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797823800,
           "playing": 18222,
@@ -180,13 +187,6 @@
           "before": 7841,
           "after": 4930,
           "pct": -37.1
-        },
-        {
-          "ts": 1796171400,
-          "playing": 8488,
-          "before": 7588,
-          "after": 7841,
-          "pct": 3.3
         }
       ]
     }

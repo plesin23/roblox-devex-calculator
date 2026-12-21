@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10769420234,
-  "checked_at": "2026-12-21T15:15:12Z",
+  "checked_at": "2026-12-21T16:11:06Z",
   "chart_entry": {
     "universe_id": 10769420234,
     "name": "[CHAPTER 2] MOUSE",
-    "playing": 20549,
+    "playing": 24856,
     "root_place_id": 81688312343760,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d910d6d21ecafad8be08635b7745edca/150/150/Image/Png/noFilter",
       "maxPlayers": 22,
       "created": "2026-10-04T23:09:15.107Z",
-      "updated": "2026-12-20T15:35:15.687Z",
-      "playing": 20740,
-      "visits": 99613143,
-      "favorites": 297108,
-      "likes": 50891,
-      "dislikes": 8713,
+      "updated": "2026-12-21T15:31:33.361Z",
+      "playing": 25011,
+      "visits": 99734314,
+      "favorites": 297314,
+      "likes": 50951,
+      "dislikes": 8729,
       "likeRatio": 85.4,
       "peak": 57920,
       "peakAt": 1797621308,
@@ -44,7 +44,7 @@
         "lowUsd": 19570,
         "highUsd": 52187,
         "monthlyRobux": 8583321,
-        "avgPlaying": 19598,
+        "avgPlaying": 19669,
         "basis": "Top Earning chart",
         "earningRank": 366,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        21232,
-        22502,
         23942,
         25500,
         26962,
@@ -110,12 +108,21 @@
         15297,
         17019,
         18608,
-        20118
+        20118,
+        22108,
+        23918
       ],
       "url": "https://www.roblox.com/games/81688312343760",
-      "change1h": 16.7,
-      "change24h": 2.5,
+      "change1h": 20.6,
+      "change24h": 8.2,
       "updates": [
+        {
+          "ts": 1797867000,
+          "playing": 22108,
+          "before": 16667,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797770700,
           "playing": 13739,
@@ -178,39 +185,11 @@
           "before": 11706,
           "after": 12202,
           "pct": 4.2
-        },
-        {
-          "ts": 1797261300,
-          "playing": 10044,
-          "before": 7601,
-          "after": 12708,
-          "pct": 67.2
         }
       ]
     }
   },
   "passes": [
-    {
-      "id": 2017016262,
-      "productId": 3717128327,
-      "name": "Radar",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 24684163,
-        "name": "Myriagone",
-        "deprecatedId": 24684163
-      },
-      "displayName": "Radar",
-      "displayDescription": "Know when he is near.",
-      "displayIconImageAssetId": 95030031442164,
-      "created": "2026-10-07T20:30:33.367Z",
-      "updated": "2026-11-30T21:05:33.538Z"
-    },
     {
       "id": 2108324417,
       "productId": 3740254879,
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 79238090147070,
       "created": "2026-12-05T18:23:11.098Z",
       "updated": "2026-12-18T13:32:15.558Z"
+    },
+    {
+      "id": 2017016262,
+      "productId": 3717128327,
+      "name": "Radar",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 24684163,
+        "name": "Myriagone",
+        "deprecatedId": 24684163
+      },
+      "displayName": "Radar",
+      "displayDescription": "Know when he is near.",
+      "displayIconImageAssetId": 95030031442164,
+      "created": "2026-10-07T20:30:33.367Z",
+      "updated": "2026-11-30T21:05:33.538Z"
     },
     {
       "id": 2053283657,
@@ -279,27 +279,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2017016262,
-        "productId": 3717128327,
-        "name": "Radar",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 24684163,
-          "name": "Myriagone",
-          "deprecatedId": 24684163
-        },
-        "displayName": "Radar",
-        "displayDescription": "Know when he is near.",
-        "displayIconImageAssetId": 95030031442164,
-        "created": "2026-10-07T20:30:33.367Z",
-        "updated": "2026-11-30T21:05:33.538Z"
-      },
-      {
         "id": 2108324417,
         "productId": 3740254879,
         "name": "Flash Camera",
@@ -319,6 +298,27 @@
         "displayIconImageAssetId": 79238090147070,
         "created": "2026-12-05T18:23:11.098Z",
         "updated": "2026-12-18T13:32:15.558Z"
+      },
+      {
+        "id": 2017016262,
+        "productId": 3717128327,
+        "name": "Radar",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 24684163,
+          "name": "Myriagone",
+          "deprecatedId": 24684163
+        },
+        "displayName": "Radar",
+        "displayDescription": "Know when he is near.",
+        "displayIconImageAssetId": 95030031442164,
+        "created": "2026-10-07T20:30:33.367Z",
+        "updated": "2026-11-30T21:05:33.538Z"
       },
       {
         "id": 2053283657,
