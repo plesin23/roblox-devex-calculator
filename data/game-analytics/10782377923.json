@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10782377923,
-  "checked_at": "2026-12-22T22:04:34Z",
+  "checked_at": "2026-12-22T23:01:04Z",
   "chart_entry": {
     "universe_id": 10782377923,
     "name": "Anime Chess",
-    "playing": 2471,
+    "playing": 2302,
     "root_place_id": 123208467245916,
-    "creator": "",
-    "visits": null,
+    "creator": "United Chess Community",
+    "visits": 1066335,
     "icon_url": "https://tr.rbxcdn.com/180DAY-1f0877fb989693644fd2dde28e399774/150/150/Image/Png/noFilter",
-    "rank_change": -3,
-    "rank": 92
+    "rank_change": 1,
+    "rank": 91
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10782377923,
+    "rootPlaceId": 123208467245916,
+    "name": "Anime Chess",
+    "description": "♟️ Collect your favorite anime heroes, unleash their powers on the chessboard, and turn one clever move into checkmate!\n\n⚔️ **Anime Clash** – Battle using anime pieces with unique abilities!\n♟️ **Classic Chess** – Play traditional chess against real players!\n🔥 **Special Abilities** – Equip up to 3 anime pieces and use their powers!\n🎲 **Roll for Characters** – Unlock new and powerful anime pieces!\n🏆 **Challenge Players** – Outsmart your opponents and become the best!\n\n💡 New to Anime Chess? Roll for anime pieces, build your team, and dominate the board!\n\n👍 Like and ⭐ Favourite for updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 921300371,
+      "name": "United Chess Community",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 2302,
+    "visits": 1066335,
+    "maxPlayers": 25,
+    "created": "2026-12-08T16:31:35.086Z",
+    "updated": "2026-12-22T22:30:14.449Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Strategy",
+    "genre_l2": "Board & Card Games",
+    "untranslated_genre_l1": "strategy",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 6641,
+    "canonicalUrlPath": "/games/123208467245916/Anime-Chess",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10782377923,
@@ -29,44 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-1f0877fb989693644fd2dde28e399774/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-12-08T16:31:35.086Z",
-      "updated": "2026-12-22T16:40:09.645Z",
-      "playing": 2432,
-      "visits": 1056959,
-      "favorites": 6588,
-      "likes": 12152,
-      "dislikes": 564,
-      "likeRatio": 95.6,
+      "updated": "2026-12-22T22:30:14.449Z",
+      "playing": 2225,
+      "visits": 1067077,
+      "favorites": 6646,
+      "likes": 12214,
+      "dislikes": 569,
+      "likeRatio": 95.5,
       "peak": 3531,
       "peakAt": 1797780600,
       "trackedSince": 1797579000,
       "estRevenue": {
-        "monthlyUsd": 24061,
-        "lowUsd": 9624,
-        "highUsd": 60152,
-        "monthlyRobux": 6331788,
-        "avgPlaying": 2616,
+        "monthlyUsd": 23978,
+        "lowUsd": 9591,
+        "highUsd": 59945,
+        "monthlyRobux": 6309980,
+        "avgPlaying": 2607,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9624,
-            "robux": 2532715,
+            "usd": 9591,
+            "robux": 2523992,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24061,
-            "robux": 6331788,
+            "usd": 23978,
+            "robux": 6309980,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60152,
-            "robux": 15829471,
+            "usd": 59945,
+            "robux": 15774950,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2765,
-        2292,
         2320,
         2236,
         2315,
@@ -112,12 +150,21 @@
         2841,
         2726,
         2691,
-        2459
+        2459,
+        2349,
+        2225
       ],
       "url": "https://www.roblox.com/games/123208467245916",
-      "change1h": -10.8,
-      "change24h": -14.4,
+      "change1h": -9.5,
+      "change24h": -2.9,
       "updates": [
+        {
+          "ts": 1797978600,
+          "playing": 2349,
+          "before": 2756,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797955200,
           "playing": 3465,
@@ -180,13 +227,6 @@
           "before": 2382,
           "after": 1739,
           "pct": -27
-        },
-        {
-          "ts": 1797796800,
-          "playing": 2848,
-          "before": 3122,
-          "after": 2382,
-          "pct": -23.7
         }
       ]
     }
