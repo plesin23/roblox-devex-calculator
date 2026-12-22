@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 9588553716,
-  "checked_at": "2026-12-22T13:33:16Z",
+  "checked_at": "2026-12-22T15:15:02Z",
   "chart_entry": {
     "universe_id": 9588553716,
     "name": "[NUKES] Skyfront: Military Flight Sim",
-    "playing": 2924,
+    "playing": 3302,
     "root_place_id": 127124970157336,
     "creator": "",
     "visits": null,
@@ -29,45 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0b88c774e2d918b4becdfd2bbb11aeff/150/150/Image/Png/noFilter",
       "maxPlayers": 14,
       "created": "2026-01-19T11:47:45.557Z",
-      "updated": "2026-12-22T01:25:08.028Z",
-      "playing": 2945,
-      "visits": 2872925,
-      "favorites": 31567,
-      "likes": 10806,
-      "dislikes": 2312,
-      "likeRatio": 82.4,
+      "updated": "2026-12-22T15:01:17.317Z",
+      "playing": 3322,
+      "visits": 2898369,
+      "favorites": 31888,
+      "likes": 10942,
+      "dislikes": 2325,
+      "likeRatio": 82.5,
       "peak": 3565,
       "peakAt": 1797876000,
       "trackedSince": 1795985664,
       "estRevenue": {
-        "monthlyUsd": 22853,
-        "lowUsd": 9141,
-        "highUsd": 57132,
-        "monthlyRobux": 6013903,
-        "avgPlaying": 2485,
+        "monthlyUsd": 22980,
+        "lowUsd": 9192,
+        "highUsd": 57450,
+        "monthlyRobux": 6047415,
+        "avgPlaying": 2498,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9141,
-            "robux": 2405561,
+            "usd": 9192,
+            "robux": 2418966,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 22853,
-            "robux": 6013903,
+            "usd": 22980,
+            "robux": 6047415,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 57132,
-            "robux": 15034758,
+            "usd": 57450,
+            "robux": 15118537,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2747,
-        2938,
-        2981,
         2989,
         3083,
         3208,
@@ -112,12 +109,22 @@
         2495,
         2655,
         2794,
-        2892
+        2892,
+        3009,
+        3038,
+        3282
       ],
       "url": "https://www.roblox.com/games/127124970157336",
-      "change1h": 10.9,
-      "change24h": 10,
+      "change1h": 12.9,
+      "change24h": 10.8,
       "updates": [
+        {
+          "ts": 1797947100,
+          "playing": 2929,
+          "before": 2519,
+          "after": 3109,
+          "pct": 23.4
+        },
         {
           "ts": 1797901200,
           "playing": 2212,
@@ -179,13 +186,6 @@
           "playing": 2312,
           "before": null,
           "after": null,
-          "pct": null
-        },
-        {
-          "ts": 1797737400,
-          "playing": 1659,
-          "before": null,
-          "after": 1563,
           "pct": null
         }
       ]
@@ -298,27 +298,6 @@
       "updated": "2026-11-20T16:48:44.754Z"
     },
     {
-      "id": 2116640503,
-      "productId": 3743302484,
-      "name": "Eurofighter Typhoon",
-      "isForSale": true,
-      "price": 400,
-      "userBasePriceInRobux": 400,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 665836232,
-        "name": "AervionX",
-        "deprecatedId": 8768978935
-      },
-      "displayName": "Eurofighter Typhoon",
-      "displayDescription": "Unlocks the Eurofighter Typhoon.",
-      "displayIconImageAssetId": 128043143410514,
-      "created": "2026-12-11T17:49:13.852Z",
-      "updated": "2026-12-11T17:49:39.726Z"
-    },
-    {
       "id": 2128818430,
       "productId": 3747357342,
       "name": "A-10C",
@@ -359,6 +338,27 @@
       "displayIconImageAssetId": 85357274526617,
       "created": "2026-12-17T23:21:26.153Z",
       "updated": "2026-12-17T23:21:46.711Z"
+    },
+    {
+      "id": 2116640503,
+      "productId": 3743302484,
+      "name": "Eurofighter Typhoon",
+      "isForSale": true,
+      "price": 400,
+      "userBasePriceInRobux": 400,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 665836232,
+        "name": "AervionX",
+        "deprecatedId": 8768978935
+      },
+      "displayName": "Eurofighter Typhoon",
+      "displayDescription": "Unlocks the Eurofighter Typhoon.",
+      "displayIconImageAssetId": 128043143410514,
+      "created": "2026-12-11T17:49:13.852Z",
+      "updated": "2026-12-11T17:49:39.726Z"
     },
     {
       "id": 2072758486,
@@ -424,27 +424,6 @@
       "updated": "2026-12-17T23:21:56.091Z"
     },
     {
-      "id": 2129508447,
-      "productId": 3747357366,
-      "name": "F-14D",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 665836232,
-        "name": "AervionX",
-        "deprecatedId": 8768978935
-      },
-      "displayName": "F-14D",
-      "displayDescription": "Unlocks the F-14D Super Tomcat.",
-      "displayIconImageAssetId": 120126026443962,
-      "created": "2026-12-17T23:21:37.344Z",
-      "updated": "2026-12-17T23:21:37.344Z"
-    },
-    {
       "id": 2089679518,
       "productId": 3732446711,
       "name": "2x Cash & XP",
@@ -464,6 +443,27 @@
       "displayIconImageAssetId": 134784214830085,
       "created": "2026-11-16T19:41:23.777Z",
       "updated": "2026-12-19T22:41:20.406Z"
+    },
+    {
+      "id": 2129508447,
+      "productId": 3747357366,
+      "name": "F-14D",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 665836232,
+        "name": "AervionX",
+        "deprecatedId": 8768978935
+      },
+      "displayName": "F-14D",
+      "displayDescription": "Unlocks the F-14D Super Tomcat.",
+      "displayIconImageAssetId": 120126026443962,
+      "created": "2026-12-17T23:21:37.344Z",
+      "updated": "2026-12-17T23:21:37.344Z"
     },
     {
       "id": 2067014064,
@@ -487,27 +487,6 @@
       "updated": "2026-12-17T23:21:57.688Z"
     },
     {
-      "id": 2121180016,
-      "productId": 3745055587,
-      "name": "J-10C",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 665836232,
-        "name": "AervionX",
-        "deprecatedId": 8768978935
-      },
-      "displayName": "J-10C",
-      "displayDescription": "Unlocks the J-10C.",
-      "displayIconImageAssetId": 138868088362961,
-      "created": "2026-12-13T17:10:04.273Z",
-      "updated": "2026-12-17T23:22:00.859Z"
-    },
-    {
       "id": 2125333586,
       "productId": 3746772856,
       "name": "Canard Bundle",
@@ -529,12 +508,12 @@
       "updated": "2026-12-17T23:22:02.462Z"
     },
     {
-      "id": 2074616639,
-      "productId": 3728851831,
-      "name": "C-17A",
+      "id": 2121180016,
+      "productId": 3745055587,
+      "name": "J-10C",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 349,
+      "userBasePriceInRobux": 349,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -543,11 +522,11 @@
         "name": "AervionX",
         "deprecatedId": 8768978935
       },
-      "displayName": "C-17A",
-      "displayDescription": "Unlocks the C-17A!",
-      "displayIconImageAssetId": 87269575062838,
-      "created": "2026-11-06T12:50:13.049Z",
-      "updated": "2026-12-17T23:21:59.242Z"
+      "displayName": "J-10C",
+      "displayDescription": "Unlocks the J-10C.",
+      "displayIconImageAssetId": 138868088362961,
+      "created": "2026-12-13T17:10:04.273Z",
+      "updated": "2026-12-17T23:22:00.859Z"
     },
     {
       "id": 2118404641,
@@ -569,6 +548,27 @@
       "displayIconImageAssetId": 119851397121318,
       "created": "2026-12-11T17:48:17.39Z",
       "updated": "2026-12-17T23:21:54.542Z"
+    },
+    {
+      "id": 2074616639,
+      "productId": 3728851831,
+      "name": "C-17A",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 665836232,
+        "name": "AervionX",
+        "deprecatedId": 8768978935
+      },
+      "displayName": "C-17A",
+      "displayDescription": "Unlocks the C-17A!",
+      "displayIconImageAssetId": 87269575062838,
+      "created": "2026-11-06T12:50:13.049Z",
+      "updated": "2026-12-17T23:21:59.242Z"
     },
     {
       "id": 2058000865,
@@ -634,27 +634,6 @@
       "updated": "2026-12-17T23:22:03.939Z"
     },
     {
-      "id": 2129688425,
-      "productId": 3747357384,
-      "name": "Harrier T.10",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 665836232,
-        "name": "AervionX",
-        "deprecatedId": 8768978935
-      },
-      "displayName": "Harrier T.10",
-      "displayDescription": "Unlocks the Harrier T.10.",
-      "displayIconImageAssetId": 140603156824498,
-      "created": "2026-12-17T23:21:39.881Z",
-      "updated": "2026-12-17T23:21:39.881Z"
-    },
-    {
       "id": 1812917598,
       "productId": 3580881160,
       "name": "FreeCam Addon",
@@ -674,6 +653,27 @@
       "displayIconImageAssetId": 105078787240980,
       "created": "2026-04-24T18:44:07.345Z",
       "updated": "2026-11-04T16:08:17.621Z"
+    },
+    {
+      "id": 2129688425,
+      "productId": 3747357384,
+      "name": "Harrier T.10",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 665836232,
+        "name": "AervionX",
+        "deprecatedId": 8768978935
+      },
+      "displayName": "Harrier T.10",
+      "displayDescription": "Unlocks the Harrier T.10.",
+      "displayIconImageAssetId": 140603156824498,
+      "created": "2026-12-17T23:21:39.881Z",
+      "updated": "2026-12-17T23:21:39.881Z"
     }
   ],
   "errors": [],
@@ -785,27 +785,6 @@
         "updated": "2026-11-20T16:48:44.754Z"
       },
       {
-        "id": 2116640503,
-        "productId": 3743302484,
-        "name": "Eurofighter Typhoon",
-        "isForSale": true,
-        "price": 400,
-        "userBasePriceInRobux": 400,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 665836232,
-          "name": "AervionX",
-          "deprecatedId": 8768978935
-        },
-        "displayName": "Eurofighter Typhoon",
-        "displayDescription": "Unlocks the Eurofighter Typhoon.",
-        "displayIconImageAssetId": 128043143410514,
-        "created": "2026-12-11T17:49:13.852Z",
-        "updated": "2026-12-11T17:49:39.726Z"
-      },
-      {
         "id": 2128818430,
         "productId": 3747357342,
         "name": "A-10C",
@@ -846,6 +825,27 @@
         "displayIconImageAssetId": 85357274526617,
         "created": "2026-12-17T23:21:26.153Z",
         "updated": "2026-12-17T23:21:46.711Z"
+      },
+      {
+        "id": 2116640503,
+        "productId": 3743302484,
+        "name": "Eurofighter Typhoon",
+        "isForSale": true,
+        "price": 400,
+        "userBasePriceInRobux": 400,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 665836232,
+          "name": "AervionX",
+          "deprecatedId": 8768978935
+        },
+        "displayName": "Eurofighter Typhoon",
+        "displayDescription": "Unlocks the Eurofighter Typhoon.",
+        "displayIconImageAssetId": 128043143410514,
+        "created": "2026-12-11T17:49:13.852Z",
+        "updated": "2026-12-11T17:49:39.726Z"
       },
       {
         "id": 2072758486,
@@ -911,27 +911,6 @@
         "updated": "2026-12-17T23:21:56.091Z"
       },
       {
-        "id": 2129508447,
-        "productId": 3747357366,
-        "name": "F-14D",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 665836232,
-          "name": "AervionX",
-          "deprecatedId": 8768978935
-        },
-        "displayName": "F-14D",
-        "displayDescription": "Unlocks the F-14D Super Tomcat.",
-        "displayIconImageAssetId": 120126026443962,
-        "created": "2026-12-17T23:21:37.344Z",
-        "updated": "2026-12-17T23:21:37.344Z"
-      },
-      {
         "id": 2089679518,
         "productId": 3732446711,
         "name": "2x Cash & XP",
@@ -951,6 +930,27 @@
         "displayIconImageAssetId": 134784214830085,
         "created": "2026-11-16T19:41:23.777Z",
         "updated": "2026-12-19T22:41:20.406Z"
+      },
+      {
+        "id": 2129508447,
+        "productId": 3747357366,
+        "name": "F-14D",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 665836232,
+          "name": "AervionX",
+          "deprecatedId": 8768978935
+        },
+        "displayName": "F-14D",
+        "displayDescription": "Unlocks the F-14D Super Tomcat.",
+        "displayIconImageAssetId": 120126026443962,
+        "created": "2026-12-17T23:21:37.344Z",
+        "updated": "2026-12-17T23:21:37.344Z"
       },
       {
         "id": 2067014064,
@@ -974,27 +974,6 @@
         "updated": "2026-12-17T23:21:57.688Z"
       },
       {
-        "id": 2121180016,
-        "productId": 3745055587,
-        "name": "J-10C",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 665836232,
-          "name": "AervionX",
-          "deprecatedId": 8768978935
-        },
-        "displayName": "J-10C",
-        "displayDescription": "Unlocks the J-10C.",
-        "displayIconImageAssetId": 138868088362961,
-        "created": "2026-12-13T17:10:04.273Z",
-        "updated": "2026-12-17T23:22:00.859Z"
-      },
-      {
         "id": 2125333586,
         "productId": 3746772856,
         "name": "Canard Bundle",
@@ -1016,12 +995,12 @@
         "updated": "2026-12-17T23:22:02.462Z"
       },
       {
-        "id": 2074616639,
-        "productId": 3728851831,
-        "name": "C-17A",
+        "id": 2121180016,
+        "productId": 3745055587,
+        "name": "J-10C",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 349,
+        "userBasePriceInRobux": 349,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1030,11 +1009,11 @@
           "name": "AervionX",
           "deprecatedId": 8768978935
         },
-        "displayName": "C-17A",
-        "displayDescription": "Unlocks the C-17A!",
-        "displayIconImageAssetId": 87269575062838,
-        "created": "2026-11-06T12:50:13.049Z",
-        "updated": "2026-12-17T23:21:59.242Z"
+        "displayName": "J-10C",
+        "displayDescription": "Unlocks the J-10C.",
+        "displayIconImageAssetId": 138868088362961,
+        "created": "2026-12-13T17:10:04.273Z",
+        "updated": "2026-12-17T23:22:00.859Z"
       },
       {
         "id": 2118404641,
@@ -1056,6 +1035,27 @@
         "displayIconImageAssetId": 119851397121318,
         "created": "2026-12-11T17:48:17.39Z",
         "updated": "2026-12-17T23:21:54.542Z"
+      },
+      {
+        "id": 2074616639,
+        "productId": 3728851831,
+        "name": "C-17A",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 665836232,
+          "name": "AervionX",
+          "deprecatedId": 8768978935
+        },
+        "displayName": "C-17A",
+        "displayDescription": "Unlocks the C-17A!",
+        "displayIconImageAssetId": 87269575062838,
+        "created": "2026-11-06T12:50:13.049Z",
+        "updated": "2026-12-17T23:21:59.242Z"
       },
       {
         "id": 2058000865,
@@ -1121,27 +1121,6 @@
         "updated": "2026-12-17T23:22:03.939Z"
       },
       {
-        "id": 2129688425,
-        "productId": 3747357384,
-        "name": "Harrier T.10",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 665836232,
-          "name": "AervionX",
-          "deprecatedId": 8768978935
-        },
-        "displayName": "Harrier T.10",
-        "displayDescription": "Unlocks the Harrier T.10.",
-        "displayIconImageAssetId": 140603156824498,
-        "created": "2026-12-17T23:21:39.881Z",
-        "updated": "2026-12-17T23:21:39.881Z"
-      },
-      {
         "id": 1812917598,
         "productId": 3580881160,
         "name": "FreeCam Addon",
@@ -1161,6 +1140,27 @@
         "displayIconImageAssetId": 105078787240980,
         "created": "2026-04-24T18:44:07.345Z",
         "updated": "2026-11-04T16:08:17.621Z"
+      },
+      {
+        "id": 2129688425,
+        "productId": 3747357384,
+        "name": "Harrier T.10",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 665836232,
+          "name": "AervionX",
+          "deprecatedId": 8768978935
+        },
+        "displayName": "Harrier T.10",
+        "displayDescription": "Unlocks the Harrier T.10.",
+        "displayIconImageAssetId": 140603156824498,
+        "created": "2026-12-17T23:21:39.881Z",
+        "updated": "2026-12-17T23:21:39.881Z"
       }
     ],
     "nextPageToken": ""

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775233577,
-  "checked_at": "2026-12-22T13:32:25Z",
+  "checked_at": "2026-12-22T15:14:09Z",
   "chart_entry": {
     "universe_id": 10775233577,
     "name": "Grow Wings!",
-    "playing": 17553,
+    "playing": 17814,
     "root_place_id": 135213262003668,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 8,
       "created": "2026-11-07T22:03:09.51Z",
       "updated": "2026-12-22T07:46:51.196Z",
-      "playing": 18074,
-      "visits": 39275322,
-      "favorites": 1426519,
-      "likes": 160529,
-      "dislikes": 6188,
+      "playing": 17615,
+      "visits": 39372929,
+      "favorites": 1428846,
+      "likes": 160741,
+      "dislikes": 6193,
       "likeRatio": 96.3,
       "peak": 78857,
       "peakAt": 1797096600,
@@ -44,7 +44,7 @@
         "lowUsd": 102196,
         "highUsd": 272524,
         "monthlyRobux": 44822955,
-        "avgPlaying": 15402,
+        "avgPlaying": 15238,
         "basis": "Top Earning chart",
         "earningRank": 80,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        21590,
-        21355,
-        21050,
         20289,
         19691,
         18734,
@@ -110,11 +107,14 @@
         16229,
         16525,
         17226,
-        17832
+        17832,
+        17972,
+        18145,
+        17963
       ],
       "url": "https://www.roblox.com/games/135213262003668",
-      "change1h": 9.4,
-      "change24h": -14.9,
+      "change1h": -3.9,
+      "change24h": -14.7,
       "updates": [
         {
           "ts": 1797921900,
@@ -212,27 +212,6 @@
       "updated": "2026-12-13T12:16:35.289Z"
     },
     {
-      "id": 2088261736,
-      "productId": 3731578195,
-      "name": "Lucky Wings",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 887447000,
-        "name": "Scute Studios",
-        "deprecatedId": 9059711136
-      },
-      "displayName": "Lucky Wings",
-      "displayDescription": "+50% mutation chance on your catches.",
-      "displayIconImageAssetId": 81555642501086,
-      "created": "2026-11-15T03:03:28.903Z",
-      "updated": "2026-12-15T12:54:19.245Z"
-    },
-    {
       "id": 2088609776,
       "productId": 3731578065,
       "name": "2x Cash",
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 70843771463061,
       "created": "2026-11-15T03:03:10.122Z",
       "updated": "2026-12-15T12:54:20.076Z"
+    },
+    {
+      "id": 2088261736,
+      "productId": 3731578195,
+      "name": "Lucky Wings",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 887447000,
+        "name": "Scute Studios",
+        "deprecatedId": 9059711136
+      },
+      "displayName": "Lucky Wings",
+      "displayDescription": "+50% mutation chance on your catches.",
+      "displayIconImageAssetId": 81555642501086,
+      "created": "2026-11-15T03:03:28.903Z",
+      "updated": "2026-12-15T12:54:19.245Z"
     },
     {
       "id": 2089725723,
@@ -321,27 +321,6 @@
         "updated": "2026-12-13T12:16:35.289Z"
       },
       {
-        "id": 2088261736,
-        "productId": 3731578195,
-        "name": "Lucky Wings",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 887447000,
-          "name": "Scute Studios",
-          "deprecatedId": 9059711136
-        },
-        "displayName": "Lucky Wings",
-        "displayDescription": "+50% mutation chance on your catches.",
-        "displayIconImageAssetId": 81555642501086,
-        "created": "2026-11-15T03:03:28.903Z",
-        "updated": "2026-12-15T12:54:19.245Z"
-      },
-      {
         "id": 2088609776,
         "productId": 3731578065,
         "name": "2x Cash",
@@ -361,6 +340,27 @@
         "displayIconImageAssetId": 70843771463061,
         "created": "2026-11-15T03:03:10.122Z",
         "updated": "2026-12-15T12:54:20.076Z"
+      },
+      {
+        "id": 2088261736,
+        "productId": 3731578195,
+        "name": "Lucky Wings",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 887447000,
+          "name": "Scute Studios",
+          "deprecatedId": 9059711136
+        },
+        "displayName": "Lucky Wings",
+        "displayDescription": "+50% mutation chance on your catches.",
+        "displayIconImageAssetId": 81555642501086,
+        "created": "2026-11-15T03:03:28.903Z",
+        "updated": "2026-12-15T12:54:19.245Z"
       },
       {
         "id": 2089725723,

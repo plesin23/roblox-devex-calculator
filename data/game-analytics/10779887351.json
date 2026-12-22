@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779887351,
-  "checked_at": "2026-12-22T13:33:37Z",
+  "checked_at": "2026-12-22T15:15:33Z",
   "chart_entry": {
     "universe_id": 10779887351,
     "name": "[1-4 PLAYER] Do Not Swerve!",
-    "playing": 1854,
+    "playing": 2221,
     "root_place_id": 135369384333679,
     "creator": "",
     "visits": null,
@@ -30,44 +30,41 @@
       "maxPlayers": 12,
       "created": "2026-11-29T22:16:53.472Z",
       "updated": "2026-12-22T01:22:29.084Z",
-      "playing": 1929,
-      "visits": 2635626,
-      "favorites": 34202,
-      "likes": 759,
-      "dislikes": 526,
+      "playing": 2043,
+      "visits": 2660126,
+      "favorites": 34658,
+      "likes": 762,
+      "dislikes": 528,
       "likeRatio": 59.1,
       "peak": 3898,
       "peakAt": 1797882300,
       "trackedSince": 1797186600,
       "estRevenue": {
-        "monthlyUsd": 22689,
-        "lowUsd": 9075,
-        "highUsd": 56722,
-        "monthlyRobux": 5970719,
-        "avgPlaying": 2467,
+        "monthlyUsd": 22497,
+        "lowUsd": 8999,
+        "highUsd": 56244,
+        "monthlyRobux": 5920390,
+        "avgPlaying": 2446,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9075,
-            "robux": 2388288,
+            "usd": 8999,
+            "robux": 2368156,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 22689,
-            "robux": 5970719,
+            "usd": 22497,
+            "robux": 5920390,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 56722,
-            "robux": 14926799,
+            "usd": 56244,
+            "robux": 14800974,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        2279,
-        2457,
-        2537,
         2407,
         2599,
         2483,
@@ -112,11 +109,14 @@
         1263,
         1404,
         1613,
-        1915
+        1915,
+        2155,
+        2023,
+        2043
       ],
       "url": "https://www.roblox.com/games/135369384333679",
-      "change1h": 37.4,
-      "change24h": -5.4,
+      "change1h": -1.5,
+      "change24h": -17.3,
       "updates": [
         {
           "ts": 1797896700,
@@ -214,6 +214,69 @@
       "updated": "2026-12-18T12:46:27.471Z"
     },
     {
+      "id": 2127228814,
+      "productId": 3746898945,
+      "name": "Infinite Trolls",
+      "isForSale": true,
+      "price": 67,
+      "userBasePriceInRobux": 67,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 295243602,
+        "name": "Flatline Lab",
+        "deprecatedId": 12086597059
+      },
+      "displayName": "Infinite Trolls",
+      "displayDescription": "A free Troll All every round + the TROLL KING tag over your name and in chat.",
+      "displayIconImageAssetId": 78500020792744,
+      "created": "2026-12-16T21:05:44.807Z",
+      "updated": "2026-12-18T13:03:25.036Z"
+    },
+    {
+      "id": 2132354307,
+      "productId": 3747357906,
+      "name": "Everything Deal (Limited)",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 295243602,
+        "name": "Flatline Lab",
+        "deprecatedId": 12086597059
+      },
+      "displayName": "Everything Deal (Limited)",
+      "displayDescription": "Every game pass, VIP, 8 crates + a VIP Vault, 150,000 Cash and 10 Revives. Only until 1 January!",
+      "displayIconImageAssetId": 122630849959721,
+      "created": "2026-12-17T23:22:58.665Z",
+      "updated": "2026-12-21T13:57:13.663Z"
+    },
+    {
+      "id": 2126650668,
+      "productId": 3746724750,
+      "name": "Magnetic Tray",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 295243602,
+        "name": "Flatline Lab",
+        "deprecatedId": 12086597059
+      },
+      "displayName": "Magnetic Tray",
+      "displayDescription": "Tools never slide off when the ambulance swerves.",
+      "displayIconImageAssetId": 120018297484512,
+      "created": "2026-12-16T12:17:33.649Z",
+      "updated": "2026-12-18T12:46:27.471Z"
+    },
+    {
       "id": 2127242546,
       "productId": 3746724598,
       "name": "Golden Hands",
@@ -296,69 +359,6 @@
       "displayIconImageAssetId": 136502517519759,
       "created": "2026-12-20T16:23:52.276Z",
       "updated": "2026-12-22T01:13:21.871Z"
-    },
-    {
-      "id": 2132354307,
-      "productId": 3747357906,
-      "name": "Everything Deal (Limited)",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 295243602,
-        "name": "Flatline Lab",
-        "deprecatedId": 12086597059
-      },
-      "displayName": "Everything Deal (Limited)",
-      "displayDescription": "Every game pass, VIP, 8 crates + a VIP Vault, 150,000 Cash and 10 Revives. Only until 1 January!",
-      "displayIconImageAssetId": 122630849959721,
-      "created": "2026-12-17T23:22:58.665Z",
-      "updated": "2026-12-21T13:57:13.663Z"
-    },
-    {
-      "id": 2127228814,
-      "productId": 3746898945,
-      "name": "Infinite Trolls",
-      "isForSale": true,
-      "price": 67,
-      "userBasePriceInRobux": 67,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 295243602,
-        "name": "Flatline Lab",
-        "deprecatedId": 12086597059
-      },
-      "displayName": "Infinite Trolls",
-      "displayDescription": "A free Troll All every round + the TROLL KING tag over your name and in chat.",
-      "displayIconImageAssetId": 78500020792744,
-      "created": "2026-12-16T21:05:44.807Z",
-      "updated": "2026-12-18T13:03:25.036Z"
-    },
-    {
-      "id": 2126650668,
-      "productId": 3746724750,
-      "name": "Magnetic Tray",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 295243602,
-        "name": "Flatline Lab",
-        "deprecatedId": 12086597059
-      },
-      "displayName": "Magnetic Tray",
-      "displayDescription": "Tools never slide off when the ambulance swerves.",
-      "displayIconImageAssetId": 120018297484512,
-      "created": "2026-12-16T12:17:33.649Z",
-      "updated": "2026-12-18T12:46:27.471Z"
     },
     {
       "id": 2124016913,
@@ -659,6 +659,69 @@
         "updated": "2026-12-18T12:46:27.471Z"
       },
       {
+        "id": 2127228814,
+        "productId": 3746898945,
+        "name": "Infinite Trolls",
+        "isForSale": true,
+        "price": 67,
+        "userBasePriceInRobux": 67,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 295243602,
+          "name": "Flatline Lab",
+          "deprecatedId": 12086597059
+        },
+        "displayName": "Infinite Trolls",
+        "displayDescription": "A free Troll All every round + the TROLL KING tag over your name and in chat.",
+        "displayIconImageAssetId": 78500020792744,
+        "created": "2026-12-16T21:05:44.807Z",
+        "updated": "2026-12-18T13:03:25.036Z"
+      },
+      {
+        "id": 2132354307,
+        "productId": 3747357906,
+        "name": "Everything Deal (Limited)",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 295243602,
+          "name": "Flatline Lab",
+          "deprecatedId": 12086597059
+        },
+        "displayName": "Everything Deal (Limited)",
+        "displayDescription": "Every game pass, VIP, 8 crates + a VIP Vault, 150,000 Cash and 10 Revives. Only until 1 January!",
+        "displayIconImageAssetId": 122630849959721,
+        "created": "2026-12-17T23:22:58.665Z",
+        "updated": "2026-12-21T13:57:13.663Z"
+      },
+      {
+        "id": 2126650668,
+        "productId": 3746724750,
+        "name": "Magnetic Tray",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 295243602,
+          "name": "Flatline Lab",
+          "deprecatedId": 12086597059
+        },
+        "displayName": "Magnetic Tray",
+        "displayDescription": "Tools never slide off when the ambulance swerves.",
+        "displayIconImageAssetId": 120018297484512,
+        "created": "2026-12-16T12:17:33.649Z",
+        "updated": "2026-12-18T12:46:27.471Z"
+      },
+      {
         "id": 2127242546,
         "productId": 3746724598,
         "name": "Golden Hands",
@@ -741,69 +804,6 @@
         "displayIconImageAssetId": 136502517519759,
         "created": "2026-12-20T16:23:52.276Z",
         "updated": "2026-12-22T01:13:21.871Z"
-      },
-      {
-        "id": 2132354307,
-        "productId": 3747357906,
-        "name": "Everything Deal (Limited)",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 295243602,
-          "name": "Flatline Lab",
-          "deprecatedId": 12086597059
-        },
-        "displayName": "Everything Deal (Limited)",
-        "displayDescription": "Every game pass, VIP, 8 crates + a VIP Vault, 150,000 Cash and 10 Revives. Only until 1 January!",
-        "displayIconImageAssetId": 122630849959721,
-        "created": "2026-12-17T23:22:58.665Z",
-        "updated": "2026-12-21T13:57:13.663Z"
-      },
-      {
-        "id": 2127228814,
-        "productId": 3746898945,
-        "name": "Infinite Trolls",
-        "isForSale": true,
-        "price": 67,
-        "userBasePriceInRobux": 67,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 295243602,
-          "name": "Flatline Lab",
-          "deprecatedId": 12086597059
-        },
-        "displayName": "Infinite Trolls",
-        "displayDescription": "A free Troll All every round + the TROLL KING tag over your name and in chat.",
-        "displayIconImageAssetId": 78500020792744,
-        "created": "2026-12-16T21:05:44.807Z",
-        "updated": "2026-12-18T13:03:25.036Z"
-      },
-      {
-        "id": 2126650668,
-        "productId": 3746724750,
-        "name": "Magnetic Tray",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 295243602,
-          "name": "Flatline Lab",
-          "deprecatedId": 12086597059
-        },
-        "displayName": "Magnetic Tray",
-        "displayDescription": "Tools never slide off when the ambulance swerves.",
-        "displayIconImageAssetId": 120018297484512,
-        "created": "2026-12-16T12:17:33.649Z",
-        "updated": "2026-12-18T12:46:27.471Z"
       },
       {
         "id": 2124016913,

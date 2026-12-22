@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774753641,
-  "checked_at": "2026-12-22T13:32:33Z",
+  "checked_at": "2026-12-22T15:14:18Z",
   "chart_entry": {
     "universe_id": 10774753641,
     "name": "Silent Killer Simulator",
-    "playing": 7305,
+    "playing": 8377,
     "root_place_id": 120256203702735,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-40997defcab4e33ec7b67644e30c5333/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-05T03:24:38.555Z",
-      "updated": "2026-12-22T06:23:46.592Z",
-      "playing": 7473,
-      "visits": 44434773,
-      "favorites": 201560,
-      "likes": 41652,
-      "dislikes": 7817,
+      "updated": "2026-12-22T13:51:28.87Z",
+      "playing": 8461,
+      "visits": 44490511,
+      "favorites": 201719,
+      "likes": 41702,
+      "dislikes": 7823,
       "likeRatio": 84.2,
       "peak": 38110,
       "peakAt": 1796500800,
@@ -44,7 +44,7 @@
         "lowUsd": 29361,
         "highUsd": 78296,
         "monthlyRobux": 12877659,
-        "avgPlaying": 8561,
+        "avgPlaying": 8462,
         "basis": "Top Earning chart",
         "earningRank": 252,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        9563,
-        10057,
-        10626,
         10953,
         11311,
         11611,
@@ -110,12 +107,22 @@
         5791,
         6292,
         6858,
-        7353
+        7353,
+        7957,
+        8441,
+        8472
       ],
       "url": "https://www.roblox.com/games/120256203702735",
-      "change1h": 18.8,
-      "change24h": -15.3,
+      "change1h": 3.3,
+      "change24h": -22.2,
       "updates": [
+        {
+          "ts": 1797947100,
+          "playing": 7748,
+          "before": 6081,
+          "after": 8326,
+          "pct": 36.9
+        },
         {
           "ts": 1797917400,
           "playing": 6574,
@@ -178,13 +185,6 @@
           "before": 6769,
           "after": 6122,
           "pct": -9.6
-        },
-        {
-          "ts": 1797525900,
-          "playing": 13442,
-          "before": 11824,
-          "after": 13805,
-          "pct": 16.8
         }
       ]
     }
@@ -317,27 +317,6 @@
       "updated": "2026-11-23T15:12:12.19Z"
     },
     {
-      "id": 2092632318,
-      "productId": 3734705878,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "VIP",
-      "displayDescription": "A gold nametag, a gold name in chat, the VIP title, 1.5x cash, 1.5x XP and a free revive every run. Stacks with 2x Cash and 2x XP.",
-      "displayIconImageAssetId": 107097774211990,
-      "created": "2026-11-22T14:46:52.161Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2093616320,
       "productId": 3734788185,
       "name": "Attack Drone",
@@ -356,6 +335,27 @@
       "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
       "displayIconImageAssetId": 125726338840790,
       "created": "2026-11-22T18:02:57.885Z",
+      "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
+      "id": 2092632318,
+      "productId": 3734705878,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "VIP",
+      "displayDescription": "A gold nametag, a gold name in chat, the VIP title, 1.5x cash, 1.5x XP and a free revive every run. Stacks with 2x Cash and 2x XP.",
+      "displayIconImageAssetId": 107097774211990,
+      "created": "2026-11-22T14:46:52.161Z",
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
@@ -378,6 +378,27 @@
       "displayIconImageAssetId": 78652637284843,
       "created": "2026-11-22T18:03:40.903Z",
       "updated": "2026-11-25T22:48:11.089Z"
+    },
+    {
+      "id": 2092542574,
+      "productId": 3734788384,
+      "name": "Natural Disaster",
+      "isForSale": true,
+      "price": 1299,
+      "userBasePriceInRobux": 1299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Natural Disaster",
+      "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
+      "displayIconImageAssetId": 90205178145598,
+      "created": "2026-11-22T18:03:26.749Z",
+      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2091840360,
@@ -420,27 +441,6 @@
       "displayIconImageAssetId": 112234482600400,
       "created": "2026-11-27T16:49:55.448Z",
       "updated": "2026-11-27T17:22:21.804Z"
-    },
-    {
-      "id": 2092542574,
-      "productId": 3734788384,
-      "name": "Natural Disaster",
-      "isForSale": true,
-      "price": 1299,
-      "userBasePriceInRobux": 1299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Natural Disaster",
-      "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
-      "displayIconImageAssetId": 90205178145598,
-      "created": "2026-11-22T18:03:26.749Z",
-      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2094216381,
@@ -506,6 +506,27 @@
       "updated": "2026-11-27T17:21:03.75Z"
     },
     {
+      "id": 2097168234,
+      "productId": 3734787608,
+      "name": "Flamethrower",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Flamethrower",
+      "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
+      "displayIconImageAssetId": 98461002850229,
+      "created": "2026-11-22T18:01:36.834Z",
+      "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
       "id": 2098987406,
       "productId": 3737028230,
       "name": "Silent Drill",
@@ -545,27 +566,6 @@
       "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
       "displayIconImageAssetId": 86963748264453,
       "created": "2026-11-22T14:46:02.612Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
-      "id": 2097168234,
-      "productId": 3734787608,
-      "name": "Flamethrower",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Flamethrower",
-      "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
-      "displayIconImageAssetId": 98461002850229,
-      "created": "2026-11-22T18:01:36.834Z",
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
@@ -842,6 +842,27 @@
       "updated": "2026-11-27T17:23:46.083Z"
     },
     {
+      "id": 2098345444,
+      "productId": 3737028425,
+      "name": "M4A1",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "M4A1",
+      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+      "displayIconImageAssetId": 94681184805665,
+      "created": "2026-11-27T16:49:46.153Z",
+      "updated": "2026-11-27T17:22:03.87Z"
+    },
+    {
       "id": 2099035383,
       "productId": 3737029561,
       "name": "Bargainer",
@@ -882,27 +903,6 @@
       "displayIconImageAssetId": 100003073213883,
       "created": "2026-11-27T16:55:49.222Z",
       "updated": "2026-11-27T17:25:37.181Z"
-    },
-    {
-      "id": 2098345444,
-      "productId": 3737028425,
-      "name": "M4A1",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "M4A1",
-      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-      "displayIconImageAssetId": 94681184805665,
-      "created": "2026-11-27T16:49:46.153Z",
-      "updated": "2026-11-27T17:22:03.87Z"
     },
     {
       "id": 2102046623,
@@ -968,27 +968,6 @@
       "updated": "2026-11-27T17:24:08.418Z"
     },
     {
-      "id": 2098418195,
-      "productId": 3737600535,
-      "name": "M249 SAW",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "M249 SAW",
-      "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
-      "displayIconImageAssetId": 85025944139336,
-      "created": "2026-11-29T17:27:07.215Z",
-      "updated": "2026-11-29T17:28:44.069Z"
-    },
-    {
       "id": 2099251418,
       "productId": 3737029336,
       "name": "Nimble Fingers",
@@ -1008,6 +987,27 @@
       "displayIconImageAssetId": 75306289394115,
       "created": "2026-11-27T16:55:09.985Z",
       "updated": "2026-11-27T17:24:56.632Z"
+    },
+    {
+      "id": 2098418195,
+      "productId": 3737600535,
+      "name": "M249 SAW",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "M249 SAW",
+      "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
+      "displayIconImageAssetId": 85025944139336,
+      "created": "2026-11-29T17:27:07.215Z",
+      "updated": "2026-11-29T17:28:44.069Z"
     },
     {
       "id": 2101975417,
@@ -1136,27 +1136,6 @@
       "updated": "2026-11-27T17:24:00.983Z"
     },
     {
-      "id": 2096666396,
-      "productId": 3734797601,
-      "name": "Pencil Killer",
-      "isForSale": true,
-      "price": 444,
-      "userBasePriceInRobux": 444,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Pencil Killer",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-22T18:26:29.736Z",
-      "updated": "2026-11-25T22:41:07.594Z"
-    },
-    {
       "id": 2102220646,
       "productId": 3737029102,
       "name": "Quick Hands",
@@ -1176,6 +1155,27 @@
       "displayIconImageAssetId": 115260008816330,
       "created": "2026-11-27T16:53:42.734Z",
       "updated": "2026-11-27T17:23:53.41Z"
+    },
+    {
+      "id": 2096666396,
+      "productId": 3734797601,
+      "name": "Pencil Killer",
+      "isForSale": true,
+      "price": 444,
+      "userBasePriceInRobux": 444,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Pencil Killer",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-22T18:26:29.736Z",
+      "updated": "2026-11-25T22:41:07.594Z"
     },
     {
       "id": 2099215397,
@@ -1434,27 +1434,6 @@
         "updated": "2026-11-23T15:12:12.19Z"
       },
       {
-        "id": 2092632318,
-        "productId": 3734705878,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "VIP",
-        "displayDescription": "A gold nametag, a gold name in chat, the VIP title, 1.5x cash, 1.5x XP and a free revive every run. Stacks with 2x Cash and 2x XP.",
-        "displayIconImageAssetId": 107097774211990,
-        "created": "2026-11-22T14:46:52.161Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2093616320,
         "productId": 3734788185,
         "name": "Attack Drone",
@@ -1473,6 +1452,27 @@
         "displayDescription": "Fly a drone once every job. Recon marks everyone nearby through walls, plus a machine gun and two missiles.",
         "displayIconImageAssetId": 125726338840790,
         "created": "2026-11-22T18:02:57.885Z",
+        "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
+        "id": 2092632318,
+        "productId": 3734705878,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "VIP",
+        "displayDescription": "A gold nametag, a gold name in chat, the VIP title, 1.5x cash, 1.5x XP and a free revive every run. Stacks with 2x Cash and 2x XP.",
+        "displayIconImageAssetId": 107097774211990,
+        "created": "2026-11-22T14:46:52.161Z",
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
@@ -1495,6 +1495,27 @@
         "displayIconImageAssetId": 78652637284843,
         "created": "2026-11-22T18:03:40.903Z",
         "updated": "2026-11-25T22:48:11.089Z"
+      },
+      {
+        "id": 2092542574,
+        "productId": 3734788384,
+        "name": "Natural Disaster",
+        "isForSale": true,
+        "price": 1299,
+        "userBasePriceInRobux": 1299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Natural Disaster",
+        "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
+        "displayIconImageAssetId": 90205178145598,
+        "created": "2026-11-22T18:03:26.749Z",
+        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2091840360,
@@ -1537,27 +1558,6 @@
         "displayIconImageAssetId": 112234482600400,
         "created": "2026-11-27T16:49:55.448Z",
         "updated": "2026-11-27T17:22:21.804Z"
-      },
-      {
-        "id": 2092542574,
-        "productId": 3734788384,
-        "name": "Natural Disaster",
-        "isForSale": true,
-        "price": 1299,
-        "userBasePriceInRobux": 1299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Natural Disaster",
-        "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
-        "displayIconImageAssetId": 90205178145598,
-        "created": "2026-11-22T18:03:26.749Z",
-        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2094216381,
@@ -1623,6 +1623,27 @@
         "updated": "2026-11-27T17:21:03.75Z"
       },
       {
+        "id": 2097168234,
+        "productId": 3734787608,
+        "name": "Flamethrower",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Flamethrower",
+        "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
+        "displayIconImageAssetId": 98461002850229,
+        "created": "2026-11-22T18:01:36.834Z",
+        "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
         "id": 2098987406,
         "productId": 3737028230,
         "name": "Silent Drill",
@@ -1662,27 +1683,6 @@
         "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
         "displayIconImageAssetId": 86963748264453,
         "created": "2026-11-22T14:46:02.612Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
-        "id": 2097168234,
-        "productId": 3734787608,
-        "name": "Flamethrower",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Flamethrower",
-        "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
-        "displayIconImageAssetId": 98461002850229,
-        "created": "2026-11-22T18:01:36.834Z",
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
@@ -1959,6 +1959,27 @@
         "updated": "2026-11-27T17:23:46.083Z"
       },
       {
+        "id": 2098345444,
+        "productId": 3737028425,
+        "name": "M4A1",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "M4A1",
+        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+        "displayIconImageAssetId": 94681184805665,
+        "created": "2026-11-27T16:49:46.153Z",
+        "updated": "2026-11-27T17:22:03.87Z"
+      },
+      {
         "id": 2099035383,
         "productId": 3737029561,
         "name": "Bargainer",
@@ -1999,27 +2020,6 @@
         "displayIconImageAssetId": 100003073213883,
         "created": "2026-11-27T16:55:49.222Z",
         "updated": "2026-11-27T17:25:37.181Z"
-      },
-      {
-        "id": 2098345444,
-        "productId": 3737028425,
-        "name": "M4A1",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "M4A1",
-        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-        "displayIconImageAssetId": 94681184805665,
-        "created": "2026-11-27T16:49:46.153Z",
-        "updated": "2026-11-27T17:22:03.87Z"
       },
       {
         "id": 2102046623,
@@ -2085,27 +2085,6 @@
         "updated": "2026-11-27T17:24:08.418Z"
       },
       {
-        "id": 2098418195,
-        "productId": 3737600535,
-        "name": "M249 SAW",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "M249 SAW",
-        "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
-        "displayIconImageAssetId": 85025944139336,
-        "created": "2026-11-29T17:27:07.215Z",
-        "updated": "2026-11-29T17:28:44.069Z"
-      },
-      {
         "id": 2099251418,
         "productId": 3737029336,
         "name": "Nimble Fingers",
@@ -2125,6 +2104,27 @@
         "displayIconImageAssetId": 75306289394115,
         "created": "2026-11-27T16:55:09.985Z",
         "updated": "2026-11-27T17:24:56.632Z"
+      },
+      {
+        "id": 2098418195,
+        "productId": 3737600535,
+        "name": "M249 SAW",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "M249 SAW",
+        "displayDescription": "The M249 SAW, yours in every run at any level. A hundred rounds before you reload. Very loud.",
+        "displayIconImageAssetId": 85025944139336,
+        "created": "2026-11-29T17:27:07.215Z",
+        "updated": "2026-11-29T17:28:44.069Z"
       },
       {
         "id": 2101975417,
@@ -2253,27 +2253,6 @@
         "updated": "2026-11-27T17:24:00.983Z"
       },
       {
-        "id": 2096666396,
-        "productId": 3734797601,
-        "name": "Pencil Killer",
-        "isForSale": true,
-        "price": 444,
-        "userBasePriceInRobux": 444,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Pencil Killer",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-22T18:26:29.736Z",
-        "updated": "2026-11-25T22:41:07.594Z"
-      },
-      {
         "id": 2102220646,
         "productId": 3737029102,
         "name": "Quick Hands",
@@ -2293,6 +2272,27 @@
         "displayIconImageAssetId": 115260008816330,
         "created": "2026-11-27T16:53:42.734Z",
         "updated": "2026-11-27T17:23:53.41Z"
+      },
+      {
+        "id": 2096666396,
+        "productId": 3734797601,
+        "name": "Pencil Killer",
+        "isForSale": true,
+        "price": 444,
+        "userBasePriceInRobux": 444,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Pencil Killer",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-22T18:26:29.736Z",
+        "updated": "2026-11-25T22:41:07.594Z"
       },
       {
         "id": 2099215397,

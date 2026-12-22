@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10780203862,
-  "checked_at": "2026-12-22T13:33:05Z",
+  "checked_at": "2026-12-22T15:14:51Z",
   "chart_entry": {
     "universe_id": 10780203862,
     "name": "Funny Bunny[1-4]",
-    "playing": 6787,
+    "playing": 6720,
     "root_place_id": 92392444713742,
     "creator": "",
     "visits": null,
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0cb92ef0b892fa55d535a55db123df25/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-12-01T14:12:38.222Z",
-      "updated": "2026-12-22T08:39:00.115Z",
-      "playing": 6768,
-      "visits": 2913967,
-      "favorites": 42319,
-      "likes": 1103,
-      "dislikes": 317,
-      "likeRatio": 77.7,
+      "updated": "2026-12-22T14:41:24.931Z",
+      "playing": 6666,
+      "visits": 2995532,
+      "favorites": 43544,
+      "likes": 1132,
+      "dislikes": 326,
+      "likeRatio": 77.6,
       "peak": 9813,
       "peakAt": 1797858000,
       "trackedSince": 1797431400,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5529,
+        "avgPlaying": 5394,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        9434,
-        9605,
-        9375,
         8718,
         7948,
         7141,
@@ -112,12 +109,22 @@
         6086,
         6560,
         6934,
-        6834
+        6834,
+        6985,
+        7172,
+        6740
       ],
       "url": "https://www.roblox.com/games/92392444713742",
-      "change1h": 3.2,
-      "change24h": -30.7,
+      "change1h": -3.1,
+      "change24h": -23.8,
       "updates": [
+        {
+          "ts": 1797950700,
+          "playing": 6916,
+          "before": 6634,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797919200,
           "playing": 6644,
@@ -180,13 +187,6 @@
           "before": null,
           "after": 707,
           "pct": null
-        },
-        {
-          "ts": 1797692400,
-          "playing": 4172,
-          "before": 2213,
-          "after": 4216,
-          "pct": 90.5
         }
       ]
     }
@@ -212,6 +212,48 @@
       "displayIconImageAssetId": 80172737135081,
       "created": "2026-12-11T10:48:37.997Z",
       "updated": "2026-12-18T19:11:38.066Z"
+    },
+    {
+      "id": 2117774234,
+      "productId": 3743093393,
+      "name": "Воздушный шарик",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Воздушный шарик",
+      "displayDescription": "Шарик для высоких прыжков в Mega Bunny Bro.",
+      "displayIconImageAssetId": 97775937758211,
+      "created": "2026-12-11T10:48:49.623Z",
+      "updated": "2026-12-20T13:21:18.529Z"
+    },
+    {
+      "id": 2129272729,
+      "productId": 3747557450,
+      "name": "Sun and Moon",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Sun and Moon",
+      "displayDescription": "Unlock both the Sun and Moon bunny skins.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T13:05:16.894Z",
+      "updated": "2026-12-18T13:05:16.894Z"
     },
     {
       "id": 2117900539,
@@ -256,195 +298,6 @@
       "updated": "2026-12-18T15:40:54.137Z"
     },
     {
-      "id": 2130470706,
-      "productId": 3747557394,
-      "name": "Funny Bunny VIP",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Funny Bunny VIP",
-      "displayDescription": "King skin, Royal aura, gold display name, double weekly and playtime rewards. Includes 8 revives, 10 skips and 6 carrots once.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T13:05:04.2Z",
-      "updated": "2026-12-21T09:24:09.776Z"
-    },
-    {
-      "id": 2128793028,
-      "productId": 3748833435,
-      "name": "World 2 - Crystal Pass",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "World 2 - Crystal Pass",
-      "displayDescription": "Unlock World 2 permanently without finishing World 1. You can also unlock World 2 for free by completing World 1. Hard Mode is separate.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-20T15:11:52.343Z",
-      "updated": "2026-12-20T15:13:25.497Z"
-    },
-    {
-      "id": 2129942807,
-      "productId": 3747601466,
-      "name": "Checkpoint Flag",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Checkpoint Flag",
-      "displayDescription": "Place up to three shared checkpoints per run. Flag-assisted runs do not count toward records.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T15:28:33.06Z",
-      "updated": "2026-12-18T15:31:02.115Z"
-    },
-    {
-      "id": 2130350768,
-      "productId": 3747601273,
-      "name": "Heart Aura",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Heart Aura",
-      "displayDescription": "Unlocks the pink Heart Aura for your bunny.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T15:27:57.994Z",
-      "updated": "2026-12-18T19:17:06.149Z"
-    },
-    {
-      "id": 2132498600,
-      "productId": 3747601254,
-      "name": "Blue Flame Aura",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Blue Flame Aura",
-      "displayDescription": "Unlocks the Blue Flame Aura for your bunny.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T15:27:54.969Z",
-      "updated": "2026-12-18T15:30:56.723Z"
-    },
-    {
-      "id": 2132714584,
-      "productId": 3747601238,
-      "name": "Butterflies Aura",
-      "isForSale": true,
-      "price": 59,
-      "userBasePriceInRobux": 59,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Butterflies Aura",
-      "displayDescription": "Unlocks the Butterflies Aura for your bunny.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T15:27:52.134Z",
-      "updated": "2026-12-18T15:30:54.139Z"
-    },
-    {
-      "id": 2131598728,
-      "productId": 3747601197,
-      "name": "Electric Aura",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Electric Aura",
-      "displayDescription": "Unlocks the Electric Aura for your bunny.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T15:27:47.173Z",
-      "updated": "2026-12-18T15:30:51.529Z"
-    },
-    {
-      "id": 2130146748,
-      "productId": 3747557470,
-      "name": "Double Coins",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Double Coins",
-      "displayDescription": "Double coins earned from carrot deliveries after unlocking this pass.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T13:05:21.416Z",
-      "updated": "2026-12-18T13:05:21.416Z"
-    },
-    {
-      "id": 2129272729,
-      "productId": 3747557450,
-      "name": "Sun and Moon",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Sun and Moon",
-      "displayDescription": "Unlock both the Sun and Moon bunny skins.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T13:05:16.894Z",
-      "updated": "2026-12-18T13:05:16.894Z"
-    },
-    {
       "id": 2132816528,
       "productId": 3747557443,
       "name": "Unlimited Revives",
@@ -464,6 +317,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-18T13:05:14.237Z",
       "updated": "2026-12-18T15:12:27.275Z"
+    },
+    {
+      "id": 2130470706,
+      "productId": 3747557394,
+      "name": "Funny Bunny VIP",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Funny Bunny VIP",
+      "displayDescription": "King skin, Royal aura, gold display name, double weekly and playtime rewards. Includes 8 revives, 10 skips and 6 carrots once.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T13:05:04.2Z",
+      "updated": "2026-12-21T09:24:09.776Z"
     },
     {
       "id": 2118206610,
@@ -487,12 +361,12 @@
       "updated": "2026-12-18T15:40:51.144Z"
     },
     {
-      "id": 2117774234,
-      "productId": 3743093393,
-      "name": "Воздушный шарик",
+      "id": 2129942807,
+      "productId": 3747601466,
+      "name": "Checkpoint Flag",
       "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -501,11 +375,95 @@
         "name": "LuckyDayStudio",
         "deprecatedId": 12065059881
       },
-      "displayName": "Воздушный шарик",
-      "displayDescription": "Шарик для высоких прыжков в Mega Bunny Bro.",
-      "displayIconImageAssetId": 97775937758211,
-      "created": "2026-12-11T10:48:49.623Z",
-      "updated": "2026-12-20T13:21:18.529Z"
+      "displayName": "Checkpoint Flag",
+      "displayDescription": "Place up to three shared checkpoints per run. Flag-assisted runs do not count toward records.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T15:28:33.06Z",
+      "updated": "2026-12-18T15:31:02.115Z"
+    },
+    {
+      "id": 2132714584,
+      "productId": 3747601238,
+      "name": "Butterflies Aura",
+      "isForSale": true,
+      "price": 59,
+      "userBasePriceInRobux": 59,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Butterflies Aura",
+      "displayDescription": "Unlocks the Butterflies Aura for your bunny.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T15:27:52.134Z",
+      "updated": "2026-12-18T15:30:54.139Z"
+    },
+    {
+      "id": 2128793028,
+      "productId": 3748833435,
+      "name": "World 2 - Crystal Pass",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "World 2 - Crystal Pass",
+      "displayDescription": "Unlock World 2 permanently without finishing World 1. You can also unlock World 2 for free by completing World 1. Hard Mode is separate.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-20T15:11:52.343Z",
+      "updated": "2026-12-20T15:13:25.497Z"
+    },
+    {
+      "id": 2131598728,
+      "productId": 3747601197,
+      "name": "Electric Aura",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Electric Aura",
+      "displayDescription": "Unlocks the Electric Aura for your bunny.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T15:27:47.173Z",
+      "updated": "2026-12-18T15:30:51.529Z"
+    },
+    {
+      "id": 2132498600,
+      "productId": 3747601254,
+      "name": "Blue Flame Aura",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Blue Flame Aura",
+      "displayDescription": "Unlocks the Blue Flame Aura for your bunny.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T15:27:54.969Z",
+      "updated": "2026-12-18T15:30:56.723Z"
     },
     {
       "id": 2118434178,
@@ -527,6 +485,48 @@
       "displayIconImageAssetId": 122781045775778,
       "created": "2026-12-11T10:48:48.893Z",
       "updated": "2026-12-20T19:47:30.453Z"
+    },
+    {
+      "id": 2130350768,
+      "productId": 3747601273,
+      "name": "Heart Aura",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Heart Aura",
+      "displayDescription": "Unlocks the pink Heart Aura for your bunny.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T15:27:57.994Z",
+      "updated": "2026-12-18T19:17:06.149Z"
+    },
+    {
+      "id": 2130146748,
+      "productId": 3747557470,
+      "name": "Double Coins",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Double Coins",
+      "displayDescription": "Double coins earned from carrot deliveries after unlocking this pass.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T13:05:21.416Z",
+      "updated": "2026-12-18T13:05:21.416Z"
     },
     {
       "id": 2121809752,
@@ -575,6 +575,48 @@
         "updated": "2026-12-18T19:11:38.066Z"
       },
       {
+        "id": 2117774234,
+        "productId": 3743093393,
+        "name": "Воздушный шарик",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Воздушный шарик",
+        "displayDescription": "Шарик для высоких прыжков в Mega Bunny Bro.",
+        "displayIconImageAssetId": 97775937758211,
+        "created": "2026-12-11T10:48:49.623Z",
+        "updated": "2026-12-20T13:21:18.529Z"
+      },
+      {
+        "id": 2129272729,
+        "productId": 3747557450,
+        "name": "Sun and Moon",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Sun and Moon",
+        "displayDescription": "Unlock both the Sun and Moon bunny skins.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T13:05:16.894Z",
+        "updated": "2026-12-18T13:05:16.894Z"
+      },
+      {
         "id": 2117900539,
         "productId": 3743230813,
         "name": "Набор Galaxy",
@@ -617,195 +659,6 @@
         "updated": "2026-12-18T15:40:54.137Z"
       },
       {
-        "id": 2130470706,
-        "productId": 3747557394,
-        "name": "Funny Bunny VIP",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Funny Bunny VIP",
-        "displayDescription": "King skin, Royal aura, gold display name, double weekly and playtime rewards. Includes 8 revives, 10 skips and 6 carrots once.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T13:05:04.2Z",
-        "updated": "2026-12-21T09:24:09.776Z"
-      },
-      {
-        "id": 2128793028,
-        "productId": 3748833435,
-        "name": "World 2 - Crystal Pass",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "World 2 - Crystal Pass",
-        "displayDescription": "Unlock World 2 permanently without finishing World 1. You can also unlock World 2 for free by completing World 1. Hard Mode is separate.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-20T15:11:52.343Z",
-        "updated": "2026-12-20T15:13:25.497Z"
-      },
-      {
-        "id": 2129942807,
-        "productId": 3747601466,
-        "name": "Checkpoint Flag",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Checkpoint Flag",
-        "displayDescription": "Place up to three shared checkpoints per run. Flag-assisted runs do not count toward records.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T15:28:33.06Z",
-        "updated": "2026-12-18T15:31:02.115Z"
-      },
-      {
-        "id": 2130350768,
-        "productId": 3747601273,
-        "name": "Heart Aura",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Heart Aura",
-        "displayDescription": "Unlocks the pink Heart Aura for your bunny.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T15:27:57.994Z",
-        "updated": "2026-12-18T19:17:06.149Z"
-      },
-      {
-        "id": 2132498600,
-        "productId": 3747601254,
-        "name": "Blue Flame Aura",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Blue Flame Aura",
-        "displayDescription": "Unlocks the Blue Flame Aura for your bunny.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T15:27:54.969Z",
-        "updated": "2026-12-18T15:30:56.723Z"
-      },
-      {
-        "id": 2132714584,
-        "productId": 3747601238,
-        "name": "Butterflies Aura",
-        "isForSale": true,
-        "price": 59,
-        "userBasePriceInRobux": 59,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Butterflies Aura",
-        "displayDescription": "Unlocks the Butterflies Aura for your bunny.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T15:27:52.134Z",
-        "updated": "2026-12-18T15:30:54.139Z"
-      },
-      {
-        "id": 2131598728,
-        "productId": 3747601197,
-        "name": "Electric Aura",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Electric Aura",
-        "displayDescription": "Unlocks the Electric Aura for your bunny.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T15:27:47.173Z",
-        "updated": "2026-12-18T15:30:51.529Z"
-      },
-      {
-        "id": 2130146748,
-        "productId": 3747557470,
-        "name": "Double Coins",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Double Coins",
-        "displayDescription": "Double coins earned from carrot deliveries after unlocking this pass.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T13:05:21.416Z",
-        "updated": "2026-12-18T13:05:21.416Z"
-      },
-      {
-        "id": 2129272729,
-        "productId": 3747557450,
-        "name": "Sun and Moon",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Sun and Moon",
-        "displayDescription": "Unlock both the Sun and Moon bunny skins.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T13:05:16.894Z",
-        "updated": "2026-12-18T13:05:16.894Z"
-      },
-      {
         "id": 2132816528,
         "productId": 3747557443,
         "name": "Unlimited Revives",
@@ -825,6 +678,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-18T13:05:14.237Z",
         "updated": "2026-12-18T15:12:27.275Z"
+      },
+      {
+        "id": 2130470706,
+        "productId": 3747557394,
+        "name": "Funny Bunny VIP",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Funny Bunny VIP",
+        "displayDescription": "King skin, Royal aura, gold display name, double weekly and playtime rewards. Includes 8 revives, 10 skips and 6 carrots once.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T13:05:04.2Z",
+        "updated": "2026-12-21T09:24:09.776Z"
       },
       {
         "id": 2118206610,
@@ -848,12 +722,12 @@
         "updated": "2026-12-18T15:40:51.144Z"
       },
       {
-        "id": 2117774234,
-        "productId": 3743093393,
-        "name": "Воздушный шарик",
+        "id": 2129942807,
+        "productId": 3747601466,
+        "name": "Checkpoint Flag",
         "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -862,11 +736,95 @@
           "name": "LuckyDayStudio",
           "deprecatedId": 12065059881
         },
-        "displayName": "Воздушный шарик",
-        "displayDescription": "Шарик для высоких прыжков в Mega Bunny Bro.",
-        "displayIconImageAssetId": 97775937758211,
-        "created": "2026-12-11T10:48:49.623Z",
-        "updated": "2026-12-20T13:21:18.529Z"
+        "displayName": "Checkpoint Flag",
+        "displayDescription": "Place up to three shared checkpoints per run. Flag-assisted runs do not count toward records.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T15:28:33.06Z",
+        "updated": "2026-12-18T15:31:02.115Z"
+      },
+      {
+        "id": 2132714584,
+        "productId": 3747601238,
+        "name": "Butterflies Aura",
+        "isForSale": true,
+        "price": 59,
+        "userBasePriceInRobux": 59,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Butterflies Aura",
+        "displayDescription": "Unlocks the Butterflies Aura for your bunny.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T15:27:52.134Z",
+        "updated": "2026-12-18T15:30:54.139Z"
+      },
+      {
+        "id": 2128793028,
+        "productId": 3748833435,
+        "name": "World 2 - Crystal Pass",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "World 2 - Crystal Pass",
+        "displayDescription": "Unlock World 2 permanently without finishing World 1. You can also unlock World 2 for free by completing World 1. Hard Mode is separate.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-20T15:11:52.343Z",
+        "updated": "2026-12-20T15:13:25.497Z"
+      },
+      {
+        "id": 2131598728,
+        "productId": 3747601197,
+        "name": "Electric Aura",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Electric Aura",
+        "displayDescription": "Unlocks the Electric Aura for your bunny.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T15:27:47.173Z",
+        "updated": "2026-12-18T15:30:51.529Z"
+      },
+      {
+        "id": 2132498600,
+        "productId": 3747601254,
+        "name": "Blue Flame Aura",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Blue Flame Aura",
+        "displayDescription": "Unlocks the Blue Flame Aura for your bunny.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T15:27:54.969Z",
+        "updated": "2026-12-18T15:30:56.723Z"
       },
       {
         "id": 2118434178,
@@ -888,6 +846,48 @@
         "displayIconImageAssetId": 122781045775778,
         "created": "2026-12-11T10:48:48.893Z",
         "updated": "2026-12-20T19:47:30.453Z"
+      },
+      {
+        "id": 2130350768,
+        "productId": 3747601273,
+        "name": "Heart Aura",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Heart Aura",
+        "displayDescription": "Unlocks the pink Heart Aura for your bunny.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T15:27:57.994Z",
+        "updated": "2026-12-18T19:17:06.149Z"
+      },
+      {
+        "id": 2130146748,
+        "productId": 3747557470,
+        "name": "Double Coins",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Double Coins",
+        "displayDescription": "Double coins earned from carrot deliveries after unlocking this pass.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T13:05:21.416Z",
+        "updated": "2026-12-18T13:05:21.416Z"
       },
       {
         "id": 2121809752,

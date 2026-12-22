@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 9297902951,
-  "checked_at": "2026-12-22T13:32:26Z",
+  "checked_at": "2026-12-22T15:14:11Z",
   "chart_entry": {
     "universe_id": 9297902951,
     "name": "Mulberry County Horror [V.2. RELEASE]",
-    "playing": 6090,
+    "playing": 7584,
     "root_place_id": 104767169570582,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 100,
       "created": "2025-12-04T18:44:54.747Z",
       "updated": "2026-12-18T03:31:23.275Z",
-      "playing": 6084,
-      "visits": 37207254,
-      "favorites": 499287,
-      "likes": 183251,
-      "dislikes": 29956,
+      "playing": 7715,
+      "visits": 37240186,
+      "favorites": 499532,
+      "likes": 183331,
+      "dislikes": 29986,
       "likeRatio": 85.9,
       "peak": 17162,
       "peakAt": 1797652800,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 10095,
+        "avgPlaying": 10043,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        7034,
-        7587,
-        8330,
         8951,
         9376,
         9832,
@@ -112,11 +109,14 @@
         4243,
         4532,
         5108,
-        6090
+        6090,
+        6751,
+        7086,
+        7534
       ],
       "url": "https://www.roblox.com/games/104767169570582",
-      "change1h": 34.2,
-      "change24h": -1.2,
+      "change1h": 13.4,
+      "change24h": -12.2,
       "updates": [
         {
           "ts": 1797565500,
@@ -186,48 +186,6 @@
   },
   "passes": [
     {
-      "id": 1721974192,
-      "productId": 3541007611,
-      "name": "Ginormous Donation",
-      "isForSale": true,
-      "price": 20000,
-      "userBasePriceInRobux": 20000,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 973348875,
-        "name": "Jackool Studios",
-        "deprecatedId": 9305466481
-      },
-      "displayName": "Ginormous Donation",
-      "displayDescription": "",
-      "displayIconImageAssetId": 119499919569731,
-      "created": "2026-02-20T04:34:44.463Z",
-      "updated": "2026-08-10T13:20:43.406Z"
-    },
-    {
-      "id": 1655185863,
-      "productId": 3501414778,
-      "name": "Large Donation!",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 973348875,
-        "name": "Jackool Studios",
-        "deprecatedId": 9305466481
-      },
-      "displayName": "Large Donation!",
-      "displayDescription": "A large contribution to the game!",
-      "displayIconImageAssetId": 113431771352468,
-      "created": "2026-01-03T22:56:16.659Z",
-      "updated": "2026-08-10T07:26:44.025Z"
-    },
-    {
       "id": 1654612193,
       "productId": 3501413265,
       "name": "Small Donation!",
@@ -268,6 +226,27 @@
       "displayIconImageAssetId": 105168301568263,
       "created": "2026-01-03T22:55:42.527Z",
       "updated": "2026-08-10T07:29:11.843Z"
+    },
+    {
+      "id": 1655185863,
+      "productId": 3501414778,
+      "name": "Large Donation!",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 973348875,
+        "name": "Jackool Studios",
+        "deprecatedId": 9305466481
+      },
+      "displayName": "Large Donation!",
+      "displayDescription": "A large contribution to the game!",
+      "displayIconImageAssetId": 113431771352468,
+      "created": "2026-01-03T22:56:16.659Z",
+      "updated": "2026-08-10T07:26:44.025Z"
     },
     {
       "id": 1748376344,
@@ -312,6 +291,27 @@
       "updated": "2026-08-10T16:21:50.36Z"
     },
     {
+      "id": 1721974192,
+      "productId": 3541007611,
+      "name": "Ginormous Donation",
+      "isForSale": true,
+      "price": 20000,
+      "userBasePriceInRobux": 20000,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 973348875,
+        "name": "Jackool Studios",
+        "deprecatedId": 9305466481
+      },
+      "displayName": "Ginormous Donation",
+      "displayDescription": "",
+      "displayIconImageAssetId": 119499919569731,
+      "created": "2026-02-20T04:34:44.463Z",
+      "updated": "2026-08-10T13:20:43.406Z"
+    },
+    {
       "id": 1720805362,
       "productId": 3540657548,
       "name": "Extra Players",
@@ -336,48 +336,6 @@
   "errors": [],
   "passes_response": {
     "gamePasses": [
-      {
-        "id": 1721974192,
-        "productId": 3541007611,
-        "name": "Ginormous Donation",
-        "isForSale": true,
-        "price": 20000,
-        "userBasePriceInRobux": 20000,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 973348875,
-          "name": "Jackool Studios",
-          "deprecatedId": 9305466481
-        },
-        "displayName": "Ginormous Donation",
-        "displayDescription": "",
-        "displayIconImageAssetId": 119499919569731,
-        "created": "2026-02-20T04:34:44.463Z",
-        "updated": "2026-08-10T13:20:43.406Z"
-      },
-      {
-        "id": 1655185863,
-        "productId": 3501414778,
-        "name": "Large Donation!",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 973348875,
-          "name": "Jackool Studios",
-          "deprecatedId": 9305466481
-        },
-        "displayName": "Large Donation!",
-        "displayDescription": "A large contribution to the game!",
-        "displayIconImageAssetId": 113431771352468,
-        "created": "2026-01-03T22:56:16.659Z",
-        "updated": "2026-08-10T07:26:44.025Z"
-      },
       {
         "id": 1654612193,
         "productId": 3501413265,
@@ -421,6 +379,27 @@
         "updated": "2026-08-10T07:29:11.843Z"
       },
       {
+        "id": 1655185863,
+        "productId": 3501414778,
+        "name": "Large Donation!",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 973348875,
+          "name": "Jackool Studios",
+          "deprecatedId": 9305466481
+        },
+        "displayName": "Large Donation!",
+        "displayDescription": "A large contribution to the game!",
+        "displayIconImageAssetId": 113431771352468,
+        "created": "2026-01-03T22:56:16.659Z",
+        "updated": "2026-08-10T07:26:44.025Z"
+      },
+      {
         "id": 1748376344,
         "productId": 3556254009,
         "name": "Mega Donation",
@@ -461,6 +440,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-03-23T19:16:43.125Z",
         "updated": "2026-08-10T16:21:50.36Z"
+      },
+      {
+        "id": 1721974192,
+        "productId": 3541007611,
+        "name": "Ginormous Donation",
+        "isForSale": true,
+        "price": 20000,
+        "userBasePriceInRobux": 20000,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 973348875,
+          "name": "Jackool Studios",
+          "deprecatedId": 9305466481
+        },
+        "displayName": "Ginormous Donation",
+        "displayDescription": "",
+        "displayIconImageAssetId": 119499919569731,
+        "created": "2026-02-20T04:34:44.463Z",
+        "updated": "2026-08-10T13:20:43.406Z"
       },
       {
         "id": 1720805362,

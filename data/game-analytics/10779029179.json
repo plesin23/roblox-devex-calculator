@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779029179,
-  "checked_at": "2026-12-22T13:31:55Z",
+  "checked_at": "2026-12-22T15:13:41Z",
   "chart_entry": {
     "universe_id": 10779029179,
     "name": "Be a Cheater [FPS]",
-    "playing": 7864,
+    "playing": 8232,
     "root_place_id": 87138572800156,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 4,
       "created": "2026-11-25T17:14:52.797Z",
       "updated": "2026-12-22T03:55:05.571Z",
-      "playing": 7855,
-      "visits": 4405241,
-      "favorites": 238679,
-      "likes": 43776,
-      "dislikes": 1733,
+      "playing": 8294,
+      "visits": 4463212,
+      "favorites": 241577,
+      "likes": 44260,
+      "dislikes": 1745,
       "likeRatio": 96.2,
       "peak": 11480,
       "peakAt": 1797879600,
@@ -44,7 +44,7 @@
         "lowUsd": 32580,
         "highUsd": 86880,
         "monthlyRobux": 14289536,
-        "avgPlaying": 7438,
+        "avgPlaying": 7370,
         "basis": "Top Earning chart",
         "earningRank": 229,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        9225,
-        9404,
-        9587,
         9870,
         10176,
         10494,
@@ -110,11 +107,14 @@
         6891,
         7285,
         7638,
-        7855
+        7855,
+        7970,
+        8129,
+        8134
       ],
       "url": "https://www.roblox.com/games/87138572800156",
-      "change1h": 7.8,
-      "change24h": -9.6,
+      "change1h": 6.8,
+      "change24h": -14.9,
       "updates": [
         {
           "ts": 1797909300,
@@ -380,12 +380,12 @@
       "updated": "2026-12-07T21:23:07.05Z"
     },
     {
-      "id": 2108955004,
-      "productId": 3740994665,
-      "name": "Revolver",
+      "id": 2132639016,
+      "productId": 3748928862,
+      "name": "Mod Slot 2",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -394,11 +394,11 @@
         "name": "Kaboom Studios.",
         "deprecatedId": 10646486323
       },
-      "displayName": "Revolver",
-      "displayDescription": "A classic six-shooter for your Sidearm slot, yours for good. Heavy rounds that hit like a rifle.",
-      "displayIconImageAssetId": 112211602544700,
-      "created": "2026-12-07T03:06:54.737Z",
-      "updated": "2026-12-07T21:23:06.859Z"
+      "displayName": "Mod Slot 2",
+      "displayDescription": "Opens the 2nd Mod Chip slot on every gun, for good. Your best chip counts in full, the 2nd adds half its bonus. PvE only. Also opens free at 500 lifetime Keys.",
+      "displayIconImageAssetId": 132483573902715,
+      "created": "2026-12-20T18:33:06.303Z",
+      "updated": "2026-12-20T18:59:12.786Z"
     },
     {
       "id": 2132567024,
@@ -422,27 +422,6 @@
       "updated": "2026-12-20T18:59:13.294Z"
     },
     {
-      "id": 2132639016,
-      "productId": 3748928862,
-      "name": "Mod Slot 2",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1026301506,
-        "name": "Kaboom Studios.",
-        "deprecatedId": 10646486323
-      },
-      "displayName": "Mod Slot 2",
-      "displayDescription": "Opens the 2nd Mod Chip slot on every gun, for good. Your best chip counts in full, the 2nd adds half its bonus. PvE only. Also opens free at 500 lifetime Keys.",
-      "displayIconImageAssetId": 132483573902715,
-      "created": "2026-12-20T18:33:06.303Z",
-      "updated": "2026-12-20T18:59:12.786Z"
-    },
-    {
       "id": 2130623089,
       "productId": 3748928872,
       "name": "StatTrack All Skins",
@@ -462,6 +441,27 @@
       "displayIconImageAssetId": 71439275049002,
       "created": "2026-12-20T18:33:07.745Z",
       "updated": "2026-12-20T18:59:14.284Z"
+    },
+    {
+      "id": 2108955004,
+      "productId": 3740994665,
+      "name": "Revolver",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1026301506,
+        "name": "Kaboom Studios.",
+        "deprecatedId": 10646486323
+      },
+      "displayName": "Revolver",
+      "displayDescription": "A classic six-shooter for your Sidearm slot, yours for good. Heavy rounds that hit like a rifle.",
+      "displayIconImageAssetId": 112211602544700,
+      "created": "2026-12-07T03:06:54.737Z",
+      "updated": "2026-12-07T21:23:06.859Z"
     },
     {
       "id": 2130485343,
@@ -846,12 +846,12 @@
         "updated": "2026-12-07T21:23:07.05Z"
       },
       {
-        "id": 2108955004,
-        "productId": 3740994665,
-        "name": "Revolver",
+        "id": 2132639016,
+        "productId": 3748928862,
+        "name": "Mod Slot 2",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -860,11 +860,11 @@
           "name": "Kaboom Studios.",
           "deprecatedId": 10646486323
         },
-        "displayName": "Revolver",
-        "displayDescription": "A classic six-shooter for your Sidearm slot, yours for good. Heavy rounds that hit like a rifle.",
-        "displayIconImageAssetId": 112211602544700,
-        "created": "2026-12-07T03:06:54.737Z",
-        "updated": "2026-12-07T21:23:06.859Z"
+        "displayName": "Mod Slot 2",
+        "displayDescription": "Opens the 2nd Mod Chip slot on every gun, for good. Your best chip counts in full, the 2nd adds half its bonus. PvE only. Also opens free at 500 lifetime Keys.",
+        "displayIconImageAssetId": 132483573902715,
+        "created": "2026-12-20T18:33:06.303Z",
+        "updated": "2026-12-20T18:59:12.786Z"
       },
       {
         "id": 2132567024,
@@ -888,27 +888,6 @@
         "updated": "2026-12-20T18:59:13.294Z"
       },
       {
-        "id": 2132639016,
-        "productId": 3748928862,
-        "name": "Mod Slot 2",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1026301506,
-          "name": "Kaboom Studios.",
-          "deprecatedId": 10646486323
-        },
-        "displayName": "Mod Slot 2",
-        "displayDescription": "Opens the 2nd Mod Chip slot on every gun, for good. Your best chip counts in full, the 2nd adds half its bonus. PvE only. Also opens free at 500 lifetime Keys.",
-        "displayIconImageAssetId": 132483573902715,
-        "created": "2026-12-20T18:33:06.303Z",
-        "updated": "2026-12-20T18:59:12.786Z"
-      },
-      {
         "id": 2130623089,
         "productId": 3748928872,
         "name": "StatTrack All Skins",
@@ -928,6 +907,27 @@
         "displayIconImageAssetId": 71439275049002,
         "created": "2026-12-20T18:33:07.745Z",
         "updated": "2026-12-20T18:59:14.284Z"
+      },
+      {
+        "id": 2108955004,
+        "productId": 3740994665,
+        "name": "Revolver",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1026301506,
+          "name": "Kaboom Studios.",
+          "deprecatedId": 10646486323
+        },
+        "displayName": "Revolver",
+        "displayDescription": "A classic six-shooter for your Sidearm slot, yours for good. Heavy rounds that hit like a rifle.",
+        "displayIconImageAssetId": 112211602544700,
+        "created": "2026-12-07T03:06:54.737Z",
+        "updated": "2026-12-07T21:23:06.859Z"
       },
       {
         "id": 2130485343,

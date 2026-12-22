@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774538332,
-  "checked_at": "2026-12-22T13:31:03Z",
+  "checked_at": "2026-12-22T15:12:47Z",
   "chart_entry": {
     "universe_id": 10774538332,
     "name": "Clean a Pool!💦",
-    "playing": 24817,
+    "playing": 25440,
     "root_place_id": 105806886567421,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 24,
       "created": "2026-11-03T17:39:14.883Z",
       "updated": "2026-12-22T09:49:42.447Z",
-      "playing": 24899,
-      "visits": 39521404,
-      "favorites": 1083424,
-      "likes": 19519,
-      "dislikes": 3540,
-      "likeRatio": 84.6,
+      "playing": 25403,
+      "visits": 39734552,
+      "favorites": 1088558,
+      "likes": 19614,
+      "dislikes": 3553,
+      "likeRatio": 84.7,
       "peak": 45609,
       "peakAt": 1797701400,
       "trackedSince": 1796589900,
@@ -44,7 +44,7 @@
         "lowUsd": 50866,
         "highUsd": 135643,
         "monthlyRobux": 22309782,
-        "avgPlaying": 26323,
+        "avgPlaying": 25916,
         "basis": "Top Earning chart",
         "earningRank": 152,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        31996,
-        32925,
-        34484,
         34788,
         35149,
         35595,
@@ -110,11 +107,14 @@
         21005,
         22246,
         23858,
-        24899
+        24899,
+        26010,
+        26307,
+        25883
       ],
       "url": "https://www.roblox.com/games/105806886567421",
-      "change1h": 11.9,
-      "change24h": -17.8,
+      "change1h": -1.3,
+      "change24h": -26,
       "updates": [
         {
           "ts": 1797933600,
@@ -380,6 +380,27 @@
       "updated": "2026-12-08T17:10:45.204Z"
     },
     {
+      "id": 2128892948,
+      "productId": 3748733169,
+      "name": "Ultimate Cleaner Bundle",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 469361514,
+        "name": "Mandem Gs",
+        "deprecatedId": 11286378043
+      },
+      "displayName": "Ultimate Cleaner Bundle",
+      "displayDescription": "Permanent access to Water Minigun, Pool Magnet, Pro Tools, 2x Emeralds, 2x Capacity, Rainbow Tools and Cleanup Effects. Existing perks do not stack. Tool availability varies by map.",
+      "displayIconImageAssetId": 139286814569759,
+      "created": "2026-12-20T11:02:36.576Z",
+      "updated": "2026-12-20T11:45:58.554Z"
+    },
+    {
       "id": 2092439146,
       "productId": 3734189720,
       "name": "Rainbow Tools",
@@ -420,27 +441,6 @@
       "displayIconImageAssetId": 129066359985666,
       "created": "2026-11-22T01:07:01.171Z",
       "updated": "2026-12-08T17:10:58.236Z"
-    },
-    {
-      "id": 2128892948,
-      "productId": 3748733169,
-      "name": "Ultimate Cleaner Bundle",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 469361514,
-        "name": "Mandem Gs",
-        "deprecatedId": 11286378043
-      },
-      "displayName": "Ultimate Cleaner Bundle",
-      "displayDescription": "Permanent access to Water Minigun, Pool Magnet, Pro Tools, 2x Emeralds, 2x Capacity, Rainbow Tools and Cleanup Effects. Existing perks do not stack. Tool availability varies by map.",
-      "displayIconImageAssetId": 139286814569759,
-      "created": "2026-12-20T11:02:36.576Z",
-      "updated": "2026-12-20T11:45:58.554Z"
     },
     {
       "id": 2092811474,
@@ -846,6 +846,27 @@
         "updated": "2026-12-08T17:10:45.204Z"
       },
       {
+        "id": 2128892948,
+        "productId": 3748733169,
+        "name": "Ultimate Cleaner Bundle",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 469361514,
+          "name": "Mandem Gs",
+          "deprecatedId": 11286378043
+        },
+        "displayName": "Ultimate Cleaner Bundle",
+        "displayDescription": "Permanent access to Water Minigun, Pool Magnet, Pro Tools, 2x Emeralds, 2x Capacity, Rainbow Tools and Cleanup Effects. Existing perks do not stack. Tool availability varies by map.",
+        "displayIconImageAssetId": 139286814569759,
+        "created": "2026-12-20T11:02:36.576Z",
+        "updated": "2026-12-20T11:45:58.554Z"
+      },
+      {
         "id": 2092439146,
         "productId": 3734189720,
         "name": "Rainbow Tools",
@@ -886,27 +907,6 @@
         "displayIconImageAssetId": 129066359985666,
         "created": "2026-11-22T01:07:01.171Z",
         "updated": "2026-12-08T17:10:58.236Z"
-      },
-      {
-        "id": 2128892948,
-        "productId": 3748733169,
-        "name": "Ultimate Cleaner Bundle",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 469361514,
-          "name": "Mandem Gs",
-          "deprecatedId": 11286378043
-        },
-        "displayName": "Ultimate Cleaner Bundle",
-        "displayDescription": "Permanent access to Water Minigun, Pool Magnet, Pro Tools, 2x Emeralds, 2x Capacity, Rainbow Tools and Cleanup Effects. Existing perks do not stack. Tool availability varies by map.",
-        "displayIconImageAssetId": 139286814569759,
-        "created": "2026-12-20T11:02:36.576Z",
-        "updated": "2026-12-20T11:45:58.554Z"
       },
       {
         "id": 2092811474,

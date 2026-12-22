@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10780711325,
-  "checked_at": "2026-12-22T13:32:05Z",
+  "checked_at": "2026-12-22T15:13:52Z",
   "chart_entry": {
     "universe_id": 10780711325,
     "name": "Bike Engine",
-    "playing": 16007,
+    "playing": 16372,
     "root_place_id": 127201779012941,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 8,
       "created": "2026-12-03T09:45:52.842Z",
       "updated": "2026-12-22T12:17:03.902Z",
-      "playing": 16203,
-      "visits": 43291290,
-      "favorites": 532488,
-      "likes": 71819,
-      "dislikes": 3426,
-      "likeRatio": 95.4,
+      "playing": 16213,
+      "visits": 43640678,
+      "favorites": 536933,
+      "likes": 73004,
+      "dislikes": 3445,
+      "likeRatio": 95.5,
       "peak": 25576,
       "peakAt": 1797382800,
       "trackedSince": 1796733000,
@@ -44,7 +44,7 @@
         "lowUsd": 41327,
         "highUsd": 110206,
         "monthlyRobux": 18126015,
-        "avgPlaying": 15917,
+        "avgPlaying": 15739,
         "basis": "Top Earning chart",
         "earningRank": 184,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        19190,
-        20098,
-        21151,
         21341,
         21517,
         22389,
@@ -110,18 +107,21 @@
         13485,
         14394,
         15187,
-        16180
+        16180,
+        16652,
+        16815,
+        16625
       ],
       "url": "https://www.roblox.com/games/127201779012941",
-      "change1h": 12.6,
-      "change24h": -12.1,
+      "change1h": -2,
+      "change24h": -23.7,
       "updates": [
         {
           "ts": 1797942600,
           "playing": 14394,
           "before": 11975,
-          "after": 15441,
-          "pct": 28.9
+          "after": 16173,
+          "pct": 35.1
         },
         {
           "ts": 1797904800,
@@ -422,27 +422,6 @@
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
-      "id": 2118422701,
-      "productId": 3743347998,
-      "name": "Vantex R7 Sol",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "Vantex R7 Sol",
-      "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-11T19:27:37.795Z",
-      "updated": "2026-12-16T08:50:17.046Z"
-    },
-    {
       "id": 2108864942,
       "productId": 3740639055,
       "name": "VIP",
@@ -461,6 +440,27 @@
       "displayDescription": "+20% Cash from everything, a VIP tag by your Cash and in chat, and a golden name.",
       "displayIconImageAssetId": 90815210010220,
       "created": "2026-12-06T13:03:38.734Z",
+      "updated": "2026-12-16T08:50:17.046Z"
+    },
+    {
+      "id": 2118422701,
+      "productId": 3743347998,
+      "name": "Vantex R7 Sol",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "Vantex R7 Sol",
+      "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-11T19:27:37.795Z",
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
@@ -569,27 +569,6 @@
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
-      "id": 2108665276,
-      "productId": 3739760657,
-      "name": "All Tools",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "All Tools",
-      "displayDescription": "Unlocks all 10 destruction tools straight away.",
-      "displayIconImageAssetId": 103609489506384,
-      "created": "2026-12-04T21:56:20.75Z",
-      "updated": "2026-12-16T08:50:17.046Z"
-    },
-    {
       "id": 2111237072,
       "productId": 3740640604,
       "name": "Tyre Smoke Colours",
@@ -608,6 +587,27 @@
       "displayDescription": "Pick the colour of your tyre smoke.",
       "displayIconImageAssetId": 117281495705606,
       "created": "2026-12-06T13:09:23.792Z",
+      "updated": "2026-12-16T08:50:17.046Z"
+    },
+    {
+      "id": 2108665276,
+      "productId": 3739760657,
+      "name": "All Tools",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "All Tools",
+      "displayDescription": "Unlocks all 10 destruction tools straight away.",
+      "displayIconImageAssetId": 103609489506384,
+      "created": "2026-12-04T21:56:20.75Z",
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
@@ -1014,27 +1014,6 @@
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
-        "id": 2118422701,
-        "productId": 3743347998,
-        "name": "Vantex R7 Sol",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "Vantex R7 Sol",
-        "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-11T19:27:37.795Z",
-        "updated": "2026-12-16T08:50:17.046Z"
-      },
-      {
         "id": 2108864942,
         "productId": 3740639055,
         "name": "VIP",
@@ -1053,6 +1032,27 @@
         "displayDescription": "+20% Cash from everything, a VIP tag by your Cash and in chat, and a golden name.",
         "displayIconImageAssetId": 90815210010220,
         "created": "2026-12-06T13:03:38.734Z",
+        "updated": "2026-12-16T08:50:17.046Z"
+      },
+      {
+        "id": 2118422701,
+        "productId": 3743347998,
+        "name": "Vantex R7 Sol",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "Vantex R7 Sol",
+        "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-11T19:27:37.795Z",
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
@@ -1161,27 +1161,6 @@
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
-        "id": 2108665276,
-        "productId": 3739760657,
-        "name": "All Tools",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "All Tools",
-        "displayDescription": "Unlocks all 10 destruction tools straight away.",
-        "displayIconImageAssetId": 103609489506384,
-        "created": "2026-12-04T21:56:20.75Z",
-        "updated": "2026-12-16T08:50:17.046Z"
-      },
-      {
         "id": 2111237072,
         "productId": 3740640604,
         "name": "Tyre Smoke Colours",
@@ -1200,6 +1179,27 @@
         "displayDescription": "Pick the colour of your tyre smoke.",
         "displayIconImageAssetId": 117281495705606,
         "created": "2026-12-06T13:09:23.792Z",
+        "updated": "2026-12-16T08:50:17.046Z"
+      },
+      {
+        "id": 2108665276,
+        "productId": 3739760657,
+        "name": "All Tools",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "All Tools",
+        "displayDescription": "Unlocks all 10 destruction tools straight away.",
+        "displayIconImageAssetId": 103609489506384,
+        "created": "2026-12-04T21:56:20.75Z",
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779094138,
-  "checked_at": "2026-12-22T13:33:23Z",
+  "checked_at": "2026-12-22T15:15:12Z",
   "chart_entry": {
     "universe_id": 10779094138,
     "name": "[VEHICLES] Ragdoll Restaurant",
-    "playing": 14920,
+    "playing": 14553,
     "root_place_id": 124397259633893,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 1,
       "created": "2026-11-26T01:10:01.688Z",
       "updated": "2026-12-21T01:42:45.374Z",
-      "playing": 14931,
-      "visits": 15040462,
-      "favorites": 66836,
-      "likes": 11442,
-      "dislikes": 2017,
+      "playing": 14360,
+      "visits": 15163641,
+      "favorites": 67145,
+      "likes": 11490,
+      "dislikes": 2027,
       "likeRatio": 85,
       "peak": 23605,
       "peakAt": 1797689700,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 10997,
+        "avgPlaying": 11056,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        13965,
-        13854,
-        14052,
         14074,
         14177,
         14035,
@@ -112,11 +109,14 @@
         13058,
         13585,
         14534,
-        14913
+        14913,
+        14988,
+        15070,
+        14569
       ],
       "url": "https://www.roblox.com/games/124397259633893",
-      "change1h": 9.9,
-      "change24h": 8,
+      "change1h": -3.7,
+      "change24h": 2.1,
       "updates": [
         {
           "ts": 1797817500,
@@ -193,12 +193,12 @@
   },
   "passes": [
     {
-      "id": 2101697517,
-      "productId": 3736427339,
-      "name": "Everything Pass",
+      "id": 2117647201,
+      "productId": 3742645333,
+      "name": "Plane",
       "isForSale": true,
-      "price": 1699,
-      "userBasePriceInRobux": 1699,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -207,11 +207,11 @@
         "name": "Splitting Point Studios",
         "deprecatedId": 828882717
       },
-      "displayName": "Everything Pass",
-      "displayDescription": "Every game pass, every OP power and every Robux weapon, now and in the future.",
-      "displayIconImageAssetId": 102400766741619,
-      "created": "2026-11-26T06:26:48.615Z",
-      "updated": "2026-12-17T03:09:33.708Z"
+      "displayName": "Plane",
+      "displayDescription": "Take off, fly over the town, land.",
+      "displayIconImageAssetId": 80502008568823,
+      "created": "2026-12-10T19:11:05.874Z",
+      "updated": "2026-12-19T06:28:52.026Z"
     },
     {
       "id": 2099016181,
@@ -235,12 +235,12 @@
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
-      "id": 2117647201,
-      "productId": 3742645333,
-      "name": "Plane",
+      "id": 2101697517,
+      "productId": 3736427339,
+      "name": "Everything Pass",
       "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
+      "price": 1699,
+      "userBasePriceInRobux": 1699,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -249,11 +249,11 @@
         "name": "Splitting Point Studios",
         "deprecatedId": 828882717
       },
-      "displayName": "Plane",
-      "displayDescription": "Take off, fly over the town, land.",
-      "displayIconImageAssetId": 80502008568823,
-      "created": "2026-12-10T19:11:05.874Z",
-      "updated": "2026-12-19T06:28:52.026Z"
+      "displayName": "Everything Pass",
+      "displayDescription": "Every game pass, every OP power and every Robux weapon, now and in the future.",
+      "displayIconImageAssetId": 102400766741619,
+      "created": "2026-11-26T06:26:48.615Z",
+      "updated": "2026-12-17T03:09:33.708Z"
     },
     {
       "id": 2118067242,
@@ -319,27 +319,6 @@
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
-      "id": 2109958821,
-      "productId": 3739059143,
-      "name": "Arsenal",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4491593,
-        "name": "Splitting Point Studios",
-        "deprecatedId": 828882717
-      },
-      "displayName": "Arsenal",
-      "displayDescription": "Every Robux weapon in the game, plus every new one we add.",
-      "displayIconImageAssetId": 104262333000073,
-      "created": "2026-12-03T13:23:05.003Z",
-      "updated": "2026-12-17T02:41:02.801Z"
-    },
-    {
       "id": 2129153460,
       "productId": 3747925083,
       "name": "Monster Truck",
@@ -359,6 +338,27 @@
       "displayIconImageAssetId": 138178089848763,
       "created": "2026-12-19T05:07:10.478Z",
       "updated": "2026-12-19T06:28:13.082Z"
+    },
+    {
+      "id": 2109958821,
+      "productId": 3739059143,
+      "name": "Arsenal",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4491593,
+        "name": "Splitting Point Studios",
+        "deprecatedId": 828882717
+      },
+      "displayName": "Arsenal",
+      "displayDescription": "Every Robux weapon in the game, plus every new one we add.",
+      "displayIconImageAssetId": 104262333000073,
+      "created": "2026-12-03T13:23:05.003Z",
+      "updated": "2026-12-17T02:41:02.801Z"
     },
     {
       "id": 2108367006,
@@ -466,27 +466,6 @@
       "updated": "2026-12-17T02:41:02.801Z"
     },
     {
-      "id": 2098626211,
-      "productId": 3736385778,
-      "name": "Flight & Speed",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4491593,
-        "name": "Splitting Point Studios",
-        "deprecatedId": 828882717
-      },
-      "displayName": "Flight & Speed",
-      "displayDescription": "Fly anywhere (G), 2x run speed and moon jump, forever.",
-      "displayIconImageAssetId": 135905331541005,
-      "created": "2026-11-26T04:35:49.976Z",
-      "updated": "2026-12-17T02:41:02.759Z"
-    },
-    {
       "id": 2108397126,
       "productId": 3740611439,
       "name": "Portal Gun",
@@ -506,6 +485,27 @@
       "displayIconImageAssetId": 108050828048215,
       "created": "2026-12-06T10:34:31.054Z",
       "updated": "2026-12-17T02:41:02.801Z"
+    },
+    {
+      "id": 2098626211,
+      "productId": 3736385778,
+      "name": "Flight & Speed",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4491593,
+        "name": "Splitting Point Studios",
+        "deprecatedId": 828882717
+      },
+      "displayName": "Flight & Speed",
+      "displayDescription": "Fly anywhere (G), 2x run speed and moon jump, forever.",
+      "displayIconImageAssetId": 135905331541005,
+      "created": "2026-11-26T04:35:49.976Z",
+      "updated": "2026-12-17T02:41:02.759Z"
     },
     {
       "id": 2111351014,
@@ -550,48 +550,6 @@
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
-      "id": 2109077164,
-      "productId": 3739059040,
-      "name": "One Punch",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4491593,
-        "name": "Splitting Point Studios",
-        "deprecatedId": 828882717
-      },
-      "displayName": "One Punch",
-      "displayDescription": "Every punch launches them flying. Hold a punch to blast a shockwave that ragdolls everyone around you.",
-      "displayIconImageAssetId": 112439534857527,
-      "created": "2026-12-03T13:22:44.867Z",
-      "updated": "2026-12-17T02:41:02.759Z"
-    },
-    {
-      "id": 2105274531,
-      "productId": 3739059133,
-      "name": "Dummy Studio",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4491593,
-        "name": "Splitting Point Studios",
-        "deprecatedId": 828882717
-      },
-      "displayName": "Dummy Studio",
-      "displayDescription": "Every dummy option: giant & tiny, gold / neon / glass / ice, confetti & glitter, death sounds, crown & halo. 10 preset slots and 40 dummies at once.",
-      "displayIconImageAssetId": 84242214935577,
-      "created": "2026-12-03T13:23:02.842Z",
-      "updated": "2026-12-17T02:41:02.801Z"
-    },
-    {
       "id": 2107943982,
       "productId": 3739058887,
       "name": "All Guns",
@@ -610,6 +568,27 @@
       "displayDescription": "Unlocks every gun and bow on the unlock track now, and every new one we add.",
       "displayIconImageAssetId": 88258193242054,
       "created": "2026-12-03T13:22:18.508Z",
+      "updated": "2026-12-17T02:41:02.759Z"
+    },
+    {
+      "id": 2109077164,
+      "productId": 3739059040,
+      "name": "One Punch",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4491593,
+        "name": "Splitting Point Studios",
+        "deprecatedId": 828882717
+      },
+      "displayName": "One Punch",
+      "displayDescription": "Every punch launches them flying. Hold a punch to blast a shockwave that ragdolls everyone around you.",
+      "displayIconImageAssetId": 112439534857527,
+      "created": "2026-12-03T13:22:44.867Z",
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
@@ -634,9 +613,9 @@
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
-      "id": 2108247047,
-      "productId": 3740611431,
-      "name": "Orbital Burger Strike",
+      "id": 2105274531,
+      "productId": 3739059133,
+      "name": "Dummy Studio",
       "isForSale": true,
       "price": 149,
       "userBasePriceInRobux": 149,
@@ -648,10 +627,10 @@
         "name": "Splitting Point Studios",
         "deprecatedId": 828882717
       },
-      "displayName": "Orbital Burger Strike",
-      "displayDescription": "Mark a spot. Two seconds later, a giant burger lands.",
-      "displayIconImageAssetId": 111572900827991,
-      "created": "2026-12-06T10:34:28.093Z",
+      "displayName": "Dummy Studio",
+      "displayDescription": "Every dummy option: giant & tiny, gold / neon / glass / ice, confetti & glitter, death sounds, crown & halo. 10 preset slots and 40 dummies at once.",
+      "displayIconImageAssetId": 84242214935577,
+      "created": "2026-12-03T13:23:02.842Z",
       "updated": "2026-12-17T02:41:02.801Z"
     },
     {
@@ -697,12 +676,12 @@
       "updated": "2026-12-17T02:41:02.801Z"
     },
     {
-      "id": 2108280043,
-      "productId": 3739059050,
-      "name": "Giant Mode",
+      "id": 2108247047,
+      "productId": 3740611431,
+      "name": "Orbital Burger Strike",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -711,10 +690,10 @@
         "name": "Splitting Point Studios",
         "deprecatedId": 828882717
       },
-      "displayName": "Giant Mode",
-      "displayDescription": "Grow 4x tall: stomp NPCs flat and grab from far away. Tiny Mode included.",
-      "displayIconImageAssetId": 111765541486152,
-      "created": "2026-12-03T13:22:45.832Z",
+      "displayName": "Orbital Burger Strike",
+      "displayDescription": "Mark a spot. Two seconds later, a giant burger lands.",
+      "displayIconImageAssetId": 111572900827991,
+      "created": "2026-12-06T10:34:28.093Z",
       "updated": "2026-12-17T02:41:02.801Z"
     },
     {
@@ -739,12 +718,12 @@
       "updated": "2026-12-17T02:41:02.801Z"
     },
     {
-      "id": 2098362199,
-      "productId": 3736385760,
-      "name": "Premium Props",
+      "id": 2108280043,
+      "productId": 3739059050,
+      "name": "Giant Mode",
       "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -753,11 +732,11 @@
         "name": "Splitting Point Studios",
         "deprecatedId": 828882717
       },
-      "displayName": "Premium Props",
-      "displayDescription": "Unlocks every premium prop in the spawn menu.",
-      "displayIconImageAssetId": 127297265870210,
-      "created": "2026-11-26T04:35:48.108Z",
-      "updated": "2026-12-17T02:41:02.759Z"
+      "displayName": "Giant Mode",
+      "displayDescription": "Grow 4x tall: stomp NPCs flat and grab from far away. Tiny Mode included.",
+      "displayIconImageAssetId": 111765541486152,
+      "created": "2026-12-03T13:22:45.832Z",
+      "updated": "2026-12-17T02:41:02.801Z"
     },
     {
       "id": 2100798082,
@@ -778,6 +757,27 @@
       "displayDescription": "Throw a gas cloud that knocks ragdolls over.",
       "displayIconImageAssetId": 85888859329493,
       "created": "2026-11-26T04:35:57.702Z",
+      "updated": "2026-12-17T02:41:02.759Z"
+    },
+    {
+      "id": 2098362199,
+      "productId": 3736385760,
+      "name": "Premium Props",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4491593,
+        "name": "Splitting Point Studios",
+        "deprecatedId": 828882717
+      },
+      "displayName": "Premium Props",
+      "displayDescription": "Unlocks every premium prop in the spawn menu.",
+      "displayIconImageAssetId": 127297265870210,
+      "created": "2026-11-26T04:35:48.108Z",
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
@@ -865,27 +865,6 @@
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
-      "id": 2100168233,
-      "productId": 3736385793,
-      "name": "Double Prop Limit",
-      "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4491593,
-        "name": "Splitting Point Studios",
-        "deprecatedId": 828882717
-      },
-      "displayName": "Double Prop Limit",
-      "displayDescription": "Spawn twice as many props at once.",
-      "displayIconImageAssetId": 123770847747356,
-      "created": "2026-11-26T04:35:51.941Z",
-      "updated": "2026-12-17T02:41:02.759Z"
-    },
-    {
       "id": 2100300245,
       "productId": 3736424723,
       "name": "Golden Tools",
@@ -904,6 +883,27 @@
       "displayDescription": "A shiny gold finish for every gun and the physics gun.",
       "displayIconImageAssetId": 131629549857917,
       "created": "2026-11-26T06:20:06.241Z",
+      "updated": "2026-12-17T02:41:02.759Z"
+    },
+    {
+      "id": 2100168233,
+      "productId": 3736385793,
+      "name": "Double Prop Limit",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4491593,
+        "name": "Splitting Point Studios",
+        "deprecatedId": 828882717
+      },
+      "displayName": "Double Prop Limit",
+      "displayDescription": "Spawn twice as many props at once.",
+      "displayIconImageAssetId": 123770847747356,
+      "created": "2026-11-26T04:35:51.941Z",
       "updated": "2026-12-17T02:41:02.759Z"
     },
     {
@@ -953,12 +953,12 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2101697517,
-        "productId": 3736427339,
-        "name": "Everything Pass",
+        "id": 2117647201,
+        "productId": 3742645333,
+        "name": "Plane",
         "isForSale": true,
-        "price": 1699,
-        "userBasePriceInRobux": 1699,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -967,11 +967,11 @@
           "name": "Splitting Point Studios",
           "deprecatedId": 828882717
         },
-        "displayName": "Everything Pass",
-        "displayDescription": "Every game pass, every OP power and every Robux weapon, now and in the future.",
-        "displayIconImageAssetId": 102400766741619,
-        "created": "2026-11-26T06:26:48.615Z",
-        "updated": "2026-12-17T03:09:33.708Z"
+        "displayName": "Plane",
+        "displayDescription": "Take off, fly over the town, land.",
+        "displayIconImageAssetId": 80502008568823,
+        "created": "2026-12-10T19:11:05.874Z",
+        "updated": "2026-12-19T06:28:52.026Z"
       },
       {
         "id": 2099016181,
@@ -995,12 +995,12 @@
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {
-        "id": 2117647201,
-        "productId": 3742645333,
-        "name": "Plane",
+        "id": 2101697517,
+        "productId": 3736427339,
+        "name": "Everything Pass",
         "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
+        "price": 1699,
+        "userBasePriceInRobux": 1699,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1009,11 +1009,11 @@
           "name": "Splitting Point Studios",
           "deprecatedId": 828882717
         },
-        "displayName": "Plane",
-        "displayDescription": "Take off, fly over the town, land.",
-        "displayIconImageAssetId": 80502008568823,
-        "created": "2026-12-10T19:11:05.874Z",
-        "updated": "2026-12-19T06:28:52.026Z"
+        "displayName": "Everything Pass",
+        "displayDescription": "Every game pass, every OP power and every Robux weapon, now and in the future.",
+        "displayIconImageAssetId": 102400766741619,
+        "created": "2026-11-26T06:26:48.615Z",
+        "updated": "2026-12-17T03:09:33.708Z"
       },
       {
         "id": 2118067242,
@@ -1079,27 +1079,6 @@
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {
-        "id": 2109958821,
-        "productId": 3739059143,
-        "name": "Arsenal",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4491593,
-          "name": "Splitting Point Studios",
-          "deprecatedId": 828882717
-        },
-        "displayName": "Arsenal",
-        "displayDescription": "Every Robux weapon in the game, plus every new one we add.",
-        "displayIconImageAssetId": 104262333000073,
-        "created": "2026-12-03T13:23:05.003Z",
-        "updated": "2026-12-17T02:41:02.801Z"
-      },
-      {
         "id": 2129153460,
         "productId": 3747925083,
         "name": "Monster Truck",
@@ -1119,6 +1098,27 @@
         "displayIconImageAssetId": 138178089848763,
         "created": "2026-12-19T05:07:10.478Z",
         "updated": "2026-12-19T06:28:13.082Z"
+      },
+      {
+        "id": 2109958821,
+        "productId": 3739059143,
+        "name": "Arsenal",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4491593,
+          "name": "Splitting Point Studios",
+          "deprecatedId": 828882717
+        },
+        "displayName": "Arsenal",
+        "displayDescription": "Every Robux weapon in the game, plus every new one we add.",
+        "displayIconImageAssetId": 104262333000073,
+        "created": "2026-12-03T13:23:05.003Z",
+        "updated": "2026-12-17T02:41:02.801Z"
       },
       {
         "id": 2108367006,
@@ -1226,27 +1226,6 @@
         "updated": "2026-12-17T02:41:02.801Z"
       },
       {
-        "id": 2098626211,
-        "productId": 3736385778,
-        "name": "Flight & Speed",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4491593,
-          "name": "Splitting Point Studios",
-          "deprecatedId": 828882717
-        },
-        "displayName": "Flight & Speed",
-        "displayDescription": "Fly anywhere (G), 2x run speed and moon jump, forever.",
-        "displayIconImageAssetId": 135905331541005,
-        "created": "2026-11-26T04:35:49.976Z",
-        "updated": "2026-12-17T02:41:02.759Z"
-      },
-      {
         "id": 2108397126,
         "productId": 3740611439,
         "name": "Portal Gun",
@@ -1266,6 +1245,27 @@
         "displayIconImageAssetId": 108050828048215,
         "created": "2026-12-06T10:34:31.054Z",
         "updated": "2026-12-17T02:41:02.801Z"
+      },
+      {
+        "id": 2098626211,
+        "productId": 3736385778,
+        "name": "Flight & Speed",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4491593,
+          "name": "Splitting Point Studios",
+          "deprecatedId": 828882717
+        },
+        "displayName": "Flight & Speed",
+        "displayDescription": "Fly anywhere (G), 2x run speed and moon jump, forever.",
+        "displayIconImageAssetId": 135905331541005,
+        "created": "2026-11-26T04:35:49.976Z",
+        "updated": "2026-12-17T02:41:02.759Z"
       },
       {
         "id": 2111351014,
@@ -1310,48 +1310,6 @@
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {
-        "id": 2109077164,
-        "productId": 3739059040,
-        "name": "One Punch",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4491593,
-          "name": "Splitting Point Studios",
-          "deprecatedId": 828882717
-        },
-        "displayName": "One Punch",
-        "displayDescription": "Every punch launches them flying. Hold a punch to blast a shockwave that ragdolls everyone around you.",
-        "displayIconImageAssetId": 112439534857527,
-        "created": "2026-12-03T13:22:44.867Z",
-        "updated": "2026-12-17T02:41:02.759Z"
-      },
-      {
-        "id": 2105274531,
-        "productId": 3739059133,
-        "name": "Dummy Studio",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4491593,
-          "name": "Splitting Point Studios",
-          "deprecatedId": 828882717
-        },
-        "displayName": "Dummy Studio",
-        "displayDescription": "Every dummy option: giant & tiny, gold / neon / glass / ice, confetti & glitter, death sounds, crown & halo. 10 preset slots and 40 dummies at once.",
-        "displayIconImageAssetId": 84242214935577,
-        "created": "2026-12-03T13:23:02.842Z",
-        "updated": "2026-12-17T02:41:02.801Z"
-      },
-      {
         "id": 2107943982,
         "productId": 3739058887,
         "name": "All Guns",
@@ -1370,6 +1328,27 @@
         "displayDescription": "Unlocks every gun and bow on the unlock track now, and every new one we add.",
         "displayIconImageAssetId": 88258193242054,
         "created": "2026-12-03T13:22:18.508Z",
+        "updated": "2026-12-17T02:41:02.759Z"
+      },
+      {
+        "id": 2109077164,
+        "productId": 3739059040,
+        "name": "One Punch",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4491593,
+          "name": "Splitting Point Studios",
+          "deprecatedId": 828882717
+        },
+        "displayName": "One Punch",
+        "displayDescription": "Every punch launches them flying. Hold a punch to blast a shockwave that ragdolls everyone around you.",
+        "displayIconImageAssetId": 112439534857527,
+        "created": "2026-12-03T13:22:44.867Z",
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {
@@ -1394,9 +1373,9 @@
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {
-        "id": 2108247047,
-        "productId": 3740611431,
-        "name": "Orbital Burger Strike",
+        "id": 2105274531,
+        "productId": 3739059133,
+        "name": "Dummy Studio",
         "isForSale": true,
         "price": 149,
         "userBasePriceInRobux": 149,
@@ -1408,10 +1387,10 @@
           "name": "Splitting Point Studios",
           "deprecatedId": 828882717
         },
-        "displayName": "Orbital Burger Strike",
-        "displayDescription": "Mark a spot. Two seconds later, a giant burger lands.",
-        "displayIconImageAssetId": 111572900827991,
-        "created": "2026-12-06T10:34:28.093Z",
+        "displayName": "Dummy Studio",
+        "displayDescription": "Every dummy option: giant & tiny, gold / neon / glass / ice, confetti & glitter, death sounds, crown & halo. 10 preset slots and 40 dummies at once.",
+        "displayIconImageAssetId": 84242214935577,
+        "created": "2026-12-03T13:23:02.842Z",
         "updated": "2026-12-17T02:41:02.801Z"
       },
       {
@@ -1457,12 +1436,12 @@
         "updated": "2026-12-17T02:41:02.801Z"
       },
       {
-        "id": 2108280043,
-        "productId": 3739059050,
-        "name": "Giant Mode",
+        "id": 2108247047,
+        "productId": 3740611431,
+        "name": "Orbital Burger Strike",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1471,10 +1450,10 @@
           "name": "Splitting Point Studios",
           "deprecatedId": 828882717
         },
-        "displayName": "Giant Mode",
-        "displayDescription": "Grow 4x tall: stomp NPCs flat and grab from far away. Tiny Mode included.",
-        "displayIconImageAssetId": 111765541486152,
-        "created": "2026-12-03T13:22:45.832Z",
+        "displayName": "Orbital Burger Strike",
+        "displayDescription": "Mark a spot. Two seconds later, a giant burger lands.",
+        "displayIconImageAssetId": 111572900827991,
+        "created": "2026-12-06T10:34:28.093Z",
         "updated": "2026-12-17T02:41:02.801Z"
       },
       {
@@ -1499,12 +1478,12 @@
         "updated": "2026-12-17T02:41:02.801Z"
       },
       {
-        "id": 2098362199,
-        "productId": 3736385760,
-        "name": "Premium Props",
+        "id": 2108280043,
+        "productId": 3739059050,
+        "name": "Giant Mode",
         "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1513,11 +1492,11 @@
           "name": "Splitting Point Studios",
           "deprecatedId": 828882717
         },
-        "displayName": "Premium Props",
-        "displayDescription": "Unlocks every premium prop in the spawn menu.",
-        "displayIconImageAssetId": 127297265870210,
-        "created": "2026-11-26T04:35:48.108Z",
-        "updated": "2026-12-17T02:41:02.759Z"
+        "displayName": "Giant Mode",
+        "displayDescription": "Grow 4x tall: stomp NPCs flat and grab from far away. Tiny Mode included.",
+        "displayIconImageAssetId": 111765541486152,
+        "created": "2026-12-03T13:22:45.832Z",
+        "updated": "2026-12-17T02:41:02.801Z"
       },
       {
         "id": 2100798082,
@@ -1538,6 +1517,27 @@
         "displayDescription": "Throw a gas cloud that knocks ragdolls over.",
         "displayIconImageAssetId": 85888859329493,
         "created": "2026-11-26T04:35:57.702Z",
+        "updated": "2026-12-17T02:41:02.759Z"
+      },
+      {
+        "id": 2098362199,
+        "productId": 3736385760,
+        "name": "Premium Props",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4491593,
+          "name": "Splitting Point Studios",
+          "deprecatedId": 828882717
+        },
+        "displayName": "Premium Props",
+        "displayDescription": "Unlocks every premium prop in the spawn menu.",
+        "displayIconImageAssetId": 127297265870210,
+        "created": "2026-11-26T04:35:48.108Z",
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {
@@ -1625,27 +1625,6 @@
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {
-        "id": 2100168233,
-        "productId": 3736385793,
-        "name": "Double Prop Limit",
-        "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4491593,
-          "name": "Splitting Point Studios",
-          "deprecatedId": 828882717
-        },
-        "displayName": "Double Prop Limit",
-        "displayDescription": "Spawn twice as many props at once.",
-        "displayIconImageAssetId": 123770847747356,
-        "created": "2026-11-26T04:35:51.941Z",
-        "updated": "2026-12-17T02:41:02.759Z"
-      },
-      {
         "id": 2100300245,
         "productId": 3736424723,
         "name": "Golden Tools",
@@ -1664,6 +1643,27 @@
         "displayDescription": "A shiny gold finish for every gun and the physics gun.",
         "displayIconImageAssetId": 131629549857917,
         "created": "2026-11-26T06:20:06.241Z",
+        "updated": "2026-12-17T02:41:02.759Z"
+      },
+      {
+        "id": 2100168233,
+        "productId": 3736385793,
+        "name": "Double Prop Limit",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4491593,
+          "name": "Splitting Point Studios",
+          "deprecatedId": 828882717
+        },
+        "displayName": "Double Prop Limit",
+        "displayDescription": "Spawn twice as many props at once.",
+        "displayIconImageAssetId": 123770847747356,
+        "created": "2026-11-26T04:35:51.941Z",
         "updated": "2026-12-17T02:41:02.759Z"
       },
       {

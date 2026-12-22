@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774617307,
-  "checked_at": "2026-12-22T13:30:41Z",
+  "checked_at": "2026-12-22T15:12:25Z",
   "chart_entry": {
     "universe_id": 10774617307,
     "name": "[🎄ENDLESS] Hideout",
-    "playing": 32703,
+    "playing": 36398,
     "root_place_id": 126585979330205,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 25,
       "created": "2026-11-04T06:17:34.495Z",
       "updated": "2026-12-22T00:48:56.876Z",
-      "playing": 32683,
-      "visits": 27371360,
-      "favorites": 295172,
-      "likes": 27200,
-      "dislikes": 3602,
+      "playing": 36441,
+      "visits": 27539912,
+      "favorites": 296656,
+      "likes": 27332,
+      "dislikes": 3619,
       "likeRatio": 88.3,
       "peak": 40245,
       "peakAt": 1797777900,
@@ -44,7 +44,7 @@
         "lowUsd": 17578,
         "highUsd": 46873,
         "monthlyRobux": 7709439,
-        "avgPlaying": 27751,
+        "avgPlaying": 28043,
         "basis": "Top Earning chart",
         "earningRank": 404,
         "tiers": {
@@ -63,9 +63,6 @@
         }
       },
       "spark": [
-        30735,
-        32119,
-        33288,
         33040,
         33349,
         33432,
@@ -110,11 +107,14 @@
         25728,
         27786,
         30462,
-        32683
+        32683,
+        34972,
+        36042,
+        36661
       ],
       "url": "https://www.roblox.com/games/126585979330205",
-      "change1h": 17.6,
-      "change24h": 13.8,
+      "change1h": 3.6,
+      "change24h": 10.5,
       "updates": [
         {
           "ts": 1797901200,
@@ -443,6 +443,90 @@
       "updated": "2026-12-06T20:12:30.283Z"
     },
     {
+      "id": 2132039631,
+      "productId": 3749203159,
+      "name": "Supply Car",
+      "isForSale": true,
+      "price": 400,
+      "userBasePriceInRobux": 400,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Supply Car",
+      "displayDescription": "A crate in the Living car at every dawn: a canned meal, a drink and a hand warmer for each crewmate. Works in every run you are in.",
+      "displayIconImageAssetId": 139698793299503,
+      "created": "2026-12-21T04:32:40.193Z",
+      "updated": "2026-12-21T12:37:22.786Z"
+    },
+    {
+      "id": 2128224393,
+      "productId": 3749458283,
+      "name": "Pack Mule",
+      "isForSale": true,
+      "price": 400,
+      "userBasePriceInRobux": 400,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Pack Mule",
+      "displayDescription": "Your sack holds 24 items (includes the Bigger Sack's slots).",
+      "displayIconImageAssetId": 122341792886804,
+      "created": "2026-12-21T15:09:55.123Z",
+      "updated": "2026-12-21T16:49:24.851Z"
+    },
+    {
+      "id": 2130498401,
+      "productId": 3749458292,
+      "name": "Thermal Liner",
+      "isForSale": true,
+      "price": 80,
+      "userBasePriceInRobux": 80,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Thermal Liner",
+      "displayDescription": "A warm lining under your clothes: you lose warmth slower in the cold, every run.",
+      "displayIconImageAssetId": 93461590652206,
+      "created": "2026-12-21T15:09:56.285Z",
+      "updated": "2026-12-21T16:49:26.116Z"
+    },
+    {
+      "id": 2132237626,
+      "productId": 3749458309,
+      "name": "Veteran's Kit",
+      "isForSale": true,
+      "price": 400,
+      "userBasePriceInRobux": 400,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Veteran's Kit",
+      "displayDescription": "Every run you start with canned beans, a bandage, a flare and a battery beside your class kit.",
+      "displayIconImageAssetId": 116855317681912,
+      "created": "2026-12-21T15:09:58.169Z",
+      "updated": "2026-12-21T16:49:27.478Z"
+    },
+    {
       "id": 2128794179,
       "productId": 3749458377,
       "name": "Ember Smoke",
@@ -504,90 +588,6 @@
       "displayIconImageAssetId": 77108485545175,
       "created": "2026-12-21T15:10:00.226Z",
       "updated": "2026-12-21T16:49:29.016Z"
-    },
-    {
-      "id": 2132237626,
-      "productId": 3749458309,
-      "name": "Veteran's Kit",
-      "isForSale": true,
-      "price": 400,
-      "userBasePriceInRobux": 400,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Veteran's Kit",
-      "displayDescription": "Every run you start with canned beans, a bandage, a flare and a battery beside your class kit.",
-      "displayIconImageAssetId": 116855317681912,
-      "created": "2026-12-21T15:09:58.169Z",
-      "updated": "2026-12-21T16:49:27.478Z"
-    },
-    {
-      "id": 2130498401,
-      "productId": 3749458292,
-      "name": "Thermal Liner",
-      "isForSale": true,
-      "price": 80,
-      "userBasePriceInRobux": 80,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Thermal Liner",
-      "displayDescription": "A warm lining under your clothes: you lose warmth slower in the cold, every run.",
-      "displayIconImageAssetId": 93461590652206,
-      "created": "2026-12-21T15:09:56.285Z",
-      "updated": "2026-12-21T16:49:26.116Z"
-    },
-    {
-      "id": 2128224393,
-      "productId": 3749458283,
-      "name": "Pack Mule",
-      "isForSale": true,
-      "price": 400,
-      "userBasePriceInRobux": 400,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Pack Mule",
-      "displayDescription": "Your sack holds 24 items (includes the Bigger Sack's slots).",
-      "displayIconImageAssetId": 122341792886804,
-      "created": "2026-12-21T15:09:55.123Z",
-      "updated": "2026-12-21T16:49:24.851Z"
-    },
-    {
-      "id": 2132039631,
-      "productId": 3749203159,
-      "name": "Supply Car",
-      "isForSale": true,
-      "price": 400,
-      "userBasePriceInRobux": 400,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Supply Car",
-      "displayDescription": "A crate in the Living car at every dawn: a canned meal, a drink and a hand warmer for each crewmate. Works in every run you are in.",
-      "displayIconImageAssetId": 139698793299503,
-      "created": "2026-12-21T04:32:40.193Z",
-      "updated": "2026-12-21T12:37:22.786Z"
     },
     {
       "id": 2121641459,
@@ -867,6 +867,90 @@
         "updated": "2026-12-06T20:12:30.283Z"
       },
       {
+        "id": 2132039631,
+        "productId": 3749203159,
+        "name": "Supply Car",
+        "isForSale": true,
+        "price": 400,
+        "userBasePriceInRobux": 400,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Supply Car",
+        "displayDescription": "A crate in the Living car at every dawn: a canned meal, a drink and a hand warmer for each crewmate. Works in every run you are in.",
+        "displayIconImageAssetId": 139698793299503,
+        "created": "2026-12-21T04:32:40.193Z",
+        "updated": "2026-12-21T12:37:22.786Z"
+      },
+      {
+        "id": 2128224393,
+        "productId": 3749458283,
+        "name": "Pack Mule",
+        "isForSale": true,
+        "price": 400,
+        "userBasePriceInRobux": 400,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Pack Mule",
+        "displayDescription": "Your sack holds 24 items (includes the Bigger Sack's slots).",
+        "displayIconImageAssetId": 122341792886804,
+        "created": "2026-12-21T15:09:55.123Z",
+        "updated": "2026-12-21T16:49:24.851Z"
+      },
+      {
+        "id": 2130498401,
+        "productId": 3749458292,
+        "name": "Thermal Liner",
+        "isForSale": true,
+        "price": 80,
+        "userBasePriceInRobux": 80,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Thermal Liner",
+        "displayDescription": "A warm lining under your clothes: you lose warmth slower in the cold, every run.",
+        "displayIconImageAssetId": 93461590652206,
+        "created": "2026-12-21T15:09:56.285Z",
+        "updated": "2026-12-21T16:49:26.116Z"
+      },
+      {
+        "id": 2132237626,
+        "productId": 3749458309,
+        "name": "Veteran's Kit",
+        "isForSale": true,
+        "price": 400,
+        "userBasePriceInRobux": 400,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Veteran's Kit",
+        "displayDescription": "Every run you start with canned beans, a bandage, a flare and a battery beside your class kit.",
+        "displayIconImageAssetId": 116855317681912,
+        "created": "2026-12-21T15:09:58.169Z",
+        "updated": "2026-12-21T16:49:27.478Z"
+      },
+      {
         "id": 2128794179,
         "productId": 3749458377,
         "name": "Ember Smoke",
@@ -928,90 +1012,6 @@
         "displayIconImageAssetId": 77108485545175,
         "created": "2026-12-21T15:10:00.226Z",
         "updated": "2026-12-21T16:49:29.016Z"
-      },
-      {
-        "id": 2132237626,
-        "productId": 3749458309,
-        "name": "Veteran's Kit",
-        "isForSale": true,
-        "price": 400,
-        "userBasePriceInRobux": 400,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Veteran's Kit",
-        "displayDescription": "Every run you start with canned beans, a bandage, a flare and a battery beside your class kit.",
-        "displayIconImageAssetId": 116855317681912,
-        "created": "2026-12-21T15:09:58.169Z",
-        "updated": "2026-12-21T16:49:27.478Z"
-      },
-      {
-        "id": 2130498401,
-        "productId": 3749458292,
-        "name": "Thermal Liner",
-        "isForSale": true,
-        "price": 80,
-        "userBasePriceInRobux": 80,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Thermal Liner",
-        "displayDescription": "A warm lining under your clothes: you lose warmth slower in the cold, every run.",
-        "displayIconImageAssetId": 93461590652206,
-        "created": "2026-12-21T15:09:56.285Z",
-        "updated": "2026-12-21T16:49:26.116Z"
-      },
-      {
-        "id": 2128224393,
-        "productId": 3749458283,
-        "name": "Pack Mule",
-        "isForSale": true,
-        "price": 400,
-        "userBasePriceInRobux": 400,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Pack Mule",
-        "displayDescription": "Your sack holds 24 items (includes the Bigger Sack's slots).",
-        "displayIconImageAssetId": 122341792886804,
-        "created": "2026-12-21T15:09:55.123Z",
-        "updated": "2026-12-21T16:49:24.851Z"
-      },
-      {
-        "id": 2132039631,
-        "productId": 3749203159,
-        "name": "Supply Car",
-        "isForSale": true,
-        "price": 400,
-        "userBasePriceInRobux": 400,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Supply Car",
-        "displayDescription": "A crate in the Living car at every dawn: a canned meal, a drink and a hand warmer for each crewmate. Works in every run you are in.",
-        "displayIconImageAssetId": 139698793299503,
-        "created": "2026-12-21T04:32:40.193Z",
-        "updated": "2026-12-21T12:37:22.786Z"
       },
       {
         "id": 2121641459,
