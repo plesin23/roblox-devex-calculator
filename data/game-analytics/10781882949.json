@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10781882949,
-  "checked_at": "2026-12-22T15:12:04Z",
+  "checked_at": "2026-12-22T16:11:14Z",
   "chart_entry": {
     "universe_id": 10781882949,
     "name": "THE BLEAK",
-    "playing": 45636,
+    "playing": 52075,
     "root_place_id": 127962920034579,
     "creator": "",
     "visits": null,
@@ -29,44 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-540072d3b786e1715d3477a131bebd5d/150/150/Image/Png/noFilter",
       "maxPlayers": 10,
       "created": "2026-12-06T17:44:58.205Z",
-      "updated": "2026-12-22T13:11:26.842Z",
-      "playing": 45549,
-      "visits": 6009984,
-      "favorites": 62518,
-      "likes": 17468,
-      "dislikes": 1448,
-      "likeRatio": 92.3,
-      "peak": 45549,
-      "peakAt": 1797952324,
+      "updated": "2026-12-22T15:55:53.761Z",
+      "playing": 52041,
+      "visits": 6240505,
+      "favorites": 63931,
+      "likes": 17990,
+      "dislikes": 1486,
+      "likeRatio": 92.4,
+      "peak": 52041,
+      "peakAt": 1797955874,
       "trackedSince": 1797703200,
       "estRevenue": {
-        "monthlyUsd": 24456,
-        "lowUsd": 9783,
-        "highUsd": 61141,
-        "monthlyRobux": 6435908,
-        "avgPlaying": 30824,
+        "monthlyUsd": 24625,
+        "lowUsd": 9850,
+        "highUsd": 61562,
+        "monthlyRobux": 6480198,
+        "avgPlaying": 31691,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9783,
-            "robux": 2574363,
+            "usd": 9850,
+            "robux": 2592079,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24456,
-            "robux": 6435908,
+            "usd": 24625,
+            "robux": 6480198,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61141,
-            "robux": 16089770,
+            "usd": 61562,
+            "robux": 16200494,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        28387,
-        29658,
         31439,
         32943,
         33589,
@@ -112,12 +110,21 @@
         40195,
         42391,
         44166,
-        45331
+        45331,
+        46845,
+        51175
       ],
       "url": "https://www.roblox.com/games/127962920034579",
-      "change1h": 5.8,
-      "change24h": 64.7,
+      "change1h": 14.3,
+      "change24h": 72.5,
       "updates": [
+        {
+          "ts": 1797955200,
+          "playing": 51175,
+          "before": 42776,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797901200,
           "playing": 25274,
@@ -180,13 +187,6 @@
           "before": 6626,
           "after": 4604,
           "pct": -30.5
-        },
-        {
-          "ts": 1797705900,
-          "playing": 5735,
-          "before": 5168,
-          "after": 6543,
-          "pct": 26.6
         }
       ]
     }
