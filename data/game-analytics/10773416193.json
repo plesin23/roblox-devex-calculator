@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10773416193,
-  "checked_at": "2026-12-22T17:13:14Z",
+  "checked_at": "2026-12-22T18:02:33Z",
   "chart_entry": {
     "universe_id": 10773416193,
     "name": "Voxel Wars",
-    "playing": 40808,
+    "playing": 40152,
     "root_place_id": 78884249003161,
-    "creator": "",
-    "visits": null,
+    "creator": "Voxel Front",
+    "visits": 91890776,
     "icon_url": "https://tr.rbxcdn.com/180DAY-04e8f8614ba7986546667531826ab245/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 17
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773416193,
+    "rootPlaceId": 78884249003161,
+    "name": "Voxel Wars",
+    "description": "Welcome to VOXEL WARS, the war game where everything can be destroyed! Jump into 15v15 battles, blow through walls, and wipe out the enemy base block by block.\n\n💥 DESTROY walls, bunkers, towers and buildings\n🪖 FIGHT in tanks, helicopters and jeeps, or on foot\n🔥 EARN killstreaks like airstrikes and a gunship\n🔨 BUILD turrets and steel cover with your hammer\n\nVote for the next map and mode after every round, and level up to unlock new guns and gear.\n\nPlay on PC, phones, tablets and controllers.\n\nTags: War, Battle, FPS, Shooter, Military, Army, Tank, Helicopter, Voxel, Destruction, Guns, PVP, Combat",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 755214094,
+      "name": "Voxel Front",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 40152,
+    "visits": 91890776,
+    "maxPlayers": 30,
+    "created": "2026-10-28T00:14:37.953Z",
+    "updated": "2026-12-22T17:27:08.746Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 294707,
+    "canonicalUrlPath": "/games/78884249003161/Voxel-Wars",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773416193,
@@ -29,13 +69,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-04e8f8614ba7986546667531826ab245/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-10-28T00:14:37.953Z",
-      "updated": "2026-12-22T16:01:38.935Z",
-      "playing": 40531,
-      "visits": 91771455,
-      "favorites": 294471,
-      "likes": 81114,
-      "dislikes": 16910,
-      "likeRatio": 82.7,
+      "updated": "2026-12-22T17:27:08.746Z",
+      "playing": 40014,
+      "visits": 91894692,
+      "favorites": 294717,
+      "likes": 81218,
+      "dislikes": 16930,
+      "likeRatio": 82.8,
       "peak": 46635,
       "peakAt": 1797775200,
       "trackedSince": 1795177980,
@@ -44,7 +84,7 @@
         "lowUsd": 77650,
         "highUsd": 207066,
         "monthlyRobux": 34056910,
-        "avgPlaying": 33418,
+        "avgPlaying": 33366,
         "basis": "Top Earning chart",
         "earningRank": 103,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        41953,
-        41399,
         40889,
         39575,
         37712,
@@ -110,12 +148,21 @@
         40917,
         41607,
         41207,
-        41253
+        41253,
+        40298,
+        40256
       ],
       "url": "https://www.roblox.com/games/78884249003161",
-      "change1h": -2.1,
-      "change24h": -3.7,
+      "change1h": -3,
+      "change24h": -3.3,
       "updates": [
+        {
+          "ts": 1797960600,
+          "playing": 40298,
+          "before": 41076,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797795900,
           "playing": 33361,
@@ -178,13 +225,6 @@
           "before": 29836,
           "after": 25908,
           "pct": -13.2
-        },
-        {
-          "ts": 1797605100,
-          "playing": 40795,
-          "before": 37351,
-          "after": 38788,
-          "pct": 3.8
         }
       ]
     }

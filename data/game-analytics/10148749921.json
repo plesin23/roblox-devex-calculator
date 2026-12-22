@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10148749921,
-  "checked_at": "2026-12-22T17:14:08Z",
+  "checked_at": "2026-12-22T18:03:30Z",
   "chart_entry": {
     "universe_id": 10148749921,
     "name": "[🎄] Animal Hospital (Anomaly) 🧪",
-    "playing": 22643,
+    "playing": 22277,
     "root_place_id": 78515283254292,
-    "creator": "",
-    "visits": null,
+    "creator": "Animal Anomaly",
+    "visits": 2593402793,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0b30ecd1ed854252b8e7fdb12a5e69d8/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 48
+    "rank_change": -1,
+    "rank": 49
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10148749921,
+    "rootPlaceId": 78515283254292,
+    "name": "[🎄] Animal Hospital (Anomaly) 🧪",
+    "description": "You got hired to work the night shift at Animal Hospital, its now your job to treat the patients.\n\n\nbut some patients are acting weird...\n\n🏥 🩺 🚑  🧪",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 344908697,
+      "name": "Animal Anomaly",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 22277,
+    "visits": 2593402793,
+    "maxPlayers": 30,
+    "created": "2026-05-10T15:38:25.274Z",
+    "updated": "2026-12-22T17:26:20.657Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 3358406,
+    "canonicalUrlPath": "/games/78515283254292/Animal-Hospital",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10148749921,
@@ -29,10 +69,10 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0b30ecd1ed854252b8e7fdb12a5e69d8/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-05-10T15:38:25.274Z",
-      "updated": "2026-12-18T00:21:07.011Z",
-      "playing": 22640,
-      "visits": 2593311600,
-      "favorites": 3358311,
+      "updated": "2026-12-22T17:26:20.657Z",
+      "playing": 22241,
+      "visits": 2593407713,
+      "favorites": 3358418,
       "likes": 1368352,
       "dislikes": 110575,
       "likeRatio": 92.5,
@@ -44,7 +84,7 @@
         "lowUsd": 76043,
         "highUsd": 202782,
         "monthlyRobux": 33352357,
-        "avgPlaying": 17814,
+        "avgPlaying": 17672,
         "basis": "Top Earning chart",
         "earningRank": 105,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        26495,
-        26618,
         25653,
         24304,
         23478,
@@ -110,12 +148,21 @@
         20613,
         21463,
         22241,
-        22710
+        22710,
+        23110,
+        22277
       ],
       "url": "https://www.roblox.com/games/78515283254292",
-      "change1h": 4,
-      "change24h": -14.1,
+      "change1h": -2.1,
+      "change24h": -16.4,
       "updates": [
+        {
+          "ts": 1797960600,
+          "playing": 23110,
+          "before": 21211,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797553800,
           "playing": 22678,
@@ -178,13 +225,6 @@
           "before": 10641,
           "after": 12393,
           "pct": 16.5
-        },
-        {
-          "ts": 1796263200,
-          "playing": 9695,
-          "before": 9995,
-          "after": 8555,
-          "pct": -14.4
         }
       ]
     }
