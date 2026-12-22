@@ -1,59 +1,19 @@
 {
   "schema_version": 1,
   "universe_id": 10780320827,
-  "checked_at": "2026-12-22T03:14:13Z",
+  "checked_at": "2026-12-22T04:14:51Z",
   "chart_entry": {
     "universe_id": 10780320827,
     "name": "Ragdoll Prison (MULTIPLAYER)",
-    "playing": 34627,
+    "playing": 31986,
     "root_place_id": 92528719214375,
-    "creator": "Ragdoll Prison Game",
-    "visits": 23106043,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ee351327b06e1ae20d0e0b26a13d5458/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 5
+    "rank_change": 2,
+    "rank": 3
   },
-  "robloxGame": {
-    "id": 10780320827,
-    "rootPlaceId": 92528719214375,
-    "name": "Ragdoll Prison (MULTIPLAYER)",
-    "description": "Ragdoll Prison is a physics-driven prison sandbox. Play the story solo, or open ONLINE after the tutorial to share the island and the city with other players.\n\nEvery punch lands on a wobbly ragdoll that reacts to where it was hit: inmates stagger, see stars, limp to the infirmary and remember who started it.\n\nLife on Irongate Island: roll call, meals, yard, work shifts and lights-out. Join a gang, learn a fighting style, deal contraband or start a riot. Guards, SWAT and even the army come for you.\n\nServe your sentence or go over the wall, and Bayport is yours: take a job, buy a house and cars, hit the bank, the museum or an armored truck, and stay one step ahead of the police. One conviction sends you back.\n\n- Ragdoll fights, knockouts and fighting styles\n- Prison life, gangs, court, solitary and riots\n- Bayport city: jobs, homes, cars and heists\n- Story mode and Online multiplayer\n- PC, mobile and console controls",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 502476408,
-      "name": "Ragdoll Prison Game",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 34627,
-    "visits": 23106043,
-    "maxPlayers": 1,
-    "created": "2026-12-02T00:26:05.406Z",
-    "updated": "2026-12-22T03:09:11.399Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Simulation",
-    "genre_l2": "Physics Sim",
-    "untranslated_genre_l1": "simulation",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 78761,
-    "canonicalUrlPath": "/games/92528719214375/Ragdoll-Prison",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10780320827,
@@ -69,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-ee351327b06e1ae20d0e0b26a13d5458/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-12-02T00:26:05.406Z",
-      "updated": "2026-12-22T03:09:11.399Z",
-      "playing": 34639,
-      "visits": 23108702,
-      "favorites": 78764,
-      "likes": 18901,
-      "dislikes": 11397,
+      "updated": "2026-12-22T04:11:42.626Z",
+      "playing": 31800,
+      "visits": 23223919,
+      "favorites": 79041,
+      "likes": 18991,
+      "dislikes": 11451,
       "likeRatio": 62.4,
       "peak": 54330,
       "peakAt": 1797792300,
@@ -84,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 38336,
+        "avgPlaying": 38309,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +65,6 @@
         }
       },
       "spark": [
-        33468,
-        31894,
         30244,
         28339,
         26924,
@@ -152,18 +110,27 @@
         36530,
         36591,
         36584,
-        35891
+        35891,
+        34255,
+        33135
       ],
       "url": "https://www.roblox.com/games/92528719214375",
-      "change1h": -5.5,
-      "change24h": 1.8,
+      "change1h": -8.2,
+      "change24h": 2.7,
       "updates": [
+        {
+          "ts": 1797910200,
+          "playing": 34255,
+          "before": 35992,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797898500,
           "playing": 35506,
           "before": 39841,
-          "after": 36104,
-          "pct": -9.4
+          "after": 35992,
+          "pct": -9.7
         },
         {
           "ts": 1797885900,
@@ -220,13 +187,6 @@
           "before": 32787,
           "after": 38463,
           "pct": 17.3
-        },
-        {
-          "ts": 1797733800,
-          "playing": 37113,
-          "before": 37241,
-          "after": 35353,
-          "pct": -5.1
         }
       ]
     }
@@ -249,9 +209,9 @@
       },
       "displayName": "Guard Pass",
       "displayDescription": "Clock in as a prison officer. Patrol the blocks, answer radio calls, give orders, frisk and cuff inmates, search cells and call in transport. Climb the ranks from Rookie to Warden. Force only works on inmates who resist.",
-      "displayIconImageAssetId": 94255599544689,
+      "displayIconImageAssetId": 134374847639792,
       "created": "2026-12-12T05:22:27.452Z",
-      "updated": "2026-12-12T21:14:38.382Z"
+      "updated": "2026-12-22T03:47:55.396Z"
     },
     {
       "id": 2123828534,
@@ -270,9 +230,9 @@
       },
       "displayName": "Creator Mode",
       "displayDescription": "Spawn anything and test anything. Open Creator Mode any time with M.\r\nDOESNT WORKS ON ONLINE!",
-      "displayIconImageAssetId": 128060246081229,
+      "displayIconImageAssetId": 99375911235856,
       "created": "2026-12-15T17:03:38.541Z",
-      "updated": "2026-12-18T08:55:42.493Z"
+      "updated": "2026-12-22T03:50:39.032Z"
     },
     {
       "id": 2116632627,
@@ -291,9 +251,9 @@
       },
       "displayName": "Kingpin",
       "displayDescription": "Run the island. Includes VIP Cell, Smuggler Pack, Big Stash and Double Pay, plus the Kingpin's own perks: +50% cash from work and robberies, bullies leave you alone, and the officers know your name from day one.",
-      "displayIconImageAssetId": 139492842581291,
+      "displayIconImageAssetId": 116039110816743,
       "created": "2026-12-10T08:27:03.19Z",
-      "updated": "2026-12-10T17:57:37.905Z"
+      "updated": "2026-12-22T03:48:40.424Z"
     },
     {
       "id": 2124083522,
@@ -312,9 +272,9 @@
       },
       "displayName": "Arsenal",
       "displayDescription": "Every weapon pass, now and in the future. Pick each weapon up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 133448903949274,
+      "displayIconImageAssetId": 73253373826402,
       "created": "2026-12-17T00:29:54.573Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:42:34.533Z"
     },
     {
       "id": 2127776341,
@@ -333,9 +293,9 @@
       },
       "displayName": "One Punch",
       "displayDescription": "Single-player only (not in Online). One punch knocks anyone down.",
-      "displayIconImageAssetId": 139042616841745,
+      "displayIconImageAssetId": 125717046665739,
       "created": "2026-12-17T00:30:20.79Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:46:49.973Z"
     },
     {
       "id": 2109635069,
@@ -354,9 +314,9 @@
       },
       "displayName": "VIP Cell",
       "displayDescription": "Your own VIP cell: nobody jumps you in your sleep, you sleep twice as fast and always wake up fully healed (bones set, bleeding stopped, pain gone), a free snack waits on your bunk every morning, and shakedowns never find your stash. Works in every sentence.",
-      "displayIconImageAssetId": 94434049766106,
+      "displayIconImageAssetId": 78103804218797,
       "created": "2026-12-03T16:50:56.541Z",
-      "updated": "2026-12-10T17:57:37.905Z"
+      "updated": "2026-12-22T03:48:17.99Z"
     },
     {
       "id": 2117970636,
@@ -375,9 +335,9 @@
       },
       "displayName": "Private Lawyer",
       "displayDescription": "Your own lawyer takes every trial, for good: the best odds each time. Sold at your trial, after the odds are shown.",
-      "displayIconImageAssetId": 129535423683376,
+      "displayIconImageAssetId": 139156552369179,
       "created": "2026-12-10T08:27:43.355Z",
-      "updated": "2026-12-10T17:57:37.905Z"
+      "updated": "2026-12-22T03:50:12.752Z"
     },
     {
       "id": 2123927449,
@@ -396,9 +356,9 @@
       },
       "displayName": "Super Strength",
       "displayDescription": "Single-player only (not in Online). Hit harder, carry and throw people further.",
-      "displayIconImageAssetId": 99948757824990,
+      "displayIconImageAssetId": 73670634025881,
       "created": "2026-12-17T00:30:23.702Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:47:11.257Z"
     },
     {
       "id": 2128220266,
@@ -417,9 +377,9 @@
       },
       "displayName": "Bean Bag Shotgun",
       "displayDescription": "Your own bean bag shotgun, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 96892270448083,
+      "displayIconImageAssetId": 124296262871916,
       "created": "2026-12-17T00:29:46.116Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:45:43.405Z"
     },
     {
       "id": 2107944124,
@@ -438,9 +398,9 @@
       },
       "displayName": "Smuggler Pack",
       "displayDescription": "Every sentence starts with contraband already in your pockets: a shiv, a bandage and a commissary token. You get the first set the moment you buy it.",
-      "displayIconImageAssetId": 103049470603642,
+      "displayIconImageAssetId": 90251303101939,
       "created": "2026-12-03T16:51:22.943Z",
-      "updated": "2026-12-10T17:57:37.905Z"
+      "updated": "2026-12-22T03:49:03.602Z"
     },
     {
       "id": 2126803052,
@@ -459,9 +419,9 @@
       },
       "displayName": "Shiv",
       "displayDescription": "Your own shiv, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 104935325271563,
+      "displayIconImageAssetId": 116325042334324,
       "created": "2026-12-17T00:28:10.484Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:43:10.311Z"
     },
     {
       "id": 2109563051,
@@ -480,9 +440,9 @@
       },
       "displayName": "Double Pay",
       "displayDescription": "Work duty pays double: every finished shift and overtime takes twice as many hours off your sentence and earns twice the commissary tokens.",
-      "displayIconImageAssetId": 112903628415476,
+      "displayIconImageAssetId": 72440694027139,
       "created": "2026-12-03T16:52:01.8Z",
-      "updated": "2026-12-10T17:57:37.905Z"
+      "updated": "2026-12-22T03:49:46.38Z"
     },
     {
       "id": 2126245130,
@@ -501,9 +461,9 @@
       },
       "displayName": "Shock Baton",
       "displayDescription": "Your own shock baton, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 94384875532823,
+      "displayIconImageAssetId": 127181012153767,
       "created": "2026-12-17T00:29:40.381Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:45:21.554Z"
     },
     {
       "id": 2127974315,
@@ -522,9 +482,9 @@
       },
       "displayName": "Slow-mo",
       "displayDescription": "Single-player only (not in Online). Slow time down for a few seconds.",
-      "displayIconImageAssetId": 122708106915522,
+      "displayIconImageAssetId": 126582813197845,
       "created": "2026-12-17T00:30:26.462Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:47:32.867Z"
     },
     {
       "id": 2109401168,
@@ -543,9 +503,9 @@
       },
       "displayName": "Big Stash",
       "displayDescription": "Your mattress hides up to 10 items instead of 4. More room for shivs, tools and tokens when the guards toss your cell.",
-      "displayIconImageAssetId": 111945241916140,
+      "displayIconImageAssetId": 81109287157430,
       "created": "2026-12-03T16:51:42.523Z",
-      "updated": "2026-12-10T17:57:37.905Z"
+      "updated": "2026-12-22T03:49:25.949Z"
     },
     {
       "id": 2125591677,
@@ -564,9 +524,9 @@
       },
       "displayName": "Wrecking Chain",
       "displayDescription": "Your own wrecking chain, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 89692194441905,
+      "displayIconImageAssetId": 100235551686250,
       "created": "2026-12-17T00:29:48.942Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:46:04.691Z"
     },
     {
       "id": 2128028307,
@@ -585,9 +545,9 @@
       },
       "displayName": "Taser",
       "displayDescription": "Your own taser, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 101603454220713,
+      "displayIconImageAssetId": 88184641234839,
       "created": "2026-12-17T00:29:03.577Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:44:37.546Z"
     },
     {
       "id": 2123819454,
@@ -606,9 +566,9 @@
       },
       "displayName": "Tunnel Gun",
       "displayDescription": "Your own tunnel gun, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 78960640481587,
+      "displayIconImageAssetId": 123773643311521,
       "created": "2026-12-17T00:29:51.779Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:46:27.101Z"
     },
     {
       "id": 2123683881,
@@ -627,9 +587,9 @@
       },
       "displayName": "Riot Shield",
       "displayDescription": "Your own riot shield, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 131746035280908,
+      "displayIconImageAssetId": 112028499716265,
       "created": "2026-12-17T00:29:00.709Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:44:14.736Z"
     },
     {
       "id": 2126671022,
@@ -648,9 +608,9 @@
       },
       "displayName": "Pepper Spray Cannon",
       "displayDescription": "Your own pepper spray cannon, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 96603871247689,
+      "displayIconImageAssetId": 74362258183947,
       "created": "2026-12-17T00:29:06.441Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:44:59.294Z"
     },
     {
       "id": 2125387818,
@@ -669,9 +629,9 @@
       },
       "displayName": "Fire Hose",
       "displayDescription": "Your own fire hose, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 98399445456472,
+      "displayIconImageAssetId": 128845042430226,
       "created": "2026-12-17T00:29:43.231Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:41:32.601Z"
     },
     {
       "id": 2123857337,
@@ -690,9 +650,9 @@
       },
       "displayName": "Lunch Tray Launcher",
       "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 98021936873239,
+      "displayIconImageAssetId": 126483505798255,
       "created": "2026-12-17T00:28:57.985Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:43:53.099Z"
     },
     {
       "id": 2126910979,
@@ -711,9 +671,9 @@
       },
       "displayName": "Soap Bar Grenade",
       "displayDescription": "Your own soap bar grenade, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 86824591577099,
+      "displayIconImageAssetId": 136636169939431,
       "created": "2026-12-17T00:28:33.163Z",
-      "updated": "2026-12-18T15:16:46.901Z"
+      "updated": "2026-12-22T03:43:31.302Z"
     },
     {
       "id": 2125140067,
@@ -732,9 +692,9 @@
       },
       "displayName": "Gold Baton",
       "displayDescription": "Your baton is solid gold when you are on shift as a guard.",
-      "displayIconImageAssetId": 101142527071426,
+      "displayIconImageAssetId": 128798915572445,
       "created": "2026-12-17T00:30:32.043Z",
-      "updated": "2026-12-18T04:33:25.419Z"
+      "updated": "2026-12-22T03:51:23.59Z"
     },
     {
       "id": 2127210911,
@@ -753,9 +713,9 @@
       },
       "displayName": "Gold Cuffs",
       "displayDescription": "Your cuffs are solid gold when you are on shift as a guard.",
-      "displayIconImageAssetId": 76615816245103,
+      "displayIconImageAssetId": 104684184739574,
       "created": "2026-12-17T00:30:29.215Z",
-      "updated": "2026-12-18T04:33:26.708Z"
+      "updated": "2026-12-22T03:51:03.445Z"
     }
   ],
   "errors": [],
@@ -778,9 +738,9 @@
         },
         "displayName": "Guard Pass",
         "displayDescription": "Clock in as a prison officer. Patrol the blocks, answer radio calls, give orders, frisk and cuff inmates, search cells and call in transport. Climb the ranks from Rookie to Warden. Force only works on inmates who resist.",
-        "displayIconImageAssetId": 94255599544689,
+        "displayIconImageAssetId": 134374847639792,
         "created": "2026-12-12T05:22:27.452Z",
-        "updated": "2026-12-12T21:14:38.382Z"
+        "updated": "2026-12-22T03:47:55.396Z"
       },
       {
         "id": 2123828534,
@@ -799,9 +759,9 @@
         },
         "displayName": "Creator Mode",
         "displayDescription": "Spawn anything and test anything. Open Creator Mode any time with M.\r\nDOESNT WORKS ON ONLINE!",
-        "displayIconImageAssetId": 128060246081229,
+        "displayIconImageAssetId": 99375911235856,
         "created": "2026-12-15T17:03:38.541Z",
-        "updated": "2026-12-18T08:55:42.493Z"
+        "updated": "2026-12-22T03:50:39.032Z"
       },
       {
         "id": 2116632627,
@@ -820,9 +780,9 @@
         },
         "displayName": "Kingpin",
         "displayDescription": "Run the island. Includes VIP Cell, Smuggler Pack, Big Stash and Double Pay, plus the Kingpin's own perks: +50% cash from work and robberies, bullies leave you alone, and the officers know your name from day one.",
-        "displayIconImageAssetId": 139492842581291,
+        "displayIconImageAssetId": 116039110816743,
         "created": "2026-12-10T08:27:03.19Z",
-        "updated": "2026-12-10T17:57:37.905Z"
+        "updated": "2026-12-22T03:48:40.424Z"
       },
       {
         "id": 2124083522,
@@ -841,9 +801,9 @@
         },
         "displayName": "Arsenal",
         "displayDescription": "Every weapon pass, now and in the future. Pick each weapon up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 133448903949274,
+        "displayIconImageAssetId": 73253373826402,
         "created": "2026-12-17T00:29:54.573Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:42:34.533Z"
       },
       {
         "id": 2127776341,
@@ -862,9 +822,9 @@
         },
         "displayName": "One Punch",
         "displayDescription": "Single-player only (not in Online). One punch knocks anyone down.",
-        "displayIconImageAssetId": 139042616841745,
+        "displayIconImageAssetId": 125717046665739,
         "created": "2026-12-17T00:30:20.79Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:46:49.973Z"
       },
       {
         "id": 2109635069,
@@ -883,9 +843,9 @@
         },
         "displayName": "VIP Cell",
         "displayDescription": "Your own VIP cell: nobody jumps you in your sleep, you sleep twice as fast and always wake up fully healed (bones set, bleeding stopped, pain gone), a free snack waits on your bunk every morning, and shakedowns never find your stash. Works in every sentence.",
-        "displayIconImageAssetId": 94434049766106,
+        "displayIconImageAssetId": 78103804218797,
         "created": "2026-12-03T16:50:56.541Z",
-        "updated": "2026-12-10T17:57:37.905Z"
+        "updated": "2026-12-22T03:48:17.99Z"
       },
       {
         "id": 2117970636,
@@ -904,9 +864,9 @@
         },
         "displayName": "Private Lawyer",
         "displayDescription": "Your own lawyer takes every trial, for good: the best odds each time. Sold at your trial, after the odds are shown.",
-        "displayIconImageAssetId": 129535423683376,
+        "displayIconImageAssetId": 139156552369179,
         "created": "2026-12-10T08:27:43.355Z",
-        "updated": "2026-12-10T17:57:37.905Z"
+        "updated": "2026-12-22T03:50:12.752Z"
       },
       {
         "id": 2123927449,
@@ -925,9 +885,9 @@
         },
         "displayName": "Super Strength",
         "displayDescription": "Single-player only (not in Online). Hit harder, carry and throw people further.",
-        "displayIconImageAssetId": 99948757824990,
+        "displayIconImageAssetId": 73670634025881,
         "created": "2026-12-17T00:30:23.702Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:47:11.257Z"
       },
       {
         "id": 2128220266,
@@ -946,9 +906,9 @@
         },
         "displayName": "Bean Bag Shotgun",
         "displayDescription": "Your own bean bag shotgun, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 96892270448083,
+        "displayIconImageAssetId": 124296262871916,
         "created": "2026-12-17T00:29:46.116Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:45:43.405Z"
       },
       {
         "id": 2107944124,
@@ -967,9 +927,9 @@
         },
         "displayName": "Smuggler Pack",
         "displayDescription": "Every sentence starts with contraband already in your pockets: a shiv, a bandage and a commissary token. You get the first set the moment you buy it.",
-        "displayIconImageAssetId": 103049470603642,
+        "displayIconImageAssetId": 90251303101939,
         "created": "2026-12-03T16:51:22.943Z",
-        "updated": "2026-12-10T17:57:37.905Z"
+        "updated": "2026-12-22T03:49:03.602Z"
       },
       {
         "id": 2126803052,
@@ -988,9 +948,9 @@
         },
         "displayName": "Shiv",
         "displayDescription": "Your own shiv, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 104935325271563,
+        "displayIconImageAssetId": 116325042334324,
         "created": "2026-12-17T00:28:10.484Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:43:10.311Z"
       },
       {
         "id": 2109563051,
@@ -1009,9 +969,9 @@
         },
         "displayName": "Double Pay",
         "displayDescription": "Work duty pays double: every finished shift and overtime takes twice as many hours off your sentence and earns twice the commissary tokens.",
-        "displayIconImageAssetId": 112903628415476,
+        "displayIconImageAssetId": 72440694027139,
         "created": "2026-12-03T16:52:01.8Z",
-        "updated": "2026-12-10T17:57:37.905Z"
+        "updated": "2026-12-22T03:49:46.38Z"
       },
       {
         "id": 2126245130,
@@ -1030,9 +990,9 @@
         },
         "displayName": "Shock Baton",
         "displayDescription": "Your own shock baton, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 94384875532823,
+        "displayIconImageAssetId": 127181012153767,
         "created": "2026-12-17T00:29:40.381Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:45:21.554Z"
       },
       {
         "id": 2127974315,
@@ -1051,9 +1011,9 @@
         },
         "displayName": "Slow-mo",
         "displayDescription": "Single-player only (not in Online). Slow time down for a few seconds.",
-        "displayIconImageAssetId": 122708106915522,
+        "displayIconImageAssetId": 126582813197845,
         "created": "2026-12-17T00:30:26.462Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:47:32.867Z"
       },
       {
         "id": 2109401168,
@@ -1072,9 +1032,9 @@
         },
         "displayName": "Big Stash",
         "displayDescription": "Your mattress hides up to 10 items instead of 4. More room for shivs, tools and tokens when the guards toss your cell.",
-        "displayIconImageAssetId": 111945241916140,
+        "displayIconImageAssetId": 81109287157430,
         "created": "2026-12-03T16:51:42.523Z",
-        "updated": "2026-12-10T17:57:37.905Z"
+        "updated": "2026-12-22T03:49:25.949Z"
       },
       {
         "id": 2125591677,
@@ -1093,9 +1053,9 @@
         },
         "displayName": "Wrecking Chain",
         "displayDescription": "Your own wrecking chain, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 89692194441905,
+        "displayIconImageAssetId": 100235551686250,
         "created": "2026-12-17T00:29:48.942Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:46:04.691Z"
       },
       {
         "id": 2128028307,
@@ -1114,9 +1074,9 @@
         },
         "displayName": "Taser",
         "displayDescription": "Your own taser, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 101603454220713,
+        "displayIconImageAssetId": 88184641234839,
         "created": "2026-12-17T00:29:03.577Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:44:37.546Z"
       },
       {
         "id": 2123819454,
@@ -1135,9 +1095,9 @@
         },
         "displayName": "Tunnel Gun",
         "displayDescription": "Your own tunnel gun, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 78960640481587,
+        "displayIconImageAssetId": 123773643311521,
         "created": "2026-12-17T00:29:51.779Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:46:27.101Z"
       },
       {
         "id": 2123683881,
@@ -1156,9 +1116,9 @@
         },
         "displayName": "Riot Shield",
         "displayDescription": "Your own riot shield, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 131746035280908,
+        "displayIconImageAssetId": 112028499716265,
         "created": "2026-12-17T00:29:00.709Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:44:14.736Z"
       },
       {
         "id": 2126671022,
@@ -1177,9 +1137,9 @@
         },
         "displayName": "Pepper Spray Cannon",
         "displayDescription": "Your own pepper spray cannon, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 96603871247689,
+        "displayIconImageAssetId": 74362258183947,
         "created": "2026-12-17T00:29:06.441Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:44:59.294Z"
       },
       {
         "id": 2125387818,
@@ -1198,9 +1158,9 @@
         },
         "displayName": "Fire Hose",
         "displayDescription": "Your own fire hose, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 98399445456472,
+        "displayIconImageAssetId": 128845042430226,
         "created": "2026-12-17T00:29:43.231Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:41:32.601Z"
       },
       {
         "id": 2123857337,
@@ -1219,9 +1179,9 @@
         },
         "displayName": "Lunch Tray Launcher",
         "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 98021936873239,
+        "displayIconImageAssetId": 126483505798255,
         "created": "2026-12-17T00:28:57.985Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:43:53.099Z"
       },
       {
         "id": 2126910979,
@@ -1240,9 +1200,9 @@
         },
         "displayName": "Soap Bar Grenade",
         "displayDescription": "Your own soap bar grenade, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 86824591577099,
+        "displayIconImageAssetId": 136636169939431,
         "created": "2026-12-17T00:28:33.163Z",
-        "updated": "2026-12-18T15:16:46.901Z"
+        "updated": "2026-12-22T03:43:31.302Z"
       },
       {
         "id": 2125140067,
@@ -1261,9 +1221,9 @@
         },
         "displayName": "Gold Baton",
         "displayDescription": "Your baton is solid gold when you are on shift as a guard.",
-        "displayIconImageAssetId": 101142527071426,
+        "displayIconImageAssetId": 128798915572445,
         "created": "2026-12-17T00:30:32.043Z",
-        "updated": "2026-12-18T04:33:25.419Z"
+        "updated": "2026-12-22T03:51:23.59Z"
       },
       {
         "id": 2127210911,
@@ -1282,9 +1242,9 @@
         },
         "displayName": "Gold Cuffs",
         "displayDescription": "Your cuffs are solid gold when you are on shift as a guard.",
-        "displayIconImageAssetId": 76615816245103,
+        "displayIconImageAssetId": 104684184739574,
         "created": "2026-12-17T00:30:29.215Z",
-        "updated": "2026-12-18T04:33:26.708Z"
+        "updated": "2026-12-22T03:51:03.445Z"
       }
     ],
     "nextPageToken": ""
