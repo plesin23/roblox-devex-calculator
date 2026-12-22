@@ -1,0 +1,883 @@
+{
+  "schema_version": 1,
+  "universe_id": 10782260608,
+  "checked_at": "2026-12-22T12:05:29Z",
+  "chart_entry": {
+    "universe_id": 10782260608,
+    "name": "[🛠️] Build Your Pixel Island!",
+    "playing": 16300,
+    "root_place_id": 101555967733974,
+    "creator": "ChronoForge Games",
+    "visits": 1951612,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-d93648e68853dd88be4dfa8e2d701c32/150/150/Image/Png/noFilter",
+    "rank_change": null,
+    "rank": 98
+  },
+  "robloxGame": null,
+  "secondary": {
+    "game": {
+      "universeId": 10782260608,
+      "placeId": 101555967733974,
+      "name": "[🛠️] Build Your Pixel Island!",
+      "creator": {
+        "id": 745203493,
+        "name": "ChronoForge Games",
+        "type": "Group",
+        "verified": false
+      },
+      "genre": "Simulation",
+      "icon": "https://tr.rbxcdn.com/180DAY-d93648e68853dd88be4dfa8e2d701c32/150/150/Image/Png/noFilter",
+      "maxPlayers": 6,
+      "created": "2026-12-08T01:51:52.36Z",
+      "updated": "2026-12-22T01:42:05.7Z",
+      "playing": 16355,
+      "visits": 1955838,
+      "favorites": 200674,
+      "likes": 130,
+      "dislikes": 74,
+      "likeRatio": 63.7,
+      "peak": 16355,
+      "peakAt": 1797941129,
+      "trackedSince": 1797939900,
+      "estRevenue": {
+        "monthlyUsd": 24456,
+        "lowUsd": 9783,
+        "highUsd": 61141,
+        "monthlyRobux": 6435908,
+        "avgPlaying": 16355,
+        "basis": "now",
+        "tiers": {
+          "low": {
+            "usd": 9783,
+            "robux": 2574363,
+            "robuxPerPlayerHour": 1.3
+          },
+          "typical": {
+            "usd": 24456,
+            "robux": 6435908,
+            "robuxPerPlayerHour": 3.3
+          },
+          "high": {
+            "usd": 61141,
+            "robux": 16089770,
+            "robuxPerPlayerHour": 8.3
+          }
+        }
+      },
+      "spark": [
+        15611,
+        16164
+      ],
+      "url": "https://www.roblox.com/games/101555967733974",
+      "change1h": null,
+      "change24h": null,
+      "updates": []
+    }
+  },
+  "passes": [
+    {
+      "id": 2114260915,
+      "productId": 3741604238,
+      "name": "Paint Tool",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Paint Tool",
+      "displayDescription": "Recolour any block! Unlocks the paint bucket (P) in your hotbar with 24 colours. Paint blocks, furniture and decorations, and your colours are saved with your island.",
+      "displayIconImageAssetId": 134869066382662,
+      "created": "2026-12-08T11:46:11.113Z",
+      "updated": "2026-12-14T22:33:56.323Z"
+    },
+    {
+      "id": 2114006503,
+      "productId": 3741415723,
+      "name": "Fly",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Fly",
+      "displayDescription": "Fly anywhere over the islands, forever! Press F (or the Fly button) to take off, Space to go up and Shift to go down.",
+      "displayIconImageAssetId": 108376476755379,
+      "created": "2026-12-08T02:01:49.279Z",
+      "updated": "2026-12-09T14:57:29.197Z"
+    },
+    {
+      "id": 2114230510,
+      "productId": 3741416239,
+      "name": "Christmas Pack",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Christmas Pack",
+      "displayDescription": "Unlocks 35 Christmas blocks and decorations: gift wrap with bows, glowing Christmas lights, cozy windows, a sleigh you can sit in, reindeer, a fireplace with stockings, ornaments, a Christmas tree, a snowman and more.",
+      "displayIconImageAssetId": 104439484185466,
+      "created": "2026-12-08T02:03:19.616Z",
+      "updated": "2026-12-13T21:19:02.13Z"
+    },
+    {
+      "id": 2113456501,
+      "productId": 3741416033,
+      "name": "Admin Commands",
+      "isForSale": true,
+      "price": 676,
+      "userBasePriceInRobux": 676,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Admin Commands",
+      "displayDescription": "Admin commands just for you: super speed, high jump, giant or tiny size, god mode, fire, sparkles, smoke and teleporting to any player. Open them with the Admin button.",
+      "displayIconImageAssetId": 114112864337945,
+      "created": "2026-12-08T02:02:42.487Z",
+      "updated": "2026-12-09T14:57:29.197Z"
+    },
+    {
+      "id": 2113632518,
+      "productId": 3741415926,
+      "name": "Rainbow Carpet",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Rainbow Carpet",
+      "displayDescription": "Ride Roblox's Rainbow Magic Carpet over the water and between the islands, forever! Press C (or the Carpet button) to get it.",
+      "displayIconImageAssetId": 91389693342922,
+      "created": "2026-12-08T02:02:22.956Z",
+      "updated": "2026-12-09T14:57:29.197Z"
+    },
+    {
+      "id": 2126922813,
+      "productId": 3746855092,
+      "name": "Pink Pack",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Pink Pack",
+      "displayDescription": "Unlock the Pink Pack forever: heart blocks, pink glitter, marble, blossom leaves, a princess crown, flamingo, heart bean bag, vanity and more!",
+      "displayIconImageAssetId": 83953486534316,
+      "created": "2026-12-16T19:05:55.16Z",
+      "updated": "2026-12-16T19:06:42.05Z"
+    },
+    {
+      "id": 2114176486,
+      "productId": 3741416329,
+      "name": "Candy Pack",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Candy Pack",
+      "displayDescription": "Unlocks 11 sweet blocks: candy cane, gingerbread, pink, blue and mint frosting, gumdrops, waffle blocks, cupcakes and ice cream cones.",
+      "displayIconImageAssetId": 105847444179526,
+      "created": "2026-12-08T02:03:37.601Z",
+      "updated": "2026-12-09T14:57:29.197Z"
+    },
+    {
+      "id": 2113638504,
+      "productId": 3741416670,
+      "name": "Animals Pack",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Animals Pack",
+      "displayDescription": "Unlocks 11 cute animals to put on your island: sheep, pig, cow, chicken, penguin, dog, cat, bunny, duck, fox and panda.",
+      "displayIconImageAssetId": 129554533537619,
+      "created": "2026-12-08T02:04:34.994Z",
+      "updated": "2026-12-09T14:57:29.197Z"
+    },
+    {
+      "id": 2114320506,
+      "productId": 3741416561,
+      "name": "Ocean Pack",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Ocean Pack",
+      "displayDescription": "Unlocks 9 ocean blocks: sea glass, sea tiles, seaweed, starfish, seashells, a jellyfish lamp, a treasure chest, an anchor and a ship wheel.",
+      "displayIconImageAssetId": 72317871492559,
+      "created": "2026-12-08T02:04:16.582Z",
+      "updated": "2026-12-09T14:57:29.197Z"
+    },
+    {
+      "id": 2114524493,
+      "productId": 3741416437,
+      "name": "Space Pack",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Space Pack",
+      "displayDescription": "Unlocks 8 space blocks: moon rock, meteorite, alien goo, starfield and galaxy blocks, space panels, a rocket and a UFO.",
+      "displayIconImageAssetId": 97596212470643,
+      "created": "2026-12-08T02:03:56.838Z",
+      "updated": "2026-12-09T14:57:29.197Z"
+    },
+    {
+      "id": 2114218485,
+      "productId": 3741416777,
+      "name": "Party Pack",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Party Pack",
+      "displayDescription": "Unlocks 5 party blocks: a disco ball, party lights, confetti blocks, a birthday cake and a DJ table.",
+      "displayIconImageAssetId": 134021376472531,
+      "created": "2026-12-08T02:04:52.95Z",
+      "updated": "2026-12-09T14:57:29.197Z"
+    },
+    {
+      "id": 2122169863,
+      "productId": 3745094581,
+      "name": "Unlimited TNT",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Unlimited TNT",
+      "displayDescription": "Never run out of TNT! Blow up as much as you want on your plot, forever.",
+      "displayIconImageAssetId": 97115708222052,
+      "created": "2026-12-13T18:18:41.095Z",
+      "updated": "2026-12-14T15:22:02.839Z"
+    },
+    {
+      "id": 2128719062,
+      "productId": 3747783229,
+      "name": "All Block Packs",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "All Block Packs",
+      "displayDescription": "Unlock EVERY block pack in Build Your Pixel Island! at once: Christmas, Candy, Space, Ocean, Animal Decor, Party and Pink. Hundreds of blocks and decorations, yours forever - for much less than buying them one by one.",
+      "displayIconImageAssetId": 135313732247533,
+      "created": "2026-12-18T23:34:25.935Z",
+      "updated": "2026-12-18T23:35:14.678Z"
+    },
+    {
+      "id": 2113982481,
+      "productId": 3741416143,
+      "name": "Time of Day",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Time of Day",
+      "displayDescription": "Slide the time of day in My Plot: sunrise, sunset or a starry night with glowing lamps. Only you see your time of day.",
+      "displayIconImageAssetId": 109309659470518,
+      "created": "2026-12-08T02:03:00.878Z",
+      "updated": "2026-12-09T14:57:29.197Z"
+    },
+    {
+      "id": 2121119847,
+      "productId": 3745094356,
+      "name": "Gravity Coil",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Gravity Coil",
+      "displayDescription": "Jump twice as high, all the time! You can switch it on and off in the SHOP.",
+      "displayIconImageAssetId": 122607499779303,
+      "created": "2026-12-13T18:18:16.346Z",
+      "updated": "2026-12-15T11:39:52.71Z"
+    },
+    {
+      "id": 2129360230,
+      "productId": 3749473917,
+      "name": "Bigger Farm",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Bigger Farm",
+      "displayDescription": "Room for 24 animals on your plot instead of 12! Hatch more eggs and build the farm of your dreams. Yours forever.",
+      "displayIconImageAssetId": 84274052582403,
+      "created": "2026-12-21T15:44:46.653Z",
+      "updated": "2026-12-21T15:45:43.099Z"
+    },
+    {
+      "id": 2130299449,
+      "productId": 3748962905,
+      "name": "Jukebox",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Jukebox",
+      "displayDescription": "Put a Jukebox on your island and pick a song - everyone nearby hears it! 18 songs: pop, tropical, dance, retro and chill.",
+      "displayIconImageAssetId": 98523851054239,
+      "created": "2026-12-20T19:46:57.233Z",
+      "updated": "2026-12-21T12:44:03.435Z"
+    },
+    {
+      "id": 2120754275,
+      "productId": 3745094080,
+      "name": "Speed Coil",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "Speed Coil",
+      "displayDescription": "Run way faster, all the time! You can switch it on and off in the SHOP.",
+      "displayIconImageAssetId": 97513220478858,
+      "created": "2026-12-13T18:17:46.008Z",
+      "updated": "2026-12-15T11:39:52.71Z"
+    },
+    {
+      "id": 2124021161,
+      "productId": 3746855504,
+      "name": "ASMR Pack",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 745203493,
+        "name": "ChronoForge Games",
+        "deprecatedId": 11435827532
+      },
+      "displayName": "ASMR Pack",
+      "displayDescription": "Unlock the ASMR Pack forever: slime, jelly, kinetic sand, bubble wrap and pop it blocks that squish, crunch and pop when you build, plus a squishy bread, ASMR microphone, fidget spinner and more!",
+      "displayIconImageAssetId": 137141387013497,
+      "created": "2026-12-16T19:07:05.281Z",
+      "updated": "2026-12-16T20:49:34.329Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2114260915,
+        "productId": 3741604238,
+        "name": "Paint Tool",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Paint Tool",
+        "displayDescription": "Recolour any block! Unlocks the paint bucket (P) in your hotbar with 24 colours. Paint blocks, furniture and decorations, and your colours are saved with your island.",
+        "displayIconImageAssetId": 134869066382662,
+        "created": "2026-12-08T11:46:11.113Z",
+        "updated": "2026-12-14T22:33:56.323Z"
+      },
+      {
+        "id": 2114006503,
+        "productId": 3741415723,
+        "name": "Fly",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Fly",
+        "displayDescription": "Fly anywhere over the islands, forever! Press F (or the Fly button) to take off, Space to go up and Shift to go down.",
+        "displayIconImageAssetId": 108376476755379,
+        "created": "2026-12-08T02:01:49.279Z",
+        "updated": "2026-12-09T14:57:29.197Z"
+      },
+      {
+        "id": 2114230510,
+        "productId": 3741416239,
+        "name": "Christmas Pack",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Christmas Pack",
+        "displayDescription": "Unlocks 35 Christmas blocks and decorations: gift wrap with bows, glowing Christmas lights, cozy windows, a sleigh you can sit in, reindeer, a fireplace with stockings, ornaments, a Christmas tree, a snowman and more.",
+        "displayIconImageAssetId": 104439484185466,
+        "created": "2026-12-08T02:03:19.616Z",
+        "updated": "2026-12-13T21:19:02.13Z"
+      },
+      {
+        "id": 2113456501,
+        "productId": 3741416033,
+        "name": "Admin Commands",
+        "isForSale": true,
+        "price": 676,
+        "userBasePriceInRobux": 676,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Admin Commands",
+        "displayDescription": "Admin commands just for you: super speed, high jump, giant or tiny size, god mode, fire, sparkles, smoke and teleporting to any player. Open them with the Admin button.",
+        "displayIconImageAssetId": 114112864337945,
+        "created": "2026-12-08T02:02:42.487Z",
+        "updated": "2026-12-09T14:57:29.197Z"
+      },
+      {
+        "id": 2113632518,
+        "productId": 3741415926,
+        "name": "Rainbow Carpet",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Rainbow Carpet",
+        "displayDescription": "Ride Roblox's Rainbow Magic Carpet over the water and between the islands, forever! Press C (or the Carpet button) to get it.",
+        "displayIconImageAssetId": 91389693342922,
+        "created": "2026-12-08T02:02:22.956Z",
+        "updated": "2026-12-09T14:57:29.197Z"
+      },
+      {
+        "id": 2126922813,
+        "productId": 3746855092,
+        "name": "Pink Pack",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Pink Pack",
+        "displayDescription": "Unlock the Pink Pack forever: heart blocks, pink glitter, marble, blossom leaves, a princess crown, flamingo, heart bean bag, vanity and more!",
+        "displayIconImageAssetId": 83953486534316,
+        "created": "2026-12-16T19:05:55.16Z",
+        "updated": "2026-12-16T19:06:42.05Z"
+      },
+      {
+        "id": 2114176486,
+        "productId": 3741416329,
+        "name": "Candy Pack",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Candy Pack",
+        "displayDescription": "Unlocks 11 sweet blocks: candy cane, gingerbread, pink, blue and mint frosting, gumdrops, waffle blocks, cupcakes and ice cream cones.",
+        "displayIconImageAssetId": 105847444179526,
+        "created": "2026-12-08T02:03:37.601Z",
+        "updated": "2026-12-09T14:57:29.197Z"
+      },
+      {
+        "id": 2113638504,
+        "productId": 3741416670,
+        "name": "Animals Pack",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Animals Pack",
+        "displayDescription": "Unlocks 11 cute animals to put on your island: sheep, pig, cow, chicken, penguin, dog, cat, bunny, duck, fox and panda.",
+        "displayIconImageAssetId": 129554533537619,
+        "created": "2026-12-08T02:04:34.994Z",
+        "updated": "2026-12-09T14:57:29.197Z"
+      },
+      {
+        "id": 2114320506,
+        "productId": 3741416561,
+        "name": "Ocean Pack",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Ocean Pack",
+        "displayDescription": "Unlocks 9 ocean blocks: sea glass, sea tiles, seaweed, starfish, seashells, a jellyfish lamp, a treasure chest, an anchor and a ship wheel.",
+        "displayIconImageAssetId": 72317871492559,
+        "created": "2026-12-08T02:04:16.582Z",
+        "updated": "2026-12-09T14:57:29.197Z"
+      },
+      {
+        "id": 2114524493,
+        "productId": 3741416437,
+        "name": "Space Pack",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Space Pack",
+        "displayDescription": "Unlocks 8 space blocks: moon rock, meteorite, alien goo, starfield and galaxy blocks, space panels, a rocket and a UFO.",
+        "displayIconImageAssetId": 97596212470643,
+        "created": "2026-12-08T02:03:56.838Z",
+        "updated": "2026-12-09T14:57:29.197Z"
+      },
+      {
+        "id": 2114218485,
+        "productId": 3741416777,
+        "name": "Party Pack",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Party Pack",
+        "displayDescription": "Unlocks 5 party blocks: a disco ball, party lights, confetti blocks, a birthday cake and a DJ table.",
+        "displayIconImageAssetId": 134021376472531,
+        "created": "2026-12-08T02:04:52.95Z",
+        "updated": "2026-12-09T14:57:29.197Z"
+      },
+      {
+        "id": 2122169863,
+        "productId": 3745094581,
+        "name": "Unlimited TNT",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Unlimited TNT",
+        "displayDescription": "Never run out of TNT! Blow up as much as you want on your plot, forever.",
+        "displayIconImageAssetId": 97115708222052,
+        "created": "2026-12-13T18:18:41.095Z",
+        "updated": "2026-12-14T15:22:02.839Z"
+      },
+      {
+        "id": 2128719062,
+        "productId": 3747783229,
+        "name": "All Block Packs",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "All Block Packs",
+        "displayDescription": "Unlock EVERY block pack in Build Your Pixel Island! at once: Christmas, Candy, Space, Ocean, Animal Decor, Party and Pink. Hundreds of blocks and decorations, yours forever - for much less than buying them one by one.",
+        "displayIconImageAssetId": 135313732247533,
+        "created": "2026-12-18T23:34:25.935Z",
+        "updated": "2026-12-18T23:35:14.678Z"
+      },
+      {
+        "id": 2113982481,
+        "productId": 3741416143,
+        "name": "Time of Day",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Time of Day",
+        "displayDescription": "Slide the time of day in My Plot: sunrise, sunset or a starry night with glowing lamps. Only you see your time of day.",
+        "displayIconImageAssetId": 109309659470518,
+        "created": "2026-12-08T02:03:00.878Z",
+        "updated": "2026-12-09T14:57:29.197Z"
+      },
+      {
+        "id": 2121119847,
+        "productId": 3745094356,
+        "name": "Gravity Coil",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Gravity Coil",
+        "displayDescription": "Jump twice as high, all the time! You can switch it on and off in the SHOP.",
+        "displayIconImageAssetId": 122607499779303,
+        "created": "2026-12-13T18:18:16.346Z",
+        "updated": "2026-12-15T11:39:52.71Z"
+      },
+      {
+        "id": 2129360230,
+        "productId": 3749473917,
+        "name": "Bigger Farm",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Bigger Farm",
+        "displayDescription": "Room for 24 animals on your plot instead of 12! Hatch more eggs and build the farm of your dreams. Yours forever.",
+        "displayIconImageAssetId": 84274052582403,
+        "created": "2026-12-21T15:44:46.653Z",
+        "updated": "2026-12-21T15:45:43.099Z"
+      },
+      {
+        "id": 2130299449,
+        "productId": 3748962905,
+        "name": "Jukebox",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Jukebox",
+        "displayDescription": "Put a Jukebox on your island and pick a song - everyone nearby hears it! 18 songs: pop, tropical, dance, retro and chill.",
+        "displayIconImageAssetId": 98523851054239,
+        "created": "2026-12-20T19:46:57.233Z",
+        "updated": "2026-12-21T12:44:03.435Z"
+      },
+      {
+        "id": 2120754275,
+        "productId": 3745094080,
+        "name": "Speed Coil",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "Speed Coil",
+        "displayDescription": "Run way faster, all the time! You can switch it on and off in the SHOP.",
+        "displayIconImageAssetId": 97513220478858,
+        "created": "2026-12-13T18:17:46.008Z",
+        "updated": "2026-12-15T11:39:52.71Z"
+      },
+      {
+        "id": 2124021161,
+        "productId": 3746855504,
+        "name": "ASMR Pack",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 745203493,
+          "name": "ChronoForge Games",
+          "deprecatedId": 11435827532
+        },
+        "displayName": "ASMR Pack",
+        "displayDescription": "Unlock the ASMR Pack forever: slime, jelly, kinetic sand, bubble wrap and pop it blocks that squish, crunch and pop when you build, plus a squishy bread, ASMR microphone, fidget spinner and more!",
+        "displayIconImageAssetId": 137141387013497,
+        "created": "2026-12-16T19:07:05.281Z",
+        "updated": "2026-12-16T20:49:34.329Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
+}
