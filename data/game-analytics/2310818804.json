@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 2310818804,
-  "checked_at": "2026-12-22T06:13:39Z",
+  "checked_at": "2026-12-22T07:42:10Z",
   "chart_entry": {
     "universe_id": 2310818804,
     "name": "Kamehameha Simulator",
-    "playing": 3951,
+    "playing": 3524,
     "root_place_id": 6272203991,
     "creator": "SPACEDUDZ",
-    "visits": 4663028,
+    "visits": 4688965,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3374ddbd45cb7409d7ee3e41a80d10df/150/150/Image/Png/noFilter",
     "rank_change": 1,
-    "rank": 89
+    "rank": 88
   },
   "robloxGame": {
     "id": 2310818804,
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": true,
     "copyingAllowed": false,
-    "playing": 3951,
-    "visits": 4663028,
+    "playing": 3525,
+    "visits": 4688965,
     "maxPlayers": 12,
     "created": "2021-01-20T04:16:22.623Z",
-    "updated": "2026-12-22T03:55:03.96Z",
+    "updated": "2026-12-22T06:46:26.103Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "action",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 291537,
+    "favoritedCount": 292574,
     "canonicalUrlPath": "/games/6272203991/Kamehameha-Simulator",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3374ddbd45cb7409d7ee3e41a80d10df/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2021-01-20T04:16:22.623Z",
-      "updated": "2026-12-22T03:55:03.96Z",
-      "playing": 3958,
-      "visits": 4664356,
-      "favorites": 291601,
-      "likes": 4340,
-      "dislikes": 931,
+      "updated": "2026-12-22T06:46:26.103Z",
+      "playing": 3549,
+      "visits": 4690114,
+      "favorites": 292639,
+      "likes": 4352,
+      "dislikes": 934,
       "likeRatio": 82.3,
       "peak": 12231,
       "peakAt": 1797699600,
@@ -84,7 +84,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 6064,
+        "avgPlaying": 6031,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,9 +105,6 @@
         }
       },
       "spark": [
-        4269,
-        4111,
-        3944,
         4000,
         4070,
         4107,
@@ -152,12 +149,22 @@
         5049,
         4607,
         4319,
-        4077
+        4077,
+        3760,
+        3670,
+        3551
       ],
       "url": "https://www.roblox.com/games/6272203991",
-      "change1h": -11.7,
-      "change24h": -9,
+      "change1h": -5.2,
+      "change24h": -10.4,
       "updates": [
+        {
+          "ts": 1797921000,
+          "playing": 3760,
+          "before": 4694,
+          "after": 3606,
+          "pct": -23.2
+        },
         {
           "ts": 1797905700,
           "playing": 6322,
@@ -220,13 +227,6 @@
           "before": 10720,
           "after": 9071,
           "pct": -15.4
-        },
-        {
-          "ts": 1797635700,
-          "playing": 10116,
-          "before": 10375,
-          "after": 10623,
-          "pct": 2.4
         }
       ]
     }
@@ -299,9 +299,9 @@
       "id": 2130612586,
       "productId": 3749753647,
       "name": "Sandbox Mode",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 400,
+      "userBasePriceInRobux": 400,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -314,7 +314,7 @@
       "displayDescription": "Turn your private server into a sandbox. You need to own the private server to switch it on.\n\n• All moves unlocked for everyone in the server\n• Spawn any NPC or boss, as many as you like, as enemies or allies\n• Rules you control: no cooldowns, no stun, no damage, no ragdolls\n• Wear any NPC or boss as a skin\n• Teams, free camera and hide HUD for fights and videos\n• Kick players and shut down your own server\n\nFriends in your server who also own the pass get the spawn menu too.\n\nSandbox servers are for fun: no XP, drops or kills are earned there, and once a server is a sandbox it stays one until it shuts down.",
       "displayIconImageAssetId": 99652802849672,
       "created": "2026-12-22T01:31:42.421Z",
-      "updated": "2026-12-22T05:19:46.71Z"
+      "updated": "2026-12-22T06:30:17.258Z"
     }
   ],
   "errors": [],
@@ -387,9 +387,9 @@
         "id": 2130612586,
         "productId": 3749753647,
         "name": "Sandbox Mode",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 400,
+        "userBasePriceInRobux": 400,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -402,7 +402,7 @@
         "displayDescription": "Turn your private server into a sandbox. You need to own the private server to switch it on.\n\n• All moves unlocked for everyone in the server\n• Spawn any NPC or boss, as many as you like, as enemies or allies\n• Rules you control: no cooldowns, no stun, no damage, no ragdolls\n• Wear any NPC or boss as a skin\n• Teams, free camera and hide HUD for fights and videos\n• Kick players and shut down your own server\n\nFriends in your server who also own the pass get the spawn menu too.\n\nSandbox servers are for fun: no XP, drops or kills are earned there, and once a server is a sandbox it stays one until it shuts down.",
         "displayIconImageAssetId": 99652802849672,
         "created": "2026-12-22T01:31:42.421Z",
-        "updated": "2026-12-22T05:19:46.71Z"
+        "updated": "2026-12-22T06:30:17.258Z"
       }
     ],
     "nextPageToken": ""
