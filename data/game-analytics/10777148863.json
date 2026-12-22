@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777148863,
-  "checked_at": "2026-12-22T20:12:29Z",
+  "checked_at": "2026-12-22T21:08:13Z",
   "chart_entry": {
     "universe_id": 10777148863,
     "name": "Survival Games",
-    "playing": 4202,
+    "playing": 4089,
     "root_place_id": 124321724131587,
     "creator": "",
     "visits": null,
@@ -13,47 +13,7 @@
     "rank_change": 0,
     "rank": 73
   },
-  "robloxGame": {
-    "id": 10777148863,
-    "rootPlaceId": 124321724131587,
-    "name": "Survival Games",
-    "description": "Welcome to the Survival Games\n\n🕊️ Make friends\n🏹 Find rare loot\n⚔️ Fight to the death\n\n📺 The Construct thanks you for your participation ",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 776424660,
-      "name": "Hook Inc",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": true
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 4210,
-    "visits": 6884962,
-    "maxPlayers": 50,
-    "created": "2026-11-16T18:05:47.737Z",
-    "updated": "2026-12-22T06:29:12.761Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Action",
-    "genre_l2": "Battlegrounds & Fighting",
-    "untranslated_genre_l1": "action",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 127623,
-    "canonicalUrlPath": "/games/124321724131587/Survival-Games",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10777148863,
@@ -69,22 +29,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-403fd64061c746f9ff3c9445a08d9cfd/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-16T18:05:47.737Z",
-      "updated": "2026-12-22T06:29:12.761Z",
-      "playing": 4166,
-      "visits": 6887987,
-      "favorites": 127705,
-      "likes": 21342,
-      "dislikes": 1988,
+      "updated": "2026-12-22T20:43:01.973Z",
+      "playing": 3960,
+      "visits": 6919814,
+      "favorites": 128505,
+      "likes": 21526,
+      "dislikes": 2005,
       "likeRatio": 91.5,
-      "peak": 4166,
-      "peakAt": 1797970349,
+      "peak": 4201,
+      "peakAt": 1797970500,
       "trackedSince": 1797165000,
       "estRevenue": {
         "monthlyUsd": 24568,
         "lowUsd": 9827,
         "highUsd": 61421,
         "monthlyRobux": 6465369,
-        "avgPlaying": 3193,
+        "avgPlaying": 3213,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +65,6 @@
         }
       },
       "spark": [
-        3599,
-        3461,
         3394,
         3271,
         3089,
@@ -152,12 +110,21 @@
         3954,
         3936,
         4012,
-        4146
+        4146,
+        4025,
+        3950
       ],
       "url": "https://www.roblox.com/games/124321724131587",
-      "change1h": 10.2,
-      "change24h": 15.5,
+      "change1h": -4.9,
+      "change24h": 13,
       "updates": [
+        {
+          "ts": 1797972300,
+          "playing": 3949,
+          "before": 3998,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797921000,
           "playing": 2768,
@@ -220,13 +187,6 @@
           "before": 2708,
           "after": 2818,
           "pct": 4.1
-        },
-        {
-          "ts": 1797561000,
-          "playing": 1840,
-          "before": 2028,
-          "after": 1718,
-          "pct": -15.3
         }
       ]
     }
