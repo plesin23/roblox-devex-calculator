@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10778051662,
-  "checked_at": "2026-12-22T01:33:57Z",
+  "checked_at": "2026-12-22T03:14:38Z",
   "chart_entry": {
     "universe_id": 10778051662,
     "name": "Flip for Profit [X-MAS 🎄]",
-    "playing": 27795,
+    "playing": 27028,
     "root_place_id": 85908534123135,
     "creator": "Marketplace Flipper",
-    "visits": 8857957,
+    "visits": 8991321,
     "icon_url": "https://tr.rbxcdn.com/180DAY-693f585ed81d6492f266d5071a839e7c/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 16
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10778051662,
+    "rootPlaceId": 85908534123135,
+    "name": "Flip for Profit [X-MAS 🎄]",
+    "description": "Start with just a basic truck buy items from the marketplace fix them up and flip them for a profit! ",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 167287897,
+      "name": "Marketplace Flipper",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 27031,
+    "visits": 8991321,
+    "maxPlayers": 30,
+    "created": "2026-11-20T18:18:00.883Z",
+    "updated": "2026-12-22T02:32:41.933Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Vehicle Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 52080,
+    "canonicalUrlPath": "/games/85908534123135/Flip-for-Profit",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10778051662,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-693f585ed81d6492f266d5071a839e7c/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-11-20T18:18:00.883Z",
-      "updated": "2026-12-21T18:54:07.526Z",
-      "playing": 27795,
-      "visits": 8860162,
-      "favorites": 51566,
-      "likes": 9370,
-      "dislikes": 1938,
+      "updated": "2026-12-22T02:32:41.933Z",
+      "playing": 27031,
+      "visits": 8993927,
+      "favorites": 52091,
+      "likes": 9506,
+      "dislikes": 1963,
       "likeRatio": 82.9,
       "peak": 36000,
       "peakAt": 1797795000,
@@ -44,7 +84,7 @@
         "lowUsd": 134823,
         "highUsd": 359528,
         "monthlyRobux": 59132949,
-        "avgPlaying": 24060,
+        "avgPlaying": 23790,
         "basis": "Top Earning chart",
         "earningRank": 62,
         "tiers": {
@@ -63,9 +103,6 @@
         }
       },
       "spark": [
-        32036,
-        31760,
-        31445,
         30400,
         29144,
         27744,
@@ -110,12 +147,22 @@
         27112,
         27188,
         27730,
-        27705
+        27705,
+        27938,
+        27760,
+        27410
       ],
       "url": "https://www.roblox.com/games/85908534123135",
-      "change1h": 2.2,
-      "change24h": -10.9,
+      "change1h": -3.2,
+      "change24h": -12.9,
       "updates": [
+        {
+          "ts": 1797906600,
+          "playing": 27760,
+          "before": 27491,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797872400,
           "playing": 28680,
@@ -178,13 +225,6 @@
           "before": 19427,
           "after": 24369,
           "pct": 25.4
-        },
-        {
-          "ts": 1797529500,
-          "playing": 16027,
-          "before": 14065,
-          "after": 18901,
-          "pct": 34.4
         }
       ]
     }
