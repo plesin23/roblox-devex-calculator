@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10780203862,
-  "checked_at": "2026-12-22T12:06:46Z",
+  "checked_at": "2026-12-22T13:33:05Z",
   "chart_entry": {
     "universe_id": 10780203862,
     "name": "Funny Bunny[1-4]",
-    "playing": 6125,
+    "playing": 6787,
     "root_place_id": 92392444713742,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 20,
       "created": "2026-12-01T14:12:38.222Z",
       "updated": "2026-12-22T08:39:00.115Z",
-      "playing": 5941,
-      "visits": 2837620,
-      "favorites": 41223,
-      "likes": 1081,
-      "dislikes": 305,
-      "likeRatio": 78,
+      "playing": 6768,
+      "visits": 2913967,
+      "favorites": 42319,
+      "likes": 1103,
+      "dislikes": 317,
+      "likeRatio": 77.7,
       "peak": 9813,
       "peakAt": 1797858000,
       "trackedSince": 1797431400,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 5702,
+        "avgPlaying": 5529,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        9610,
-        9813,
-        9768,
         9434,
         9605,
         9375,
@@ -112,11 +109,14 @@
         4001,
         4589,
         5467,
-        6086
+        6086,
+        6560,
+        6934,
+        6834
       ],
       "url": "https://www.roblox.com/games/92392444713742",
-      "change1h": 21.5,
-      "change24h": -34.8,
+      "change1h": 3.2,
+      "change24h": -30.7,
       "updates": [
         {
           "ts": 1797919200,
@@ -192,6 +192,90 @@
     }
   },
   "passes": [
+    {
+      "id": 2117912147,
+      "productId": 3743093305,
+      "name": "Реактивный ранец",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Реактивный ранец",
+      "displayDescription": "Реактивный ранец и запас топлива для полёта в Mega Bunny Bro.",
+      "displayIconImageAssetId": 80172737135081,
+      "created": "2026-12-11T10:48:37.997Z",
+      "updated": "2026-12-18T19:11:38.066Z"
+    },
+    {
+      "id": 2117900539,
+      "productId": 3743230813,
+      "name": "Набор Galaxy",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Набор Galaxy",
+      "displayDescription": "Открывает расцветку Galaxy в гардеробе Mega Bunny Bro.",
+      "displayIconImageAssetId": 131189114498325,
+      "created": "2026-12-11T15:20:56.407Z",
+      "updated": "2026-12-18T15:40:48.643Z"
+    },
+    {
+      "id": 2132672535,
+      "productId": 3747557430,
+      "name": "First Steps",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "First Steps",
+      "displayDescription": "Chocolate skin, 3 revives, 1 skip and 3 carrots. One-time bonus.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T13:05:11.195Z",
+      "updated": "2026-12-18T15:40:54.137Z"
+    },
+    {
+      "id": 2130470706,
+      "productId": 3747557394,
+      "name": "Funny Bunny VIP",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1033420601,
+        "name": "LuckyDayStudio",
+        "deprecatedId": 12065059881
+      },
+      "displayName": "Funny Bunny VIP",
+      "displayDescription": "King skin, Royal aura, gold display name, double weekly and playtime rewards. Includes 8 revives, 10 skips and 6 carrots once.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T13:05:04.2Z",
+      "updated": "2026-12-21T09:24:09.776Z"
+    },
     {
       "id": 2128793028,
       "productId": 3748833435,
@@ -382,48 +466,6 @@
       "updated": "2026-12-18T15:12:27.275Z"
     },
     {
-      "id": 2132672535,
-      "productId": 3747557430,
-      "name": "First Steps",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "First Steps",
-      "displayDescription": "Chocolate skin, 3 revives, 1 skip and 3 carrots. One-time bonus.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T13:05:11.195Z",
-      "updated": "2026-12-18T15:40:54.137Z"
-    },
-    {
-      "id": 2130470706,
-      "productId": 3747557394,
-      "name": "Funny Bunny VIP",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Funny Bunny VIP",
-      "displayDescription": "King skin, Royal aura, gold display name, double weekly and playtime rewards. Includes 8 revives, 10 skips and 6 carrots once.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T13:05:04.2Z",
-      "updated": "2026-12-21T09:24:09.776Z"
-    },
-    {
       "id": 2118206610,
       "productId": 3743230883,
       "name": "Набор «Лава»",
@@ -443,27 +485,6 @@
       "displayIconImageAssetId": 91201157116092,
       "created": "2026-12-11T15:21:05.77Z",
       "updated": "2026-12-18T15:40:51.144Z"
-    },
-    {
-      "id": 2117900539,
-      "productId": 3743230813,
-      "name": "Набор Galaxy",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Набор Galaxy",
-      "displayDescription": "Открывает расцветку Galaxy в гардеробе Mega Bunny Bro.",
-      "displayIconImageAssetId": 131189114498325,
-      "created": "2026-12-11T15:20:56.407Z",
-      "updated": "2026-12-18T15:40:48.643Z"
     },
     {
       "id": 2117774234,
@@ -508,27 +529,6 @@
       "updated": "2026-12-20T19:47:30.453Z"
     },
     {
-      "id": 2117912147,
-      "productId": 3743093305,
-      "name": "Реактивный ранец",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1033420601,
-        "name": "LuckyDayStudio",
-        "deprecatedId": 12065059881
-      },
-      "displayName": "Реактивный ранец",
-      "displayDescription": "Реактивный ранец и запас топлива для полёта в Mega Bunny Bro.",
-      "displayIconImageAssetId": 80172737135081,
-      "created": "2026-12-11T10:48:37.997Z",
-      "updated": "2026-12-18T19:11:38.066Z"
-    },
-    {
       "id": 2121809752,
       "productId": 3745027459,
       "name": "Carrot Patrol",
@@ -553,6 +553,90 @@
   "errors": [],
   "passes_response": {
     "gamePasses": [
+      {
+        "id": 2117912147,
+        "productId": 3743093305,
+        "name": "Реактивный ранец",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Реактивный ранец",
+        "displayDescription": "Реактивный ранец и запас топлива для полёта в Mega Bunny Bro.",
+        "displayIconImageAssetId": 80172737135081,
+        "created": "2026-12-11T10:48:37.997Z",
+        "updated": "2026-12-18T19:11:38.066Z"
+      },
+      {
+        "id": 2117900539,
+        "productId": 3743230813,
+        "name": "Набор Galaxy",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Набор Galaxy",
+        "displayDescription": "Открывает расцветку Galaxy в гардеробе Mega Bunny Bro.",
+        "displayIconImageAssetId": 131189114498325,
+        "created": "2026-12-11T15:20:56.407Z",
+        "updated": "2026-12-18T15:40:48.643Z"
+      },
+      {
+        "id": 2132672535,
+        "productId": 3747557430,
+        "name": "First Steps",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "First Steps",
+        "displayDescription": "Chocolate skin, 3 revives, 1 skip and 3 carrots. One-time bonus.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T13:05:11.195Z",
+        "updated": "2026-12-18T15:40:54.137Z"
+      },
+      {
+        "id": 2130470706,
+        "productId": 3747557394,
+        "name": "Funny Bunny VIP",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1033420601,
+          "name": "LuckyDayStudio",
+          "deprecatedId": 12065059881
+        },
+        "displayName": "Funny Bunny VIP",
+        "displayDescription": "King skin, Royal aura, gold display name, double weekly and playtime rewards. Includes 8 revives, 10 skips and 6 carrots once.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T13:05:04.2Z",
+        "updated": "2026-12-21T09:24:09.776Z"
+      },
       {
         "id": 2128793028,
         "productId": 3748833435,
@@ -743,48 +827,6 @@
         "updated": "2026-12-18T15:12:27.275Z"
       },
       {
-        "id": 2132672535,
-        "productId": 3747557430,
-        "name": "First Steps",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "First Steps",
-        "displayDescription": "Chocolate skin, 3 revives, 1 skip and 3 carrots. One-time bonus.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T13:05:11.195Z",
-        "updated": "2026-12-18T15:40:54.137Z"
-      },
-      {
-        "id": 2130470706,
-        "productId": 3747557394,
-        "name": "Funny Bunny VIP",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Funny Bunny VIP",
-        "displayDescription": "King skin, Royal aura, gold display name, double weekly and playtime rewards. Includes 8 revives, 10 skips and 6 carrots once.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T13:05:04.2Z",
-        "updated": "2026-12-21T09:24:09.776Z"
-      },
-      {
         "id": 2118206610,
         "productId": 3743230883,
         "name": "Набор «Лава»",
@@ -804,27 +846,6 @@
         "displayIconImageAssetId": 91201157116092,
         "created": "2026-12-11T15:21:05.77Z",
         "updated": "2026-12-18T15:40:51.144Z"
-      },
-      {
-        "id": 2117900539,
-        "productId": 3743230813,
-        "name": "Набор Galaxy",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Набор Galaxy",
-        "displayDescription": "Открывает расцветку Galaxy в гардеробе Mega Bunny Bro.",
-        "displayIconImageAssetId": 131189114498325,
-        "created": "2026-12-11T15:20:56.407Z",
-        "updated": "2026-12-18T15:40:48.643Z"
       },
       {
         "id": 2117774234,
@@ -867,27 +888,6 @@
         "displayIconImageAssetId": 122781045775778,
         "created": "2026-12-11T10:48:48.893Z",
         "updated": "2026-12-20T19:47:30.453Z"
-      },
-      {
-        "id": 2117912147,
-        "productId": 3743093305,
-        "name": "Реактивный ранец",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1033420601,
-          "name": "LuckyDayStudio",
-          "deprecatedId": 12065059881
-        },
-        "displayName": "Реактивный ранец",
-        "displayDescription": "Реактивный ранец и запас топлива для полёта в Mega Bunny Bro.",
-        "displayIconImageAssetId": 80172737135081,
-        "created": "2026-12-11T10:48:37.997Z",
-        "updated": "2026-12-18T19:11:38.066Z"
       },
       {
         "id": 2121809752,

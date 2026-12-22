@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774963532,
-  "checked_at": "2026-12-22T12:07:23Z",
+  "checked_at": "2026-12-22T13:31:35Z",
   "chart_entry": {
     "universe_id": 10774963532,
     "name": "50 Player Musical Chairs",
-    "playing": 15989,
+    "playing": 19033,
     "root_place_id": 127682143676579,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-a7dcca41d3b50e1fb0817fd3e9ce64c4/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-06T14:58:46.295Z",
-      "updated": "2026-12-20T21:01:41.806Z",
-      "playing": 16100,
-      "visits": 23656245,
-      "favorites": 1236368,
-      "likes": 8104,
-      "dislikes": 2189,
+      "updated": "2026-12-22T13:27:13.735Z",
+      "playing": 19078,
+      "visits": 23820984,
+      "favorites": 1245065,
+      "likes": 8140,
+      "dislikes": 2205,
       "likeRatio": 78.7,
       "peak": 22781,
       "peakAt": 1797872400,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 16550,
+        "avgPlaying": 16431,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        19357,
-        20241,
-        20930,
         21127,
         21715,
         21782,
@@ -112,12 +109,22 @@
         13522,
         14053,
         14748,
-        15991
+        15991,
+        16891,
+        18286,
+        19078
       ],
       "url": "https://www.roblox.com/games/127682143676579",
-      "change1h": 14,
-      "change24h": -10.6,
+      "change1h": 12.9,
+      "change24h": -8.8,
       "updates": [
+        {
+          "ts": 1797946200,
+          "playing": 19078,
+          "before": 15688,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797795000,
           "playing": 18853,
@@ -180,13 +187,6 @@
           "before": 10111,
           "after": 11293,
           "pct": 11.7
-        },
-        {
-          "ts": 1797259500,
-          "playing": 9868,
-          "before": null,
-          "after": 10111,
-          "pct": null
         }
       ]
     }

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779887351,
-  "checked_at": "2026-12-22T12:07:18Z",
+  "checked_at": "2026-12-22T13:33:37Z",
   "chart_entry": {
     "universe_id": 10779887351,
     "name": "[1-4 PLAYER] Do Not Swerve!",
-    "playing": 1264,
+    "playing": 1854,
     "root_place_id": 135369384333679,
     "creator": "",
     "visits": null,
@@ -30,44 +30,41 @@
       "maxPlayers": 12,
       "created": "2026-11-29T22:16:53.472Z",
       "updated": "2026-12-22T01:22:29.084Z",
-      "playing": 1242,
-      "visits": 2615625,
-      "favorites": 33827,
-      "likes": 756,
-      "dislikes": 521,
-      "likeRatio": 59.2,
+      "playing": 1929,
+      "visits": 2635626,
+      "favorites": 34202,
+      "likes": 759,
+      "dislikes": 526,
+      "likeRatio": 59.1,
       "peak": 3898,
       "peakAt": 1797882300,
       "trackedSince": 1797186600,
       "estRevenue": {
-        "monthlyUsd": 22790,
-        "lowUsd": 9116,
-        "highUsd": 56974,
-        "monthlyRobux": 5997273,
-        "avgPlaying": 2478,
+        "monthlyUsd": 22689,
+        "lowUsd": 9075,
+        "highUsd": 56722,
+        "monthlyRobux": 5970719,
+        "avgPlaying": 2467,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9116,
-            "robux": 2398909,
+            "usd": 9075,
+            "robux": 2388288,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 22790,
-            "robux": 5997273,
+            "usd": 22689,
+            "robux": 5970719,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 56974,
-            "robux": 14993183,
+            "usd": 56722,
+            "robux": 14926799,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        1587,
-        1845,
-        2039,
         2279,
         2457,
         2537,
@@ -112,11 +109,14 @@
         1110,
         1080,
         1125,
-        1263
+        1263,
+        1404,
+        1613,
+        1915
       ],
       "url": "https://www.roblox.com/games/135369384333679",
-      "change1h": 12.6,
-      "change24h": -8.3,
+      "change1h": 37.4,
+      "change24h": -5.4,
       "updates": [
         {
           "ts": 1797896700,
@@ -192,6 +192,69 @@
     }
   },
   "passes": [
+    {
+      "id": 2123811304,
+      "productId": 3746724669,
+      "name": "Auto Wipe + Anti-Crack",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 295243602,
+        "name": "Flatline Lab",
+        "deprecatedId": 12086597059
+      },
+      "displayName": "Auto Wipe + Anti-Crack",
+      "displayDescription": "Snow and mud slide off, birds bounce off, the glass never cracks: no repair bills.",
+      "displayIconImageAssetId": 128888176282788,
+      "created": "2026-12-16T12:17:19.51Z",
+      "updated": "2026-12-18T12:46:27.471Z"
+    },
+    {
+      "id": 2127242546,
+      "productId": 3746724598,
+      "name": "Golden Hands",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 295243602,
+        "name": "Flatline Lab",
+        "deprecatedId": 12086597059
+      },
+      "displayName": "Golden Hands",
+      "displayDescription": "Gold gloves: surgery steps 30% faster and tools never fly out of your hands.",
+      "displayIconImageAssetId": 77596163353860,
+      "created": "2026-12-16T12:17:03.453Z",
+      "updated": "2026-12-18T12:46:27.471Z"
+    },
+    {
+      "id": 2123769252,
+      "productId": 3746724806,
+      "name": "Extra Time",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 295243602,
+        "name": "Flatline Lab",
+        "deprecatedId": 12086597059
+      },
+      "displayName": "Extra Time",
+      "displayDescription": "+30 seconds on every delivery.",
+      "displayIconImageAssetId": 83053736429461,
+      "created": "2026-12-16T12:17:47.245Z",
+      "updated": "2026-12-18T12:46:27.471Z"
+    },
     {
       "id": 2129365156,
       "productId": 3748867886,
@@ -277,27 +340,6 @@
       "updated": "2026-12-18T13:03:25.036Z"
     },
     {
-      "id": 2123769252,
-      "productId": 3746724806,
-      "name": "Extra Time",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 295243602,
-        "name": "Flatline Lab",
-        "deprecatedId": 12086597059
-      },
-      "displayName": "Extra Time",
-      "displayDescription": "+30 seconds on every delivery.",
-      "displayIconImageAssetId": 83053736429461,
-      "created": "2026-12-16T12:17:47.245Z",
-      "updated": "2026-12-18T12:46:27.471Z"
-    },
-    {
       "id": 2126650668,
       "productId": 3746724750,
       "name": "Magnetic Tray",
@@ -316,48 +358,6 @@
       "displayDescription": "Tools never slide off when the ambulance swerves.",
       "displayIconImageAssetId": 120018297484512,
       "created": "2026-12-16T12:17:33.649Z",
-      "updated": "2026-12-18T12:46:27.471Z"
-    },
-    {
-      "id": 2123811304,
-      "productId": 3746724669,
-      "name": "Auto Wipe + Anti-Crack",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 295243602,
-        "name": "Flatline Lab",
-        "deprecatedId": 12086597059
-      },
-      "displayName": "Auto Wipe + Anti-Crack",
-      "displayDescription": "Snow and mud slide off, birds bounce off, the glass never cracks: no repair bills.",
-      "displayIconImageAssetId": 128888176282788,
-      "created": "2026-12-16T12:17:19.51Z",
-      "updated": "2026-12-18T12:46:27.471Z"
-    },
-    {
-      "id": 2127242546,
-      "productId": 3746724598,
-      "name": "Golden Hands",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 295243602,
-        "name": "Flatline Lab",
-        "deprecatedId": 12086597059
-      },
-      "displayName": "Golden Hands",
-      "displayDescription": "Gold gloves: surgery steps 30% faster and tools never fly out of your hands.",
-      "displayIconImageAssetId": 77596163353860,
-      "created": "2026-12-16T12:17:03.453Z",
       "updated": "2026-12-18T12:46:27.471Z"
     },
     {
@@ -638,6 +638,69 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2123811304,
+        "productId": 3746724669,
+        "name": "Auto Wipe + Anti-Crack",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 295243602,
+          "name": "Flatline Lab",
+          "deprecatedId": 12086597059
+        },
+        "displayName": "Auto Wipe + Anti-Crack",
+        "displayDescription": "Snow and mud slide off, birds bounce off, the glass never cracks: no repair bills.",
+        "displayIconImageAssetId": 128888176282788,
+        "created": "2026-12-16T12:17:19.51Z",
+        "updated": "2026-12-18T12:46:27.471Z"
+      },
+      {
+        "id": 2127242546,
+        "productId": 3746724598,
+        "name": "Golden Hands",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 295243602,
+          "name": "Flatline Lab",
+          "deprecatedId": 12086597059
+        },
+        "displayName": "Golden Hands",
+        "displayDescription": "Gold gloves: surgery steps 30% faster and tools never fly out of your hands.",
+        "displayIconImageAssetId": 77596163353860,
+        "created": "2026-12-16T12:17:03.453Z",
+        "updated": "2026-12-18T12:46:27.471Z"
+      },
+      {
+        "id": 2123769252,
+        "productId": 3746724806,
+        "name": "Extra Time",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 295243602,
+          "name": "Flatline Lab",
+          "deprecatedId": 12086597059
+        },
+        "displayName": "Extra Time",
+        "displayDescription": "+30 seconds on every delivery.",
+        "displayIconImageAssetId": 83053736429461,
+        "created": "2026-12-16T12:17:47.245Z",
+        "updated": "2026-12-18T12:46:27.471Z"
+      },
+      {
         "id": 2129365156,
         "productId": 3748867886,
         "name": "Candy Magnet",
@@ -722,27 +785,6 @@
         "updated": "2026-12-18T13:03:25.036Z"
       },
       {
-        "id": 2123769252,
-        "productId": 3746724806,
-        "name": "Extra Time",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 295243602,
-          "name": "Flatline Lab",
-          "deprecatedId": 12086597059
-        },
-        "displayName": "Extra Time",
-        "displayDescription": "+30 seconds on every delivery.",
-        "displayIconImageAssetId": 83053736429461,
-        "created": "2026-12-16T12:17:47.245Z",
-        "updated": "2026-12-18T12:46:27.471Z"
-      },
-      {
         "id": 2126650668,
         "productId": 3746724750,
         "name": "Magnetic Tray",
@@ -761,48 +803,6 @@
         "displayDescription": "Tools never slide off when the ambulance swerves.",
         "displayIconImageAssetId": 120018297484512,
         "created": "2026-12-16T12:17:33.649Z",
-        "updated": "2026-12-18T12:46:27.471Z"
-      },
-      {
-        "id": 2123811304,
-        "productId": 3746724669,
-        "name": "Auto Wipe + Anti-Crack",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 295243602,
-          "name": "Flatline Lab",
-          "deprecatedId": 12086597059
-        },
-        "displayName": "Auto Wipe + Anti-Crack",
-        "displayDescription": "Snow and mud slide off, birds bounce off, the glass never cracks: no repair bills.",
-        "displayIconImageAssetId": 128888176282788,
-        "created": "2026-12-16T12:17:19.51Z",
-        "updated": "2026-12-18T12:46:27.471Z"
-      },
-      {
-        "id": 2127242546,
-        "productId": 3746724598,
-        "name": "Golden Hands",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 295243602,
-          "name": "Flatline Lab",
-          "deprecatedId": 12086597059
-        },
-        "displayName": "Golden Hands",
-        "displayDescription": "Gold gloves: surgery steps 30% faster and tools never fly out of your hands.",
-        "displayIconImageAssetId": 77596163353860,
-        "created": "2026-12-16T12:17:03.453Z",
         "updated": "2026-12-18T12:46:27.471Z"
       },
       {
