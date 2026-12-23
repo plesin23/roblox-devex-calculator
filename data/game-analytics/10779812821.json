@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10779812821,
-  "checked_at": "2026-12-23T21:04:49Z",
+  "checked_at": "2026-12-23T22:02:33Z",
   "chart_entry": {
     "universe_id": 10779812821,
     "name": "Feed a Million People [BETA]",
-    "playing": 10820,
+    "playing": 10502,
     "root_place_id": 102015885395477,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-e25c07a6032f19c17f13286dc717ef40/150/150/Image/Png/noFilter",
-    "rank_change": -2,
-    "rank": 41
+    "rank_change": 1,
+    "rank": 40
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-e25c07a6032f19c17f13286dc717ef40/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-29T15:49:17.692Z",
-      "updated": "2026-12-23T15:39:45.752Z",
-      "playing": 10813,
-      "visits": 6242000,
-      "favorites": 76326,
-      "likes": 33109,
-      "dislikes": 1766,
+      "updated": "2026-12-23T21:52:57.11Z",
+      "playing": 10434,
+      "visits": 6269833,
+      "favorites": 76701,
+      "likes": 33256,
+      "dislikes": 1774,
       "likeRatio": 94.9,
       "peak": 17563,
       "peakAt": 1797606000,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 9152,
+        "avgPlaying": 9090,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        12274,
-        12452,
         12366,
         13198,
         13881,
@@ -112,12 +110,21 @@
         10884,
         10881,
         10898,
-        10881
+        10881,
+        10791,
+        10501
       ],
       "url": "https://www.roblox.com/games/102015885395477",
-      "change1h": -0.6,
-      "change24h": -12.7,
+      "change1h": -4.1,
+      "change24h": -16.2,
       "updates": [
+        {
+          "ts": 1798063200,
+          "playing": 10501,
+          "before": 10809,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798029900,
           "playing": 8551,
@@ -180,13 +187,6 @@
           "before": 15277,
           "after": 12969,
           "pct": -15.1
-        },
-        {
-          "ts": 1797615900,
-          "playing": 16335,
-          "before": 17123,
-          "after": 15330,
-          "pct": -10.5
         }
       ]
     }

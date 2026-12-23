@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10779029179,
-  "checked_at": "2026-12-23T21:04:07Z",
+  "checked_at": "2026-12-23T22:01:51Z",
   "chart_entry": {
     "universe_id": 10779029179,
     "name": "Be a Cheater [FPS]",
-    "playing": 8458,
+    "playing": 8117,
     "root_place_id": 87138572800156,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c8dd17e6aa168044bc2c05bdd653ff2b/150/150/Image/Png/noFilter",
-    "rank_change": -4,
-    "rank": 26
+    "rank_change": 1,
+    "rank": 25
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c8dd17e6aa168044bc2c05bdd653ff2b/150/150/Image/Png/noFilter",
       "maxPlayers": 4,
       "created": "2026-11-25T17:14:52.797Z",
-      "updated": "2026-12-23T14:33:34.927Z",
-      "playing": 8484,
-      "visits": 5344942,
-      "favorites": 288089,
-      "likes": 52856,
-      "dislikes": 2060,
+      "updated": "2026-12-23T21:50:23.132Z",
+      "playing": 8116,
+      "visits": 5376196,
+      "favorites": 289892,
+      "likes": 53219,
+      "dislikes": 2076,
       "likeRatio": 96.2,
       "peak": 11480,
       "peakAt": 1797879600,
@@ -44,7 +44,7 @@
         "lowUsd": 41821,
         "highUsd": 111523,
         "monthlyRobux": 18342634,
-        "avgPlaying": 7028,
+        "avgPlaying": 7061,
         "basis": "Top Earning chart",
         "earningRank": 182,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        8204,
-        8074,
         7831,
         7543,
         7396,
@@ -110,12 +108,21 @@
         8683,
         8778,
         8515,
-        8469
+        8469,
+        8308,
+        8116
       ],
       "url": "https://www.roblox.com/games/87138572800156",
-      "change1h": -3.3,
-      "change24h": 0.6,
+      "change1h": -4.2,
+      "change24h": 0.5,
       "updates": [
+        {
+          "ts": 1798063200,
+          "playing": 8116,
+          "before": 8525,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798037100,
           "playing": 8714,
@@ -178,13 +185,6 @@
           "before": 10816,
           "after": 10826,
           "pct": 0.1
-        },
-        {
-          "ts": 1797707700,
-          "playing": 11024,
-          "before": 10478,
-          "after": 10198,
-          "pct": -2.7
         }
       ]
     }
@@ -426,8 +426,8 @@
       "productId": 3748928872,
       "name": "StatTrack All Skins",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 129,
+      "userBasePriceInRobux": 129,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -440,7 +440,7 @@
       "displayDescription": "Every skin you own counts its kills with a StatTrack counter, and so does every skin you get later. Yours for good. Cosmetic only: never changes your damage.",
       "displayIconImageAssetId": 71439275049002,
       "created": "2026-12-20T18:33:07.745Z",
-      "updated": "2026-12-20T18:59:14.284Z"
+      "updated": "2026-12-23T21:41:04.399Z"
     },
     {
       "id": 2108955004,
@@ -468,8 +468,8 @@
       "productId": 3748928886,
       "name": "Turbo Roll",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -482,15 +482,15 @@
       "displayDescription": "Roll 5 or 10 Mod Chips at once for Gun Mods, and stop on the rarity you pick. Yours for good. Chips are not included, and the odds stay the same.",
       "displayIconImageAssetId": 111721593753888,
       "created": "2026-12-20T18:33:08.796Z",
-      "updated": "2026-12-20T18:59:13.781Z"
+      "updated": "2026-12-23T21:41:04.581Z"
     },
     {
       "id": 2132113730,
       "productId": 3750801817,
       "name": "Unlimited Extractor",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -503,7 +503,7 @@
       "displayDescription": "Move installed mods between your guns as often as you like, with their rolls intact. No Chip Extractor needed. Yours for good. PvE only.",
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-23T19:37:10.544Z",
-      "updated": "2026-12-23T19:37:39.099Z"
+      "updated": "2026-12-23T21:41:04.22Z"
     },
     {
       "id": 2132434962,
@@ -913,8 +913,8 @@
         "productId": 3748928872,
         "name": "StatTrack All Skins",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 129,
+        "userBasePriceInRobux": 129,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -927,7 +927,7 @@
         "displayDescription": "Every skin you own counts its kills with a StatTrack counter, and so does every skin you get later. Yours for good. Cosmetic only: never changes your damage.",
         "displayIconImageAssetId": 71439275049002,
         "created": "2026-12-20T18:33:07.745Z",
-        "updated": "2026-12-20T18:59:14.284Z"
+        "updated": "2026-12-23T21:41:04.399Z"
       },
       {
         "id": 2108955004,
@@ -955,8 +955,8 @@
         "productId": 3748928886,
         "name": "Turbo Roll",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -969,15 +969,15 @@
         "displayDescription": "Roll 5 or 10 Mod Chips at once for Gun Mods, and stop on the rarity you pick. Yours for good. Chips are not included, and the odds stay the same.",
         "displayIconImageAssetId": 111721593753888,
         "created": "2026-12-20T18:33:08.796Z",
-        "updated": "2026-12-20T18:59:13.781Z"
+        "updated": "2026-12-23T21:41:04.581Z"
       },
       {
         "id": 2132113730,
         "productId": 3750801817,
         "name": "Unlimited Extractor",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -990,7 +990,7 @@
         "displayDescription": "Move installed mods between your guns as often as you like, with their rolls intact. No Chip Extractor needed. Yours for good. PvE only.",
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-23T19:37:10.544Z",
-        "updated": "2026-12-23T19:37:39.099Z"
+        "updated": "2026-12-23T21:41:04.22Z"
       },
       {
         "id": 2132434962,
