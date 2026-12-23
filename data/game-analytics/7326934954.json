@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 7326934954,
-  "checked_at": "2026-12-23T16:10:12Z",
+  "checked_at": "2026-12-23T17:11:31Z",
   "chart_entry": {
     "universe_id": 7326934954,
     "name": "99 Nights in the Forest 🔦",
-    "playing": 260132,
+    "playing": 258193,
     "root_place_id": 79546208627805,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 18
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 7326934954,
+    "rootPlaceId": 79546208627805,
+    "name": "99 Nights in the Forest 🔦",
+    "description": "Build a camp with friends. \n\nSomething is watching you.\n\n99 Nights in the Forest",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 6042520,
+      "name": "Grandma's Favourite Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 258220,
+    "visits": 31121277474,
+    "maxPlayers": 25,
+    "created": "2025-03-04T04:46:49.73Z",
+    "updated": "2026-12-23T16:18:58.932Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR6",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 10673048,
+    "canonicalUrlPath": "/games/79546208627805/99-Nights-in-the-Forest",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 7326934954,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2025-03-04T04:46:49.73Z",
-      "updated": "2026-12-22T18:31:25.249Z",
-      "playing": 260116,
-      "visits": 31120320451,
-      "favorites": 10672433,
-      "likes": 5685443,
-      "dislikes": 593745,
+      "updated": "2026-12-23T16:18:58.932Z",
+      "playing": 258116,
+      "visits": 31121281734,
+      "favorites": 10673053,
+      "likes": 5685646,
+      "dislikes": 593758,
       "likeRatio": 90.5,
       "peak": 1501829,
       "peakAt": 1797100200,
@@ -44,7 +84,7 @@
         "lowUsd": 437363,
         "highUsd": 1166301,
         "monthlyRobux": 191825761,
-        "avgPlaying": 210488,
+        "avgPlaying": 210871,
         "basis": "Top Earning chart",
         "earningRank": 21,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        250833,
-        261086,
         271796,
         315325,
         562112,
@@ -110,12 +148,21 @@
         257515,
         258522,
         258309,
-        260413
+        260413,
+        260976,
+        259615
       ],
       "url": "https://www.roblox.com/games/79546208627805",
-      "change1h": 0.5,
-      "change24h": 6.6,
+      "change1h": -0.8,
+      "change24h": -2.1,
       "updates": [
+        {
+          "ts": 1798043400,
+          "playing": 260976,
+          "before": 258192,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797964200,
           "playing": 562112,
@@ -178,13 +225,6 @@
           "before": 140284,
           "after": 112666,
           "pct": -19.7
-        },
-        {
-          "ts": 1796766300,
-          "playing": 111105,
-          "before": 133712,
-          "after": 109833,
-          "pct": -17.9
         }
       ]
     }

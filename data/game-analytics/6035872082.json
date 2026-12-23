@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 6035872082,
-  "checked_at": "2026-12-23T16:10:11Z",
+  "checked_at": "2026-12-23T17:11:29Z",
   "chart_entry": {
     "universe_id": 6035872082,
     "name": "[🏆] RIVALS",
-    "playing": 261926,
+    "playing": 259757,
     "root_place_id": 17625359962,
     "creator": "",
     "visits": null,
@@ -13,7 +13,47 @@
     "rank_change": 0,
     "rank": 1
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 6035872082,
+    "rootPlaceId": 17625359962,
+    "name": "[🏆] RIVALS",
+    "description": "Welcome to RIVALS, the most intense first person shooter game on Roblox! Challenge other players in 1v1 to 5v5 FPS duels where the first to 5 wins!\n\n🎄 MERRY RIVALSMAS! Celebrate the holidays with our 2026 Festive Event! ☃️\n🌐 RIVALS joins ENC27! \n\n🔫 Challenge someone by stepping on a duel pad!\n🔑 Earn keys to unlock new weapons & skins!\n📜 Complete contracts to unlock exclusive rewards!\n🏆 Show off your win streak and climb the leaderboards! \n\n🎮 Available on Desktop, Phones, Tablets, XBOX, & PlayStation 5!\n💜 Like and join the group for exclusive rewards!\n\n⚠️ WARNING: Cheaters will be permanently banned with no second chances, our anticheat & moderators will catch you. Abusing glitches & using sketchy farming methods are also not allowed!\n\n🏆 RIA25 Best Shooter Experience!\n🏆 RIA26 Best Shooter Experience!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 3461453,
+      "name": "Nosniy Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "FPS"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 259956,
+    "visits": 19998785318,
+    "maxPlayers": 40,
+    "created": "2024-05-26T16:47:48.617Z",
+    "updated": "2026-12-23T16:25:26.048Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "FPS",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": false,
+    "isFavoritedByUser": false,
+    "favoritedCount": 100875690,
+    "canonicalUrlPath": "/games/17625359962/RIVALS",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 6035872082,
@@ -29,10 +69,10 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/150/150/Image/Png/noFilter",
       "maxPlayers": 40,
       "created": "2024-05-26T16:47:48.617Z",
-      "updated": "2026-12-21T19:53:48.47Z",
-      "playing": 265742,
-      "visits": 19997090380,
-      "favorites": 100870198,
+      "updated": "2026-12-23T16:25:26.048Z",
+      "playing": 259956,
+      "visits": 19998790950,
+      "favorites": 100875705,
       "likes": 11178264,
       "dislikes": 773893,
       "likeRatio": 93.5,
@@ -44,7 +84,7 @@
         "lowUsd": 11970000,
         "highUsd": 31920000,
         "monthlyRobux": 5250000000,
-        "avgPlaying": 194317,
+        "avgPlaying": 194492,
         "basis": "Top Earning chart",
         "earningRank": 1,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        261196,
-        253747,
         247239,
         239244,
         239028,
@@ -110,12 +148,21 @@
         235785,
         236247,
         243531,
-        251086
+        251086,
+        266427,
+        256514
       ],
       "url": "https://www.roblox.com/games/17625359962",
-      "change1h": 10.5,
-      "change24h": 2.9,
+      "change1h": -2.2,
+      "change24h": 3.2,
       "updates": [
+        {
+          "ts": 1798043400,
+          "playing": 266427,
+          "before": 245136,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797878700,
           "playing": 234252,
@@ -178,13 +225,6 @@
           "before": 180808,
           "after": 182719,
           "pct": 1.1
-        },
-        {
-          "ts": 1795673700,
-          "playing": 87076,
-          "before": 89127,
-          "after": 93183,
-          "pct": 4.6
         }
       ]
     }
