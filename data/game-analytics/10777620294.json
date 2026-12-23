@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10777620294,
-  "checked_at": "2026-12-23T22:03:56Z",
+  "checked_at": "2026-12-23T23:04:08Z",
   "chart_entry": {
     "universe_id": 10777620294,
     "name": "[3v3] Bomb Soccer Goalie!",
-    "playing": 5536,
+    "playing": 4894,
     "root_place_id": 109422821989502,
-    "creator": "",
-    "visits": null,
+    "creator": "Goalies Only",
+    "visits": 15617447,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4a2cd3b3e51bc0372be1e9ca95c58755/150/150/Image/Png/noFilter",
-    "rank_change": -2,
-    "rank": 96
+    "rank_change": -1,
+    "rank": 97
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10777620294,
+    "rootPlaceId": 109422821989502,
+    "name": "[3v3] Bomb Soccer Goalie!",
+    "description": "Be the goalie in this soccer duel! Catch the ball, then kick it back past the other goalie. Football goalkeeper battles made for quick, fun matches.\n\n⚽ 1v1, 2v2, 3v3 soccer goalie duels\n🔥 Every catch makes the ball hotter and faster\n👟 Fake a kick to send the other goalie diving the wrong way\n🧤 Dive for the corners, or volley the ball straight back\n🏆 Win trophies and climb from Rookie to Legend\n🥅 Unlock new goals and gloves for your keeper\n\nhuss huss huss",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 558939239,
+      "name": "Goalies Only",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 4894,
+    "visits": 15617447,
+    "maxPlayers": 24,
+    "created": "2026-11-18T21:57:06.356Z",
+    "updated": "2026-12-23T22:45:20.274Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Sports & Racing",
+    "genre_l2": "Sports",
+    "untranslated_genre_l1": "sports_and_racing",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 175562,
+    "canonicalUrlPath": "/games/109422821989502/Bomb-Soccer-Goalie",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10777620294,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4a2cd3b3e51bc0372be1e9ca95c58755/150/150/Image/Png/noFilter",
       "maxPlayers": 24,
       "created": "2026-11-18T21:57:06.356Z",
-      "updated": "2026-12-23T21:59:18.709Z",
-      "playing": 5512,
-      "visits": 15557660,
-      "favorites": 175049,
-      "likes": 7435,
-      "dislikes": 2354,
+      "updated": "2026-12-23T22:45:20.274Z",
+      "playing": 4806,
+      "visits": 15622483,
+      "favorites": 175603,
+      "likes": 7485,
+      "dislikes": 2363,
       "likeRatio": 76,
       "peak": 10884,
       "peakAt": 1797624000,
@@ -44,7 +84,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 4647,
+        "avgPlaying": 4630,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +105,6 @@
         }
       },
       "spark": [
-        5814,
-        5211,
         5003,
         5108,
         4387,
@@ -112,18 +150,27 @@
         6756,
         6534,
         6153,
-        5545
+        5545,
+        5413,
+        4843
       ],
       "url": "https://www.roblox.com/games/109422821989502",
-      "change1h": -15.6,
-      "change24h": -12.3,
+      "change1h": -13.3,
+      "change24h": -7.8,
       "updates": [
+        {
+          "ts": 1798066800,
+          "playing": 4843,
+          "before": 6145,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798054200,
           "playing": 7059,
           "before": 6585,
-          "after": 6485,
-          "pct": -1.5
+          "after": 6311,
+          "pct": -4.2
         },
         {
           "ts": 1798007400,
@@ -180,13 +227,6 @@
           "before": 5489,
           "after": 4056,
           "pct": -26.1
-        },
-        {
-          "ts": 1797807600,
-          "playing": 6194,
-          "before": 7870,
-          "after": 5489,
-          "pct": -30.3
         }
       ]
     }
