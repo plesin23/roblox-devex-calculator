@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10768372261,
-  "checked_at": "2026-12-23T10:14:11Z",
+  "checked_at": "2026-12-23T11:08:39Z",
   "chart_entry": {
     "universe_id": 10768372261,
     "name": "Patrol Sim",
-    "playing": 24256,
+    "playing": 26144,
     "root_place_id": 99890824883215,
-    "creator": "",
-    "visits": null,
+    "creator": "Blackbox Express",
+    "visits": 47900649,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c1ab253a294ca768a584954851680750/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 39
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10768372261,
+    "rootPlaceId": 99890824883215,
+    "name": "Patrol Sim",
+    "description": "🚔 Be a police officer! Answer 911 calls, light up the sirens, and patrol Miami in first person with your squad.\n\n🚨 Respond to 911 calls and decide how each one ends\n🛑 Pull drivers over, check IDs, and catch the liars\n🏃 Chase suspects on foot or by car, cuff them, and book them\n⭐ Rank up from Cadet to Chief\n🚓 20+ police vehicles with custom lights and sirens\n👮 Customize your officer\n\n🎮 Play with friends on PC, mobile, and controller!\n\nFREE PRIVATE SERVERS!\n\n👍 Like and favorite for updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 481869461,
+      "name": "Blackbox Express",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 26210,
+    "visits": 47900649,
+    "maxPlayers": 12,
+    "created": "2026-09-27T20:19:28.75Z",
+    "updated": "2026-12-23T11:05:12.44Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 193894,
+    "canonicalUrlPath": "/games/99890824883215/Patrol-Sim",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10768372261,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c1ab253a294ca768a584954851680750/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-09-27T20:19:28.75Z",
-      "updated": "2026-12-23T10:11:10.035Z",
-      "playing": 24738,
-      "visits": 47817040,
-      "favorites": 193677,
-      "likes": 60466,
-      "dislikes": 3779,
+      "updated": "2026-12-23T11:05:12.44Z",
+      "playing": 26309,
+      "visits": 47903154,
+      "favorites": 193905,
+      "likes": 60562,
+      "dislikes": 3792,
       "likeRatio": 94.1,
       "peak": 62580,
       "peakAt": 1797184800,
@@ -44,7 +84,7 @@
         "lowUsd": 243441,
         "highUsd": 649175,
         "monthlyRobux": 106772272,
-        "avgPlaying": 31238,
+        "avgPlaying": 31286,
         "basis": "Top Earning chart",
         "earningRank": 36,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        24403,
-        25022,
         25721,
         26971,
         28892,
@@ -110,18 +148,27 @@
         21423,
         22199,
         23003,
-        23880
+        23880,
+        25812,
+        26203
       ],
       "url": "https://www.roblox.com/games/99890824883215",
-      "change1h": 10,
-      "change24h": 4,
+      "change1h": 6.4,
+      "change24h": 5.2,
       "updates": [
+        {
+          "ts": 1798023600,
+          "playing": 26203,
+          "before": 23107,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798011900,
           "playing": 20321,
           "before": 22098,
-          "after": 22432,
-          "pct": 1.5
+          "after": 23107,
+          "pct": 4.6
         },
         {
           "ts": 1798000200,
@@ -178,13 +225,6 @@
           "before": 30604,
           "after": 21900,
           "pct": -28.4
-        },
-        {
-          "ts": 1797903900,
-          "playing": 34253,
-          "before": 33687,
-          "after": 30604,
-          "pct": -9.2
         }
       ]
     }
