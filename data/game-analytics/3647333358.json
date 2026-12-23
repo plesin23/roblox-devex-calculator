@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 3647333358,
-  "checked_at": "2026-12-23T17:12:07Z",
+  "checked_at": "2026-12-23T18:01:44Z",
   "chart_entry": {
     "universe_id": 3647333358,
     "name": "🎄Evade🎁",
-    "playing": 67057,
+    "playing": 64156,
     "root_place_id": 9872472334,
-    "creator": "",
-    "visits": null,
+    "creator": "Hexagon Development Community",
+    "visits": 9685402057,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cdaffd825278966b35f51b29b02dae5a/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 22
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": true,
     "copyingAllowed": false,
-    "playing": 67009,
-    "visits": 9685133712,
+    "playing": 64156,
+    "visits": 9685403362,
     "maxPlayers": 15,
     "created": "2022-06-10T19:20:37.097Z",
     "updated": "2026-12-22T05:42:48.285Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "survival",
     "isAllGenre": false,
     "isFavoritedByUser": false,
-    "favoritedCount": 9644856,
+    "favoritedCount": 9645604,
     "canonicalUrlPath": "/games/9872472334/Evade",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 15,
       "created": "2022-06-10T19:20:37.097Z",
       "updated": "2026-12-22T05:42:48.285Z",
-      "playing": 67129,
-      "visits": 9685138481,
-      "favorites": 9644856,
-      "likes": 3365988,
-      "dislikes": 217773,
+      "playing": 64297,
+      "visits": 9685400454,
+      "favorites": 9645601,
+      "likes": 3366065,
+      "dislikes": 217783,
       "likeRatio": 93.9,
       "peak": 109846,
       "peakAt": 1797683400,
@@ -84,7 +84,7 @@
         "lowUsd": 803571,
         "highUsd": 2142855,
         "monthlyRobux": 352443324,
-        "avgPlaying": 63691,
+        "avgPlaying": 63638,
         "basis": "Top Earning chart",
         "earningRank": 12,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        66923,
-        64853,
         62681,
         60946,
         57311,
@@ -150,11 +148,13 @@
         74085,
         71296,
         68904,
-        67516
+        67516,
+        66061,
+        64297
       ],
       "url": "https://www.roblox.com/games/9872472334",
-      "change1h": -4.1,
-      "change24h": 0.4,
+      "change1h": -4.8,
+      "change24h": -0.9,
       "updates": [
         {
           "ts": 1797907500,
@@ -294,27 +294,6 @@
       "updated": "2026-12-01T23:31:24.619Z"
     },
     {
-      "id": 1861801132,
-      "productId": 3602167083,
-      "name": "🎵💪 Music Carry Pack 1",
-      "isForSale": true,
-      "price": 350,
-      "userBasePriceInRobux": 350,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5693735,
-        "name": "Hexagon Development Community",
-        "deprecatedId": 1481173079
-      },
-      "displayName": "🎵💪 Music Carry Pack 1",
-      "displayDescription": "Includes 3 special carries, with hit songs!",
-      "displayIconImageAssetId": 126989254636269,
-      "created": "2026-06-01T01:29:41.291Z",
-      "updated": "2026-12-01T23:31:37.882Z"
-    },
-    {
       "id": 1748670679,
       "productId": 3602167266,
       "name": "🎵 Music Emotes Pack 1",
@@ -334,6 +313,27 @@
       "displayIconImageAssetId": 81038203942319,
       "created": "2026-03-13T02:12:18.56Z",
       "updated": "2026-12-01T23:37:02.553Z"
+    },
+    {
+      "id": 1861801132,
+      "productId": 3602167083,
+      "name": "🎵💪 Music Carry Pack 1",
+      "isForSale": true,
+      "price": 350,
+      "userBasePriceInRobux": 350,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5693735,
+        "name": "Hexagon Development Community",
+        "deprecatedId": 1481173079
+      },
+      "displayName": "🎵💪 Music Carry Pack 1",
+      "displayDescription": "Includes 3 special carries, with hit songs!",
+      "displayIconImageAssetId": 126989254636269,
+      "created": "2026-06-01T01:29:41.291Z",
+      "updated": "2026-12-01T23:31:37.882Z"
     },
     {
       "id": 1288863306,
@@ -420,6 +420,27 @@
       "updated": "2026-12-01T23:37:41.796Z"
     },
     {
+      "id": 918911727,
+      "productId": 2155265371,
+      "name": "+6 Emote Slots",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5693735,
+        "name": "Hexagon Development Community",
+        "deprecatedId": 1481173079
+      },
+      "displayName": "+6 Emote Slots",
+      "displayDescription": "Doubles the amount of emotes you can equip in game.",
+      "displayIconImageAssetId": 83771961397170,
+      "created": "2024-09-10T03:34:16.777Z",
+      "updated": "2026-12-01T23:38:47.217Z"
+    },
+    {
       "id": 2037692280,
       "productId": 3718498686,
       "name": "🎵💪 Music Carry Pack 2",
@@ -460,27 +481,6 @@
       "displayIconImageAssetId": 111588192397344,
       "created": "2024-12-25T22:50:24.85Z",
       "updated": "2026-12-01T23:38:17.927Z"
-    },
-    {
-      "id": 918911727,
-      "productId": 2155265371,
-      "name": "+6 Emote Slots",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5693735,
-        "name": "Hexagon Development Community",
-        "deprecatedId": 1481173079
-      },
-      "displayName": "+6 Emote Slots",
-      "displayDescription": "Doubles the amount of emotes you can equip in game.",
-      "displayIconImageAssetId": 83771961397170,
-      "created": "2024-09-10T03:34:16.777Z",
-      "updated": "2026-12-01T23:38:47.217Z"
     },
     {
       "id": 1045160877,
@@ -651,27 +651,6 @@
       "updated": "2026-12-01T23:36:17.09Z"
     },
     {
-      "id": 1859740832,
-      "productId": 3602166259,
-      "name": "[ADD-ON] Amethyst Aura - Evade",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5693735,
-        "name": "Hexagon Development Community",
-        "deprecatedId": 1481173079
-      },
-      "displayName": "[ADD-ON] Amethyst Aura - Evade",
-      "displayDescription": "Requires RELICS Boombox to use.",
-      "displayIconImageAssetId": 93016508385777,
-      "created": "2026-05-29T23:15:12.464Z",
-      "updated": "2026-12-01T23:35:15.198Z"
-    },
-    {
       "id": 1862983830,
       "productId": 3602166885,
       "name": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
@@ -691,6 +670,27 @@
       "displayIconImageAssetId": 132947309671897,
       "created": "2026-05-29T20:12:55.72Z",
       "updated": "2026-12-01T23:36:36.046Z"
+    },
+    {
+      "id": 1859740832,
+      "productId": 3602166259,
+      "name": "[ADD-ON] Amethyst Aura - Evade",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5693735,
+        "name": "Hexagon Development Community",
+        "deprecatedId": 1481173079
+      },
+      "displayName": "[ADD-ON] Amethyst Aura - Evade",
+      "displayDescription": "Requires RELICS Boombox to use.",
+      "displayIconImageAssetId": 93016508385777,
+      "created": "2026-05-29T23:15:12.464Z",
+      "updated": "2026-12-01T23:35:15.198Z"
     },
     {
       "id": 1860592555,
@@ -1264,27 +1264,6 @@
         "updated": "2026-12-01T23:31:24.619Z"
       },
       {
-        "id": 1861801132,
-        "productId": 3602167083,
-        "name": "🎵💪 Music Carry Pack 1",
-        "isForSale": true,
-        "price": 350,
-        "userBasePriceInRobux": 350,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5693735,
-          "name": "Hexagon Development Community",
-          "deprecatedId": 1481173079
-        },
-        "displayName": "🎵💪 Music Carry Pack 1",
-        "displayDescription": "Includes 3 special carries, with hit songs!",
-        "displayIconImageAssetId": 126989254636269,
-        "created": "2026-06-01T01:29:41.291Z",
-        "updated": "2026-12-01T23:31:37.882Z"
-      },
-      {
         "id": 1748670679,
         "productId": 3602167266,
         "name": "🎵 Music Emotes Pack 1",
@@ -1304,6 +1283,27 @@
         "displayIconImageAssetId": 81038203942319,
         "created": "2026-03-13T02:12:18.56Z",
         "updated": "2026-12-01T23:37:02.553Z"
+      },
+      {
+        "id": 1861801132,
+        "productId": 3602167083,
+        "name": "🎵💪 Music Carry Pack 1",
+        "isForSale": true,
+        "price": 350,
+        "userBasePriceInRobux": 350,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5693735,
+          "name": "Hexagon Development Community",
+          "deprecatedId": 1481173079
+        },
+        "displayName": "🎵💪 Music Carry Pack 1",
+        "displayDescription": "Includes 3 special carries, with hit songs!",
+        "displayIconImageAssetId": 126989254636269,
+        "created": "2026-06-01T01:29:41.291Z",
+        "updated": "2026-12-01T23:31:37.882Z"
       },
       {
         "id": 1288863306,
@@ -1390,6 +1390,27 @@
         "updated": "2026-12-01T23:37:41.796Z"
       },
       {
+        "id": 918911727,
+        "productId": 2155265371,
+        "name": "+6 Emote Slots",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5693735,
+          "name": "Hexagon Development Community",
+          "deprecatedId": 1481173079
+        },
+        "displayName": "+6 Emote Slots",
+        "displayDescription": "Doubles the amount of emotes you can equip in game.",
+        "displayIconImageAssetId": 83771961397170,
+        "created": "2024-09-10T03:34:16.777Z",
+        "updated": "2026-12-01T23:38:47.217Z"
+      },
+      {
         "id": 2037692280,
         "productId": 3718498686,
         "name": "🎵💪 Music Carry Pack 2",
@@ -1430,27 +1451,6 @@
         "displayIconImageAssetId": 111588192397344,
         "created": "2024-12-25T22:50:24.85Z",
         "updated": "2026-12-01T23:38:17.927Z"
-      },
-      {
-        "id": 918911727,
-        "productId": 2155265371,
-        "name": "+6 Emote Slots",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5693735,
-          "name": "Hexagon Development Community",
-          "deprecatedId": 1481173079
-        },
-        "displayName": "+6 Emote Slots",
-        "displayDescription": "Doubles the amount of emotes you can equip in game.",
-        "displayIconImageAssetId": 83771961397170,
-        "created": "2024-09-10T03:34:16.777Z",
-        "updated": "2026-12-01T23:38:47.217Z"
       },
       {
         "id": 1045160877,
@@ -1621,27 +1621,6 @@
         "updated": "2026-12-01T23:36:17.09Z"
       },
       {
-        "id": 1859740832,
-        "productId": 3602166259,
-        "name": "[ADD-ON] Amethyst Aura - Evade",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5693735,
-          "name": "Hexagon Development Community",
-          "deprecatedId": 1481173079
-        },
-        "displayName": "[ADD-ON] Amethyst Aura - Evade",
-        "displayDescription": "Requires RELICS Boombox to use.",
-        "displayIconImageAssetId": 93016508385777,
-        "created": "2026-05-29T23:15:12.464Z",
-        "updated": "2026-12-01T23:35:15.198Z"
-      },
-      {
         "id": 1862983830,
         "productId": 3602166885,
         "name": "[ADD-ON] Evade Boombox IDOL - Gold Rush",
@@ -1661,6 +1640,27 @@
         "displayIconImageAssetId": 132947309671897,
         "created": "2026-05-29T20:12:55.72Z",
         "updated": "2026-12-01T23:36:36.046Z"
+      },
+      {
+        "id": 1859740832,
+        "productId": 3602166259,
+        "name": "[ADD-ON] Amethyst Aura - Evade",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5693735,
+          "name": "Hexagon Development Community",
+          "deprecatedId": 1481173079
+        },
+        "displayName": "[ADD-ON] Amethyst Aura - Evade",
+        "displayDescription": "Requires RELICS Boombox to use.",
+        "displayIconImageAssetId": 93016508385777,
+        "created": "2026-05-29T23:15:12.464Z",
+        "updated": "2026-12-01T23:35:15.198Z"
       },
       {
         "id": 1860592555,

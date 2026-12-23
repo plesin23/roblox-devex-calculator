@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 4658598196,
-  "checked_at": "2026-12-23T17:13:02Z",
+  "checked_at": "2026-12-23T18:02:34Z",
   "chart_entry": {
     "universe_id": 4658598196,
     "name": "❄️ Attack on Titan Revolution ❄️",
-    "playing": 35277,
+    "playing": 36079,
     "root_place_id": 13379208636,
-    "creator": "",
-    "visits": null,
+    "creator": "AoTR [PI]",
+    "visits": 1318900361,
     "icon_url": "https://tr.rbxcdn.com/180DAY-71892f9fe174d45e8cd4a297144113ff/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 72
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 35267,
-    "visits": 1318812022,
+    "playing": 36079,
+    "visits": 1318902157,
     "maxPlayers": 30,
     "created": "2023-05-07T20:08:19.05Z",
     "updated": "2026-12-20T17:20:17.501Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "rpg",
     "isAllGenre": false,
     "isFavoritedByUser": false,
-    "favoritedCount": 1645003,
+    "favoritedCount": 1645069,
     "canonicalUrlPath": "/games/13379208636/Attack-on-Titan-Revolution",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 30,
       "created": "2023-05-07T20:08:19.05Z",
       "updated": "2026-12-20T17:20:17.501Z",
-      "playing": 35267,
-      "visits": 1318815480,
-      "favorites": 1645005,
-      "likes": 1514401,
-      "dislikes": 65135,
+      "playing": 36079,
+      "visits": 1318905179,
+      "favorites": 1645070,
+      "likes": 1514448,
+      "dislikes": 65141,
       "likeRatio": 95.9,
       "peak": 52287,
       "peakAt": 1797786900,
@@ -84,7 +84,7 @@
         "lowUsd": 223155,
         "highUsd": 595080,
         "monthlyRobux": 97875068,
-        "avgPlaying": 32593,
+        "avgPlaying": 32498,
         "basis": "Top Earning chart",
         "earningRank": 39,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        37108,
-        36985,
         36760,
         36831,
         36426,
@@ -150,11 +148,13 @@
         35346,
         35601,
         35456,
-        35382
+        35382,
+        35571,
+        36016
       ],
       "url": "https://www.roblox.com/games/13379208636",
-      "change1h": -0.7,
-      "change24h": -5.1,
+      "change1h": 2,
+      "change24h": -2.4,
       "updates": [
         {
           "ts": 1797779700,
@@ -378,27 +378,6 @@
       "updated": "2026-12-08T13:00:55.506Z"
     },
     {
-      "id": 268078994,
-      "productId": 1662825476,
-      "name": "VIP Server",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 17347863,
-        "name": "AoTR [PI]",
-        "deprecatedId": 4489947817
-      },
-      "displayName": "VIP Server",
-      "displayDescription": "Create your own VIP Server to hang out with your friends!\r\n+ 5.0% Luck/XP/Gold Boost whilst playing\r\n+ Party count is increased by +2 for all gamemodes",
-      "displayIconImageAssetId": 17305158789,
-      "created": "2023-10-08T03:19:14.937Z",
-      "updated": "2026-12-08T13:00:55.181Z"
-    },
-    {
       "id": 268078317,
       "productId": 1662825609,
       "name": "Skip Roll",
@@ -418,6 +397,27 @@
       "displayIconImageAssetId": 17305155588,
       "created": "2023-10-08T03:17:51.91Z",
       "updated": "2026-12-08T13:00:55.843Z"
+    },
+    {
+      "id": 268078994,
+      "productId": 1662825476,
+      "name": "VIP Server",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 17347863,
+        "name": "AoTR [PI]",
+        "deprecatedId": 4489947817
+      },
+      "displayName": "VIP Server",
+      "displayDescription": "Create your own VIP Server to hang out with your friends!\r\n+ 5.0% Luck/XP/Gold Boost whilst playing\r\n+ Party count is increased by +2 for all gamemodes",
+      "displayIconImageAssetId": 17305158789,
+      "created": "2023-10-08T03:19:14.937Z",
+      "updated": "2026-12-08T13:00:55.181Z"
     },
     {
       "id": 268079222,
@@ -634,27 +634,6 @@
         "updated": "2026-12-08T13:00:55.506Z"
       },
       {
-        "id": 268078994,
-        "productId": 1662825476,
-        "name": "VIP Server",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 17347863,
-          "name": "AoTR [PI]",
-          "deprecatedId": 4489947817
-        },
-        "displayName": "VIP Server",
-        "displayDescription": "Create your own VIP Server to hang out with your friends!\r\n+ 5.0% Luck/XP/Gold Boost whilst playing\r\n+ Party count is increased by +2 for all gamemodes",
-        "displayIconImageAssetId": 17305158789,
-        "created": "2023-10-08T03:19:14.937Z",
-        "updated": "2026-12-08T13:00:55.181Z"
-      },
-      {
         "id": 268078317,
         "productId": 1662825609,
         "name": "Skip Roll",
@@ -674,6 +653,27 @@
         "displayIconImageAssetId": 17305155588,
         "created": "2023-10-08T03:17:51.91Z",
         "updated": "2026-12-08T13:00:55.843Z"
+      },
+      {
+        "id": 268078994,
+        "productId": 1662825476,
+        "name": "VIP Server",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 17347863,
+          "name": "AoTR [PI]",
+          "deprecatedId": 4489947817
+        },
+        "displayName": "VIP Server",
+        "displayDescription": "Create your own VIP Server to hang out with your friends!\r\n+ 5.0% Luck/XP/Gold Boost whilst playing\r\n+ Party count is increased by +2 for all gamemodes",
+        "displayIconImageAssetId": 17305158789,
+        "created": "2023-10-08T03:19:14.937Z",
+        "updated": "2026-12-08T13:00:55.181Z"
       },
       {
         "id": 268079222,

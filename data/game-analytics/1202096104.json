@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 1202096104,
-  "checked_at": "2026-12-23T17:11:47Z",
+  "checked_at": "2026-12-23T18:01:30Z",
   "chart_entry": {
     "universe_id": 1202096104,
     "name": "Driving Empire [🎁WINTERFEST EVENT🎄]",
-    "playing": 103806,
+    "playing": 87107,
     "root_place_id": 3351674303,
-    "creator": "",
-    "visits": null,
+    "creator": "Driving Empire by Voldex",
+    "visits": 3570445253,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d8b443b45482bbf158aedc39ac21a570/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 32
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 103649,
-    "visits": 3570088075,
+    "playing": 87115,
+    "visits": 3570445792,
     "maxPlayers": 22,
     "created": "2019-06-23T03:39:38.623Z",
     "updated": "2026-12-23T13:01:59.993Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": false,
     "isFavoritedByUser": false,
-    "favoritedCount": 31926210,
+    "favoritedCount": 31926366,
     "canonicalUrlPath": "/games/3351674303/Driving-Empire",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 22,
       "created": "2019-06-23T03:39:38.623Z",
       "updated": "2026-12-23T13:01:59.993Z",
-      "playing": 103649,
-      "visits": 3570092390,
-      "favorites": 31926215,
-      "likes": 2607282,
-      "dislikes": 198064,
+      "playing": 87115,
+      "visits": 3570440233,
+      "favorites": 31926366,
+      "likes": 2607416,
+      "dislikes": 198062,
       "likeRatio": 92.9,
       "peak": 103649,
       "peakAt": 1798045908,
@@ -84,7 +84,7 @@
         "lowUsd": 319914,
         "highUsd": 853104,
         "monthlyRobux": 140313198,
-        "avgPlaying": 47467,
+        "avgPlaying": 48713,
         "basis": "Top Earning chart",
         "earningRank": 28,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        59198,
-        57865,
         56588,
         55581,
         53294,
@@ -150,11 +148,13 @@
         62070,
         65281,
         69287,
-        88817
+        88817,
+        95653,
+        87115
       ],
       "url": "https://www.roblox.com/games/3351674303",
-      "change1h": 55.6,
-      "change24h": 75.6,
+      "change1h": -1.9,
+      "change24h": 50.5,
       "updates": [
         {
           "ts": 1798031700,
@@ -252,27 +252,6 @@
       "updated": "2026-08-05T00:48:24.174Z"
     },
     {
-      "id": 1725503296,
-      "productId": 3554948786,
-      "name": "Luxury Gamepass",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 4999963,
-        "name": "Driving Empire by Voldex",
-        "deprecatedId": 1131446739
-      },
-      "displayName": "Luxury Gamepass",
-      "displayDescription": "Exclusive access to purchase luxury vehicles with in-game cash!\r\n\r\nThis grants you:\r\n- Penthouse (for free)\r\n- Ability to purchase New Super Yacht\r\n- Ability to purchase exclusive luxury vehicles",
-      "displayIconImageAssetId": 111202901852948,
-      "created": "2026-02-24T22:54:44.817Z",
-      "updated": "2026-08-10T13:39:23.585Z"
-    },
-    {
       "id": 9614957,
       "productId": 989608017,
       "name": "VIP",
@@ -292,6 +271,27 @@
       "displayIconImageAssetId": 130297562781711,
       "created": "2020-05-19T20:27:21.093Z",
       "updated": "2026-08-05T00:48:36.237Z"
+    },
+    {
+      "id": 1725503296,
+      "productId": 3554948786,
+      "name": "Luxury Gamepass",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4999963,
+        "name": "Driving Empire by Voldex",
+        "deprecatedId": 1131446739
+      },
+      "displayName": "Luxury Gamepass",
+      "displayDescription": "Exclusive access to purchase luxury vehicles with in-game cash!\r\n\r\nThis grants you:\r\n- Penthouse (for free)\r\n- Ability to purchase New Super Yacht\r\n- Ability to purchase exclusive luxury vehicles",
+      "displayIconImageAssetId": 111202901852948,
+      "created": "2026-02-24T22:54:44.817Z",
+      "updated": "2026-08-10T13:39:23.585Z"
     },
     {
       "id": 1744052086,
@@ -718,27 +718,6 @@
         "updated": "2026-08-05T00:48:24.174Z"
       },
       {
-        "id": 1725503296,
-        "productId": 3554948786,
-        "name": "Luxury Gamepass",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 4999963,
-          "name": "Driving Empire by Voldex",
-          "deprecatedId": 1131446739
-        },
-        "displayName": "Luxury Gamepass",
-        "displayDescription": "Exclusive access to purchase luxury vehicles with in-game cash!\r\n\r\nThis grants you:\r\n- Penthouse (for free)\r\n- Ability to purchase New Super Yacht\r\n- Ability to purchase exclusive luxury vehicles",
-        "displayIconImageAssetId": 111202901852948,
-        "created": "2026-02-24T22:54:44.817Z",
-        "updated": "2026-08-10T13:39:23.585Z"
-      },
-      {
         "id": 9614957,
         "productId": 989608017,
         "name": "VIP",
@@ -758,6 +737,27 @@
         "displayIconImageAssetId": 130297562781711,
         "created": "2020-05-19T20:27:21.093Z",
         "updated": "2026-08-05T00:48:36.237Z"
+      },
+      {
+        "id": 1725503296,
+        "productId": 3554948786,
+        "name": "Luxury Gamepass",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4999963,
+          "name": "Driving Empire by Voldex",
+          "deprecatedId": 1131446739
+        },
+        "displayName": "Luxury Gamepass",
+        "displayDescription": "Exclusive access to purchase luxury vehicles with in-game cash!\r\n\r\nThis grants you:\r\n- Penthouse (for free)\r\n- Ability to purchase New Super Yacht\r\n- Ability to purchase exclusive luxury vehicles",
+        "displayIconImageAssetId": 111202901852948,
+        "created": "2026-02-24T22:54:44.817Z",
+        "updated": "2026-08-10T13:39:23.585Z"
       },
       {
         "id": 1744052086,

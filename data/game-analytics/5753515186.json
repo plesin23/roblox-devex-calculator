@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 5753515186,
-  "checked_at": "2026-12-23T17:15:20Z",
+  "checked_at": "2026-12-23T18:04:50Z",
   "chart_entry": {
     "universe_id": 5753515186,
     "name": "❄️ The Eastern War [REVAMP]",
-    "playing": 3206,
+    "playing": 3199,
     "root_place_id": 16740784399,
     "creator": "Military Productions,",
-    "visits": 69869168,
+    "visits": 69879548,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d25550f4979745141a3b2ecf53d03555/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 60
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 3206,
-    "visits": 69869168,
+    "playing": 3216,
+    "visits": 69879575,
     "maxPlayers": 10,
     "created": "2024-03-14T13:07:35.93Z",
     "updated": "2026-12-23T16:14:28.281Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "shooter",
     "isAllGenre": false,
     "isFavoritedByUser": false,
-    "favoritedCount": 385100,
+    "favoritedCount": 385187,
     "canonicalUrlPath": "/games/16740784399/The-Eastern-War",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 10,
       "created": "2024-03-14T13:07:35.93Z",
       "updated": "2026-12-23T16:14:28.281Z",
-      "playing": 3239,
-      "visits": 69869940,
-      "favorites": 385107,
-      "likes": 74257,
-      "dislikes": 28714,
+      "playing": 3221,
+      "visits": 69880401,
+      "favorites": 385194,
+      "likes": 74283,
+      "dislikes": 28722,
       "likeRatio": 72.1,
       "peak": 3561,
       "peakAt": 1797967800,
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        3404,
-        3488,
         3516,
         3541,
         3561,
@@ -150,18 +148,20 @@
         3048,
         3096,
         3192,
-        3256
+        3256,
+        3297,
+        3216
       ],
       "url": "https://www.roblox.com/games/16740784399",
-      "change1h": 5.5,
-      "change24h": -3.4,
+      "change1h": -1.1,
+      "change24h": -7.7,
       "updates": [
         {
           "ts": 1798043400,
           "playing": 3192,
           "before": 2930,
-          "after": null,
-          "pct": null
+          "after": 3236,
+          "pct": 10.4
         },
         {
           "ts": 1798031700,
@@ -294,27 +294,6 @@
       "updated": "2026-12-22T01:11:15.007Z"
     },
     {
-      "id": 1906086708,
-      "productId": 3609321589,
-      "name": "Delta Force Kits",
-      "isForSale": true,
-      "price": 300,
-      "userBasePriceInRobux": 300,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34003483,
-        "name": "Military Productions,",
-        "deprecatedId": 5664957745
-      },
-      "displayName": "Delta Force Kits",
-      "displayDescription": "Three Delta Force loadouts for the Coalition.\n\nINCLUDES\n- Three Delta Force uniforms\n- M4 DELTA and M4 FOG rifles\n- GL-19 sidearm with suppressor and red dot\n\nALL MAPS // COALITION ONLY\nNo refunds.",
-      "displayIconImageAssetId": 112441669031865,
-      "created": "2026-07-09T20:50:22.21Z",
-      "updated": "2026-12-10T23:16:13.406Z"
-    },
-    {
       "id": 1018527570,
       "productId": 2688465292,
       "name": "Realistic Arms [BETA]",
@@ -355,6 +334,27 @@
       "displayIconImageAssetId": 132351265066854,
       "created": "2026-12-15T20:45:51.954Z",
       "updated": "2026-12-15T21:41:17.951Z"
+    },
+    {
+      "id": 1906086708,
+      "productId": 3609321589,
+      "name": "Delta Force Kits",
+      "isForSale": true,
+      "price": 300,
+      "userBasePriceInRobux": 300,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34003483,
+        "name": "Military Productions,",
+        "deprecatedId": 5664957745
+      },
+      "displayName": "Delta Force Kits",
+      "displayDescription": "Three Delta Force loadouts for the Coalition.\n\nINCLUDES\n- Three Delta Force uniforms\n- M4 DELTA and M4 FOG rifles\n- GL-19 sidearm with suppressor and red dot\n\nALL MAPS // COALITION ONLY\nNo refunds.",
+      "displayIconImageAssetId": 112441669031865,
+      "created": "2026-07-09T20:50:22.21Z",
+      "updated": "2026-12-10T23:16:13.406Z"
     },
     {
       "id": 762296454,
@@ -504,27 +504,6 @@
       "updated": "2026-12-10T23:16:14.534Z"
     },
     {
-      "id": 2129017275,
-      "productId": 3748873746,
-      "name": "Allegiance Expansion",
-      "isForSale": true,
-      "price": 250,
-      "userBasePriceInRobux": 250,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 34003483,
-        "name": "Military Productions,",
-        "deprecatedId": 5664957745
-      },
-      "displayName": "Allegiance Expansion",
-      "displayDescription": "Heavy armour for the Allegiance, straight from the deployment menu.\n\nINCLUDES\n- T-80BV main battle tank\n- BMP-3 infantry fighting vehicle\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOutskirts of Aden and Yehvika. Allegiance only.\nNo refunds.",
-      "displayIconImageAssetId": 102176379949964,
-      "created": "2026-12-20T16:37:47.618Z",
-      "updated": "2026-12-20T18:59:25.176Z"
-    },
-    {
       "id": 857865463,
       "productId": 1913481806,
       "name": "Saudi SF KIT",
@@ -544,6 +523,27 @@
       "displayIconImageAssetId": 111085596378976,
       "created": "2024-07-11T10:37:11.782Z",
       "updated": "2026-12-10T23:16:43.362Z"
+    },
+    {
+      "id": 2129017275,
+      "productId": 3748873746,
+      "name": "Allegiance Expansion",
+      "isForSale": true,
+      "price": 250,
+      "userBasePriceInRobux": 250,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 34003483,
+        "name": "Military Productions,",
+        "deprecatedId": 5664957745
+      },
+      "displayName": "Allegiance Expansion",
+      "displayDescription": "Heavy armour for the Allegiance, straight from the deployment menu.\n\nINCLUDES\n- T-80BV main battle tank\n- BMP-3 infantry fighting vehicle\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOutskirts of Aden and Yehvika. Allegiance only.\nNo refunds.",
+      "displayIconImageAssetId": 102176379949964,
+      "created": "2026-12-20T16:37:47.618Z",
+      "updated": "2026-12-20T18:59:25.176Z"
     },
     {
       "id": 762293625,
@@ -739,27 +739,6 @@
         "updated": "2026-12-22T01:11:15.007Z"
       },
       {
-        "id": 1906086708,
-        "productId": 3609321589,
-        "name": "Delta Force Kits",
-        "isForSale": true,
-        "price": 300,
-        "userBasePriceInRobux": 300,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34003483,
-          "name": "Military Productions,",
-          "deprecatedId": 5664957745
-        },
-        "displayName": "Delta Force Kits",
-        "displayDescription": "Three Delta Force loadouts for the Coalition.\n\nINCLUDES\n- Three Delta Force uniforms\n- M4 DELTA and M4 FOG rifles\n- GL-19 sidearm with suppressor and red dot\n\nALL MAPS // COALITION ONLY\nNo refunds.",
-        "displayIconImageAssetId": 112441669031865,
-        "created": "2026-07-09T20:50:22.21Z",
-        "updated": "2026-12-10T23:16:13.406Z"
-      },
-      {
         "id": 1018527570,
         "productId": 2688465292,
         "name": "Realistic Arms [BETA]",
@@ -800,6 +779,27 @@
         "displayIconImageAssetId": 132351265066854,
         "created": "2026-12-15T20:45:51.954Z",
         "updated": "2026-12-15T21:41:17.951Z"
+      },
+      {
+        "id": 1906086708,
+        "productId": 3609321589,
+        "name": "Delta Force Kits",
+        "isForSale": true,
+        "price": 300,
+        "userBasePriceInRobux": 300,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34003483,
+          "name": "Military Productions,",
+          "deprecatedId": 5664957745
+        },
+        "displayName": "Delta Force Kits",
+        "displayDescription": "Three Delta Force loadouts for the Coalition.\n\nINCLUDES\n- Three Delta Force uniforms\n- M4 DELTA and M4 FOG rifles\n- GL-19 sidearm with suppressor and red dot\n\nALL MAPS // COALITION ONLY\nNo refunds.",
+        "displayIconImageAssetId": 112441669031865,
+        "created": "2026-07-09T20:50:22.21Z",
+        "updated": "2026-12-10T23:16:13.406Z"
       },
       {
         "id": 762296454,
@@ -949,27 +949,6 @@
         "updated": "2026-12-10T23:16:14.534Z"
       },
       {
-        "id": 2129017275,
-        "productId": 3748873746,
-        "name": "Allegiance Expansion",
-        "isForSale": true,
-        "price": 250,
-        "userBasePriceInRobux": 250,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 34003483,
-          "name": "Military Productions,",
-          "deprecatedId": 5664957745
-        },
-        "displayName": "Allegiance Expansion",
-        "displayDescription": "Heavy armour for the Allegiance, straight from the deployment menu.\n\nINCLUDES\n- T-80BV main battle tank\n- BMP-3 infantry fighting vehicle\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOutskirts of Aden and Yehvika. Allegiance only.\nNo refunds.",
-        "displayIconImageAssetId": 102176379949964,
-        "created": "2026-12-20T16:37:47.618Z",
-        "updated": "2026-12-20T18:59:25.176Z"
-      },
-      {
         "id": 857865463,
         "productId": 1913481806,
         "name": "Saudi SF KIT",
@@ -989,6 +968,27 @@
         "displayIconImageAssetId": 111085596378976,
         "created": "2024-07-11T10:37:11.782Z",
         "updated": "2026-12-10T23:16:43.362Z"
+      },
+      {
+        "id": 2129017275,
+        "productId": 3748873746,
+        "name": "Allegiance Expansion",
+        "isForSale": true,
+        "price": 250,
+        "userBasePriceInRobux": 250,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 34003483,
+          "name": "Military Productions,",
+          "deprecatedId": 5664957745
+        },
+        "displayName": "Allegiance Expansion",
+        "displayDescription": "Heavy armour for the Allegiance, straight from the deployment menu.\n\nINCLUDES\n- T-80BV main battle tank\n- BMP-3 infantry fighting vehicle\n\nThe pass is the only price: no level needed, no credits per deploy.\n\nOutskirts of Aden and Yehvika. Allegiance only.\nNo refunds.",
+        "displayIconImageAssetId": 102176379949964,
+        "created": "2026-12-20T16:37:47.618Z",
+        "updated": "2026-12-20T18:59:25.176Z"
       },
       {
         "id": 762293625,

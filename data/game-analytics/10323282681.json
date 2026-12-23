@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10323282681,
-  "checked_at": "2026-12-23T17:11:41Z",
+  "checked_at": "2026-12-23T18:01:18Z",
   "chart_entry": {
     "universe_id": 10323282681,
     "name": "[🧸] Roburbia [TODDLER UPDATE]",
-    "playing": 118295,
+    "playing": 126956,
     "root_place_id": 88188124447968,
     "creator": "Lúmen Studio",
-    "visits": 95924426,
+    "visits": 96187606,
     "icon_url": "https://tr.rbxcdn.com/180DAY-38a36ffd27c03aaad3ed3cbe539f10b0/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 11
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 111217,
-    "visits": 95924426,
+    "playing": 126992,
+    "visits": 96187606,
     "maxPlayers": 8,
     "created": "2026-06-14T01:20:15.988Z",
     "updated": "2026-12-23T16:49:08.714Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "roleplay_and_avatar_sim",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 835634,
+    "favoritedCount": 837434,
     "canonicalUrlPath": "/games/88188124447968/Roburbia",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 8,
       "created": "2026-06-14T01:20:15.988Z",
       "updated": "2026-12-23T16:49:08.714Z",
-      "playing": 111217,
-      "visits": 95929390,
-      "favorites": 835634,
-      "likes": 104862,
-      "dislikes": 9288,
+      "playing": 126992,
+      "visits": 96184466,
+      "favorites": 837374,
+      "likes": 105099,
+      "dislikes": 9306,
       "likeRatio": 91.9,
       "peak": 153936,
       "peakAt": 1797824700,
@@ -84,7 +84,7 @@
         "lowUsd": 267590,
         "highUsd": 713573,
         "monthlyRobux": 117363932,
-        "avgPlaying": 123293,
+        "avgPlaying": 123044,
         "basis": "Top Earning chart",
         "earningRank": 33,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        129191,
-        126430,
         122805,
         122540,
         118590,
@@ -150,18 +148,20 @@
         133497,
         135159,
         132703,
-        129798
+        129798,
+        124364,
+        126992
       ],
       "url": "https://www.roblox.com/games/88188124447968",
-      "change1h": -16.6,
-      "change24h": -14.3,
+      "change1h": -2.2,
+      "change24h": 0.4,
       "updates": [
         {
           "ts": 1798038000,
           "playing": 133910,
           "before": 120067,
-          "after": 131179,
-          "pct": 9.3
+          "after": 128950,
+          "pct": 7.4
         },
         {
           "ts": 1797965100,
@@ -231,27 +231,6 @@
   },
   "passes": [
     {
-      "id": 2052971492,
-      "productId": 3721904865,
-      "name": "STAR EMPLOYEE",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 332868682,
-        "name": "Lúmen Studio",
-        "deprecatedId": 11729913748
-      },
-      "displayName": "STAR EMPLOYEE",
-      "displayDescription": "Be the star of every job in Roburbia!\r\nEarn double pay at every job, from the diner to the market.\r\nGet promoted faster, too.",
-      "displayIconImageAssetId": 111472352052596,
-      "created": "2026-10-24T14:33:41.682Z",
-      "updated": "2026-11-05T12:11:30.606Z"
-    },
-    {
       "id": 2037225070,
       "productId": 3719093504,
       "name": "CLUB ROBURBIA",
@@ -271,6 +250,27 @@
       "displayIconImageAssetId": 139858531759302,
       "created": "2026-10-17T01:12:09.679Z",
       "updated": "2026-10-24T14:34:22.51Z"
+    },
+    {
+      "id": 2052971492,
+      "productId": 3721904865,
+      "name": "STAR EMPLOYEE",
+      "isForSale": true,
+      "price": 249,
+      "userBasePriceInRobux": 249,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 332868682,
+        "name": "Lúmen Studio",
+        "deprecatedId": 11729913748
+      },
+      "displayName": "STAR EMPLOYEE",
+      "displayDescription": "Be the star of every job in Roburbia!\r\nEarn double pay at every job, from the diner to the market.\r\nGet promoted faster, too.",
+      "displayIconImageAssetId": 111472352052596,
+      "created": "2026-10-24T14:33:41.682Z",
+      "updated": "2026-11-05T12:11:30.606Z"
     },
     {
       "id": 2052209487,
@@ -424,27 +424,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2052971492,
-        "productId": 3721904865,
-        "name": "STAR EMPLOYEE",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 332868682,
-          "name": "Lúmen Studio",
-          "deprecatedId": 11729913748
-        },
-        "displayName": "STAR EMPLOYEE",
-        "displayDescription": "Be the star of every job in Roburbia!\r\nEarn double pay at every job, from the diner to the market.\r\nGet promoted faster, too.",
-        "displayIconImageAssetId": 111472352052596,
-        "created": "2026-10-24T14:33:41.682Z",
-        "updated": "2026-11-05T12:11:30.606Z"
-      },
-      {
         "id": 2037225070,
         "productId": 3719093504,
         "name": "CLUB ROBURBIA",
@@ -464,6 +443,27 @@
         "displayIconImageAssetId": 139858531759302,
         "created": "2026-10-17T01:12:09.679Z",
         "updated": "2026-10-24T14:34:22.51Z"
+      },
+      {
+        "id": 2052971492,
+        "productId": 3721904865,
+        "name": "STAR EMPLOYEE",
+        "isForSale": true,
+        "price": 249,
+        "userBasePriceInRobux": 249,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 332868682,
+          "name": "Lúmen Studio",
+          "deprecatedId": 11729913748
+        },
+        "displayName": "STAR EMPLOYEE",
+        "displayDescription": "Be the star of every job in Roburbia!\r\nEarn double pay at every job, from the diner to the market.\r\nGet promoted faster, too.",
+        "displayIconImageAssetId": 111472352052596,
+        "created": "2026-10-24T14:33:41.682Z",
+        "updated": "2026-11-05T12:11:30.606Z"
       },
       {
         "id": 2052209487,

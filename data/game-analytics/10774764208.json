@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10774764208,
-  "checked_at": "2026-12-23T17:11:15Z",
+  "checked_at": "2026-12-23T18:00:55Z",
   "chart_entry": {
     "universe_id": 10774764208,
     "name": "Anime Pixel Legends",
-    "playing": 1165018,
+    "playing": 1151036,
     "root_place_id": 127888232241302,
-    "creator": "",
-    "visits": null,
+    "creator": "FairsGames",
+    "visits": 346620363,
     "icon_url": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 15
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 1165060,
-    "visits": 345902926,
+    "playing": 1151036,
+    "visits": 346620363,
     "maxPlayers": 24,
     "created": "2026-11-05T05:55:17.95Z",
-    "updated": "2026-12-23T17:10:36.959Z",
+    "updated": "2026-12-23T17:31:38.352Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "rpg",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 201241,
+    "favoritedCount": 201443,
     "canonicalUrlPath": "/games/127888232241302/Anime-Pixel-Legends",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/150/150/Image/Png/noFilter",
       "maxPlayers": 24,
       "created": "2026-11-05T05:55:17.95Z",
-      "updated": "2026-12-23T17:10:36.959Z",
-      "playing": 1165060,
-      "visits": 345902926,
-      "favorites": 201241,
-      "likes": 242358,
-      "dislikes": 18604,
+      "updated": "2026-12-23T17:31:38.352Z",
+      "playing": 1154482,
+      "visits": 346613673,
+      "favorites": 201443,
+      "likes": 242582,
+      "dislikes": 18630,
       "likeRatio": 92.9,
       "peak": 1533711,
       "peakAt": 1796994000,
@@ -84,7 +84,7 @@
         "lowUsd": 1248635,
         "highUsd": 3329692,
         "monthlyRobux": 547646716,
-        "avgPlaying": 1094449,
+        "avgPlaying": 1097236,
         "basis": "Top Earning chart",
         "earningRank": 8,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        1062354,
-        1077092,
         1066910,
         1082145,
         1064208,
@@ -150,12 +148,21 @@
         1212058,
         1178894,
         1177377,
-        1168821
+        1168821,
+        1145512,
+        1154482
       ],
       "url": "https://www.roblox.com/games/127888232241302",
-      "change1h": -2,
-      "change24h": 10.7,
+      "change1h": -1.2,
+      "change24h": 7.2,
       "updates": [
+        {
+          "ts": 1798047900,
+          "playing": 1149522,
+          "before": 1184373,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798033500,
           "playing": 1153304,
@@ -218,13 +225,6 @@
           "before": 949076,
           "after": 876887,
           "pct": -7.6
-        },
-        {
-          "ts": 1797381000,
-          "playing": 871650,
-          "before": 1035167,
-          "after": 944862,
-          "pct": -8.7
         }
       ]
     }
@@ -252,27 +252,6 @@
       "updated": "2026-12-16T18:09:07.808Z"
     },
     {
-      "id": 2074504677,
-      "productId": 3730104704,
-      "name": "SKIP SUMMON ANIMATION",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 52278791,
-        "name": "FairsGames",
-        "deprecatedId": 11675479324
-      },
-      "displayName": "SKIP SUMMON ANIMATION",
-      "displayDescription": "Skip the summon animations. A Mythic still plays its cutscene. Toggle it in the summon menu.",
-      "displayIconImageAssetId": 106017719795263,
-      "created": "2026-11-10T02:33:24.53Z",
-      "updated": "2026-12-16T18:09:07.808Z"
-    },
-    {
       "id": 2075926651,
       "productId": 3730019012,
       "name": "VIP",
@@ -291,6 +270,27 @@
       "displayDescription": "+25% gems from playing, a daily gift of 500 gems, and a gold VIP tag next to your name in chat and in raids.",
       "displayIconImageAssetId": 78549342607631,
       "created": "2026-11-09T17:43:49.876Z",
+      "updated": "2026-12-16T18:09:07.808Z"
+    },
+    {
+      "id": 2074504677,
+      "productId": 3730104704,
+      "name": "SKIP SUMMON ANIMATION",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 52278791,
+        "name": "FairsGames",
+        "deprecatedId": 11675479324
+      },
+      "displayName": "SKIP SUMMON ANIMATION",
+      "displayDescription": "Skip the summon animations. A Mythic still plays its cutscene. Toggle it in the summon menu.",
+      "displayIconImageAssetId": 106017719795263,
+      "created": "2026-11-10T02:33:24.53Z",
       "updated": "2026-12-16T18:09:07.808Z"
     },
     {
@@ -424,27 +424,6 @@
         "updated": "2026-12-16T18:09:07.808Z"
       },
       {
-        "id": 2074504677,
-        "productId": 3730104704,
-        "name": "SKIP SUMMON ANIMATION",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 52278791,
-          "name": "FairsGames",
-          "deprecatedId": 11675479324
-        },
-        "displayName": "SKIP SUMMON ANIMATION",
-        "displayDescription": "Skip the summon animations. A Mythic still plays its cutscene. Toggle it in the summon menu.",
-        "displayIconImageAssetId": 106017719795263,
-        "created": "2026-11-10T02:33:24.53Z",
-        "updated": "2026-12-16T18:09:07.808Z"
-      },
-      {
         "id": 2075926651,
         "productId": 3730019012,
         "name": "VIP",
@@ -463,6 +442,27 @@
         "displayDescription": "+25% gems from playing, a daily gift of 500 gems, and a gold VIP tag next to your name in chat and in raids.",
         "displayIconImageAssetId": 78549342607631,
         "created": "2026-11-09T17:43:49.876Z",
+        "updated": "2026-12-16T18:09:07.808Z"
+      },
+      {
+        "id": 2074504677,
+        "productId": 3730104704,
+        "name": "SKIP SUMMON ANIMATION",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 52278791,
+          "name": "FairsGames",
+          "deprecatedId": 11675479324
+        },
+        "displayName": "SKIP SUMMON ANIMATION",
+        "displayDescription": "Skip the summon animations. A Mythic still plays its cutscene. Toggle it in the summon menu.",
+        "displayIconImageAssetId": 106017719795263,
+        "created": "2026-11-10T02:33:24.53Z",
         "updated": "2026-12-16T18:09:07.808Z"
       },
       {

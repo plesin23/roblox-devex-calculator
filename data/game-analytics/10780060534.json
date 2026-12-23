@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10780060534,
-  "checked_at": "2026-12-23T17:15:27Z",
+  "checked_at": "2026-12-23T18:04:56Z",
   "chart_entry": {
     "universe_id": 10780060534,
     "name": "[UPDATE] Build an engine",
-    "playing": 10098,
+    "playing": 10168,
     "root_place_id": 134447305906678,
     "creator": "Steven1864",
-    "visits": 2323792,
+    "visits": 2345704,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ae892e591714e5637ecc2b6ba812036e/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 64
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 10098,
-    "visits": 2323792,
+    "playing": 10168,
+    "visits": 2345704,
     "maxPlayers": 8,
     "created": "2026-11-30T18:38:31.82Z",
     "updated": "2026-12-23T16:02:27.958Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 14873,
+    "favoritedCount": 14986,
     "canonicalUrlPath": "/games/134447305906678/Build-an-engine",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 8,
       "created": "2026-11-30T18:38:31.82Z",
       "updated": "2026-12-23T16:02:27.958Z",
-      "playing": 10151,
-      "visits": 2319151,
-      "favorites": 14842,
-      "likes": 1844,
-      "dislikes": 641,
+      "playing": 10145,
+      "visits": 2347577,
+      "favorites": 14995,
+      "likes": 1874,
+      "dislikes": 651,
       "likeRatio": 74.2,
       "peak": 10190,
       "peakAt": 1798040700,
@@ -84,7 +84,7 @@
         "lowUsd": 9850,
         "highUsd": 61562,
         "monthlyRobux": 6480198,
-        "avgPlaying": 8182,
+        "avgPlaying": 8225,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        9369,
-        9231,
         9443,
         9568,
         9664,
@@ -152,17 +150,19 @@
         10055,
         10080,
         10141,
-        10151
+        10151,
+        10080,
+        10168
       ],
       "url": "https://www.roblox.com/games/134447305906678",
-      "change1h": 1.4,
-      "change24h": 8.9,
+      "change1h": -0.1,
+      "change24h": 9.9,
       "updates": [
         {
           "ts": 1798036200,
           "playing": 10026,
           "before": 9180,
-          "after": 10089,
+          "after": 10087,
           "pct": 9.9
         },
         {
@@ -233,12 +233,12 @@
   },
   "passes": [
     {
-      "id": 2105236349,
-      "productId": 3737987948,
-      "name": "2x Coins",
+      "id": 2132708820,
+      "productId": 3747760768,
+      "name": "Auto Open",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -247,11 +247,11 @@
         "name": "Steven1864",
         "deprecatedId": 129448481
       },
-      "displayName": "2x Coins",
-      "displayDescription": "Your engine earns double coins, forever.",
-      "displayIconImageAssetId": 78156837106425,
-      "created": "2026-12-01T10:07:08.235Z",
-      "updated": "2026-12-13T09:57:01.368Z"
+      "displayName": "Auto Open",
+      "displayDescription": "Opens crates automatically, one after another, with your coins. After every crate it fits the best parts on your engine by itself. Waits when you run out of coins and goes on when you have enough.",
+      "displayIconImageAssetId": 73071584898500,
+      "created": "2026-12-18T22:38:58.514Z",
+      "updated": "2026-12-19T00:35:11.925Z"
     },
     {
       "id": 2105104363,
@@ -275,12 +275,12 @@
       "updated": "2026-12-13T09:57:01.368Z"
     },
     {
-      "id": 2132708820,
-      "productId": 3747760768,
-      "name": "Auto Open",
+      "id": 2105236349,
+      "productId": 3737987948,
+      "name": "2x Coins",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -289,11 +289,11 @@
         "name": "Steven1864",
         "deprecatedId": 129448481
       },
-      "displayName": "Auto Open",
-      "displayDescription": "Opens crates automatically, one after another, with your coins. After every crate it fits the best parts on your engine by itself. Waits when you run out of coins and goes on when you have enough.",
-      "displayIconImageAssetId": 73071584898500,
-      "created": "2026-12-18T22:38:58.514Z",
-      "updated": "2026-12-19T00:35:11.925Z"
+      "displayName": "2x Coins",
+      "displayDescription": "Your engine earns double coins, forever.",
+      "displayIconImageAssetId": 78156837106425,
+      "created": "2026-12-01T10:07:08.235Z",
+      "updated": "2026-12-13T09:57:01.368Z"
     },
     {
       "id": 2122371868,
@@ -338,27 +338,6 @@
       "updated": "2026-12-20T16:19:03.589Z"
     },
     {
-      "id": 2105812342,
-      "productId": 3737987973,
-      "name": "2.5x Offline Earnings",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 129448481,
-        "name": "Steven1864",
-        "deprecatedId": 129448481
-      },
-      "displayName": "2.5x Offline Earnings",
-      "displayDescription": "Earn 25% of your best engine's income while you are away, up to 4 hours. Without this pass it's 10%, up to 1 hour.",
-      "displayIconImageAssetId": 74427262242294,
-      "created": "2026-12-01T10:07:25.593Z",
-      "updated": "2026-12-15T16:49:11.241Z"
-    },
-    {
       "id": 2128914287,
       "productId": 3749466172,
       "name": "Auto Merge",
@@ -378,18 +357,39 @@
       "displayIconImageAssetId": 103660462696427,
       "created": "2026-12-21T15:26:54.373Z",
       "updated": "2026-12-21T22:32:52.048Z"
+    },
+    {
+      "id": 2105812342,
+      "productId": 3737987973,
+      "name": "2.5x Offline Earnings",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 129448481,
+        "name": "Steven1864",
+        "deprecatedId": 129448481
+      },
+      "displayName": "2.5x Offline Earnings",
+      "displayDescription": "Earn 25% of your best engine's income while you are away, up to 4 hours. Without this pass it's 10%, up to 1 hour.",
+      "displayIconImageAssetId": 74427262242294,
+      "created": "2026-12-01T10:07:25.593Z",
+      "updated": "2026-12-15T16:49:11.241Z"
     }
   ],
   "errors": [],
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2105236349,
-        "productId": 3737987948,
-        "name": "2x Coins",
+        "id": 2132708820,
+        "productId": 3747760768,
+        "name": "Auto Open",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -398,11 +398,11 @@
           "name": "Steven1864",
           "deprecatedId": 129448481
         },
-        "displayName": "2x Coins",
-        "displayDescription": "Your engine earns double coins, forever.",
-        "displayIconImageAssetId": 78156837106425,
-        "created": "2026-12-01T10:07:08.235Z",
-        "updated": "2026-12-13T09:57:01.368Z"
+        "displayName": "Auto Open",
+        "displayDescription": "Opens crates automatically, one after another, with your coins. After every crate it fits the best parts on your engine by itself. Waits when you run out of coins and goes on when you have enough.",
+        "displayIconImageAssetId": 73071584898500,
+        "created": "2026-12-18T22:38:58.514Z",
+        "updated": "2026-12-19T00:35:11.925Z"
       },
       {
         "id": 2105104363,
@@ -426,12 +426,12 @@
         "updated": "2026-12-13T09:57:01.368Z"
       },
       {
-        "id": 2132708820,
-        "productId": 3747760768,
-        "name": "Auto Open",
+        "id": 2105236349,
+        "productId": 3737987948,
+        "name": "2x Coins",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -440,11 +440,11 @@
           "name": "Steven1864",
           "deprecatedId": 129448481
         },
-        "displayName": "Auto Open",
-        "displayDescription": "Opens crates automatically, one after another, with your coins. After every crate it fits the best parts on your engine by itself. Waits when you run out of coins and goes on when you have enough.",
-        "displayIconImageAssetId": 73071584898500,
-        "created": "2026-12-18T22:38:58.514Z",
-        "updated": "2026-12-19T00:35:11.925Z"
+        "displayName": "2x Coins",
+        "displayDescription": "Your engine earns double coins, forever.",
+        "displayIconImageAssetId": 78156837106425,
+        "created": "2026-12-01T10:07:08.235Z",
+        "updated": "2026-12-13T09:57:01.368Z"
       },
       {
         "id": 2122371868,
@@ -489,27 +489,6 @@
         "updated": "2026-12-20T16:19:03.589Z"
       },
       {
-        "id": 2105812342,
-        "productId": 3737987973,
-        "name": "2.5x Offline Earnings",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 129448481,
-          "name": "Steven1864",
-          "deprecatedId": 129448481
-        },
-        "displayName": "2.5x Offline Earnings",
-        "displayDescription": "Earn 25% of your best engine's income while you are away, up to 4 hours. Without this pass it's 10%, up to 1 hour.",
-        "displayIconImageAssetId": 74427262242294,
-        "created": "2026-12-01T10:07:25.593Z",
-        "updated": "2026-12-15T16:49:11.241Z"
-      },
-      {
         "id": 2128914287,
         "productId": 3749466172,
         "name": "Auto Merge",
@@ -529,6 +508,27 @@
         "displayIconImageAssetId": 103660462696427,
         "created": "2026-12-21T15:26:54.373Z",
         "updated": "2026-12-21T22:32:52.048Z"
+      },
+      {
+        "id": 2105812342,
+        "productId": 3737987973,
+        "name": "2.5x Offline Earnings",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 129448481,
+          "name": "Steven1864",
+          "deprecatedId": 129448481
+        },
+        "displayName": "2.5x Offline Earnings",
+        "displayDescription": "Earn 25% of your best engine's income while you are away, up to 4 hours. Without this pass it's 10%, up to 1 hour.",
+        "displayIconImageAssetId": 74427262242294,
+        "created": "2026-12-01T10:07:25.593Z",
+        "updated": "2026-12-15T16:49:11.241Z"
       }
     ],
     "nextPageToken": ""

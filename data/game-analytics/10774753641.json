@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10774753641,
-  "checked_at": "2026-12-23T17:14:47Z",
+  "checked_at": "2026-12-23T18:04:17Z",
   "chart_entry": {
     "universe_id": 10774753641,
     "name": "Silent Killer Simulator",
-    "playing": 10218,
+    "playing": 10382,
     "root_place_id": 120256203702735,
-    "creator": "",
-    "visits": null,
+    "creator": "RomeX Labs",
+    "visits": 45380972,
     "icon_url": "https://tr.rbxcdn.com/180DAY-40997defcab4e33ec7b67644e30c5333/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 99
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 10211,
-    "visits": 45346689,
+    "playing": 10349,
+    "visits": 45380972,
     "maxPlayers": 25,
     "created": "2026-11-05T03:24:38.555Z",
-    "updated": "2026-12-23T10:47:44.947Z",
+    "updated": "2026-12-23T17:49:25.357Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "shooter",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 204648,
+    "favoritedCount": 204753,
     "canonicalUrlPath": "/games/120256203702735/Silent-Killer-Simulator",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-40997defcab4e33ec7b67644e30c5333/150/150/Image/Png/noFilter",
       "maxPlayers": 25,
       "created": "2026-11-05T03:24:38.555Z",
-      "updated": "2026-12-23T10:47:44.947Z",
-      "playing": 10125,
-      "visits": 45349138,
-      "favorites": 204655,
-      "likes": 42407,
-      "dislikes": 7929,
+      "updated": "2026-12-23T17:49:25.357Z",
+      "playing": 10422,
+      "visits": 45383916,
+      "favorites": 204759,
+      "likes": 42441,
+      "dislikes": 7936,
       "likeRatio": 84.2,
       "peak": 38110,
       "peakAt": 1796500800,
@@ -84,7 +84,7 @@
         "lowUsd": 26492,
         "highUsd": 70646,
         "monthlyRobux": 11619402,
-        "avgPlaying": 8302,
+        "avgPlaying": 8290,
         "basis": "Top Earning chart",
         "earningRank": 277,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        10165,
-        10385,
         10632,
         10997,
         10734,
@@ -150,12 +148,21 @@
         9264,
         9537,
         9834,
-        10138
+        10138,
+        10265,
+        10382
       ],
       "url": "https://www.roblox.com/games/120256203702735",
-      "change1h": 6.4,
-      "change24h": 2.4,
+      "change1h": 2.8,
+      "change24h": 0.4,
       "updates": [
+        {
+          "ts": 1798048800,
+          "playing": 10382,
+          "before": 9724,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798023600,
           "playing": 6130,
@@ -218,13 +225,6 @@
           "before": 9829,
           "after": 9197,
           "pct": -6.4
-        },
-        {
-          "ts": 1797617700,
-          "playing": 14346,
-          "before": 13570,
-          "after": 14040,
-          "pct": 3.5
         }
       ]
     }
@@ -378,27 +378,6 @@
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
-      "id": 2092632318,
-      "productId": 3734705878,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "VIP",
-      "displayDescription": "A gold nametag, a gold name in chat, the VIP title, 1.5x cash, 1.5x XP and a free revive every run. Stacks with 2x Cash and 2x XP.",
-      "displayIconImageAssetId": 107097774211990,
-      "created": "2026-11-22T14:46:52.161Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2092800505,
       "productId": 3734788475,
       "name": "Dual Pistols",
@@ -420,12 +399,12 @@
       "updated": "2026-11-25T22:48:11.089Z"
     },
     {
-      "id": 2092542574,
-      "productId": 3734788384,
-      "name": "Natural Disaster",
+      "id": 2092632318,
+      "productId": 3734705878,
+      "name": "VIP",
       "isForSale": true,
-      "price": 1299,
-      "userBasePriceInRobux": 1299,
+      "price": 499,
+      "userBasePriceInRobux": 499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -434,11 +413,32 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Natural Disaster",
-      "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
-      "displayIconImageAssetId": 90205178145598,
-      "created": "2026-11-22T18:03:26.749Z",
+      "displayName": "VIP",
+      "displayDescription": "A gold nametag, a gold name in chat, the VIP title, 1.5x cash, 1.5x XP and a free revive every run. Stacks with 2x Cash and 2x XP.",
+      "displayIconImageAssetId": 107097774211990,
+      "created": "2026-11-22T14:46:52.161Z",
       "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
+      "id": 2099149437,
+      "productId": 3737028460,
+      "name": "AWM Sniper",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "AWM Sniper",
+      "displayDescription": "The AWM, yours in every run at any level. One shot from across the street.",
+      "displayIconImageAssetId": 112234482600400,
+      "created": "2026-11-27T16:49:55.448Z",
+      "updated": "2026-11-27T17:22:21.804Z"
     },
     {
       "id": 2091840360,
@@ -462,12 +462,12 @@
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
-      "id": 2099149437,
-      "productId": 3737028460,
-      "name": "AWM Sniper",
+      "id": 2092542574,
+      "productId": 3734788384,
+      "name": "Natural Disaster",
       "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
+      "price": 1299,
+      "userBasePriceInRobux": 1299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -476,11 +476,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "AWM Sniper",
-      "displayDescription": "The AWM, yours in every run at any level. One shot from across the street.",
-      "displayIconImageAssetId": 112234482600400,
-      "created": "2026-11-27T16:49:55.448Z",
-      "updated": "2026-11-27T17:22:21.804Z"
+      "displayName": "Natural Disaster",
+      "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
+      "displayIconImageAssetId": 90205178145598,
+      "created": "2026-11-22T18:03:26.749Z",
+      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2094216381,
@@ -546,27 +546,6 @@
       "updated": "2026-11-27T17:21:03.75Z"
     },
     {
-      "id": 2097168234,
-      "productId": 3734787608,
-      "name": "Flamethrower",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Flamethrower",
-      "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
-      "displayIconImageAssetId": 98461002850229,
-      "created": "2026-11-22T18:01:36.834Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2098987406,
       "productId": 3737028230,
       "name": "Silent Drill",
@@ -588,12 +567,12 @@
       "updated": "2026-11-27T17:22:13.072Z"
     },
     {
-      "id": 2094132174,
-      "productId": 3734705381,
-      "name": "2x Cash",
+      "id": 2097168234,
+      "productId": 3734787608,
+      "name": "Flamethrower",
       "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
+      "price": 349,
+      "userBasePriceInRobux": 349,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -602,10 +581,10 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "2x Cash",
-      "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
-      "displayIconImageAssetId": 86963748264453,
-      "created": "2026-11-22T14:46:02.612Z",
+      "displayName": "Flamethrower",
+      "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
+      "displayIconImageAssetId": 98461002850229,
+      "created": "2026-11-22T18:01:36.834Z",
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
@@ -627,6 +606,27 @@
       "displayDescription": "The freeze ray, yours forever. Hold the beam on someone and they freeze solid. One hit shatters them.",
       "displayIconImageAssetId": 106344314634147,
       "created": "2026-11-22T18:02:19.273Z",
+      "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
+      "id": 2094132174,
+      "productId": 3734705381,
+      "name": "2x Cash",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "2x Cash",
+      "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
+      "displayIconImageAssetId": 86963748264453,
+      "created": "2026-11-22T14:46:02.612Z",
       "updated": "2026-11-22T21:00:09.409Z"
     },
     {
@@ -693,27 +693,6 @@
       "updated": "2026-11-27T17:22:59.177Z"
     },
     {
-      "id": 2101722664,
-      "productId": 3737028207,
-      "name": "Drill",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Drill",
-      "displayDescription": "The Drill, yours in every run at any level. Opens safes, but guards nearby hear it.",
-      "displayIconImageAssetId": 88282497974721,
-      "created": "2026-11-27T16:48:32.392Z",
-      "updated": "2026-11-27T17:21:33.518Z"
-    },
-    {
       "id": 2094198454,
       "productId": 3734788243,
       "name": "Airstrike",
@@ -733,6 +712,27 @@
       "displayIconImageAssetId": 95293551009474,
       "created": "2026-11-22T18:03:05.404Z",
       "updated": "2026-11-22T21:00:09.409Z"
+    },
+    {
+      "id": 2101722664,
+      "productId": 3737028207,
+      "name": "Drill",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Drill",
+      "displayDescription": "The Drill, yours in every run at any level. Opens safes, but guards nearby hear it.",
+      "displayIconImageAssetId": 88282497974721,
+      "created": "2026-11-27T16:48:32.392Z",
+      "updated": "2026-11-27T17:21:33.518Z"
     },
     {
       "id": 2100049496,
@@ -756,27 +756,6 @@
       "updated": "2026-11-27T17:20:55.855Z"
     },
     {
-      "id": 2092680272,
-      "productId": 3734705635,
-      "name": "2x XP",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "2x XP",
-      "displayDescription": "Double the XP you earn from everything, forever. Level up twice as fast. Stacks with VIP for 2.5x.",
-      "displayIconImageAssetId": 86755055625752,
-      "created": "2026-11-22T14:46:29.294Z",
-      "updated": "2026-11-22T21:00:09.409Z"
-    },
-    {
       "id": 2099419497,
       "productId": 3737028330,
       "name": "MP5",
@@ -796,6 +775,27 @@
       "displayIconImageAssetId": 96472105152753,
       "created": "2026-11-27T16:49:19.598Z",
       "updated": "2026-11-27T17:21:25.313Z"
+    },
+    {
+      "id": 2092680272,
+      "productId": 3734705635,
+      "name": "2x XP",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "2x XP",
+      "displayDescription": "Double the XP you earn from everything, forever. Level up twice as fast. Stacks with VIP for 2.5x.",
+      "displayIconImageAssetId": 86755055625752,
+      "created": "2026-11-22T14:46:29.294Z",
+      "updated": "2026-11-22T21:00:09.409Z"
     },
     {
       "id": 2099971463,
@@ -882,27 +882,6 @@
       "updated": "2026-11-27T17:23:46.083Z"
     },
     {
-      "id": 2098345444,
-      "productId": 3737028425,
-      "name": "M4A1",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "M4A1",
-      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-      "displayIconImageAssetId": 94681184805665,
-      "created": "2026-11-27T16:49:46.153Z",
-      "updated": "2026-11-27T17:22:03.87Z"
-    },
-    {
       "id": 2099035383,
       "productId": 3737029561,
       "name": "Bargainer",
@@ -924,12 +903,12 @@
       "updated": "2026-11-27T17:25:52.979Z"
     },
     {
-      "id": 2099689564,
-      "productId": 3737029442,
-      "name": "Ghost Steps",
+      "id": 2098345444,
+      "productId": 3737028425,
+      "name": "M4A1",
       "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -938,11 +917,11 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Ghost Steps",
-      "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
-      "displayIconImageAssetId": 100003073213883,
-      "created": "2026-11-27T16:55:49.222Z",
-      "updated": "2026-11-27T17:25:37.181Z"
+      "displayName": "M4A1",
+      "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+      "displayIconImageAssetId": 94681184805665,
+      "created": "2026-11-27T16:49:46.153Z",
+      "updated": "2026-11-27T17:22:03.87Z"
     },
     {
       "id": 2102046623,
@@ -966,12 +945,12 @@
       "updated": "2026-11-27T17:20:48.087Z"
     },
     {
-      "id": 2098195499,
-      "productId": 3737029505,
-      "name": "Quiet Barrel",
+      "id": 2099689564,
+      "productId": 3737029442,
+      "name": "Ghost Steps",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 249,
+      "userBasePriceInRobux": 249,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -980,11 +959,32 @@
         "name": "RomeX Labs",
         "deprecatedId": 9129891446
       },
-      "displayName": "Quiet Barrel",
-      "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
-      "displayIconImageAssetId": 132909776798808,
-      "created": "2026-11-27T16:56:16.505Z",
-      "updated": "2026-11-27T17:25:45.505Z"
+      "displayName": "Ghost Steps",
+      "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
+      "displayIconImageAssetId": 100003073213883,
+      "created": "2026-11-27T16:55:49.222Z",
+      "updated": "2026-11-27T17:25:37.181Z"
+    },
+    {
+      "id": 2101975417,
+      "productId": 3737600363,
+      "name": "Mk 14 EBR",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Mk 14 EBR",
+      "displayDescription": "The Mk 14 EBR, yours in every run at any level. A hard-hitting marksman rifle. Loud.",
+      "displayIconImageAssetId": 76322183748596,
+      "created": "2026-11-29T17:26:27.027Z",
+      "updated": "2026-11-29T17:28:12.358Z"
     },
     {
       "id": 2099791491,
@@ -1006,6 +1006,27 @@
       "displayIconImageAssetId": 129042820277172,
       "created": "2026-11-27T16:54:18.586Z",
       "updated": "2026-11-27T17:24:08.418Z"
+    },
+    {
+      "id": 2098195499,
+      "productId": 3737029505,
+      "name": "Quiet Barrel",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Quiet Barrel",
+      "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
+      "displayIconImageAssetId": 132909776798808,
+      "created": "2026-11-27T16:56:16.505Z",
+      "updated": "2026-11-27T17:25:45.505Z"
     },
     {
       "id": 2099251418,
@@ -1050,27 +1071,6 @@
       "updated": "2026-11-29T17:28:44.069Z"
     },
     {
-      "id": 2101975417,
-      "productId": 3737600363,
-      "name": "Mk 14 EBR",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Mk 14 EBR",
-      "displayDescription": "The Mk 14 EBR, yours in every run at any level. A hard-hitting marksman rifle. Loud.",
-      "displayIconImageAssetId": 76322183748596,
-      "created": "2026-11-29T17:26:27.027Z",
-      "updated": "2026-11-29T17:28:12.358Z"
-    },
-    {
       "id": 2099887352,
       "productId": 3737029003,
       "name": "Soft Soles",
@@ -1113,27 +1113,6 @@
       "updated": "2026-11-27T17:24:41.786Z"
     },
     {
-      "id": 2099593429,
-      "productId": 3737029076,
-      "name": "Spring Legs",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "Spring Legs",
-      "displayDescription": "Spring Legs at their top level for good, whatever your level. A full, normal jump.",
-      "displayIconImageAssetId": 90296333432139,
-      "created": "2026-11-27T16:53:29.798Z",
-      "updated": "2026-11-27T17:23:15.006Z"
-    },
-    {
       "id": 2098183439,
       "productId": 3737029408,
       "name": "Eye Sight",
@@ -1155,6 +1134,27 @@
       "updated": "2026-11-27T17:25:03.96Z"
     },
     {
+      "id": 2099593429,
+      "productId": 3737029076,
+      "name": "Spring Legs",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "Spring Legs",
+      "displayDescription": "Spring Legs at their top level for good, whatever your level. A full, normal jump.",
+      "displayIconImageAssetId": 90296333432139,
+      "created": "2026-11-27T16:53:29.798Z",
+      "updated": "2026-11-27T17:23:15.006Z"
+    },
+    {
       "id": 2102052664,
       "productId": 3737029167,
       "name": "Deep Pockets",
@@ -1174,6 +1174,27 @@
       "displayIconImageAssetId": 96425314484976,
       "created": "2026-11-27T16:54:10.373Z",
       "updated": "2026-11-27T17:24:00.983Z"
+    },
+    {
+      "id": 2099215397,
+      "productId": 3737028355,
+      "name": "SPAS-12",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 529847425,
+        "name": "RomeX Labs",
+        "deprecatedId": 9129891446
+      },
+      "displayName": "SPAS-12",
+      "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
+      "displayIconImageAssetId": 108782111179665,
+      "created": "2026-11-27T16:49:27.587Z",
+      "updated": "2026-11-27T17:21:41.148Z"
     },
     {
       "id": 2102220646,
@@ -1216,27 +1237,6 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-11-22T18:26:29.736Z",
       "updated": "2026-11-25T22:41:07.594Z"
-    },
-    {
-      "id": 2099215397,
-      "productId": 3737028355,
-      "name": "SPAS-12",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 529847425,
-        "name": "RomeX Labs",
-        "deprecatedId": 9129891446
-      },
-      "displayName": "SPAS-12",
-      "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
-      "displayIconImageAssetId": 108782111179665,
-      "created": "2026-11-27T16:49:27.587Z",
-      "updated": "2026-11-27T17:21:41.148Z"
     },
     {
       "id": 2099401479,
@@ -1495,27 +1495,6 @@
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
-        "id": 2092632318,
-        "productId": 3734705878,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "VIP",
-        "displayDescription": "A gold nametag, a gold name in chat, the VIP title, 1.5x cash, 1.5x XP and a free revive every run. Stacks with 2x Cash and 2x XP.",
-        "displayIconImageAssetId": 107097774211990,
-        "created": "2026-11-22T14:46:52.161Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2092800505,
         "productId": 3734788475,
         "name": "Dual Pistols",
@@ -1537,12 +1516,12 @@
         "updated": "2026-11-25T22:48:11.089Z"
       },
       {
-        "id": 2092542574,
-        "productId": 3734788384,
-        "name": "Natural Disaster",
+        "id": 2092632318,
+        "productId": 3734705878,
+        "name": "VIP",
         "isForSale": true,
-        "price": 1299,
-        "userBasePriceInRobux": 1299,
+        "price": 499,
+        "userBasePriceInRobux": 499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1551,11 +1530,32 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Natural Disaster",
-        "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
-        "displayIconImageAssetId": 90205178145598,
-        "created": "2026-11-22T18:03:26.749Z",
+        "displayName": "VIP",
+        "displayDescription": "A gold nametag, a gold name in chat, the VIP title, 1.5x cash, 1.5x XP and a free revive every run. Stacks with 2x Cash and 2x XP.",
+        "displayIconImageAssetId": 107097774211990,
+        "created": "2026-11-22T14:46:52.161Z",
         "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
+        "id": 2099149437,
+        "productId": 3737028460,
+        "name": "AWM Sniper",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "AWM Sniper",
+        "displayDescription": "The AWM, yours in every run at any level. One shot from across the street.",
+        "displayIconImageAssetId": 112234482600400,
+        "created": "2026-11-27T16:49:55.448Z",
+        "updated": "2026-11-27T17:22:21.804Z"
       },
       {
         "id": 2091840360,
@@ -1579,12 +1579,12 @@
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
-        "id": 2099149437,
-        "productId": 3737028460,
-        "name": "AWM Sniper",
+        "id": 2092542574,
+        "productId": 3734788384,
+        "name": "Natural Disaster",
         "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
+        "price": 1299,
+        "userBasePriceInRobux": 1299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1593,11 +1593,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "AWM Sniper",
-        "displayDescription": "The AWM, yours in every run at any level. One shot from across the street.",
-        "displayIconImageAssetId": 112234482600400,
-        "created": "2026-11-27T16:49:55.448Z",
-        "updated": "2026-11-27T17:22:21.804Z"
+        "displayName": "Natural Disaster",
+        "displayDescription": "A weather tablet: summon a tornado, an earthquake and lightning, once each every job. Everyone it takes looks like an accident.",
+        "displayIconImageAssetId": 90205178145598,
+        "created": "2026-11-22T18:03:26.749Z",
+        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2094216381,
@@ -1663,27 +1663,6 @@
         "updated": "2026-11-27T17:21:03.75Z"
       },
       {
-        "id": 2097168234,
-        "productId": 3734787608,
-        "name": "Flamethrower",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Flamethrower",
-        "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
-        "displayIconImageAssetId": 98461002850229,
-        "created": "2026-11-22T18:01:36.834Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2098987406,
         "productId": 3737028230,
         "name": "Silent Drill",
@@ -1705,12 +1684,12 @@
         "updated": "2026-11-27T17:22:13.072Z"
       },
       {
-        "id": 2094132174,
-        "productId": 3734705381,
-        "name": "2x Cash",
+        "id": 2097168234,
+        "productId": 3734787608,
+        "name": "Flamethrower",
         "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
+        "price": 349,
+        "userBasePriceInRobux": 349,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1719,10 +1698,10 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "2x Cash",
-        "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
-        "displayIconImageAssetId": 86963748264453,
-        "created": "2026-11-22T14:46:02.612Z",
+        "displayName": "Flamethrower",
+        "displayDescription": "The flamethrower, yours forever. Sets everyone in front of you on fire. Equip it on the truck's computer.",
+        "displayIconImageAssetId": 98461002850229,
+        "created": "2026-11-22T18:01:36.834Z",
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
@@ -1744,6 +1723,27 @@
         "displayDescription": "The freeze ray, yours forever. Hold the beam on someone and they freeze solid. One hit shatters them.",
         "displayIconImageAssetId": 106344314634147,
         "created": "2026-11-22T18:02:19.273Z",
+        "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
+        "id": 2094132174,
+        "productId": 3734705381,
+        "name": "2x Cash",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "2x Cash",
+        "displayDescription": "Double the cash you earn from every sale, hit, rating bonus and Side Hustle, forever. Stacks with VIP for 2.5x.",
+        "displayIconImageAssetId": 86963748264453,
+        "created": "2026-11-22T14:46:02.612Z",
         "updated": "2026-11-22T21:00:09.409Z"
       },
       {
@@ -1810,27 +1810,6 @@
         "updated": "2026-11-27T17:22:59.177Z"
       },
       {
-        "id": 2101722664,
-        "productId": 3737028207,
-        "name": "Drill",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Drill",
-        "displayDescription": "The Drill, yours in every run at any level. Opens safes, but guards nearby hear it.",
-        "displayIconImageAssetId": 88282497974721,
-        "created": "2026-11-27T16:48:32.392Z",
-        "updated": "2026-11-27T17:21:33.518Z"
-      },
-      {
         "id": 2094198454,
         "productId": 3734788243,
         "name": "Airstrike",
@@ -1850,6 +1829,27 @@
         "displayIconImageAssetId": 95293551009474,
         "created": "2026-11-22T18:03:05.404Z",
         "updated": "2026-11-22T21:00:09.409Z"
+      },
+      {
+        "id": 2101722664,
+        "productId": 3737028207,
+        "name": "Drill",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Drill",
+        "displayDescription": "The Drill, yours in every run at any level. Opens safes, but guards nearby hear it.",
+        "displayIconImageAssetId": 88282497974721,
+        "created": "2026-11-27T16:48:32.392Z",
+        "updated": "2026-11-27T17:21:33.518Z"
       },
       {
         "id": 2100049496,
@@ -1873,27 +1873,6 @@
         "updated": "2026-11-27T17:20:55.855Z"
       },
       {
-        "id": 2092680272,
-        "productId": 3734705635,
-        "name": "2x XP",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "2x XP",
-        "displayDescription": "Double the XP you earn from everything, forever. Level up twice as fast. Stacks with VIP for 2.5x.",
-        "displayIconImageAssetId": 86755055625752,
-        "created": "2026-11-22T14:46:29.294Z",
-        "updated": "2026-11-22T21:00:09.409Z"
-      },
-      {
         "id": 2099419497,
         "productId": 3737028330,
         "name": "MP5",
@@ -1913,6 +1892,27 @@
         "displayIconImageAssetId": 96472105152753,
         "created": "2026-11-27T16:49:19.598Z",
         "updated": "2026-11-27T17:21:25.313Z"
+      },
+      {
+        "id": 2092680272,
+        "productId": 3734705635,
+        "name": "2x XP",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "2x XP",
+        "displayDescription": "Double the XP you earn from everything, forever. Level up twice as fast. Stacks with VIP for 2.5x.",
+        "displayIconImageAssetId": 86755055625752,
+        "created": "2026-11-22T14:46:29.294Z",
+        "updated": "2026-11-22T21:00:09.409Z"
       },
       {
         "id": 2099971463,
@@ -1999,27 +1999,6 @@
         "updated": "2026-11-27T17:23:46.083Z"
       },
       {
-        "id": 2098345444,
-        "productId": 3737028425,
-        "name": "M4A1",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "M4A1",
-        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
-        "displayIconImageAssetId": 94681184805665,
-        "created": "2026-11-27T16:49:46.153Z",
-        "updated": "2026-11-27T17:22:03.87Z"
-      },
-      {
         "id": 2099035383,
         "productId": 3737029561,
         "name": "Bargainer",
@@ -2041,12 +2020,12 @@
         "updated": "2026-11-27T17:25:52.979Z"
       },
       {
-        "id": 2099689564,
-        "productId": 3737029442,
-        "name": "Ghost Steps",
+        "id": 2098345444,
+        "productId": 3737028425,
+        "name": "M4A1",
         "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2055,11 +2034,11 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Ghost Steps",
-        "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
-        "displayIconImageAssetId": 100003073213883,
-        "created": "2026-11-27T16:55:49.222Z",
-        "updated": "2026-11-27T17:25:37.181Z"
+        "displayName": "M4A1",
+        "displayDescription": "The M4A1, yours in every run at any level. An accurate rifle for when it goes loud.",
+        "displayIconImageAssetId": 94681184805665,
+        "created": "2026-11-27T16:49:46.153Z",
+        "updated": "2026-11-27T17:22:03.87Z"
       },
       {
         "id": 2102046623,
@@ -2083,12 +2062,12 @@
         "updated": "2026-11-27T17:20:48.087Z"
       },
       {
-        "id": 2098195499,
-        "productId": 3737029505,
-        "name": "Quiet Barrel",
+        "id": 2099689564,
+        "productId": 3737029442,
+        "name": "Ghost Steps",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 249,
+        "userBasePriceInRobux": 249,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -2097,11 +2076,32 @@
           "name": "RomeX Labs",
           "deprecatedId": 9129891446
         },
-        "displayName": "Quiet Barrel",
-        "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
-        "displayIconImageAssetId": 132909776798808,
-        "created": "2026-11-27T16:56:16.505Z",
-        "updated": "2026-11-27T17:25:45.505Z"
+        "displayName": "Ghost Steps",
+        "displayDescription": "Ghost Steps at their top level for good, whatever your level. People get suspicious of you 35% slower.",
+        "displayIconImageAssetId": 100003073213883,
+        "created": "2026-11-27T16:55:49.222Z",
+        "updated": "2026-11-27T17:25:37.181Z"
+      },
+      {
+        "id": 2101975417,
+        "productId": 3737600363,
+        "name": "Mk 14 EBR",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Mk 14 EBR",
+        "displayDescription": "The Mk 14 EBR, yours in every run at any level. A hard-hitting marksman rifle. Loud.",
+        "displayIconImageAssetId": 76322183748596,
+        "created": "2026-11-29T17:26:27.027Z",
+        "updated": "2026-11-29T17:28:12.358Z"
       },
       {
         "id": 2099791491,
@@ -2123,6 +2123,27 @@
         "displayIconImageAssetId": 129042820277172,
         "created": "2026-11-27T16:54:18.586Z",
         "updated": "2026-11-27T17:24:08.418Z"
+      },
+      {
+        "id": 2098195499,
+        "productId": 3737029505,
+        "name": "Quiet Barrel",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Quiet Barrel",
+        "displayDescription": "Quiet Barrel at its top level for good, whatever your level. Your gunshots are heard from 40% less far.",
+        "displayIconImageAssetId": 132909776798808,
+        "created": "2026-11-27T16:56:16.505Z",
+        "updated": "2026-11-27T17:25:45.505Z"
       },
       {
         "id": 2099251418,
@@ -2167,27 +2188,6 @@
         "updated": "2026-11-29T17:28:44.069Z"
       },
       {
-        "id": 2101975417,
-        "productId": 3737600363,
-        "name": "Mk 14 EBR",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Mk 14 EBR",
-        "displayDescription": "The Mk 14 EBR, yours in every run at any level. A hard-hitting marksman rifle. Loud.",
-        "displayIconImageAssetId": 76322183748596,
-        "created": "2026-11-29T17:26:27.027Z",
-        "updated": "2026-11-29T17:28:12.358Z"
-      },
-      {
         "id": 2099887352,
         "productId": 3737029003,
         "name": "Soft Soles",
@@ -2230,27 +2230,6 @@
         "updated": "2026-11-27T17:24:41.786Z"
       },
       {
-        "id": 2099593429,
-        "productId": 3737029076,
-        "name": "Spring Legs",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "Spring Legs",
-        "displayDescription": "Spring Legs at their top level for good, whatever your level. A full, normal jump.",
-        "displayIconImageAssetId": 90296333432139,
-        "created": "2026-11-27T16:53:29.798Z",
-        "updated": "2026-11-27T17:23:15.006Z"
-      },
-      {
         "id": 2098183439,
         "productId": 3737029408,
         "name": "Eye Sight",
@@ -2272,6 +2251,27 @@
         "updated": "2026-11-27T17:25:03.96Z"
       },
       {
+        "id": 2099593429,
+        "productId": 3737029076,
+        "name": "Spring Legs",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "Spring Legs",
+        "displayDescription": "Spring Legs at their top level for good, whatever your level. A full, normal jump.",
+        "displayIconImageAssetId": 90296333432139,
+        "created": "2026-11-27T16:53:29.798Z",
+        "updated": "2026-11-27T17:23:15.006Z"
+      },
+      {
         "id": 2102052664,
         "productId": 3737029167,
         "name": "Deep Pockets",
@@ -2291,6 +2291,27 @@
         "displayIconImageAssetId": 96425314484976,
         "created": "2026-11-27T16:54:10.373Z",
         "updated": "2026-11-27T17:24:00.983Z"
+      },
+      {
+        "id": 2099215397,
+        "productId": 3737028355,
+        "name": "SPAS-12",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 529847425,
+          "name": "RomeX Labs",
+          "deprecatedId": 9129891446
+        },
+        "displayName": "SPAS-12",
+        "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
+        "displayIconImageAssetId": 108782111179665,
+        "created": "2026-11-27T16:49:27.587Z",
+        "updated": "2026-11-27T17:21:41.148Z"
       },
       {
         "id": 2102220646,
@@ -2333,27 +2354,6 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-11-22T18:26:29.736Z",
         "updated": "2026-11-25T22:41:07.594Z"
-      },
-      {
-        "id": 2099215397,
-        "productId": 3737028355,
-        "name": "SPAS-12",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 529847425,
-          "name": "RomeX Labs",
-          "deprecatedId": 9129891446
-        },
-        "displayName": "SPAS-12",
-        "displayDescription": "The SPAS-12, yours in every run at any level. Close range and very loud.",
-        "displayIconImageAssetId": 108782111179665,
-        "created": "2026-11-27T16:49:27.587Z",
-        "updated": "2026-11-27T17:21:41.148Z"
       },
       {
         "id": 2099401479,

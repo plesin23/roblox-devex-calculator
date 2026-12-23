@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10770604649,
-  "checked_at": "2026-12-23T17:14:17Z",
+  "checked_at": "2026-12-23T18:03:48Z",
   "chart_entry": {
     "universe_id": 10770604649,
     "name": "BloxNG [CRASH PHYSICS] 💥",
-    "playing": 17683,
+    "playing": 17707,
     "root_place_id": 83784149502814,
-    "creator": "",
-    "visits": null,
+    "creator": "Deform Dynamics",
+    "visits": 128674195,
     "icon_url": "https://tr.rbxcdn.com/180DAY-57107e53393bbdb5c461a1eb799f2e83/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 64
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 17633,
-    "visits": 128575548,
+    "playing": 17707,
+    "visits": 128674195,
     "maxPlayers": 10,
     "created": "2026-10-13T00:35:20.674Z",
     "updated": "2026-12-22T19:44:55.76Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 313747,
+    "favoritedCount": 313975,
     "canonicalUrlPath": "/games/83784149502814/BloxNG",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 10,
       "created": "2026-10-13T00:35:20.674Z",
       "updated": "2026-12-22T19:44:55.76Z",
-      "playing": 17713,
-      "visits": 128581668,
-      "favorites": 313758,
-      "likes": 89936,
-      "dislikes": 9743,
+      "playing": 17463,
+      "visits": 128680099,
+      "favorites": 313984,
+      "likes": 89981,
+      "dislikes": 9754,
       "likeRatio": 90.2,
       "peak": 71756,
       "peakAt": 1795804200,
@@ -84,7 +84,7 @@
         "lowUsd": 130250,
         "highUsd": 347332,
         "monthlyRobux": 57127033,
-        "avgPlaying": 13739,
+        "avgPlaying": 13687,
         "basis": "Top Earning chart",
         "earningRank": 64,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        18051,
-        18481,
         18544,
         18301,
         18109,
@@ -150,11 +148,13 @@
         15918,
         16460,
         17214,
-        17452
+        17452,
+        17693,
+        17707
       ],
       "url": "https://www.roblox.com/games/83784149502814",
-      "change1h": 4.1,
-      "change24h": -0.7,
+      "change1h": 0.1,
+      "change24h": -5.5,
       "updates": [
         {
           "ts": 1797968700,
@@ -399,27 +399,6 @@
       "updated": "2026-12-12T17:54:04.693Z"
     },
     {
-      "id": 2074676302,
-      "productId": 3728699166,
-      "name": "Ventara GP26",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 659433801,
-        "name": "Deform Dynamics",
-        "deprecatedId": 11803077021
-      },
-      "displayName": "Ventara GP26",
-      "displayDescription": "An open-wheel Grand Prix car: 1,000 hp, 800 kg and 0-60 mph in 2.4 s. Yours for good, in your garage.",
-      "displayIconImageAssetId": 76276532577636,
-      "created": "2026-11-06T02:34:43.254Z",
-      "updated": "2026-11-08T00:48:23.364Z"
-    },
-    {
       "id": 2076194274,
       "productId": 3728699026,
       "name": "Rocket Boosters",
@@ -439,6 +418,27 @@
       "displayIconImageAssetId": 111268437718666,
       "created": "2026-11-06T02:34:14.818Z",
       "updated": "2026-11-07T01:55:46.169Z"
+    },
+    {
+      "id": 2074676302,
+      "productId": 3728699166,
+      "name": "Ventara GP26",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 659433801,
+        "name": "Deform Dynamics",
+        "deprecatedId": 11803077021
+      },
+      "displayName": "Ventara GP26",
+      "displayDescription": "An open-wheel Grand Prix car: 1,000 hp, 800 kg and 0-60 mph in 2.4 s. Yours for good, in your garage.",
+      "displayIconImageAssetId": 76276532577636,
+      "created": "2026-11-06T02:34:43.254Z",
+      "updated": "2026-11-08T00:48:23.364Z"
     },
     {
       "id": 2075462304,
@@ -781,27 +781,6 @@
         "updated": "2026-12-12T17:54:04.693Z"
       },
       {
-        "id": 2074676302,
-        "productId": 3728699166,
-        "name": "Ventara GP26",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 659433801,
-          "name": "Deform Dynamics",
-          "deprecatedId": 11803077021
-        },
-        "displayName": "Ventara GP26",
-        "displayDescription": "An open-wheel Grand Prix car: 1,000 hp, 800 kg and 0-60 mph in 2.4 s. Yours for good, in your garage.",
-        "displayIconImageAssetId": 76276532577636,
-        "created": "2026-11-06T02:34:43.254Z",
-        "updated": "2026-11-08T00:48:23.364Z"
-      },
-      {
         "id": 2076194274,
         "productId": 3728699026,
         "name": "Rocket Boosters",
@@ -821,6 +800,27 @@
         "displayIconImageAssetId": 111268437718666,
         "created": "2026-11-06T02:34:14.818Z",
         "updated": "2026-11-07T01:55:46.169Z"
+      },
+      {
+        "id": 2074676302,
+        "productId": 3728699166,
+        "name": "Ventara GP26",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 659433801,
+          "name": "Deform Dynamics",
+          "deprecatedId": 11803077021
+        },
+        "displayName": "Ventara GP26",
+        "displayDescription": "An open-wheel Grand Prix car: 1,000 hp, 800 kg and 0-60 mph in 2.4 s. Yours for good, in your garage.",
+        "displayIconImageAssetId": 76276532577636,
+        "created": "2026-11-06T02:34:43.254Z",
+        "updated": "2026-11-08T00:48:23.364Z"
       },
       {
         "id": 2075462304,

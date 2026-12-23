@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 2992873140,
-  "checked_at": "2026-12-23T17:13:56Z",
+  "checked_at": "2026-12-23T18:03:16Z",
   "chart_entry": {
     "universe_id": 2992873140,
     "name": "Emergency Hamburg",
-    "playing": 21872,
+    "playing": 22816,
     "root_place_id": 7711635737,
     "creator": "Emergency Hamburg",
-    "visits": 1534803581,
+    "visits": 1534880017,
     "icon_url": "https://tr.rbxcdn.com/180DAY-61217460dc244c9bca46624cf7c95f97/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 98
+    "rank_change": 7,
+    "rank": 91
   },
   "robloxGame": {
     "id": 2992873140,
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": true,
     "copyingAllowed": false,
-    "playing": 21872,
-    "visits": 1534804436,
+    "playing": 22816,
+    "visits": 1534881241,
     "maxPlayers": 50,
     "created": "2021-10-11T16:28:50.847Z",
     "updated": "2026-12-23T13:45:31.517Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "roleplay_and_avatar_sim",
     "isAllGenre": false,
     "isFavoritedByUser": false,
-    "favoritedCount": 1418357,
+    "favoritedCount": 1418608,
     "canonicalUrlPath": "/games/7711635737/Emergency-Hamburg",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 50,
       "created": "2021-10-11T16:28:50.847Z",
       "updated": "2026-12-23T13:45:31.517Z",
-      "playing": 21926,
-      "visits": 1534808635,
-      "favorites": 1418373,
-      "likes": 530166,
-      "dislikes": 85240,
+      "playing": 22858,
+      "visits": 1534884779,
+      "favorites": 1418616,
+      "likes": 530195,
+      "dislikes": 85238,
       "likeRatio": 86.1,
       "peak": 56558,
       "peakAt": 1797020100,
@@ -84,7 +84,7 @@
         "lowUsd": 144960,
         "highUsd": 386560,
         "monthlyRobux": 63578909,
-        "avgPlaying": 13738,
+        "avgPlaying": 13616,
         "basis": "Top Earning chart",
         "earningRank": 58,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        23287,
-        23712,
         23913,
         24278,
         24264,
@@ -150,11 +148,13 @@
         21300,
         21198,
         21205,
-        21663
+        21663,
+        22508,
+        22816
       ],
       "url": "https://www.roblox.com/games/7711635737",
-      "change1h": 3.4,
-      "change24h": -4,
+      "change1h": 5.5,
+      "change24h": -3.6,
       "updates": [
         {
           "ts": 1798024500,
@@ -294,27 +294,6 @@
       "updated": "2026-11-13T17:31:26.55Z"
     },
     {
-      "id": 1133567350,
-      "productId": 3260771539,
-      "name": "Advanced Tuning Garage",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12563021,
-        "name": "Emergency Hamburg",
-        "deprecatedId": 2969074640
-      },
-      "displayName": "Advanced Tuning Garage",
-      "displayDescription": "This gamepass unlocks additional options for the tuning garage. You become best buddies with the mechanics, who will offer you custom vehicle and rim colors, additional engine, armor, and brake levels and special vehicle attachments. They will also provide you with a 50% discount on all vehicle repairs.",
-      "displayIconImageAssetId": 93468756723972,
-      "created": "2025-03-31T10:40:35.965Z",
-      "updated": "2026-11-13T17:29:54.541Z"
-    },
-    {
       "id": 150946606,
       "productId": 1503586825,
       "name": "Electric Vehicles",
@@ -334,6 +313,27 @@
       "displayIconImageAssetId": 72650962574965,
       "created": "2023-03-19T10:51:05.033Z",
       "updated": "2026-08-05T21:50:21.197Z"
+    },
+    {
+      "id": 1133567350,
+      "productId": 3260771539,
+      "name": "Advanced Tuning Garage",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12563021,
+        "name": "Emergency Hamburg",
+        "deprecatedId": 2969074640
+      },
+      "displayName": "Advanced Tuning Garage",
+      "displayDescription": "This gamepass unlocks additional options for the tuning garage. You become best buddies with the mechanics, who will offer you custom vehicle and rim colors, additional engine, armor, and brake levels and special vehicle attachments. They will also provide you with a 50% discount on all vehicle repairs.",
+      "displayIconImageAssetId": 93468756723972,
+      "created": "2025-03-31T10:40:35.965Z",
+      "updated": "2026-11-13T17:29:54.541Z"
     },
     {
       "id": 924637528,
@@ -357,27 +357,6 @@
       "updated": "2026-08-07T20:24:13.367Z"
     },
     {
-      "id": 220165144,
-      "productId": 1596130298,
-      "name": "Convertible Vehicles",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12563021,
-        "name": "Emergency Hamburg",
-        "deprecatedId": 2969074640
-      },
-      "displayName": "Convertible Vehicles",
-      "displayDescription": "This gamepass gives you access to convertible vehicles in the game. Enjoy the fresh wind as you drive through the city as a citizen or criminal. Convertible vehicles have detailed interiors and faster acceleration than other comparable vehicles.",
-      "displayIconImageAssetId": 121317262310201,
-      "created": "2023-07-31T22:14:27.277Z",
-      "updated": "2026-08-06T08:16:48.582Z"
-    },
-    {
       "id": 85623198,
       "productId": 1314378747,
       "name": "Athlete",
@@ -397,6 +376,27 @@
       "displayIconImageAssetId": 10917978180,
       "created": "2022-09-15T15:13:22.037Z",
       "updated": "2026-11-13T17:31:34.548Z"
+    },
+    {
+      "id": 220165144,
+      "productId": 1596130298,
+      "name": "Convertible Vehicles",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12563021,
+        "name": "Emergency Hamburg",
+        "deprecatedId": 2969074640
+      },
+      "displayName": "Convertible Vehicles",
+      "displayDescription": "This gamepass gives you access to convertible vehicles in the game. Enjoy the fresh wind as you drive through the city as a citizen or criminal. Convertible vehicles have detailed interiors and faster acceleration than other comparable vehicles.",
+      "displayIconImageAssetId": 121317262310201,
+      "created": "2023-07-31T22:14:27.277Z",
+      "updated": "2026-08-06T08:16:48.582Z"
     },
     {
       "id": 1045629691,
@@ -508,27 +508,6 @@
         "updated": "2026-11-13T17:31:26.55Z"
       },
       {
-        "id": 1133567350,
-        "productId": 3260771539,
-        "name": "Advanced Tuning Garage",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12563021,
-          "name": "Emergency Hamburg",
-          "deprecatedId": 2969074640
-        },
-        "displayName": "Advanced Tuning Garage",
-        "displayDescription": "This gamepass unlocks additional options for the tuning garage. You become best buddies with the mechanics, who will offer you custom vehicle and rim colors, additional engine, armor, and brake levels and special vehicle attachments. They will also provide you with a 50% discount on all vehicle repairs.",
-        "displayIconImageAssetId": 93468756723972,
-        "created": "2025-03-31T10:40:35.965Z",
-        "updated": "2026-11-13T17:29:54.541Z"
-      },
-      {
         "id": 150946606,
         "productId": 1503586825,
         "name": "Electric Vehicles",
@@ -548,6 +527,27 @@
         "displayIconImageAssetId": 72650962574965,
         "created": "2023-03-19T10:51:05.033Z",
         "updated": "2026-08-05T21:50:21.197Z"
+      },
+      {
+        "id": 1133567350,
+        "productId": 3260771539,
+        "name": "Advanced Tuning Garage",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12563021,
+          "name": "Emergency Hamburg",
+          "deprecatedId": 2969074640
+        },
+        "displayName": "Advanced Tuning Garage",
+        "displayDescription": "This gamepass unlocks additional options for the tuning garage. You become best buddies with the mechanics, who will offer you custom vehicle and rim colors, additional engine, armor, and brake levels and special vehicle attachments. They will also provide you with a 50% discount on all vehicle repairs.",
+        "displayIconImageAssetId": 93468756723972,
+        "created": "2025-03-31T10:40:35.965Z",
+        "updated": "2026-11-13T17:29:54.541Z"
       },
       {
         "id": 924637528,
@@ -571,27 +571,6 @@
         "updated": "2026-08-07T20:24:13.367Z"
       },
       {
-        "id": 220165144,
-        "productId": 1596130298,
-        "name": "Convertible Vehicles",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12563021,
-          "name": "Emergency Hamburg",
-          "deprecatedId": 2969074640
-        },
-        "displayName": "Convertible Vehicles",
-        "displayDescription": "This gamepass gives you access to convertible vehicles in the game. Enjoy the fresh wind as you drive through the city as a citizen or criminal. Convertible vehicles have detailed interiors and faster acceleration than other comparable vehicles.",
-        "displayIconImageAssetId": 121317262310201,
-        "created": "2023-07-31T22:14:27.277Z",
-        "updated": "2026-08-06T08:16:48.582Z"
-      },
-      {
         "id": 85623198,
         "productId": 1314378747,
         "name": "Athlete",
@@ -611,6 +590,27 @@
         "displayIconImageAssetId": 10917978180,
         "created": "2022-09-15T15:13:22.037Z",
         "updated": "2026-11-13T17:31:34.548Z"
+      },
+      {
+        "id": 220165144,
+        "productId": 1596130298,
+        "name": "Convertible Vehicles",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12563021,
+          "name": "Emergency Hamburg",
+          "deprecatedId": 2969074640
+        },
+        "displayName": "Convertible Vehicles",
+        "displayDescription": "This gamepass gives you access to convertible vehicles in the game. Enjoy the fresh wind as you drive through the city as a citizen or criminal. Convertible vehicles have detailed interiors and faster acceleration than other comparable vehicles.",
+        "displayIconImageAssetId": 121317262310201,
+        "created": "2023-07-31T22:14:27.277Z",
+        "updated": "2026-08-06T08:16:48.582Z"
       },
       {
         "id": 1045629691,

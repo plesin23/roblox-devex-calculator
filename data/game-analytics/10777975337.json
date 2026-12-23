@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777975337,
-  "checked_at": "2026-12-23T17:13:13Z",
+  "checked_at": "2026-12-23T18:02:46Z",
   "chart_entry": {
     "universe_id": 10777975337,
     "name": "Cross Country 🚗 [Road Trip]",
-    "playing": 29674,
+    "playing": 29481,
     "root_place_id": 89144409092527,
     "creator": "Albie's Arcade",
-    "visits": 35703339,
+    "visits": 35826927,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ff8b8ef97e44cc04765504e4898a8eda/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 72
+    "rank_change": -1,
+    "rank": 73
   },
   "robloxGame": {
     "id": 10777975337,
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 29674,
-    "visits": 35705031,
+    "playing": 29481,
+    "visits": 35828646,
     "maxPlayers": 16,
     "created": "2026-11-20T08:36:24.416Z",
-    "updated": "2026-12-22T20:02:13.262Z",
+    "updated": "2026-12-23T17:41:04.375Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "adventure",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 103470,
+    "favoritedCount": 103771,
     "canonicalUrlPath": "/games/89144409092527/Cross-Country",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-ff8b8ef97e44cc04765504e4898a8eda/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-11-20T08:36:24.416Z",
-      "updated": "2026-12-22T20:02:13.262Z",
-      "playing": 29705,
-      "visits": 35708189,
-      "favorites": 103482,
-      "likes": 8178,
-      "dislikes": 1764,
+      "updated": "2026-12-23T17:41:04.375Z",
+      "playing": 29389,
+      "visits": 35832633,
+      "favorites": 103784,
+      "likes": 8215,
+      "dislikes": 1772,
       "likeRatio": 82.3,
       "peak": 30370,
       "peakAt": 1797181200,
@@ -84,7 +84,7 @@
         "lowUsd": 9850,
         "highUsd": 61562,
         "monthlyRobux": 6480198,
-        "avgPlaying": 23545,
+        "avgPlaying": 23625,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        26793,
-        26890,
         26135,
         25741,
         24787,
@@ -152,12 +150,21 @@
         29436,
         29647,
         29860,
-        30110
+        30110,
+        29652,
+        29617
       ],
       "url": "https://www.roblox.com/games/89144409092527",
-      "change1h": 0.4,
-      "change24h": 11.8,
+      "change1h": -2.4,
+      "change24h": 9.3,
       "updates": [
+        {
+          "ts": 1798047900,
+          "playing": 29765,
+          "before": 29484,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797954300,
           "playing": 22566,
@@ -220,13 +227,6 @@
           "before": 27531,
           "after": 25917,
           "pct": -5.9
-        },
-        {
-          "ts": 1797231600,
-          "playing": 15990,
-          "before": 16104,
-          "after": 16923,
-          "pct": 5.1
         }
       ]
     }
@@ -359,27 +359,6 @@
       "updated": "2026-12-07T16:43:44.343Z"
     },
     {
-      "id": 2100094570,
-      "productId": 3735576543,
-      "name": "Extra Loadout Slot",
-      "isForSale": true,
-      "price": 119,
-      "userBasePriceInRobux": 119,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 5630835,
-        "name": "Albie's Arcade",
-        "deprecatedId": 1456857057
-      },
-      "displayName": "Extra Loadout Slot",
-      "displayDescription": "Start every run with a second shop item from your loadout.",
-      "displayIconImageAssetId": 102604506527527,
-      "created": "2026-11-24T07:21:55.873Z",
-      "updated": "2026-12-07T16:43:29.706Z"
-    },
-    {
       "id": 2098432608,
       "productId": 3735576500,
       "name": "2x Cash",
@@ -399,6 +378,27 @@
       "displayIconImageAssetId": 137371383590403,
       "created": "2026-11-24T07:21:49.504Z",
       "updated": "2026-12-07T16:43:32.151Z"
+    },
+    {
+      "id": 2100094570,
+      "productId": 3735576543,
+      "name": "Extra Loadout Slot",
+      "isForSale": true,
+      "price": 119,
+      "userBasePriceInRobux": 119,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 5630835,
+        "name": "Albie's Arcade",
+        "deprecatedId": 1456857057
+      },
+      "displayName": "Extra Loadout Slot",
+      "displayDescription": "Start every run with a second shop item from your loadout.",
+      "displayIconImageAssetId": 102604506527527,
+      "created": "2026-11-24T07:21:55.873Z",
+      "updated": "2026-12-07T16:43:29.706Z"
     },
     {
       "id": 2100298617,
@@ -615,27 +615,6 @@
         "updated": "2026-12-07T16:43:44.343Z"
       },
       {
-        "id": 2100094570,
-        "productId": 3735576543,
-        "name": "Extra Loadout Slot",
-        "isForSale": true,
-        "price": 119,
-        "userBasePriceInRobux": 119,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 5630835,
-          "name": "Albie's Arcade",
-          "deprecatedId": 1456857057
-        },
-        "displayName": "Extra Loadout Slot",
-        "displayDescription": "Start every run with a second shop item from your loadout.",
-        "displayIconImageAssetId": 102604506527527,
-        "created": "2026-11-24T07:21:55.873Z",
-        "updated": "2026-12-07T16:43:29.706Z"
-      },
-      {
         "id": 2098432608,
         "productId": 3735576500,
         "name": "2x Cash",
@@ -655,6 +634,27 @@
         "displayIconImageAssetId": 137371383590403,
         "created": "2026-11-24T07:21:49.504Z",
         "updated": "2026-12-07T16:43:32.151Z"
+      },
+      {
+        "id": 2100094570,
+        "productId": 3735576543,
+        "name": "Extra Loadout Slot",
+        "isForSale": true,
+        "price": 119,
+        "userBasePriceInRobux": 119,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 5630835,
+          "name": "Albie's Arcade",
+          "deprecatedId": 1456857057
+        },
+        "displayName": "Extra Loadout Slot",
+        "displayDescription": "Start every run with a second shop item from your loadout.",
+        "displayIconImageAssetId": 102604506527527,
+        "created": "2026-11-24T07:21:55.873Z",
+        "updated": "2026-12-07T16:43:29.706Z"
       },
       {
         "id": 2100298617,

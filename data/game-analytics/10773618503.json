@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10773618503,
-  "checked_at": "2026-12-23T17:11:39Z",
+  "checked_at": "2026-12-23T18:01:15Z",
   "chart_entry": {
     "universe_id": 10773618503,
     "name": "Hyper Realistic Ragdoll",
-    "playing": 133445,
+    "playing": 135897,
     "root_place_id": 101277003916102,
-    "creator": "",
-    "visits": null,
+    "creator": "Emo Playworks",
+    "visits": 290380359,
     "icon_url": "https://tr.rbxcdn.com/180DAY-34d9c5d1f40e1305c1fe78adb07a9b01/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 14
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 133460,
-    "visits": 289974418,
+    "playing": 135897,
+    "visits": 290380359,
     "maxPlayers": 1,
     "created": "2026-10-29T08:44:13.696Z",
-    "updated": "2026-12-23T16:01:19.55Z",
+    "updated": "2026-12-23T17:54:01.597Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 706082,
+    "favoritedCount": 706866,
     "canonicalUrlPath": "/games/101277003916102/Hyper-Realistic-Ragdoll",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-34d9c5d1f40e1305c1fe78adb07a9b01/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-10-29T08:44:13.696Z",
-      "updated": "2026-12-23T16:01:19.55Z",
-      "playing": 133447,
-      "visits": 289971059,
-      "favorites": 706099,
-      "likes": 233607,
-      "dislikes": 21664,
+      "updated": "2026-12-23T17:54:01.597Z",
+      "playing": 136380,
+      "visits": 290381133,
+      "favorites": 706855,
+      "likes": 233935,
+      "dislikes": 21688,
       "likeRatio": 91.5,
       "peak": 178531,
       "peakAt": 1795973400,
@@ -84,7 +84,7 @@
         "lowUsd": 112892,
         "highUsd": 301045,
         "monthlyRobux": 49513925,
-        "avgPlaying": 97865,
+        "avgPlaying": 97919,
         "basis": "Top Earning chart",
         "earningRank": 73,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        127023,
-        128123,
         127092,
         126150,
         123216,
@@ -150,12 +148,21 @@
         121686,
         124414,
         128714,
-        133004
+        133004,
+        135033,
+        136380
       ],
       "url": "https://www.roblox.com/games/101277003916102",
-      "change1h": 7.2,
+      "change1h": 2.5,
       "change24h": 6.4,
       "updates": [
+        {
+          "ts": 1798048800,
+          "playing": 136380,
+          "before": 127506,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797958800,
           "playing": 125364,
@@ -218,13 +225,6 @@
           "before": 94314,
           "after": 85148,
           "pct": -9.7
-        },
-        {
-          "ts": 1796827500,
-          "playing": 55057,
-          "before": null,
-          "after": 103940,
-          "pct": null
         }
       ]
     }
@@ -378,27 +378,6 @@
       "updated": "2026-12-23T13:07:38.79Z"
     },
     {
-      "id": 2058437792,
-      "productId": 3723524172,
-      "name": "Plague Pack",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "Plague Pack",
-      "displayDescription": "Adds the Zombie Dart. Start Zombie Outbreaks with no charges, one at a time. Multiplayer adds a wait between them.",
-      "displayIconImageAssetId": 95423062866901,
-      "created": "2026-10-29T11:36:59.29Z",
-      "updated": "2026-12-23T14:27:51.236Z"
-    },
-    {
       "id": 2099135156,
       "productId": 3735837906,
       "name": "UFO",
@@ -418,6 +397,27 @@
       "displayIconImageAssetId": 73740676989334,
       "created": "2026-11-24T20:02:06.89Z",
       "updated": "2026-12-23T13:07:38.317Z"
+    },
+    {
+      "id": 2058437792,
+      "productId": 3723524172,
+      "name": "Plague Pack",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "Plague Pack",
+      "displayDescription": "Adds the Zombie Dart. Start Zombie Outbreaks with no charges, one at a time. Multiplayer adds a wait between them.",
+      "displayIconImageAssetId": 95423062866901,
+      "created": "2026-10-29T11:36:59.29Z",
+      "updated": "2026-12-23T14:27:51.236Z"
     },
     {
       "id": 2057261815,
@@ -483,27 +483,6 @@
       "updated": "2026-12-23T13:07:37.275Z"
     },
     {
-      "id": 2058155825,
-      "productId": 3723524195,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "VIP",
-      "displayDescription": "Unlocks all KO tools now. Your tools turn gold. Adds Lab Controls with fly mode and the VIP boards.",
-      "displayIconImageAssetId": 129009200179668,
-      "created": "2026-10-29T11:37:04.005Z",
-      "updated": "2026-12-14T17:57:33.955Z"
-    },
-    {
       "id": 2058605855,
       "productId": 3723524169,
       "name": "Demolition Pack",
@@ -523,6 +502,27 @@
       "displayIconImageAssetId": 100426236220586,
       "created": "2026-10-29T11:36:58.637Z",
       "updated": "2026-12-14T17:57:25.478Z"
+    },
+    {
+      "id": 2058155825,
+      "productId": 3723524195,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "VIP",
+      "displayDescription": "Unlocks all KO tools now. Your tools turn gold. Adds Lab Controls with fly mode and the VIP boards.",
+      "displayIconImageAssetId": 129009200179668,
+      "created": "2026-10-29T11:37:04.005Z",
+      "updated": "2026-12-14T17:57:33.955Z"
     },
     {
       "id": 2058677777,
@@ -928,27 +928,6 @@
         "updated": "2026-12-23T13:07:38.79Z"
       },
       {
-        "id": 2058437792,
-        "productId": 3723524172,
-        "name": "Plague Pack",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "Plague Pack",
-        "displayDescription": "Adds the Zombie Dart. Start Zombie Outbreaks with no charges, one at a time. Multiplayer adds a wait between them.",
-        "displayIconImageAssetId": 95423062866901,
-        "created": "2026-10-29T11:36:59.29Z",
-        "updated": "2026-12-23T14:27:51.236Z"
-      },
-      {
         "id": 2099135156,
         "productId": 3735837906,
         "name": "UFO",
@@ -968,6 +947,27 @@
         "displayIconImageAssetId": 73740676989334,
         "created": "2026-11-24T20:02:06.89Z",
         "updated": "2026-12-23T13:07:38.317Z"
+      },
+      {
+        "id": 2058437792,
+        "productId": 3723524172,
+        "name": "Plague Pack",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "Plague Pack",
+        "displayDescription": "Adds the Zombie Dart. Start Zombie Outbreaks with no charges, one at a time. Multiplayer adds a wait between them.",
+        "displayIconImageAssetId": 95423062866901,
+        "created": "2026-10-29T11:36:59.29Z",
+        "updated": "2026-12-23T14:27:51.236Z"
       },
       {
         "id": 2057261815,
@@ -1033,27 +1033,6 @@
         "updated": "2026-12-23T13:07:37.275Z"
       },
       {
-        "id": 2058155825,
-        "productId": 3723524195,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "VIP",
-        "displayDescription": "Unlocks all KO tools now. Your tools turn gold. Adds Lab Controls with fly mode and the VIP boards.",
-        "displayIconImageAssetId": 129009200179668,
-        "created": "2026-10-29T11:37:04.005Z",
-        "updated": "2026-12-14T17:57:33.955Z"
-      },
-      {
         "id": 2058605855,
         "productId": 3723524169,
         "name": "Demolition Pack",
@@ -1073,6 +1052,27 @@
         "displayIconImageAssetId": 100426236220586,
         "created": "2026-10-29T11:36:58.637Z",
         "updated": "2026-12-14T17:57:25.478Z"
+      },
+      {
+        "id": 2058155825,
+        "productId": 3723524195,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "VIP",
+        "displayDescription": "Unlocks all KO tools now. Your tools turn gold. Adds Lab Controls with fly mode and the VIP boards.",
+        "displayIconImageAssetId": 129009200179668,
+        "created": "2026-10-29T11:37:04.005Z",
+        "updated": "2026-12-14T17:57:33.955Z"
       },
       {
         "id": 2058677777,

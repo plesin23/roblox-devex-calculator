@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10779178117,
-  "checked_at": "2026-12-23T17:13:50Z",
+  "checked_at": "2026-12-23T18:03:21Z",
   "chart_entry": {
     "universe_id": 10779178117,
     "name": "OpenCraft [NEW SMP 🌎]",
-    "playing": 22258,
+    "playing": 22397,
     "root_place_id": 114933900009778,
     "creator": "Vulk Games",
-    "visits": 7847247,
+    "visits": 7943798,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9a1fa9d533990b449fb29e85fcc22d5f/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 41
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 22258,
-    "visits": 7847247,
+    "playing": 22397,
+    "visits": 7943798,
     "maxPlayers": 48,
     "created": "2026-11-26T15:18:05.903Z",
     "updated": "2026-12-23T16:30:31.068Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 76164,
+    "favoritedCount": 76931,
     "canonicalUrlPath": "/games/114933900009778/OpenCraft",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,21 +70,21 @@
       "maxPlayers": 48,
       "created": "2026-11-26T15:18:05.903Z",
       "updated": "2026-12-23T16:30:31.068Z",
-      "playing": 22326,
-      "visits": 7852078,
-      "favorites": 76211,
-      "likes": 3573,
-      "dislikes": 701,
-      "likeRatio": 83.6,
-      "peak": 22509,
-      "peakAt": 1798042344,
+      "playing": 22543,
+      "visits": 7948571,
+      "favorites": 76969,
+      "likes": 3624,
+      "dislikes": 714,
+      "likeRatio": 83.5,
+      "peak": 22637,
+      "peakAt": 1798047000,
       "trackedSince": 1797548400,
       "estRevenue": {
         "monthlyUsd": 24625,
         "lowUsd": 9850,
         "highUsd": 61562,
         "monthlyRobux": 6480198,
-        "avgPlaying": 16897,
+        "avgPlaying": 17079,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        17698,
-        17560,
         17367,
         17140,
         16877,
@@ -152,18 +150,20 @@
         22026,
         22094,
         22421,
-        22049
+        22049,
+        22637,
+        22397
       ],
       "url": "https://www.roblox.com/games/114933900009778",
-      "change1h": -0.6,
-      "change24h": 25.5,
+      "change1h": 2.2,
+      "change24h": 28.4,
       "updates": [
         {
           "ts": 1798044300,
           "playing": 22099,
           "before": 21696,
-          "after": null,
-          "pct": null
+          "after": 22383,
+          "pct": 3.2
         },
         {
           "ts": 1798022700,
@@ -254,27 +254,6 @@
       "updated": "2026-12-08T20:13:47.037Z"
     },
     {
-      "id": 2107599427,
-      "productId": 3740791692,
-      "name": "Bright Vision",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 960848437,
-        "name": "Vulk Games",
-        "deprecatedId": 11741470716
-      },
-      "displayName": "Bright Vision",
-      "displayDescription": "See clearly in caves and at night, only on your screen. Switch it on or off any time. Never with PvP; in shared worlds the owner decides. Yours forever.",
-      "displayIconImageAssetId": 113544830561244,
-      "created": "2026-12-06T19:42:36.993Z",
-      "updated": "2026-12-08T20:45:28.38Z"
-    },
-    {
       "id": 2124057540,
       "productId": 3747025678,
       "name": "Admin Panel",
@@ -294,6 +273,27 @@
       "displayIconImageAssetId": 87877581625799,
       "created": "2026-12-17T03:50:43.846Z",
       "updated": "2026-12-20T21:56:21.558Z"
+    },
+    {
+      "id": 2107599427,
+      "productId": 3740791692,
+      "name": "Bright Vision",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 960848437,
+        "name": "Vulk Games",
+        "deprecatedId": 11741470716
+      },
+      "displayName": "Bright Vision",
+      "displayDescription": "See clearly in caves and at night, only on your screen. Switch it on or off any time. Never with PvP; in shared worlds the owner decides. Yours forever.",
+      "displayIconImageAssetId": 113544830561244,
+      "created": "2026-12-06T19:42:36.993Z",
+      "updated": "2026-12-08T20:45:28.38Z"
     },
     {
       "id": 2108283427,
@@ -468,27 +468,6 @@
         "updated": "2026-12-08T20:13:47.037Z"
       },
       {
-        "id": 2107599427,
-        "productId": 3740791692,
-        "name": "Bright Vision",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 960848437,
-          "name": "Vulk Games",
-          "deprecatedId": 11741470716
-        },
-        "displayName": "Bright Vision",
-        "displayDescription": "See clearly in caves and at night, only on your screen. Switch it on or off any time. Never with PvP; in shared worlds the owner decides. Yours forever.",
-        "displayIconImageAssetId": 113544830561244,
-        "created": "2026-12-06T19:42:36.993Z",
-        "updated": "2026-12-08T20:45:28.38Z"
-      },
-      {
         "id": 2124057540,
         "productId": 3747025678,
         "name": "Admin Panel",
@@ -508,6 +487,27 @@
         "displayIconImageAssetId": 87877581625799,
         "created": "2026-12-17T03:50:43.846Z",
         "updated": "2026-12-20T21:56:21.558Z"
+      },
+      {
+        "id": 2107599427,
+        "productId": 3740791692,
+        "name": "Bright Vision",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 960848437,
+          "name": "Vulk Games",
+          "deprecatedId": 11741470716
+        },
+        "displayName": "Bright Vision",
+        "displayDescription": "See clearly in caves and at night, only on your screen. Switch it on or off any time. Never with PvP; in shared worlds the owner decides. Yours forever.",
+        "displayIconImageAssetId": 113544830561244,
+        "created": "2026-12-06T19:42:36.993Z",
+        "updated": "2026-12-08T20:45:28.38Z"
       },
       {
         "id": 2108283427,

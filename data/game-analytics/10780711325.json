@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10780711325,
-  "checked_at": "2026-12-23T17:14:16Z",
+  "checked_at": "2026-12-23T18:03:46Z",
   "chart_entry": {
     "universe_id": 10780711325,
     "name": "Bike Engine",
-    "playing": 19728,
+    "playing": 19411,
     "root_place_id": 127201779012941,
     "creator": "BikeNG",
-    "visits": 48840432,
+    "visits": 49055578,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9983b5fb514a18f0c031e62b9e9d3504/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 24
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 19685,
-    "visits": 48840432,
+    "playing": 19520,
+    "visits": 49055578,
     "maxPlayers": 8,
     "created": "2026-12-03T09:45:52.842Z",
     "updated": "2026-12-23T16:11:51.842Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 603151,
+    "favoritedCount": 605645,
     "canonicalUrlPath": "/games/127201779012941/Bike-Engine",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 8,
       "created": "2026-12-03T09:45:52.842Z",
       "updated": "2026-12-23T16:11:51.842Z",
-      "playing": 19731,
-      "visits": 48854631,
-      "favorites": 603301,
-      "likes": 92804,
-      "dislikes": 3941,
+      "playing": 19257,
+      "visits": 49067456,
+      "favorites": 605783,
+      "likes": 93616,
+      "dislikes": 3963,
       "likeRatio": 95.9,
       "peak": 25576,
       "peakAt": 1797382800,
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        18846,
-        19344,
         19569,
         19493,
         19510,
@@ -150,18 +148,20 @@
         18715,
         19033,
         19221,
-        19584
+        19584,
+        20068,
+        19520
       ],
       "url": "https://www.roblox.com/games/127201779012941",
-      "change1h": 3.3,
-      "change24h": 4.9,
+      "change1h": -1.7,
+      "change24h": -0.4,
       "updates": [
         {
           "ts": 1798038900,
           "playing": 18632,
           "before": 17245,
-          "after": 19191,
-          "pct": 11.3
+          "after": 19388,
+          "pct": 12.4
         },
         {
           "ts": 1797942600,
@@ -483,27 +483,6 @@
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
-      "id": 2118422701,
-      "productId": 3743347998,
-      "name": "Vantex R7 Sol",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "Vantex R7 Sol",
-      "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-11T19:27:37.795Z",
-      "updated": "2026-12-16T08:50:17.046Z"
-    },
-    {
       "id": 2111499019,
       "productId": 3740640617,
       "name": "Cosmetic Bundle",
@@ -522,6 +501,27 @@
       "displayDescription": "Underglow, tyre smoke colours, exhaust flame colours and Any Colour, all in one. Cheaper than buying them one by one.",
       "displayIconImageAssetId": 123431314648727,
       "created": "2026-12-06T13:09:26.442Z",
+      "updated": "2026-12-16T08:50:17.046Z"
+    },
+    {
+      "id": 2118422701,
+      "productId": 3743347998,
+      "name": "Vantex R7 Sol",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "Vantex R7 Sol",
+      "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-11T19:27:37.795Z",
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
@@ -630,27 +630,6 @@
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
-      "id": 2108665276,
-      "productId": 3739760657,
-      "name": "All Tools",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 242451192,
-        "name": "BikeNG",
-        "deprecatedId": 12108225517
-      },
-      "displayName": "All Tools",
-      "displayDescription": "Unlocks all 10 destruction tools straight away.",
-      "displayIconImageAssetId": 103609489506384,
-      "created": "2026-12-04T21:56:20.75Z",
-      "updated": "2026-12-16T08:50:17.046Z"
-    },
-    {
       "id": 2110567487,
       "productId": 3740825229,
       "name": "Any Colour",
@@ -669,6 +648,27 @@
       "displayDescription": "Pick any colour you like for your panels, wheels and effects with the rainbow slider.",
       "displayIconImageAssetId": 91667988171574,
       "created": "2026-12-06T20:58:33.957Z",
+      "updated": "2026-12-16T08:50:17.046Z"
+    },
+    {
+      "id": 2108665276,
+      "productId": 3739760657,
+      "name": "All Tools",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 242451192,
+        "name": "BikeNG",
+        "deprecatedId": 12108225517
+      },
+      "displayName": "All Tools",
+      "displayDescription": "Unlocks all 10 destruction tools straight away.",
+      "displayIconImageAssetId": 103609489506384,
+      "created": "2026-12-04T21:56:20.75Z",
       "updated": "2026-12-16T08:50:17.046Z"
     },
     {
@@ -1075,27 +1075,6 @@
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
-        "id": 2118422701,
-        "productId": 3743347998,
-        "name": "Vantex R7 Sol",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "Vantex R7 Sol",
-        "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-11T19:27:37.795Z",
-        "updated": "2026-12-16T08:50:17.046Z"
-      },
-      {
         "id": 2111499019,
         "productId": 3740640617,
         "name": "Cosmetic Bundle",
@@ -1114,6 +1093,27 @@
         "displayDescription": "Underglow, tyre smoke colours, exhaust flame colours and Any Colour, all in one. Cheaper than buying them one by one.",
         "displayIconImageAssetId": 123431314648727,
         "created": "2026-12-06T13:09:26.442Z",
+        "updated": "2026-12-16T08:50:17.046Z"
+      },
+      {
+        "id": 2118422701,
+        "productId": 3743347998,
+        "name": "Vantex R7 Sol",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "Vantex R7 Sol",
+        "displayDescription": "Animated golden eyes glow behind a black visor. Equip your numbered helmet in Garage > Gear.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-11T19:27:37.795Z",
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
@@ -1222,27 +1222,6 @@
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {
-        "id": 2108665276,
-        "productId": 3739760657,
-        "name": "All Tools",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 242451192,
-          "name": "BikeNG",
-          "deprecatedId": 12108225517
-        },
-        "displayName": "All Tools",
-        "displayDescription": "Unlocks all 10 destruction tools straight away.",
-        "displayIconImageAssetId": 103609489506384,
-        "created": "2026-12-04T21:56:20.75Z",
-        "updated": "2026-12-16T08:50:17.046Z"
-      },
-      {
         "id": 2110567487,
         "productId": 3740825229,
         "name": "Any Colour",
@@ -1261,6 +1240,27 @@
         "displayDescription": "Pick any colour you like for your panels, wheels and effects with the rainbow slider.",
         "displayIconImageAssetId": 91667988171574,
         "created": "2026-12-06T20:58:33.957Z",
+        "updated": "2026-12-16T08:50:17.046Z"
+      },
+      {
+        "id": 2108665276,
+        "productId": 3739760657,
+        "name": "All Tools",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 242451192,
+          "name": "BikeNG",
+          "deprecatedId": 12108225517
+        },
+        "displayName": "All Tools",
+        "displayDescription": "Unlocks all 10 destruction tools straight away.",
+        "displayIconImageAssetId": 103609489506384,
+        "created": "2026-12-04T21:56:20.75Z",
         "updated": "2026-12-16T08:50:17.046Z"
       },
       {

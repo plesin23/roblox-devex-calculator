@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 9588553716,
-  "checked_at": "2026-12-23T17:15:04Z",
+  "checked_at": "2026-12-23T18:04:34Z",
   "chart_entry": {
     "universe_id": 9588553716,
     "name": "[NUKES] Skyfront: Military Flight Sim",
-    "playing": 3994,
+    "playing": 3782,
     "root_place_id": 127124970157336,
     "creator": "AervionX",
-    "visits": 3277182,
+    "visits": 3301604,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0b88c774e2d918b4becdfd2bbb11aeff/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 49
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 3994,
-    "visits": 3277182,
+    "playing": 3782,
+    "visits": 3301604,
     "maxPlayers": 14,
     "created": "2026-01-19T11:47:45.557Z",
-    "updated": "2026-12-23T17:06:29.367Z",
+    "updated": "2026-12-23T18:00:23.99Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 37112,
+    "favoritedCount": 37289,
     "canonicalUrlPath": "/games/127124970157336/Skyfront-Military-Flight-Sim",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,13 +69,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0b88c774e2d918b4becdfd2bbb11aeff/150/150/Image/Png/noFilter",
       "maxPlayers": 14,
       "created": "2026-01-19T11:47:45.557Z",
-      "updated": "2026-12-23T17:14:49.204Z",
-      "playing": 4004,
-      "visits": 3278427,
-      "favorites": 37126,
-      "likes": 13278,
-      "dislikes": 2599,
-      "likeRatio": 83.6,
+      "updated": "2026-12-23T18:00:23.99Z",
+      "playing": 3946,
+      "visits": 3302800,
+      "favorites": 37304,
+      "likes": 13396,
+      "dislikes": 2606,
+      "likeRatio": 83.7,
       "peak": 4066,
       "peakAt": 1797966900,
       "trackedSince": 1795985664,
@@ -84,7 +84,7 @@
         "lowUsd": 9850,
         "highUsd": 61562,
         "monthlyRobux": 6480198,
-        "avgPlaying": 2978,
+        "avgPlaying": 2989,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        3816,
-        4005,
         3946,
         4005,
         3928,
@@ -152,18 +150,20 @@
         4035,
         3943,
         4026,
-        4046
+        4046,
+        4025,
+        3782
       ],
       "url": "https://www.roblox.com/games/127124970157336",
-      "change1h": 1.4,
-      "change24h": 6.3,
+      "change1h": -2.5,
+      "change24h": -1.5,
       "updates": [
         {
           "ts": 1798045200,
           "playing": 4046,
           "before": 3895,
-          "after": null,
-          "pct": null
+          "after": 3967,
+          "pct": 1.8
         },
         {
           "ts": 1798030800,
@@ -338,27 +338,6 @@
       "updated": "2026-11-20T16:48:44.754Z"
     },
     {
-      "id": 2128818430,
-      "productId": 3747357342,
-      "name": "A-10C",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 665836232,
-        "name": "AervionX",
-        "deprecatedId": 8768978935
-      },
-      "displayName": "A-10C",
-      "displayDescription": "Unlocks the A-10C Thunderbolt II.",
-      "displayIconImageAssetId": 116865071254561,
-      "created": "2026-12-17T23:21:32.159Z",
-      "updated": "2026-12-17T23:21:32.159Z"
-    },
-    {
       "id": 2130290418,
       "productId": 3747357320,
       "name": "JAS-39E",
@@ -378,6 +357,27 @@
       "displayIconImageAssetId": 85357274526617,
       "created": "2026-12-17T23:21:26.153Z",
       "updated": "2026-12-17T23:21:46.711Z"
+    },
+    {
+      "id": 2128818430,
+      "productId": 3747357342,
+      "name": "A-10C",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 665836232,
+        "name": "AervionX",
+        "deprecatedId": 8768978935
+      },
+      "displayName": "A-10C",
+      "displayDescription": "Unlocks the A-10C Thunderbolt II.",
+      "displayIconImageAssetId": 116865071254561,
+      "created": "2026-12-17T23:21:32.159Z",
+      "updated": "2026-12-17T23:21:32.159Z"
     },
     {
       "id": 2116640503,
@@ -464,27 +464,6 @@
       "updated": "2026-12-17T23:21:56.091Z"
     },
     {
-      "id": 2089679518,
-      "productId": 3732446711,
-      "name": "2x Cash & XP",
-      "isForSale": true,
-      "price": 349,
-      "userBasePriceInRobux": 349,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 665836232,
-        "name": "AervionX",
-        "deprecatedId": 8768978935
-      },
-      "displayName": "2x Cash & XP",
-      "displayDescription": "Gain two times the money and XP in Skyfront!",
-      "displayIconImageAssetId": 134784214830085,
-      "created": "2026-11-16T19:41:23.777Z",
-      "updated": "2026-12-19T22:41:20.406Z"
-    },
-    {
       "id": 2129508447,
       "productId": 3747357366,
       "name": "F-14D",
@@ -504,27 +483,6 @@
       "displayIconImageAssetId": 120126026443962,
       "created": "2026-12-17T23:21:37.344Z",
       "updated": "2026-12-17T23:21:37.344Z"
-    },
-    {
-      "id": 2067014064,
-      "productId": 3728235008,
-      "name": "F/A-18C",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 665836232,
-        "name": "AervionX",
-        "deprecatedId": 8768978935
-      },
-      "displayName": "F/A-18C",
-      "displayDescription": "Unlocks the F/A-18C",
-      "displayIconImageAssetId": 123098347870551,
-      "created": "2026-11-04T15:56:02.489Z",
-      "updated": "2026-12-17T23:21:57.688Z"
     },
     {
       "id": 2125333586,
@@ -548,6 +506,27 @@
       "updated": "2026-12-17T23:22:02.462Z"
     },
     {
+      "id": 2089679518,
+      "productId": 3732446711,
+      "name": "2x Cash & XP",
+      "isForSale": true,
+      "price": 349,
+      "userBasePriceInRobux": 349,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 665836232,
+        "name": "AervionX",
+        "deprecatedId": 8768978935
+      },
+      "displayName": "2x Cash & XP",
+      "displayDescription": "Gain two times the money and XP in Skyfront!",
+      "displayIconImageAssetId": 134784214830085,
+      "created": "2026-11-16T19:41:23.777Z",
+      "updated": "2026-12-19T22:41:20.406Z"
+    },
+    {
       "id": 2121180016,
       "productId": 3745055587,
       "name": "J-10C",
@@ -567,6 +546,27 @@
       "displayIconImageAssetId": 138868088362961,
       "created": "2026-12-13T17:10:04.273Z",
       "updated": "2026-12-17T23:22:00.859Z"
+    },
+    {
+      "id": 2067014064,
+      "productId": 3728235008,
+      "name": "F/A-18C",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 665836232,
+        "name": "AervionX",
+        "deprecatedId": 8768978935
+      },
+      "displayName": "F/A-18C",
+      "displayDescription": "Unlocks the F/A-18C",
+      "displayIconImageAssetId": 123098347870551,
+      "created": "2026-11-04T15:56:02.489Z",
+      "updated": "2026-12-17T23:21:57.688Z"
     },
     {
       "id": 2118404641,
@@ -674,27 +674,6 @@
       "updated": "2026-12-17T23:22:03.939Z"
     },
     {
-      "id": 1812917598,
-      "productId": 3580881160,
-      "name": "FreeCam Addon",
-      "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 665836232,
-        "name": "AervionX",
-        "deprecatedId": 8768978935
-      },
-      "displayName": "FreeCam Addon",
-      "displayDescription": "Unlock the power of Freecam. Type /freecam in chat and capture amazing cinematic shots or epic videos!\r\nControls:\r\n/freecam = toggle freecam\r\nEsc = exit freecam\r\nWASD = move\r\nQ = down\r\nE = up\r\nShift = faster\r\nAlt = slower\r\nMouse = look around\r\nMouse wheel = change speed",
-      "displayIconImageAssetId": 105078787240980,
-      "created": "2026-04-24T18:44:07.345Z",
-      "updated": "2026-11-04T16:08:17.621Z"
-    },
-    {
       "id": 2129688425,
       "productId": 3747357384,
       "name": "Harrier T.10",
@@ -714,6 +693,27 @@
       "displayIconImageAssetId": 140603156824498,
       "created": "2026-12-17T23:21:39.881Z",
       "updated": "2026-12-17T23:21:39.881Z"
+    },
+    {
+      "id": 1812917598,
+      "productId": 3580881160,
+      "name": "FreeCam Addon",
+      "isForSale": true,
+      "price": 25,
+      "userBasePriceInRobux": 25,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 665836232,
+        "name": "AervionX",
+        "deprecatedId": 8768978935
+      },
+      "displayName": "FreeCam Addon",
+      "displayDescription": "Unlock the power of Freecam. Type /freecam in chat and capture amazing cinematic shots or epic videos!\r\nControls:\r\n/freecam = toggle freecam\r\nEsc = exit freecam\r\nWASD = move\r\nQ = down\r\nE = up\r\nShift = faster\r\nAlt = slower\r\nMouse = look around\r\nMouse wheel = change speed",
+      "displayIconImageAssetId": 105078787240980,
+      "created": "2026-04-24T18:44:07.345Z",
+      "updated": "2026-11-04T16:08:17.621Z"
     }
   ],
   "errors": [],
@@ -825,27 +825,6 @@
         "updated": "2026-11-20T16:48:44.754Z"
       },
       {
-        "id": 2128818430,
-        "productId": 3747357342,
-        "name": "A-10C",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 665836232,
-          "name": "AervionX",
-          "deprecatedId": 8768978935
-        },
-        "displayName": "A-10C",
-        "displayDescription": "Unlocks the A-10C Thunderbolt II.",
-        "displayIconImageAssetId": 116865071254561,
-        "created": "2026-12-17T23:21:32.159Z",
-        "updated": "2026-12-17T23:21:32.159Z"
-      },
-      {
         "id": 2130290418,
         "productId": 3747357320,
         "name": "JAS-39E",
@@ -865,6 +844,27 @@
         "displayIconImageAssetId": 85357274526617,
         "created": "2026-12-17T23:21:26.153Z",
         "updated": "2026-12-17T23:21:46.711Z"
+      },
+      {
+        "id": 2128818430,
+        "productId": 3747357342,
+        "name": "A-10C",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 665836232,
+          "name": "AervionX",
+          "deprecatedId": 8768978935
+        },
+        "displayName": "A-10C",
+        "displayDescription": "Unlocks the A-10C Thunderbolt II.",
+        "displayIconImageAssetId": 116865071254561,
+        "created": "2026-12-17T23:21:32.159Z",
+        "updated": "2026-12-17T23:21:32.159Z"
       },
       {
         "id": 2116640503,
@@ -951,27 +951,6 @@
         "updated": "2026-12-17T23:21:56.091Z"
       },
       {
-        "id": 2089679518,
-        "productId": 3732446711,
-        "name": "2x Cash & XP",
-        "isForSale": true,
-        "price": 349,
-        "userBasePriceInRobux": 349,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 665836232,
-          "name": "AervionX",
-          "deprecatedId": 8768978935
-        },
-        "displayName": "2x Cash & XP",
-        "displayDescription": "Gain two times the money and XP in Skyfront!",
-        "displayIconImageAssetId": 134784214830085,
-        "created": "2026-11-16T19:41:23.777Z",
-        "updated": "2026-12-19T22:41:20.406Z"
-      },
-      {
         "id": 2129508447,
         "productId": 3747357366,
         "name": "F-14D",
@@ -991,27 +970,6 @@
         "displayIconImageAssetId": 120126026443962,
         "created": "2026-12-17T23:21:37.344Z",
         "updated": "2026-12-17T23:21:37.344Z"
-      },
-      {
-        "id": 2067014064,
-        "productId": 3728235008,
-        "name": "F/A-18C",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 665836232,
-          "name": "AervionX",
-          "deprecatedId": 8768978935
-        },
-        "displayName": "F/A-18C",
-        "displayDescription": "Unlocks the F/A-18C",
-        "displayIconImageAssetId": 123098347870551,
-        "created": "2026-11-04T15:56:02.489Z",
-        "updated": "2026-12-17T23:21:57.688Z"
       },
       {
         "id": 2125333586,
@@ -1035,6 +993,27 @@
         "updated": "2026-12-17T23:22:02.462Z"
       },
       {
+        "id": 2089679518,
+        "productId": 3732446711,
+        "name": "2x Cash & XP",
+        "isForSale": true,
+        "price": 349,
+        "userBasePriceInRobux": 349,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 665836232,
+          "name": "AervionX",
+          "deprecatedId": 8768978935
+        },
+        "displayName": "2x Cash & XP",
+        "displayDescription": "Gain two times the money and XP in Skyfront!",
+        "displayIconImageAssetId": 134784214830085,
+        "created": "2026-11-16T19:41:23.777Z",
+        "updated": "2026-12-19T22:41:20.406Z"
+      },
+      {
         "id": 2121180016,
         "productId": 3745055587,
         "name": "J-10C",
@@ -1054,6 +1033,27 @@
         "displayIconImageAssetId": 138868088362961,
         "created": "2026-12-13T17:10:04.273Z",
         "updated": "2026-12-17T23:22:00.859Z"
+      },
+      {
+        "id": 2067014064,
+        "productId": 3728235008,
+        "name": "F/A-18C",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 665836232,
+          "name": "AervionX",
+          "deprecatedId": 8768978935
+        },
+        "displayName": "F/A-18C",
+        "displayDescription": "Unlocks the F/A-18C",
+        "displayIconImageAssetId": 123098347870551,
+        "created": "2026-11-04T15:56:02.489Z",
+        "updated": "2026-12-17T23:21:57.688Z"
       },
       {
         "id": 2118404641,
@@ -1161,27 +1161,6 @@
         "updated": "2026-12-17T23:22:03.939Z"
       },
       {
-        "id": 1812917598,
-        "productId": 3580881160,
-        "name": "FreeCam Addon",
-        "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 665836232,
-          "name": "AervionX",
-          "deprecatedId": 8768978935
-        },
-        "displayName": "FreeCam Addon",
-        "displayDescription": "Unlock the power of Freecam. Type /freecam in chat and capture amazing cinematic shots or epic videos!\r\nControls:\r\n/freecam = toggle freecam\r\nEsc = exit freecam\r\nWASD = move\r\nQ = down\r\nE = up\r\nShift = faster\r\nAlt = slower\r\nMouse = look around\r\nMouse wheel = change speed",
-        "displayIconImageAssetId": 105078787240980,
-        "created": "2026-04-24T18:44:07.345Z",
-        "updated": "2026-11-04T16:08:17.621Z"
-      },
-      {
         "id": 2129688425,
         "productId": 3747357384,
         "name": "Harrier T.10",
@@ -1201,6 +1180,27 @@
         "displayIconImageAssetId": 140603156824498,
         "created": "2026-12-17T23:21:39.881Z",
         "updated": "2026-12-17T23:21:39.881Z"
+      },
+      {
+        "id": 1812917598,
+        "productId": 3580881160,
+        "name": "FreeCam Addon",
+        "isForSale": true,
+        "price": 25,
+        "userBasePriceInRobux": 25,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 665836232,
+          "name": "AervionX",
+          "deprecatedId": 8768978935
+        },
+        "displayName": "FreeCam Addon",
+        "displayDescription": "Unlock the power of Freecam. Type /freecam in chat and capture amazing cinematic shots or epic videos!\r\nControls:\r\n/freecam = toggle freecam\r\nEsc = exit freecam\r\nWASD = move\r\nQ = down\r\nE = up\r\nShift = faster\r\nAlt = slower\r\nMouse = look around\r\nMouse wheel = change speed",
+        "displayIconImageAssetId": 105078787240980,
+        "created": "2026-04-24T18:44:07.345Z",
+        "updated": "2026-11-04T16:08:17.621Z"
       }
     ],
     "nextPageToken": ""

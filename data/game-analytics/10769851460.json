@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10769851460,
-  "checked_at": "2026-12-23T17:14:40Z",
+  "checked_at": "2026-12-23T18:04:11Z",
   "chart_entry": {
     "universe_id": 10769851460,
     "name": "[🎄WORKSHOP] Criminal Simulator 💰",
-    "playing": 19096,
+    "playing": 19872,
     "root_place_id": 83048653078891,
-    "creator": "",
-    "visits": null,
+    "creator": "Pigged Out Studios",
+    "visits": 81980066,
     "icon_url": "https://tr.rbxcdn.com/180DAY-943f4a863ac04c4c830505bdb2f979fb/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 92
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 19128,
-    "visits": 81934642,
+    "playing": 19837,
+    "visits": 81980066,
     "maxPlayers": 16,
     "created": "2026-10-08T11:17:45.729Z",
     "updated": "2026-12-20T01:40:44.627Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 924859,
+    "favoritedCount": 925189,
     "canonicalUrlPath": "/games/83048653078891/Criminal-Simulator",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,10 +70,10 @@
       "maxPlayers": 16,
       "created": "2026-10-08T11:17:45.729Z",
       "updated": "2026-12-20T01:40:44.627Z",
-      "playing": 19271,
-      "visits": 81937299,
-      "favorites": 924885,
-      "likes": 168728,
+      "playing": 19944,
+      "visits": 81983144,
+      "favorites": 925207,
+      "likes": 168771,
       "dislikes": 11312,
       "likeRatio": 93.7,
       "peak": 46201,
@@ -84,7 +84,7 @@
         "lowUsd": 92139,
         "highUsd": 245703,
         "monthlyRobux": 40411655,
-        "avgPlaying": 16910,
+        "avgPlaying": 16861,
         "basis": "Top Earning chart",
         "earningRank": 88,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        20890,
-        20867,
         21054,
         21247,
         21218,
@@ -150,11 +148,13 @@
         18742,
         18932,
         18940,
-        19159
+        19159,
+        19370,
+        19837
       ],
       "url": "https://www.roblox.com/games/83048653078891",
-      "change1h": 2,
-      "change24h": -5,
+      "change1h": 4.1,
+      "change24h": -4.4,
       "updates": [
         {
           "ts": 1797731100,
@@ -273,27 +273,6 @@
       "updated": "2026-12-04T02:01:22.652Z"
     },
     {
-      "id": 2079416315,
-      "productId": 3730347226,
-      "name": "Pistol",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 206554150,
-        "name": "Pigged Out Studios",
-        "deprecatedId": 11794503947
-      },
-      "displayName": "Pistol",
-      "displayDescription": "Keeps the pistol forever free!",
-      "displayIconImageAssetId": 134298533580302,
-      "created": "2026-11-11T07:57:06.382Z",
-      "updated": "2026-11-13T23:51:20.608Z"
-    },
-    {
       "id": 2027180775,
       "productId": 3717879840,
       "name": "Hacker",
@@ -313,6 +292,27 @@
       "displayIconImageAssetId": 116095920787809,
       "created": "2026-10-11T08:31:59.206Z",
       "updated": "2026-12-04T02:00:36.297Z"
+    },
+    {
+      "id": 2079416315,
+      "productId": 3730347226,
+      "name": "Pistol",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 206554150,
+        "name": "Pigged Out Studios",
+        "deprecatedId": 11794503947
+      },
+      "displayName": "Pistol",
+      "displayDescription": "Keeps the pistol forever free!",
+      "displayIconImageAssetId": 134298533580302,
+      "created": "2026-11-11T07:57:06.382Z",
+      "updated": "2026-11-13T23:51:20.608Z"
     },
     {
       "id": 2026424763,
@@ -760,27 +760,6 @@
         "updated": "2026-12-04T02:01:22.652Z"
       },
       {
-        "id": 2079416315,
-        "productId": 3730347226,
-        "name": "Pistol",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 206554150,
-          "name": "Pigged Out Studios",
-          "deprecatedId": 11794503947
-        },
-        "displayName": "Pistol",
-        "displayDescription": "Keeps the pistol forever free!",
-        "displayIconImageAssetId": 134298533580302,
-        "created": "2026-11-11T07:57:06.382Z",
-        "updated": "2026-11-13T23:51:20.608Z"
-      },
-      {
         "id": 2027180775,
         "productId": 3717879840,
         "name": "Hacker",
@@ -800,6 +779,27 @@
         "displayIconImageAssetId": 116095920787809,
         "created": "2026-10-11T08:31:59.206Z",
         "updated": "2026-12-04T02:00:36.297Z"
+      },
+      {
+        "id": 2079416315,
+        "productId": 3730347226,
+        "name": "Pistol",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 206554150,
+          "name": "Pigged Out Studios",
+          "deprecatedId": 11794503947
+        },
+        "displayName": "Pistol",
+        "displayDescription": "Keeps the pistol forever free!",
+        "displayIconImageAssetId": 134298533580302,
+        "created": "2026-11-11T07:57:06.382Z",
+        "updated": "2026-11-13T23:51:20.608Z"
       },
       {
         "id": 2026424763,
