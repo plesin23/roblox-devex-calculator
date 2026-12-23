@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778771961,
-  "checked_at": "2026-12-23T20:05:41Z",
+  "checked_at": "2026-12-23T21:05:17Z",
   "chart_entry": {
     "universe_id": 10778771961,
     "name": "RAF: Reborn",
-    "playing": 8075,
+    "playing": 7365,
     "root_place_id": 126989791947732,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-c3c9527f0c80f18d96f47669e47fb13d/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 65
+    "rank_change": 2,
+    "rank": 63
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-c3c9527f0c80f18d96f47669e47fb13d/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-24T02:28:54.571Z",
-      "updated": "2026-12-23T20:00:37.959Z",
-      "playing": 7986,
-      "visits": 2781591,
-      "favorites": 51623,
-      "likes": 6602,
-      "dislikes": 518,
+      "updated": "2026-12-23T20:26:16.583Z",
+      "playing": 7279,
+      "visits": 2810290,
+      "favorites": 52021,
+      "likes": 6659,
+      "dislikes": 522,
       "likeRatio": 92.7,
       "peak": 9207,
       "peakAt": 1797788700,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 7036,
+        "avgPlaying": 6976,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        8799,
-        8745,
         8668,
         8502,
         8243,
@@ -112,18 +110,27 @@
         8700,
         8596,
         8257,
-        8068
+        8068,
+        7487,
+        7335
       ],
       "url": "https://www.roblox.com/games/126989791947732",
-      "change1h": -7.1,
-      "change24h": -4.8,
+      "change1h": -9.8,
+      "change24h": -16.8,
       "updates": [
+        {
+          "ts": 1798057800,
+          "playing": 7487,
+          "before": 8455,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798046100,
           "playing": 8646,
           "before": 8358,
-          "after": 8507,
-          "pct": 1.8
+          "after": 8455,
+          "pct": 1.2
         },
         {
           "ts": 1798030800,
@@ -180,13 +187,6 @@
           "before": 7061,
           "after": 6353,
           "pct": -10
-        },
-        {
-          "ts": 1797804000,
-          "playing": 7409,
-          "before": 8304,
-          "after": 7061,
-          "pct": -15
         }
       ]
     }
