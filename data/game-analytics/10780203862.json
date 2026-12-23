@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10780203862,
-  "checked_at": "2026-12-23T12:04:14Z",
+  "checked_at": "2026-12-23T13:32:36Z",
   "chart_entry": {
     "universe_id": 10780203862,
     "name": "Funny Bunny[1-4]",
-    "playing": 7353,
+    "playing": 9264,
     "root_place_id": 92392444713742,
-    "creator": "",
-    "visits": null,
+    "creator": "LuckyDayStudio",
+    "visits": 4307023,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0cb92ef0b892fa55d535a55db123df25/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 56
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10780203862,
+    "rootPlaceId": 92392444713742,
+    "name": "Funny Bunny[1-4]",
+    "description": "🐰 Возьмите друга и поднимитесь вместе!\n\nПерепрыгивайте через опасные разрывы, перелетайте над шипами и помогайте друг другу в диком горном приключении. Идеальный прыжок может превратиться в смешное падение за считанные секунды!\n\n🥕 Найдите спрятанные морковки по пути\n🎒 Настройте своего кролика с помощью цветов и аксессуаров\n🗺️ Исследуйте новые миры по мере развития вашего путешествия\n👥 Играйте в одиночку или объединяйтесь с друзьями\n🎩 Присоединяйтесь к нашей группе и получите бесплатную шапку кролика!\n👍 Хотите больше обновлений и интересных событий? Поставьте лайк!\n\nСможете ли вы добраться до вершины?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 1033420601,
+      "name": "LuckyDayStudio",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 9104,
+    "visits": 4307023,
+    "maxPlayers": 20,
+    "created": "2026-12-01T14:12:38.222Z",
+    "updated": "2026-12-23T13:23:33.016Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Adventure",
+    "genre_l2": "",
+    "untranslated_genre_l1": "adventure",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 59581,
+    "canonicalUrlPath": "/games/92392444713742/Funny-Bunny",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10780203862,
@@ -29,45 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-0cb92ef0b892fa55d535a55db123df25/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-12-01T14:12:38.222Z",
-      "updated": "2026-12-23T12:00:29.215Z",
-      "playing": 7293,
-      "visits": 4162558,
-      "favorites": 58118,
-      "likes": 1520,
-      "dislikes": 447,
+      "updated": "2026-12-23T13:23:33.016Z",
+      "playing": 9383,
+      "visits": 4314737,
+      "favorites": 59662,
+      "likes": 1551,
+      "dislikes": 455,
       "likeRatio": 77.3,
       "peak": 9813,
       "peakAt": 1797858000,
       "trackedSince": 1797431400,
       "estRevenue": {
-        "monthlyUsd": 24625,
-        "lowUsd": 9850,
-        "highUsd": 61562,
-        "monthlyRobux": 6480198,
-        "avgPlaying": 5853,
+        "monthlyUsd": 24681,
+        "lowUsd": 9873,
+        "highUsd": 61703,
+        "monthlyRobux": 6495091,
+        "avgPlaying": 5947,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9850,
-            "robux": 2592079,
+            "usd": 9873,
+            "robux": 2598036,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24625,
-            "robux": 6480198,
+            "usd": 24681,
+            "robux": 6495091,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61562,
-            "robux": 16200494,
+            "usd": 61703,
+            "robux": 16237728,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        6560,
-        6934,
-        6834,
         6985,
         7172,
         6740,
@@ -112,18 +149,21 @@
         5213,
         5626,
         6470,
-        7393
+        7393,
+        7950,
+        8317,
+        9264
       ],
       "url": "https://www.roblox.com/games/92392444713742",
-      "change1h": 29.6,
-      "change24h": 19.8,
+      "change1h": 18,
+      "change24h": 37.3,
       "updates": [
         {
           "ts": 1798025400,
           "playing": 6470,
           "before": 5380,
-          "after": null,
-          "pct": null
+          "after": 8011,
+          "pct": 48.9
         },
         {
           "ts": 1798012800,
