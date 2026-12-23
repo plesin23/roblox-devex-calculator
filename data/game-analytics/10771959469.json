@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10771959469,
-  "checked_at": "2026-12-23T01:34:31Z",
+  "checked_at": "2026-12-23T03:11:21Z",
   "chart_entry": {
     "universe_id": 10771959469,
     "name": "CALAMITY [EARLY ACCESS] ",
-    "playing": 27413,
+    "playing": 35017,
     "root_place_id": 113191753203169,
-    "creator": "",
-    "visits": null,
+    "creator": "Sushi Deluxe Studios",
+    "visits": 5120854,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cb6e45cf4e47a8803460b1c48e3fb38b/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 40
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10771959469,
+    "rootPlaceId": 113191753203169,
+    "name": "CALAMITY [EARLY ACCESS] ",
+    "description": "John Calamity",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 819859458,
+      "name": "Sushi Deluxe Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 35017,
+    "visits": 5120969,
+    "maxPlayers": 15,
+    "created": "2026-10-19T18:37:19.488Z",
+    "updated": "2026-12-23T02:49:47.206Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "RPG",
+    "genre_l2": "Action RPG",
+    "untranslated_genre_l1": "rpg",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 40155,
+    "canonicalUrlPath": "/games/113191753203169/CALAMITY",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10771959469,
@@ -29,22 +69,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cb6e45cf4e47a8803460b1c48e3fb38b/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2026-10-19T18:37:19.488Z",
-      "updated": "2026-12-22T09:47:29.158Z",
-      "playing": 27638,
-      "visits": 4960519,
-      "favorites": 39588,
-      "likes": 21993,
-      "dislikes": 2311,
+      "updated": "2026-12-23T02:49:47.206Z",
+      "playing": 34933,
+      "visits": 5123745,
+      "favorites": 40161,
+      "likes": 22422,
+      "dislikes": 2359,
       "likeRatio": 90.5,
-      "peak": 29999,
-      "peakAt": 1797893100,
+      "peak": 34933,
+      "peakAt": 1797995481,
       "trackedSince": 1797525900,
       "estRevenue": {
         "monthlyUsd": 1830970,
         "lowUsd": 1098582,
         "highUsd": 2929552,
         "monthlyRobux": 481834281,
-        "avgPlaying": 20566,
+        "avgPlaying": 20827,
         "basis": "Top Earning chart",
         "earningRank": 9,
         "tiers": {
@@ -63,9 +103,6 @@
         }
       },
       "spark": [
-        29249,
-        28992,
-        29162,
         29010,
         28968,
         28547,
@@ -110,12 +147,22 @@
         28162,
         27738,
         27581,
-        27441
+        27441,
+        28798,
+        28388,
+        34849
       ],
       "url": "https://www.roblox.com/games/113191753203169",
-      "change1h": -0.4,
-      "change24h": -4.7,
+      "change1h": 22.1,
+      "change24h": 27.1,
       "updates": [
+        {
+          "ts": 1797993000,
+          "playing": 28388,
+          "before": 28001,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797933600,
           "playing": 10467,
@@ -178,13 +225,6 @@
           "before": 9654,
           "after": 12787,
           "pct": 32.5
-        },
-        {
-          "ts": 1797530400,
-          "playing": 4955,
-          "before": 4615,
-          "after": 5805,
-          "pct": 25.8
         }
       ]
     }

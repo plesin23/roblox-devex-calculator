@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10780225486,
-  "checked_at": "2026-12-23T01:36:37Z",
+  "checked_at": "2026-12-23T03:13:56Z",
   "chart_entry": {
     "universe_id": 10780225486,
     "name": "❄️The Purge",
-    "playing": 6190,
+    "playing": 7089,
     "root_place_id": 104699343486922,
-    "creator": "",
-    "visits": null,
+    "creator": "Xenware Studios",
+    "visits": 3829011,
     "icon_url": "https://tr.rbxcdn.com/180DAY-fcd88e2159c8f4ec45db1337259f3fac/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 58
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10780225486,
+    "rootPlaceId": 104699343486922,
+    "name": "❄️The Purge",
+    "description": "Welcome to The Experiment.\n\nComplete challenges to be the last player standing. \n\nForm alliances with your friends to increase your chances of survival.\n\nWill you survive The Purge?\n\nInspired by Death Penalty and Sacrifice Sanctuary.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 34541080,
+      "name": "Xenware Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 7181,
+    "visits": 3829011,
+    "maxPlayers": 65,
+    "created": "2026-12-01T16:36:29.794Z",
+    "updated": "2026-12-23T01:59:22.116Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Survival",
+    "genre_l2": "1 vs All",
+    "untranslated_genre_l1": "survival",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 41933,
+    "canonicalUrlPath": "/games/104699343486922/The-Purge",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10780225486,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-fcd88e2159c8f4ec45db1337259f3fac/150/150/Image/Png/noFilter",
       "maxPlayers": 65,
       "created": "2026-12-01T16:36:29.794Z",
-      "updated": "2026-12-23T00:47:15.926Z",
-      "playing": 6006,
-      "visits": 3784940,
-      "favorites": 41586,
-      "likes": 3515,
-      "dislikes": 1330,
+      "updated": "2026-12-23T01:59:22.116Z",
+      "playing": 7250,
+      "visits": 3831201,
+      "favorites": 41955,
+      "likes": 3549,
+      "dislikes": 1344,
       "likeRatio": 72.5,
       "peak": 8935,
       "peakAt": 1797888600,
@@ -44,7 +84,7 @@
         "lowUsd": 9850,
         "highUsd": 61562,
         "monthlyRobux": 6480198,
-        "avgPlaying": 5427,
+        "avgPlaying": 5346,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +105,6 @@
         }
       },
       "spark": [
-        8119,
-        8515,
-        8641,
         8518,
         8665,
         8605,
@@ -112,12 +149,22 @@
         6693,
         6418,
         6239,
-        6009
+        6009,
+        6585,
+        6679,
+        6955
       ],
       "url": "https://www.roblox.com/games/104699343486922",
-      "change1h": -6.4,
-      "change24h": -23.6,
+      "change1h": 10.2,
+      "change24h": -16.2,
       "updates": [
+        {
+          "ts": 1797991200,
+          "playing": 6585,
+          "before": 6783,
+          "after": 6852,
+          "pct": 1
+        },
         {
           "ts": 1797976800,
           "playing": 7995,
@@ -180,13 +227,6 @@
           "before": 3201,
           "after": 2559,
           "pct": -20
-        },
-        {
-          "ts": 1797659100,
-          "playing": 4746,
-          "before": 5251,
-          "after": 3470,
-          "pct": -33.9
         }
       ]
     }
