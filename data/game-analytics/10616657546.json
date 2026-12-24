@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10616657546,
-  "checked_at": "2026-12-24T21:04:06Z",
+  "checked_at": "2026-12-24T22:01:52Z",
   "chart_entry": {
     "universe_id": 10616657546,
     "name": "Real Futbol X [ALPHA]",
-    "playing": 10123,
+    "playing": 9366,
     "root_place_id": 87292738031203,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3bdb5b586da26f2c67b42c9b9a01d603/150/150/Image/Png/noFilter",
-    "rank_change": 6,
-    "rank": 38
+    "rank_change": 2,
+    "rank": 36
   },
   "robloxGame": null,
   "secondary": {
@@ -29,44 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-3bdb5b586da26f2c67b42c9b9a01d603/150/150/Image/Png/noFilter",
       "maxPlayers": 14,
       "created": "2026-08-02T07:59:56.863Z",
-      "updated": "2026-12-24T17:14:44.747Z",
-      "playing": 10158,
-      "visits": 14499864,
-      "favorites": 66636,
-      "likes": 32816,
-      "dislikes": 4225,
+      "updated": "2026-12-24T21:51:01.957Z",
+      "playing": 9374,
+      "visits": 14556006,
+      "favorites": 66917,
+      "likes": 32863,
+      "dislikes": 4234,
       "likeRatio": 88.6,
       "peak": 11163,
       "peakAt": 1798128000,
       "trackedSince": 1796886194,
       "estRevenue": {
-        "monthlyUsd": 24456,
-        "lowUsd": 9783,
-        "highUsd": 61141,
-        "monthlyRobux": 6435908,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
         "avgPlaying": 8249,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9783,
-            "robux": 2574363,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24456,
-            "robux": 6435908,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61141,
-            "robux": 16089770,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        10011,
-        9110,
         8663,
         8226,
         7655,
@@ -112,12 +110,21 @@
         10481,
         10105,
         9766,
-        10162
+        10162,
+        9917,
+        9374
       ],
       "url": "https://www.roblox.com/games/87292738031203",
-      "change1h": 0.5,
-      "change24h": -2.3,
+      "change1h": -7.8,
+      "change24h": 2.9,
       "updates": [
+        {
+          "ts": 1798149600,
+          "playing": 9374,
+          "before": 10094,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798133400,
           "playing": 10844,
@@ -180,13 +187,6 @@
           "before": 10040,
           "after": 7796,
           "pct": -22.4
-        },
-        {
-          "ts": 1797922800,
-          "playing": 2299,
-          "before": 2864,
-          "after": 3879,
-          "pct": 35.4
         }
       ]
     }
