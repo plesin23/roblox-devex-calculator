@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10780320827,
-  "checked_at": "2026-12-24T19:15:34Z",
+  "checked_at": "2026-12-24T20:00:56Z",
   "chart_entry": {
     "universe_id": 10780320827,
     "name": "Ragdoll Prison (MULTIPLAYER)",
-    "playing": 40183,
+    "playing": 39123,
     "root_place_id": 92528719214375,
     "creator": "Ragdoll Prison Game",
-    "visits": 31951045,
+    "visits": 32069847,
     "icon_url": "https://tr.rbxcdn.com/180DAY-5e02060fba6ab8baf040aa1ed37ddb22/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 7
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 40183,
-    "visits": 31950010,
+    "playing": 38997,
+    "visits": 32069847,
     "maxPlayers": 1,
     "created": "2026-12-02T00:26:05.406Z",
     "updated": "2026-12-24T17:21:28.627Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 98390,
+    "favoritedCount": 98676,
     "canonicalUrlPath": "/games/92528719214375/Ragdoll-Prison",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 1,
       "created": "2026-12-02T00:26:05.406Z",
       "updated": "2026-12-24T17:21:28.627Z",
-      "playing": 40775,
-      "visits": 31913372,
-      "favorites": 98312,
-      "likes": 24910,
-      "dislikes": 14574,
+      "playing": 38997,
+      "visits": 32073112,
+      "favorites": 98682,
+      "likes": 25003,
+      "dislikes": 14642,
       "likeRatio": 63.1,
       "peak": 54330,
       "peakAt": 1797792300,
@@ -84,7 +84,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 34917,
+        "avgPlaying": 34754,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        47145,
-        46505,
         45364,
         44599,
         42561,
@@ -152,18 +150,20 @@
         41437,
         41410,
         41116,
-        40775
+        40775,
+        39745,
+        38997
       ],
       "url": "https://www.roblox.com/games/92528719214375",
-      "change1h": -0.8,
-      "change24h": -13.4,
+      "change1h": -4.4,
+      "change24h": -16.1,
       "updates": [
         {
           "ts": 1798131600,
           "playing": 40781,
           "before": 40252,
-          "after": 41104,
-          "pct": 2.1
+          "after": 40630,
+          "pct": 0.9
         },
         {
           "ts": 1798119900,
@@ -653,27 +653,6 @@
       "updated": "2026-12-22T20:17:25.803Z"
     },
     {
-      "id": 2123857337,
-      "productId": 3746970728,
-      "name": "Lunch Tray Launcher",
-      "isForSale": true,
-      "price": 41,
-      "userBasePriceInRobux": 41,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 502476408,
-        "name": "Ragdoll Prison Game",
-        "deprecatedId": 12119731005
-      },
-      "displayName": "Lunch Tray Launcher",
-      "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-      "displayIconImageAssetId": 126483505798255,
-      "created": "2026-12-17T00:28:57.985Z",
-      "updated": "2026-12-22T20:17:44.018Z"
-    },
-    {
       "id": 2125387818,
       "productId": 3746970938,
       "name": "Fire Hose",
@@ -693,6 +672,27 @@
       "displayIconImageAssetId": 128845042430226,
       "created": "2026-12-17T00:29:43.231Z",
       "updated": "2026-12-22T20:17:25.834Z"
+    },
+    {
+      "id": 2123857337,
+      "productId": 3746970728,
+      "name": "Lunch Tray Launcher",
+      "isForSale": true,
+      "price": 41,
+      "userBasePriceInRobux": 41,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 502476408,
+        "name": "Ragdoll Prison Game",
+        "deprecatedId": 12119731005
+      },
+      "displayName": "Lunch Tray Launcher",
+      "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+      "displayIconImageAssetId": 126483505798255,
+      "created": "2026-12-17T00:28:57.985Z",
+      "updated": "2026-12-22T20:17:44.018Z"
     },
     {
       "id": 2126910979,
@@ -1182,27 +1182,6 @@
         "updated": "2026-12-22T20:17:25.803Z"
       },
       {
-        "id": 2123857337,
-        "productId": 3746970728,
-        "name": "Lunch Tray Launcher",
-        "isForSale": true,
-        "price": 41,
-        "userBasePriceInRobux": 41,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 502476408,
-          "name": "Ragdoll Prison Game",
-          "deprecatedId": 12119731005
-        },
-        "displayName": "Lunch Tray Launcher",
-        "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
-        "displayIconImageAssetId": 126483505798255,
-        "created": "2026-12-17T00:28:57.985Z",
-        "updated": "2026-12-22T20:17:44.018Z"
-      },
-      {
         "id": 2125387818,
         "productId": 3746970938,
         "name": "Fire Hose",
@@ -1222,6 +1201,27 @@
         "displayIconImageAssetId": 128845042430226,
         "created": "2026-12-17T00:29:43.231Z",
         "updated": "2026-12-22T20:17:25.834Z"
+      },
+      {
+        "id": 2123857337,
+        "productId": 3746970728,
+        "name": "Lunch Tray Launcher",
+        "isForSale": true,
+        "price": 41,
+        "userBasePriceInRobux": 41,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 502476408,
+          "name": "Ragdoll Prison Game",
+          "deprecatedId": 12119731005
+        },
+        "displayName": "Lunch Tray Launcher",
+        "displayDescription": "Your own lunch tray launcher, for good. Pick it up at the commissary window in prison or the Pawn & Loan gun counter in Bayport, once every game day.",
+        "displayIconImageAssetId": 126483505798255,
+        "created": "2026-12-17T00:28:57.985Z",
+        "updated": "2026-12-22T20:17:44.018Z"
       },
       {
         "id": 2126910979,
