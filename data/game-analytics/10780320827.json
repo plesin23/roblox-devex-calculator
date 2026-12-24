@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10780320827,
-  "checked_at": "2026-12-24T06:11:57Z",
+  "checked_at": "2026-12-24T07:38:51Z",
   "chart_entry": {
     "universe_id": 10780320827,
     "name": "Ragdoll Prison (MULTIPLAYER)",
-    "playing": 25586,
+    "playing": 24673,
     "root_place_id": 92528719214375,
-    "creator": "",
-    "visits": null,
+    "creator": "Ragdoll Prison Game",
+    "visits": 30341943,
     "icon_url": "https://tr.rbxcdn.com/180DAY-5e02060fba6ab8baf040aa1ed37ddb22/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 7
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10780320827,
+    "rootPlaceId": 92528719214375,
+    "name": "Ragdoll Prison (MULTIPLAYER)",
+    "description": "Ragdoll Prison is a physics-driven prison sandbox. Play the story solo, or open ONLINE after the tutorial to share the island and the city with other players.\n\nEvery punch lands on a wobbly ragdoll that reacts to where it was hit: inmates stagger, see stars, limp to the infirmary and remember who started it.\n\nLife on Irongate Island: roll call, meals, yard, work shifts and lights-out. Join a gang, learn a fighting style, deal contraband or start a riot. Guards, SWAT and even the army come for you.\n\nServe your sentence or go over the wall, and Bayport is yours: take a job, buy a house and cars, hit the bank, the museum or an armored truck, and stay one step ahead of the police. One conviction sends you back.\n\n- Ragdoll fights, knockouts and fighting styles\n- Prison life, gangs, court, solitary and riots\n- Bayport city: jobs, homes, cars and heists\n- Story mode and Online multiplayer\n- PC, mobile and console controls",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 502476408,
+      "name": "Ragdoll Prison Game",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 24673,
+    "visits": 30341943,
+    "maxPlayers": 1,
+    "created": "2026-12-02T00:26:05.406Z",
+    "updated": "2026-12-24T07:04:54.5Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Physics Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 95178,
+    "canonicalUrlPath": "/games/92528719214375/Ragdoll-Prison",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10780320827,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-5e02060fba6ab8baf040aa1ed37ddb22/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-12-02T00:26:05.406Z",
-      "updated": "2026-12-24T06:09:17.915Z",
-      "playing": 25511,
-      "visits": 30214776,
-      "favorites": 94922,
-      "likes": 23866,
-      "dislikes": 14009,
+      "updated": "2026-12-24T07:04:54.5Z",
+      "playing": 24656,
+      "visits": 30343885,
+      "favorites": 95180,
+      "likes": 23948,
+      "dislikes": 14070,
       "likeRatio": 63,
       "peak": 54330,
       "peakAt": 1797792300,
@@ -44,7 +84,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 37517,
+        "avgPlaying": 37357,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +105,6 @@
         }
       },
       "spark": [
-        27829,
-        27467,
-        27743,
         28103,
         28928,
         29457,
@@ -112,18 +149,28 @@
         30523,
         29326,
         27982,
-        26085
+        26085,
+        25219,
+        24548,
+        24722
       ],
       "url": "https://www.roblox.com/games/92528719214375",
-      "change1h": -10.3,
-      "change24h": -8.7,
+      "change1h": -0.3,
+      "change24h": -11.3,
       "updates": [
+        {
+          "ts": 1798095600,
+          "playing": 24548,
+          "before": 27987,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798083000,
           "playing": 33620,
           "before": 33916,
-          "after": 29229,
-          "pct": -13.8
+          "after": 28628,
+          "pct": -15.6
         },
         {
           "ts": 1798070400,
@@ -180,13 +227,6 @@
           "before": 52258,
           "after": 41814,
           "pct": -20
-        },
-        {
-          "ts": 1797960600,
-          "playing": 52705,
-          "before": 50162,
-          "after": 52258,
-          "pct": 4.2
         }
       ]
     }

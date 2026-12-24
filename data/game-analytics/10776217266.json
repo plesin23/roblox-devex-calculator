@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10776217266,
-  "checked_at": "2026-12-24T06:14:22Z",
+  "checked_at": "2026-12-24T07:41:22Z",
   "chart_entry": {
     "universe_id": 10776217266,
     "name": "portal tag",
-    "playing": 7439,
+    "playing": 7637,
     "root_place_id": 106379752368282,
-    "creator": "",
-    "visits": null,
+    "creator": "USHER OF A NEW ERA STUDIOS",
+    "visits": 18334694,
     "icon_url": "https://tr.rbxcdn.com/180DAY-90f4573ce1ef02a3bbf9662326698dd8/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 56
+    "rank_change": 2,
+    "rank": 54
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10776217266,
+    "rootPlaceId": 106379752368282,
+    "name": "portal tag",
+    "description": "tag people using portals",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 139161117,
+      "name": "USHER OF A NEW ERA STUDIOS",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 7637,
+    "visits": 18335501,
+    "maxPlayers": 12,
+    "created": "2026-11-12T20:51:41.366Z",
+    "updated": "2026-12-24T07:34:55.213Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Party & Casual",
+    "genre_l2": "Childhood Game",
+    "untranslated_genre_l1": "party_and_casual",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 52741,
+    "canonicalUrlPath": "/games/106379752368282/portal-tag",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10776217266,
@@ -29,13 +69,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-90f4573ce1ef02a3bbf9662326698dd8/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-12T20:51:41.366Z",
-      "updated": "2026-12-24T04:07:24.912Z",
-      "playing": 7388,
-      "visits": 18266213,
-      "favorites": 52589,
-      "likes": 11957,
-      "dislikes": 6771,
-      "likeRatio": 63.8,
+      "updated": "2026-12-24T07:38:58.44Z",
+      "playing": 7650,
+      "visits": 18338860,
+      "favorites": 52754,
+      "likes": 12012,
+      "dislikes": 6790,
+      "likeRatio": 63.9,
       "peak": 23713,
       "peakAt": 1797963300,
       "trackedSince": 1797165000,
@@ -44,7 +84,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 12798,
+        "avgPlaying": 12722,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +105,6 @@
         }
       },
       "spark": [
-        8565,
-        8567,
-        8909,
         9463,
         9957,
         10441,
@@ -112,18 +149,28 @@
         9130,
         8774,
         8263,
-        7724
+        7724,
+        7538,
+        7514,
+        7753
       ],
       "url": "https://www.roblox.com/games/106379752368282",
-      "change1h": -11,
-      "change24h": -12.9,
+      "change1h": 3.9,
+      "change24h": -13.9,
       "updates": [
+        {
+          "ts": 1798096500,
+          "playing": 7500,
+          "before": 8111,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798084800,
           "playing": 9383,
           "before": 11676,
-          "after": 8405,
-          "pct": -28
+          "after": 8111,
+          "pct": -30.5
         },
         {
           "ts": 1798048800,
@@ -180,13 +227,6 @@
           "before": 14449,
           "after": 12205,
           "pct": -15.5
-        },
-        {
-          "ts": 1797705900,
-          "playing": 16710,
-          "before": 15940,
-          "after": 14859,
-          "pct": -6.8
         }
       ]
     }
