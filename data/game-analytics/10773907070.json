@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10773907070,
-  "checked_at": "2026-12-24T03:14:25Z",
+  "checked_at": "2026-12-24T04:18:13Z",
   "chart_entry": {
     "universe_id": 10773907070,
     "name": "RoChess!",
-    "playing": 16855,
+    "playing": 16766,
     "root_place_id": 130878180532794,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4b6ef8506db705f63e3227ba4af0e962/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-10-31T00:31:58.935Z",
-      "updated": "2026-12-23T10:45:22.685Z",
-      "playing": 16686,
-      "visits": 87050230,
-      "favorites": 166623,
-      "likes": 29795,
-      "dislikes": 10199,
+      "updated": "2026-12-24T04:07:21.928Z",
+      "playing": 16703,
+      "visits": 87195440,
+      "favorites": 167650,
+      "likes": 29847,
+      "dislikes": 10217,
       "likeRatio": 74.5,
       "peak": 19459,
       "peakAt": 1797880500,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 16103,
+        "avgPlaying": 16068,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,7 +65,6 @@
         }
       },
       "spark": [
-        15473,
         16758,
         16865,
         16948,
@@ -112,12 +111,20 @@
         15949,
         15849,
         16359,
-        16398
+        16398,
+        16760
       ],
       "url": "https://www.roblox.com/games/130878180532794",
-      "change1h": null,
-      "change24h": -5.7,
+      "change1h": 0.3,
+      "change24h": 0.9,
       "updates": [
+        {
+          "ts": 1798083000,
+          "playing": 16760,
+          "before": 16430,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798021800,
           "playing": 13319,
@@ -180,13 +187,6 @@
           "before": 15410,
           "after": 17486,
           "pct": 13.5
-        },
-        {
-          "ts": 1797611400,
-          "playing": 16377,
-          "before": 15949,
-          "after": 17484,
-          "pct": 9.6
         }
       ]
     }
