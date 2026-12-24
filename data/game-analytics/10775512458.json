@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775512458,
-  "checked_at": "2026-12-24T12:07:57Z",
+  "checked_at": "2026-12-24T13:33:30Z",
   "chart_entry": {
     "universe_id": 10775512458,
-    "name": "[UPD2] WreckLab: Ship Sandbox",
-    "playing": 1454,
+    "name": "[UPD2.1] WreckLab: Ship Sandbox",
+    "playing": 1762,
     "root_place_id": 88429070969184,
     "creator": "",
     "visits": null,
@@ -18,7 +18,7 @@
     "game": {
       "universeId": 10775512458,
       "placeId": 88429070969184,
-      "name": "[UPD2] WreckLab: Ship Sandbox",
+      "name": "[UPD2.1] WreckLab: Ship Sandbox",
       "creator": {
         "id": 1109535549,
         "name": "Wreckworks Studio",
@@ -29,45 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-f9e1eff1521d5b5894dc9bfdb8aca3f8/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-09T10:08:48.277Z",
-      "updated": "2026-12-24T11:59:55.277Z",
-      "playing": 1503,
-      "visits": 2060238,
-      "favorites": 26244,
-      "likes": 1358,
-      "dislikes": 505,
-      "likeRatio": 72.9,
+      "updated": "2026-12-24T13:11:47.792Z",
+      "playing": 1718,
+      "visits": 2075981,
+      "favorites": 26405,
+      "likes": 1367,
+      "dislikes": 511,
+      "likeRatio": 72.8,
       "peak": 2520,
       "peakAt": 1797706800,
       "trackedSince": 1797548400,
       "estRevenue": {
-        "monthlyUsd": 12627,
-        "lowUsd": 5051,
-        "highUsd": 31568,
-        "monthlyRobux": 3322963,
-        "avgPlaying": 1373,
+        "monthlyUsd": 12608,
+        "lowUsd": 5043,
+        "highUsd": 31521,
+        "monthlyRobux": 3317949,
+        "avgPlaying": 1371,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 5051,
-            "robux": 1329185,
+            "usd": 5043,
+            "robux": 1327180,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 12627,
-            "robux": 3322963,
+            "usd": 12608,
+            "robux": 3317949,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 31568,
-            "robux": 8307407,
+            "usd": 31521,
+            "robux": 8294872,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        1596,
-        1683,
-        1667,
         1722,
         1694,
         1774,
@@ -112,12 +109,22 @@
         1287,
         1317,
         1424,
-        1459
+        1459,
+        1649,
+        1601,
+        1756
       ],
       "url": "https://www.roblox.com/games/88429070969184",
-      "change1h": 15,
-      "change24h": -7.9,
+      "change1h": 4.2,
+      "change24h": 3.1,
       "updates": [
+        {
+          "ts": 1798118100,
+          "playing": 1694,
+          "before": 1435,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798045200,
           "playing": 1864,
