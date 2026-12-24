@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10787462943,
-  "checked_at": "2026-12-24T17:12:58Z",
+  "checked_at": "2026-12-24T18:07:00Z",
   "chart_entry": {
     "universe_id": 10787462943,
     "name": "Realistic Ragdoll City",
-    "playing": 6297,
+    "playing": 5784,
     "root_place_id": 97979319402732,
-    "creator": "",
-    "visits": null,
+    "creator": "Ragdoll Havoc",
+    "visits": 1714284,
     "icon_url": "https://tr.rbxcdn.com/180DAY-aea6951cc3cbc617106f77359c02b38d/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 53
@@ -30,12 +30,12 @@
       "maxPlayers": 1,
       "created": "2026-12-14T08:01:32.597Z",
       "updated": "2026-12-22T12:01:03.34Z",
-      "playing": 6281,
-      "visits": 1692468,
-      "favorites": 65510,
-      "likes": 910,
-      "dislikes": 369,
-      "likeRatio": 71.1,
+      "playing": 5728,
+      "visits": 1716846,
+      "favorites": 66365,
+      "likes": 926,
+      "dislikes": 373,
+      "likeRatio": 71.3,
       "peak": 10224,
       "peakAt": 1798035300,
       "trackedSince": 1797882300,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 6335,
+        "avgPlaying": 6243,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        8317,
-        8358,
         8240,
         7960,
         7868,
@@ -112,11 +110,13 @@
         7480,
         7317,
         6976,
-        6442
+        6442,
+        5953,
+        5855
       ],
       "url": "https://www.roblox.com/games/97979319402732",
-      "change1h": -12.4,
-      "change24h": -25.6,
+      "change1h": -8.8,
+      "change24h": -31.5,
       "updates": [
         {
           "ts": 1797939900,
@@ -136,48 +136,6 @@
     }
   },
   "passes": [
-    {
-      "id": 2121445110,
-      "productId": 3745554968,
-      "name": "Infinite Throwables",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 743451289,
-        "name": "Ragdoll Havoc",
-        "deprecatedId": 11500383184
-      },
-      "displayName": "Infinite Throwables",
-      "displayDescription": "Every throwable without limits: grenades, molotovs, TNT, C4, smoke, flashbangs, EMPs and more. Never runs out, never needs buying again.",
-      "displayIconImageAssetId": 129267871981208,
-      "created": "2026-12-14T08:07:19.727Z",
-      "updated": "2026-12-15T20:50:54.336Z"
-    },
-    {
-      "id": 2120485046,
-      "productId": 3745554960,
-      "name": "Double Cash",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 743451289,
-        "name": "Ragdoll Havoc",
-        "deprecatedId": 11500383184
-      },
-      "displayName": "Double Cash",
-      "displayDescription": "Earn double cash from knockouts, robberies and events. Yours for good.",
-      "displayIconImageAssetId": 90774564321321,
-      "created": "2026-12-14T08:07:18.496Z",
-      "updated": "2026-12-15T20:50:54.336Z"
-    },
     {
       "id": 2120658801,
       "productId": 3745554946,
@@ -200,12 +158,12 @@
       "updated": "2026-12-15T20:50:54.336Z"
     },
     {
-      "id": 2120460926,
-      "productId": 3745554931,
-      "name": "Steamroller",
+      "id": 2122002969,
+      "productId": 3745554787,
+      "name": "Flying Roadster",
       "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -214,10 +172,31 @@
         "name": "Ragdoll Havoc",
         "deprecatedId": 11500383184
       },
-      "displayName": "Steamroller",
-      "displayDescription": "Drive the steamroller from the construction site! Flatten ragdolls under the giant drum, crush cars flat and shake the ground with the vibrating roller.",
-      "displayIconImageAssetId": 131827397379753,
-      "created": "2026-12-14T08:07:15.516Z",
+      "displayName": "Flying Roadster",
+      "displayDescription": "The flying electric Roadster. Space lifts it off the road and Shift boosts (A and L1 on controller, UP and BOOST on phones).",
+      "displayIconImageAssetId": 87445472386361,
+      "created": "2026-12-14T08:06:59.838Z",
+      "updated": "2026-12-15T20:50:54.336Z"
+    },
+    {
+      "id": 2121048935,
+      "productId": 3745554878,
+      "name": "Combat Mech",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 743451289,
+        "name": "Ragdoll Havoc",
+        "deprecatedId": 11500383184
+      },
+      "displayName": "Combat Mech",
+      "displayDescription": "Pilot the giant combat mech from the military base! Twin miniguns, 8-missile salvos, jump jets and a ground slam.",
+      "displayIconImageAssetId": 99577985098884,
+      "created": "2026-12-14T08:07:10.154Z",
       "updated": "2026-12-15T20:50:54.336Z"
     },
     {
@@ -263,12 +242,12 @@
       "updated": "2026-12-15T20:50:54.336Z"
     },
     {
-      "id": 2121048935,
-      "productId": 3745554878,
-      "name": "Combat Mech",
+      "id": 2120917022,
+      "productId": 3745554846,
+      "name": "VIP",
       "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -277,10 +256,10 @@
         "name": "Ragdoll Havoc",
         "deprecatedId": 11500383184
       },
-      "displayName": "Combat Mech",
-      "displayDescription": "Pilot the giant combat mech from the military base! Twin miniguns, 8-missile salvos, jump jets and a ground slam.",
-      "displayIconImageAssetId": 99577985098884,
-      "created": "2026-12-14T08:07:10.154Z",
+      "displayName": "VIP",
+      "displayDescription": "Gold name, VIP chat tag and +50% cash.",
+      "displayIconImageAssetId": 131691034916532,
+      "created": "2026-12-14T08:07:06.939Z",
       "updated": "2026-12-15T20:50:54.336Z"
     },
     {
@@ -305,9 +284,51 @@
       "updated": "2026-12-15T20:50:54.336Z"
     },
     {
-      "id": 2120917022,
-      "productId": 3745554846,
-      "name": "VIP",
+      "id": 2120460926,
+      "productId": 3745554931,
+      "name": "Steamroller",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 743451289,
+        "name": "Ragdoll Havoc",
+        "deprecatedId": 11500383184
+      },
+      "displayName": "Steamroller",
+      "displayDescription": "Drive the steamroller from the construction site! Flatten ragdolls under the giant drum, crush cars flat and shake the ground with the vibrating roller.",
+      "displayIconImageAssetId": 131827397379753,
+      "created": "2026-12-14T08:07:15.516Z",
+      "updated": "2026-12-15T20:50:54.336Z"
+    },
+    {
+      "id": 2121445110,
+      "productId": 3745554968,
+      "name": "Infinite Throwables",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 743451289,
+        "name": "Ragdoll Havoc",
+        "deprecatedId": 11500383184
+      },
+      "displayName": "Infinite Throwables",
+      "displayDescription": "Every throwable without limits: grenades, molotovs, TNT, C4, smoke, flashbangs, EMPs and more. Never runs out, never needs buying again.",
+      "displayIconImageAssetId": 129267871981208,
+      "created": "2026-12-14T08:07:19.727Z",
+      "updated": "2026-12-15T20:50:54.336Z"
+    },
+    {
+      "id": 2120485046,
+      "productId": 3745554960,
+      "name": "Double Cash",
       "isForSale": true,
       "price": 149,
       "userBasePriceInRobux": 149,
@@ -319,10 +340,10 @@
         "name": "Ragdoll Havoc",
         "deprecatedId": 11500383184
       },
-      "displayName": "VIP",
-      "displayDescription": "Gold name, VIP chat tag and +50% cash.",
-      "displayIconImageAssetId": 131691034916532,
-      "created": "2026-12-14T08:07:06.939Z",
+      "displayName": "Double Cash",
+      "displayDescription": "Earn double cash from knockouts, robberies and events. Yours for good.",
+      "displayIconImageAssetId": 90774564321321,
+      "created": "2026-12-14T08:07:18.496Z",
       "updated": "2026-12-15T20:50:54.336Z"
     },
     {
@@ -344,27 +365,6 @@
       "displayDescription": "Every knockout counts twice.",
       "displayIconImageAssetId": 86305517157683,
       "created": "2026-12-14T08:07:02.792Z",
-      "updated": "2026-12-15T20:50:54.336Z"
-    },
-    {
-      "id": 2122002969,
-      "productId": 3745554787,
-      "name": "Flying Roadster",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 743451289,
-        "name": "Ragdoll Havoc",
-        "deprecatedId": 11500383184
-      },
-      "displayName": "Flying Roadster",
-      "displayDescription": "The flying electric Roadster. Space lifts it off the road and Shift boosts (A and L1 on controller, UP and BOOST on phones).",
-      "displayIconImageAssetId": 87445472386361,
-      "created": "2026-12-14T08:06:59.838Z",
       "updated": "2026-12-15T20:50:54.336Z"
     },
     {
@@ -645,48 +645,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2121445110,
-        "productId": 3745554968,
-        "name": "Infinite Throwables",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 743451289,
-          "name": "Ragdoll Havoc",
-          "deprecatedId": 11500383184
-        },
-        "displayName": "Infinite Throwables",
-        "displayDescription": "Every throwable without limits: grenades, molotovs, TNT, C4, smoke, flashbangs, EMPs and more. Never runs out, never needs buying again.",
-        "displayIconImageAssetId": 129267871981208,
-        "created": "2026-12-14T08:07:19.727Z",
-        "updated": "2026-12-15T20:50:54.336Z"
-      },
-      {
-        "id": 2120485046,
-        "productId": 3745554960,
-        "name": "Double Cash",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 743451289,
-          "name": "Ragdoll Havoc",
-          "deprecatedId": 11500383184
-        },
-        "displayName": "Double Cash",
-        "displayDescription": "Earn double cash from knockouts, robberies and events. Yours for good.",
-        "displayIconImageAssetId": 90774564321321,
-        "created": "2026-12-14T08:07:18.496Z",
-        "updated": "2026-12-15T20:50:54.336Z"
-      },
-      {
         "id": 2120658801,
         "productId": 3745554946,
         "name": "All Tools",
@@ -708,12 +666,12 @@
         "updated": "2026-12-15T20:50:54.336Z"
       },
       {
-        "id": 2120460926,
-        "productId": 3745554931,
-        "name": "Steamroller",
+        "id": 2122002969,
+        "productId": 3745554787,
+        "name": "Flying Roadster",
         "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -722,10 +680,31 @@
           "name": "Ragdoll Havoc",
           "deprecatedId": 11500383184
         },
-        "displayName": "Steamroller",
-        "displayDescription": "Drive the steamroller from the construction site! Flatten ragdolls under the giant drum, crush cars flat and shake the ground with the vibrating roller.",
-        "displayIconImageAssetId": 131827397379753,
-        "created": "2026-12-14T08:07:15.516Z",
+        "displayName": "Flying Roadster",
+        "displayDescription": "The flying electric Roadster. Space lifts it off the road and Shift boosts (A and L1 on controller, UP and BOOST on phones).",
+        "displayIconImageAssetId": 87445472386361,
+        "created": "2026-12-14T08:06:59.838Z",
+        "updated": "2026-12-15T20:50:54.336Z"
+      },
+      {
+        "id": 2121048935,
+        "productId": 3745554878,
+        "name": "Combat Mech",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 743451289,
+          "name": "Ragdoll Havoc",
+          "deprecatedId": 11500383184
+        },
+        "displayName": "Combat Mech",
+        "displayDescription": "Pilot the giant combat mech from the military base! Twin miniguns, 8-missile salvos, jump jets and a ground slam.",
+        "displayIconImageAssetId": 99577985098884,
+        "created": "2026-12-14T08:07:10.154Z",
         "updated": "2026-12-15T20:50:54.336Z"
       },
       {
@@ -771,12 +750,12 @@
         "updated": "2026-12-15T20:50:54.336Z"
       },
       {
-        "id": 2121048935,
-        "productId": 3745554878,
-        "name": "Combat Mech",
+        "id": 2120917022,
+        "productId": 3745554846,
+        "name": "VIP",
         "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -785,10 +764,10 @@
           "name": "Ragdoll Havoc",
           "deprecatedId": 11500383184
         },
-        "displayName": "Combat Mech",
-        "displayDescription": "Pilot the giant combat mech from the military base! Twin miniguns, 8-missile salvos, jump jets and a ground slam.",
-        "displayIconImageAssetId": 99577985098884,
-        "created": "2026-12-14T08:07:10.154Z",
+        "displayName": "VIP",
+        "displayDescription": "Gold name, VIP chat tag and +50% cash.",
+        "displayIconImageAssetId": 131691034916532,
+        "created": "2026-12-14T08:07:06.939Z",
         "updated": "2026-12-15T20:50:54.336Z"
       },
       {
@@ -813,9 +792,51 @@
         "updated": "2026-12-15T20:50:54.336Z"
       },
       {
-        "id": 2120917022,
-        "productId": 3745554846,
-        "name": "VIP",
+        "id": 2120460926,
+        "productId": 3745554931,
+        "name": "Steamroller",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 743451289,
+          "name": "Ragdoll Havoc",
+          "deprecatedId": 11500383184
+        },
+        "displayName": "Steamroller",
+        "displayDescription": "Drive the steamroller from the construction site! Flatten ragdolls under the giant drum, crush cars flat and shake the ground with the vibrating roller.",
+        "displayIconImageAssetId": 131827397379753,
+        "created": "2026-12-14T08:07:15.516Z",
+        "updated": "2026-12-15T20:50:54.336Z"
+      },
+      {
+        "id": 2121445110,
+        "productId": 3745554968,
+        "name": "Infinite Throwables",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 743451289,
+          "name": "Ragdoll Havoc",
+          "deprecatedId": 11500383184
+        },
+        "displayName": "Infinite Throwables",
+        "displayDescription": "Every throwable without limits: grenades, molotovs, TNT, C4, smoke, flashbangs, EMPs and more. Never runs out, never needs buying again.",
+        "displayIconImageAssetId": 129267871981208,
+        "created": "2026-12-14T08:07:19.727Z",
+        "updated": "2026-12-15T20:50:54.336Z"
+      },
+      {
+        "id": 2120485046,
+        "productId": 3745554960,
+        "name": "Double Cash",
         "isForSale": true,
         "price": 149,
         "userBasePriceInRobux": 149,
@@ -827,10 +848,10 @@
           "name": "Ragdoll Havoc",
           "deprecatedId": 11500383184
         },
-        "displayName": "VIP",
-        "displayDescription": "Gold name, VIP chat tag and +50% cash.",
-        "displayIconImageAssetId": 131691034916532,
-        "created": "2026-12-14T08:07:06.939Z",
+        "displayName": "Double Cash",
+        "displayDescription": "Earn double cash from knockouts, robberies and events. Yours for good.",
+        "displayIconImageAssetId": 90774564321321,
+        "created": "2026-12-14T08:07:18.496Z",
         "updated": "2026-12-15T20:50:54.336Z"
       },
       {
@@ -852,27 +873,6 @@
         "displayDescription": "Every knockout counts twice.",
         "displayIconImageAssetId": 86305517157683,
         "created": "2026-12-14T08:07:02.792Z",
-        "updated": "2026-12-15T20:50:54.336Z"
-      },
-      {
-        "id": 2122002969,
-        "productId": 3745554787,
-        "name": "Flying Roadster",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 743451289,
-          "name": "Ragdoll Havoc",
-          "deprecatedId": 11500383184
-        },
-        "displayName": "Flying Roadster",
-        "displayDescription": "The flying electric Roadster. Space lifts it off the road and Shift boosts (A and L1 on controller, UP and BOOST on phones).",
-        "displayIconImageAssetId": 87445472386361,
-        "created": "2026-12-14T08:06:59.838Z",
         "updated": "2026-12-15T20:50:54.336Z"
       },
       {

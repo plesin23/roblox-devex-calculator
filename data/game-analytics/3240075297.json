@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 3240075297,
-  "checked_at": "2026-12-24T17:10:01Z",
+  "checked_at": "2026-12-24T18:02:34Z",
   "chart_entry": {
     "universe_id": 3240075297,
     "name": "Berry Avenue 🏠 RP",
-    "playing": 53136,
+    "playing": 54129,
     "root_place_id": 8481844229,
     "creator": "Amberry Games",
-    "visits": 9148084908,
+    "visits": 9148337146,
     "icon_url": "https://tr.rbxcdn.com/180DAY-836e77fee624c4e5cad799814166215d/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 37
+    "rank_change": 1,
+    "rank": 36
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 3240075297,
+    "rootPlaceId": 8481844229,
+    "name": "Berry Avenue 🏠 RP",
+    "description": "⭐ Welcome to Berry Avenue! A place to roleplay, hang out and explore!\n🍓 Choose from a wide selection of stylish houses, cool cars & roleplay items to enhance your experience!\n\n🏫 Become a student at the High School 🧑‍🏫\n🏪 Work at the grocery store 🥔\n🏦 Rob the bank or become a police officer 🚨\n🏥 Treat patients at the hospital 🚑\n& much more!\n\nGenres: Roleplay, Town & City",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 13658419,
+      "name": "Amberry Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "TownAndCity"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": true,
+    "copyingAllowed": false,
+    "playing": 54129,
+    "visits": 9148343122,
+    "maxPlayers": 31,
+    "created": "2022-01-07T23:54:58.843Z",
+    "updated": "2026-12-23T20:42:37.899Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "Town and City",
+    "genre_l1": "Roleplay & Avatar Sim",
+    "genre_l2": "Life",
+    "untranslated_genre_l1": "roleplay_and_avatar_sim",
+    "isAllGenre": false,
+    "isFavoritedByUser": false,
+    "favoritedCount": 3833074,
+    "canonicalUrlPath": "/games/8481844229/Berry-Avenue-RP",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 3240075297,
@@ -30,11 +70,11 @@
       "maxPlayers": 31,
       "created": "2022-01-07T23:54:58.843Z",
       "updated": "2026-12-23T20:42:37.899Z",
-      "playing": 53159,
-      "visits": 9148097086,
-      "favorites": 3832702,
-      "likes": 1184377,
-      "dislikes": 191907,
+      "playing": 54237,
+      "visits": 9148351230,
+      "favorites": 3833078,
+      "likes": 1184388,
+      "dislikes": 191910,
       "likeRatio": 86.1,
       "peak": 128044,
       "peakAt": 1796583600,
@@ -44,7 +84,7 @@
         "lowUsd": 79323,
         "highUsd": 211527,
         "monthlyRobux": 34790604,
-        "avgPlaying": 45076,
+        "avgPlaying": 44317,
         "basis": "Top Earning chart",
         "earningRank": 101,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        67966,
-        70224,
         72100,
         73427,
         74271,
@@ -110,11 +148,13 @@
         46996,
         49175,
         50766,
-        52625
+        52625,
+        53705,
+        54129
       ],
       "url": "https://www.roblox.com/games/8481844229",
-      "change1h": 7.1,
-      "change24h": -20.6,
+      "change1h": 3.1,
+      "change24h": -22.8,
       "updates": [
         {
           "ts": 1798058700,
@@ -331,6 +371,27 @@
       "updated": "2026-12-03T22:40:20.775Z"
     },
     {
+      "id": 2132724908,
+      "productId": 3750336242,
+      "name": "🏠 Connecticut Mansion",
+      "isForSale": true,
+      "price": 600,
+      "userBasePriceInRobux": 600,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 13658419,
+        "name": "Amberry Games",
+        "deprecatedId": 3212542823
+      },
+      "displayName": "🏠 Connecticut Mansion",
+      "displayDescription": "Classic white country mansion on a private gated estate. Comes with a swimming pool and pool house, tennis court, golf green, home gym, theater room and a three-car garage.",
+      "displayIconImageAssetId": 116984440520437,
+      "created": "2026-12-23T01:55:30.137Z",
+      "updated": "2026-12-23T21:43:56.052Z"
+    },
+    {
       "id": 106019892,
       "productId": 1339768367,
       "name": "🚗 Classic Cars Pack!",
@@ -371,27 +432,6 @@
       "displayIconImageAssetId": 9670191222,
       "created": "2022-05-19T16:48:07.123Z",
       "updated": "2026-12-03T22:40:20.775Z"
-    },
-    {
-      "id": 2132724908,
-      "productId": 3750336242,
-      "name": "🏠 Connecticut Mansion",
-      "isForSale": true,
-      "price": 600,
-      "userBasePriceInRobux": 600,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 13658419,
-        "name": "Amberry Games",
-        "deprecatedId": 3212542823
-      },
-      "displayName": "🏠 Connecticut Mansion",
-      "displayDescription": "Classic white country mansion on a private gated estate. Comes with a swimming pool and pool house, tennis court, golf green, home gym, theater room and a three-car garage.",
-      "displayIconImageAssetId": 116984440520437,
-      "created": "2026-12-23T01:55:30.137Z",
-      "updated": "2026-12-23T21:43:56.052Z"
     },
     {
       "id": 716062592,
@@ -608,6 +648,27 @@
         "updated": "2026-12-03T22:40:20.775Z"
       },
       {
+        "id": 2132724908,
+        "productId": 3750336242,
+        "name": "🏠 Connecticut Mansion",
+        "isForSale": true,
+        "price": 600,
+        "userBasePriceInRobux": 600,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 13658419,
+          "name": "Amberry Games",
+          "deprecatedId": 3212542823
+        },
+        "displayName": "🏠 Connecticut Mansion",
+        "displayDescription": "Classic white country mansion on a private gated estate. Comes with a swimming pool and pool house, tennis court, golf green, home gym, theater room and a three-car garage.",
+        "displayIconImageAssetId": 116984440520437,
+        "created": "2026-12-23T01:55:30.137Z",
+        "updated": "2026-12-23T21:43:56.052Z"
+      },
+      {
         "id": 106019892,
         "productId": 1339768367,
         "name": "🚗 Classic Cars Pack!",
@@ -648,27 +709,6 @@
         "displayIconImageAssetId": 9670191222,
         "created": "2022-05-19T16:48:07.123Z",
         "updated": "2026-12-03T22:40:20.775Z"
-      },
-      {
-        "id": 2132724908,
-        "productId": 3750336242,
-        "name": "🏠 Connecticut Mansion",
-        "isForSale": true,
-        "price": 600,
-        "userBasePriceInRobux": 600,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 13658419,
-          "name": "Amberry Games",
-          "deprecatedId": 3212542823
-        },
-        "displayName": "🏠 Connecticut Mansion",
-        "displayDescription": "Classic white country mansion on a private gated estate. Comes with a swimming pool and pool house, tennis court, golf green, home gym, theater room and a three-car garage.",
-        "displayIconImageAssetId": 116984440520437,
-        "created": "2026-12-23T01:55:30.137Z",
-        "updated": "2026-12-23T21:43:56.052Z"
       },
       {
         "id": 716062592,

@@ -1,194 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 7264587281,
-  "checked_at": "2026-12-24T17:13:25Z",
+  "checked_at": "2026-12-24T18:07:31Z",
   "chart_entry": {
     "universe_id": 7264587281,
     "name": "[GIFTSPLOSION] SNIPER DUELS",
-    "playing": 3639,
+    "playing": 3788,
     "root_place_id": 109397169461300,
-    "creator": "",
-    "visits": null,
+    "creator": "LOCKED IN NETWORK",
+    "visits": 457477204,
     "icon_url": "https://tr.rbxcdn.com/180DAY-80a695db55e98351bc05500b0159f406/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 71
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 7264587281,
-      "placeId": 109397169461300,
-      "name": "[GIFTSPLOSION] SNIPER DUELS",
-      "creator": {
-        "id": 35519398,
-        "name": "LOCKED IN NETWORK",
-        "type": "Group",
-        "verified": true
-      },
-      "genre": "Shooter",
-      "icon": "https://tr.rbxcdn.com/180DAY-80a695db55e98351bc05500b0159f406/150/150/Image/Png/noFilter",
-      "maxPlayers": 50,
-      "created": "2025-02-19T03:55:10.407Z",
-      "updated": "2026-12-22T19:25:42.532Z",
-      "playing": 3744,
-      "visits": 457448762,
-      "favorites": 2092083,
-      "likes": 137863,
-      "dislikes": 42542,
-      "likeRatio": 76.4,
-      "peak": 8929,
-      "peakAt": 1797606000,
-      "trackedSince": 1795509439,
-      "estRevenue": {
-        "monthlyUsd": 149858,
-        "lowUsd": 89915,
-        "highUsd": 239774,
-        "monthlyRobux": 39436439,
-        "avgPlaying": 3887,
-        "basis": "Top Earning chart",
-        "earningRank": 90,
-        "tiers": {
-          "low": {
-            "usd": 89915,
-            "robux": 23661864
-          },
-          "typical": {
-            "usd": 149858,
-            "robux": 39436439
-          },
-          "high": {
-            "usd": 239774,
-            "robux": 63098303
-          }
-        }
-      },
-      "spark": [
-        4596,
-        4706,
-        4870,
-        4759,
-        4711,
-        4909,
-        5060,
-        4834,
-        4552,
-        4471,
-        4435,
-        4230,
-        4316,
-        4331,
-        4230,
-        4191,
-        4152,
-        4212,
-        4367,
-        4247,
-        4202,
-        4273,
-        4089,
-        3928,
-        4065,
-        3900,
-        3692,
-        3481,
-        3456,
-        3124,
-        2992,
-        2851,
-        2804,
-        2815,
-        2916,
-        2928,
-        2918,
-        2961,
-        3140,
-        3255,
-        3459,
-        3567,
-        3546,
-        3453,
-        3518,
-        3703,
-        3689,
-        3620
-      ],
-      "url": "https://www.roblox.com/games/109397169461300",
-      "change1h": 0.4,
-      "change24h": -16.2,
-      "updates": [
-        {
-          "ts": 1797967800,
-          "playing": 4737,
-          "before": 4762,
-          "after": 4939,
-          "pct": 3.7
-        },
-        {
-          "ts": 1797840000,
-          "playing": 3562,
-          "before": 4178,
-          "after": 3649,
-          "pct": -12.7
-        },
-        {
-          "ts": 1797804000,
-          "playing": 5386,
-          "before": 5554,
-          "after": 5131,
-          "pct": -7.6
-        },
-        {
-          "ts": 1797759000,
-          "playing": 4381,
-          "before": 4599,
-          "after": 4329,
-          "pct": -5.9
-        },
-        {
-          "ts": 1797670800,
-          "playing": 5326,
-          "before": 5915,
-          "after": 5574,
-          "pct": -5.8
-        },
-        {
-          "ts": 1797651900,
-          "playing": 6692,
-          "before": 7220,
-          "after": 6602,
-          "pct": -8.6
-        },
-        {
-          "ts": 1797571800,
-          "playing": 7303,
-          "before": 7913,
-          "after": 6606,
-          "pct": -16.5
-        },
-        {
-          "ts": 1797553800,
-          "playing": 8212,
-          "before": 7995,
-          "after": 8378,
-          "pct": 4.8
-        },
-        {
-          "ts": 1797530400,
-          "playing": 2737,
-          "before": 2336,
-          "after": 6389,
-          "pct": 173.5
-        },
-        {
-          "ts": 1797476400,
-          "playing": 2989,
-          "before": 2910,
-          "after": 2432,
-          "pct": -16.4
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 1788920091,
@@ -233,7 +59,9 @@
       "updated": "2026-08-08T14:36:03.41Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: The read operation timed out"
+  ],
   "passes_response": {
     "gamePasses": [
       {
