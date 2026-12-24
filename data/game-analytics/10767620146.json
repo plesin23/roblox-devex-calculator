@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10767620146,
-  "checked_at": "2026-12-24T16:12:15Z",
+  "checked_at": "2026-12-24T17:12:20Z",
   "chart_entry": {
     "universe_id": 10767620146,
     "name": "Is It Haunted? [🎄XMAS]",
-    "playing": 6426,
+    "playing": 6491,
     "root_place_id": 79335708588566,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 1,
       "created": "2026-09-22T16:20:13.529Z",
       "updated": "2026-12-23T16:49:22.727Z",
-      "playing": 6368,
-      "visits": 3287268,
-      "favorites": 125942,
-      "likes": 8653,
-      "dislikes": 3583,
+      "playing": 6479,
+      "visits": 3312733,
+      "favorites": 126721,
+      "likes": 8700,
+      "dislikes": 3604,
       "likeRatio": 70.7,
       "peak": 12785,
       "peakAt": 1797885000,
@@ -44,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 6336,
+        "avgPlaying": 6216,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        8949,
-        9172,
         9567,
         9516,
         9662,
@@ -112,11 +110,13 @@
         6318,
         6286,
         6448,
-        6483
+        6483,
+        6377,
+        6552
       ],
       "url": "https://www.roblox.com/games/79335708588566",
-      "change1h": 0.5,
-      "change24h": -28,
+      "change1h": 1.7,
+      "change24h": -31.4,
       "updates": [
         {
           "ts": 1798041600,
@@ -170,8 +170,96 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 500: Internal Server Error"
-  ]
+  "passes": [
+    {
+      "id": 2053956603,
+      "productId": 3722554696,
+      "name": "Premium furniture",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 13088109,
+        "name": "Clooter Studios",
+        "deprecatedId": 3102247980
+      },
+      "displayName": "Premium furniture",
+      "displayDescription": "",
+      "displayIconImageAssetId": 115711407021674,
+      "created": "2026-10-26T14:23:31.53Z",
+      "updated": "2026-11-22T17:26:19.126Z"
+    },
+    {
+      "id": 2129017463,
+      "productId": 3748967726,
+      "name": "x2 Paycheck",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 13088109,
+        "name": "Clooter Studios",
+        "deprecatedId": 3102247980
+      },
+      "displayName": "x2 Paycheck",
+      "displayDescription": "Double every client paycheck forever. Works with Reduce Tax.",
+      "displayIconImageAssetId": 79014616393422,
+      "created": "2026-12-20T19:57:12.522Z",
+      "updated": "2026-12-20T20:26:17.935Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2053956603,
+        "productId": 3722554696,
+        "name": "Premium furniture",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 13088109,
+          "name": "Clooter Studios",
+          "deprecatedId": 3102247980
+        },
+        "displayName": "Premium furniture",
+        "displayDescription": "",
+        "displayIconImageAssetId": 115711407021674,
+        "created": "2026-10-26T14:23:31.53Z",
+        "updated": "2026-11-22T17:26:19.126Z"
+      },
+      {
+        "id": 2129017463,
+        "productId": 3748967726,
+        "name": "x2 Paycheck",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 13088109,
+          "name": "Clooter Studios",
+          "deprecatedId": 3102247980
+        },
+        "displayName": "x2 Paycheck",
+        "displayDescription": "Double every client paycheck forever. Works with Reduce Tax.",
+        "displayIconImageAssetId": 79014616393422,
+        "created": "2026-12-20T19:57:12.522Z",
+        "updated": "2026-12-20T20:26:17.935Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }

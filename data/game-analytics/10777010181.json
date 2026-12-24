@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777010181,
-  "checked_at": "2026-12-24T16:12:42Z",
+  "checked_at": "2026-12-24T17:12:47Z",
   "chart_entry": {
     "universe_id": 10777010181,
     "name": " VARO PVP ⚔️",
-    "playing": 9123,
+    "playing": 9907,
     "root_place_id": 112778548846400,
     "creator": "",
     "visits": null,
@@ -29,22 +29,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-84ba2697c7533579ae06f847df66aa8b/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-15T22:41:55.231Z",
-      "updated": "2026-12-22T20:27:52.446Z",
-      "playing": 9281,
-      "visits": 8486937,
-      "favorites": 20855,
-      "likes": 3049,
-      "dislikes": 1016,
-      "likeRatio": 75,
-      "peak": 9372,
-      "peakAt": 1797950700,
+      "updated": "2026-12-24T16:52:51.876Z",
+      "playing": 9846,
+      "visits": 8548594,
+      "favorites": 20949,
+      "likes": 3066,
+      "dislikes": 1026,
+      "likeRatio": 74.9,
+      "peak": 9889,
+      "peakAt": 1798131600,
       "trackedSince": 1796583767,
       "estRevenue": {
         "monthlyUsd": 24456,
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 6307,
+        "avgPlaying": 6354,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        8802,
-        8211,
         8206,
         7678,
         7531,
@@ -112,12 +110,21 @@
         8757,
         9107,
         9091,
-        9134
+        9134,
+        9240,
+        9889
       ],
       "url": "https://www.roblox.com/games/112778548846400",
-      "change1h": 3.2,
-      "change24h": 5.8,
+      "change1h": 6.1,
+      "change24h": 19.1,
       "updates": [
+        {
+          "ts": 1798131600,
+          "playing": 9889,
+          "before": 9074,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797960600,
           "playing": 8211,
@@ -180,13 +187,6 @@
           "before": 2769,
           "after": 2890,
           "pct": 4.4
-        },
-        {
-          "ts": 1797550200,
-          "playing": 2777,
-          "before": 2930,
-          "after": 2787,
-          "pct": -4.9
         }
       ]
     }
