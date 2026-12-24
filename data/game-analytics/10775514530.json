@@ -1,59 +1,19 @@
 {
   "schema_version": 1,
   "universe_id": 10775514530,
-  "checked_at": "2026-12-24T20:03:17Z",
+  "checked_at": "2026-12-24T21:04:03Z",
   "chart_entry": {
     "universe_id": 10775514530,
     "name": "Chess Battle",
-    "playing": 10670,
+    "playing": 10563,
     "root_place_id": 99228700827400,
-    "creator": "Forced En Passant",
-    "visits": 18769201,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-54b96b6fe39b8cd3fd9630f771a96f8b/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 36
   },
-  "robloxGame": {
-    "id": 10775514530,
-    "rootPlaceId": 99228700827400,
-    "name": "Chess Battle",
-    "description": "Play rated chess games, challenge bots, solve puzzles, and sharpen your skills.\n\n⚔️ Compete against real players in rated online matches\n🤖 Challenge bots from beginner to master\n🧩 Solve chess puzzles and improve your tactics\n📊 Review your games and explore positions with the analysis board\n📖 Discover openings as you play\n🥇 Rank up from Bronze to Grand Master and climb the leaderboards\n\n👶 New to chess? Start with a beginner bot and build your skills one move at a time!\n\n👍 Like and ⭐ Favourite for future updates!\n\n⚠️ WARNING: Cheaters will be permanently banned with no second chances, our anticheat & moderators will catch you.\n",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 446201216,
-      "name": "Forced En Passant",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 10647,
-    "visits": 18769276,
-    "maxPlayers": 50,
-    "created": "2026-11-09T10:33:42.47Z",
-    "updated": "2026-12-24T16:06:14.582Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Strategy",
-    "genre_l2": "Board & Card Games",
-    "untranslated_genre_l1": "strategy",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 30690,
-    "canonicalUrlPath": "/games/99228700827400/Chess-Battle",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10775514530,
@@ -69,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-54b96b6fe39b8cd3fd9630f771a96f8b/150/150/Image/Png/noFilter",
       "maxPlayers": 50,
       "created": "2026-11-09T10:33:42.47Z",
-      "updated": "2026-12-24T16:06:14.582Z",
-      "playing": 10672,
-      "visits": 18774693,
-      "favorites": 30699,
-      "likes": 16500,
-      "dislikes": 2223,
+      "updated": "2026-12-24T20:39:46.37Z",
+      "playing": 10542,
+      "visits": 18857456,
+      "favorites": 30792,
+      "likes": 16555,
+      "dislikes": 2230,
       "likeRatio": 88.1,
       "peak": 12355,
       "peakAt": 1798051500,
@@ -84,7 +44,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 9363,
+        "avgPlaying": 9312,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +65,6 @@
         }
       },
       "spark": [
-        11590,
-        11505,
         11006,
         10431,
         9885,
@@ -152,12 +110,21 @@
         10932,
         11208,
         10925,
-        10670
+        10670,
+        10275,
+        10522
       ],
       "url": "https://www.roblox.com/games/99228700827400",
-      "change1h": -4.8,
-      "change24h": -11.3,
+      "change1h": -1.2,
+      "change24h": -8.4,
       "updates": [
+        {
+          "ts": 1798145100,
+          "playing": 10214,
+          "before": 10856,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798127100,
           "playing": 11080,
@@ -220,13 +187,6 @@
           "before": 5748,
           "after": 5427,
           "pct": -5.6
-        },
-        {
-          "ts": 1797453900,
-          "playing": 4968,
-          "before": 5487,
-          "after": 4461,
-          "pct": -18.7
         }
       ]
     }
