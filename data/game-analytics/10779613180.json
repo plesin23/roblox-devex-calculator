@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10779613180,
-  "checked_at": "2026-12-24T22:01:01Z",
+  "checked_at": "2026-12-24T23:04:24Z",
   "chart_entry": {
     "universe_id": 10779613180,
     "name": "[❄️] Jazz Band Simulator",
-    "playing": 10828,
+    "playing": 10112,
     "root_place_id": 115705328300641,
     "creator": "",
     "visits": null,
@@ -29,42 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-2d70f365d7b221e28d14a9734696a323/150/150/Image/Png/noFilter",
       "maxPlayers": 21,
       "created": "2026-11-28T18:45:13.506Z",
-      "updated": "2026-12-24T00:46:52.492Z",
-      "playing": 10837,
-      "visits": 8956017,
-      "favorites": 163476,
-      "likes": 24924,
+      "updated": "2026-12-24T22:00:59.479Z",
+      "playing": 9855,
+      "visits": 9017680,
+      "favorites": 163944,
+      "likes": 25018,
       "dislikes": 2001,
       "likeRatio": 92.6,
       "peak": 14437,
       "peakAt": 1798085901,
       "trackedSince": 1796616000,
       "estRevenue": {
-        "monthlyUsd": 69288,
-        "lowUsd": 41573,
-        "highUsd": 110861,
-        "monthlyRobux": 18233707,
-        "avgPlaying": 9461,
+        "monthlyUsd": 68879,
+        "lowUsd": 41327,
+        "highUsd": 110206,
+        "monthlyRobux": 18126015,
+        "avgPlaying": 9419,
         "basis": "Top Earning chart",
-        "earningRank": 183,
+        "earningRank": 184,
         "tiers": {
           "low": {
-            "usd": 41573,
-            "robux": 10940224
+            "usd": 41327,
+            "robux": 10875609
           },
           "typical": {
-            "usd": 69288,
-            "robux": 18233707
+            "usd": 68879,
+            "robux": 18126015
           },
           "high": {
-            "usd": 110861,
-            "robux": 29173931
+            "usd": 110206,
+            "robux": 29001624
           }
         }
       },
       "spark": [
-        11632,
-        11377,
         11252,
         11424,
         11884,
@@ -110,12 +108,21 @@
         10987,
         11020,
         11015,
-        10837
+        10837,
+        10556,
+        10075
       ],
       "url": "https://www.roblox.com/games/115705328300641",
-      "change1h": -1.7,
-      "change24h": -7.5,
+      "change1h": -9.1,
+      "change24h": -13.4,
       "updates": [
+        {
+          "ts": 1798150500,
+          "playing": 10525,
+          "before": 10948,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798074000,
           "playing": 11932,
@@ -178,13 +185,6 @@
           "before": 1469,
           "after": 1986,
           "pct": 35.2
-        },
-        {
-          "ts": 1796741100,
-          "playing": 1043,
-          "before": 955,
-          "after": 1095,
-          "pct": 14.6
         }
       ]
     }
