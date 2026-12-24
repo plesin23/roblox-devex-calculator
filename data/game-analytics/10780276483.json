@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10780276483,
-  "checked_at": "2026-12-24T18:02:49Z",
+  "checked_at": "2026-12-24T19:15:30Z",
   "chart_entry": {
     "universe_id": 10780276483,
     "name": "Mouse Hide & Seek",
-    "playing": 46283,
+    "playing": 40936,
     "root_place_id": 94916318916766,
     "creator": "KGGames x Cat & Mouse",
-    "visits": 17838985,
+    "visits": 18131425,
     "icon_url": "https://tr.rbxcdn.com/180DAY-df3f98e168c5fc317367fb70caf90320/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 48
+    "rank_change": -3,
+    "rank": 51
   },
   "robloxGame": {
     "id": 10780276483,
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 46283,
-    "visits": 17839481,
+    "playing": 41028,
+    "visits": 18131425,
     "maxPlayers": 12,
     "created": "2026-12-01T21:39:29.484Z",
     "updated": "2026-12-24T14:36:30.201Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "party_and_casual",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 1345585,
+    "favoritedCount": 1362660,
     "canonicalUrlPath": "/games/94916318916766/Mouse-Hide-Seek",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,12 +70,12 @@
       "maxPlayers": 12,
       "created": "2026-12-01T21:39:29.484Z",
       "updated": "2026-12-24T14:36:30.201Z",
-      "playing": 45809,
-      "visits": 17846639,
-      "favorites": 1346086,
-      "likes": 6430,
-      "dislikes": 1072,
-      "likeRatio": 85.7,
+      "playing": 42580,
+      "visits": 18078303,
+      "favorites": 1359682,
+      "likes": 6503,
+      "dislikes": 1095,
+      "likeRatio": 85.6,
       "peak": 59812,
       "peakAt": 1798050600,
       "trackedSince": 1797721200,
@@ -84,7 +84,7 @@
         "lowUsd": 18788,
         "highUsd": 50100,
         "monthlyRobux": 8240139,
-        "avgPlaying": 36347,
+        "avgPlaying": 35577,
         "basis": "Top Earning chart",
         "earningRank": 380,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        59812,
-        58521,
         55532,
         52444,
         47474,
@@ -150,11 +148,13 @@
         45756,
         46159,
         45979,
-        46379
+        46379,
+        45207,
+        42580
       ],
       "url": "https://www.roblox.com/games/94916318916766",
-      "change1h": -0.8,
-      "change24h": -22.5,
+      "change1h": -5.4,
+      "change24h": -25.5,
       "updates": [
         {
           "ts": 1798123500,
@@ -315,27 +315,6 @@
       "updated": "2026-12-10T15:08:34.054Z"
     },
     {
-      "id": 2118438933,
-      "productId": 3742524264,
-      "name": "Rocket Kicks",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 602214825,
-        "name": "KGGames x Cat & Mouse",
-        "deprecatedId": 12161579268
-      },
-      "displayName": "Rocket Kicks",
-      "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. A big rocket booster and twin heel rockets. Flies 6.6 s. Fly speed 81.",
-      "displayIconImageAssetId": 101928034502362,
-      "created": "2026-12-10T15:02:09.628Z",
-      "updated": "2026-12-10T20:29:44.282Z"
-    },
-    {
       "id": 2117508956,
       "productId": 3742524690,
       "name": "Kitty Slippers",
@@ -357,6 +336,27 @@
       "updated": "2026-12-10T20:30:28.236Z"
     },
     {
+      "id": 2118438933,
+      "productId": 3742524264,
+      "name": "Rocket Kicks",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 602214825,
+        "name": "KGGames x Cat & Mouse",
+        "deprecatedId": 12161579268
+      },
+      "displayName": "Rocket Kicks",
+      "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. A big rocket booster and twin heel rockets. Flies 6.6 s. Fly speed 81.",
+      "displayIconImageAssetId": 101928034502362,
+      "created": "2026-12-10T15:02:09.628Z",
+      "updated": "2026-12-10T20:29:44.282Z"
+    },
+    {
       "id": 2118162958,
       "productId": 3742525502,
       "name": "VIP Royal Crown",
@@ -376,27 +376,6 @@
       "displayIconImageAssetId": 77131009986612,
       "created": "2026-12-10T15:04:40.232Z",
       "updated": "2026-12-10T15:09:11.027Z"
-    },
-    {
-      "id": 2117628971,
-      "productId": 3742524646,
-      "name": "Frost Kicks",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 602214825,
-        "name": "KGGames x Cat & Mouse",
-        "deprecatedId": 12161579268
-      },
-      "displayName": "Frost Kicks",
-      "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. Frozen in ice blocks, covered in ice spikes. Flies 7.8 s. Fly speed 89.",
-      "displayIconImageAssetId": 131129959155761,
-      "created": "2026-12-10T15:02:51.38Z",
-      "updated": "2026-12-10T20:30:05.49Z"
     },
     {
       "id": 2116579023,
@@ -439,6 +418,27 @@
       "displayIconImageAssetId": 132678222570895,
       "created": "2026-12-10T15:02:02.703Z",
       "updated": "2026-12-10T20:29:19.137Z"
+    },
+    {
+      "id": 2117628971,
+      "productId": 3742524646,
+      "name": "Frost Kicks",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 602214825,
+        "name": "KGGames x Cat & Mouse",
+        "deprecatedId": 12161579268
+      },
+      "displayName": "Frost Kicks",
+      "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. Frozen in ice blocks, covered in ice spikes. Flies 7.8 s. Fly speed 89.",
+      "displayIconImageAssetId": 131129959155761,
+      "created": "2026-12-10T15:02:51.38Z",
+      "updated": "2026-12-10T20:30:05.49Z"
     },
     {
       "id": 2117797001,
@@ -630,27 +630,6 @@
       "updated": "2026-12-10T15:09:02.748Z"
     },
     {
-      "id": 2117274974,
-      "productId": 3742522033,
-      "name": "Blue Runners",
-      "isForSale": true,
-      "price": 9,
-      "userBasePriceInRobux": 9,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 602214825,
-        "name": "KGGames x Cat & Mouse",
-        "deprecatedId": 12161579268
-      },
-      "displayName": "Blue Runners",
-      "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. Blue canvas high-tops with a paw. Flies 2.5 s. Fly speed 55.",
-      "displayIconImageAssetId": 99049980124953,
-      "created": "2026-12-10T14:58:09.366Z",
-      "updated": "2026-12-10T20:27:47.574Z"
-    },
-    {
       "id": 2117448934,
       "productId": 3742525319,
       "name": "Cool Shades",
@@ -691,6 +670,27 @@
       "displayIconImageAssetId": 134277761759089,
       "created": "2026-12-10T15:04:26.278Z",
       "updated": "2026-12-10T15:08:54.058Z"
+    },
+    {
+      "id": 2117274974,
+      "productId": 3742522033,
+      "name": "Blue Runners",
+      "isForSale": true,
+      "price": 9,
+      "userBasePriceInRobux": 9,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 602214825,
+        "name": "KGGames x Cat & Mouse",
+        "deprecatedId": 12161579268
+      },
+      "displayName": "Blue Runners",
+      "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. Blue canvas high-tops with a paw. Flies 2.5 s. Fly speed 55.",
+      "displayIconImageAssetId": 99049980124953,
+      "created": "2026-12-10T14:58:09.366Z",
+      "updated": "2026-12-10T20:27:47.574Z"
     },
     {
       "id": 2132902806,
@@ -823,27 +823,6 @@
         "updated": "2026-12-10T15:08:34.054Z"
       },
       {
-        "id": 2118438933,
-        "productId": 3742524264,
-        "name": "Rocket Kicks",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 602214825,
-          "name": "KGGames x Cat & Mouse",
-          "deprecatedId": 12161579268
-        },
-        "displayName": "Rocket Kicks",
-        "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. A big rocket booster and twin heel rockets. Flies 6.6 s. Fly speed 81.",
-        "displayIconImageAssetId": 101928034502362,
-        "created": "2026-12-10T15:02:09.628Z",
-        "updated": "2026-12-10T20:29:44.282Z"
-      },
-      {
         "id": 2117508956,
         "productId": 3742524690,
         "name": "Kitty Slippers",
@@ -865,6 +844,27 @@
         "updated": "2026-12-10T20:30:28.236Z"
       },
       {
+        "id": 2118438933,
+        "productId": 3742524264,
+        "name": "Rocket Kicks",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 602214825,
+          "name": "KGGames x Cat & Mouse",
+          "deprecatedId": 12161579268
+        },
+        "displayName": "Rocket Kicks",
+        "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. A big rocket booster and twin heel rockets. Flies 6.6 s. Fly speed 81.",
+        "displayIconImageAssetId": 101928034502362,
+        "created": "2026-12-10T15:02:09.628Z",
+        "updated": "2026-12-10T20:29:44.282Z"
+      },
+      {
         "id": 2118162958,
         "productId": 3742525502,
         "name": "VIP Royal Crown",
@@ -884,27 +884,6 @@
         "displayIconImageAssetId": 77131009986612,
         "created": "2026-12-10T15:04:40.232Z",
         "updated": "2026-12-10T15:09:11.027Z"
-      },
-      {
-        "id": 2117628971,
-        "productId": 3742524646,
-        "name": "Frost Kicks",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 602214825,
-          "name": "KGGames x Cat & Mouse",
-          "deprecatedId": 12161579268
-        },
-        "displayName": "Frost Kicks",
-        "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. Frozen in ice blocks, covered in ice spikes. Flies 7.8 s. Fly speed 89.",
-        "displayIconImageAssetId": 131129959155761,
-        "created": "2026-12-10T15:02:51.38Z",
-        "updated": "2026-12-10T20:30:05.49Z"
       },
       {
         "id": 2116579023,
@@ -947,6 +926,27 @@
         "displayIconImageAssetId": 132678222570895,
         "created": "2026-12-10T15:02:02.703Z",
         "updated": "2026-12-10T20:29:19.137Z"
+      },
+      {
+        "id": 2117628971,
+        "productId": 3742524646,
+        "name": "Frost Kicks",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 602214825,
+          "name": "KGGames x Cat & Mouse",
+          "deprecatedId": 12161579268
+        },
+        "displayName": "Frost Kicks",
+        "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. Frozen in ice blocks, covered in ice spikes. Flies 7.8 s. Fly speed 89.",
+        "displayIconImageAssetId": 131129959155761,
+        "created": "2026-12-10T15:02:51.38Z",
+        "updated": "2026-12-10T20:30:05.49Z"
       },
       {
         "id": 2117797001,
@@ -1138,27 +1138,6 @@
         "updated": "2026-12-10T15:09:02.748Z"
       },
       {
-        "id": 2117274974,
-        "productId": 3742522033,
-        "name": "Blue Runners",
-        "isForSale": true,
-        "price": 9,
-        "userBasePriceInRobux": 9,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 602214825,
-          "name": "KGGames x Cat & Mouse",
-          "deprecatedId": 12161579268
-        },
-        "displayName": "Blue Runners",
-        "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. Blue canvas high-tops with a paw. Flies 2.5 s. Fly speed 55.",
-        "displayIconImageAssetId": 99049980124953,
-        "created": "2026-12-10T14:58:09.366Z",
-        "updated": "2026-12-10T20:27:47.574Z"
-      },
-      {
         "id": 2117448934,
         "productId": 3742525319,
         "name": "Cool Shades",
@@ -1199,6 +1178,27 @@
         "displayIconImageAssetId": 134277761759089,
         "created": "2026-12-10T15:04:26.278Z",
         "updated": "2026-12-10T15:08:54.058Z"
+      },
+      {
+        "id": 2117274974,
+        "productId": 3742522033,
+        "name": "Blue Runners",
+        "isForSale": true,
+        "price": 9,
+        "userBasePriceInRobux": 9,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 602214825,
+          "name": "KGGames x Cat & Mouse",
+          "deprecatedId": 12161579268
+        },
+        "displayName": "Blue Runners",
+        "displayDescription": "Flying mouse sneakers: fly longer and faster than with the free pair. Blue canvas high-tops with a paw. Flies 2.5 s. Fly speed 55.",
+        "displayIconImageAssetId": 99049980124953,
+        "created": "2026-12-10T14:58:09.366Z",
+        "updated": "2026-12-10T20:27:47.574Z"
       },
       {
         "id": 2132902806,

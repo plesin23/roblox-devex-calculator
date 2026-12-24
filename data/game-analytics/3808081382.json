@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 3808081382,
-  "checked_at": "2026-12-24T18:01:58Z",
+  "checked_at": "2026-12-24T19:14:41Z",
   "chart_entry": {
     "universe_id": 3808081382,
     "name": "The Strongest Battlegrounds",
-    "playing": 107638,
+    "playing": 104289,
     "root_place_id": 10449761463,
     "creator": "Yielding Arts",
-    "visits": 19916104371,
+    "visits": 19916793934,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7b7874f4274e0a0ea39a3957c419d7ff/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 5
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 107638,
-    "visits": 19916104371,
+    "playing": 104289,
+    "visits": 19916793934,
     "maxPlayers": 15,
     "created": "2022-08-02T09:26:24.09Z",
-    "updated": "2026-12-24T07:15:26.968Z",
+    "updated": "2026-12-24T18:23:53.077Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR6",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "action",
     "isAllGenre": false,
     "isFavoritedByUser": false,
-    "favoritedCount": 7953496,
+    "favoritedCount": 7953742,
     "canonicalUrlPath": "/games/10449761463/The-Strongest-Battlegrounds",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-7b7874f4274e0a0ea39a3957c419d7ff/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2022-08-02T09:26:24.09Z",
-      "updated": "2026-12-24T07:15:26.968Z",
-      "playing": 107778,
-      "visits": 19916098964,
-      "favorites": 7953491,
-      "likes": 5428500,
-      "dislikes": 1055664,
+      "updated": "2026-12-24T18:23:53.077Z",
+      "playing": 104289,
+      "visits": 19916799621,
+      "favorites": 7953743,
+      "likes": 5428695,
+      "dislikes": 1055693,
       "likeRatio": 83.7,
       "peak": 163025,
       "peakAt": 1797886967,
@@ -84,7 +84,7 @@
         "lowUsd": 346751,
         "highUsd": 924670,
         "monthlyRobux": 152083912,
-        "avgPlaying": 100457,
+        "avgPlaying": 100065,
         "basis": "Top Earning chart",
         "earningRank": 26,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        118309,
-        117268,
         115509,
         112659,
         109370,
@@ -150,12 +148,21 @@
         108279,
         106917,
         107134,
-        107778
+        107778,
+        107107,
+        106014
       ],
       "url": "https://www.roblox.com/games/10449761463",
-      "change1h": 0.8,
-      "change24h": -9.1,
+      "change1h": -3,
+      "change24h": -10.1,
       "updates": [
+        {
+          "ts": 1798137000,
+          "playing": 107107,
+          "before": 107072,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798097400,
           "playing": 82980,
@@ -218,13 +225,6 @@
           "before": 57245,
           "after": 54316,
           "pct": -5.1
-        },
-        {
-          "ts": 1797826500,
-          "playing": 66906,
-          "before": 69615,
-          "after": 59458,
-          "pct": -14.6
         }
       ]
     }
@@ -315,27 +315,6 @@
       "updated": "2026-08-06T15:20:46.403Z"
     },
     {
-      "id": 229966673,
-      "productId": 1609890076,
-      "name": "Extra Emote Slots",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 12013007,
-        "name": "Yielding Arts",
-        "deprecatedId": 2836717944
-      },
-      "displayName": "Extra Emote Slots",
-      "displayDescription": "This will give you eight emote slots instead of the default four.",
-      "displayIconImageAssetId": 14404603033,
-      "created": "2023-08-11T13:42:13.947Z",
-      "updated": "2026-08-06T09:45:37.695Z"
-    },
-    {
       "id": 810906533,
       "productId": 1827352810,
       "name": "Awakening Outfit",
@@ -355,6 +334,27 @@
       "displayIconImageAssetId": 17467621378,
       "created": "2024-05-12T06:23:20.69Z",
       "updated": "2026-08-07T06:40:14.878Z"
+    },
+    {
+      "id": 229966673,
+      "productId": 1609890076,
+      "name": "Extra Emote Slots",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 12013007,
+        "name": "Yielding Arts",
+        "deprecatedId": 2836717944
+      },
+      "displayName": "Extra Emote Slots",
+      "displayDescription": "This will give you eight emote slots instead of the default four.",
+      "displayIconImageAssetId": 14404603033,
+      "created": "2023-08-11T13:42:13.947Z",
+      "updated": "2026-08-06T09:45:37.695Z"
     },
     {
       "id": 793925178,
@@ -487,27 +487,6 @@
         "updated": "2026-08-06T15:20:46.403Z"
       },
       {
-        "id": 229966673,
-        "productId": 1609890076,
-        "name": "Extra Emote Slots",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 12013007,
-          "name": "Yielding Arts",
-          "deprecatedId": 2836717944
-        },
-        "displayName": "Extra Emote Slots",
-        "displayDescription": "This will give you eight emote slots instead of the default four.",
-        "displayIconImageAssetId": 14404603033,
-        "created": "2023-08-11T13:42:13.947Z",
-        "updated": "2026-08-06T09:45:37.695Z"
-      },
-      {
         "id": 810906533,
         "productId": 1827352810,
         "name": "Awakening Outfit",
@@ -527,6 +506,27 @@
         "displayIconImageAssetId": 17467621378,
         "created": "2024-05-12T06:23:20.69Z",
         "updated": "2026-08-07T06:40:14.878Z"
+      },
+      {
+        "id": 229966673,
+        "productId": 1609890076,
+        "name": "Extra Emote Slots",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 12013007,
+          "name": "Yielding Arts",
+          "deprecatedId": 2836717944
+        },
+        "displayName": "Extra Emote Slots",
+        "displayDescription": "This will give you eight emote slots instead of the default four.",
+        "displayIconImageAssetId": 14404603033,
+        "created": "2023-08-11T13:42:13.947Z",
+        "updated": "2026-08-06T09:45:37.695Z"
       },
       {
         "id": 793925178,

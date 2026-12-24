@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10773971368,
-  "checked_at": "2026-12-24T18:06:14Z",
+  "checked_at": "2026-12-24T19:17:31Z",
   "chart_entry": {
     "universe_id": 10773971368,
     "name": "[💈] Barber Empire ",
-    "playing": 12916,
+    "playing": 12150,
     "root_place_id": 129516203408961,
     "creator": "had to get bro right",
-    "visits": 46732519,
+    "visits": 46817149,
     "icon_url": "https://tr.rbxcdn.com/180DAY-70429df18a36c9ad1835bbc3715d49db/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 90
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773971368,
+    "rootPlaceId": 129516203408961,
+    "name": "[💈] Barber Empire ",
+    "description": "✂️ Cut REAL hair, strand by strand – and grow your barbershop into an empire!\n\n💈 GIVE HAIRCUTS – clippers, trimmer, razor, scissors and more. Pick the right guard, match the order and earn 5 stars!\n📱 GO VIRAL – every cut is filmed. Post your before & after videos to gain followers and bring in more customers.\n🏗️ BUILD YOUR SHOP – grow from a corner shop to a huge salon, hire barbers who earn while you're away, and unlock better tools.\n⭐ SPECIAL CUSTOMERS – celebrities, critics, big tippers and rare customers with glowing auras who pay big!\n🎁 Daily rewards, quests, a Barber Pass and leaderboards.\n👫 Cut together in co-op with a friend!\n\n👍 Like and ⭐ favourite for updates! Join our group for +10% cash on every haircut.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 406621119,
+      "name": "had to get bro right",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 12150,
+    "visits": 46817475,
+    "maxPlayers": 8,
+    "created": "2026-10-31T10:21:29.714Z",
+    "updated": "2026-12-24T18:19:08.553Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Tycoon",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 2199395,
+    "canonicalUrlPath": "/games/129516203408961/Barber-Empire",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10773971368,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-70429df18a36c9ad1835bbc3715d49db/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-10-31T10:21:29.714Z",
-      "updated": "2026-12-23T06:43:05.929Z",
-      "playing": 12841,
-      "visits": 46738472,
-      "favorites": 2196566,
-      "likes": 13522,
-      "dislikes": 4046,
+      "updated": "2026-12-24T18:19:08.553Z",
+      "playing": 12091,
+      "visits": 46820530,
+      "favorites": 2199539,
+      "likes": 13548,
+      "dislikes": 4049,
       "likeRatio": 77,
       "peak": 47260,
       "peakAt": 1795894200,
@@ -44,7 +84,7 @@
         "lowUsd": 9783,
         "highUsd": 61141,
         "monthlyRobux": 6435908,
-        "avgPlaying": 10312,
+        "avgPlaying": 10445,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,7 +105,6 @@
         }
       },
       "spark": [
-        7049,
         7181,
         9333,
         9566,
@@ -112,12 +151,20 @@
         12294,
         12442,
         12502,
-        12873
+        12873,
+        12670
       ],
       "url": "https://www.roblox.com/games/129516203408961",
-      "change1h": 2.5,
-      "change24h": -0.4,
+      "change1h": -4.9,
+      "change24h": -7.9,
       "updates": [
+        {
+          "ts": 1798137000,
+          "playing": 12670,
+          "before": 12491,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1797582600,
           "playing": 4881,
@@ -396,27 +443,6 @@
       "updated": "2026-12-15T12:55:11.49Z"
     },
     {
-      "id": 2067998056,
-      "productId": 3728265057,
-      "name": "Speedy Barbers",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 406621119,
-        "name": "had to get bro right",
-        "deprecatedId": 11919876083
-      },
-      "displayName": "Speedy Barbers",
-      "displayDescription": "Your hired barbers cut 50% faster - online and offline.",
-      "displayIconImageAssetId": 100566948685907,
-      "created": "2026-11-04T17:50:57.44Z",
-      "updated": "2026-12-15T12:55:11.897Z"
-    },
-    {
       "id": 2067014126,
       "productId": 3728265187,
       "name": "Lucky Guests",
@@ -436,6 +462,27 @@
       "displayIconImageAssetId": 126169085158560,
       "created": "2026-11-04T17:51:22.947Z",
       "updated": "2026-12-15T12:55:11.786Z"
+    },
+    {
+      "id": 2067998056,
+      "productId": 3728265057,
+      "name": "Speedy Barbers",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 406621119,
+        "name": "had to get bro right",
+        "deprecatedId": 11919876083
+      },
+      "displayName": "Speedy Barbers",
+      "displayDescription": "Your hired barbers cut 50% faster - online and offline.",
+      "displayIconImageAssetId": 100566948685907,
+      "created": "2026-11-04T17:50:57.44Z",
+      "updated": "2026-12-15T12:55:11.897Z"
     },
     {
       "id": 2066714199,
@@ -480,27 +527,6 @@
       "updated": "2026-12-15T12:55:12.198Z"
     },
     {
-      "id": 2068676098,
-      "productId": 3728264986,
-      "name": "Auto Tips",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 406621119,
-        "name": "had to get bro right",
-        "deprecatedId": 11919876083
-      },
-      "displayName": "Auto Tips",
-      "displayDescription": "Tips go straight into your cash - no walking to the tip jar.",
-      "displayIconImageAssetId": 107327497459238,
-      "created": "2026-11-04T17:50:45.977Z",
-      "updated": "2026-12-15T12:55:11.395Z"
-    },
-    {
       "id": 2070121905,
       "productId": 3728265175,
       "name": "2x Followers",
@@ -520,6 +546,27 @@
       "displayIconImageAssetId": 127040053838111,
       "created": "2026-11-04T17:51:20.163Z",
       "updated": "2026-12-15T12:55:12.102Z"
+    },
+    {
+      "id": 2068676098,
+      "productId": 3728264986,
+      "name": "Auto Tips",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 406621119,
+        "name": "had to get bro right",
+        "deprecatedId": 11919876083
+      },
+      "displayName": "Auto Tips",
+      "displayDescription": "Tips go straight into your cash - no walking to the tip jar.",
+      "displayIconImageAssetId": 107327497459238,
+      "created": "2026-11-04T17:50:45.977Z",
+      "updated": "2026-12-15T12:55:11.395Z"
     },
     {
       "id": 2067776145,
@@ -778,27 +825,6 @@
         "updated": "2026-12-15T12:55:11.49Z"
       },
       {
-        "id": 2067998056,
-        "productId": 3728265057,
-        "name": "Speedy Barbers",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 406621119,
-          "name": "had to get bro right",
-          "deprecatedId": 11919876083
-        },
-        "displayName": "Speedy Barbers",
-        "displayDescription": "Your hired barbers cut 50% faster - online and offline.",
-        "displayIconImageAssetId": 100566948685907,
-        "created": "2026-11-04T17:50:57.44Z",
-        "updated": "2026-12-15T12:55:11.897Z"
-      },
-      {
         "id": 2067014126,
         "productId": 3728265187,
         "name": "Lucky Guests",
@@ -818,6 +844,27 @@
         "displayIconImageAssetId": 126169085158560,
         "created": "2026-11-04T17:51:22.947Z",
         "updated": "2026-12-15T12:55:11.786Z"
+      },
+      {
+        "id": 2067998056,
+        "productId": 3728265057,
+        "name": "Speedy Barbers",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 406621119,
+          "name": "had to get bro right",
+          "deprecatedId": 11919876083
+        },
+        "displayName": "Speedy Barbers",
+        "displayDescription": "Your hired barbers cut 50% faster - online and offline.",
+        "displayIconImageAssetId": 100566948685907,
+        "created": "2026-11-04T17:50:57.44Z",
+        "updated": "2026-12-15T12:55:11.897Z"
       },
       {
         "id": 2066714199,
@@ -862,27 +909,6 @@
         "updated": "2026-12-15T12:55:12.198Z"
       },
       {
-        "id": 2068676098,
-        "productId": 3728264986,
-        "name": "Auto Tips",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 406621119,
-          "name": "had to get bro right",
-          "deprecatedId": 11919876083
-        },
-        "displayName": "Auto Tips",
-        "displayDescription": "Tips go straight into your cash - no walking to the tip jar.",
-        "displayIconImageAssetId": 107327497459238,
-        "created": "2026-11-04T17:50:45.977Z",
-        "updated": "2026-12-15T12:55:11.395Z"
-      },
-      {
         "id": 2070121905,
         "productId": 3728265175,
         "name": "2x Followers",
@@ -902,6 +928,27 @@
         "displayIconImageAssetId": 127040053838111,
         "created": "2026-11-04T17:51:20.163Z",
         "updated": "2026-12-15T12:55:12.102Z"
+      },
+      {
+        "id": 2068676098,
+        "productId": 3728264986,
+        "name": "Auto Tips",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 406621119,
+          "name": "had to get bro right",
+          "deprecatedId": 11919876083
+        },
+        "displayName": "Auto Tips",
+        "displayDescription": "Tips go straight into your cash - no walking to the tip jar.",
+        "displayIconImageAssetId": 107327497459238,
+        "created": "2026-11-04T17:50:45.977Z",
+        "updated": "2026-12-15T12:55:11.395Z"
       },
       {
         "id": 2067776145,

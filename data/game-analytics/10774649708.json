@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10774649708,
-  "checked_at": "2026-12-24T18:01:13Z",
+  "checked_at": "2026-12-24T19:14:22Z",
   "chart_entry": {
     "universe_id": 10774649708,
     "name": " Chop a Tree and Grow an Egg [🎄]",
-    "playing": 396025,
+    "playing": 384862,
     "root_place_id": 86473586185495,
     "creator": "CloudyHouse Studio",
-    "visits": 113999755,
+    "visits": 114859660,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f4a7a8e855f6fb1a34e13607678e7b38/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 4
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": true,
     "copyingAllowed": false,
-    "playing": 396025,
-    "visits": 113999755,
+    "playing": 384580,
+    "visits": 114859660,
     "maxPlayers": 8,
     "created": "2026-11-04T12:34:04.761Z",
-    "updated": "2026-12-24T17:24:03.181Z",
+    "updated": "2026-12-24T18:10:55.275Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 903166,
+    "favoritedCount": 906346,
     "canonicalUrlPath": "/games/86473586185495/Chop-a-Tree-and-Grow-an-Egg",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-f4a7a8e855f6fb1a34e13607678e7b38/150/150/Image/Png/noFilter",
       "maxPlayers": 8,
       "created": "2026-11-04T12:34:04.761Z",
-      "updated": "2026-12-24T17:24:03.181Z",
-      "playing": 395078,
-      "visits": 113990573,
-      "favorites": 903149,
-      "likes": 377039,
-      "dislikes": 9072,
+      "updated": "2026-12-24T18:10:55.275Z",
+      "playing": 384580,
+      "visits": 114857972,
+      "favorites": 906375,
+      "likes": 378297,
+      "dislikes": 9103,
       "likeRatio": 97.7,
       "peak": 608531,
       "peakAt": 1798118908,
@@ -84,7 +84,7 @@
         "lowUsd": 461184,
         "highUsd": 1229825,
         "monthlyRobux": 202273830,
-        "avgPlaying": 343758,
+        "avgPlaying": 347865,
         "basis": "Top Earning chart",
         "earningRank": 20,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        284610,
-        289248,
         284780,
         288117,
         278557,
@@ -150,18 +148,20 @@
         405217,
         388235,
         393734,
-        395078
+        395078,
+        387419,
+        390082
       ],
       "url": "https://www.roblox.com/games/86473586185495",
-      "change1h": 1.8,
-      "change24h": 38.8,
+      "change1h": 0.8,
+      "change24h": 35.9,
       "updates": [
         {
           "ts": 1798133400,
           "playing": 393734,
           "before": 397056,
-          "after": null,
-          "pct": null
+          "after": 388907,
+          "pct": -2.1
         },
         {
           "ts": 1798119000,
@@ -294,27 +294,6 @@
       "updated": "2026-12-24T04:38:30.551Z"
     },
     {
-      "id": 2099917365,
-      "productId": 3736970569,
-      "name": "Frost Behemoth",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 53272871,
-        "name": "CloudyHouse Studio",
-        "deprecatedId": 11924000725
-      },
-      "displayName": "Frost Behemoth",
-      "displayDescription": "Ride the Frost Behemoth: x10 Strength while you ride it. Yours forever.",
-      "displayIconImageAssetId": 116674863614769,
-      "created": "2026-11-27T12:05:29.892Z",
-      "updated": "2026-12-24T04:38:30.551Z"
-    },
-    {
       "id": 2075558346,
       "productId": 3728731267,
       "name": "Quick Hatch",
@@ -333,6 +312,27 @@
       "displayDescription": "Eggs in your pen hatch 2x faster, forever!",
       "displayIconImageAssetId": 70999656262820,
       "created": "2026-11-06T05:34:28.147Z",
+      "updated": "2026-12-24T04:38:30.551Z"
+    },
+    {
+      "id": 2099917365,
+      "productId": 3736970569,
+      "name": "Frost Behemoth",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 53272871,
+        "name": "CloudyHouse Studio",
+        "deprecatedId": 11924000725
+      },
+      "displayName": "Frost Behemoth",
+      "displayDescription": "Ride the Frost Behemoth: x10 Strength while you ride it. Yours forever.",
+      "displayIconImageAssetId": 116674863614769,
+      "created": "2026-11-27T12:05:29.892Z",
       "updated": "2026-12-24T04:38:30.551Z"
     },
     {
@@ -508,27 +508,6 @@
         "updated": "2026-12-24T04:38:30.551Z"
       },
       {
-        "id": 2099917365,
-        "productId": 3736970569,
-        "name": "Frost Behemoth",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 53272871,
-          "name": "CloudyHouse Studio",
-          "deprecatedId": 11924000725
-        },
-        "displayName": "Frost Behemoth",
-        "displayDescription": "Ride the Frost Behemoth: x10 Strength while you ride it. Yours forever.",
-        "displayIconImageAssetId": 116674863614769,
-        "created": "2026-11-27T12:05:29.892Z",
-        "updated": "2026-12-24T04:38:30.551Z"
-      },
-      {
         "id": 2075558346,
         "productId": 3728731267,
         "name": "Quick Hatch",
@@ -547,6 +526,27 @@
         "displayDescription": "Eggs in your pen hatch 2x faster, forever!",
         "displayIconImageAssetId": 70999656262820,
         "created": "2026-11-06T05:34:28.147Z",
+        "updated": "2026-12-24T04:38:30.551Z"
+      },
+      {
+        "id": 2099917365,
+        "productId": 3736970569,
+        "name": "Frost Behemoth",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 53272871,
+          "name": "CloudyHouse Studio",
+          "deprecatedId": 11924000725
+        },
+        "displayName": "Frost Behemoth",
+        "displayDescription": "Ride the Frost Behemoth: x10 Strength while you ride it. Yours forever.",
+        "displayIconImageAssetId": 116674863614769,
+        "created": "2026-11-27T12:05:29.892Z",
         "updated": "2026-12-24T04:38:30.551Z"
       },
       {

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 6701277882,
-  "checked_at": "2026-12-24T18:02:01Z",
+  "checked_at": "2026-12-24T19:14:45Z",
   "chart_entry": {
     "universe_id": 6701277882,
     "name": "[🍬UPD] Fish It! 🐟",
-    "playing": 91576,
+    "playing": 90774,
     "root_place_id": 121864768012064,
     "creator": "Fish Atelier",
-    "visits": 4884873891,
+    "visits": 4884951849,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2788d0396a81dd2115754df92aa74d85/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 19
+    "rank_change": -1,
+    "rank": 20
   },
   "robloxGame": {
     "id": 6701277882,
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 91585,
-    "visits": 4884874925,
+    "playing": 90795,
+    "visits": 4884951591,
     "maxPlayers": 20,
     "created": "2024-10-21T00:25:27.823Z",
-    "updated": "2026-12-24T09:38:19.236Z",
+    "updated": "2026-12-24T18:31:54.399Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR6",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 1306425,
+    "favoritedCount": 1306434,
     "canonicalUrlPath": "/games/121864768012064/Fish-It",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-2788d0396a81dd2115754df92aa74d85/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2024-10-21T00:25:27.823Z",
-      "updated": "2026-12-24T09:38:19.236Z",
-      "playing": 91585,
-      "visits": 4884876192,
-      "favorites": 1306426,
-      "likes": 1355627,
-      "dislikes": 280735,
+      "updated": "2026-12-24T18:31:54.399Z",
+      "playing": 90795,
+      "visits": 4884952274,
+      "favorites": 1306434,
+      "likes": 1355634,
+      "dislikes": 280734,
       "likeRatio": 82.8,
       "peak": 160564,
       "peakAt": 1797128100,
@@ -84,7 +84,7 @@
         "lowUsd": 191008,
         "highUsd": 509355,
         "monthlyRobux": 83775553,
-        "avgPlaying": 87345,
+        "avgPlaying": 87401,
         "basis": "Top Earning chart",
         "earningRank": 45,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        90120,
-        90257,
         89295,
         88449,
         88387,
@@ -150,12 +148,21 @@
         90277,
         90932,
         91383,
-        91585
+        91585,
+        91355,
+        91070
       ],
       "url": "https://www.roblox.com/games/121864768012064",
-      "change1h": 0.7,
-      "change24h": -0.4,
+      "change1h": -0.7,
+      "change24h": 1.6,
       "updates": [
+        {
+          "ts": 1798137000,
+          "playing": 91355,
+          "before": 90363,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798105500,
           "playing": 79401,
@@ -218,13 +225,6 @@
           "before": 79021,
           "after": 81095,
           "pct": 2.6
-        },
-        {
-          "ts": 1797126300,
-          "playing": 120666,
-          "before": 105255,
-          "after": 132097,
-          "pct": 25.5
         }
       ]
     }
@@ -294,27 +294,6 @@
       "updated": "2026-11-13T17:29:55.551Z"
     },
     {
-      "id": 955512908,
-      "productId": 2657508721,
-      "name": "Hyper Pack ⭐",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 35102746,
-        "name": "Fish Atelier",
-        "deprecatedId": 7482871684
-      },
-      "displayName": "Hyper Pack ⭐",
-      "displayDescription": "Unlocks the following:\r\n- Exclusive Hyper Boat\r\n- Exclusive Bait\r\n- Exclusive Rod",
-      "displayIconImageAssetId": 118038165281921,
-      "created": "2024-11-01T05:47:35.101Z",
-      "updated": "2026-08-07T23:56:30.938Z"
-    },
-    {
       "id": 957182887,
       "productId": 2653812031,
       "name": "Extra Luck 🍀✨",
@@ -334,6 +313,27 @@
       "displayIconImageAssetId": 138164790234555,
       "created": "2024-11-01T05:51:11.315Z",
       "updated": "2026-11-13T17:31:37.54Z"
+    },
+    {
+      "id": 955512908,
+      "productId": 2657508721,
+      "name": "Hyper Pack ⭐",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35102746,
+        "name": "Fish Atelier",
+        "deprecatedId": 7482871684
+      },
+      "displayName": "Hyper Pack ⭐",
+      "displayDescription": "Unlocks the following:\r\n- Exclusive Hyper Boat\r\n- Exclusive Bait\r\n- Exclusive Rod",
+      "displayIconImageAssetId": 118038165281921,
+      "created": "2024-11-01T05:47:35.101Z",
+      "updated": "2026-08-07T23:56:30.938Z"
     },
     {
       "id": 955704767,
@@ -802,27 +802,6 @@
         "updated": "2026-11-13T17:29:55.551Z"
       },
       {
-        "id": 955512908,
-        "productId": 2657508721,
-        "name": "Hyper Pack ⭐",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 35102746,
-          "name": "Fish Atelier",
-          "deprecatedId": 7482871684
-        },
-        "displayName": "Hyper Pack ⭐",
-        "displayDescription": "Unlocks the following:\r\n- Exclusive Hyper Boat\r\n- Exclusive Bait\r\n- Exclusive Rod",
-        "displayIconImageAssetId": 118038165281921,
-        "created": "2024-11-01T05:47:35.101Z",
-        "updated": "2026-08-07T23:56:30.938Z"
-      },
-      {
         "id": 957182887,
         "productId": 2653812031,
         "name": "Extra Luck 🍀✨",
@@ -842,6 +821,27 @@
         "displayIconImageAssetId": 138164790234555,
         "created": "2024-11-01T05:51:11.315Z",
         "updated": "2026-11-13T17:31:37.54Z"
+      },
+      {
+        "id": 955512908,
+        "productId": 2657508721,
+        "name": "Hyper Pack ⭐",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35102746,
+          "name": "Fish Atelier",
+          "deprecatedId": 7482871684
+        },
+        "displayName": "Hyper Pack ⭐",
+        "displayDescription": "Unlocks the following:\r\n- Exclusive Hyper Boat\r\n- Exclusive Bait\r\n- Exclusive Rod",
+        "displayIconImageAssetId": 118038165281921,
+        "created": "2024-11-01T05:47:35.101Z",
+        "updated": "2026-08-07T23:56:30.938Z"
       },
       {
         "id": 955704767,
