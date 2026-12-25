@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776217266,
-  "checked_at": "2026-12-25T21:59:56Z",
+  "checked_at": "2026-12-25T22:59:46Z",
   "chart_entry": {
     "universe_id": 10776217266,
     "name": "portal tag",
-    "playing": 10481,
+    "playing": 8469,
     "root_place_id": 106379752368282,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-8a29d7cda9c1a1e58f4feb22fa8dab63/150/150/Image/Png/noFilter",
-    "rank_change": 3,
-    "rank": 57
+    "rank_change": 4,
+    "rank": 53
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2026-11-12T20:51:41.366Z",
       "updated": "2026-12-25T04:42:17.67Z",
-      "playing": 9323,
-      "visits": 21038031,
-      "favorites": 58494,
-      "likes": 13540,
-      "dislikes": 7355,
+      "playing": 8433,
+      "visits": 21104314,
+      "favorites": 58669,
+      "likes": 13577,
+      "dislikes": 7374,
       "likeRatio": 64.8,
       "peak": 23713,
       "peakAt": 1797963300,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 9155,
+        "avgPlaying": 9165,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        8772,
-        8169,
         7617,
         7809,
         7746,
@@ -112,11 +110,13 @@
         11404,
         10743,
         9966,
-        9782
+        9782,
+        9360,
+        8691
       ],
       "url": "https://www.roblox.com/games/106379752368282",
-      "change1h": -11.4,
-      "change24h": 0.6,
+      "change1h": -9.5,
+      "change24h": 4.4,
       "updates": [
         {
           "ts": 1798172100,
@@ -191,8 +191,432 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 2114345252,
+      "productId": 3741800525,
+      "name": "Guardian",
+      "isForSale": true,
+      "price": 200,
+      "userBasePriceInRobux": 200,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "Guardian",
+      "displayDescription": "Shrug off the first tag of EVERY round and get 2s of shield.",
+      "displayIconImageAssetId": 79599774402628,
+      "created": "2026-12-08T23:09:24.415Z",
+      "updated": "2026-12-18T21:04:02.251Z"
+    },
+    {
+      "id": 2112911266,
+      "productId": 3741800527,
+      "name": "Phoenix",
+      "isForSale": true,
+      "price": 200,
+      "userBasePriceInRobux": 200,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "Phoenix",
+      "displayDescription": "One FREE Second Chance every round, forever.",
+      "displayIconImageAssetId": 80378267374516,
+      "created": "2026-12-08T23:09:25.367Z",
+      "updated": "2026-12-18T21:04:02.54Z"
+    },
+    {
+      "id": 2120316120,
+      "productId": 3745159855,
+      "name": "Dragon Portal Skin",
+      "isForSale": true,
+      "price": 105,
+      "userBasePriceInRobux": 105,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "Dragon Portal Skin",
+      "displayDescription": "The Dragon skin on every portal you shoot. Yours forever. Never in a crate.",
+      "displayIconImageAssetId": 101774863897329,
+      "created": "2026-12-13T20:16:02.878Z",
+      "updated": "2026-12-18T21:04:12.71Z"
+    },
+    {
+      "id": 2113087246,
+      "productId": 3741800584,
+      "name": "Radar",
+      "isForSale": true,
+      "price": 90,
+      "userBasePriceInRobux": 90,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "Radar",
+      "displayDescription": "See the closest chaser (as a runner) or runner (as a chaser) through walls.",
+      "displayIconImageAssetId": 126977344294166,
+      "created": "2026-12-08T23:09:36.932Z",
+      "updated": "2026-12-18T21:04:11.81Z"
+    },
+    {
+      "id": 2113923266,
+      "productId": 3741800531,
+      "name": "Overload",
+      "isForSale": true,
+      "price": 125,
+      "userBasePriceInRobux": 125,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "Overload",
+      "displayDescription": "Your ability holds 2 charges and recharges 15% faster.",
+      "displayIconImageAssetId": 112402457695755,
+      "created": "2026-12-08T23:09:26.333Z",
+      "updated": "2026-12-18T21:04:02.835Z"
+    },
+    {
+      "id": 2113105237,
+      "productId": 3741800589,
+      "name": "Portal Pro",
+      "isForSale": true,
+      "price": 75,
+      "userBasePriceInRobux": 75,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "Portal Pro",
+      "displayDescription": "Portals recharge 20% faster.",
+      "displayIconImageAssetId": 116198971630668,
+      "created": "2026-12-08T23:09:37.856Z",
+      "updated": "2026-12-18T21:04:12.103Z"
+    },
+    {
+      "id": 2089719329,
+      "productId": 3731373195,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 100,
+      "userBasePriceInRobux": 100,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "VIP",
+      "displayDescription": "+25% XP and coins forever, a gold VIP tag and a golden name.",
+      "displayIconImageAssetId": 103725126314198,
+      "created": "2026-11-14T19:27:40.884Z",
+      "updated": "2026-12-18T21:03:54.622Z"
+    },
+    {
+      "id": 2114399280,
+      "productId": 3741800594,
+      "name": "Starter Pack",
+      "isForSale": true,
+      "price": 50,
+      "userBasePriceInRobux": 50,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "Starter Pack",
+      "displayDescription": "3,000 coins, 5 Second Chances, 5 Tag Shields and 1 hour of 2x XP and coins. One time only.",
+      "displayIconImageAssetId": 116720122341283,
+      "created": "2026-12-08T23:09:38.841Z",
+      "updated": "2026-12-18T21:04:12.41Z"
+    },
+    {
+      "id": 2089143369,
+      "productId": 3731373207,
+      "name": "2x Coins",
+      "isForSale": true,
+      "price": 75,
+      "userBasePriceInRobux": 75,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "2x Coins",
+      "displayDescription": "Double coins from every round, forever.",
+      "displayIconImageAssetId": 87925992167455,
+      "created": "2026-11-14T19:27:42.832Z",
+      "updated": "2026-12-18T21:03:55.209Z"
+    },
+    {
+      "id": 2087841317,
+      "productId": 3731373203,
+      "name": "2x XP",
+      "isForSale": true,
+      "price": 75,
+      "userBasePriceInRobux": 75,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 139161117,
+        "name": "USHER OF A NEW ERA STUDIOS",
+        "deprecatedId": 11985351389
+      },
+      "displayName": "2x XP",
+      "displayDescription": "Double XP from every round, forever.",
+      "displayIconImageAssetId": 73717113035002,
+      "created": "2026-11-14T19:27:41.902Z",
+      "updated": "2026-12-18T21:03:54.922Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2114345252,
+        "productId": 3741800525,
+        "name": "Guardian",
+        "isForSale": true,
+        "price": 200,
+        "userBasePriceInRobux": 200,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "Guardian",
+        "displayDescription": "Shrug off the first tag of EVERY round and get 2s of shield.",
+        "displayIconImageAssetId": 79599774402628,
+        "created": "2026-12-08T23:09:24.415Z",
+        "updated": "2026-12-18T21:04:02.251Z"
+      },
+      {
+        "id": 2112911266,
+        "productId": 3741800527,
+        "name": "Phoenix",
+        "isForSale": true,
+        "price": 200,
+        "userBasePriceInRobux": 200,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "Phoenix",
+        "displayDescription": "One FREE Second Chance every round, forever.",
+        "displayIconImageAssetId": 80378267374516,
+        "created": "2026-12-08T23:09:25.367Z",
+        "updated": "2026-12-18T21:04:02.54Z"
+      },
+      {
+        "id": 2120316120,
+        "productId": 3745159855,
+        "name": "Dragon Portal Skin",
+        "isForSale": true,
+        "price": 105,
+        "userBasePriceInRobux": 105,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "Dragon Portal Skin",
+        "displayDescription": "The Dragon skin on every portal you shoot. Yours forever. Never in a crate.",
+        "displayIconImageAssetId": 101774863897329,
+        "created": "2026-12-13T20:16:02.878Z",
+        "updated": "2026-12-18T21:04:12.71Z"
+      },
+      {
+        "id": 2113087246,
+        "productId": 3741800584,
+        "name": "Radar",
+        "isForSale": true,
+        "price": 90,
+        "userBasePriceInRobux": 90,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "Radar",
+        "displayDescription": "See the closest chaser (as a runner) or runner (as a chaser) through walls.",
+        "displayIconImageAssetId": 126977344294166,
+        "created": "2026-12-08T23:09:36.932Z",
+        "updated": "2026-12-18T21:04:11.81Z"
+      },
+      {
+        "id": 2113923266,
+        "productId": 3741800531,
+        "name": "Overload",
+        "isForSale": true,
+        "price": 125,
+        "userBasePriceInRobux": 125,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "Overload",
+        "displayDescription": "Your ability holds 2 charges and recharges 15% faster.",
+        "displayIconImageAssetId": 112402457695755,
+        "created": "2026-12-08T23:09:26.333Z",
+        "updated": "2026-12-18T21:04:02.835Z"
+      },
+      {
+        "id": 2113105237,
+        "productId": 3741800589,
+        "name": "Portal Pro",
+        "isForSale": true,
+        "price": 75,
+        "userBasePriceInRobux": 75,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "Portal Pro",
+        "displayDescription": "Portals recharge 20% faster.",
+        "displayIconImageAssetId": 116198971630668,
+        "created": "2026-12-08T23:09:37.856Z",
+        "updated": "2026-12-18T21:04:12.103Z"
+      },
+      {
+        "id": 2089719329,
+        "productId": 3731373195,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 100,
+        "userBasePriceInRobux": 100,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "VIP",
+        "displayDescription": "+25% XP and coins forever, a gold VIP tag and a golden name.",
+        "displayIconImageAssetId": 103725126314198,
+        "created": "2026-11-14T19:27:40.884Z",
+        "updated": "2026-12-18T21:03:54.622Z"
+      },
+      {
+        "id": 2114399280,
+        "productId": 3741800594,
+        "name": "Starter Pack",
+        "isForSale": true,
+        "price": 50,
+        "userBasePriceInRobux": 50,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "Starter Pack",
+        "displayDescription": "3,000 coins, 5 Second Chances, 5 Tag Shields and 1 hour of 2x XP and coins. One time only.",
+        "displayIconImageAssetId": 116720122341283,
+        "created": "2026-12-08T23:09:38.841Z",
+        "updated": "2026-12-18T21:04:12.41Z"
+      },
+      {
+        "id": 2089143369,
+        "productId": 3731373207,
+        "name": "2x Coins",
+        "isForSale": true,
+        "price": 75,
+        "userBasePriceInRobux": 75,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "2x Coins",
+        "displayDescription": "Double coins from every round, forever.",
+        "displayIconImageAssetId": 87925992167455,
+        "created": "2026-11-14T19:27:42.832Z",
+        "updated": "2026-12-18T21:03:55.209Z"
+      },
+      {
+        "id": 2087841317,
+        "productId": 3731373203,
+        "name": "2x XP",
+        "isForSale": true,
+        "price": 75,
+        "userBasePriceInRobux": 75,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 139161117,
+          "name": "USHER OF A NEW ERA STUDIOS",
+          "deprecatedId": 11985351389
+        },
+        "displayName": "2x XP",
+        "displayDescription": "Double XP from every round, forever.",
+        "displayIconImageAssetId": 73717113035002,
+        "created": "2026-11-14T19:27:41.902Z",
+        "updated": "2026-12-18T21:03:54.922Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }
