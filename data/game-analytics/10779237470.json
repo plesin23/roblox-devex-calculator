@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "universe_id": 10779237470,
-  "checked_at": "2026-12-25T20:02:01Z",
+  "checked_at": "2026-12-25T21:03:38Z",
   "chart_entry": {
     "universe_id": 10779237470,
-    "name": "FNF Forever",
-    "playing": 5586,
+    "name": "[UPD] FNF Forever",
+    "playing": 6117,
     "root_place_id": 130244006555481,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-b15165a01dd07c3648dd47d22d3f2535/150/150/Image/Png/noFilter",
-    "rank_change": -5,
-    "rank": 61
+    "rank_change": 1,
+    "rank": 60
   },
   "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10779237470,
       "placeId": 130244006555481,
-      "name": "FNF Forever",
+      "name": "[UPD] FNF Forever",
       "creator": {
         "id": 677152340,
         "name": "That's that kind of misery",
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-b15165a01dd07c3648dd47d22d3f2535/150/150/Image/Png/noFilter",
       "maxPlayers": 35,
       "created": "2026-11-26T22:15:14.65Z",
-      "updated": "2026-12-25T19:54:08.153Z",
-      "playing": 5547,
-      "visits": 2910310,
-      "favorites": 22719,
-      "likes": 8301,
-      "dislikes": 1017,
+      "updated": "2026-12-25T20:09:48.035Z",
+      "playing": 6023,
+      "visits": 2946467,
+      "favorites": 22884,
+      "likes": 8371,
+      "dislikes": 1020,
       "likeRatio": 89.1,
       "peak": 6623,
       "peakAt": 1798139905,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 4244,
+        "avgPlaying": 4237,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        6342,
-        6228,
         6259,
         6183,
         5891,
@@ -112,18 +110,20 @@
         5755,
         5589,
         5958,
-        5547
+        5547,
+        6266,
+        6001
       ],
       "url": "https://www.roblox.com/games/130244006555481",
-      "change1h": -0.8,
-      "change24h": -15.9,
+      "change1h": 8.6,
+      "change24h": -3.3,
       "updates": [
         {
           "ts": 1798228800,
           "playing": 5547,
           "before": 5623,
-          "after": null,
-          "pct": null
+          "after": 6134,
+          "pct": 9.1
         },
         {
           "ts": 1798129800,
@@ -189,9 +189,9 @@
       "id": 2121437099,
       "productId": 3744652904,
       "name": "Deep Freeze Notes",
-      "isForSale": true,
-      "price": 29,
-      "userBasePriceInRobux": 29,
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -204,36 +204,15 @@
       "displayDescription": "Permanently unlock the Deep Freeze color palette for your arrows, circles, squares and diamonds in the Note Shop update. Cosmetic only. Special charts keep their own designs.",
       "displayIconImageAssetId": 73886133900576,
       "created": "2026-12-13T03:59:37.895Z",
-      "updated": "2026-12-13T03:59:37.895Z"
-    },
-    {
-      "id": 2121154953,
-      "productId": 3744652884,
-      "name": "Candy Pop Notes",
-      "isForSale": true,
-      "price": 29,
-      "userBasePriceInRobux": 29,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 677152340,
-        "name": "That's that kind of misery",
-        "deprecatedId": 12066738045
-      },
-      "displayName": "Candy Pop Notes",
-      "displayDescription": "Permanently unlock the Candy Pop color palette for your arrows, circles, squares and diamonds in the Note Shop update. Cosmetic only. Special charts keep their own designs.",
-      "displayIconImageAssetId": 75449746584115,
-      "created": "2026-12-13T03:59:35.71Z",
-      "updated": "2026-12-13T03:59:35.71Z"
+      "updated": "2026-12-25T20:20:08.393Z"
     },
     {
       "id": 2121083279,
       "productId": 3744652899,
       "name": "Solar Flare Notes",
-      "isForSale": true,
-      "price": 29,
-      "userBasePriceInRobux": 29,
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -246,7 +225,28 @@
       "displayDescription": "Permanently unlock the Solar Flare color palette for your arrows, circles, squares and diamonds in the Note Shop update. Cosmetic only. Special charts keep their own designs.",
       "displayIconImageAssetId": 132625398329301,
       "created": "2026-12-13T03:59:36.864Z",
-      "updated": "2026-12-13T03:59:36.864Z"
+      "updated": "2026-12-25T20:20:14.033Z"
+    },
+    {
+      "id": 2121154953,
+      "productId": 3744652884,
+      "name": "Candy Pop Notes",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 677152340,
+        "name": "That's that kind of misery",
+        "deprecatedId": 12066738045
+      },
+      "displayName": "Candy Pop Notes",
+      "displayDescription": "Permanently unlock the Candy Pop color palette for your arrows, circles, squares and diamonds in the Note Shop update. Cosmetic only. Special charts keep their own designs.",
+      "displayIconImageAssetId": 75449746584115,
+      "created": "2026-12-13T03:59:35.71Z",
+      "updated": "2026-12-25T20:20:19.445Z"
     }
   ],
   "errors": [],
@@ -256,9 +256,9 @@
         "id": 2121437099,
         "productId": 3744652904,
         "name": "Deep Freeze Notes",
-        "isForSale": true,
-        "price": 29,
-        "userBasePriceInRobux": 29,
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -271,36 +271,15 @@
         "displayDescription": "Permanently unlock the Deep Freeze color palette for your arrows, circles, squares and diamonds in the Note Shop update. Cosmetic only. Special charts keep their own designs.",
         "displayIconImageAssetId": 73886133900576,
         "created": "2026-12-13T03:59:37.895Z",
-        "updated": "2026-12-13T03:59:37.895Z"
-      },
-      {
-        "id": 2121154953,
-        "productId": 3744652884,
-        "name": "Candy Pop Notes",
-        "isForSale": true,
-        "price": 29,
-        "userBasePriceInRobux": 29,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 677152340,
-          "name": "That's that kind of misery",
-          "deprecatedId": 12066738045
-        },
-        "displayName": "Candy Pop Notes",
-        "displayDescription": "Permanently unlock the Candy Pop color palette for your arrows, circles, squares and diamonds in the Note Shop update. Cosmetic only. Special charts keep their own designs.",
-        "displayIconImageAssetId": 75449746584115,
-        "created": "2026-12-13T03:59:35.71Z",
-        "updated": "2026-12-13T03:59:35.71Z"
+        "updated": "2026-12-25T20:20:08.393Z"
       },
       {
         "id": 2121083279,
         "productId": 3744652899,
         "name": "Solar Flare Notes",
-        "isForSale": true,
-        "price": 29,
-        "userBasePriceInRobux": 29,
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -313,7 +292,28 @@
         "displayDescription": "Permanently unlock the Solar Flare color palette for your arrows, circles, squares and diamonds in the Note Shop update. Cosmetic only. Special charts keep their own designs.",
         "displayIconImageAssetId": 132625398329301,
         "created": "2026-12-13T03:59:36.864Z",
-        "updated": "2026-12-13T03:59:36.864Z"
+        "updated": "2026-12-25T20:20:14.033Z"
+      },
+      {
+        "id": 2121154953,
+        "productId": 3744652884,
+        "name": "Candy Pop Notes",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 677152340,
+          "name": "That's that kind of misery",
+          "deprecatedId": 12066738045
+        },
+        "displayName": "Candy Pop Notes",
+        "displayDescription": "Permanently unlock the Candy Pop color palette for your arrows, circles, squares and diamonds in the Note Shop update. Cosmetic only. Special charts keep their own designs.",
+        "displayIconImageAssetId": 75449746584115,
+        "created": "2026-12-13T03:59:35.71Z",
+        "updated": "2026-12-25T20:20:19.445Z"
       }
     ],
     "nextPageToken": ""

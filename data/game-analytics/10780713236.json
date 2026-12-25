@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10780713236,
-  "checked_at": "2026-12-25T20:02:45Z",
+  "checked_at": "2026-12-25T21:04:28Z",
   "chart_entry": {
     "universe_id": 10780713236,
     "name": "Merge.io",
-    "playing": 5985,
+    "playing": 4949,
     "root_place_id": 132567622075691,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-41e4a689e4954ef800f94aaeaaef462f/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 88
+    "rank_change": -2,
+    "rank": 90
   },
   "robloxGame": null,
   "secondary": {
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-41e4a689e4954ef800f94aaeaaef462f/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-12-03T10:06:29.477Z",
-      "updated": "2026-12-25T19:59:58.361Z",
-      "playing": 5765,
-      "visits": 6044802,
-      "favorites": 18437,
-      "likes": 7194,
-      "dislikes": 3878,
+      "updated": "2026-12-25T20:24:08.694Z",
+      "playing": 4943,
+      "visits": 6078085,
+      "favorites": 18501,
+      "likes": 7249,
+      "dislikes": 3897,
       "likeRatio": 65,
       "peak": 8167,
       "peakAt": 1798047000,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 5201,
+        "avgPlaying": 5195,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        5552,
-        5184,
         4726,
         4621,
         4186,
@@ -112,18 +110,27 @@
         6654,
         6305,
         6204,
-        5853
+        5853,
+        5285,
+        4947
       ],
       "url": "https://www.roblox.com/games/132567622075691",
-      "change1h": -8.6,
-      "change24h": -3.9,
+      "change1h": -15.5,
+      "change24h": -4.6,
       "updates": [
+        {
+          "ts": 1798230600,
+          "playing": 5285,
+          "before": 6339,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798218900,
           "playing": 6644,
           "before": 6548,
-          "after": 6405,
-          "pct": -2.2
+          "after": 6339,
+          "pct": -3.2
         },
         {
           "ts": 1798206300,
@@ -180,13 +187,6 @@
           "before": 5496,
           "after": 4617,
           "pct": -16
-        },
-        {
-          "ts": 1797879600,
-          "playing": 6112,
-          "before": 6115,
-          "after": 5496,
-          "pct": -10.1
         }
       ]
     }
@@ -319,6 +319,27 @@
       "updated": "2026-12-19T16:18:19.75Z"
     },
     {
+      "id": 2123861870,
+      "productId": 3747154260,
+      "name": "2x Speed",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 151751381,
+        "name": "Studio Chill",
+        "deprecatedId": 9302560333
+      },
+      "displayName": "2x Speed",
+      "displayDescription": "Move twice as fast in every run, for ever",
+      "displayIconImageAssetId": 74437228061132,
+      "created": "2026-12-17T13:14:41.102Z",
+      "updated": "2026-12-25T20:11:33.956Z"
+    },
+    {
       "id": 2129919836,
       "productId": 3748138930,
       "name": "Start at 1K",
@@ -359,27 +380,6 @@
       "displayIconImageAssetId": 70917691580453,
       "created": "2026-12-19T13:08:38.485Z",
       "updated": "2026-12-20T19:02:04.233Z"
-    },
-    {
-      "id": 2123861870,
-      "productId": 3747154260,
-      "name": "2x Speed",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 151751381,
-        "name": "Studio Chill",
-        "deprecatedId": 9302560333
-      },
-      "displayName": "2x Speed",
-      "displayDescription": "Move twice as fast in every run, for ever",
-      "displayIconImageAssetId": 74437228061132,
-      "created": "2026-12-17T13:14:41.102Z",
-      "updated": "2026-12-17T13:14:41.102Z"
     },
     {
       "id": 2108268647,
@@ -533,6 +533,27 @@
         "updated": "2026-12-19T16:18:19.75Z"
       },
       {
+        "id": 2123861870,
+        "productId": 3747154260,
+        "name": "2x Speed",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 151751381,
+          "name": "Studio Chill",
+          "deprecatedId": 9302560333
+        },
+        "displayName": "2x Speed",
+        "displayDescription": "Move twice as fast in every run, for ever",
+        "displayIconImageAssetId": 74437228061132,
+        "created": "2026-12-17T13:14:41.102Z",
+        "updated": "2026-12-25T20:11:33.956Z"
+      },
+      {
         "id": 2129919836,
         "productId": 3748138930,
         "name": "Start at 1K",
@@ -573,27 +594,6 @@
         "displayIconImageAssetId": 70917691580453,
         "created": "2026-12-19T13:08:38.485Z",
         "updated": "2026-12-20T19:02:04.233Z"
-      },
-      {
-        "id": 2123861870,
-        "productId": 3747154260,
-        "name": "2x Speed",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 151751381,
-          "name": "Studio Chill",
-          "deprecatedId": 9302560333
-        },
-        "displayName": "2x Speed",
-        "displayDescription": "Move twice as fast in every run, for ever",
-        "displayIconImageAssetId": 74437228061132,
-        "created": "2026-12-17T13:14:41.102Z",
-        "updated": "2026-12-17T13:14:41.102Z"
       },
       {
         "id": 2108268647,
