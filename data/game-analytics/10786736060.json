@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10786736060,
-  "checked_at": "2026-12-25T16:02:29Z",
+  "checked_at": "2026-12-25T17:03:04Z",
   "chart_entry": {
     "universe_id": 10786736060,
     "name": "Superhero Sim",
-    "playing": 21289,
+    "playing": 22380,
     "root_place_id": 126076748899817,
-    "creator": "",
-    "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-a3a6d6499744fc5fde9e4658aba8039b/150/150/Image/Png/noFilter",
+    "creator": "GG Survive",
+    "visits": 6116690,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-ac502d9b5380af125c00fbc49ac3e2e9/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 13
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10786736060,
+    "rootPlaceId": 126076748899817,
+    "name": "Superhero Sim",
+    "description": "Fly over the city, answer emergency calls and save everyone!\n\n🦸 Rip open your shirt and launch into the sky in your hero suit\n🚌 Hold up a bus on a collapsing bridge, lift a sinking ferry, stop a runaway train\n✈️ Catch a falling seaplane by the wing and bring it down safely\n🔥 Carry people off a burning tower\n👊 Punch muggers, throw thieves and stop a store robbery\n🔫 Break up a gang war in the alley: keep moving, they shoot where you were!\n⚡ Beat Surge, the villain who blacks out the city\n💥 Smash straight through skyscrapers at full speed\n💰 Earn cash for every rescue and upgrade punch, eye beams, flight and grip\n🎨 Unlock suits and glowing flight trails\n\nControls: Jump twice to fly · Left click to punch · Hold right click for eye beams · E to grab and lift\n\n👍 Like and favorite for new calls!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 978388557,
+      "name": "GG Survive",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 22380,
+    "visits": 6116690,
+    "maxPlayers": 1,
+    "created": "2026-12-13T10:34:27.285Z",
+    "updated": "2026-12-25T17:00:04.766Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 231706,
+    "canonicalUrlPath": "/games/126076748899817/Superhero-Sim",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10786736060,
@@ -26,16 +66,16 @@
         "verified": false
       },
       "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-a3a6d6499744fc5fde9e4658aba8039b/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-ac502d9b5380af125c00fbc49ac3e2e9/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-12-13T10:34:27.285Z",
-      "updated": "2026-12-25T16:00:48.777Z",
-      "playing": 21414,
-      "visits": 5997049,
-      "favorites": 227406,
-      "likes": 10859,
-      "dislikes": 700,
-      "likeRatio": 93.9,
+      "updated": "2026-12-25T17:00:04.766Z",
+      "playing": 22380,
+      "visits": 6123938,
+      "favorites": 231789,
+      "likes": 11067,
+      "dislikes": 706,
+      "likeRatio": 94,
       "peak": 31627,
       "peakAt": 1798133400,
       "trackedSince": 1798001376,
@@ -44,7 +84,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 18295,
+        "avgPlaying": 18070,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +105,6 @@
         }
       },
       "spark": [
-        26732,
-        30118,
         31627,
         31200,
         30358,
@@ -112,18 +150,27 @@
         20769,
         20546,
         20570,
-        21371
+        21371,
+        22793,
+        22380
       ],
       "url": "https://www.roblox.com/games/126076748899817",
-      "change1h": 4.2,
-      "change24h": 16.2,
+      "change1h": 4.7,
+      "change24h": -25.7,
       "updates": [
+        {
+          "ts": 1798216200,
+          "playing": 22793,
+          "before": 20610,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798204500,
           "playing": 19011,
           "before": 16488,
-          "after": 20447,
-          "pct": 24
+          "after": 20610,
+          "pct": 25
         },
         {
           "ts": 1798192800,
@@ -180,13 +227,6 @@
           "before": 10747,
           "after": 16013,
           "pct": 49
-        },
-        {
-          "ts": 1798091100,
-          "playing": 9593,
-          "before": 9389,
-          "after": 10747,
-          "pct": 14.5
         }
       ]
     }
@@ -968,6 +1008,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-18T02:41:17.055Z",
       "updated": "2026-12-18T11:46:45.314Z"
+    },
+    {
+      "id": 2132860074,
+      "productId": 3752143243,
+      "name": "Void",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Void",
+      "displayDescription": "Unlock Void permanently. Float above the city and use telekinesis to lift and throw your targets.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-25T16:53:55.138Z",
+      "updated": "2026-12-25T16:54:29.451Z"
     },
     {
       "id": 2133514928,
@@ -1770,6 +1831,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-18T02:41:17.055Z",
         "updated": "2026-12-18T11:46:45.314Z"
+      },
+      {
+        "id": 2132860074,
+        "productId": 3752143243,
+        "name": "Void",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Void",
+        "displayDescription": "Unlock Void permanently. Float above the city and use telekinesis to lift and throw your targets.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-25T16:53:55.138Z",
+        "updated": "2026-12-25T16:54:29.451Z"
       },
       {
         "id": 2133514928,
