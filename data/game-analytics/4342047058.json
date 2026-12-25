@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 4342047058,
-  "checked_at": "2026-12-24T15:14:03Z",
+  "checked_at": "2026-12-25T11:07:06Z",
   "chart_entry": {
     "universe_id": 4342047058,
     "name": "[CHRISTMAS] Guts & Blackpowder",
-    "playing": 19346,
+    "playing": 16926,
     "root_place_id": 12334109280,
     "creator": "Guts & Blackpowder",
-    "visits": 662181915,
+    "visits": 663086444,
     "icon_url": "https://tr.rbxcdn.com/180DAY-4f9af6b498b4a1044f67f2d9c148b22e/150/150/Image/Png/noFilter",
-    "rank_change": -18,
-    "rank": 98
+    "rank_change": null,
+    "rank": 85
   },
   "robloxGame": null,
   "secondary": {
@@ -29,43 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-4f9af6b498b4a1044f67f2d9c148b22e/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2023-01-31T05:45:51.933Z",
-      "updated": "2026-12-24T09:25:06.098Z",
-      "playing": 19311,
-      "visits": 662186145,
-      "favorites": 1421079,
-      "likes": 554584,
-      "dislikes": 36569,
+      "updated": "2026-12-25T04:43:29.942Z",
+      "playing": 17077,
+      "visits": 663090562,
+      "favorites": 1421966,
+      "likes": 554899,
+      "dislikes": 36583,
       "likeRatio": 93.8,
       "peak": 64136,
       "peakAt": 1795310100,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 43303,
-        "lowUsd": 25982,
-        "highUsd": 69285,
-        "monthlyRobux": 11395635,
-        "avgPlaying": 14721,
+        "monthlyUsd": 40782,
+        "lowUsd": 24469,
+        "highUsd": 65251,
+        "monthlyRobux": 10732137,
+        "avgPlaying": 20368,
         "basis": "Top Earning chart",
-        "earningRank": 282,
+        "earningRank": 298,
         "tiers": {
           "low": {
-            "usd": 25982,
-            "robux": 6837381
+            "usd": 24469,
+            "robux": 6439282
           },
           "typical": {
-            "usd": 43303,
-            "robux": 11395635
+            "usd": 40782,
+            "robux": 10732137
           },
           "high": {
-            "usd": 69285,
-            "robux": 18233016
+            "usd": 65251,
+            "robux": 17171420
           }
         }
       },
       "spark": [
-        11189,
-        10956,
-        10507,
         10177,
         9529,
         9205,
@@ -110,12 +107,22 @@
         23130,
         22444,
         21089,
-        20179
+        20179,
+        18774,
+        17654,
+        16986
       ],
       "url": "https://www.roblox.com/games/12334109280",
-      "change1h": -11,
-      "change24h": 99.5,
+      "change1h": null,
+      "change24h": -8.3,
       "updates": [
+        {
+          "ts": 1798195500,
+          "playing": 16451,
+          "before": null,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798104600,
           "playing": 15603,
@@ -178,13 +185,6 @@
           "before": 7257,
           "after": 6194,
           "pct": -14.7
-        },
-        {
-          "ts": 1797293700,
-          "playing": 6313,
-          "before": 5914,
-          "after": 7157,
-          "pct": 21
         }
       ]
     }
@@ -212,27 +212,6 @@
       "updated": "2026-11-22T00:32:41.429Z"
     },
     {
-      "id": 2093463544,
-      "productId": 3733308361,
-      "name": "Regiment Pack 16",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 16911831,
-        "name": "Guts & Blackpowder",
-        "deprecatedId": 4293786496
-      },
-      "displayName": "Regiment Pack 16",
-      "displayDescription": "Unlock 3 exclusive Regiments: \r\nChasseurs de Montagne\r\nCompagnie d'élite du 15ème Régiment de Dragons\r\nMansfeldsches Pionier-Batallion\r\n\r\nPlease note that Regiment choice is map dependent.",
-      "displayIconImageAssetId": 89117046786538,
-      "created": "2026-11-19T01:28:40.072Z",
-      "updated": "2026-11-22T00:32:49.044Z"
-    },
-    {
       "id": 1008856268,
       "productId": 2676749573,
       "name": "Regiment Pack 9",
@@ -252,6 +231,27 @@
       "displayIconImageAssetId": 127146537007748,
       "created": "2024-12-19T06:11:58.733Z",
       "updated": "2026-11-20T19:07:05.651Z"
+    },
+    {
+      "id": 2093463544,
+      "productId": 3733308361,
+      "name": "Regiment Pack 16",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 16911831,
+        "name": "Guts & Blackpowder",
+        "deprecatedId": 4293786496
+      },
+      "displayName": "Regiment Pack 16",
+      "displayDescription": "Unlock 3 exclusive Regiments: \r\nChasseurs de Montagne\r\nCompagnie d'élite du 15ème Régiment de Dragons\r\nMansfeldsches Pionier-Batallion\r\n\r\nPlease note that Regiment choice is map dependent.",
+      "displayIconImageAssetId": 89117046786538,
+      "created": "2026-11-19T01:28:40.072Z",
+      "updated": "2026-11-22T00:32:49.044Z"
     },
     {
       "id": 219365289,
@@ -1014,27 +1014,6 @@
         "updated": "2026-11-22T00:32:41.429Z"
       },
       {
-        "id": 2093463544,
-        "productId": 3733308361,
-        "name": "Regiment Pack 16",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 16911831,
-          "name": "Guts & Blackpowder",
-          "deprecatedId": 4293786496
-        },
-        "displayName": "Regiment Pack 16",
-        "displayDescription": "Unlock 3 exclusive Regiments: \r\nChasseurs de Montagne\r\nCompagnie d'élite du 15ème Régiment de Dragons\r\nMansfeldsches Pionier-Batallion\r\n\r\nPlease note that Regiment choice is map dependent.",
-        "displayIconImageAssetId": 89117046786538,
-        "created": "2026-11-19T01:28:40.072Z",
-        "updated": "2026-11-22T00:32:49.044Z"
-      },
-      {
         "id": 1008856268,
         "productId": 2676749573,
         "name": "Regiment Pack 9",
@@ -1054,6 +1033,27 @@
         "displayIconImageAssetId": 127146537007748,
         "created": "2024-12-19T06:11:58.733Z",
         "updated": "2026-11-20T19:07:05.651Z"
+      },
+      {
+        "id": 2093463544,
+        "productId": 3733308361,
+        "name": "Regiment Pack 16",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 16911831,
+          "name": "Guts & Blackpowder",
+          "deprecatedId": 4293786496
+        },
+        "displayName": "Regiment Pack 16",
+        "displayDescription": "Unlock 3 exclusive Regiments: \r\nChasseurs de Montagne\r\nCompagnie d'élite du 15ème Régiment de Dragons\r\nMansfeldsches Pionier-Batallion\r\n\r\nPlease note that Regiment choice is map dependent.",
+        "displayIconImageAssetId": 89117046786538,
+        "created": "2026-11-19T01:28:40.072Z",
+        "updated": "2026-11-22T00:32:49.044Z"
       },
       {
         "id": 219365289,
