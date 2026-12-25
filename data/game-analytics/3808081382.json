@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 3808081382,
-  "checked_at": "2026-12-25T01:31:15Z",
+  "checked_at": "2026-12-25T04:18:41Z",
   "chart_entry": {
     "universe_id": 3808081382,
     "name": "The Strongest Battlegrounds",
-    "playing": 77014,
+    "playing": 146680,
     "root_place_id": 10449761463,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-7b7874f4274e0a0ea39a3957c419d7ff/150/150/Image/Png/noFilter",
-    "rank_change": 0,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-626ff7dfa38ca3e268be77f44f70cef1/150/150/Image/Png/noFilter",
+    "rank_change": null,
     "rank": 5
   },
   "robloxGame": null,
@@ -26,47 +26,45 @@
         "verified": true
       },
       "genre": "Action",
-      "icon": "https://tr.rbxcdn.com/180DAY-7b7874f4274e0a0ea39a3957c419d7ff/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-626ff7dfa38ca3e268be77f44f70cef1/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2022-08-02T09:26:24.09Z",
-      "updated": "2026-12-25T00:23:31.148Z",
-      "playing": 77002,
-      "visits": 19919773582,
-      "favorites": 7954838,
-      "likes": 5429509,
-      "dislikes": 1055792,
+      "updated": "2026-12-25T04:18:12.704Z",
+      "playing": 149529,
+      "visits": 19920594635,
+      "favorites": 7961414,
+      "likes": 5429781,
+      "dislikes": 1055771,
       "likeRatio": 83.7,
       "peak": 163025,
       "peakAt": 1797886967,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 603090,
-        "lowUsd": 361854,
-        "highUsd": 964944,
-        "monthlyRobux": 158707889,
-        "avgPlaying": 96030,
-        "basis": "Top Earning chart",
-        "earningRank": 25,
+        "monthlyUsd": 24401,
+        "lowUsd": 9760,
+        "highUsd": 61002,
+        "monthlyRobux": 6421274,
+        "avgPlaying": 91904,
+        "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 361854,
-            "robux": 95224733
+            "usd": 9760,
+            "robux": 2568509,
+            "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 603090,
-            "robux": 158707889
+            "usd": 24401,
+            "robux": 6421274,
+            "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 964944,
-            "robux": 253932622
+            "usd": 61002,
+            "robux": 16053184,
+            "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        106421,
-        108026,
-        108479,
-        105761,
         105745,
         103504,
         101337,
@@ -110,18 +108,29 @@
         79395,
         79504,
         77383,
-        77002
+        77002,
+        83312,
+        86196,
+        10,
+        138209
       ],
       "url": "https://www.roblox.com/games/10449761463",
-      "change1h": -3.1,
-      "change24h": -26.4,
+      "change1h": null,
+      "change24h": 42.6,
       "updates": [
+        {
+          "ts": 1798170300,
+          "playing": 10,
+          "before": 71495,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798158600,
           "playing": 79504,
           "before": 83368,
-          "after": 77446,
-          "pct": -7.1
+          "after": 71495,
+          "pct": -14.2
         },
         {
           "ts": 1798137000,
@@ -178,13 +187,6 @@
           "before": 56720,
           "after": 125137,
           "pct": 120.6
-        },
-        {
-          "ts": 1797867900,
-          "playing": 77400,
-          "before": 76545,
-          "after": 72516,
-          "pct": -5.3
         }
       ]
     }

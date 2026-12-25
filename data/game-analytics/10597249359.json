@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10597249359,
-  "checked_at": "2026-12-25T03:16:39Z",
+  "checked_at": "2026-12-25T04:23:25Z",
   "chart_entry": {
     "universe_id": 10597249359,
     "name": "Gyeonil School",
-    "playing": 9245,
+    "playing": 9638,
     "root_place_id": 87035032663611,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9c4ec7a40d4ac43d8dfa48e37601a0c7/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 97
+    "rank_change": -2,
+    "rank": 99
   },
   "robloxGame": null,
   "secondary": {
@@ -29,37 +29,37 @@
       "icon": "https://tr.rbxcdn.com/180DAY-9c4ec7a40d4ac43d8dfa48e37601a0c7/150/150/Image/Png/noFilter",
       "maxPlayers": 66,
       "created": "2026-07-30T11:26:49.437Z",
-      "updated": "2026-12-24T17:03:27.039Z",
-      "playing": 9274,
-      "visits": 9000271,
-      "favorites": 53000,
-      "likes": 21720,
-      "dislikes": 1597,
+      "updated": "2026-12-25T03:39:41.819Z",
+      "playing": 9696,
+      "visits": 9042299,
+      "favorites": 53228,
+      "likes": 21804,
+      "dislikes": 1599,
       "likeRatio": 93.2,
       "peak": 15097,
       "peakAt": 1798039800,
       "trackedSince": 1797721200,
       "estRevenue": {
-        "monthlyUsd": 24512,
-        "lowUsd": 9805,
-        "highUsd": 61281,
-        "monthlyRobux": 6450606,
-        "avgPlaying": 9508,
+        "monthlyUsd": 24401,
+        "lowUsd": 9760,
+        "highUsd": 61002,
+        "monthlyRobux": 6421274,
+        "avgPlaying": 9513,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9805,
-            "robux": 2580243,
+            "usd": 9760,
+            "robux": 2568509,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24512,
-            "robux": 6450606,
+            "usd": 24401,
+            "robux": 6421274,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61281,
-            "robux": 16126516,
+            "usd": 61002,
+            "robux": 16053184,
             "robuxPerPlayerHour": 8.3
           }
         }
@@ -94,12 +94,21 @@
         8465,
         9065,
         9451,
-        9274
+        9274,
+        9588,
+        9552
       ],
       "url": "https://www.roblox.com/games/87035032663611",
-      "change1h": 2.3,
+      "change1h": 3.1,
       "change24h": null,
       "updates": [
+        {
+          "ts": 1798170300,
+          "playing": 9588,
+          "before": 8923,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798133400,
           "playing": 14339,
@@ -162,13 +171,6 @@
           "before": 12263,
           "after": 11801,
           "pct": -3.8
-        },
-        {
-          "ts": 1797762600,
-          "playing": 10778,
-          "before": 11548,
-          "after": 11576,
-          "pct": 0.2
         }
       ]
     }
