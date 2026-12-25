@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10781799339,
-  "checked_at": "2026-12-25T18:00:59Z",
+  "checked_at": "2026-12-25T19:14:54Z",
   "chart_entry": {
     "universe_id": 10781799339,
     "name": "[Duels!] Trapper FFA",
-    "playing": 5135,
+    "playing": 5153,
     "root_place_id": 97696346552779,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 20,
       "created": "2026-12-06T12:19:02.051Z",
       "updated": "2026-12-25T13:18:38.246Z",
-      "playing": 5052,
-      "visits": 1987748,
-      "favorites": 3983,
-      "likes": 1405,
-      "dislikes": 1912,
-      "likeRatio": 42.4,
+      "playing": 5221,
+      "visits": 2022350,
+      "favorites": 4052,
+      "likes": 1431,
+      "dislikes": 1933,
+      "likeRatio": 42.5,
       "peak": 6329,
       "peakAt": 1798050600,
       "trackedSince": 1797971400,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 3569,
+        "avgPlaying": 3568,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        5633,
-        5475,
         5493,
         5214,
         4944,
@@ -112,11 +110,13 @@
         4957,
         4813,
         5196,
-        5052
+        5052,
+        5209,
+        5177
       ],
       "url": "https://www.roblox.com/games/97696346552779",
-      "change1h": 5,
-      "change24h": -9.2,
+      "change1h": 1.9,
+      "change24h": -6.3,
       "updates": [
         {
           "ts": 1798157700,
@@ -214,27 +214,6 @@
       "updated": "2026-12-09T21:06:51.512Z"
     },
     {
-      "id": 2114159772,
-      "productId": 3742152001,
-      "name": "2x Cash",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 199737704,
-        "name": "I'm Solo",
-        "deprecatedId": 12125225939
-      },
-      "displayName": "2x Cash",
-      "displayDescription": "Double Cash from every kill and every bounty, for good.",
-      "displayIconImageAssetId": 76542148059263,
-      "created": "2026-12-09T21:06:56.713Z",
-      "updated": "2026-12-09T21:06:56.713Z"
-    },
-    {
       "id": 2132233176,
       "productId": 3750280814,
       "name": "MVP",
@@ -256,12 +235,12 @@
       "updated": "2026-12-23T10:09:34.607Z"
     },
     {
-      "id": 2114357968,
-      "productId": 3742151979,
-      "name": "2x XP",
+      "id": 2114159772,
+      "productId": 3742152001,
+      "name": "2x Cash",
       "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -270,11 +249,11 @@
         "name": "I'm Solo",
         "deprecatedId": 12125225939
       },
-      "displayName": "2x XP",
-      "displayDescription": "Level up twice as fast, for good.",
-      "displayIconImageAssetId": 105844080071619,
-      "created": "2026-12-09T21:06:52.847Z",
-      "updated": "2026-12-23T10:09:31.972Z"
+      "displayName": "2x Cash",
+      "displayDescription": "Double Cash from every kill and every bounty, for good.",
+      "displayIconImageAssetId": 76542148059263,
+      "created": "2026-12-09T21:06:56.713Z",
+      "updated": "2026-12-09T21:06:56.713Z"
     },
     {
       "id": 2132371202,
@@ -296,6 +275,27 @@
       "displayIconImageAssetId": 128369381759698,
       "created": "2026-12-22T23:55:53.24Z",
       "updated": "2026-12-23T10:09:33.95Z"
+    },
+    {
+      "id": 2114357968,
+      "productId": 3742151979,
+      "name": "2x XP",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 199737704,
+        "name": "I'm Solo",
+        "deprecatedId": 12125225939
+      },
+      "displayName": "2x XP",
+      "displayDescription": "Level up twice as fast, for good.",
+      "displayIconImageAssetId": 105844080071619,
+      "created": "2026-12-09T21:06:52.847Z",
+      "updated": "2026-12-23T10:09:31.972Z"
     },
     {
       "id": 2116872252,
@@ -407,27 +407,6 @@
         "updated": "2026-12-09T21:06:51.512Z"
       },
       {
-        "id": 2114159772,
-        "productId": 3742152001,
-        "name": "2x Cash",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 199737704,
-          "name": "I'm Solo",
-          "deprecatedId": 12125225939
-        },
-        "displayName": "2x Cash",
-        "displayDescription": "Double Cash from every kill and every bounty, for good.",
-        "displayIconImageAssetId": 76542148059263,
-        "created": "2026-12-09T21:06:56.713Z",
-        "updated": "2026-12-09T21:06:56.713Z"
-      },
-      {
         "id": 2132233176,
         "productId": 3750280814,
         "name": "MVP",
@@ -449,12 +428,12 @@
         "updated": "2026-12-23T10:09:34.607Z"
       },
       {
-        "id": 2114357968,
-        "productId": 3742151979,
-        "name": "2x XP",
+        "id": 2114159772,
+        "productId": 3742152001,
+        "name": "2x Cash",
         "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -463,11 +442,11 @@
           "name": "I'm Solo",
           "deprecatedId": 12125225939
         },
-        "displayName": "2x XP",
-        "displayDescription": "Level up twice as fast, for good.",
-        "displayIconImageAssetId": 105844080071619,
-        "created": "2026-12-09T21:06:52.847Z",
-        "updated": "2026-12-23T10:09:31.972Z"
+        "displayName": "2x Cash",
+        "displayDescription": "Double Cash from every kill and every bounty, for good.",
+        "displayIconImageAssetId": 76542148059263,
+        "created": "2026-12-09T21:06:56.713Z",
+        "updated": "2026-12-09T21:06:56.713Z"
       },
       {
         "id": 2132371202,
@@ -489,6 +468,27 @@
         "displayIconImageAssetId": 128369381759698,
         "created": "2026-12-22T23:55:53.24Z",
         "updated": "2026-12-23T10:09:33.95Z"
+      },
+      {
+        "id": 2114357968,
+        "productId": 3742151979,
+        "name": "2x XP",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 199737704,
+          "name": "I'm Solo",
+          "deprecatedId": 12125225939
+        },
+        "displayName": "2x XP",
+        "displayDescription": "Level up twice as fast, for good.",
+        "displayIconImageAssetId": 105844080071619,
+        "created": "2026-12-09T21:06:52.847Z",
+        "updated": "2026-12-23T10:09:31.972Z"
       },
       {
         "id": 2116872252,

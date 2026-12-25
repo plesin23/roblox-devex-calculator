@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10772501568,
-  "checked_at": "2026-12-25T18:01:32Z",
+  "checked_at": "2026-12-25T19:15:34Z",
   "chart_entry": {
     "universe_id": 10772501568,
     "name": "SUPES [BOMBSITE + STORM]",
-    "playing": 5450,
+    "playing": 5497,
     "root_place_id": 83200528182906,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2026-10-23T04:05:29.58Z",
       "updated": "2026-12-25T16:36:02.941Z",
-      "playing": 5399,
-      "visits": 2581110,
-      "favorites": 86284,
-      "likes": 11252,
-      "dislikes": 3119,
+      "playing": 5472,
+      "visits": 2594182,
+      "favorites": 86566,
+      "likes": 11318,
+      "dislikes": 3131,
       "likeRatio": 78.3,
       "peak": 6436,
       "peakAt": 1797706800,
@@ -44,7 +44,7 @@
         "lowUsd": 105048,
         "highUsd": 280128,
         "monthlyRobux": 46073634,
-        "avgPlaying": 4650,
+        "avgPlaying": 4705,
         "basis": "Top Earning chart",
         "earningRank": 78,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        4272,
-        4247,
         4200,
         4985,
         5701,
@@ -110,18 +108,20 @@
         5352,
         5368,
         5518,
-        5399
+        5399,
+        5513,
+        5472
       ],
       "url": "https://www.roblox.com/games/83200528182906",
-      "change1h": 0.6,
-      "change24h": 29.9,
+      "change1h": -0.5,
+      "change24h": 30.5,
       "updates": [
         {
           "ts": 1798214400,
           "playing": 5250,
           "before": 4901,
-          "after": 5394,
-          "pct": 10.1
+          "after": 5432,
+          "pct": 10.8
         },
         {
           "ts": 1798172100,
@@ -212,12 +212,12 @@
       "updated": "2026-12-16T02:01:27.417Z"
     },
     {
-      "id": 2075426406,
-      "productId": 3728757290,
-      "name": "2x Cash",
+      "id": 2124030802,
+      "productId": 3746567350,
+      "name": "Private Server+",
       "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
+      "price": 4499,
+      "userBasePriceInRobux": 4499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -226,11 +226,11 @@
         "name": "bird game okey",
         "deprecatedId": 4678123368
       },
-      "displayName": "2x Cash",
-      "displayDescription": "Double Cash forever from robberies, kills, bounty claims, heists, bags handed in, arrests and missions. Doesn't count for daily rewards.",
-      "displayIconImageAssetId": 96517715417937,
-      "created": "2026-11-06T07:47:23.057Z",
-      "updated": "2026-12-05T18:11:24.965Z"
+      "displayName": "Private Server+",
+      "displayDescription": "Unlock host admin controls, sandbox commands, power/weapon/vehicle spawning, events and server rules in your own Private Server.",
+      "displayIconImageAssetId": 78022699184246,
+      "created": "2026-12-16T02:02:33.774Z",
+      "updated": "2026-12-19T17:40:37.073Z"
     },
     {
       "id": 2076014384,
@@ -254,6 +254,27 @@
       "updated": "2026-12-14T23:51:57.129Z"
     },
     {
+      "id": 2075426406,
+      "productId": 3728757290,
+      "name": "2x Cash",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 32497330,
+        "name": "bird game okey",
+        "deprecatedId": 4678123368
+      },
+      "displayName": "2x Cash",
+      "displayDescription": "Double Cash forever from robberies, kills, bounty claims, heists, bags handed in, arrests and missions. Doesn't count for daily rewards.",
+      "displayIconImageAssetId": 96517715417937,
+      "created": "2026-11-06T07:47:23.057Z",
+      "updated": "2026-12-05T18:11:24.965Z"
+    },
+    {
       "id": 2099273891,
       "productId": 3736260049,
       "name": "Power Colours",
@@ -273,27 +294,6 @@
       "displayIconImageAssetId": 117719304577358,
       "created": "2026-11-25T22:10:00.763Z",
       "updated": "2026-12-05T18:11:46.7Z"
-    },
-    {
-      "id": 2124030802,
-      "productId": 3746567350,
-      "name": "Private Server+",
-      "isForSale": true,
-      "price": 4499,
-      "userBasePriceInRobux": 4499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 32497330,
-        "name": "bird game okey",
-        "deprecatedId": 4678123368
-      },
-      "displayName": "Private Server+",
-      "displayDescription": "Unlock host admin controls, sandbox commands, power/weapon/vehicle spawning, events and server rules in your own Private Server.",
-      "displayIconImageAssetId": 78022699184246,
-      "created": "2026-12-16T02:02:33.774Z",
-      "updated": "2026-12-19T17:40:37.073Z"
     },
     {
       "id": 2076086406,
@@ -552,12 +552,12 @@
         "updated": "2026-12-16T02:01:27.417Z"
       },
       {
-        "id": 2075426406,
-        "productId": 3728757290,
-        "name": "2x Cash",
+        "id": 2124030802,
+        "productId": 3746567350,
+        "name": "Private Server+",
         "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
+        "price": 4499,
+        "userBasePriceInRobux": 4499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -566,11 +566,11 @@
           "name": "bird game okey",
           "deprecatedId": 4678123368
         },
-        "displayName": "2x Cash",
-        "displayDescription": "Double Cash forever from robberies, kills, bounty claims, heists, bags handed in, arrests and missions. Doesn't count for daily rewards.",
-        "displayIconImageAssetId": 96517715417937,
-        "created": "2026-11-06T07:47:23.057Z",
-        "updated": "2026-12-05T18:11:24.965Z"
+        "displayName": "Private Server+",
+        "displayDescription": "Unlock host admin controls, sandbox commands, power/weapon/vehicle spawning, events and server rules in your own Private Server.",
+        "displayIconImageAssetId": 78022699184246,
+        "created": "2026-12-16T02:02:33.774Z",
+        "updated": "2026-12-19T17:40:37.073Z"
       },
       {
         "id": 2076014384,
@@ -594,6 +594,27 @@
         "updated": "2026-12-14T23:51:57.129Z"
       },
       {
+        "id": 2075426406,
+        "productId": 3728757290,
+        "name": "2x Cash",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 32497330,
+          "name": "bird game okey",
+          "deprecatedId": 4678123368
+        },
+        "displayName": "2x Cash",
+        "displayDescription": "Double Cash forever from robberies, kills, bounty claims, heists, bags handed in, arrests and missions. Doesn't count for daily rewards.",
+        "displayIconImageAssetId": 96517715417937,
+        "created": "2026-11-06T07:47:23.057Z",
+        "updated": "2026-12-05T18:11:24.965Z"
+      },
+      {
         "id": 2099273891,
         "productId": 3736260049,
         "name": "Power Colours",
@@ -613,27 +634,6 @@
         "displayIconImageAssetId": 117719304577358,
         "created": "2026-11-25T22:10:00.763Z",
         "updated": "2026-12-05T18:11:46.7Z"
-      },
-      {
-        "id": 2124030802,
-        "productId": 3746567350,
-        "name": "Private Server+",
-        "isForSale": true,
-        "price": 4499,
-        "userBasePriceInRobux": 4499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 32497330,
-          "name": "bird game okey",
-          "deprecatedId": 4678123368
-        },
-        "displayName": "Private Server+",
-        "displayDescription": "Unlock host admin controls, sandbox commands, power/weapon/vehicle spawning, events and server rules in your own Private Server.",
-        "displayIconImageAssetId": 78022699184246,
-        "created": "2026-12-16T02:02:33.774Z",
-        "updated": "2026-12-19T17:40:37.073Z"
       },
       {
         "id": 2076086406,

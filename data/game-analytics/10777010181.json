@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10777010181,
-  "checked_at": "2026-12-25T18:00:16Z",
+  "checked_at": "2026-12-25T19:14:21Z",
   "chart_entry": {
     "universe_id": 10777010181,
     "name": " VARO PVP ⚔️",
-    "playing": 5211,
+    "playing": 4679,
     "root_place_id": 112778548846400,
     "creator": "",
     "visits": null,
@@ -30,12 +30,12 @@
       "maxPlayers": 12,
       "created": "2026-11-15T22:41:55.231Z",
       "updated": "2026-12-25T15:20:01.7Z",
-      "playing": 5181,
-      "visits": 9479935,
-      "favorites": 22003,
-      "likes": 3432,
-      "dislikes": 1196,
-      "likeRatio": 74.2,
+      "playing": 4814,
+      "visits": 9527439,
+      "favorites": 22064,
+      "likes": 3442,
+      "dislikes": 1203,
+      "likeRatio": 74.1,
       "peak": 9889,
       "peakAt": 1798131600,
       "trackedSince": 1796583767,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 4848,
+        "avgPlaying": 4707,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,65 +65,65 @@
         }
       },
       "spark": [
-        9312,
-        8715,
-        7947,
-        7331,
-        6785,
-        6303,
-        5629,
-        5355,
-        4826,
-        4617,
-        3660,
-        3143,
-        3006,
+        7740,
+        7202,
+        6580,
+        5904,
+        5447,
+        5103,
+        4926,
+        4045,
+        3321,
+        3122,
         3055,
-        2921,
-        2974,
-        3086,
-        3330,
-        3280,
-        3507,
-        3568,
-        3629,
-        3505,
-        3648,
-        3827,
-        4150,
-        4306,
-        4355,
-        4415,
-        4539,
-        4812,
-        5093,
-        5199,
-        5383,
+        3003,
+        2914,
+        3042,
+        3191,
+        3333,
+        3454,
+        3472,
+        3528,
+        3519,
+        3620,
+        3655,
+        3947,
+        4149,
+        4227,
+        4282,
+        4518,
+        4595,
+        4983,
+        5068,
+        5292,
+        5296,
+        5292,
+        5406,
+        5505,
+        5535,
+        5603,
+        5559,
+        5618,
+        5178,
+        5257,
         5392,
-        5416,
-        5484,
-        5511,
-        5637,
-        5519,
-        5656,
-        5550,
-        5272,
-        5215,
-        5576,
-        5507,
-        5334,
-        5323
+        5514,
+        5311,
+        5401,
+        5279,
+        5134,
+        4836
       ],
       "url": "https://www.roblox.com/games/112778548846400",
-      "change1h": -2.4,
-      "change24h": -46.1,
+      "change1h": -7.5,
+      "change24h": -39.4,
       "updates": [
         {
           "ts": 1798212600,
           "playing": 5257,
           "before": 5522,
-          "after": 5375,
-          "pct": -2.6
+          "after": 5336,
+          "pct": -3.4
         },
         {
           "ts": 1798195500,
@@ -361,6 +361,27 @@
       "updated": "2026-12-24T20:04:07.709Z"
     },
     {
+      "id": 2132177685,
+      "productId": 3749271606,
+      "name": "Mace Ability Bundle",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Mace Ability Bundle",
+      "displayDescription": "All 6 Mace Abilities in one Bundle: Thunder, Whirlwind, Aether Impact, Singularity, Echo Hellfire & TNT Comet. Normal PvP & Practice only.",
+      "displayIconImageAssetId": 121258557482436,
+      "created": "2026-12-21T07:28:49.951Z",
+      "updated": "2026-12-24T20:24:30.154Z"
+    },
+    {
       "id": 2089877387,
       "productId": 3732378639,
       "name": "All Kits",
@@ -403,27 +424,6 @@
       "updated": "2026-12-24T20:05:36.996Z"
     },
     {
-      "id": 2132177685,
-      "productId": 3749271606,
-      "name": "Mace Ability Bundle",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Mace Ability Bundle",
-      "displayDescription": "All 6 Mace Abilities in one Bundle: Thunder, Whirlwind, Aether Impact, Singularity, Echo Hellfire & TNT Comet. Normal PvP & Practice only.",
-      "displayIconImageAssetId": 121258557482436,
-      "created": "2026-12-21T07:28:49.951Z",
-      "updated": "2026-12-24T20:24:30.154Z"
-    },
-    {
       "id": 2089217352,
       "productId": 3732378399,
       "name": "Kill Effect Pack",
@@ -443,90 +443,6 @@
       "displayIconImageAssetId": 106738147702711,
       "created": "2026-11-16T16:26:27.692Z",
       "updated": "2026-12-24T20:05:08.789Z"
-    },
-    {
-      "id": 2089973476,
-      "productId": 3732378538,
-      "name": "Kit: Blink",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Kit: Blink",
-      "displayDescription": "Unlocks the Blink kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-      "displayIconImageAssetId": 135766096525506,
-      "created": "2026-11-16T16:26:45.343Z",
-      "updated": "2026-12-24T20:02:41.304Z"
-    },
-    {
-      "id": 2088839452,
-      "productId": 3732378548,
-      "name": "Kit: Trapper",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Kit: Trapper",
-      "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-      "displayIconImageAssetId": 92231600002201,
-      "created": "2026-11-16T16:26:47.466Z",
-      "updated": "2026-12-24T20:10:03.726Z"
-    },
-    {
-      "id": 2117401030,
-      "productId": 3742550471,
-      "name": "Custom Name Color",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Custom Name Color",
-      "displayDescription": "Unlock 5 unique Solid Name Colors plus Flame and Glacier Gradients everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Cosmetic only.",
-      "displayIconImageAssetId": 130332851002124,
-      "created": "2026-12-10T15:48:00.089Z",
-      "updated": "2026-12-24T20:04:07.697Z"
-    },
-    {
-      "id": 2117413011,
-      "productId": 3742550488,
-      "name": "Rainbow Name",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Rainbow Name",
-      "displayDescription": "Unlock the exclusive Rainbow Prism Gradient Name everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Robux-only prestige cosmetic.",
-      "displayIconImageAssetId": 102913172657810,
-      "created": "2026-12-10T15:48:01.087Z",
-      "updated": "2026-12-24T20:04:41.62Z"
     },
     {
       "id": 2129879946,
@@ -550,6 +466,90 @@
       "updated": "2026-12-24T20:24:27.64Z"
     },
     {
+      "id": 2117413011,
+      "productId": 3742550488,
+      "name": "Rainbow Name",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Rainbow Name",
+      "displayDescription": "Unlock the exclusive Rainbow Prism Gradient Name everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Robux-only prestige cosmetic.",
+      "displayIconImageAssetId": 102913172657810,
+      "created": "2026-12-10T15:48:01.087Z",
+      "updated": "2026-12-24T20:04:41.62Z"
+    },
+    {
+      "id": 2088839452,
+      "productId": 3732378548,
+      "name": "Kit: Trapper",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Kit: Trapper",
+      "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+      "displayIconImageAssetId": 92231600002201,
+      "created": "2026-11-16T16:26:47.466Z",
+      "updated": "2026-12-24T20:10:03.726Z"
+    },
+    {
+      "id": 2089973476,
+      "productId": 3732378538,
+      "name": "Kit: Blink",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Kit: Blink",
+      "displayDescription": "Unlocks the Blink kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+      "displayIconImageAssetId": 135766096525506,
+      "created": "2026-11-16T16:26:45.343Z",
+      "updated": "2026-12-24T20:02:41.304Z"
+    },
+    {
+      "id": 2117401030,
+      "productId": 3742550471,
+      "name": "Custom Name Color",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Custom Name Color",
+      "displayDescription": "Unlock 5 unique Solid Name Colors plus Flame and Glacier Gradients everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Cosmetic only.",
+      "displayIconImageAssetId": 130332851002124,
+      "created": "2026-12-10T15:48:00.089Z",
+      "updated": "2026-12-24T20:04:07.697Z"
+    },
+    {
       "id": 2130642034,
       "productId": 3749270340,
       "name": "TNT Comet Mace Ability",
@@ -569,27 +569,6 @@
       "displayIconImageAssetId": 101526506474837,
       "created": "2026-12-21T07:25:19.173Z",
       "updated": "2026-12-24T20:24:29.724Z"
-    },
-    {
-      "id": 2089133501,
-      "productId": 3732378625,
-      "name": "Kit: Viper",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Kit: Viper",
-      "displayDescription": "Unlocks the Viper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-      "displayIconImageAssetId": 77066896194524,
-      "created": "2026-11-16T16:27:03.603Z",
-      "updated": "2026-12-24T20:10:03.738Z"
     },
     {
       "id": 2088755368,
@@ -634,6 +613,27 @@
       "updated": "2026-12-24T20:24:28.05Z"
     },
     {
+      "id": 2089133501,
+      "productId": 3732378625,
+      "name": "Kit: Viper",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Kit: Viper",
+      "displayDescription": "Unlocks the Viper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+      "displayIconImageAssetId": 77066896194524,
+      "created": "2026-11-16T16:27:03.603Z",
+      "updated": "2026-12-24T20:10:03.738Z"
+    },
+    {
       "id": 2132753714,
       "productId": 3749271597,
       "name": "Singularity Mace Ability",
@@ -676,6 +676,27 @@
       "updated": "2026-12-24T20:24:29.306Z"
     },
     {
+      "id": 2129975947,
+      "productId": 3749270322,
+      "name": "Aether Impact Mace Ability",
+      "isForSale": true,
+      "price": 119,
+      "userBasePriceInRobux": 119,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 488002653,
+        "name": "VARO SMP",
+        "deprecatedId": 11874790648
+      },
+      "displayName": "Aether Impact Mace Ability",
+      "displayDescription": "Mace Ability: Stores up to 3 Kinetic Charges on hits & blocks + mid-air RMB Air-Brake (5s CD, preserves fall height!) + golden shockwave Smash. Normal PvP, Duels & Practice.",
+      "displayIconImageAssetId": 117836610066271,
+      "created": "2026-12-21T07:25:16.72Z",
+      "updated": "2026-12-24T20:24:28.461Z"
+    },
+    {
       "id": 2133424736,
       "productId": 3751910884,
       "name": "Heaven Pack",
@@ -716,27 +737,6 @@
       "displayIconImageAssetId": 109900221936406,
       "created": "2026-12-25T09:06:27.738Z",
       "updated": "2026-12-25T09:14:10.814Z"
-    },
-    {
-      "id": 2129975947,
-      "productId": 3749270322,
-      "name": "Aether Impact Mace Ability",
-      "isForSale": true,
-      "price": 119,
-      "userBasePriceInRobux": 119,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 488002653,
-        "name": "VARO SMP",
-        "deprecatedId": 11874790648
-      },
-      "displayName": "Aether Impact Mace Ability",
-      "displayDescription": "Mace Ability: Stores up to 3 Kinetic Charges on hits & blocks + mid-air RMB Air-Brake (5s CD, preserves fall height!) + golden shockwave Smash. Normal PvP, Duels & Practice.",
-      "displayIconImageAssetId": 117836610066271,
-      "created": "2026-12-21T07:25:16.72Z",
-      "updated": "2026-12-24T20:24:28.461Z"
     },
     {
       "id": 2132654107,
@@ -1037,6 +1037,27 @@
         "updated": "2026-12-24T20:04:07.709Z"
       },
       {
+        "id": 2132177685,
+        "productId": 3749271606,
+        "name": "Mace Ability Bundle",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Mace Ability Bundle",
+        "displayDescription": "All 6 Mace Abilities in one Bundle: Thunder, Whirlwind, Aether Impact, Singularity, Echo Hellfire & TNT Comet. Normal PvP & Practice only.",
+        "displayIconImageAssetId": 121258557482436,
+        "created": "2026-12-21T07:28:49.951Z",
+        "updated": "2026-12-24T20:24:30.154Z"
+      },
+      {
         "id": 2089877387,
         "productId": 3732378639,
         "name": "All Kits",
@@ -1079,27 +1100,6 @@
         "updated": "2026-12-24T20:05:36.996Z"
       },
       {
-        "id": 2132177685,
-        "productId": 3749271606,
-        "name": "Mace Ability Bundle",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Mace Ability Bundle",
-        "displayDescription": "All 6 Mace Abilities in one Bundle: Thunder, Whirlwind, Aether Impact, Singularity, Echo Hellfire & TNT Comet. Normal PvP & Practice only.",
-        "displayIconImageAssetId": 121258557482436,
-        "created": "2026-12-21T07:28:49.951Z",
-        "updated": "2026-12-24T20:24:30.154Z"
-      },
-      {
         "id": 2089217352,
         "productId": 3732378399,
         "name": "Kill Effect Pack",
@@ -1119,90 +1119,6 @@
         "displayIconImageAssetId": 106738147702711,
         "created": "2026-11-16T16:26:27.692Z",
         "updated": "2026-12-24T20:05:08.789Z"
-      },
-      {
-        "id": 2089973476,
-        "productId": 3732378538,
-        "name": "Kit: Blink",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Kit: Blink",
-        "displayDescription": "Unlocks the Blink kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-        "displayIconImageAssetId": 135766096525506,
-        "created": "2026-11-16T16:26:45.343Z",
-        "updated": "2026-12-24T20:02:41.304Z"
-      },
-      {
-        "id": 2088839452,
-        "productId": 3732378548,
-        "name": "Kit: Trapper",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Kit: Trapper",
-        "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-        "displayIconImageAssetId": 92231600002201,
-        "created": "2026-11-16T16:26:47.466Z",
-        "updated": "2026-12-24T20:10:03.726Z"
-      },
-      {
-        "id": 2117401030,
-        "productId": 3742550471,
-        "name": "Custom Name Color",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Custom Name Color",
-        "displayDescription": "Unlock 5 unique Solid Name Colors plus Flame and Glacier Gradients everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Cosmetic only.",
-        "displayIconImageAssetId": 130332851002124,
-        "created": "2026-12-10T15:48:00.089Z",
-        "updated": "2026-12-24T20:04:07.697Z"
-      },
-      {
-        "id": 2117413011,
-        "productId": 3742550488,
-        "name": "Rainbow Name",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Rainbow Name",
-        "displayDescription": "Unlock the exclusive Rainbow Prism Gradient Name everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Robux-only prestige cosmetic.",
-        "displayIconImageAssetId": 102913172657810,
-        "created": "2026-12-10T15:48:01.087Z",
-        "updated": "2026-12-24T20:04:41.62Z"
       },
       {
         "id": 2129879946,
@@ -1226,6 +1142,90 @@
         "updated": "2026-12-24T20:24:27.64Z"
       },
       {
+        "id": 2117413011,
+        "productId": 3742550488,
+        "name": "Rainbow Name",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Rainbow Name",
+        "displayDescription": "Unlock the exclusive Rainbow Prism Gradient Name everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Robux-only prestige cosmetic.",
+        "displayIconImageAssetId": 102913172657810,
+        "created": "2026-12-10T15:48:01.087Z",
+        "updated": "2026-12-24T20:04:41.62Z"
+      },
+      {
+        "id": 2088839452,
+        "productId": 3732378548,
+        "name": "Kit: Trapper",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Kit: Trapper",
+        "displayDescription": "Unlocks the Trapper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+        "displayIconImageAssetId": 92231600002201,
+        "created": "2026-11-16T16:26:47.466Z",
+        "updated": "2026-12-24T20:10:03.726Z"
+      },
+      {
+        "id": 2089973476,
+        "productId": 3732378538,
+        "name": "Kit: Blink",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Kit: Blink",
+        "displayDescription": "Unlocks the Blink kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+        "displayIconImageAssetId": 135766096525506,
+        "created": "2026-11-16T16:26:45.343Z",
+        "updated": "2026-12-24T20:02:41.304Z"
+      },
+      {
+        "id": 2117401030,
+        "productId": 3742550471,
+        "name": "Custom Name Color",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Custom Name Color",
+        "displayDescription": "Unlock 5 unique Solid Name Colors plus Flame and Glacier Gradients everywhere your name appears: Chat, Killfeed, Tab List & NameTag above your head! Cosmetic only.",
+        "displayIconImageAssetId": 130332851002124,
+        "created": "2026-12-10T15:48:00.089Z",
+        "updated": "2026-12-24T20:04:07.697Z"
+      },
+      {
         "id": 2130642034,
         "productId": 3749270340,
         "name": "TNT Comet Mace Ability",
@@ -1245,27 +1245,6 @@
         "displayIconImageAssetId": 101526506474837,
         "created": "2026-12-21T07:25:19.173Z",
         "updated": "2026-12-24T20:24:29.724Z"
-      },
-      {
-        "id": 2089133501,
-        "productId": 3732378625,
-        "name": "Kit: Viper",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Kit: Viper",
-        "displayDescription": "Unlocks the Viper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
-        "displayIconImageAssetId": 77066896194524,
-        "created": "2026-11-16T16:27:03.603Z",
-        "updated": "2026-12-24T20:10:03.738Z"
       },
       {
         "id": 2088755368,
@@ -1310,6 +1289,27 @@
         "updated": "2026-12-24T20:24:28.05Z"
       },
       {
+        "id": 2089133501,
+        "productId": 3732378625,
+        "name": "Kit: Viper",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Kit: Viper",
+        "displayDescription": "Unlocks the Viper kit in Free for All and Duels right away. You can also unlock it for free by completing its quest. Every kit can be tried in Practice.",
+        "displayIconImageAssetId": 77066896194524,
+        "created": "2026-11-16T16:27:03.603Z",
+        "updated": "2026-12-24T20:10:03.738Z"
+      },
+      {
         "id": 2132753714,
         "productId": 3749271597,
         "name": "Singularity Mace Ability",
@@ -1352,6 +1352,27 @@
         "updated": "2026-12-24T20:24:29.306Z"
       },
       {
+        "id": 2129975947,
+        "productId": 3749270322,
+        "name": "Aether Impact Mace Ability",
+        "isForSale": true,
+        "price": 119,
+        "userBasePriceInRobux": 119,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 488002653,
+          "name": "VARO SMP",
+          "deprecatedId": 11874790648
+        },
+        "displayName": "Aether Impact Mace Ability",
+        "displayDescription": "Mace Ability: Stores up to 3 Kinetic Charges on hits & blocks + mid-air RMB Air-Brake (5s CD, preserves fall height!) + golden shockwave Smash. Normal PvP, Duels & Practice.",
+        "displayIconImageAssetId": 117836610066271,
+        "created": "2026-12-21T07:25:16.72Z",
+        "updated": "2026-12-24T20:24:28.461Z"
+      },
+      {
         "id": 2133424736,
         "productId": 3751910884,
         "name": "Heaven Pack",
@@ -1392,27 +1413,6 @@
         "displayIconImageAssetId": 109900221936406,
         "created": "2026-12-25T09:06:27.738Z",
         "updated": "2026-12-25T09:14:10.814Z"
-      },
-      {
-        "id": 2129975947,
-        "productId": 3749270322,
-        "name": "Aether Impact Mace Ability",
-        "isForSale": true,
-        "price": 119,
-        "userBasePriceInRobux": 119,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 488002653,
-          "name": "VARO SMP",
-          "deprecatedId": 11874790648
-        },
-        "displayName": "Aether Impact Mace Ability",
-        "displayDescription": "Mace Ability: Stores up to 3 Kinetic Charges on hits & blocks + mid-air RMB Air-Brake (5s CD, preserves fall height!) + golden shockwave Smash. Normal PvP, Duels & Practice.",
-        "displayIconImageAssetId": 117836610066271,
-        "created": "2026-12-21T07:25:16.72Z",
-        "updated": "2026-12-24T20:24:28.461Z"
       },
       {
         "id": 2132654107,

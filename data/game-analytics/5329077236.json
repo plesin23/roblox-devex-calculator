@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 5329077236,
-  "checked_at": "2026-12-25T18:01:22Z",
+  "checked_at": "2026-12-25T19:15:19Z",
   "chart_entry": {
     "universe_id": 5329077236,
     "name": "[🎄XMAS] Skibidi Tower Defense",
-    "playing": 11831,
+    "playing": 10792,
     "root_place_id": 15444929588,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 30,
       "created": "2023-11-24T09:36:51.007Z",
       "updated": "2026-12-25T17:04:37.153Z",
-      "playing": 11302,
-      "visits": 751852035,
-      "favorites": 1771837,
-      "likes": 506335,
-      "dislikes": 37832,
+      "playing": 11074,
+      "visits": 751912912,
+      "favorites": 1771869,
+      "likes": 506356,
+      "dislikes": 37835,
       "likeRatio": 93,
       "peak": 20043,
       "peakAt": 1798135200,
@@ -44,7 +44,7 @@
         "lowUsd": 38800,
         "highUsd": 103465,
         "monthlyRobux": 17017340,
-        "avgPlaying": 14020,
+        "avgPlaying": 13649,
         "basis": "Top Earning chart",
         "earningRank": 195,
         "tiers": {
@@ -63,8 +63,6 @@
         }
       },
       "spark": [
-        19646,
-        17331,
         15330,
         13540,
         12332,
@@ -110,18 +108,20 @@
         15139,
         13629,
         13167,
-        11302
+        11302,
+        10704,
+        10122
       ],
       "url": "https://www.roblox.com/games/15444929588",
-      "change1h": -17.1,
-      "change24h": -43.6,
+      "change1h": 2.2,
+      "change24h": -32,
       "updates": [
         {
           "ts": 1798218900,
           "playing": 13343,
           "before": 16358,
-          "after": null,
-          "pct": null
+          "after": 11299,
+          "pct": -30.9
         },
         {
           "ts": 1798173900,
@@ -191,27 +191,6 @@
   },
   "passes": [
     {
-      "id": 672517325,
-      "productId": 1705500433,
-      "name": "Godly Luck",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 33397850,
-        "name": "SuperSkibidi Games",
-        "deprecatedId": 5239530190
-      },
-      "displayName": "Godly Luck",
-      "displayDescription": "",
-      "displayIconImageAssetId": 15733848857,
-      "created": "2023-12-15T00:10:11.79Z",
-      "updated": "2026-08-06T19:22:16.375Z"
-    },
-    {
       "id": 775836278,
       "productId": 1796749269,
       "name": "2x Speed",
@@ -231,6 +210,27 @@
       "displayIconImageAssetId": 17013305001,
       "created": "2024-04-04T22:35:53.507Z",
       "updated": "2026-08-07T03:35:11.511Z"
+    },
+    {
+      "id": 672517325,
+      "productId": 1705500433,
+      "name": "Godly Luck",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33397850,
+        "name": "SuperSkibidi Games",
+        "deprecatedId": 5239530190
+      },
+      "displayName": "Godly Luck",
+      "displayDescription": "",
+      "displayIconImageAssetId": 15733848857,
+      "created": "2023-12-15T00:10:11.79Z",
+      "updated": "2026-08-06T19:22:16.375Z"
     },
     {
       "id": 711655067,
@@ -275,27 +275,6 @@
       "updated": "2026-08-06T23:42:27.384Z"
     },
     {
-      "id": 663080884,
-      "productId": 1694362516,
-      "name": "Double Coins",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 33397850,
-        "name": "SuperSkibidi Games",
-        "deprecatedId": 5239530190
-      },
-      "displayName": "Double Coins",
-      "displayDescription": "",
-      "displayIconImageAssetId": 15462239407,
-      "created": "2023-11-25T19:27:24.198Z",
-      "updated": "2026-08-06T18:24:37.825Z"
-    },
-    {
       "id": 662658889,
       "productId": 1694362762,
       "name": "Ultra Lucky",
@@ -315,6 +294,27 @@
       "displayIconImageAssetId": 15462243133,
       "created": "2023-11-25T19:27:43.543Z",
       "updated": "2026-08-06T18:20:55.673Z"
+    },
+    {
+      "id": 663080884,
+      "productId": 1694362516,
+      "name": "Double Coins",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33397850,
+        "name": "SuperSkibidi Games",
+        "deprecatedId": 5239530190
+      },
+      "displayName": "Double Coins",
+      "displayDescription": "",
+      "displayIconImageAssetId": 15462239407,
+      "created": "2023-11-25T19:27:24.198Z",
+      "updated": "2026-08-06T18:24:37.825Z"
     },
     {
       "id": 663601246,
@@ -468,27 +468,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 672517325,
-        "productId": 1705500433,
-        "name": "Godly Luck",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 33397850,
-          "name": "SuperSkibidi Games",
-          "deprecatedId": 5239530190
-        },
-        "displayName": "Godly Luck",
-        "displayDescription": "",
-        "displayIconImageAssetId": 15733848857,
-        "created": "2023-12-15T00:10:11.79Z",
-        "updated": "2026-08-06T19:22:16.375Z"
-      },
-      {
         "id": 775836278,
         "productId": 1796749269,
         "name": "2x Speed",
@@ -508,6 +487,27 @@
         "displayIconImageAssetId": 17013305001,
         "created": "2024-04-04T22:35:53.507Z",
         "updated": "2026-08-07T03:35:11.511Z"
+      },
+      {
+        "id": 672517325,
+        "productId": 1705500433,
+        "name": "Godly Luck",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33397850,
+          "name": "SuperSkibidi Games",
+          "deprecatedId": 5239530190
+        },
+        "displayName": "Godly Luck",
+        "displayDescription": "",
+        "displayIconImageAssetId": 15733848857,
+        "created": "2023-12-15T00:10:11.79Z",
+        "updated": "2026-08-06T19:22:16.375Z"
       },
       {
         "id": 711655067,
@@ -552,27 +552,6 @@
         "updated": "2026-08-06T23:42:27.384Z"
       },
       {
-        "id": 663080884,
-        "productId": 1694362516,
-        "name": "Double Coins",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 33397850,
-          "name": "SuperSkibidi Games",
-          "deprecatedId": 5239530190
-        },
-        "displayName": "Double Coins",
-        "displayDescription": "",
-        "displayIconImageAssetId": 15462239407,
-        "created": "2023-11-25T19:27:24.198Z",
-        "updated": "2026-08-06T18:24:37.825Z"
-      },
-      {
         "id": 662658889,
         "productId": 1694362762,
         "name": "Ultra Lucky",
@@ -592,6 +571,27 @@
         "displayIconImageAssetId": 15462243133,
         "created": "2023-11-25T19:27:43.543Z",
         "updated": "2026-08-06T18:20:55.673Z"
+      },
+      {
+        "id": 663080884,
+        "productId": 1694362516,
+        "name": "Double Coins",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33397850,
+          "name": "SuperSkibidi Games",
+          "deprecatedId": 5239530190
+        },
+        "displayName": "Double Coins",
+        "displayDescription": "",
+        "displayIconImageAssetId": 15462239407,
+        "created": "2023-11-25T19:27:24.198Z",
+        "updated": "2026-08-06T18:24:37.825Z"
       },
       {
         "id": 663601246,
