@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10778738740,
-  "checked_at": "2026-12-25T23:00:10Z",
+  "checked_at": "2026-12-25T23:58:58Z",
   "chart_entry": {
     "universe_id": 10778738740,
     "name": "One Line",
-    "playing": 12482,
+    "playing": 11745,
     "root_place_id": 98998688231924,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-32f5b7ce8bcb8ec3dc40dd9c2278c67e/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 72
+    "rank_change": 2,
+    "rank": 70
   },
   "robloxGame": null,
   "secondary": {
@@ -30,11 +30,11 @@
       "maxPlayers": 6,
       "created": "2026-11-23T22:21:16.575Z",
       "updated": "2026-12-25T17:33:31.239Z",
-      "playing": 12388,
-      "visits": 9234088,
-      "favorites": 32694,
-      "likes": 2218,
-      "dislikes": 3605,
+      "playing": 11762,
+      "visits": 9311736,
+      "favorites": 32855,
+      "likes": 2236,
+      "dislikes": 3626,
       "likeRatio": 38.1,
       "peak": 17816,
       "peakAt": 1798224300,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 12628,
+        "avgPlaying": 12625,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        12098,
-        11283,
         9942,
         10098,
         9635,
@@ -112,11 +110,13 @@
         15264,
         14126,
         13436,
-        12846
+        12846,
+        11884,
+        11739
       ],
       "url": "https://www.roblox.com/games/98998688231924",
-      "change1h": -11.9,
-      "change24h": -1.8,
+      "change1h": -4.4,
+      "change24h": 6.3,
       "updates": [
         {
           "ts": 1798067700,
@@ -191,8 +191,54 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 2132772783,
+      "productId": 3749680311,
+      "name": "2x ink",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 719910986,
+        "name": "Draw the line",
+        "deprecatedId": 11958442198
+      },
+      "displayName": "2x ink",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-21T22:40:51.291Z",
+      "updated": "2026-12-23T17:59:05.573Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 2132772783,
+        "productId": 3749680311,
+        "name": "2x ink",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 719910986,
+          "name": "Draw the line",
+          "deprecatedId": 11958442198
+        },
+        "displayName": "2x ink",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-21T22:40:51.291Z",
+        "updated": "2026-12-23T17:59:05.573Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }
