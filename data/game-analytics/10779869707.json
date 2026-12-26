@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10779869707,
-  "checked_at": "2026-12-25T14:13:25Z",
+  "checked_at": "2026-12-26T10:57:20Z",
   "chart_entry": {
     "universe_id": 10779869707,
     "name": "محاكي الحوادث",
-    "playing": 14324,
+    "playing": 18449,
     "root_place_id": 101693721656489,
     "creator": "xLion Studio",
-    "visits": 11780992,
+    "visits": 13259455,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2b7287382748fb90c9777aeed817fab9/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 99
+    "rank_change": null,
+    "rank": 89
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10779869707,
+    "rootPlaceId": 101693721656489,
+    "name": "محاكي الحوادث",
+    "description": "«محاكي الحوادث» لعبة قيادة واقعية بتفاصيل ما لها حدود. كل سيارة فيها فيزياء حقيقية تحسب الوزن والتعليق والكفرات والمحرك لحظة بلحظة، وكل صدمة تترك أثرها: صدام يطيح، باب ينفتح، كفر ينفصل، وواجهة تنضغط مثل الواقع.\n\nاشتغلنا على كل سيارة بدقة، من القطع إلى الأنوار والأصوات، عشان تعيش متعة القيادة الحقيقية: هجولة على الإسفلت، تطعيس في النفود، وطريق سفر طويل.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 11355923,
+      "name": "xLion Studio",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 18464,
+    "visits": 13260847,
+    "maxPlayers": 30,
+    "created": "2026-11-29T20:33:53.635Z",
+    "updated": "2026-12-26T10:28:49.946Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Vehicle Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 19553,
+    "canonicalUrlPath": "/games/101693721656489/unnamed",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10779869707,
@@ -29,22 +69,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-2b7287382748fb90c9777aeed817fab9/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-11-29T20:33:53.635Z",
-      "updated": "2026-12-25T14:01:40.968Z",
-      "playing": 14272,
-      "visits": 11785587,
-      "favorites": 17813,
-      "likes": 8271,
-      "dislikes": 677,
+      "updated": "2026-12-26T10:28:49.946Z",
+      "playing": 18368,
+      "visits": 13265527,
+      "favorites": 19558,
+      "likes": 9007,
+      "dislikes": 739,
       "likeRatio": 92.4,
-      "peak": 17883,
-      "peakAt": 1798199100,
+      "peak": 18523,
+      "peakAt": 1798281900,
       "trackedSince": 1797368400,
       "estRevenue": {
         "monthlyUsd": 24345,
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 11339,
+        "avgPlaying": 14089,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,20 +105,6 @@
         }
       },
       "spark": [
-        13780,
-        14067,
-        14108,
-        11239,
-        5002,
-        3953,
-        3375,
-        2825,
-        2334,
-        4318,
-        6235,
-        10792,
-        11136,
-        13560,
         14687,
         14775,
         11543,
@@ -112,18 +138,53 @@
         16175,
         15195,
         14540,
-        14362
+        14362,
+        14078,
+        14419,
+        15249,
+        17442,
+        17373,
+        14098,
+        12361,
+        10151,
+        2901,
+        3407,
+        11920,
+        14567,
+        16906,
+        18523
       ],
       "url": "https://www.roblox.com/games/101693721656489",
-      "change1h": -5.4,
-      "change24h": 39.2,
+      "change1h": 16.5,
+      "change24h": 9.9,
       "updates": [
+        {
+          "ts": 1798275600,
+          "playing": 11920,
+          "before": 4169,
+          "after": 16510,
+          "pct": 296
+        },
+        {
+          "ts": 1798257600,
+          "playing": 2901,
+          "before": null,
+          "after": 3494,
+          "pct": null
+        },
+        {
+          "ts": 1798243200,
+          "playing": 7302,
+          "before": 12303,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798207200,
           "playing": 14362,
           "before": 16231,
-          "after": null,
-          "pct": null
+          "after": 15013,
+          "pct": -7.5
         },
         {
           "ts": 1798195500,
@@ -166,27 +227,6 @@
           "before": null,
           "after": 11322,
           "pct": null
-        },
-        {
-          "ts": 1798070400,
-          "playing": 4489,
-          "before": null,
-          "after": 3331,
-          "pct": null
-        },
-        {
-          "ts": 1798047900,
-          "playing": 12579,
-          "before": 13023,
-          "after": 10984,
-          "pct": -15.7
-        },
-        {
-          "ts": 1798036200,
-          "playing": 11349,
-          "before": 13135,
-          "after": 13023,
-          "pct": -0.9
         }
       ]
     }
@@ -298,6 +338,27 @@
       "updated": "2026-12-16T12:16:45.105Z"
     },
     {
+      "id": 2125139695,
+      "productId": 3746724511,
+      "name": "لوحة VIP ذهبية",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 11355923,
+        "name": "xLion Studio",
+        "deprecatedId": 2695972527
+      },
+      "displayName": "لوحة VIP ذهبية",
+      "displayDescription": "شكل لوحة VIP الذهبية لسيارتك",
+      "displayIconImageAssetId": 71715552545854,
+      "created": "2026-12-16T12:16:46.016Z",
+      "updated": "2026-12-16T12:16:46.016Z"
+    },
+    {
       "id": 2126994602,
       "productId": 3746724499,
       "name": "لوحة خضراء",
@@ -338,27 +399,6 @@
       "displayIconImageAssetId": 125877857464713,
       "created": "2026-12-16T12:16:43.264Z",
       "updated": "2026-12-16T12:16:43.264Z"
-    },
-    {
-      "id": 2125139695,
-      "productId": 3746724511,
-      "name": "لوحة VIP ذهبية",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 11355923,
-        "name": "xLion Studio",
-        "deprecatedId": 2695972527
-      },
-      "displayName": "لوحة VIP ذهبية",
-      "displayDescription": "شكل لوحة VIP الذهبية لسيارتك",
-      "displayIconImageAssetId": 71715552545854,
-      "created": "2026-12-16T12:16:46.016Z",
-      "updated": "2026-12-16T12:16:46.016Z"
     }
   ],
   "errors": [],
@@ -470,6 +510,27 @@
         "updated": "2026-12-16T12:16:45.105Z"
       },
       {
+        "id": 2125139695,
+        "productId": 3746724511,
+        "name": "لوحة VIP ذهبية",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 11355923,
+          "name": "xLion Studio",
+          "deprecatedId": 2695972527
+        },
+        "displayName": "لوحة VIP ذهبية",
+        "displayDescription": "شكل لوحة VIP الذهبية لسيارتك",
+        "displayIconImageAssetId": 71715552545854,
+        "created": "2026-12-16T12:16:46.016Z",
+        "updated": "2026-12-16T12:16:46.016Z"
+      },
+      {
         "id": 2126994602,
         "productId": 3746724499,
         "name": "لوحة خضراء",
@@ -510,27 +571,6 @@
         "displayIconImageAssetId": 125877857464713,
         "created": "2026-12-16T12:16:43.264Z",
         "updated": "2026-12-16T12:16:43.264Z"
-      },
-      {
-        "id": 2125139695,
-        "productId": 3746724511,
-        "name": "لوحة VIP ذهبية",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 11355923,
-          "name": "xLion Studio",
-          "deprecatedId": 2695972527
-        },
-        "displayName": "لوحة VIP ذهبية",
-        "displayDescription": "شكل لوحة VIP الذهبية لسيارتك",
-        "displayIconImageAssetId": 71715552545854,
-        "created": "2026-12-16T12:16:46.016Z",
-        "updated": "2026-12-16T12:16:46.016Z"
       }
     ],
     "nextPageToken": ""
