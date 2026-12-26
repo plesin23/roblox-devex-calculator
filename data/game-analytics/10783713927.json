@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10783713927,
-  "checked_at": "2026-12-26T15:57:17Z",
+  "checked_at": "2026-12-26T16:59:26Z",
   "chart_entry": {
     "universe_id": 10783713927,
     "name": "Truck Driver",
-    "playing": 27341,
+    "playing": 29034,
     "root_place_id": 133062995422672,
-    "creator": "Sioma Games",
-    "visits": 3168806,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-db5b3ce2fdc4612a033f6e30b01bf608/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 77
+    "rank_change": null,
+    "rank": 26
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10783713927,
+    "rootPlaceId": 133062995422672,
+    "name": "Truck Driver",
+    "description": "🚛 Become a truck driver and deliver cargo across the world!\n\nTake contracts, load your truck and hit the road. Drive through different lands, weather and towns. Keep your cargo safe, deliver on time and earn money!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 334918934,
+      "name": "Sioma Games",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 29063,
+    "visits": 3318037,
+    "maxPlayers": 50,
+    "created": "2026-12-10T06:25:18.1Z",
+    "updated": "2026-12-26T15:40:54.293Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Vehicle Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 82234,
+    "canonicalUrlPath": "/games/133062995422672/Truck-Driver",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10783713927,
@@ -30,43 +70,41 @@
       "maxPlayers": 50,
       "created": "2026-12-10T06:25:18.1Z",
       "updated": "2026-12-26T15:40:54.293Z",
-      "playing": 27288,
-      "visits": 3175465,
-      "favorites": 79000,
-      "likes": 2529,
-      "dislikes": 470,
-      "likeRatio": 84.3,
-      "peak": 27288,
-      "peakAt": 1798300637,
+      "playing": 29054,
+      "visits": 3321566,
+      "favorites": 82366,
+      "likes": 2674,
+      "dislikes": 491,
+      "likeRatio": 84.5,
+      "peak": 29064,
+      "peakAt": 1798303500,
       "trackedSince": 1798171200,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 14848,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 15631,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        11867,
-        12015,
         12242,
         12595,
         12866,
@@ -112,18 +150,20 @@
         25266,
         25714,
         25433,
-        26738
+        26738,
+        27938,
+        29064
       ],
       "url": "https://www.roblox.com/games/133062995422672",
-      "change1h": 6.5,
-      "change24h": 136.4,
+      "change1h": 6.2,
+      "change24h": 143.9,
       "updates": [
         {
           "ts": 1798294500,
           "playing": 25266,
           "before": 23130,
-          "after": 26027,
-          "pct": 12.5
+          "after": 26959,
+          "pct": 16.6
         },
         {
           "ts": 1798281000,

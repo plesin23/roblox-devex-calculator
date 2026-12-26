@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10786736060,
-  "checked_at": "2026-12-26T15:57:13Z",
+  "checked_at": "2026-12-26T16:59:18Z",
   "chart_entry": {
     "universe_id": 10786736060,
     "name": "[🎄] Superhero Sim",
-    "playing": 27354,
+    "playing": 30424,
     "root_place_id": 126076748899817,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-5a0e10f21613750791dcd238027e663a/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 12
+    "rank_change": 2,
+    "rank": 10
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10786736060,
+    "rootPlaceId": 126076748899817,
+    "name": "[🎄] Superhero Sim",
+    "description": "Fly over the city, answer emergency calls and save everyone!\n\n🦸 Rip open your shirt and launch into the sky in your hero suit\n🚌 Hold up a bus on a collapsing bridge, lift a sinking ferry, stop a runaway train\n✈️ Catch a falling seaplane by the wing and bring it down safely\n🔥 Carry people off a burning tower\n👊 Punch muggers, throw thieves and stop a store robbery\n🔫 Break up a gang war in the alley: keep moving, they shoot where you were!\n⚡ Beat Surge, the villain who blacks out the city\n💥 Smash straight through skyscrapers at full speed\n💰 Earn cash for every rescue and upgrade punch, eye beams, flight and grip\n🎨 Unlock suits and glowing flight trails\n\nControls: Jump twice to fly · Left click to punch · Hold right click for eye beams · E to grab and lift\n\n👍 Like and favorite for new calls!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 978388557,
+      "name": "GG Survive",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 30320,
+    "visits": 8913916,
+    "maxPlayers": 1,
+    "created": "2026-12-13T10:34:27.285Z",
+    "updated": "2026-12-26T16:51:46.086Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 330419,
+    "canonicalUrlPath": "/games/126076748899817/Superhero-Sim",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10786736060,
@@ -29,44 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-5a0e10f21613750791dcd238027e663a/150/150/Image/Png/noFilter",
       "maxPlayers": 1,
       "created": "2026-12-13T10:34:27.285Z",
-      "updated": "2026-12-26T15:42:21.551Z",
-      "playing": 27557,
-      "visits": 8746506,
-      "favorites": 324507,
-      "likes": 14942,
-      "dislikes": 958,
+      "updated": "2026-12-26T16:51:46.086Z",
+      "playing": 30175,
+      "visits": 8916924,
+      "favorites": 330616,
+      "likes": 15170,
+      "dislikes": 973,
       "likeRatio": 94,
       "peak": 31627,
       "peakAt": 1798133400,
       "trackedSince": 1798001376,
       "estRevenue": {
-        "monthlyUsd": 24401,
-        "lowUsd": 9760,
-        "highUsd": 61002,
-        "monthlyRobux": 6421274,
-        "avgPlaying": 20603,
+        "monthlyUsd": 24345,
+        "lowUsd": 9738,
+        "highUsd": 60864,
+        "monthlyRobux": 6406703,
+        "avgPlaying": 20950,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9760,
-            "robux": 2568509,
+            "usd": 9738,
+            "robux": 2562681,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24401,
-            "robux": 6421274,
+            "usd": 24345,
+            "robux": 6406703,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 61002,
-            "robux": 16053184,
+            "usd": 60864,
+            "robux": 16016758,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        22733,
-        22686,
         24923,
         26245,
         26144,
@@ -112,18 +150,20 @@
         26905,
         26953,
         26691,
-        27446
+        27446,
+        29354,
+        30536
       ],
       "url": "https://www.roblox.com/games/126076748899817",
-      "change1h": 2.9,
-      "change24h": 28.9,
+      "change1h": 9,
+      "change24h": 34.8,
       "updates": [
         {
           "ts": 1798295400,
           "playing": 26560,
           "before": 24271,
-          "after": 26984,
-          "pct": 11.2
+          "after": 28075,
+          "pct": 15.7
         },
         {
           "ts": 1798283700,
@@ -827,8 +867,8 @@
       "productId": 3752708099,
       "name": "Surfer",
       "isForSale": true,
-      "price": 1399,
-      "userBasePriceInRobux": 1399,
+      "price": 999,
+      "userBasePriceInRobux": 999,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -841,7 +881,7 @@
       "displayDescription": "Permanently unlock Surfer in the upcoming update. Ride the silver board, charge cosmic blasts and dash through enemies. Early purchases unlock automatically when you join an updated server.",
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-26T07:42:50.219Z",
-      "updated": "2026-12-26T15:20:42.269Z"
+      "updated": "2026-12-26T16:44:24.495Z"
     },
     {
       "id": 2132860074,
@@ -1671,8 +1711,8 @@
         "productId": 3752708099,
         "name": "Surfer",
         "isForSale": true,
-        "price": 1399,
-        "userBasePriceInRobux": 1399,
+        "price": 999,
+        "userBasePriceInRobux": 999,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1685,7 +1725,7 @@
         "displayDescription": "Permanently unlock Surfer in the upcoming update. Ride the silver board, charge cosmic blasts and dash through enemies. Early purchases unlock automatically when you join an updated server.",
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-26T07:42:50.219Z",
-        "updated": "2026-12-26T15:20:42.269Z"
+        "updated": "2026-12-26T16:44:24.495Z"
       },
       {
         "id": 2132860074,

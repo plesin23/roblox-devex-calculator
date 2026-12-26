@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10779859122,
-  "checked_at": "2026-12-26T15:55:46Z",
+  "checked_at": "2026-12-26T16:58:04Z",
   "chart_entry": {
     "universe_id": 10779859122,
     "name": "Thrift Off!",
-    "playing": 86878,
+    "playing": 88606,
     "root_place_id": 111608858745844,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-34b487725100fee75319d16372b3487a/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 7
+    "rank_change": -1,
+    "rank": 8
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10779859122,
+    "rootPlaceId": 111608858745844,
+    "name": "Thrift Off!",
+    "description": "Welcome to Thrift Off 👚\n\nHOW TO PLAY:\n👗 THRIFT for clothing!\n🆚 COMPETE for the best board using your clothing\n🏆 WIN rounds to earn cash and grow your collection! \n\nJoin the community for updates 💓 adding new styles every few days!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 783933330,
+      "name": "Thrift Alchemy",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 89313,
+    "visits": 37817045,
+    "maxPlayers": 12,
+    "created": "2026-11-29T19:39:37.849Z",
+    "updated": "2026-12-26T16:13:02.283Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Roleplay & Avatar Sim",
+    "genre_l2": "",
+    "untranslated_genre_l1": "roleplay_and_avatar_sim",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 233036,
+    "canonicalUrlPath": "/games/111608858745844/Thrift-Off",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10779859122,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-34b487725100fee75319d16372b3487a/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-29T19:39:37.849Z",
-      "updated": "2026-12-26T00:13:32.285Z",
-      "playing": 88092,
-      "visits": 37459310,
-      "favorites": 231980,
-      "likes": 57544,
-      "dislikes": 3313,
+      "updated": "2026-12-26T16:13:02.283Z",
+      "playing": 88809,
+      "visits": 37820198,
+      "favorites": 233036,
+      "likes": 57894,
+      "dislikes": 3331,
       "likeRatio": 94.6,
       "peak": 93486,
       "peakAt": 1797883200,
@@ -44,7 +84,7 @@
         "lowUsd": 296800,
         "highUsd": 791466,
         "monthlyRobux": 130175274,
-        "avgPlaying": 73108,
+        "avgPlaying": 73946,
         "basis": "Top Earning chart",
         "earningRank": 30,
         "tiers": {
@@ -63,8 +103,6 @@
         }
       },
       "spark": [
-        70355,
-        68518,
         70346,
         75499,
         79452,
@@ -110,12 +148,21 @@
         78949,
         81339,
         83396,
-        86696
+        86696,
+        89899,
+        87334
       ],
       "url": "https://www.roblox.com/games/111608858745844",
-      "change1h": 7.4,
-      "change24h": 26.6,
+      "change1h": 0.5,
+      "change24h": 25.4,
       "updates": [
+        {
+          "ts": 1798301700,
+          "playing": 89899,
+          "before": 81121,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798244100,
           "playing": 72959,
@@ -178,13 +225,6 @@
           "before": 66877,
           "after": 81324,
           "pct": 21.6
-        },
-        {
-          "ts": 1797903900,
-          "playing": 75014,
-          "before": 72752,
-          "after": 71632,
-          "pct": -1.5
         }
       ]
     }
