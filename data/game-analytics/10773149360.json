@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "universe_id": 10773149360,
-  "checked_at": "2026-12-26T16:59:51Z",
+  "checked_at": "2026-12-26T17:54:35Z",
   "chart_entry": {
     "universe_id": 10773149360,
     "name": "[WEAPONS] Half Punch",
-    "playing": 24887,
+    "playing": 29428,
     "root_place_id": 73547227876007,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-97fdf63e922e299e344f0b55c021318c/150/150/Image/Png/noFilter",
+    "icon_url": "https://tr.rbxcdn.com/180DAY-c47185a57dff61ff92c63afbb2bbb57f/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 45
   },
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 24777,
-    "visits": 176396747,
+    "playing": 29449,
+    "visits": 176558687,
     "maxPlayers": 7,
     "created": "2026-10-26T17:22:40.952Z",
     "updated": "2026-12-25T21:47:57.002Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "action",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 433266,
+    "favoritedCount": 433441,
     "canonicalUrlPath": "/games/73547227876007/Half-Punch",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -66,15 +66,15 @@
         "verified": false
       },
       "genre": "Action",
-      "icon": "https://tr.rbxcdn.com/180DAY-97fdf63e922e299e344f0b55c021318c/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-c47185a57dff61ff92c63afbb2bbb57f/150/150/Image/Png/noFilter",
       "maxPlayers": 7,
       "created": "2026-10-26T17:22:40.952Z",
       "updated": "2026-12-25T21:47:57.002Z",
-      "playing": 24615,
-      "visits": 176401238,
-      "favorites": 433269,
-      "likes": 320304,
-      "dislikes": 28179,
+      "playing": 29473,
+      "visits": 176565083,
+      "favorites": 433444,
+      "likes": 320463,
+      "dislikes": 28195,
       "likeRatio": 91.9,
       "peak": 130156,
       "peakAt": 1796585026,
@@ -84,7 +84,7 @@
         "lowUsd": 259046,
         "highUsd": 690789,
         "monthlyRobux": 113616582,
-        "avgPlaying": 21880,
+        "avgPlaying": 21963,
         "basis": "Top Earning chart",
         "earningRank": 34,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        24192,
-        25539,
         25321,
         26275,
         26720,
@@ -150,11 +148,13 @@
         22078,
         23714,
         24881,
-        25071
+        25071,
+        25996,
+        29172
       ],
       "url": "https://www.roblox.com/games/73547227876007",
-      "change1h": 1.8,
-      "change24h": 3.4,
+      "change1h": 19.7,
+      "change24h": 17.4,
       "updates": [
         {
           "ts": 1798160400,
@@ -231,27 +231,6 @@
   },
   "passes": [
     {
-      "id": 2058199692,
-      "productId": 3724415731,
-      "name": "Auras",
-      "isForSale": true,
-      "price": 220,
-      "userBasePriceInRobux": 220,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 597522028,
-        "name": "The Big G Studio",
-        "deprecatedId": 11902506839
-      },
-      "displayName": "Auras",
-      "displayDescription": "",
-      "displayIconImageAssetId": 112966766754578,
-      "created": "2026-10-30T23:58:59.095Z",
-      "updated": "2026-12-10T14:10:10.817Z"
-    },
-    {
       "id": 2099573195,
       "productId": 3735844468,
       "name": "PERMANENT Monster",
@@ -271,6 +250,27 @@
       "displayIconImageAssetId": 80035956647561,
       "created": "2026-11-24T20:19:20.338Z",
       "updated": "2026-11-24T20:57:06.858Z"
+    },
+    {
+      "id": 2058199692,
+      "productId": 3724415731,
+      "name": "Auras",
+      "isForSale": true,
+      "price": 220,
+      "userBasePriceInRobux": 220,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 597522028,
+        "name": "The Big G Studio",
+        "deprecatedId": 11902506839
+      },
+      "displayName": "Auras",
+      "displayDescription": "",
+      "displayIconImageAssetId": 112966766754578,
+      "created": "2026-10-30T23:58:59.095Z",
+      "updated": "2026-12-10T14:10:10.817Z"
     },
     {
       "id": 2067516372,
@@ -382,27 +382,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2058199692,
-        "productId": 3724415731,
-        "name": "Auras",
-        "isForSale": true,
-        "price": 220,
-        "userBasePriceInRobux": 220,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 597522028,
-          "name": "The Big G Studio",
-          "deprecatedId": 11902506839
-        },
-        "displayName": "Auras",
-        "displayDescription": "",
-        "displayIconImageAssetId": 112966766754578,
-        "created": "2026-10-30T23:58:59.095Z",
-        "updated": "2026-12-10T14:10:10.817Z"
-      },
-      {
         "id": 2099573195,
         "productId": 3735844468,
         "name": "PERMANENT Monster",
@@ -422,6 +401,27 @@
         "displayIconImageAssetId": 80035956647561,
         "created": "2026-11-24T20:19:20.338Z",
         "updated": "2026-11-24T20:57:06.858Z"
+      },
+      {
+        "id": 2058199692,
+        "productId": 3724415731,
+        "name": "Auras",
+        "isForSale": true,
+        "price": 220,
+        "userBasePriceInRobux": 220,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 597522028,
+          "name": "The Big G Studio",
+          "deprecatedId": 11902506839
+        },
+        "displayName": "Auras",
+        "displayDescription": "",
+        "displayIconImageAssetId": 112966766754578,
+        "created": "2026-10-30T23:58:59.095Z",
+        "updated": "2026-12-10T14:10:10.817Z"
       },
       {
         "id": 2067516372,

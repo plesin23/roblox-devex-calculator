@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 2668101271,
-  "checked_at": "2026-12-26T16:58:29Z",
+  "checked_at": "2026-12-26T17:53:39Z",
   "chart_entry": {
     "universe_id": 2668101271,
     "name": "Fling Things and People",
-    "playing": 51563,
+    "playing": 50578,
     "root_place_id": 6961824067,
     "creator": "",
     "visits": null,
@@ -13,47 +13,7 @@
     "rank_change": 0,
     "rank": 71
   },
-  "robloxGame": {
-    "id": 2668101271,
-    "rootPlaceId": 6961824067,
-    "name": "Fling Things and People",
-    "description": "A place where you can play with or fling various objects and players.",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 212140315,
-      "name": "Horomori",
-      "type": "User",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "Funny"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": true,
-    "copyingAllowed": false,
-    "playing": 51485,
-    "visits": 3889688950,
-    "maxPlayers": 25,
-    "created": "2021-06-16T13:57:11.12Z",
-    "updated": "2025-10-29T20:26:07.34Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR6",
-    "genre": "Comedy",
-    "genre_l1": "Simulation",
-    "genre_l2": "Physics Sim",
-    "untranslated_genre_l1": "simulation",
-    "isAllGenre": false,
-    "isFavoritedByUser": false,
-    "favoritedCount": 2739225,
-    "canonicalUrlPath": "/games/6961824067/Fling-Things-and-People",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 2668101271,
@@ -70,11 +30,11 @@
       "maxPlayers": 25,
       "created": "2021-06-16T13:57:11.12Z",
       "updated": "2025-10-29T20:26:07.34Z",
-      "playing": 51585,
-      "visits": 3889693387,
-      "favorites": 2739225,
-      "likes": 997379,
-      "dislikes": 240379,
+      "playing": 50331,
+      "visits": 3889911219,
+      "favorites": 2739339,
+      "likes": 997430,
+      "dislikes": 240380,
       "likeRatio": 80.6,
       "peak": 56977,
       "peakAt": 1798292700,
@@ -84,7 +44,7 @@
         "lowUsd": 25783,
         "highUsd": 68755,
         "monthlyRobux": 11308429,
-        "avgPlaying": 43484,
+        "avgPlaying": 43703,
         "basis": "Top Earning chart",
         "earningRank": 284,
         "tiers": {
@@ -103,8 +63,6 @@
         }
       },
       "spark": [
-        44910,
-        44540,
         43848,
         42692,
         41021,
@@ -150,11 +108,13 @@
         52906,
         52564,
         53099,
-        52098
+        52098,
+        50575,
+        50945
       ],
       "url": "https://www.roblox.com/games/6961824067",
-      "change1h": -3.3,
-      "change24h": 13.7,
+      "change1h": -2.4,
+      "change24h": 13.8,
       "updates": []
     }
   },
@@ -244,27 +204,6 @@
       "updated": "2026-08-12T23:57:02.662Z"
     },
     {
-      "id": 51538260,
-      "productId": 1273657701,
-      "name": "Infinite House Time",
-      "isForSale": true,
-      "price": 100,
-      "userBasePriceInRobux": 100,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 212140315,
-        "name": "Horomori",
-        "deprecatedId": 212140315
-      },
-      "displayName": "Infinite House Time",
-      "displayDescription": "This GAMEPASS makes it so you will never be removed from the house's list by staying away for too long. You will still get removed from the house's list if you claim a different house or become a Requester on a different house.",
-      "displayIconImageAssetId": 9891251018,
-      "created": "2022-06-12T15:26:01.207Z",
-      "updated": "2026-08-12T23:57:02.662Z"
-    },
-    {
       "id": 38677114,
       "productId": 1256825250,
       "name": "Earn More Coins",
@@ -283,6 +222,27 @@
       "displayDescription": "This GAMEPASS makes Coin Machines give you an extra 50 coins every time you use one.",
       "displayIconImageAssetId": 9349677785,
       "created": "2022-04-07T13:47:22.717Z",
+      "updated": "2026-08-12T23:57:02.662Z"
+    },
+    {
+      "id": 51538260,
+      "productId": 1273657701,
+      "name": "Infinite House Time",
+      "isForSale": true,
+      "price": 100,
+      "userBasePriceInRobux": 100,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 212140315,
+        "name": "Horomori",
+        "deprecatedId": 212140315
+      },
+      "displayName": "Infinite House Time",
+      "displayDescription": "This GAMEPASS makes it so you will never be removed from the house's list by staying away for too long. You will still get removed from the house's list if you claim a different house or become a Requester on a different house.",
+      "displayIconImageAssetId": 9891251018,
+      "created": "2022-06-12T15:26:01.207Z",
       "updated": "2026-08-12T23:57:02.662Z"
     },
     {
@@ -395,27 +355,6 @@
         "updated": "2026-08-12T23:57:02.662Z"
       },
       {
-        "id": 51538260,
-        "productId": 1273657701,
-        "name": "Infinite House Time",
-        "isForSale": true,
-        "price": 100,
-        "userBasePriceInRobux": 100,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 212140315,
-          "name": "Horomori",
-          "deprecatedId": 212140315
-        },
-        "displayName": "Infinite House Time",
-        "displayDescription": "This GAMEPASS makes it so you will never be removed from the house's list by staying away for too long. You will still get removed from the house's list if you claim a different house or become a Requester on a different house.",
-        "displayIconImageAssetId": 9891251018,
-        "created": "2022-06-12T15:26:01.207Z",
-        "updated": "2026-08-12T23:57:02.662Z"
-      },
-      {
         "id": 38677114,
         "productId": 1256825250,
         "name": "Earn More Coins",
@@ -434,6 +373,27 @@
         "displayDescription": "This GAMEPASS makes Coin Machines give you an extra 50 coins every time you use one.",
         "displayIconImageAssetId": 9349677785,
         "created": "2022-04-07T13:47:22.717Z",
+        "updated": "2026-08-12T23:57:02.662Z"
+      },
+      {
+        "id": 51538260,
+        "productId": 1273657701,
+        "name": "Infinite House Time",
+        "isForSale": true,
+        "price": 100,
+        "userBasePriceInRobux": 100,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 212140315,
+          "name": "Horomori",
+          "deprecatedId": 212140315
+        },
+        "displayName": "Infinite House Time",
+        "displayDescription": "This GAMEPASS makes it so you will never be removed from the house's list by staying away for too long. You will still get removed from the house's list if you claim a different house or become a Requester on a different house.",
+        "displayIconImageAssetId": 9891251018,
+        "created": "2022-06-12T15:26:01.207Z",
         "updated": "2026-08-12T23:57:02.662Z"
       },
       {

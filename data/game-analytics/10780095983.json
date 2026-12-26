@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10780095983,
-  "checked_at": "2026-12-26T16:59:25Z",
+  "checked_at": "2026-12-26T17:54:38Z",
   "chart_entry": {
     "universe_id": 10780095983,
     "name": "❄️ Horror One Block [GUNS]",
-    "playing": 29449,
+    "playing": 28937,
     "root_place_id": 83267598392288,
     "creator": "",
     "visits": null,
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 29574,
-    "visits": 42297887,
+    "playing": 28935,
+    "visits": 42421346,
     "maxPlayers": 25,
     "created": "2026-11-30T21:18:42.549Z",
     "updated": "2026-12-25T21:25:42.786Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "survival",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 600144,
+    "favoritedCount": 601636,
     "canonicalUrlPath": "/games/83267598392288/Horror-One-Block",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 25,
       "created": "2026-11-30T21:18:42.549Z",
       "updated": "2026-12-25T21:25:42.786Z",
-      "playing": 29383,
-      "visits": 42303956,
-      "favorites": 600184,
-      "likes": 25735,
-      "dislikes": 4212,
+      "playing": 28832,
+      "visits": 42425612,
+      "favorites": 601687,
+      "likes": 25815,
+      "dislikes": 4227,
       "likeRatio": 85.9,
       "peak": 49179,
       "peakAt": 1797184800,
@@ -84,7 +84,7 @@
         "lowUsd": 29488,
         "highUsd": 78635,
         "monthlyRobux": 12933437,
-        "avgPlaying": 23390,
+        "avgPlaying": 23631,
         "basis": "Top Earning chart",
         "earningRank": 251,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        20856,
-        21367,
         22089,
         22245,
         22246,
@@ -150,11 +148,13 @@
         23923,
         23428,
         23160,
-        29245
+        29245,
+        29796,
+        29098
       ],
       "url": "https://www.roblox.com/games/83267598392288",
-      "change1h": 145.9,
-      "change24h": 24.3,
+      "change1h": -1.9,
+      "change24h": 17.2,
       "updates": [
         {
           "ts": 1798234200,
@@ -231,12 +231,12 @@
   },
   "passes": [
     {
-      "id": 2110591490,
-      "productId": 3739822775,
-      "name": "Antimatter Rifle",
+      "id": 2132010895,
+      "productId": 3749808780,
+      "name": "Aurora AR",
       "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
+      "price": 999,
+      "userBasePriceInRobux": 999,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -245,53 +245,11 @@
         "name": "Splitting Point | Block Games",
         "deprecatedId": 11006415788
       },
-      "displayName": "Antimatter Rifle",
-      "displayDescription": "PERMANENT - Own the Antimatter Rifle forever. Equip it from LOADOUT in the lobby.",
-      "displayIconImageAssetId": 139077066053690,
-      "created": "2026-12-05T00:08:03.471Z",
-      "updated": "2026-12-14T10:40:06.005Z"
-    },
-    {
-      "id": 2129534083,
-      "productId": 3748335455,
-      "name": "Underworld Mage",
-      "isForSale": true,
-      "price": 799,
-      "userBasePriceInRobux": 799,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 126178198,
-        "name": "Splitting Point | Block Games",
-        "deprecatedId": 11006415788
-      },
-      "displayName": "Underworld Mage",
+      "displayName": "Aurora AR",
       "displayDescription": "",
-      "displayIconImageAssetId": 83695081021726,
-      "created": "2026-12-19T18:55:21.768Z",
-      "updated": "2026-12-22T04:48:06.284Z"
-    },
-    {
-      "id": 2109318538,
-      "productId": 3739822790,
-      "name": "Mining Laser",
-      "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 126178198,
-        "name": "Splitting Point | Block Games",
-        "deprecatedId": 11006415788
-      },
-      "displayName": "Mining Laser",
-      "displayDescription": "PERMANENT - Own the Mining Laser forever. Equip it from LOADOUT in the lobby.",
-      "displayIconImageAssetId": 118051380380900,
-      "created": "2026-12-05T00:08:06.191Z",
-      "updated": "2026-12-14T10:40:25.162Z"
+      "displayIconImageAssetId": 81308720727732,
+      "created": "2026-12-22T04:15:11.102Z",
+      "updated": "2026-12-23T23:34:31.662Z"
     },
     {
       "id": 2120828007,
@@ -315,6 +273,69 @@
       "updated": "2026-12-25T21:19:51.774Z"
     },
     {
+      "id": 2110591490,
+      "productId": 3739822775,
+      "name": "Antimatter Rifle",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 126178198,
+        "name": "Splitting Point | Block Games",
+        "deprecatedId": 11006415788
+      },
+      "displayName": "Antimatter Rifle",
+      "displayDescription": "PERMANENT - Own the Antimatter Rifle forever. Equip it from LOADOUT in the lobby.",
+      "displayIconImageAssetId": 139077066053690,
+      "created": "2026-12-05T00:08:03.471Z",
+      "updated": "2026-12-14T10:40:06.005Z"
+    },
+    {
+      "id": 2109318538,
+      "productId": 3739822790,
+      "name": "Mining Laser",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 126178198,
+        "name": "Splitting Point | Block Games",
+        "deprecatedId": 11006415788
+      },
+      "displayName": "Mining Laser",
+      "displayDescription": "PERMANENT - Own the Mining Laser forever. Equip it from LOADOUT in the lobby.",
+      "displayIconImageAssetId": 118051380380900,
+      "created": "2026-12-05T00:08:06.191Z",
+      "updated": "2026-12-14T10:40:25.162Z"
+    },
+    {
+      "id": 2129534083,
+      "productId": 3748335455,
+      "name": "Underworld Mage",
+      "isForSale": true,
+      "price": 799,
+      "userBasePriceInRobux": 799,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 126178198,
+        "name": "Splitting Point | Block Games",
+        "deprecatedId": 11006415788
+      },
+      "displayName": "Underworld Mage",
+      "displayDescription": "",
+      "displayIconImageAssetId": 83695081021726,
+      "created": "2026-12-19T18:55:21.768Z",
+      "updated": "2026-12-22T04:48:06.284Z"
+    },
+    {
       "id": 2108611430,
       "productId": 3739822659,
       "name": "Golden Minigun",
@@ -334,27 +355,6 @@
       "displayIconImageAssetId": 96365059280329,
       "created": "2026-12-05T00:07:44.847Z",
       "updated": "2026-12-14T10:40:00.659Z"
-    },
-    {
-      "id": 2132010895,
-      "productId": 3749808780,
-      "name": "Aurora AR",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 126178198,
-        "name": "Splitting Point | Block Games",
-        "deprecatedId": 11006415788
-      },
-      "displayName": "Aurora AR",
-      "displayDescription": "",
-      "displayIconImageAssetId": 81308720727732,
-      "created": "2026-12-22T04:15:11.102Z",
-      "updated": "2026-12-23T23:34:31.662Z"
     },
     {
       "id": 2111539385,
@@ -508,12 +508,12 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2110591490,
-        "productId": 3739822775,
-        "name": "Antimatter Rifle",
+        "id": 2132010895,
+        "productId": 3749808780,
+        "name": "Aurora AR",
         "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
+        "price": 999,
+        "userBasePriceInRobux": 999,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -522,53 +522,11 @@
           "name": "Splitting Point | Block Games",
           "deprecatedId": 11006415788
         },
-        "displayName": "Antimatter Rifle",
-        "displayDescription": "PERMANENT - Own the Antimatter Rifle forever. Equip it from LOADOUT in the lobby.",
-        "displayIconImageAssetId": 139077066053690,
-        "created": "2026-12-05T00:08:03.471Z",
-        "updated": "2026-12-14T10:40:06.005Z"
-      },
-      {
-        "id": 2129534083,
-        "productId": 3748335455,
-        "name": "Underworld Mage",
-        "isForSale": true,
-        "price": 799,
-        "userBasePriceInRobux": 799,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 126178198,
-          "name": "Splitting Point | Block Games",
-          "deprecatedId": 11006415788
-        },
-        "displayName": "Underworld Mage",
+        "displayName": "Aurora AR",
         "displayDescription": "",
-        "displayIconImageAssetId": 83695081021726,
-        "created": "2026-12-19T18:55:21.768Z",
-        "updated": "2026-12-22T04:48:06.284Z"
-      },
-      {
-        "id": 2109318538,
-        "productId": 3739822790,
-        "name": "Mining Laser",
-        "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 126178198,
-          "name": "Splitting Point | Block Games",
-          "deprecatedId": 11006415788
-        },
-        "displayName": "Mining Laser",
-        "displayDescription": "PERMANENT - Own the Mining Laser forever. Equip it from LOADOUT in the lobby.",
-        "displayIconImageAssetId": 118051380380900,
-        "created": "2026-12-05T00:08:06.191Z",
-        "updated": "2026-12-14T10:40:25.162Z"
+        "displayIconImageAssetId": 81308720727732,
+        "created": "2026-12-22T04:15:11.102Z",
+        "updated": "2026-12-23T23:34:31.662Z"
       },
       {
         "id": 2120828007,
@@ -592,6 +550,69 @@
         "updated": "2026-12-25T21:19:51.774Z"
       },
       {
+        "id": 2110591490,
+        "productId": 3739822775,
+        "name": "Antimatter Rifle",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 126178198,
+          "name": "Splitting Point | Block Games",
+          "deprecatedId": 11006415788
+        },
+        "displayName": "Antimatter Rifle",
+        "displayDescription": "PERMANENT - Own the Antimatter Rifle forever. Equip it from LOADOUT in the lobby.",
+        "displayIconImageAssetId": 139077066053690,
+        "created": "2026-12-05T00:08:03.471Z",
+        "updated": "2026-12-14T10:40:06.005Z"
+      },
+      {
+        "id": 2109318538,
+        "productId": 3739822790,
+        "name": "Mining Laser",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 126178198,
+          "name": "Splitting Point | Block Games",
+          "deprecatedId": 11006415788
+        },
+        "displayName": "Mining Laser",
+        "displayDescription": "PERMANENT - Own the Mining Laser forever. Equip it from LOADOUT in the lobby.",
+        "displayIconImageAssetId": 118051380380900,
+        "created": "2026-12-05T00:08:06.191Z",
+        "updated": "2026-12-14T10:40:25.162Z"
+      },
+      {
+        "id": 2129534083,
+        "productId": 3748335455,
+        "name": "Underworld Mage",
+        "isForSale": true,
+        "price": 799,
+        "userBasePriceInRobux": 799,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 126178198,
+          "name": "Splitting Point | Block Games",
+          "deprecatedId": 11006415788
+        },
+        "displayName": "Underworld Mage",
+        "displayDescription": "",
+        "displayIconImageAssetId": 83695081021726,
+        "created": "2026-12-19T18:55:21.768Z",
+        "updated": "2026-12-22T04:48:06.284Z"
+      },
+      {
         "id": 2108611430,
         "productId": 3739822659,
         "name": "Golden Minigun",
@@ -611,27 +632,6 @@
         "displayIconImageAssetId": 96365059280329,
         "created": "2026-12-05T00:07:44.847Z",
         "updated": "2026-12-14T10:40:00.659Z"
-      },
-      {
-        "id": 2132010895,
-        "productId": 3749808780,
-        "name": "Aurora AR",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 126178198,
-          "name": "Splitting Point | Block Games",
-          "deprecatedId": 11006415788
-        },
-        "displayName": "Aurora AR",
-        "displayDescription": "",
-        "displayIconImageAssetId": 81308720727732,
-        "created": "2026-12-22T04:15:11.102Z",
-        "updated": "2026-12-23T23:34:31.662Z"
       },
       {
         "id": 2111539385,

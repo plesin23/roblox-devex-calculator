@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10788077468,
-  "checked_at": "2026-12-26T16:58:58Z",
+  "checked_at": "2026-12-26T17:53:54Z",
   "chart_entry": {
     "universe_id": 10788077468,
     "name": "THATS NOT AUNTIE",
-    "playing": 40068,
+    "playing": 43788,
     "root_place_id": 101258063161533,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-e80ff305e5a267d722fadcb3c41f0967/150/150/Image/Png/noFilter",
-    "rank_change": 2,
+    "rank_change": 0,
     "rank": 7
   },
   "robloxGame": {
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 40223,
-    "visits": 9671369,
+    "playing": 43789,
+    "visits": 9963901,
     "maxPlayers": 16,
     "created": "2026-12-15T05:09:36.274Z",
-    "updated": "2026-12-26T16:26:13.263Z",
+    "updated": "2026-12-26T17:11:18.832Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "adventure",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 277162,
+    "favoritedCount": 285009,
     "canonicalUrlPath": "/games/101258063161533/THATS-NOT-AUNTIE",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -69,22 +69,22 @@
       "icon": "https://tr.rbxcdn.com/180DAY-e80ff305e5a267d722fadcb3c41f0967/150/150/Image/Png/noFilter",
       "maxPlayers": 16,
       "created": "2026-12-15T05:09:36.274Z",
-      "updated": "2026-12-26T16:26:13.263Z",
-      "playing": 40367,
-      "visits": 9679646,
-      "favorites": 277370,
-      "likes": 28984,
-      "dislikes": 2091,
+      "updated": "2026-12-26T17:11:18.832Z",
+      "playing": 43789,
+      "visits": 9970579,
+      "favorites": 285211,
+      "likes": 29784,
+      "dislikes": 2153,
       "likeRatio": 93.3,
-      "peak": 40367,
-      "peakAt": 1798304338,
+      "peak": 43791,
+      "peakAt": 1798307100,
       "trackedSince": 1798055100,
       "estRevenue": {
         "monthlyUsd": 24345,
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 27344,
+        "avgPlaying": 27975,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        24214,
-        25871,
         26575,
         27730,
         28245,
@@ -152,18 +150,20 @@
         33788,
         35110,
         36828,
-        39414
+        39414,
+        41630,
+        43791
       ],
       "url": "https://www.roblox.com/games/101258063161533",
-      "change1h": 12.9,
-      "change24h": 67.7,
+      "change1h": 8.5,
+      "change24h": 66.6,
       "updates": [
         {
           "ts": 1798302600,
           "playing": 38012,
           "before": 32656,
-          "after": null,
-          "pct": null
+          "after": 41506,
+          "pct": 27.1
         },
         {
           "ts": 1798275600,
@@ -275,27 +275,6 @@
       "updated": "2026-12-24T02:22:14.013Z"
     },
     {
-      "id": 2125202241,
-      "productId": 3747186264,
-      "name": "Push",
-      "isForSale": true,
-      "price": 75,
-      "userBasePriceInRobux": 75,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 7502896,
-        "name": "Rainy's Games",
-        "deprecatedId": 1836147304
-      },
-      "displayName": "Push",
-      "displayDescription": "Shove your friends. Politely, or not. Yours for good, in every chapter.",
-      "displayIconImageAssetId": 88222188943109,
-      "created": "2026-12-17T15:07:44.072Z",
-      "updated": "2026-12-23T09:08:10.868Z"
-    },
-    {
       "id": 2124169549,
       "productId": 3747186277,
       "name": "All pajamas",
@@ -315,6 +294,27 @@
       "displayIconImageAssetId": 133254696245948,
       "created": "2026-12-17T15:07:46.498Z",
       "updated": "2026-12-23T06:27:00.029Z"
+    },
+    {
+      "id": 2125202241,
+      "productId": 3747186264,
+      "name": "Push",
+      "isForSale": true,
+      "price": 75,
+      "userBasePriceInRobux": 75,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 7502896,
+        "name": "Rainy's Games",
+        "deprecatedId": 1836147304
+      },
+      "displayName": "Push",
+      "displayDescription": "Shove your friends. Politely, or not. Yours for good, in every chapter.",
+      "displayIconImageAssetId": 88222188943109,
+      "created": "2026-12-17T15:07:44.072Z",
+      "updated": "2026-12-23T09:08:10.868Z"
     },
     {
       "id": 2130102655,
@@ -552,27 +552,6 @@
         "updated": "2026-12-24T02:22:14.013Z"
       },
       {
-        "id": 2125202241,
-        "productId": 3747186264,
-        "name": "Push",
-        "isForSale": true,
-        "price": 75,
-        "userBasePriceInRobux": 75,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 7502896,
-          "name": "Rainy's Games",
-          "deprecatedId": 1836147304
-        },
-        "displayName": "Push",
-        "displayDescription": "Shove your friends. Politely, or not. Yours for good, in every chapter.",
-        "displayIconImageAssetId": 88222188943109,
-        "created": "2026-12-17T15:07:44.072Z",
-        "updated": "2026-12-23T09:08:10.868Z"
-      },
-      {
         "id": 2124169549,
         "productId": 3747186277,
         "name": "All pajamas",
@@ -592,6 +571,27 @@
         "displayIconImageAssetId": 133254696245948,
         "created": "2026-12-17T15:07:46.498Z",
         "updated": "2026-12-23T06:27:00.029Z"
+      },
+      {
+        "id": 2125202241,
+        "productId": 3747186264,
+        "name": "Push",
+        "isForSale": true,
+        "price": 75,
+        "userBasePriceInRobux": 75,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 7502896,
+          "name": "Rainy's Games",
+          "deprecatedId": 1836147304
+        },
+        "displayName": "Push",
+        "displayDescription": "Shove your friends. Politely, or not. Yours for good, in every chapter.",
+        "displayIconImageAssetId": 88222188943109,
+        "created": "2026-12-17T15:07:44.072Z",
+        "updated": "2026-12-23T09:08:10.868Z"
       },
       {
         "id": 2130102655,

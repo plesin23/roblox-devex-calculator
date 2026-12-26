@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10786736060,
-  "checked_at": "2026-12-26T16:59:18Z",
+  "checked_at": "2026-12-26T17:54:33Z",
   "chart_entry": {
     "universe_id": 10786736060,
     "name": "[🎄] Superhero Sim",
-    "playing": 30424,
+    "playing": 29651,
     "root_place_id": 126076748899817,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-5a0e10f21613750791dcd238027e663a/150/150/Image/Png/noFilter",
-    "rank_change": 2,
+    "rank_change": 0,
     "rank": 10
   },
   "robloxGame": {
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 30320,
-    "visits": 8913916,
+    "playing": 29695,
+    "visits": 9069269,
     "maxPlayers": 1,
     "created": "2026-12-13T10:34:27.285Z",
     "updated": "2026-12-26T16:51:46.086Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 330419,
+    "favoritedCount": 335779,
     "canonicalUrlPath": "/games/126076748899817/Superhero-Sim",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 1,
       "created": "2026-12-13T10:34:27.285Z",
       "updated": "2026-12-26T16:51:46.086Z",
-      "playing": 30175,
-      "visits": 8916924,
-      "favorites": 330616,
-      "likes": 15170,
-      "dislikes": 973,
+      "playing": 29612,
+      "visits": 9074459,
+      "favorites": 335923,
+      "likes": 15396,
+      "dislikes": 991,
       "likeRatio": 94,
       "peak": 31627,
       "peakAt": 1798133400,
@@ -84,7 +84,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 20950,
+        "avgPlaying": 21136,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        24923,
-        26245,
         26144,
         26029,
         25781,
@@ -152,18 +150,20 @@
         26691,
         27446,
         29354,
-        30536
+        30536,
+        29588,
+        30054
       ],
       "url": "https://www.roblox.com/games/126076748899817",
-      "change1h": 9,
-      "change24h": 34.8,
+      "change1h": -1.9,
+      "change24h": 12.6,
       "updates": [
         {
           "ts": 1798295400,
           "playing": 26560,
           "before": 24271,
-          "after": 28075,
-          "pct": 15.7
+          "after": 28439,
+          "pct": 17.2
         },
         {
           "ts": 1798283700,
@@ -254,6 +254,27 @@
       "updated": "2026-12-25T17:57:49.167Z"
     },
     {
+      "id": 2132860074,
+      "productId": 3752143243,
+      "name": "Void",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Void",
+      "displayDescription": "Unlock Void permanently. Float above the city and use telekinesis to lift and throw your targets.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-25T16:53:55.138Z",
+      "updated": "2026-12-25T17:12:28.513Z"
+    },
+    {
       "id": 2130746507,
       "productId": 3747422511,
       "name": "Armor Hero",
@@ -273,90 +294,6 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-18T02:41:11.673Z",
       "updated": "2026-12-25T18:02:08.341Z"
-    },
-    {
-      "id": 2126276963,
-      "productId": 3746846617,
-      "name": "Telekinesis",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Telekinesis",
-      "displayDescription": "Lift up to six nearby cars and pedestrians. Activate again to throw them.",
-      "displayIconImageAssetId": 102226102500364,
-      "created": "2026-12-16T18:42:35.975Z",
-      "updated": "2026-12-16T18:42:35.975Z"
-    },
-    {
-      "id": 2130650522,
-      "productId": 3747422528,
-      "name": "Smash Hero",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Smash Hero",
-      "displayDescription": "Unlock the giant hero forever: crushing punches, a ground smash and huge leaps.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T02:41:13.842Z",
-      "updated": "2026-12-25T05:54:56.963Z"
-    },
-    {
-      "id": 2125489653,
-      "productId": 3746846677,
-      "name": "Ultimate Powers Bundle",
-      "isForSale": true,
-      "price": 449,
-      "userBasePriceInRobux": 449,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Ultimate Powers Bundle",
-      "displayDescription": "Unlock all six powers. Choose which one to equip in the Powers tab.",
-      "displayIconImageAssetId": 91342964574036,
-      "created": "2026-12-16T18:42:44.307Z",
-      "updated": "2026-12-16T18:42:44.307Z"
-    },
-    {
-      "id": 2128818509,
-      "productId": 3747422518,
-      "name": "Night Hero",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Night Hero",
-      "displayDescription": "Unlock the night hero forever: martial arts, a grappling hook and gliding.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T02:41:12.77Z",
-      "updated": "2026-12-26T14:47:26.58Z"
     },
     {
       "id": 2128938581,
@@ -380,12 +317,12 @@
       "updated": "2026-12-26T14:48:06.694Z"
     },
     {
-      "id": 2127320305,
-      "productId": 3746846653,
-      "name": "Titan Strength",
+      "id": 2130650522,
+      "productId": 3747422528,
+      "name": "Smash Hero",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 599,
+      "userBasePriceInRobux": 599,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -394,16 +331,37 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Titan Strength",
-      "displayDescription": "Lift and throw a nearby building. Buildings close to ongoing rescues stay protected.",
-      "displayIconImageAssetId": 85031675628160,
-      "created": "2026-12-16T18:42:39.935Z",
-      "updated": "2026-12-16T18:42:39.935Z"
+      "displayName": "Smash Hero",
+      "displayDescription": "Unlock the giant hero forever: crushing punches, a ground smash and huge leaps.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T02:41:13.842Z",
+      "updated": "2026-12-25T05:54:56.963Z"
     },
     {
-      "id": 2123695370,
-      "productId": 3746846667,
-      "name": "Time Warp",
+      "id": 2128818509,
+      "productId": 3747422518,
+      "name": "Night Hero",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Night Hero",
+      "displayDescription": "Unlock the night hero forever: martial arts, a grappling hook and gliding.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T02:41:12.77Z",
+      "updated": "2026-12-26T14:47:26.58Z"
+    },
+    {
+      "id": 2126276963,
+      "productId": 3746846617,
+      "name": "Telekinesis",
       "isForSale": true,
       "price": 149,
       "userBasePriceInRobux": 149,
@@ -415,11 +373,32 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Time Warp",
-      "displayDescription": "Slow nearby traffic and enemies for seven seconds while you keep moving.",
-      "displayIconImageAssetId": 94905319677201,
-      "created": "2026-12-16T18:42:42.7Z",
-      "updated": "2026-12-16T18:42:42.7Z"
+      "displayName": "Telekinesis",
+      "displayDescription": "Lift up to six nearby cars and pedestrians. Activate again to throw them.",
+      "displayIconImageAssetId": 102226102500364,
+      "created": "2026-12-16T18:42:35.975Z",
+      "updated": "2026-12-16T18:42:35.975Z"
+    },
+    {
+      "id": 2125489653,
+      "productId": 3746846677,
+      "name": "Ultimate Powers Bundle",
+      "isForSale": true,
+      "price": 449,
+      "userBasePriceInRobux": 449,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Ultimate Powers Bundle",
+      "displayDescription": "Unlock all six powers. Choose which one to equip in the Powers tab.",
+      "displayIconImageAssetId": 91342964574036,
+      "created": "2026-12-16T18:42:44.307Z",
+      "updated": "2026-12-16T18:42:44.307Z"
     },
     {
       "id": 2132522371,
@@ -443,12 +422,12 @@
       "updated": "2026-12-18T11:46:44.51Z"
     },
     {
-      "id": 2127464270,
-      "productId": 3746846636,
-      "name": "Freeze Breath",
+      "id": 2127320305,
+      "productId": 3746846653,
+      "name": "Titan Strength",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -457,19 +436,19 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Freeze Breath",
-      "displayDescription": "Freeze traffic and enemies or make a temporary ice path over the water.",
-      "displayIconImageAssetId": 118509836396584,
-      "created": "2026-12-16T18:42:38.618Z",
-      "updated": "2026-12-16T18:42:38.618Z"
+      "displayName": "Titan Strength",
+      "displayDescription": "Lift and throw a nearby building. Buildings close to ongoing rescues stay protected.",
+      "displayIconImageAssetId": 85031675628160,
+      "created": "2026-12-16T18:42:39.935Z",
+      "updated": "2026-12-16T18:42:39.935Z"
     },
     {
-      "id": 2124232932,
-      "productId": 3746846626,
-      "name": "Super Speed",
+      "id": 2133305062,
+      "productId": 3751618272,
+      "name": "City Control",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 1499,
+      "userBasePriceInRobux": 1499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -478,19 +457,19 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Super Speed",
-      "displayDescription": "Sprint across water and run up towers for 10 seconds.",
-      "displayIconImageAssetId": 97049609621410,
-      "created": "2026-12-16T18:42:37.288Z",
-      "updated": "2026-12-16T18:42:37.288Z"
+      "displayName": "City Control",
+      "displayDescription": "Your city, your rules. Start any disaster, turn into a giant and change the time, weather, gravity and villains as often as you like. Wanted is included. Yours forever.",
+      "displayIconImageAssetId": 119983701079477,
+      "created": "2026-12-24T22:39:47.581Z",
+      "updated": "2026-12-25T10:38:36.722Z"
     },
     {
-      "id": 2121692033,
-      "productId": 3745791874,
-      "name": "Hero Bundle",
+      "id": 2123695370,
+      "productId": 3746846667,
+      "name": "Time Warp",
       "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
+      "price": 149,
+      "userBasePriceInRobux": 149,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -499,11 +478,11 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Hero Bundle",
-      "displayDescription": "Every suit (Ember, Glacier, Onyx), every trail (Prism, Crown, Eclipse) and 2x Reputation forever.",
-      "displayIconImageAssetId": 102023810988802,
-      "created": "2026-12-14T15:02:05.62Z",
-      "updated": "2026-12-14T15:02:05.62Z"
+      "displayName": "Time Warp",
+      "displayDescription": "Slow nearby traffic and enemies for seven seconds while you keep moving.",
+      "displayIconImageAssetId": 94905319677201,
+      "created": "2026-12-16T18:42:42.7Z",
+      "updated": "2026-12-16T18:42:42.7Z"
     },
     {
       "id": 2121313366,
@@ -527,12 +506,12 @@
       "updated": "2026-12-14T15:02:17.185Z"
     },
     {
-      "id": 2123747369,
-      "productId": 3746846663,
-      "name": "Meteor Strike",
+      "id": 2127464270,
+      "productId": 3746846636,
+      "name": "Freeze Breath",
       "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -541,11 +520,74 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Meteor Strike",
-      "displayDescription": "Dive from the sky and send a shockwave across the ground.",
-      "displayIconImageAssetId": 72737990949985,
-      "created": "2026-12-16T18:42:41.352Z",
-      "updated": "2026-12-16T18:42:41.352Z"
+      "displayName": "Freeze Breath",
+      "displayDescription": "Freeze traffic and enemies or make a temporary ice path over the water.",
+      "displayIconImageAssetId": 118509836396584,
+      "created": "2026-12-16T18:42:38.618Z",
+      "updated": "2026-12-16T18:42:38.618Z"
+    },
+    {
+      "id": 2121692033,
+      "productId": 3745791874,
+      "name": "Hero Bundle",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Hero Bundle",
+      "displayDescription": "Every suit (Ember, Glacier, Onyx), every trail (Prism, Crown, Eclipse) and 2x Reputation forever.",
+      "displayIconImageAssetId": 102023810988802,
+      "created": "2026-12-14T15:02:05.62Z",
+      "updated": "2026-12-14T15:02:05.62Z"
+    },
+    {
+      "id": 2133426624,
+      "productId": 3751618283,
+      "name": "Wanted Pack",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Wanted Pack",
+      "displayDescription": "Be bad and the police come after you. The worse you are, the more stars you get: police cars, helicopters, SWAT, then the whole army. Turn it on or off in the shop. Yours forever.",
+      "displayIconImageAssetId": 103399509999164,
+      "created": "2026-12-24T22:39:49.161Z",
+      "updated": "2026-12-25T10:38:37.545Z"
+    },
+    {
+      "id": 2124232932,
+      "productId": 3746846626,
+      "name": "Super Speed",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Super Speed",
+      "displayDescription": "Sprint across water and run up towers for 10 seconds.",
+      "displayIconImageAssetId": 97049609621410,
+      "created": "2026-12-16T18:42:37.288Z",
+      "updated": "2026-12-16T18:42:37.288Z"
     },
     {
       "id": 2124248282,
@@ -567,48 +609,6 @@
       "displayIconImageAssetId": 105610890977024,
       "created": "2026-12-17T06:11:14.138Z",
       "updated": "2026-12-17T06:11:14.138Z"
-    },
-    {
-      "id": 2120437394,
-      "productId": 3745791946,
-      "name": "Ember Suit",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Ember Suit",
-      "displayDescription": "Flame red hero armour with a cape. Wear it any time from the shop.",
-      "displayIconImageAssetId": 114418948803291,
-      "created": "2026-12-14T15:02:13.891Z",
-      "updated": "2026-12-14T15:02:13.891Z"
-    },
-    {
-      "id": 2121871612,
-      "productId": 3745791969,
-      "name": "Glacier Suit",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Glacier Suit",
-      "displayDescription": "Ice blue hero armour with a cape. Wear it any time from the shop.",
-      "displayIconImageAssetId": 109639563694555,
-      "created": "2026-12-14T15:02:15.527Z",
-      "updated": "2026-12-14T15:02:15.527Z"
     },
     {
       "id": 2126345300,
@@ -653,12 +653,12 @@
       "updated": "2026-12-14T15:02:07.285Z"
     },
     {
-      "id": 2127500667,
-      "productId": 3747133934,
-      "name": "Explosive Throw",
+      "id": 2128970151,
+      "productId": 3751107217,
+      "name": "Supersonic Punch",
       "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
+      "price": 199,
+      "userBasePriceInRobux": 199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -667,11 +667,116 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Explosive Throw",
-      "displayDescription": "Throw a car by hand to unleash a shockwave on impact. Switch it on or off in Shop. Permanent unlock.",
-      "displayIconImageAssetId": 75236203533532,
-      "created": "2026-12-17T11:59:25.617Z",
-      "updated": "2026-12-17T13:07:49.645Z"
+      "displayName": "Supersonic Punch",
+      "displayDescription": "Rocket down the street fist first. Unlocked at once at its top level, yours forever.",
+      "displayIconImageAssetId": 89504738443741,
+      "created": "2026-12-24T04:04:42.905Z",
+      "updated": "2026-12-24T04:04:42.905Z"
+    },
+    {
+      "id": 2133248815,
+      "productId": 3751618254,
+      "name": "Nightcape Starter Pack",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Nightcape Starter Pack",
+      "displayDescription": "Unlock the hero Nightcape, the Midnight suit that only this pack has, and 10 hero rolls. Yours forever.",
+      "displayIconImageAssetId": 108025608647413,
+      "created": "2026-12-24T22:39:45.907Z",
+      "updated": "2026-12-25T06:31:25.769Z"
+    },
+    {
+      "id": 2120437394,
+      "productId": 3745791946,
+      "name": "Ember Suit",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Ember Suit",
+      "displayDescription": "Flame red hero armour with a cape. Wear it any time from the shop.",
+      "displayIconImageAssetId": 114418948803291,
+      "created": "2026-12-14T15:02:13.891Z",
+      "updated": "2026-12-14T15:02:13.891Z"
+    },
+    {
+      "id": 2133478987,
+      "productId": 3752010190,
+      "name": "Kaiju Forever",
+      "isForSale": true,
+      "price": 749,
+      "userBasePriceInRobux": 749,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Kaiju Forever",
+      "displayDescription": "Be the Kaiju in your own city as often as you like. Smash buildings, stomp the streets, throw cars and breathe fire. Yours forever.",
+      "displayIconImageAssetId": 138195732577334,
+      "created": "2026-12-25T12:58:01.289Z",
+      "updated": "2026-12-25T15:52:16.056Z"
+    },
+    {
+      "id": 2121871612,
+      "productId": 3745791969,
+      "name": "Glacier Suit",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Glacier Suit",
+      "displayDescription": "Ice blue hero armour with a cape. Wear it any time from the shop.",
+      "displayIconImageAssetId": 109639563694555,
+      "created": "2026-12-14T15:02:15.527Z",
+      "updated": "2026-12-14T15:02:15.527Z"
+    },
+    {
+      "id": 2123747369,
+      "productId": 3746846663,
+      "name": "Meteor Strike",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Meteor Strike",
+      "displayDescription": "Dive from the sky and send a shockwave across the ground.",
+      "displayIconImageAssetId": 72737990949985,
+      "created": "2026-12-16T18:42:41.352Z",
+      "updated": "2026-12-16T18:42:41.352Z"
     },
     {
       "id": 2120923787,
@@ -695,12 +800,12 @@
       "updated": "2026-12-14T15:02:12.197Z"
     },
     {
-      "id": 2128970151,
-      "productId": 3751107217,
-      "name": "Supersonic Punch",
+      "id": 2127500667,
+      "productId": 3747133934,
+      "name": "Explosive Throw",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 19,
+      "userBasePriceInRobux": 19,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -709,32 +814,11 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Supersonic Punch",
-      "displayDescription": "Rocket down the street fist first. Unlocked at once at its top level, yours forever.",
-      "displayIconImageAssetId": 89504738443741,
-      "created": "2026-12-24T04:04:42.905Z",
-      "updated": "2026-12-24T04:04:42.905Z"
-    },
-    {
-      "id": 2130638513,
-      "productId": 3747422535,
-      "name": "Thunder Hero",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Thunder Hero",
-      "displayDescription": "Unlock the thunder hero forever: hammer throws, lightning and flight.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T02:41:14.93Z",
-      "updated": "2026-12-18T11:46:43.682Z"
+      "displayName": "Explosive Throw",
+      "displayDescription": "Throw a car by hand to unleash a shockwave on impact. Switch it on or off in Shop. Permanent unlock.",
+      "displayIconImageAssetId": 75236203533532,
+      "created": "2026-12-17T11:59:25.617Z",
+      "updated": "2026-12-17T13:07:49.645Z"
     },
     {
       "id": 2132964410,
@@ -756,153 +840,6 @@
       "displayIconImageAssetId": 105180946439628,
       "created": "2026-12-24T04:04:41.337Z",
       "updated": "2026-12-24T04:04:41.337Z"
-    },
-    {
-      "id": 2121607407,
-      "productId": 3745791915,
-      "name": "Crown Trail",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Crown Trail",
-      "displayDescription": "A golden crown trail that also colours your eye beams.",
-      "displayIconImageAssetId": 99351916565431,
-      "created": "2026-12-14T15:02:10.568Z",
-      "updated": "2026-12-14T15:02:10.568Z"
-    },
-    {
-      "id": 2132348408,
-      "productId": 3747422560,
-      "name": "Sea Hero",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Sea Hero",
-      "displayDescription": "Unlock the sea hero forever: trident strikes, a tidal slam and wave riding.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T02:41:18.181Z",
-      "updated": "2026-12-18T11:46:46.122Z"
-    },
-    {
-      "id": 2122135366,
-      "productId": 3745791900,
-      "name": "Prism Trail",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Prism Trail",
-      "displayDescription": "A rainbow flight trail that also colours your eye beams.",
-      "displayIconImageAssetId": 134079241349290,
-      "created": "2026-12-14T15:02:08.919Z",
-      "updated": "2026-12-14T15:02:08.919Z"
-    },
-    {
-      "id": 2132246435,
-      "productId": 3747422552,
-      "name": "Shield Hero",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Shield Hero",
-      "displayDescription": "Unlock the shield hero forever: shield strikes, a shield throw and sprinting.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T02:41:17.055Z",
-      "updated": "2026-12-18T11:46:45.314Z"
-    },
-    {
-      "id": 2129640522,
-      "productId": 3747422563,
-      "name": "Mystic Hero",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Mystic Hero",
-      "displayDescription": "Unlock the mystic hero forever: mystic bolts, time magic and floating.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-18T02:41:19.268Z",
-      "updated": "2026-12-18T11:46:46.955Z"
-    },
-    {
-      "id": 2133952538,
-      "productId": 3752708099,
-      "name": "Surfer",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Surfer",
-      "displayDescription": "Permanently unlock Surfer in the upcoming update. Ride the silver board, charge cosmic blasts and dash through enemies. Early purchases unlock automatically when you join an updated server.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-26T07:42:50.219Z",
-      "updated": "2026-12-26T16:44:24.495Z"
-    },
-    {
-      "id": 2132860074,
-      "productId": 3752143243,
-      "name": "Void",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 978388557,
-        "name": "GG Survive",
-        "deprecatedId": 12003778331
-      },
-      "displayName": "Void",
-      "displayDescription": "Unlock Void permanently. Float above the city and use telekinesis to lift and throw your targets.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-25T16:53:55.138Z",
-      "updated": "2026-12-25T17:12:28.513Z"
     },
     {
       "id": 2133209158,
@@ -947,6 +884,27 @@
       "updated": "2026-12-25T15:52:17.857Z"
     },
     {
+      "id": 2130638513,
+      "productId": 3747422535,
+      "name": "Thunder Hero",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Thunder Hero",
+      "displayDescription": "Unlock the thunder hero forever: hammer throws, lightning and flight.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T02:41:14.93Z",
+      "updated": "2026-12-18T11:46:43.682Z"
+    },
+    {
       "id": 2133079356,
       "productId": 3752010211,
       "name": "Saucer Forever",
@@ -968,12 +926,12 @@
       "updated": "2026-12-25T15:52:16.966Z"
     },
     {
-      "id": 2133478987,
-      "productId": 3752010190,
-      "name": "Kaiju Forever",
+      "id": 2121607407,
+      "productId": 3745791915,
+      "name": "Crown Trail",
       "isForSale": true,
-      "price": 749,
-      "userBasePriceInRobux": 749,
+      "price": 49,
+      "userBasePriceInRobux": 49,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -982,19 +940,19 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Kaiju Forever",
-      "displayDescription": "Be the Kaiju in your own city as often as you like. Smash buildings, stomp the streets, throw cars and breathe fire. Yours forever.",
-      "displayIconImageAssetId": 138195732577334,
-      "created": "2026-12-25T12:58:01.289Z",
-      "updated": "2026-12-25T15:52:16.056Z"
+      "displayName": "Crown Trail",
+      "displayDescription": "A golden crown trail that also colours your eye beams.",
+      "displayIconImageAssetId": 99351916565431,
+      "created": "2026-12-14T15:02:10.568Z",
+      "updated": "2026-12-14T15:02:10.568Z"
     },
     {
-      "id": 2133426624,
-      "productId": 3751618283,
-      "name": "Wanted Pack",
+      "id": 2122135366,
+      "productId": 3745791900,
+      "name": "Prism Trail",
       "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
+      "price": 49,
+      "userBasePriceInRobux": 49,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -1003,19 +961,19 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Wanted Pack",
-      "displayDescription": "Be bad and the police come after you. The worse you are, the more stars you get: police cars, helicopters, SWAT, then the whole army. Turn it on or off in the shop. Yours forever.",
-      "displayIconImageAssetId": 103399509999164,
-      "created": "2026-12-24T22:39:49.161Z",
-      "updated": "2026-12-25T10:38:37.545Z"
+      "displayName": "Prism Trail",
+      "displayDescription": "A rainbow flight trail that also colours your eye beams.",
+      "displayIconImageAssetId": 134079241349290,
+      "created": "2026-12-14T15:02:08.919Z",
+      "updated": "2026-12-14T15:02:08.919Z"
     },
     {
-      "id": 2133305062,
-      "productId": 3751618272,
-      "name": "City Control",
+      "id": 2132348408,
+      "productId": 3747422560,
+      "name": "Sea Hero",
       "isForSale": true,
-      "price": 1499,
-      "userBasePriceInRobux": 1499,
+      "price": 49,
+      "userBasePriceInRobux": 49,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -1024,19 +982,19 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "City Control",
-      "displayDescription": "Your city, your rules. Start any disaster, turn into a giant and change the time, weather, gravity and villains as often as you like. Wanted is included. Yours forever.",
-      "displayIconImageAssetId": 119983701079477,
-      "created": "2026-12-24T22:39:47.581Z",
-      "updated": "2026-12-25T10:38:36.722Z"
+      "displayName": "Sea Hero",
+      "displayDescription": "Unlock the sea hero forever: trident strikes, a tidal slam and wave riding.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T02:41:18.181Z",
+      "updated": "2026-12-18T11:46:46.122Z"
     },
     {
-      "id": 2133248815,
-      "productId": 3751618254,
-      "name": "Nightcape Starter Pack",
+      "id": 2129640522,
+      "productId": 3747422563,
+      "name": "Mystic Hero",
       "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
+      "price": 49,
+      "userBasePriceInRobux": 49,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -1045,11 +1003,53 @@
         "name": "GG Survive",
         "deprecatedId": 12003778331
       },
-      "displayName": "Nightcape Starter Pack",
-      "displayDescription": "Unlock the hero Nightcape, the Midnight suit that only this pack has, and 10 hero rolls. Yours forever.",
-      "displayIconImageAssetId": 108025608647413,
-      "created": "2026-12-24T22:39:45.907Z",
-      "updated": "2026-12-25T06:31:25.769Z"
+      "displayName": "Mystic Hero",
+      "displayDescription": "Unlock the mystic hero forever: mystic bolts, time magic and floating.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T02:41:19.268Z",
+      "updated": "2026-12-18T11:46:46.955Z"
+    },
+    {
+      "id": 2132246435,
+      "productId": 3747422552,
+      "name": "Shield Hero",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Shield Hero",
+      "displayDescription": "Unlock the shield hero forever: shield strikes, a shield throw and sprinting.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-18T02:41:17.055Z",
+      "updated": "2026-12-18T11:46:45.314Z"
+    },
+    {
+      "id": 2133952538,
+      "productId": 3752708099,
+      "name": "Surfer",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 978388557,
+        "name": "GG Survive",
+        "deprecatedId": 12003778331
+      },
+      "displayName": "Surfer",
+      "displayDescription": "Permanently unlock Surfer in the upcoming update. Ride the silver board, charge cosmic blasts and dash through enemies. Early purchases unlock automatically when you join an updated server.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-26T07:42:50.219Z",
+      "updated": "2026-12-26T16:44:24.495Z"
     },
     {
       "id": 2133514928,
@@ -1098,6 +1098,27 @@
         "updated": "2026-12-25T17:57:49.167Z"
       },
       {
+        "id": 2132860074,
+        "productId": 3752143243,
+        "name": "Void",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Void",
+        "displayDescription": "Unlock Void permanently. Float above the city and use telekinesis to lift and throw your targets.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-25T16:53:55.138Z",
+        "updated": "2026-12-25T17:12:28.513Z"
+      },
+      {
         "id": 2130746507,
         "productId": 3747422511,
         "name": "Armor Hero",
@@ -1117,90 +1138,6 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-18T02:41:11.673Z",
         "updated": "2026-12-25T18:02:08.341Z"
-      },
-      {
-        "id": 2126276963,
-        "productId": 3746846617,
-        "name": "Telekinesis",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Telekinesis",
-        "displayDescription": "Lift up to six nearby cars and pedestrians. Activate again to throw them.",
-        "displayIconImageAssetId": 102226102500364,
-        "created": "2026-12-16T18:42:35.975Z",
-        "updated": "2026-12-16T18:42:35.975Z"
-      },
-      {
-        "id": 2130650522,
-        "productId": 3747422528,
-        "name": "Smash Hero",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Smash Hero",
-        "displayDescription": "Unlock the giant hero forever: crushing punches, a ground smash and huge leaps.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T02:41:13.842Z",
-        "updated": "2026-12-25T05:54:56.963Z"
-      },
-      {
-        "id": 2125489653,
-        "productId": 3746846677,
-        "name": "Ultimate Powers Bundle",
-        "isForSale": true,
-        "price": 449,
-        "userBasePriceInRobux": 449,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Ultimate Powers Bundle",
-        "displayDescription": "Unlock all six powers. Choose which one to equip in the Powers tab.",
-        "displayIconImageAssetId": 91342964574036,
-        "created": "2026-12-16T18:42:44.307Z",
-        "updated": "2026-12-16T18:42:44.307Z"
-      },
-      {
-        "id": 2128818509,
-        "productId": 3747422518,
-        "name": "Night Hero",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Night Hero",
-        "displayDescription": "Unlock the night hero forever: martial arts, a grappling hook and gliding.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T02:41:12.77Z",
-        "updated": "2026-12-26T14:47:26.58Z"
       },
       {
         "id": 2128938581,
@@ -1224,12 +1161,12 @@
         "updated": "2026-12-26T14:48:06.694Z"
       },
       {
-        "id": 2127320305,
-        "productId": 3746846653,
-        "name": "Titan Strength",
+        "id": 2130650522,
+        "productId": 3747422528,
+        "name": "Smash Hero",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 599,
+        "userBasePriceInRobux": 599,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1238,16 +1175,37 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Titan Strength",
-        "displayDescription": "Lift and throw a nearby building. Buildings close to ongoing rescues stay protected.",
-        "displayIconImageAssetId": 85031675628160,
-        "created": "2026-12-16T18:42:39.935Z",
-        "updated": "2026-12-16T18:42:39.935Z"
+        "displayName": "Smash Hero",
+        "displayDescription": "Unlock the giant hero forever: crushing punches, a ground smash and huge leaps.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T02:41:13.842Z",
+        "updated": "2026-12-25T05:54:56.963Z"
       },
       {
-        "id": 2123695370,
-        "productId": 3746846667,
-        "name": "Time Warp",
+        "id": 2128818509,
+        "productId": 3747422518,
+        "name": "Night Hero",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Night Hero",
+        "displayDescription": "Unlock the night hero forever: martial arts, a grappling hook and gliding.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T02:41:12.77Z",
+        "updated": "2026-12-26T14:47:26.58Z"
+      },
+      {
+        "id": 2126276963,
+        "productId": 3746846617,
+        "name": "Telekinesis",
         "isForSale": true,
         "price": 149,
         "userBasePriceInRobux": 149,
@@ -1259,11 +1217,32 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Time Warp",
-        "displayDescription": "Slow nearby traffic and enemies for seven seconds while you keep moving.",
-        "displayIconImageAssetId": 94905319677201,
-        "created": "2026-12-16T18:42:42.7Z",
-        "updated": "2026-12-16T18:42:42.7Z"
+        "displayName": "Telekinesis",
+        "displayDescription": "Lift up to six nearby cars and pedestrians. Activate again to throw them.",
+        "displayIconImageAssetId": 102226102500364,
+        "created": "2026-12-16T18:42:35.975Z",
+        "updated": "2026-12-16T18:42:35.975Z"
+      },
+      {
+        "id": 2125489653,
+        "productId": 3746846677,
+        "name": "Ultimate Powers Bundle",
+        "isForSale": true,
+        "price": 449,
+        "userBasePriceInRobux": 449,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Ultimate Powers Bundle",
+        "displayDescription": "Unlock all six powers. Choose which one to equip in the Powers tab.",
+        "displayIconImageAssetId": 91342964574036,
+        "created": "2026-12-16T18:42:44.307Z",
+        "updated": "2026-12-16T18:42:44.307Z"
       },
       {
         "id": 2132522371,
@@ -1287,12 +1266,12 @@
         "updated": "2026-12-18T11:46:44.51Z"
       },
       {
-        "id": 2127464270,
-        "productId": 3746846636,
-        "name": "Freeze Breath",
+        "id": 2127320305,
+        "productId": 3746846653,
+        "name": "Titan Strength",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1301,19 +1280,19 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Freeze Breath",
-        "displayDescription": "Freeze traffic and enemies or make a temporary ice path over the water.",
-        "displayIconImageAssetId": 118509836396584,
-        "created": "2026-12-16T18:42:38.618Z",
-        "updated": "2026-12-16T18:42:38.618Z"
+        "displayName": "Titan Strength",
+        "displayDescription": "Lift and throw a nearby building. Buildings close to ongoing rescues stay protected.",
+        "displayIconImageAssetId": 85031675628160,
+        "created": "2026-12-16T18:42:39.935Z",
+        "updated": "2026-12-16T18:42:39.935Z"
       },
       {
-        "id": 2124232932,
-        "productId": 3746846626,
-        "name": "Super Speed",
+        "id": 2133305062,
+        "productId": 3751618272,
+        "name": "City Control",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 1499,
+        "userBasePriceInRobux": 1499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1322,19 +1301,19 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Super Speed",
-        "displayDescription": "Sprint across water and run up towers for 10 seconds.",
-        "displayIconImageAssetId": 97049609621410,
-        "created": "2026-12-16T18:42:37.288Z",
-        "updated": "2026-12-16T18:42:37.288Z"
+        "displayName": "City Control",
+        "displayDescription": "Your city, your rules. Start any disaster, turn into a giant and change the time, weather, gravity and villains as often as you like. Wanted is included. Yours forever.",
+        "displayIconImageAssetId": 119983701079477,
+        "created": "2026-12-24T22:39:47.581Z",
+        "updated": "2026-12-25T10:38:36.722Z"
       },
       {
-        "id": 2121692033,
-        "productId": 3745791874,
-        "name": "Hero Bundle",
+        "id": 2123695370,
+        "productId": 3746846667,
+        "name": "Time Warp",
         "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
+        "price": 149,
+        "userBasePriceInRobux": 149,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1343,11 +1322,11 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Hero Bundle",
-        "displayDescription": "Every suit (Ember, Glacier, Onyx), every trail (Prism, Crown, Eclipse) and 2x Reputation forever.",
-        "displayIconImageAssetId": 102023810988802,
-        "created": "2026-12-14T15:02:05.62Z",
-        "updated": "2026-12-14T15:02:05.62Z"
+        "displayName": "Time Warp",
+        "displayDescription": "Slow nearby traffic and enemies for seven seconds while you keep moving.",
+        "displayIconImageAssetId": 94905319677201,
+        "created": "2026-12-16T18:42:42.7Z",
+        "updated": "2026-12-16T18:42:42.7Z"
       },
       {
         "id": 2121313366,
@@ -1371,12 +1350,12 @@
         "updated": "2026-12-14T15:02:17.185Z"
       },
       {
-        "id": 2123747369,
-        "productId": 3746846663,
-        "name": "Meteor Strike",
+        "id": 2127464270,
+        "productId": 3746846636,
+        "name": "Freeze Breath",
         "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1385,11 +1364,74 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Meteor Strike",
-        "displayDescription": "Dive from the sky and send a shockwave across the ground.",
-        "displayIconImageAssetId": 72737990949985,
-        "created": "2026-12-16T18:42:41.352Z",
-        "updated": "2026-12-16T18:42:41.352Z"
+        "displayName": "Freeze Breath",
+        "displayDescription": "Freeze traffic and enemies or make a temporary ice path over the water.",
+        "displayIconImageAssetId": 118509836396584,
+        "created": "2026-12-16T18:42:38.618Z",
+        "updated": "2026-12-16T18:42:38.618Z"
+      },
+      {
+        "id": 2121692033,
+        "productId": 3745791874,
+        "name": "Hero Bundle",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Hero Bundle",
+        "displayDescription": "Every suit (Ember, Glacier, Onyx), every trail (Prism, Crown, Eclipse) and 2x Reputation forever.",
+        "displayIconImageAssetId": 102023810988802,
+        "created": "2026-12-14T15:02:05.62Z",
+        "updated": "2026-12-14T15:02:05.62Z"
+      },
+      {
+        "id": 2133426624,
+        "productId": 3751618283,
+        "name": "Wanted Pack",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Wanted Pack",
+        "displayDescription": "Be bad and the police come after you. The worse you are, the more stars you get: police cars, helicopters, SWAT, then the whole army. Turn it on or off in the shop. Yours forever.",
+        "displayIconImageAssetId": 103399509999164,
+        "created": "2026-12-24T22:39:49.161Z",
+        "updated": "2026-12-25T10:38:37.545Z"
+      },
+      {
+        "id": 2124232932,
+        "productId": 3746846626,
+        "name": "Super Speed",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Super Speed",
+        "displayDescription": "Sprint across water and run up towers for 10 seconds.",
+        "displayIconImageAssetId": 97049609621410,
+        "created": "2026-12-16T18:42:37.288Z",
+        "updated": "2026-12-16T18:42:37.288Z"
       },
       {
         "id": 2124248282,
@@ -1411,48 +1453,6 @@
         "displayIconImageAssetId": 105610890977024,
         "created": "2026-12-17T06:11:14.138Z",
         "updated": "2026-12-17T06:11:14.138Z"
-      },
-      {
-        "id": 2120437394,
-        "productId": 3745791946,
-        "name": "Ember Suit",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Ember Suit",
-        "displayDescription": "Flame red hero armour with a cape. Wear it any time from the shop.",
-        "displayIconImageAssetId": 114418948803291,
-        "created": "2026-12-14T15:02:13.891Z",
-        "updated": "2026-12-14T15:02:13.891Z"
-      },
-      {
-        "id": 2121871612,
-        "productId": 3745791969,
-        "name": "Glacier Suit",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Glacier Suit",
-        "displayDescription": "Ice blue hero armour with a cape. Wear it any time from the shop.",
-        "displayIconImageAssetId": 109639563694555,
-        "created": "2026-12-14T15:02:15.527Z",
-        "updated": "2026-12-14T15:02:15.527Z"
       },
       {
         "id": 2126345300,
@@ -1497,12 +1497,12 @@
         "updated": "2026-12-14T15:02:07.285Z"
       },
       {
-        "id": 2127500667,
-        "productId": 3747133934,
-        "name": "Explosive Throw",
+        "id": 2128970151,
+        "productId": 3751107217,
+        "name": "Supersonic Punch",
         "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
+        "price": 199,
+        "userBasePriceInRobux": 199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1511,11 +1511,116 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Explosive Throw",
-        "displayDescription": "Throw a car by hand to unleash a shockwave on impact. Switch it on or off in Shop. Permanent unlock.",
-        "displayIconImageAssetId": 75236203533532,
-        "created": "2026-12-17T11:59:25.617Z",
-        "updated": "2026-12-17T13:07:49.645Z"
+        "displayName": "Supersonic Punch",
+        "displayDescription": "Rocket down the street fist first. Unlocked at once at its top level, yours forever.",
+        "displayIconImageAssetId": 89504738443741,
+        "created": "2026-12-24T04:04:42.905Z",
+        "updated": "2026-12-24T04:04:42.905Z"
+      },
+      {
+        "id": 2133248815,
+        "productId": 3751618254,
+        "name": "Nightcape Starter Pack",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Nightcape Starter Pack",
+        "displayDescription": "Unlock the hero Nightcape, the Midnight suit that only this pack has, and 10 hero rolls. Yours forever.",
+        "displayIconImageAssetId": 108025608647413,
+        "created": "2026-12-24T22:39:45.907Z",
+        "updated": "2026-12-25T06:31:25.769Z"
+      },
+      {
+        "id": 2120437394,
+        "productId": 3745791946,
+        "name": "Ember Suit",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Ember Suit",
+        "displayDescription": "Flame red hero armour with a cape. Wear it any time from the shop.",
+        "displayIconImageAssetId": 114418948803291,
+        "created": "2026-12-14T15:02:13.891Z",
+        "updated": "2026-12-14T15:02:13.891Z"
+      },
+      {
+        "id": 2133478987,
+        "productId": 3752010190,
+        "name": "Kaiju Forever",
+        "isForSale": true,
+        "price": 749,
+        "userBasePriceInRobux": 749,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Kaiju Forever",
+        "displayDescription": "Be the Kaiju in your own city as often as you like. Smash buildings, stomp the streets, throw cars and breathe fire. Yours forever.",
+        "displayIconImageAssetId": 138195732577334,
+        "created": "2026-12-25T12:58:01.289Z",
+        "updated": "2026-12-25T15:52:16.056Z"
+      },
+      {
+        "id": 2121871612,
+        "productId": 3745791969,
+        "name": "Glacier Suit",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Glacier Suit",
+        "displayDescription": "Ice blue hero armour with a cape. Wear it any time from the shop.",
+        "displayIconImageAssetId": 109639563694555,
+        "created": "2026-12-14T15:02:15.527Z",
+        "updated": "2026-12-14T15:02:15.527Z"
+      },
+      {
+        "id": 2123747369,
+        "productId": 3746846663,
+        "name": "Meteor Strike",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Meteor Strike",
+        "displayDescription": "Dive from the sky and send a shockwave across the ground.",
+        "displayIconImageAssetId": 72737990949985,
+        "created": "2026-12-16T18:42:41.352Z",
+        "updated": "2026-12-16T18:42:41.352Z"
       },
       {
         "id": 2120923787,
@@ -1539,12 +1644,12 @@
         "updated": "2026-12-14T15:02:12.197Z"
       },
       {
-        "id": 2128970151,
-        "productId": 3751107217,
-        "name": "Supersonic Punch",
+        "id": 2127500667,
+        "productId": 3747133934,
+        "name": "Explosive Throw",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 19,
+        "userBasePriceInRobux": 19,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1553,32 +1658,11 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Supersonic Punch",
-        "displayDescription": "Rocket down the street fist first. Unlocked at once at its top level, yours forever.",
-        "displayIconImageAssetId": 89504738443741,
-        "created": "2026-12-24T04:04:42.905Z",
-        "updated": "2026-12-24T04:04:42.905Z"
-      },
-      {
-        "id": 2130638513,
-        "productId": 3747422535,
-        "name": "Thunder Hero",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Thunder Hero",
-        "displayDescription": "Unlock the thunder hero forever: hammer throws, lightning and flight.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T02:41:14.93Z",
-        "updated": "2026-12-18T11:46:43.682Z"
+        "displayName": "Explosive Throw",
+        "displayDescription": "Throw a car by hand to unleash a shockwave on impact. Switch it on or off in Shop. Permanent unlock.",
+        "displayIconImageAssetId": 75236203533532,
+        "created": "2026-12-17T11:59:25.617Z",
+        "updated": "2026-12-17T13:07:49.645Z"
       },
       {
         "id": 2132964410,
@@ -1600,153 +1684,6 @@
         "displayIconImageAssetId": 105180946439628,
         "created": "2026-12-24T04:04:41.337Z",
         "updated": "2026-12-24T04:04:41.337Z"
-      },
-      {
-        "id": 2121607407,
-        "productId": 3745791915,
-        "name": "Crown Trail",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Crown Trail",
-        "displayDescription": "A golden crown trail that also colours your eye beams.",
-        "displayIconImageAssetId": 99351916565431,
-        "created": "2026-12-14T15:02:10.568Z",
-        "updated": "2026-12-14T15:02:10.568Z"
-      },
-      {
-        "id": 2132348408,
-        "productId": 3747422560,
-        "name": "Sea Hero",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Sea Hero",
-        "displayDescription": "Unlock the sea hero forever: trident strikes, a tidal slam and wave riding.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T02:41:18.181Z",
-        "updated": "2026-12-18T11:46:46.122Z"
-      },
-      {
-        "id": 2122135366,
-        "productId": 3745791900,
-        "name": "Prism Trail",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Prism Trail",
-        "displayDescription": "A rainbow flight trail that also colours your eye beams.",
-        "displayIconImageAssetId": 134079241349290,
-        "created": "2026-12-14T15:02:08.919Z",
-        "updated": "2026-12-14T15:02:08.919Z"
-      },
-      {
-        "id": 2132246435,
-        "productId": 3747422552,
-        "name": "Shield Hero",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Shield Hero",
-        "displayDescription": "Unlock the shield hero forever: shield strikes, a shield throw and sprinting.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T02:41:17.055Z",
-        "updated": "2026-12-18T11:46:45.314Z"
-      },
-      {
-        "id": 2129640522,
-        "productId": 3747422563,
-        "name": "Mystic Hero",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Mystic Hero",
-        "displayDescription": "Unlock the mystic hero forever: mystic bolts, time magic and floating.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-18T02:41:19.268Z",
-        "updated": "2026-12-18T11:46:46.955Z"
-      },
-      {
-        "id": 2133952538,
-        "productId": 3752708099,
-        "name": "Surfer",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Surfer",
-        "displayDescription": "Permanently unlock Surfer in the upcoming update. Ride the silver board, charge cosmic blasts and dash through enemies. Early purchases unlock automatically when you join an updated server.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-26T07:42:50.219Z",
-        "updated": "2026-12-26T16:44:24.495Z"
-      },
-      {
-        "id": 2132860074,
-        "productId": 3752143243,
-        "name": "Void",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 978388557,
-          "name": "GG Survive",
-          "deprecatedId": 12003778331
-        },
-        "displayName": "Void",
-        "displayDescription": "Unlock Void permanently. Float above the city and use telekinesis to lift and throw your targets.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-25T16:53:55.138Z",
-        "updated": "2026-12-25T17:12:28.513Z"
       },
       {
         "id": 2133209158,
@@ -1791,6 +1728,27 @@
         "updated": "2026-12-25T15:52:17.857Z"
       },
       {
+        "id": 2130638513,
+        "productId": 3747422535,
+        "name": "Thunder Hero",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Thunder Hero",
+        "displayDescription": "Unlock the thunder hero forever: hammer throws, lightning and flight.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T02:41:14.93Z",
+        "updated": "2026-12-18T11:46:43.682Z"
+      },
+      {
         "id": 2133079356,
         "productId": 3752010211,
         "name": "Saucer Forever",
@@ -1812,12 +1770,12 @@
         "updated": "2026-12-25T15:52:16.966Z"
       },
       {
-        "id": 2133478987,
-        "productId": 3752010190,
-        "name": "Kaiju Forever",
+        "id": 2121607407,
+        "productId": 3745791915,
+        "name": "Crown Trail",
         "isForSale": true,
-        "price": 749,
-        "userBasePriceInRobux": 749,
+        "price": 49,
+        "userBasePriceInRobux": 49,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1826,19 +1784,19 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Kaiju Forever",
-        "displayDescription": "Be the Kaiju in your own city as often as you like. Smash buildings, stomp the streets, throw cars and breathe fire. Yours forever.",
-        "displayIconImageAssetId": 138195732577334,
-        "created": "2026-12-25T12:58:01.289Z",
-        "updated": "2026-12-25T15:52:16.056Z"
+        "displayName": "Crown Trail",
+        "displayDescription": "A golden crown trail that also colours your eye beams.",
+        "displayIconImageAssetId": 99351916565431,
+        "created": "2026-12-14T15:02:10.568Z",
+        "updated": "2026-12-14T15:02:10.568Z"
       },
       {
-        "id": 2133426624,
-        "productId": 3751618283,
-        "name": "Wanted Pack",
+        "id": 2122135366,
+        "productId": 3745791900,
+        "name": "Prism Trail",
         "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
+        "price": 49,
+        "userBasePriceInRobux": 49,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1847,19 +1805,19 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Wanted Pack",
-        "displayDescription": "Be bad and the police come after you. The worse you are, the more stars you get: police cars, helicopters, SWAT, then the whole army. Turn it on or off in the shop. Yours forever.",
-        "displayIconImageAssetId": 103399509999164,
-        "created": "2026-12-24T22:39:49.161Z",
-        "updated": "2026-12-25T10:38:37.545Z"
+        "displayName": "Prism Trail",
+        "displayDescription": "A rainbow flight trail that also colours your eye beams.",
+        "displayIconImageAssetId": 134079241349290,
+        "created": "2026-12-14T15:02:08.919Z",
+        "updated": "2026-12-14T15:02:08.919Z"
       },
       {
-        "id": 2133305062,
-        "productId": 3751618272,
-        "name": "City Control",
+        "id": 2132348408,
+        "productId": 3747422560,
+        "name": "Sea Hero",
         "isForSale": true,
-        "price": 1499,
-        "userBasePriceInRobux": 1499,
+        "price": 49,
+        "userBasePriceInRobux": 49,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1868,19 +1826,19 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "City Control",
-        "displayDescription": "Your city, your rules. Start any disaster, turn into a giant and change the time, weather, gravity and villains as often as you like. Wanted is included. Yours forever.",
-        "displayIconImageAssetId": 119983701079477,
-        "created": "2026-12-24T22:39:47.581Z",
-        "updated": "2026-12-25T10:38:36.722Z"
+        "displayName": "Sea Hero",
+        "displayDescription": "Unlock the sea hero forever: trident strikes, a tidal slam and wave riding.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T02:41:18.181Z",
+        "updated": "2026-12-18T11:46:46.122Z"
       },
       {
-        "id": 2133248815,
-        "productId": 3751618254,
-        "name": "Nightcape Starter Pack",
+        "id": 2129640522,
+        "productId": 3747422563,
+        "name": "Mystic Hero",
         "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
+        "price": 49,
+        "userBasePriceInRobux": 49,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1889,11 +1847,53 @@
           "name": "GG Survive",
           "deprecatedId": 12003778331
         },
-        "displayName": "Nightcape Starter Pack",
-        "displayDescription": "Unlock the hero Nightcape, the Midnight suit that only this pack has, and 10 hero rolls. Yours forever.",
-        "displayIconImageAssetId": 108025608647413,
-        "created": "2026-12-24T22:39:45.907Z",
-        "updated": "2026-12-25T06:31:25.769Z"
+        "displayName": "Mystic Hero",
+        "displayDescription": "Unlock the mystic hero forever: mystic bolts, time magic and floating.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T02:41:19.268Z",
+        "updated": "2026-12-18T11:46:46.955Z"
+      },
+      {
+        "id": 2132246435,
+        "productId": 3747422552,
+        "name": "Shield Hero",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Shield Hero",
+        "displayDescription": "Unlock the shield hero forever: shield strikes, a shield throw and sprinting.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-18T02:41:17.055Z",
+        "updated": "2026-12-18T11:46:45.314Z"
+      },
+      {
+        "id": 2133952538,
+        "productId": 3752708099,
+        "name": "Surfer",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 978388557,
+          "name": "GG Survive",
+          "deprecatedId": 12003778331
+        },
+        "displayName": "Surfer",
+        "displayDescription": "Permanently unlock Surfer in the upcoming update. Ride the silver board, charge cosmic blasts and dash through enemies. Early purchases unlock automatically when you join an updated server.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-26T07:42:50.219Z",
+        "updated": "2026-12-26T16:44:24.495Z"
       },
       {
         "id": 2133514928,

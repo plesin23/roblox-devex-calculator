@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10768372261,
-  "checked_at": "2026-12-26T16:59:09Z",
+  "checked_at": "2026-12-26T17:54:16Z",
   "chart_entry": {
     "universe_id": 10768372261,
     "name": "Patrol Sim",
-    "playing": 34107,
+    "playing": 34837,
     "root_place_id": 99890824883215,
     "creator": "",
     "visits": null,
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 34193,
-    "visits": 56289368,
+    "playing": 34801,
+    "visits": 56408224,
     "maxPlayers": 12,
     "created": "2026-09-27T20:19:28.75Z",
     "updated": "2026-12-26T08:08:36.399Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 217035,
+    "favoritedCount": 217342,
     "canonicalUrlPath": "/games/99890824883215/Patrol-Sim",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 12,
       "created": "2026-09-27T20:19:28.75Z",
       "updated": "2026-12-26T08:08:36.399Z",
-      "playing": 34193,
-      "visits": 56293134,
-      "favorites": 217044,
-      "likes": 69838,
-      "dislikes": 4330,
+      "playing": 34753,
+      "visits": 56410169,
+      "favorites": 217352,
+      "likes": 69970,
+      "dislikes": 4340,
       "likeRatio": 94.2,
       "peak": 62580,
       "peakAt": 1797184800,
@@ -84,7 +84,7 @@
         "lowUsd": 276692,
         "highUsd": 737845,
         "monthlyRobux": 121356007,
-        "avgPlaying": 28246,
+        "avgPlaying": 28088,
         "basis": "Top Earning chart",
         "earningRank": 32,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        40016,
-        37123,
         35509,
         35292,
         34775,
@@ -150,11 +148,13 @@
         30874,
         32497,
         33353,
-        33970
+        33970,
+        34474,
+        34840
       ],
       "url": "https://www.roblox.com/games/99890824883215",
-      "change1h": 3.2,
-      "change24h": -13.9,
+      "change1h": 1.6,
+      "change24h": -4.4,
       "updates": [
         {
           "ts": 1798262100,
@@ -273,6 +273,27 @@
       "updated": "2026-12-24T16:54:38.838Z"
     },
     {
+      "id": 2133057492,
+      "productId": 3752112641,
+      "name": "[-10%] FBI",
+      "isForSale": true,
+      "price": 1529,
+      "userBasePriceInRobux": 1529,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 481869461,
+        "name": "Blackbox Express",
+        "deprecatedId": 11706385650
+      },
+      "displayName": "[-10%] FBI",
+      "displayDescription": "Join the FBI for good: federal agents with their own vehicles, uniforms and calls.",
+      "displayIconImageAssetId": 124498281519901,
+      "created": "2026-12-25T16:04:23.969Z",
+      "updated": "2026-12-25T16:05:26.998Z"
+    },
+    {
       "id": 2111202419,
       "productId": 3740244048,
       "name": "[-10%] K9 Unit",
@@ -313,27 +334,6 @@
       "displayIconImageAssetId": 106493853924603,
       "created": "2026-11-29T02:46:09.812Z",
       "updated": "2026-12-24T16:54:41.159Z"
-    },
-    {
-      "id": 2133057492,
-      "productId": 3752112641,
-      "name": "[-10%] FBI",
-      "isForSale": true,
-      "price": 1529,
-      "userBasePriceInRobux": 1529,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 481869461,
-        "name": "Blackbox Express",
-        "deprecatedId": 11706385650
-      },
-      "displayName": "[-10%] FBI",
-      "displayDescription": "Join the FBI for good: federal agents with their own vehicles, uniforms and calls.",
-      "displayIconImageAssetId": 124498281519901,
-      "created": "2026-12-25T16:04:23.969Z",
-      "updated": "2026-12-25T16:05:26.998Z"
     },
     {
       "id": 2100052299,
@@ -403,6 +403,27 @@
         "updated": "2026-12-24T16:54:38.838Z"
       },
       {
+        "id": 2133057492,
+        "productId": 3752112641,
+        "name": "[-10%] FBI",
+        "isForSale": true,
+        "price": 1529,
+        "userBasePriceInRobux": 1529,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 481869461,
+          "name": "Blackbox Express",
+          "deprecatedId": 11706385650
+        },
+        "displayName": "[-10%] FBI",
+        "displayDescription": "Join the FBI for good: federal agents with their own vehicles, uniforms and calls.",
+        "displayIconImageAssetId": 124498281519901,
+        "created": "2026-12-25T16:04:23.969Z",
+        "updated": "2026-12-25T16:05:26.998Z"
+      },
+      {
         "id": 2111202419,
         "productId": 3740244048,
         "name": "[-10%] K9 Unit",
@@ -443,27 +464,6 @@
         "displayIconImageAssetId": 106493853924603,
         "created": "2026-11-29T02:46:09.812Z",
         "updated": "2026-12-24T16:54:41.159Z"
-      },
-      {
-        "id": 2133057492,
-        "productId": 3752112641,
-        "name": "[-10%] FBI",
-        "isForSale": true,
-        "price": 1529,
-        "userBasePriceInRobux": 1529,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 481869461,
-          "name": "Blackbox Express",
-          "deprecatedId": 11706385650
-        },
-        "displayName": "[-10%] FBI",
-        "displayDescription": "Join the FBI for good: federal agents with their own vehicles, uniforms and calls.",
-        "displayIconImageAssetId": 124498281519901,
-        "created": "2026-12-25T16:04:23.969Z",
-        "updated": "2026-12-25T16:05:26.998Z"
       },
       {
         "id": 2100052299,

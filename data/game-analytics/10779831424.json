@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10779831424,
-  "checked_at": "2026-12-26T16:59:58Z",
+  "checked_at": "2026-12-26T17:55:05Z",
   "chart_entry": {
     "universe_id": 10779831424,
     "name": "💧Water Minigames!",
-    "playing": 23769,
+    "playing": 22145,
     "root_place_id": 139630962641651,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-0cdf5e348c4386be060628859e47ed15/150/150/Image/Png/noFilter",
-    "rank_change": null,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-ef9f874d0c89f2d6e2e93cc83caa62cd/150/150/Image/Png/noFilter",
+    "rank_change": 0,
     "rank": 40
   },
   "robloxGame": {
@@ -34,11 +34,11 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 23656,
-    "visits": 5707722,
+    "playing": 21825,
+    "visits": 5841363,
     "maxPlayers": 12,
     "created": "2026-11-29T17:22:08.473Z",
-    "updated": "2026-12-26T16:52:22.803Z",
+    "updated": "2026-12-26T17:17:50.243Z",
     "studioAccessToApisAllowed": false,
     "createVipServersAllowed": false,
     "universeAvatarType": "MorphToR15",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "party_and_casual",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 135364,
+    "favoritedCount": 138521,
     "canonicalUrlPath": "/games/139630962641651/Water-Minigames",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -66,25 +66,25 @@
         "verified": false
       },
       "genre": "Party & Casual",
-      "icon": "https://tr.rbxcdn.com/180DAY-0cdf5e348c4386be060628859e47ed15/150/150/Image/Png/noFilter",
+      "icon": "https://tr.rbxcdn.com/180DAY-ef9f874d0c89f2d6e2e93cc83caa62cd/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-29T17:22:08.473Z",
-      "updated": "2026-12-26T16:56:26.689Z",
-      "playing": 23729,
-      "visits": 5712286,
-      "favorites": 135510,
-      "likes": 2986,
-      "dislikes": 606,
+      "updated": "2026-12-26T17:17:50.243Z",
+      "playing": 21766,
+      "visits": 5846321,
+      "favorites": 138638,
+      "likes": 3041,
+      "dislikes": 618,
       "likeRatio": 83.1,
-      "peak": 23729,
-      "peakAt": 1798304399,
+      "peak": 24147,
+      "peakAt": 1798305300,
       "trackedSince": 1798093532,
       "estRevenue": {
         "monthlyUsd": 24345,
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 16763,
+        "avgPlaying": 17061,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        16473,
-        17680,
         17909,
         18946,
         19219,
@@ -152,12 +150,21 @@
         20589,
         21236,
         22676,
-        23638
+        23638,
+        24147,
+        22528
       ],
       "url": "https://www.roblox.com/games/139630962641651",
-      "change1h": 7.9,
-      "change24h": 44.6,
+      "change1h": -8.3,
+      "change24h": 21.9,
       "updates": [
+        {
+          "ts": 1798305300,
+          "playing": 24147,
+          "before": 22082,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798292700,
           "playing": 22042,
@@ -240,12 +247,12 @@
       "updated": "2026-12-25T17:59:09.525Z"
     },
     {
-      "id": 2107680379,
-      "productId": 3739220789,
-      "name": "Shark Chair",
+      "id": 2129513773,
+      "productId": 3750658584,
+      "name": "Ban Hammer",
       "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
+      "price": 399,
+      "userBasePriceInRobux": 399,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -254,11 +261,11 @@
         "name": "Building & Fun",
         "deprecatedId": 12020244244
       },
-      "displayName": "Shark Chair",
-      "displayDescription": "Unlocks the Shark Chair for your pour duels. Take a seat in the jaws of the sea!",
-      "displayIconImageAssetId": 81769542209464,
-      "created": "2026-12-03T21:50:56.034Z",
-      "updated": "2026-12-25T17:59:09.525Z"
+      "displayName": "Ban Hammer",
+      "displayDescription": "A giant hammer that sends players flying across the lobby, yours forever! One swing and they are gone. Players who are sitting at a table or playing a match are safe from it.",
+      "displayIconImageAssetId": 99496840314457,
+      "created": "2026-12-23T15:40:02.757Z",
+      "updated": "2026-12-25T22:49:24.343Z"
     },
     {
       "id": 2128923887,
@@ -303,12 +310,12 @@
       "updated": "2026-12-25T17:59:09.525Z"
     },
     {
-      "id": 2129513773,
-      "productId": 3750658584,
-      "name": "Ban Hammer",
+      "id": 2107680379,
+      "productId": 3739220789,
+      "name": "Shark Chair",
       "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -317,11 +324,11 @@
         "name": "Building & Fun",
         "deprecatedId": 12020244244
       },
-      "displayName": "Ban Hammer",
-      "displayDescription": "A giant hammer that sends players flying across the lobby, yours forever! One swing and they are gone. Players who are sitting at a table or playing a match are safe from it.",
-      "displayIconImageAssetId": 99496840314457,
-      "created": "2026-12-23T15:40:02.757Z",
-      "updated": "2026-12-25T22:49:24.343Z"
+      "displayName": "Shark Chair",
+      "displayDescription": "Unlocks the Shark Chair for your pour duels. Take a seat in the jaws of the sea!",
+      "displayIconImageAssetId": 81769542209464,
+      "created": "2026-12-03T21:50:56.034Z",
+      "updated": "2026-12-25T17:59:09.525Z"
     },
     {
       "id": 2130411943,
@@ -391,12 +398,12 @@
         "updated": "2026-12-25T17:59:09.525Z"
       },
       {
-        "id": 2107680379,
-        "productId": 3739220789,
-        "name": "Shark Chair",
+        "id": 2129513773,
+        "productId": 3750658584,
+        "name": "Ban Hammer",
         "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
+        "price": 399,
+        "userBasePriceInRobux": 399,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -405,11 +412,11 @@
           "name": "Building & Fun",
           "deprecatedId": 12020244244
         },
-        "displayName": "Shark Chair",
-        "displayDescription": "Unlocks the Shark Chair for your pour duels. Take a seat in the jaws of the sea!",
-        "displayIconImageAssetId": 81769542209464,
-        "created": "2026-12-03T21:50:56.034Z",
-        "updated": "2026-12-25T17:59:09.525Z"
+        "displayName": "Ban Hammer",
+        "displayDescription": "A giant hammer that sends players flying across the lobby, yours forever! One swing and they are gone. Players who are sitting at a table or playing a match are safe from it.",
+        "displayIconImageAssetId": 99496840314457,
+        "created": "2026-12-23T15:40:02.757Z",
+        "updated": "2026-12-25T22:49:24.343Z"
       },
       {
         "id": 2128923887,
@@ -454,12 +461,12 @@
         "updated": "2026-12-25T17:59:09.525Z"
       },
       {
-        "id": 2129513773,
-        "productId": 3750658584,
-        "name": "Ban Hammer",
+        "id": 2107680379,
+        "productId": 3739220789,
+        "name": "Shark Chair",
         "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -468,11 +475,11 @@
           "name": "Building & Fun",
           "deprecatedId": 12020244244
         },
-        "displayName": "Ban Hammer",
-        "displayDescription": "A giant hammer that sends players flying across the lobby, yours forever! One swing and they are gone. Players who are sitting at a table or playing a match are safe from it.",
-        "displayIconImageAssetId": 99496840314457,
-        "created": "2026-12-23T15:40:02.757Z",
-        "updated": "2026-12-25T22:49:24.343Z"
+        "displayName": "Shark Chair",
+        "displayDescription": "Unlocks the Shark Chair for your pour duels. Take a seat in the jaws of the sea!",
+        "displayIconImageAssetId": 81769542209464,
+        "created": "2026-12-03T21:50:56.034Z",
+        "updated": "2026-12-25T17:59:09.525Z"
       },
       {
         "id": 2130411943,

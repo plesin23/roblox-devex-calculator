@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10779178117,
-  "checked_at": "2026-12-26T17:00:30Z",
+  "checked_at": "2026-12-26T17:55:33Z",
   "chart_entry": {
     "universe_id": 10779178117,
     "name": "OpenCraft [NEW SMP 🌎]",
-    "playing": 21692,
+    "playing": 21723,
     "root_place_id": 114933900009778,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9a1fa9d533990b449fb29e85fcc22d5f/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 25
   },
   "robloxGame": {
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 21685,
-    "visits": 14761086,
+    "playing": 21748,
+    "visits": 14861524,
     "maxPlayers": 48,
     "created": "2026-11-26T15:18:05.903Z",
     "updated": "2026-12-26T06:08:43.22Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 131964,
+    "favoritedCount": 132639,
     "canonicalUrlPath": "/games/114933900009778/OpenCraft",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 48,
       "created": "2026-11-26T15:18:05.903Z",
       "updated": "2026-12-26T06:08:43.22Z",
-      "playing": 21808,
-      "visits": 14738542,
-      "favorites": 131831,
-      "likes": 6364,
-      "dislikes": 1413,
+      "playing": 21675,
+      "visits": 14865133,
+      "favorites": 132683,
+      "likes": 6411,
+      "dislikes": 1422,
       "likeRatio": 81.8,
       "peak": 22824,
       "peakAt": 1798129800,
@@ -84,7 +84,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 18386,
+        "avgPlaying": 18566,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        17304,
-        17316,
         17181,
         17140,
         17055,
@@ -152,11 +150,13 @@
         21133,
         21115,
         21687,
-        21808
+        21808,
+        21705,
+        21711
       ],
       "url": "https://www.roblox.com/games/114933900009778",
-      "change1h": 2.3,
-      "change24h": 28.5,
+      "change1h": 1.3,
+      "change24h": 24.7,
       "updates": [
         {
           "ts": 1798265700,
@@ -233,27 +233,6 @@
   },
   "passes": [
     {
-      "id": 2102317653,
-      "productId": 3737789221,
-      "name": "World Master",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 960848437,
-        "name": "Vulk Games",
-        "deprecatedId": 11741470716
-      },
-      "displayName": "World Master",
-      "displayDescription": "Select an area, then copy, paste and undo huge builds with building commands, save blueprints between your worlds and launch celebrations. Works in any world where cheats are on and you have permission. Yours forever.",
-      "displayIconImageAssetId": 137175024802127,
-      "created": "2026-11-30T12:41:30.82Z",
-      "updated": "2026-12-08T20:13:47.037Z"
-    },
-    {
       "id": 2124057540,
       "productId": 3747025678,
       "name": "Admin Panel",
@@ -273,6 +252,27 @@
       "displayIconImageAssetId": 87877581625799,
       "created": "2026-12-17T03:50:43.846Z",
       "updated": "2026-12-20T21:56:21.558Z"
+    },
+    {
+      "id": 2102317653,
+      "productId": 3737789221,
+      "name": "World Master",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 960848437,
+        "name": "Vulk Games",
+        "deprecatedId": 11741470716
+      },
+      "displayName": "World Master",
+      "displayDescription": "Select an area, then copy, paste and undo huge builds with building commands, save blueprints between your worlds and launch celebrations. Works in any world where cheats are on and you have permission. Yours forever.",
+      "displayIconImageAssetId": 137175024802127,
+      "created": "2026-11-30T12:41:30.82Z",
+      "updated": "2026-12-08T20:13:47.037Z"
     },
     {
       "id": 2107599427,
@@ -447,27 +447,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2102317653,
-        "productId": 3737789221,
-        "name": "World Master",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 960848437,
-          "name": "Vulk Games",
-          "deprecatedId": 11741470716
-        },
-        "displayName": "World Master",
-        "displayDescription": "Select an area, then copy, paste and undo huge builds with building commands, save blueprints between your worlds and launch celebrations. Works in any world where cheats are on and you have permission. Yours forever.",
-        "displayIconImageAssetId": 137175024802127,
-        "created": "2026-11-30T12:41:30.82Z",
-        "updated": "2026-12-08T20:13:47.037Z"
-      },
-      {
         "id": 2124057540,
         "productId": 3747025678,
         "name": "Admin Panel",
@@ -487,6 +466,27 @@
         "displayIconImageAssetId": 87877581625799,
         "created": "2026-12-17T03:50:43.846Z",
         "updated": "2026-12-20T21:56:21.558Z"
+      },
+      {
+        "id": 2102317653,
+        "productId": 3737789221,
+        "name": "World Master",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 960848437,
+          "name": "Vulk Games",
+          "deprecatedId": 11741470716
+        },
+        "displayName": "World Master",
+        "displayDescription": "Select an area, then copy, paste and undo huge builds with building commands, save blueprints between your worlds and launch celebrations. Works in any world where cheats are on and you have permission. Yours forever.",
+        "displayIconImageAssetId": 137175024802127,
+        "created": "2026-11-30T12:41:30.82Z",
+        "updated": "2026-12-08T20:13:47.037Z"
       },
       {
         "id": 2107599427,

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10779549999,
-  "checked_at": "2026-12-26T16:59:55Z",
+  "checked_at": "2026-12-26T17:54:54Z",
   "chart_entry": {
     "universe_id": 10779549999,
     "name": "Voxel Building Sandbox 🔨",
-    "playing": 24293,
+    "playing": 25019,
     "root_place_id": 79136950459012,
     "creator": "Build Interactive",
-    "visits": 13002890,
+    "visits": 13092694,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7bcea19fb503339ddb52d5678ffc08a1/150/150/Image/Png/noFilter",
-    "rank_change": -4,
-    "rank": 93
+    "rank_change": 4,
+    "rank": 89
   },
   "robloxGame": {
     "id": 10779549999,
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 24390,
-    "visits": 13004032,
+    "playing": 25019,
+    "visits": 13093388,
     "maxPlayers": 7,
     "created": "2026-11-28T13:13:11.321Z",
     "updated": "2026-12-26T15:41:00.016Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 1256500,
+    "favoritedCount": 1264118,
     "canonicalUrlPath": "/games/79136950459012/Voxel-Building-Sandbox",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 7,
       "created": "2026-11-28T13:13:11.321Z",
       "updated": "2026-12-26T15:41:00.016Z",
-      "playing": 24301,
-      "visits": 13007561,
-      "favorites": 1256787,
-      "likes": 1077,
-      "dislikes": 546,
+      "playing": 25126,
+      "visits": 13097407,
+      "favorites": 1264435,
+      "likes": 1082,
+      "dislikes": 548,
       "likeRatio": 66.4,
       "peak": 26217,
       "peakAt": 1798291800,
@@ -84,7 +84,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 20650,
+        "avgPlaying": 20863,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        20131,
-        20217,
         21558,
         22438,
         22312,
@@ -152,17 +150,19 @@
         23966,
         23816,
         24298,
-        24612
+        24612,
+        24269,
+        24893
       ],
       "url": "https://www.roblox.com/games/79136950459012",
-      "change1h": 1.7,
-      "change24h": 31.4,
+      "change1h": 3.4,
+      "change24h": null,
       "updates": [
         {
           "ts": 1798294500,
           "playing": 25382,
           "before": 24282,
-          "after": 24251,
+          "after": 24253,
           "pct": -0.1
         },
         {
@@ -317,27 +317,6 @@
       "updated": "2026-12-12T15:31:14.525Z"
     },
     {
-      "id": 2129436327,
-      "productId": 3747269139,
-      "name": "Kit: Palm Cove Villa",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Kit: Palm Cove Villa",
-      "displayDescription": "Load a modern two-story villa with a pool, palm garden, furnished rooms and a private sun terrace. Reusable in Kits.",
-      "displayIconImageAssetId": 126946245028477,
-      "created": "2026-12-17T19:10:36.364Z",
-      "updated": "2026-12-17T19:46:17.817Z"
-    },
-    {
       "id": 2098909844,
       "productId": 3737305672,
       "name": "Infinity Troll TNT",
@@ -380,9 +359,9 @@
       "updated": "2026-12-17T19:46:16.475Z"
     },
     {
-      "id": 2130548304,
-      "productId": 3747269074,
-      "name": "Dog Spawn Egg",
+      "id": 2129436327,
+      "productId": 3747269139,
+      "name": "Kit: Palm Cove Villa",
       "isForSale": true,
       "price": 19,
       "userBasePriceInRobux": 19,
@@ -394,74 +373,11 @@
         "name": "Build Interactive",
         "deprecatedId": 11918685565
       },
-      "displayName": "Dog Spawn Egg",
-      "displayDescription": "Spawn a friendly floppy-eared puppy on plots where you can build. Reusable egg. Always a dog. The normal animal limit applies.",
-      "displayIconImageAssetId": 77165781988261,
-      "created": "2026-12-17T19:10:21.596Z",
-      "updated": "2026-12-19T18:10:29.014Z"
-    },
-    {
-      "id": 2128940317,
-      "productId": 3747269115,
-      "name": "Cat Spawn Egg",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Cat Spawn Egg",
-      "displayDescription": "Spawn a little orange tabby on plots where you can build. Reusable egg. Always a cat. The normal animal limit applies.",
-      "displayIconImageAssetId": 140544851288479,
-      "created": "2026-12-17T19:10:30.563Z",
-      "updated": "2026-12-19T18:10:28.519Z"
-    },
-    {
-      "id": 2129658327,
-      "productId": 3747269142,
-      "name": "Kit: Skyline Penthouse",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Kit: Skyline Penthouse",
-      "displayDescription": "Load a five-story glass tower with wraparound balconies, furnished floors and a rooftop lounge. Reusable in Kits.",
-      "displayIconImageAssetId": 79540570255787,
-      "created": "2026-12-17T19:10:37.505Z",
-      "updated": "2026-12-17T19:46:18.481Z"
-    },
-    {
-      "id": 2128760336,
-      "productId": 3747269150,
-      "name": "Kit: Sakura Estate",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Kit: Sakura Estate",
-      "displayDescription": "Load a modern home with twin wings, a glass bridge, a lantern pond and cherry trees. Reusable in Kits.",
-      "displayIconImageAssetId": 87626796080267,
-      "created": "2026-12-17T19:10:38.607Z",
-      "updated": "2026-12-17T19:46:19.167Z"
+      "displayName": "Kit: Palm Cove Villa",
+      "displayDescription": "Load a modern two-story villa with a pool, palm garden, furnished rooms and a private sun terrace. Reusable in Kits.",
+      "displayIconImageAssetId": 126946245028477,
+      "created": "2026-12-17T19:10:36.364Z",
+      "updated": "2026-12-17T19:46:17.817Z"
     },
     {
       "id": 2129325267,
@@ -506,27 +422,6 @@
       "updated": "2026-12-22T20:22:40.548Z"
     },
     {
-      "id": 2098297882,
-      "productId": 3737311267,
-      "name": "Kit: Princess Castle",
-      "isForSale": true,
-      "price": 29,
-      "userBasePriceInRobux": 29,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Kit: Princess Castle",
-      "displayDescription": "Unlock the Princess Castle kit - load this build onto your plot any time!",
-      "displayIconImageAssetId": 99172519241686,
-      "created": "2026-11-28T14:25:02.21Z",
-      "updated": "2026-11-28T14:25:02.21Z"
-    },
-    {
       "id": 2099167985,
       "productId": 3737305605,
       "name": "Flying Carpet",
@@ -548,12 +443,12 @@
       "updated": "2026-11-28T13:57:37.748Z"
     },
     {
-      "id": 2102148999,
-      "productId": 3737311249,
-      "name": "Kit: Penthouse Tower",
+      "id": 2128940317,
+      "productId": 3747269115,
+      "name": "Cat Spawn Egg",
       "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
+      "price": 19,
+      "userBasePriceInRobux": 19,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -562,11 +457,116 @@
         "name": "Build Interactive",
         "deprecatedId": 11918685565
       },
-      "displayName": "Kit: Penthouse Tower",
-      "displayDescription": "Unlock the Penthouse Tower kit - load this build onto your plot any time!",
-      "displayIconImageAssetId": 94829837795102,
-      "created": "2026-11-28T14:24:57.06Z",
-      "updated": "2026-11-28T14:24:57.06Z"
+      "displayName": "Cat Spawn Egg",
+      "displayDescription": "Spawn a little orange tabby on plots where you can build. Reusable egg. Always a cat. The normal animal limit applies.",
+      "displayIconImageAssetId": 140544851288479,
+      "created": "2026-12-17T19:10:30.563Z",
+      "updated": "2026-12-19T18:10:28.519Z"
+    },
+    {
+      "id": 2130548304,
+      "productId": 3747269074,
+      "name": "Dog Spawn Egg",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Dog Spawn Egg",
+      "displayDescription": "Spawn a friendly floppy-eared puppy on plots where you can build. Reusable egg. Always a dog. The normal animal limit applies.",
+      "displayIconImageAssetId": 77165781988261,
+      "created": "2026-12-17T19:10:21.596Z",
+      "updated": "2026-12-19T18:10:29.014Z"
+    },
+    {
+      "id": 2129658327,
+      "productId": 3747269142,
+      "name": "Kit: Skyline Penthouse",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Kit: Skyline Penthouse",
+      "displayDescription": "Load a five-story glass tower with wraparound balconies, furnished floors and a rooftop lounge. Reusable in Kits.",
+      "displayIconImageAssetId": 79540570255787,
+      "created": "2026-12-17T19:10:37.505Z",
+      "updated": "2026-12-17T19:46:18.481Z"
+    },
+    {
+      "id": 2128760336,
+      "productId": 3747269150,
+      "name": "Kit: Sakura Estate",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Kit: Sakura Estate",
+      "displayDescription": "Load a modern home with twin wings, a glass bridge, a lantern pond and cherry trees. Reusable in Kits.",
+      "displayIconImageAssetId": 87626796080267,
+      "created": "2026-12-17T19:10:38.607Z",
+      "updated": "2026-12-17T19:46:19.167Z"
+    },
+    {
+      "id": 2132479093,
+      "productId": 3750151228,
+      "name": "Kit: Rosewood Manor",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Kit: Rosewood Manor",
+      "displayDescription": "Place a pink double-gabled manor with a garden, bedrooms and a reading nook on your plot.",
+      "displayIconImageAssetId": 93987961178930,
+      "created": "2026-12-22T20:01:16.691Z",
+      "updated": "2026-12-22T20:22:41.014Z"
+    },
+    {
+      "id": 2098297882,
+      "productId": 3737311267,
+      "name": "Kit: Princess Castle",
+      "isForSale": true,
+      "price": 29,
+      "userBasePriceInRobux": 29,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Kit: Princess Castle",
+      "displayDescription": "Unlock the Princess Castle kit - load this build onto your plot any time!",
+      "displayIconImageAssetId": 99172519241686,
+      "created": "2026-11-28T14:25:02.21Z",
+      "updated": "2026-11-28T14:25:02.21Z"
     },
     {
       "id": 2100109884,
@@ -611,12 +611,12 @@
       "updated": "2026-11-28T13:57:50.94Z"
     },
     {
-      "id": 2101771167,
-      "productId": 3737311258,
-      "name": "Kit: Modern Villa",
+      "id": 2102148999,
+      "productId": 3737311249,
+      "name": "Kit: Penthouse Tower",
       "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
+      "price": 25,
+      "userBasePriceInRobux": 25,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -625,32 +625,11 @@
         "name": "Build Interactive",
         "deprecatedId": 11918685565
       },
-      "displayName": "Kit: Modern Villa",
-      "displayDescription": "Unlock the Modern Villa kit - load this build onto your plot any time!",
-      "displayIconImageAssetId": 140148510553240,
-      "created": "2026-11-28T14:24:59.38Z",
-      "updated": "2026-11-28T14:24:59.38Z"
-    },
-    {
-      "id": 2132479093,
-      "productId": 3750151228,
-      "name": "Kit: Rosewood Manor",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Kit: Rosewood Manor",
-      "displayDescription": "Place a pink double-gabled manor with a garden, bedrooms and a reading nook on your plot.",
-      "displayIconImageAssetId": 93987961178930,
-      "created": "2026-12-22T20:01:16.691Z",
-      "updated": "2026-12-22T20:22:41.014Z"
+      "displayName": "Kit: Penthouse Tower",
+      "displayDescription": "Unlock the Penthouse Tower kit - load this build onto your plot any time!",
+      "displayIconImageAssetId": 94829837795102,
+      "created": "2026-11-28T14:24:57.06Z",
+      "updated": "2026-11-28T14:24:57.06Z"
     },
     {
       "id": 2129028171,
@@ -672,6 +651,69 @@
       "displayIconImageAssetId": 121214762519942,
       "created": "2026-12-19T18:13:34.456Z",
       "updated": "2026-12-19T18:44:49.952Z"
+    },
+    {
+      "id": 2101771167,
+      "productId": 3737311258,
+      "name": "Kit: Modern Villa",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Kit: Modern Villa",
+      "displayDescription": "Unlock the Modern Villa kit - load this build onto your plot any time!",
+      "displayIconImageAssetId": 140148510553240,
+      "created": "2026-11-28T14:24:59.38Z",
+      "updated": "2026-11-28T14:24:59.38Z"
+    },
+    {
+      "id": 2130085073,
+      "productId": 3750151186,
+      "name": "Parrot Spawn Egg",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Parrot Spawn Egg",
+      "displayDescription": "Unlock a reusable egg to spawn colorful parrots on your plot.",
+      "displayIconImageAssetId": 96581620441442,
+      "created": "2026-12-22T20:01:12.042Z",
+      "updated": "2026-12-23T17:31:23.254Z"
+    },
+    {
+      "id": 2132329539,
+      "productId": 3750151155,
+      "name": "Paint",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Paint",
+      "displayDescription": "Recolor blocks on plots where you can build. Pick a shade with your reusable brush. Painted blocks keep their color when saved.",
+      "displayIconImageAssetId": 120372131276259,
+      "created": "2026-12-22T20:01:08.061Z",
+      "updated": "2026-12-22T20:22:39.127Z"
     },
     {
       "id": 2100805776,
@@ -737,69 +779,6 @@
       "updated": "2026-11-28T23:52:58.303Z"
     },
     {
-      "id": 2102131068,
-      "productId": 3737311318,
-      "name": "Kit: Rocket Launch",
-      "isForSale": true,
-      "price": 9,
-      "userBasePriceInRobux": 9,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Kit: Rocket Launch",
-      "displayDescription": "Unlock the Rocket Launch kit - load this build onto your plot any time!",
-      "displayIconImageAssetId": 81617624321824,
-      "created": "2026-11-28T14:25:15.177Z",
-      "updated": "2026-11-28T14:25:15.177Z"
-    },
-    {
-      "id": 2132329539,
-      "productId": 3750151155,
-      "name": "Paint",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Paint",
-      "displayDescription": "Recolor blocks on plots where you can build. Pick a shade with your reusable brush. Painted blocks keep their color when saved.",
-      "displayIconImageAssetId": 120372131276259,
-      "created": "2026-12-22T20:01:08.061Z",
-      "updated": "2026-12-22T20:22:39.127Z"
-    },
-    {
-      "id": 2130085073,
-      "productId": 3750151186,
-      "name": "Parrot Spawn Egg",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Parrot Spawn Egg",
-      "displayDescription": "Unlock a reusable egg to spawn colorful parrots on your plot.",
-      "displayIconImageAssetId": 96581620441442,
-      "created": "2026-12-22T20:01:12.042Z",
-      "updated": "2026-12-23T17:31:23.254Z"
-    },
-    {
       "id": 2100109885,
       "productId": 3737305615,
       "name": "Slap Tool",
@@ -821,12 +800,12 @@
       "updated": "2026-11-28T13:57:39.682Z"
     },
     {
-      "id": 2100397914,
-      "productId": 3737311220,
-      "name": "Kit: Cozy Cottage",
+      "id": 2102131068,
+      "productId": 3737311318,
+      "name": "Kit: Rocket Launch",
       "isForSale": true,
-      "price": 15,
-      "userBasePriceInRobux": 15,
+      "price": 9,
+      "userBasePriceInRobux": 9,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -835,11 +814,11 @@
         "name": "Build Interactive",
         "deprecatedId": 11918685565
       },
-      "displayName": "Kit: Cozy Cottage",
-      "displayDescription": "Unlock the Cozy Cottage kit - load this house onto your plot any time!",
-      "displayIconImageAssetId": 118003106663460,
-      "created": "2026-11-28T14:24:48.526Z",
-      "updated": "2026-11-28T14:24:48.526Z"
+      "displayName": "Kit: Rocket Launch",
+      "displayDescription": "Unlock the Rocket Launch kit - load this build onto your plot any time!",
+      "displayIconImageAssetId": 81617624321824,
+      "created": "2026-11-28T14:25:15.177Z",
+      "updated": "2026-11-28T14:25:15.177Z"
     },
     {
       "id": 2130580198,
@@ -882,6 +861,27 @@
       "displayIconImageAssetId": 124212511390122,
       "created": "2026-11-28T13:57:45.579Z",
       "updated": "2026-11-28T13:57:45.579Z"
+    },
+    {
+      "id": 2100397914,
+      "productId": 3737311220,
+      "name": "Kit: Cozy Cottage",
+      "isForSale": true,
+      "price": 15,
+      "userBasePriceInRobux": 15,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Kit: Cozy Cottage",
+      "displayDescription": "Unlock the Cozy Cottage kit - load this house onto your plot any time!",
+      "displayIconImageAssetId": 118003106663460,
+      "created": "2026-11-28T14:24:48.526Z",
+      "updated": "2026-11-28T14:24:48.526Z"
     },
     {
       "id": 2099755819,
@@ -1119,27 +1119,6 @@
         "updated": "2026-12-12T15:31:14.525Z"
       },
       {
-        "id": 2129436327,
-        "productId": 3747269139,
-        "name": "Kit: Palm Cove Villa",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Kit: Palm Cove Villa",
-        "displayDescription": "Load a modern two-story villa with a pool, palm garden, furnished rooms and a private sun terrace. Reusable in Kits.",
-        "displayIconImageAssetId": 126946245028477,
-        "created": "2026-12-17T19:10:36.364Z",
-        "updated": "2026-12-17T19:46:17.817Z"
-      },
-      {
         "id": 2098909844,
         "productId": 3737305672,
         "name": "Infinity Troll TNT",
@@ -1182,9 +1161,9 @@
         "updated": "2026-12-17T19:46:16.475Z"
       },
       {
-        "id": 2130548304,
-        "productId": 3747269074,
-        "name": "Dog Spawn Egg",
+        "id": 2129436327,
+        "productId": 3747269139,
+        "name": "Kit: Palm Cove Villa",
         "isForSale": true,
         "price": 19,
         "userBasePriceInRobux": 19,
@@ -1196,74 +1175,11 @@
           "name": "Build Interactive",
           "deprecatedId": 11918685565
         },
-        "displayName": "Dog Spawn Egg",
-        "displayDescription": "Spawn a friendly floppy-eared puppy on plots where you can build. Reusable egg. Always a dog. The normal animal limit applies.",
-        "displayIconImageAssetId": 77165781988261,
-        "created": "2026-12-17T19:10:21.596Z",
-        "updated": "2026-12-19T18:10:29.014Z"
-      },
-      {
-        "id": 2128940317,
-        "productId": 3747269115,
-        "name": "Cat Spawn Egg",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Cat Spawn Egg",
-        "displayDescription": "Spawn a little orange tabby on plots where you can build. Reusable egg. Always a cat. The normal animal limit applies.",
-        "displayIconImageAssetId": 140544851288479,
-        "created": "2026-12-17T19:10:30.563Z",
-        "updated": "2026-12-19T18:10:28.519Z"
-      },
-      {
-        "id": 2129658327,
-        "productId": 3747269142,
-        "name": "Kit: Skyline Penthouse",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Kit: Skyline Penthouse",
-        "displayDescription": "Load a five-story glass tower with wraparound balconies, furnished floors and a rooftop lounge. Reusable in Kits.",
-        "displayIconImageAssetId": 79540570255787,
-        "created": "2026-12-17T19:10:37.505Z",
-        "updated": "2026-12-17T19:46:18.481Z"
-      },
-      {
-        "id": 2128760336,
-        "productId": 3747269150,
-        "name": "Kit: Sakura Estate",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Kit: Sakura Estate",
-        "displayDescription": "Load a modern home with twin wings, a glass bridge, a lantern pond and cherry trees. Reusable in Kits.",
-        "displayIconImageAssetId": 87626796080267,
-        "created": "2026-12-17T19:10:38.607Z",
-        "updated": "2026-12-17T19:46:19.167Z"
+        "displayName": "Kit: Palm Cove Villa",
+        "displayDescription": "Load a modern two-story villa with a pool, palm garden, furnished rooms and a private sun terrace. Reusable in Kits.",
+        "displayIconImageAssetId": 126946245028477,
+        "created": "2026-12-17T19:10:36.364Z",
+        "updated": "2026-12-17T19:46:17.817Z"
       },
       {
         "id": 2129325267,
@@ -1308,27 +1224,6 @@
         "updated": "2026-12-22T20:22:40.548Z"
       },
       {
-        "id": 2098297882,
-        "productId": 3737311267,
-        "name": "Kit: Princess Castle",
-        "isForSale": true,
-        "price": 29,
-        "userBasePriceInRobux": 29,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Kit: Princess Castle",
-        "displayDescription": "Unlock the Princess Castle kit - load this build onto your plot any time!",
-        "displayIconImageAssetId": 99172519241686,
-        "created": "2026-11-28T14:25:02.21Z",
-        "updated": "2026-11-28T14:25:02.21Z"
-      },
-      {
         "id": 2099167985,
         "productId": 3737305605,
         "name": "Flying Carpet",
@@ -1350,12 +1245,12 @@
         "updated": "2026-11-28T13:57:37.748Z"
       },
       {
-        "id": 2102148999,
-        "productId": 3737311249,
-        "name": "Kit: Penthouse Tower",
+        "id": 2128940317,
+        "productId": 3747269115,
+        "name": "Cat Spawn Egg",
         "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
+        "price": 19,
+        "userBasePriceInRobux": 19,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1364,11 +1259,116 @@
           "name": "Build Interactive",
           "deprecatedId": 11918685565
         },
-        "displayName": "Kit: Penthouse Tower",
-        "displayDescription": "Unlock the Penthouse Tower kit - load this build onto your plot any time!",
-        "displayIconImageAssetId": 94829837795102,
-        "created": "2026-11-28T14:24:57.06Z",
-        "updated": "2026-11-28T14:24:57.06Z"
+        "displayName": "Cat Spawn Egg",
+        "displayDescription": "Spawn a little orange tabby on plots where you can build. Reusable egg. Always a cat. The normal animal limit applies.",
+        "displayIconImageAssetId": 140544851288479,
+        "created": "2026-12-17T19:10:30.563Z",
+        "updated": "2026-12-19T18:10:28.519Z"
+      },
+      {
+        "id": 2130548304,
+        "productId": 3747269074,
+        "name": "Dog Spawn Egg",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Dog Spawn Egg",
+        "displayDescription": "Spawn a friendly floppy-eared puppy on plots where you can build. Reusable egg. Always a dog. The normal animal limit applies.",
+        "displayIconImageAssetId": 77165781988261,
+        "created": "2026-12-17T19:10:21.596Z",
+        "updated": "2026-12-19T18:10:29.014Z"
+      },
+      {
+        "id": 2129658327,
+        "productId": 3747269142,
+        "name": "Kit: Skyline Penthouse",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Kit: Skyline Penthouse",
+        "displayDescription": "Load a five-story glass tower with wraparound balconies, furnished floors and a rooftop lounge. Reusable in Kits.",
+        "displayIconImageAssetId": 79540570255787,
+        "created": "2026-12-17T19:10:37.505Z",
+        "updated": "2026-12-17T19:46:18.481Z"
+      },
+      {
+        "id": 2128760336,
+        "productId": 3747269150,
+        "name": "Kit: Sakura Estate",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Kit: Sakura Estate",
+        "displayDescription": "Load a modern home with twin wings, a glass bridge, a lantern pond and cherry trees. Reusable in Kits.",
+        "displayIconImageAssetId": 87626796080267,
+        "created": "2026-12-17T19:10:38.607Z",
+        "updated": "2026-12-17T19:46:19.167Z"
+      },
+      {
+        "id": 2132479093,
+        "productId": 3750151228,
+        "name": "Kit: Rosewood Manor",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Kit: Rosewood Manor",
+        "displayDescription": "Place a pink double-gabled manor with a garden, bedrooms and a reading nook on your plot.",
+        "displayIconImageAssetId": 93987961178930,
+        "created": "2026-12-22T20:01:16.691Z",
+        "updated": "2026-12-22T20:22:41.014Z"
+      },
+      {
+        "id": 2098297882,
+        "productId": 3737311267,
+        "name": "Kit: Princess Castle",
+        "isForSale": true,
+        "price": 29,
+        "userBasePriceInRobux": 29,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Kit: Princess Castle",
+        "displayDescription": "Unlock the Princess Castle kit - load this build onto your plot any time!",
+        "displayIconImageAssetId": 99172519241686,
+        "created": "2026-11-28T14:25:02.21Z",
+        "updated": "2026-11-28T14:25:02.21Z"
       },
       {
         "id": 2100109884,
@@ -1413,12 +1413,12 @@
         "updated": "2026-11-28T13:57:50.94Z"
       },
       {
-        "id": 2101771167,
-        "productId": 3737311258,
-        "name": "Kit: Modern Villa",
+        "id": 2102148999,
+        "productId": 3737311249,
+        "name": "Kit: Penthouse Tower",
         "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
+        "price": 25,
+        "userBasePriceInRobux": 25,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1427,32 +1427,11 @@
           "name": "Build Interactive",
           "deprecatedId": 11918685565
         },
-        "displayName": "Kit: Modern Villa",
-        "displayDescription": "Unlock the Modern Villa kit - load this build onto your plot any time!",
-        "displayIconImageAssetId": 140148510553240,
-        "created": "2026-11-28T14:24:59.38Z",
-        "updated": "2026-11-28T14:24:59.38Z"
-      },
-      {
-        "id": 2132479093,
-        "productId": 3750151228,
-        "name": "Kit: Rosewood Manor",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Kit: Rosewood Manor",
-        "displayDescription": "Place a pink double-gabled manor with a garden, bedrooms and a reading nook on your plot.",
-        "displayIconImageAssetId": 93987961178930,
-        "created": "2026-12-22T20:01:16.691Z",
-        "updated": "2026-12-22T20:22:41.014Z"
+        "displayName": "Kit: Penthouse Tower",
+        "displayDescription": "Unlock the Penthouse Tower kit - load this build onto your plot any time!",
+        "displayIconImageAssetId": 94829837795102,
+        "created": "2026-11-28T14:24:57.06Z",
+        "updated": "2026-11-28T14:24:57.06Z"
       },
       {
         "id": 2129028171,
@@ -1474,6 +1453,69 @@
         "displayIconImageAssetId": 121214762519942,
         "created": "2026-12-19T18:13:34.456Z",
         "updated": "2026-12-19T18:44:49.952Z"
+      },
+      {
+        "id": 2101771167,
+        "productId": 3737311258,
+        "name": "Kit: Modern Villa",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Kit: Modern Villa",
+        "displayDescription": "Unlock the Modern Villa kit - load this build onto your plot any time!",
+        "displayIconImageAssetId": 140148510553240,
+        "created": "2026-11-28T14:24:59.38Z",
+        "updated": "2026-11-28T14:24:59.38Z"
+      },
+      {
+        "id": 2130085073,
+        "productId": 3750151186,
+        "name": "Parrot Spawn Egg",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Parrot Spawn Egg",
+        "displayDescription": "Unlock a reusable egg to spawn colorful parrots on your plot.",
+        "displayIconImageAssetId": 96581620441442,
+        "created": "2026-12-22T20:01:12.042Z",
+        "updated": "2026-12-23T17:31:23.254Z"
+      },
+      {
+        "id": 2132329539,
+        "productId": 3750151155,
+        "name": "Paint",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Paint",
+        "displayDescription": "Recolor blocks on plots where you can build. Pick a shade with your reusable brush. Painted blocks keep their color when saved.",
+        "displayIconImageAssetId": 120372131276259,
+        "created": "2026-12-22T20:01:08.061Z",
+        "updated": "2026-12-22T20:22:39.127Z"
       },
       {
         "id": 2100805776,
@@ -1539,69 +1581,6 @@
         "updated": "2026-11-28T23:52:58.303Z"
       },
       {
-        "id": 2102131068,
-        "productId": 3737311318,
-        "name": "Kit: Rocket Launch",
-        "isForSale": true,
-        "price": 9,
-        "userBasePriceInRobux": 9,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Kit: Rocket Launch",
-        "displayDescription": "Unlock the Rocket Launch kit - load this build onto your plot any time!",
-        "displayIconImageAssetId": 81617624321824,
-        "created": "2026-11-28T14:25:15.177Z",
-        "updated": "2026-11-28T14:25:15.177Z"
-      },
-      {
-        "id": 2132329539,
-        "productId": 3750151155,
-        "name": "Paint",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Paint",
-        "displayDescription": "Recolor blocks on plots where you can build. Pick a shade with your reusable brush. Painted blocks keep their color when saved.",
-        "displayIconImageAssetId": 120372131276259,
-        "created": "2026-12-22T20:01:08.061Z",
-        "updated": "2026-12-22T20:22:39.127Z"
-      },
-      {
-        "id": 2130085073,
-        "productId": 3750151186,
-        "name": "Parrot Spawn Egg",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Parrot Spawn Egg",
-        "displayDescription": "Unlock a reusable egg to spawn colorful parrots on your plot.",
-        "displayIconImageAssetId": 96581620441442,
-        "created": "2026-12-22T20:01:12.042Z",
-        "updated": "2026-12-23T17:31:23.254Z"
-      },
-      {
         "id": 2100109885,
         "productId": 3737305615,
         "name": "Slap Tool",
@@ -1623,12 +1602,12 @@
         "updated": "2026-11-28T13:57:39.682Z"
       },
       {
-        "id": 2100397914,
-        "productId": 3737311220,
-        "name": "Kit: Cozy Cottage",
+        "id": 2102131068,
+        "productId": 3737311318,
+        "name": "Kit: Rocket Launch",
         "isForSale": true,
-        "price": 15,
-        "userBasePriceInRobux": 15,
+        "price": 9,
+        "userBasePriceInRobux": 9,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1637,11 +1616,11 @@
           "name": "Build Interactive",
           "deprecatedId": 11918685565
         },
-        "displayName": "Kit: Cozy Cottage",
-        "displayDescription": "Unlock the Cozy Cottage kit - load this house onto your plot any time!",
-        "displayIconImageAssetId": 118003106663460,
-        "created": "2026-11-28T14:24:48.526Z",
-        "updated": "2026-11-28T14:24:48.526Z"
+        "displayName": "Kit: Rocket Launch",
+        "displayDescription": "Unlock the Rocket Launch kit - load this build onto your plot any time!",
+        "displayIconImageAssetId": 81617624321824,
+        "created": "2026-11-28T14:25:15.177Z",
+        "updated": "2026-11-28T14:25:15.177Z"
       },
       {
         "id": 2130580198,
@@ -1684,6 +1663,27 @@
         "displayIconImageAssetId": 124212511390122,
         "created": "2026-11-28T13:57:45.579Z",
         "updated": "2026-11-28T13:57:45.579Z"
+      },
+      {
+        "id": 2100397914,
+        "productId": 3737311220,
+        "name": "Kit: Cozy Cottage",
+        "isForSale": true,
+        "price": 15,
+        "userBasePriceInRobux": 15,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Kit: Cozy Cottage",
+        "displayDescription": "Unlock the Cozy Cottage kit - load this house onto your plot any time!",
+        "displayIconImageAssetId": 118003106663460,
+        "created": "2026-11-28T14:24:48.526Z",
+        "updated": "2026-11-28T14:24:48.526Z"
       },
       {
         "id": 2099755819,

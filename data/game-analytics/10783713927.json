@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10783713927,
-  "checked_at": "2026-12-26T16:59:26Z",
+  "checked_at": "2026-12-26T17:54:30Z",
   "chart_entry": {
     "universe_id": 10783713927,
     "name": "Truck Driver",
-    "playing": 29034,
+    "playing": 30271,
     "root_place_id": 133062995422672,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-db5b3ce2fdc4612a033f6e30b01bf608/150/150/Image/Png/noFilter",
-    "rank_change": null,
+    "rank_change": 0,
     "rank": 26
   },
   "robloxGame": {
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 29063,
-    "visits": 3318037,
+    "playing": 30399,
+    "visits": 3454350,
     "maxPlayers": 50,
     "created": "2026-12-10T06:25:18.1Z",
     "updated": "2026-12-26T15:40:54.293Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "simulation",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 82234,
+    "favoritedCount": 85397,
     "canonicalUrlPath": "/games/133062995422672/Truck-Driver",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,21 +70,21 @@
       "maxPlayers": 50,
       "created": "2026-12-10T06:25:18.1Z",
       "updated": "2026-12-26T15:40:54.293Z",
-      "playing": 29054,
-      "visits": 3321566,
-      "favorites": 82366,
-      "likes": 2674,
-      "dislikes": 491,
-      "likeRatio": 84.5,
-      "peak": 29064,
-      "peakAt": 1798303500,
+      "playing": 30096,
+      "visits": 3458971,
+      "favorites": 85508,
+      "likes": 2836,
+      "dislikes": 526,
+      "likeRatio": 84.4,
+      "peak": 30663,
+      "peakAt": 1798307100,
       "trackedSince": 1798171200,
       "estRevenue": {
         "monthlyUsd": 24345,
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 15631,
+        "avgPlaying": 16317,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        12242,
-        12595,
         12866,
         12683,
         12633,
@@ -152,18 +150,20 @@
         25433,
         26738,
         27938,
-        29064
+        29064,
+        29218,
+        30663
       ],
       "url": "https://www.roblox.com/games/133062995422672",
-      "change1h": 6.2,
-      "change24h": 143.9,
+      "change1h": 3.6,
+      "change24h": 136,
       "updates": [
         {
           "ts": 1798294500,
           "playing": 25266,
           "before": 23130,
-          "after": 26959,
-          "pct": 16.6
+          "after": 27249,
+          "pct": 17.8
         },
         {
           "ts": 1798281000,
@@ -205,27 +205,6 @@
   },
   "passes": [
     {
-      "id": 2132107519,
-      "productId": 3750286129,
-      "name": "Custom Plate",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 334918934,
-        "name": "Sioma Games",
-        "deprecatedId": 10445549477
-      },
-      "displayName": "Custom Plate",
-      "displayDescription": "Put your own text on the number plates of every vehicle. Change it at any plate center, as often as you like!",
-      "displayIconImageAssetId": 130478555290309,
-      "created": "2026-12-23T00:07:19.021Z",
-      "updated": "2026-12-25T18:15:13.956Z"
-    },
-    {
       "id": 2129470473,
       "productId": 3749473776,
       "name": "Starter Pack",
@@ -245,48 +224,6 @@
       "displayIconImageAssetId": 101919513415368,
       "created": "2026-12-21T15:44:25.534Z",
       "updated": "2026-12-21T16:14:48.31Z"
-    },
-    {
-      "id": 2123950291,
-      "productId": 3746342347,
-      "name": "Cargo Shield",
-      "isForSale": true,
-      "price": 49,
-      "userBasePriceInRobux": 49,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 334918934,
-        "name": "Sioma Games",
-        "deprecatedId": 10445549477
-      },
-      "displayName": "Cargo Shield",
-      "displayDescription": "Players can't damage your cargo by ramming you!",
-      "displayIconImageAssetId": 95589955922289,
-      "created": "2026-12-15T16:51:52.132Z",
-      "updated": "2026-12-25T18:14:45.34Z"
-    },
-    {
-      "id": 2120899753,
-      "productId": 3745881820,
-      "name": "x2 Fuel Tank",
-      "isForSale": true,
-      "price": 89,
-      "userBasePriceInRobux": 89,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 334918934,
-        "name": "Sioma Games",
-        "deprecatedId": 10445549477
-      },
-      "displayName": "x2 Fuel Tank",
-      "displayDescription": "Double the tank on every truck: go twice as far between gas stations!",
-      "displayIconImageAssetId": 71242678480166,
-      "created": "2026-12-14T17:46:29.015Z",
-      "updated": "2026-12-25T18:14:57.295Z"
     },
     {
       "id": 2120357997,
@@ -310,6 +247,27 @@
       "updated": "2026-12-13T21:48:06.92Z"
     },
     {
+      "id": 2120899753,
+      "productId": 3745881820,
+      "name": "x2 Fuel Tank",
+      "isForSale": true,
+      "price": 89,
+      "userBasePriceInRobux": 89,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 334918934,
+        "name": "Sioma Games",
+        "deprecatedId": 10445549477
+      },
+      "displayName": "x2 Fuel Tank",
+      "displayDescription": "Double the tank on every truck: go twice as far between gas stations!",
+      "displayIconImageAssetId": 71242678480166,
+      "created": "2026-12-14T17:46:29.015Z",
+      "updated": "2026-12-25T18:14:57.295Z"
+    },
+    {
       "id": 2122145771,
       "productId": 3744993567,
       "name": "x2 Money",
@@ -329,32 +287,53 @@
       "displayIconImageAssetId": 113428923481867,
       "created": "2026-12-13T15:11:01.651Z",
       "updated": "2026-12-25T18:13:41.17Z"
+    },
+    {
+      "id": 2132107519,
+      "productId": 3750286129,
+      "name": "Custom Plate",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 334918934,
+        "name": "Sioma Games",
+        "deprecatedId": 10445549477
+      },
+      "displayName": "Custom Plate",
+      "displayDescription": "Put your own text on the number plates of every vehicle. Change it at any plate center, as often as you like!",
+      "displayIconImageAssetId": 130478555290309,
+      "created": "2026-12-23T00:07:19.021Z",
+      "updated": "2026-12-25T18:15:13.956Z"
+    },
+    {
+      "id": 2123950291,
+      "productId": 3746342347,
+      "name": "Cargo Shield",
+      "isForSale": true,
+      "price": 49,
+      "userBasePriceInRobux": 49,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 334918934,
+        "name": "Sioma Games",
+        "deprecatedId": 10445549477
+      },
+      "displayName": "Cargo Shield",
+      "displayDescription": "Players can't damage your cargo by ramming you!",
+      "displayIconImageAssetId": 95589955922289,
+      "created": "2026-12-15T16:51:52.132Z",
+      "updated": "2026-12-25T18:14:45.34Z"
     }
   ],
   "errors": [],
   "passes_response": {
     "gamePasses": [
-      {
-        "id": 2132107519,
-        "productId": 3750286129,
-        "name": "Custom Plate",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 334918934,
-          "name": "Sioma Games",
-          "deprecatedId": 10445549477
-        },
-        "displayName": "Custom Plate",
-        "displayDescription": "Put your own text on the number plates of every vehicle. Change it at any plate center, as often as you like!",
-        "displayIconImageAssetId": 130478555290309,
-        "created": "2026-12-23T00:07:19.021Z",
-        "updated": "2026-12-25T18:15:13.956Z"
-      },
       {
         "id": 2129470473,
         "productId": 3749473776,
@@ -375,48 +354,6 @@
         "displayIconImageAssetId": 101919513415368,
         "created": "2026-12-21T15:44:25.534Z",
         "updated": "2026-12-21T16:14:48.31Z"
-      },
-      {
-        "id": 2123950291,
-        "productId": 3746342347,
-        "name": "Cargo Shield",
-        "isForSale": true,
-        "price": 49,
-        "userBasePriceInRobux": 49,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 334918934,
-          "name": "Sioma Games",
-          "deprecatedId": 10445549477
-        },
-        "displayName": "Cargo Shield",
-        "displayDescription": "Players can't damage your cargo by ramming you!",
-        "displayIconImageAssetId": 95589955922289,
-        "created": "2026-12-15T16:51:52.132Z",
-        "updated": "2026-12-25T18:14:45.34Z"
-      },
-      {
-        "id": 2120899753,
-        "productId": 3745881820,
-        "name": "x2 Fuel Tank",
-        "isForSale": true,
-        "price": 89,
-        "userBasePriceInRobux": 89,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 334918934,
-          "name": "Sioma Games",
-          "deprecatedId": 10445549477
-        },
-        "displayName": "x2 Fuel Tank",
-        "displayDescription": "Double the tank on every truck: go twice as far between gas stations!",
-        "displayIconImageAssetId": 71242678480166,
-        "created": "2026-12-14T17:46:29.015Z",
-        "updated": "2026-12-25T18:14:57.295Z"
       },
       {
         "id": 2120357997,
@@ -440,6 +377,27 @@
         "updated": "2026-12-13T21:48:06.92Z"
       },
       {
+        "id": 2120899753,
+        "productId": 3745881820,
+        "name": "x2 Fuel Tank",
+        "isForSale": true,
+        "price": 89,
+        "userBasePriceInRobux": 89,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 334918934,
+          "name": "Sioma Games",
+          "deprecatedId": 10445549477
+        },
+        "displayName": "x2 Fuel Tank",
+        "displayDescription": "Double the tank on every truck: go twice as far between gas stations!",
+        "displayIconImageAssetId": 71242678480166,
+        "created": "2026-12-14T17:46:29.015Z",
+        "updated": "2026-12-25T18:14:57.295Z"
+      },
+      {
         "id": 2122145771,
         "productId": 3744993567,
         "name": "x2 Money",
@@ -459,6 +417,48 @@
         "displayIconImageAssetId": 113428923481867,
         "created": "2026-12-13T15:11:01.651Z",
         "updated": "2026-12-25T18:13:41.17Z"
+      },
+      {
+        "id": 2132107519,
+        "productId": 3750286129,
+        "name": "Custom Plate",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 334918934,
+          "name": "Sioma Games",
+          "deprecatedId": 10445549477
+        },
+        "displayName": "Custom Plate",
+        "displayDescription": "Put your own text on the number plates of every vehicle. Change it at any plate center, as often as you like!",
+        "displayIconImageAssetId": 130478555290309,
+        "created": "2026-12-23T00:07:19.021Z",
+        "updated": "2026-12-25T18:15:13.956Z"
+      },
+      {
+        "id": 2123950291,
+        "productId": 3746342347,
+        "name": "Cargo Shield",
+        "isForSale": true,
+        "price": 49,
+        "userBasePriceInRobux": 49,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 334918934,
+          "name": "Sioma Games",
+          "deprecatedId": 10445549477
+        },
+        "displayName": "Cargo Shield",
+        "displayDescription": "Players can't damage your cargo by ramming you!",
+        "displayIconImageAssetId": 95589955922289,
+        "created": "2026-12-15T16:51:52.132Z",
+        "updated": "2026-12-25T18:14:45.34Z"
       }
     ],
     "nextPageToken": ""

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10777975337,
-  "checked_at": "2026-12-26T17:00:00Z",
+  "checked_at": "2026-12-26T17:55:07Z",
   "chart_entry": {
     "universe_id": 10777975337,
     "name": "Cross Country 🚗 [Road Trip]",
-    "playing": 22807,
+    "playing": 21983,
     "root_place_id": 89144409092527,
     "creator": "Albie's Arcade",
-    "visits": 43052428,
+    "visits": 43159015,
     "icon_url": "https://tr.rbxcdn.com/180DAY-ff8b8ef97e44cc04765504e4898a8eda/150/150/Image/Png/noFilter",
-    "rank_change": -2,
-    "rank": 96
+    "rank_change": -1,
+    "rank": 97
   },
   "robloxGame": {
     "id": 10777975337,
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 22807,
-    "visits": 43053691,
+    "playing": 21983,
+    "visits": 43160453,
     "maxPlayers": 16,
     "created": "2026-11-20T08:36:24.416Z",
     "updated": "2026-12-23T17:41:04.375Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "adventure",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 118938,
+    "favoritedCount": 119166,
     "canonicalUrlPath": "/games/89144409092527/Cross-Country",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 16,
       "created": "2026-11-20T08:36:24.416Z",
       "updated": "2026-12-23T17:41:04.375Z",
-      "playing": 22801,
-      "visits": 43058697,
-      "favorites": 118948,
-      "likes": 9761,
-      "dislikes": 2102,
+      "playing": 21774,
+      "visits": 43165083,
+      "favorites": 119167,
+      "likes": 9785,
+      "dislikes": 2105,
       "likeRatio": 82.3,
       "peak": 30370,
       "peakAt": 1797181200,
@@ -84,7 +84,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 18864,
+        "avgPlaying": 18902,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -105,8 +105,6 @@
         }
       },
       "spark": [
-        21317,
-        21247,
         21279,
         20704,
         20323,
@@ -152,11 +150,13 @@
         21835,
         22199,
         22820,
-        23028
+        23028,
+        22798,
+        22076
       ],
       "url": "https://www.roblox.com/games/89144409092527",
-      "change1h": 1.6,
-      "change24h": 5.4,
+      "change1h": -4.5,
+      "change24h": 2.1,
       "updates": [
         {
           "ts": 1798047900,
@@ -359,9 +359,9 @@
       "updated": "2026-12-07T16:43:44.343Z"
     },
     {
-      "id": 2098432608,
-      "productId": 3735576500,
-      "name": "2x Cash",
+      "id": 2100094570,
+      "productId": 3735576543,
+      "name": "Extra Loadout Slot",
       "isForSale": true,
       "price": 119,
       "userBasePriceInRobux": 119,
@@ -373,11 +373,11 @@
         "name": "Albie's Arcade",
         "deprecatedId": 1456857057
       },
-      "displayName": "2x Cash",
-      "displayDescription": "Double cash from every cash pickup.",
-      "displayIconImageAssetId": 137371383590403,
-      "created": "2026-11-24T07:21:49.504Z",
-      "updated": "2026-12-07T16:43:32.151Z"
+      "displayName": "Extra Loadout Slot",
+      "displayDescription": "Start every run with a second shop item from your loadout.",
+      "displayIconImageAssetId": 102604506527527,
+      "created": "2026-11-24T07:21:55.873Z",
+      "updated": "2026-12-07T16:43:29.706Z"
     },
     {
       "id": 2100298617,
@@ -401,9 +401,9 @@
       "updated": "2026-12-07T16:43:37.037Z"
     },
     {
-      "id": 2100094570,
-      "productId": 3735576543,
-      "name": "Extra Loadout Slot",
+      "id": 2098432608,
+      "productId": 3735576500,
+      "name": "2x Cash",
       "isForSale": true,
       "price": 119,
       "userBasePriceInRobux": 119,
@@ -415,11 +415,11 @@
         "name": "Albie's Arcade",
         "deprecatedId": 1456857057
       },
-      "displayName": "Extra Loadout Slot",
-      "displayDescription": "Start every run with a second shop item from your loadout.",
-      "displayIconImageAssetId": 102604506527527,
-      "created": "2026-11-24T07:21:55.873Z",
-      "updated": "2026-12-07T16:43:29.706Z"
+      "displayName": "2x Cash",
+      "displayDescription": "Double cash from every cash pickup.",
+      "displayIconImageAssetId": 137371383590403,
+      "created": "2026-11-24T07:21:49.504Z",
+      "updated": "2026-12-07T16:43:32.151Z"
     },
     {
       "id": 2100010583,
@@ -615,9 +615,9 @@
         "updated": "2026-12-07T16:43:44.343Z"
       },
       {
-        "id": 2098432608,
-        "productId": 3735576500,
-        "name": "2x Cash",
+        "id": 2100094570,
+        "productId": 3735576543,
+        "name": "Extra Loadout Slot",
         "isForSale": true,
         "price": 119,
         "userBasePriceInRobux": 119,
@@ -629,11 +629,11 @@
           "name": "Albie's Arcade",
           "deprecatedId": 1456857057
         },
-        "displayName": "2x Cash",
-        "displayDescription": "Double cash from every cash pickup.",
-        "displayIconImageAssetId": 137371383590403,
-        "created": "2026-11-24T07:21:49.504Z",
-        "updated": "2026-12-07T16:43:32.151Z"
+        "displayName": "Extra Loadout Slot",
+        "displayDescription": "Start every run with a second shop item from your loadout.",
+        "displayIconImageAssetId": 102604506527527,
+        "created": "2026-11-24T07:21:55.873Z",
+        "updated": "2026-12-07T16:43:29.706Z"
       },
       {
         "id": 2100298617,
@@ -657,9 +657,9 @@
         "updated": "2026-12-07T16:43:37.037Z"
       },
       {
-        "id": 2100094570,
-        "productId": 3735576543,
-        "name": "Extra Loadout Slot",
+        "id": 2098432608,
+        "productId": 3735576500,
+        "name": "2x Cash",
         "isForSale": true,
         "price": 119,
         "userBasePriceInRobux": 119,
@@ -671,11 +671,11 @@
           "name": "Albie's Arcade",
           "deprecatedId": 1456857057
         },
-        "displayName": "Extra Loadout Slot",
-        "displayDescription": "Start every run with a second shop item from your loadout.",
-        "displayIconImageAssetId": 102604506527527,
-        "created": "2026-11-24T07:21:55.873Z",
-        "updated": "2026-12-07T16:43:29.706Z"
+        "displayName": "2x Cash",
+        "displayDescription": "Double cash from every cash pickup.",
+        "displayIconImageAssetId": 137371383590403,
+        "created": "2026-11-24T07:21:49.504Z",
+        "updated": "2026-12-07T16:43:32.151Z"
       },
       {
         "id": 2100010583,

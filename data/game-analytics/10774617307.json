@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774617307,
-  "checked_at": "2026-12-26T16:59:12Z",
+  "checked_at": "2026-12-26T17:54:26Z",
   "chart_entry": {
     "universe_id": 10774617307,
     "name": "[🎄XMAS] Hideout",
-    "playing": 33398,
+    "playing": 31701,
     "root_place_id": 126585979330205,
     "creator": "",
     "visits": null,
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 33442,
-    "visits": 34780751,
+    "playing": 31685,
+    "visits": 34858704,
     "maxPlayers": 25,
     "created": "2026-11-04T06:17:34.495Z",
     "updated": "2026-12-25T15:24:04.389Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "adventure",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 364773,
+    "favoritedCount": 365422,
     "canonicalUrlPath": "/games/126585979330205/Hideout",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,11 +70,11 @@
       "maxPlayers": 25,
       "created": "2026-11-04T06:17:34.495Z",
       "updated": "2026-12-25T15:24:04.389Z",
-      "playing": 33348,
-      "visits": 34783080,
-      "favorites": 364803,
-      "likes": 33995,
-      "dislikes": 4461,
+      "playing": 31595,
+      "visits": 34861308,
+      "favorites": 365435,
+      "likes": 34059,
+      "dislikes": 4465,
       "likeRatio": 88.4,
       "peak": 41141,
       "peakAt": 1797971400,
@@ -84,7 +84,7 @@
         "lowUsd": 15558,
         "highUsd": 41488,
         "monthlyRobux": 6823761,
-        "avgPlaying": 25991,
+        "avgPlaying": 26069,
         "basis": "Top Earning chart",
         "earningRank": 452,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        30088,
-        30098,
         29961,
         29756,
         29411,
@@ -150,11 +148,13 @@
         33158,
         34124,
         33604,
-        33899
+        33899,
+        32556,
+        31766
       ],
       "url": "https://www.roblox.com/games/126585979330205",
-      "change1h": -1.1,
-      "change24h": 9.6,
+      "change1h": -5.3,
+      "change24h": 5,
       "updates": [
         {
           "ts": 1798211700,
@@ -420,27 +420,6 @@
       "updated": "2026-12-21T12:37:22.786Z"
     },
     {
-      "id": 2110660332,
-      "productId": 3741263541,
-      "name": "Winter Chalet Hideout",
-      "isForSale": true,
-      "price": 1000,
-      "userBasePriceInRobux": 1000,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Winter Chalet Hideout",
-      "displayDescription": "In runs you host, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
-      "displayIconImageAssetId": 102100799224090,
-      "created": "2026-12-07T18:33:00.263Z",
-      "updated": "2026-12-10T15:09:04.548Z"
-    },
-    {
       "id": 2099749841,
       "productId": 3737310436,
       "name": "Winter Lodge Hideout",
@@ -483,6 +462,27 @@
       "updated": "2026-12-10T15:09:09.614Z"
     },
     {
+      "id": 2110660332,
+      "productId": 3741263541,
+      "name": "Winter Chalet Hideout",
+      "isForSale": true,
+      "price": 1000,
+      "userBasePriceInRobux": 1000,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Winter Chalet Hideout",
+      "displayDescription": "In runs you host, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
+      "displayIconImageAssetId": 102100799224090,
+      "created": "2026-12-07T18:33:00.263Z",
+      "updated": "2026-12-10T15:09:04.548Z"
+    },
+    {
       "id": 2113444761,
       "productId": 3741506884,
       "name": "Pastel Sweets Hideout",
@@ -502,6 +502,27 @@
       "displayIconImageAssetId": 87302502275825,
       "created": "2026-12-08T06:54:50.349Z",
       "updated": "2026-12-22T01:01:33.947Z"
+    },
+    {
+      "id": 2128794179,
+      "productId": 3749458377,
+      "name": "Ember Smoke",
+      "isForSale": true,
+      "price": 400,
+      "userBasePriceInRobux": 400,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 532274647,
+        "name": "SleepyGiant Games",
+        "deprecatedId": 11778121582
+      },
+      "displayName": "Ember Smoke",
+      "displayDescription": "A glowing ember plume from your train's chimney in runs you host. Amber, Frost or Rose.",
+      "displayIconImageAssetId": 120466013230405,
+      "created": "2026-12-21T15:10:04.146Z",
+      "updated": "2026-12-23T02:25:09.995Z"
     },
     {
       "id": 2087924427,
@@ -544,27 +565,6 @@
       "displayIconImageAssetId": 116855317681912,
       "created": "2026-12-21T15:09:58.169Z",
       "updated": "2026-12-23T02:25:06.178Z"
-    },
-    {
-      "id": 2128794179,
-      "productId": 3749458377,
-      "name": "Ember Smoke",
-      "isForSale": true,
-      "price": 400,
-      "userBasePriceInRobux": 400,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 532274647,
-        "name": "SleepyGiant Games",
-        "deprecatedId": 11778121582
-      },
-      "displayName": "Ember Smoke",
-      "displayDescription": "A glowing ember plume from your train's chimney in runs you host. Amber, Frost or Rose.",
-      "displayIconImageAssetId": 120466013230405,
-      "created": "2026-12-21T15:10:04.146Z",
-      "updated": "2026-12-23T02:25:09.995Z"
     },
     {
       "id": 2129650462,
@@ -844,27 +844,6 @@
         "updated": "2026-12-21T12:37:22.786Z"
       },
       {
-        "id": 2110660332,
-        "productId": 3741263541,
-        "name": "Winter Chalet Hideout",
-        "isForSale": true,
-        "price": 1000,
-        "userBasePriceInRobux": 1000,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Winter Chalet Hideout",
-        "displayDescription": "In runs you host, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
-        "displayIconImageAssetId": 102100799224090,
-        "created": "2026-12-07T18:33:00.263Z",
-        "updated": "2026-12-10T15:09:04.548Z"
-      },
-      {
         "id": 2099749841,
         "productId": 3737310436,
         "name": "Winter Lodge Hideout",
@@ -907,6 +886,27 @@
         "updated": "2026-12-10T15:09:09.614Z"
       },
       {
+        "id": 2110660332,
+        "productId": 3741263541,
+        "name": "Winter Chalet Hideout",
+        "isForSale": true,
+        "price": 1000,
+        "userBasePriceInRobux": 1000,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Winter Chalet Hideout",
+        "displayDescription": "In runs you host, your train's Living car starts dressed as a snowy chalet: stone fireplace, aurora skylight, log bed and 12 more exclusive winter pieces, plus frost paint. For the whole crew. Permanent.",
+        "displayIconImageAssetId": 102100799224090,
+        "created": "2026-12-07T18:33:00.263Z",
+        "updated": "2026-12-10T15:09:04.548Z"
+      },
+      {
         "id": 2113444761,
         "productId": 3741506884,
         "name": "Pastel Sweets Hideout",
@@ -926,6 +926,27 @@
         "displayIconImageAssetId": 87302502275825,
         "created": "2026-12-08T06:54:50.349Z",
         "updated": "2026-12-22T01:01:33.947Z"
+      },
+      {
+        "id": 2128794179,
+        "productId": 3749458377,
+        "name": "Ember Smoke",
+        "isForSale": true,
+        "price": 400,
+        "userBasePriceInRobux": 400,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 532274647,
+          "name": "SleepyGiant Games",
+          "deprecatedId": 11778121582
+        },
+        "displayName": "Ember Smoke",
+        "displayDescription": "A glowing ember plume from your train's chimney in runs you host. Amber, Frost or Rose.",
+        "displayIconImageAssetId": 120466013230405,
+        "created": "2026-12-21T15:10:04.146Z",
+        "updated": "2026-12-23T02:25:09.995Z"
       },
       {
         "id": 2087924427,
@@ -968,27 +989,6 @@
         "displayIconImageAssetId": 116855317681912,
         "created": "2026-12-21T15:09:58.169Z",
         "updated": "2026-12-23T02:25:06.178Z"
-      },
-      {
-        "id": 2128794179,
-        "productId": 3749458377,
-        "name": "Ember Smoke",
-        "isForSale": true,
-        "price": 400,
-        "userBasePriceInRobux": 400,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 532274647,
-          "name": "SleepyGiant Games",
-          "deprecatedId": 11778121582
-        },
-        "displayName": "Ember Smoke",
-        "displayDescription": "A glowing ember plume from your train's chimney in runs you host. Amber, Frost or Rose.",
-        "displayIconImageAssetId": 120466013230405,
-        "created": "2026-12-21T15:10:04.146Z",
-        "updated": "2026-12-23T02:25:09.995Z"
       },
       {
         "id": 2129650462,

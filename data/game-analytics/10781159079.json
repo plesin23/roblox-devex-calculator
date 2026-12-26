@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10781159079,
-  "checked_at": "2026-12-26T16:59:14Z",
+  "checked_at": "2026-12-26T17:54:24Z",
   "chart_entry": {
     "universe_id": 10781159079,
     "name": "Siren: INVASION",
-    "playing": 32597,
+    "playing": 31913,
     "root_place_id": 100439867534934,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-b922c6d1cc3eed1f99fb53aad90f472a/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 18
   },
   "robloxGame": {
@@ -34,8 +34,8 @@
     "allowedGearCategories": [],
     "isGenreEnforced": false,
     "copyingAllowed": false,
-    "playing": 32642,
-    "visits": 28141245,
+    "playing": 31929,
+    "visits": 28256136,
     "maxPlayers": 80,
     "created": "2026-12-04T21:02:06.462Z",
     "updated": "2026-12-26T16:19:58.139Z",
@@ -48,7 +48,7 @@
     "untranslated_genre_l1": "action",
     "isAllGenre": true,
     "isFavoritedByUser": false,
-    "favoritedCount": 1233941,
+    "favoritedCount": 1237423,
     "canonicalUrlPath": "/games/100439867534934/Siren-INVASION",
     "isContentRestricted": false,
     "isOfficiallyLicensed": false,
@@ -70,12 +70,12 @@
       "maxPlayers": 80,
       "created": "2026-12-04T21:02:06.462Z",
       "updated": "2026-12-26T16:19:58.139Z",
-      "playing": 32642,
-      "visits": 28144704,
-      "favorites": 1234047,
-      "likes": 21279,
-      "dislikes": 4102,
-      "likeRatio": 83.8,
+      "playing": 31892,
+      "visits": 28259687,
+      "favorites": 1237520,
+      "likes": 21362,
+      "dislikes": 4112,
+      "likeRatio": 83.9,
       "peak": 63146,
       "peakAt": 1797690600,
       "trackedSince": 1797408000,
@@ -84,7 +84,7 @@
         "lowUsd": 150596,
         "highUsd": 401590,
         "monthlyRobux": 66050927,
-        "avgPlaying": 27331,
+        "avgPlaying": 27315,
         "basis": "Top Earning chart",
         "earningRank": 56,
         "tiers": {
@@ -103,8 +103,6 @@
         }
       },
       "spark": [
-        33073,
-        32393,
         31392,
         30578,
         28617,
@@ -150,18 +148,20 @@
         36131,
         33393,
         34126,
-        33122
+        33122,
+        32616,
+        32317
       ],
       "url": "https://www.roblox.com/games/100439867534934",
-      "change1h": -4.1,
-      "change24h": -1.2,
+      "change1h": -2.3,
+      "change24h": -0.4,
       "updates": [
         {
           "ts": 1798302600,
           "playing": 33908,
           "before": 37977,
-          "after": null,
-          "pct": null
+          "after": 32641,
+          "pct": -14.1
         },
         {
           "ts": 1798283700,
@@ -252,27 +252,6 @@
       "updated": "2026-12-06T17:00:55.847Z"
     },
     {
-      "id": 2109350238,
-      "productId": 3740701120,
-      "name": "Missile Helicopter [PERMANENT]",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 126535656,
-        "name": "Dark x Clofe",
-        "deprecatedId": 9132001893
-      },
-      "displayName": "Missile Helicopter [PERMANENT]",
-      "displayDescription": "The attack helicopter for Military: 5 seats, gun + rockets",
-      "displayIconImageAssetId": 103164214461871,
-      "created": "2026-12-06T16:26:44.392Z",
-      "updated": "2026-12-06T17:02:31.219Z"
-    },
-    {
       "id": 2110961281,
       "productId": 3740715509,
       "name": "Super Soldier",
@@ -292,6 +271,27 @@
       "displayIconImageAssetId": 92706095383719,
       "created": "2026-12-06T17:01:04.794Z",
       "updated": "2026-12-06T17:47:07.242Z"
+    },
+    {
+      "id": 2109350238,
+      "productId": 3740701120,
+      "name": "Missile Helicopter [PERMANENT]",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 126535656,
+        "name": "Dark x Clofe",
+        "deprecatedId": 9132001893
+      },
+      "displayName": "Missile Helicopter [PERMANENT]",
+      "displayDescription": "The attack helicopter for Military: 5 seats, gun + rockets",
+      "displayIconImageAssetId": 103164214461871,
+      "created": "2026-12-06T16:26:44.392Z",
+      "updated": "2026-12-06T17:02:31.219Z"
     },
     {
       "id": 2109708206,
@@ -336,12 +336,12 @@
       "updated": "2026-12-04T21:16:17.367Z"
     },
     {
-      "id": 2111539225,
-      "productId": 3739742030,
-      "name": "Spawn On Friends",
+      "id": 2129410835,
+      "productId": 3750155032,
+      "name": "EARLY MIMIC",
       "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
+      "price": 499,
+      "userBasePriceInRobux": 499,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -350,11 +350,11 @@
         "name": "Dark x Clofe",
         "deprecatedId": 9132001893
       },
-      "displayName": "Spawn On Friends",
-      "displayDescription": "Always deploy next to a friend",
-      "displayIconImageAssetId": 97159758336161,
-      "created": "2026-12-04T21:16:20.787Z",
-      "updated": "2026-12-13T18:01:19.72Z"
+      "displayName": "EARLY MIMIC",
+      "displayDescription": "Play as the Mimic from level 0",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-22T20:08:13.51Z",
+      "updated": "2026-12-25T14:16:22.323Z"
     },
     {
       "id": 2111479229,
@@ -378,6 +378,27 @@
       "updated": "2026-12-19T22:26:57.063Z"
     },
     {
+      "id": 2111539225,
+      "productId": 3739742030,
+      "name": "Spawn On Friends",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 126535656,
+        "name": "Dark x Clofe",
+        "deprecatedId": 9132001893
+      },
+      "displayName": "Spawn On Friends",
+      "displayDescription": "Always deploy next to a friend",
+      "displayIconImageAssetId": 97159758336161,
+      "created": "2026-12-04T21:16:20.787Z",
+      "updated": "2026-12-13T18:01:19.72Z"
+    },
+    {
       "id": 2111189243,
       "productId": 3739741857,
       "name": "2x XP Forever",
@@ -397,27 +418,6 @@
       "displayIconImageAssetId": 109530741763062,
       "created": "2026-12-04T21:16:04.047Z",
       "updated": "2026-12-04T21:16:04.83Z"
-    },
-    {
-      "id": 2133044277,
-      "productId": 3751272923,
-      "name": "2X CASH FOREVER",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 126535656,
-        "name": "Dark x Clofe",
-        "deprecatedId": 9132001893
-      },
-      "displayName": "2X CASH FOREVER",
-      "displayDescription": "Doubles the cash you earn for good.",
-      "displayIconImageAssetId": 115549771755741,
-      "created": "2026-12-24T11:40:45.862Z",
-      "updated": "2026-12-24T23:43:35.842Z"
     },
     {
       "id": 2129122142,
@@ -441,12 +441,12 @@
       "updated": "2026-12-25T14:16:22.925Z"
     },
     {
-      "id": 2129410835,
-      "productId": 3750155032,
-      "name": "EARLY MIMIC",
+      "id": 2133044277,
+      "productId": 3751272923,
+      "name": "2X CASH FOREVER",
       "isForSale": true,
-      "price": 499,
-      "userBasePriceInRobux": 499,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -455,11 +455,11 @@
         "name": "Dark x Clofe",
         "deprecatedId": 9132001893
       },
-      "displayName": "EARLY MIMIC",
-      "displayDescription": "Play as the Mimic from level 0",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-12-22T20:08:13.51Z",
-      "updated": "2026-12-25T14:16:22.323Z"
+      "displayName": "2X CASH FOREVER",
+      "displayDescription": "Doubles the cash you earn for good.",
+      "displayIconImageAssetId": 115549771755741,
+      "created": "2026-12-24T11:40:45.862Z",
+      "updated": "2026-12-24T23:43:35.842Z"
     },
     {
       "id": 2111363212,
@@ -508,27 +508,6 @@
         "updated": "2026-12-06T17:00:55.847Z"
       },
       {
-        "id": 2109350238,
-        "productId": 3740701120,
-        "name": "Missile Helicopter [PERMANENT]",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 126535656,
-          "name": "Dark x Clofe",
-          "deprecatedId": 9132001893
-        },
-        "displayName": "Missile Helicopter [PERMANENT]",
-        "displayDescription": "The attack helicopter for Military: 5 seats, gun + rockets",
-        "displayIconImageAssetId": 103164214461871,
-        "created": "2026-12-06T16:26:44.392Z",
-        "updated": "2026-12-06T17:02:31.219Z"
-      },
-      {
         "id": 2110961281,
         "productId": 3740715509,
         "name": "Super Soldier",
@@ -548,6 +527,27 @@
         "displayIconImageAssetId": 92706095383719,
         "created": "2026-12-06T17:01:04.794Z",
         "updated": "2026-12-06T17:47:07.242Z"
+      },
+      {
+        "id": 2109350238,
+        "productId": 3740701120,
+        "name": "Missile Helicopter [PERMANENT]",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 126535656,
+          "name": "Dark x Clofe",
+          "deprecatedId": 9132001893
+        },
+        "displayName": "Missile Helicopter [PERMANENT]",
+        "displayDescription": "The attack helicopter for Military: 5 seats, gun + rockets",
+        "displayIconImageAssetId": 103164214461871,
+        "created": "2026-12-06T16:26:44.392Z",
+        "updated": "2026-12-06T17:02:31.219Z"
       },
       {
         "id": 2109708206,
@@ -592,12 +592,12 @@
         "updated": "2026-12-04T21:16:17.367Z"
       },
       {
-        "id": 2111539225,
-        "productId": 3739742030,
-        "name": "Spawn On Friends",
+        "id": 2129410835,
+        "productId": 3750155032,
+        "name": "EARLY MIMIC",
         "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
+        "price": 499,
+        "userBasePriceInRobux": 499,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -606,11 +606,11 @@
           "name": "Dark x Clofe",
           "deprecatedId": 9132001893
         },
-        "displayName": "Spawn On Friends",
-        "displayDescription": "Always deploy next to a friend",
-        "displayIconImageAssetId": 97159758336161,
-        "created": "2026-12-04T21:16:20.787Z",
-        "updated": "2026-12-13T18:01:19.72Z"
+        "displayName": "EARLY MIMIC",
+        "displayDescription": "Play as the Mimic from level 0",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-22T20:08:13.51Z",
+        "updated": "2026-12-25T14:16:22.323Z"
       },
       {
         "id": 2111479229,
@@ -634,6 +634,27 @@
         "updated": "2026-12-19T22:26:57.063Z"
       },
       {
+        "id": 2111539225,
+        "productId": 3739742030,
+        "name": "Spawn On Friends",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 126535656,
+          "name": "Dark x Clofe",
+          "deprecatedId": 9132001893
+        },
+        "displayName": "Spawn On Friends",
+        "displayDescription": "Always deploy next to a friend",
+        "displayIconImageAssetId": 97159758336161,
+        "created": "2026-12-04T21:16:20.787Z",
+        "updated": "2026-12-13T18:01:19.72Z"
+      },
+      {
         "id": 2111189243,
         "productId": 3739741857,
         "name": "2x XP Forever",
@@ -653,27 +674,6 @@
         "displayIconImageAssetId": 109530741763062,
         "created": "2026-12-04T21:16:04.047Z",
         "updated": "2026-12-04T21:16:04.83Z"
-      },
-      {
-        "id": 2133044277,
-        "productId": 3751272923,
-        "name": "2X CASH FOREVER",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 126535656,
-          "name": "Dark x Clofe",
-          "deprecatedId": 9132001893
-        },
-        "displayName": "2X CASH FOREVER",
-        "displayDescription": "Doubles the cash you earn for good.",
-        "displayIconImageAssetId": 115549771755741,
-        "created": "2026-12-24T11:40:45.862Z",
-        "updated": "2026-12-24T23:43:35.842Z"
       },
       {
         "id": 2129122142,
@@ -697,12 +697,12 @@
         "updated": "2026-12-25T14:16:22.925Z"
       },
       {
-        "id": 2129410835,
-        "productId": 3750155032,
-        "name": "EARLY MIMIC",
+        "id": 2133044277,
+        "productId": 3751272923,
+        "name": "2X CASH FOREVER",
         "isForSale": true,
-        "price": 499,
-        "userBasePriceInRobux": 499,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -711,11 +711,11 @@
           "name": "Dark x Clofe",
           "deprecatedId": 9132001893
         },
-        "displayName": "EARLY MIMIC",
-        "displayDescription": "Play as the Mimic from level 0",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-12-22T20:08:13.51Z",
-        "updated": "2026-12-25T14:16:22.323Z"
+        "displayName": "2X CASH FOREVER",
+        "displayDescription": "Doubles the cash you earn for good.",
+        "displayIconImageAssetId": 115549771755741,
+        "created": "2026-12-24T11:40:45.862Z",
+        "updated": "2026-12-24T23:43:35.842Z"
       },
       {
         "id": 2111363212,
