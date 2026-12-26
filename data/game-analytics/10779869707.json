@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10779869707,
-  "checked_at": "2026-12-26T11:57:25Z",
+  "checked_at": "2026-12-26T13:17:42Z",
   "chart_entry": {
     "universe_id": 10779869707,
     "name": "محاكي الحوادث",
-    "playing": 18608,
+    "playing": 17175,
     "root_place_id": 101693721656489,
     "creator": "xLion Studio",
-    "visits": 13378156,
+    "visits": 13527574,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2b7287382748fb90c9777aeed817fab9/150/150/Image/Png/noFilter",
-    "rank_change": -2,
-    "rank": 91
+    "rank_change": -7,
+    "rank": 98
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10779869707,
+    "rootPlaceId": 101693721656489,
+    "name": "محاكي الحوادث",
+    "description": "«محاكي الحوادث» لعبة قيادة واقعية بتفاصيل ما لها حدود. كل سيارة فيها فيزياء حقيقية تحسب الوزن والتعليق والكفرات والمحرك لحظة بلحظة، وكل صدمة تترك أثرها: صدام يطيح، باب ينفتح، كفر ينفصل، وواجهة تنضغط مثل الواقع.\n\nاشتغلنا على كل سيارة بدقة، من القطع إلى الأنوار والأصوات، عشان تعيش متعة القيادة الحقيقية: هجولة على الإسفلت، تطعيس في النفود، وطريق سفر طويل.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 11355923,
+      "name": "xLion Studio",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 17227,
+    "visits": 13528990,
+    "maxPlayers": 30,
+    "created": "2026-11-29T20:33:53.635Z",
+    "updated": "2026-12-26T13:05:39.144Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Vehicle Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 19815,
+    "canonicalUrlPath": "/games/101693721656489/unnamed",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10779869707,
@@ -29,12 +69,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-2b7287382748fb90c9777aeed817fab9/150/150/Image/Png/noFilter",
       "maxPlayers": 30,
       "created": "2026-11-29T20:33:53.635Z",
-      "updated": "2026-12-26T11:51:42.178Z",
-      "playing": 18476,
-      "visits": 13384035,
-      "favorites": 19672,
-      "likes": 9066,
-      "dislikes": 742,
+      "updated": "2026-12-26T13:05:39.144Z",
+      "playing": 17227,
+      "visits": 13533852,
+      "favorites": 19821,
+      "likes": 9157,
+      "dislikes": 750,
       "likeRatio": 92.4,
       "peak": 18814,
       "peakAt": 1798284600,
@@ -44,7 +84,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 14296,
+        "avgPlaying": 14524,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +105,6 @@
         }
       },
       "spark": [
-        11543,
-        11349,
-        13425,
         12610,
         12579,
         4489,
@@ -112,18 +149,28 @@
         16906,
         18523,
         18544,
-        18706
+        18706,
+        18250,
+        17552,
+        17175
       ],
       "url": "https://www.roblox.com/games/101693721656489",
-      "change1h": 0.6,
-      "change24h": 6.8,
+      "change1h": -5.6,
+      "change24h": 14.2,
       "updates": [
+        {
+          "ts": 1798287300,
+          "playing": 18250,
+          "before": 17443,
+          "after": 17372,
+          "pct": -0.4
+        },
         {
           "ts": 1798275600,
           "playing": 11920,
           "before": 4169,
-          "after": 17368,
-          "pct": 316.6
+          "after": 17443,
+          "pct": 318.4
         },
         {
           "ts": 1798257600,
@@ -180,13 +227,6 @@
           "before": 11739,
           "after": 11441,
           "pct": -2.5
-        },
-        {
-          "ts": 1798119900,
-          "playing": 10958,
-          "before": null,
-          "after": 11322,
-          "pct": null
         }
       ]
     }

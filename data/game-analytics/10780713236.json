@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 10780713236,
-  "checked_at": "2026-12-26T11:59:47Z",
+  "checked_at": "2026-12-26T13:19:55Z",
   "chart_entry": {
     "universe_id": 10780713236,
     "name": "Merge.io",
-    "playing": 6318,
+    "playing": 6997,
     "root_place_id": 132567622075691,
-    "creator": "",
-    "visits": null,
+    "creator": "Studio Chill",
+    "visits": 6574121,
     "icon_url": "https://tr.rbxcdn.com/180DAY-22b9944f0241c8ba0a05b21e54cf9cdb/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 85
@@ -29,13 +29,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-22b9944f0241c8ba0a05b21e54cf9cdb/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-12-03T10:06:29.477Z",
-      "updated": "2026-12-26T11:56:26.779Z",
-      "playing": 6273,
-      "visits": 6523569,
-      "favorites": 19199,
-      "likes": 7790,
-      "dislikes": 4121,
-      "likeRatio": 65.4,
+      "updated": "2026-12-26T13:13:00.816Z",
+      "playing": 6944,
+      "visits": 6577443,
+      "favorites": 19268,
+      "likes": 7848,
+      "dislikes": 4142,
+      "likeRatio": 65.5,
       "peak": 8167,
       "peakAt": 1798047000,
       "trackedSince": 1796948163,
@@ -44,7 +44,7 @@
         "lowUsd": 9760,
         "highUsd": 61002,
         "monthlyRobux": 6421274,
-        "avgPlaying": 5538,
+        "avgPlaying": 5555,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,9 +65,6 @@
         }
       },
       "spark": [
-        6055,
-        6725,
-        6428,
         6397,
         6449,
         6683,
@@ -112,18 +109,28 @@
         5860,
         5941,
         5975,
-        6248
+        6248,
+        6298,
+        6753,
+        6997
       ],
       "url": "https://www.roblox.com/games/132567622075691",
-      "change1h": 6.4,
-      "change24h": 6.4,
+      "change1h": 10.3,
+      "change24h": 8,
       "updates": [
+        {
+          "ts": 1798290900,
+          "playing": 6997,
+          "before": 6205,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798279200,
           "playing": 5676,
           "before": 5303,
-          "after": 6011,
-          "pct": 13.3
+          "after": 6205,
+          "pct": 17
         },
         {
           "ts": 1798242300,
@@ -180,13 +187,6 @@
           "before": 4887,
           "after": 6309,
           "pct": 29.1
-        },
-        {
-          "ts": 1798049700,
-          "playing": 8018,
-          "before": 7997,
-          "after": 6899,
-          "pct": -13.7
         }
       ]
     }
