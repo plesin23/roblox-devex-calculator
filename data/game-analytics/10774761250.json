@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10774761250,
-  "checked_at": "2026-12-26T19:57:29Z",
+  "checked_at": "2026-12-26T20:58:55Z",
   "chart_entry": {
     "universe_id": 10774761250,
     "name": "911 operator simulator",
-    "playing": 20414,
+    "playing": 20096,
     "root_place_id": 115015965869678,
     "creator": "",
     "visits": null,
@@ -29,12 +29,12 @@
       "icon": "https://tr.rbxcdn.com/180DAY-5538b37fa111df39e3353ce3dc321bea/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-05T05:11:21.415Z",
-      "updated": "2026-12-26T09:02:43.334Z",
-      "playing": 20352,
-      "visits": 14639999,
-      "favorites": 134815,
-      "likes": 41616,
-      "dislikes": 3105,
+      "updated": "2026-12-26T20:50:05.634Z",
+      "playing": 20173,
+      "visits": 14730108,
+      "favorites": 135615,
+      "likes": 41896,
+      "dislikes": 3124,
       "likeRatio": 93.1,
       "peak": 36164,
       "peakAt": 1798062300,
@@ -44,7 +44,7 @@
         "lowUsd": 9738,
         "highUsd": 60864,
         "monthlyRobux": 6406703,
-        "avgPlaying": 13905,
+        "avgPlaying": 14142,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +65,6 @@
         }
       },
       "spark": [
-        17771,
-        10158,
         5469,
         4192,
         3954,
@@ -112,12 +110,21 @@
         18266,
         19130,
         19933,
-        20392
+        20392,
+        20172,
+        20230
       ],
       "url": "https://www.roblox.com/games/115015965869678",
-      "change1h": 3.7,
-      "change24h": 12.8,
+      "change1h": -0.4,
+      "change24h": 190.6,
       "updates": [
+        {
+          "ts": 1798316100,
+          "playing": 20172,
+          "before": 19412,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798272000,
           "playing": 12362,
@@ -180,13 +187,6 @@
           "before": 26225,
           "after": 10723,
           "pct": -59.1
-        },
-        {
-          "ts": 1798052400,
-          "playing": 3169,
-          "before": 3014,
-          "after": 23239,
-          "pct": 671.2
         }
       ]
     }
