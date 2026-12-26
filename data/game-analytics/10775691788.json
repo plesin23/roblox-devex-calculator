@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10775691788,
-  "checked_at": "2026-12-26T22:56:14Z",
+  "checked_at": "2026-12-26T23:53:19Z",
   "chart_entry": {
     "universe_id": 10775691788,
     "name": "Throw An Egg Into Space",
-    "playing": 56149,
+    "playing": 59095,
     "root_place_id": 128516664027669,
     "creator": "",
     "visits": null,
@@ -29,42 +29,40 @@
       "icon": "https://tr.rbxcdn.com/180DAY-d94eb88850bc3ee16122ab4cee4457a7/150/150/Image/Png/noFilter",
       "maxPlayers": 6,
       "created": "2026-11-10T15:36:54.705Z",
-      "updated": "2026-12-26T22:51:23.347Z",
-      "playing": 55904,
-      "visits": 162741104,
-      "favorites": 3486361,
-      "likes": 118882,
-      "dislikes": 5229,
+      "updated": "2026-12-26T22:59:32.194Z",
+      "playing": 59014,
+      "visits": 162939392,
+      "favorites": 3489195,
+      "likes": 119025,
+      "dislikes": 5239,
       "likeRatio": 95.8,
       "peak": 462623,
       "peakAt": 1797690600,
       "trackedSince": 1795997700,
       "estRevenue": {
-        "monthlyUsd": 812714,
-        "lowUsd": 487628,
-        "highUsd": 1300342,
-        "monthlyRobux": 213872103,
-        "avgPlaying": 86533,
+        "monthlyUsd": 660305,
+        "lowUsd": 396183,
+        "highUsd": 1056488,
+        "monthlyRobux": 173764536,
+        "avgPlaying": 86614,
         "basis": "Top Earning chart",
-        "earningRank": 19,
+        "earningRank": 23,
         "tiers": {
           "low": {
-            "usd": 487628,
-            "robux": 128323262
+            "usd": 396183,
+            "robux": 104258722
           },
           "typical": {
-            "usd": 812714,
-            "robux": 213872103
+            "usd": 660305,
+            "robux": 173764536
           },
           "high": {
-            "usd": 1300342,
-            "robux": 342195364
+            "usd": 1056488,
+            "robux": 278023258
           }
         }
       },
       "spark": [
-        61677,
-        63987,
         69506,
         73293,
         75439,
@@ -110,12 +108,21 @@
         59526,
         57230,
         56396,
-        56238
+        56238,
+        56566,
+        58865
       ],
       "url": "https://www.roblox.com/games/128516664027669",
-      "change1h": -0.1,
-      "change24h": -6.6,
+      "change1h": 5.6,
+      "change24h": -8.6,
       "updates": [
+        {
+          "ts": 1798326000,
+          "playing": 55501,
+          "before": 58756,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798314300,
           "playing": 67455,
@@ -178,13 +185,6 @@
           "before": 75204,
           "after": 82754,
           "pct": 10
-        },
-        {
-          "ts": 1798175700,
-          "playing": 74043,
-          "before": 73666,
-          "after": 75148,
-          "pct": 2
         }
       ]
     }
