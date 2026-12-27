@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10780203862,
-  "checked_at": "2026-12-27T19:57:56Z",
+  "checked_at": "2026-12-27T20:59:31Z",
   "chart_entry": {
     "universe_id": 10780203862,
     "name": "Funny Bunny[1-4]",
-    "playing": 11325,
+    "playing": 11336,
     "root_place_id": 92392444713742,
-    "creator": "",
-    "visits": null,
+    "creator": "LuckyDayStudio",
+    "visits": 16057888,
     "icon_url": "https://tr.rbxcdn.com/180DAY-bf966af05d953f7e7a0586eb9b248ae6/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 22
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10780203862,
+    "rootPlaceId": 92392444713742,
+    "name": "Funny Bunny[1-4]",
+    "description": "🐰 Возьмите друга и поднимайтесь вместе! Перепрыгивайте через опасные разрывы, летите над шипами и помогайте друг другу в диком горном приключении. Идеальный прыжок может превратиться в забавное падение за считанные секунды!\n🥕 Найдите спрятанные морковки по пути\n🎒 Настройте своего кролика с помощью цветов и аксессуаров\n🗺️ Исследуйте новые миры по мере продвижения вашего путешествия\n👥 Играйте в одиночку или объединяйтесь с друзьями\n🎩 Присоединяйтесь к нашей группе, чтобы получить бесплатный скин кролика!\n👍 Хотите больше обновлений и интересных событий? Поставьте лайк!\nСможете ли вы подняться на вершину?",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 1033420601,
+      "name": "LuckyDayStudio",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 11336,
+    "visits": 16057888,
+    "maxPlayers": 20,
+    "created": "2026-12-01T14:12:38.222Z",
+    "updated": "2026-12-27T20:39:43.404Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Adventure",
+    "genre_l2": "",
+    "untranslated_genre_l1": "adventure",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 184732,
+    "canonicalUrlPath": "/games/92392444713742/Funny-Bunny",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 10780203862,
@@ -29,13 +69,13 @@
       "icon": "https://tr.rbxcdn.com/180DAY-bf966af05d953f7e7a0586eb9b248ae6/150/150/Image/Png/noFilter",
       "maxPlayers": 20,
       "created": "2026-12-01T14:12:38.222Z",
-      "updated": "2026-12-27T19:04:01.138Z",
-      "playing": 11216,
-      "visits": 15938100,
-      "favorites": 183577,
-      "likes": 4710,
-      "dislikes": 1445,
-      "likeRatio": 76.5,
+      "updated": "2026-12-27T20:39:43.404Z",
+      "playing": 11313,
+      "visits": 16064555,
+      "favorites": 184779,
+      "likes": 4748,
+      "dislikes": 1451,
+      "likeRatio": 76.6,
       "peak": 16401,
       "peakAt": 1798295400,
       "trackedSince": 1797431400,
@@ -44,7 +84,7 @@
         "lowUsd": 9651,
         "highUsd": 60316,
         "monthlyRobux": 6349050,
-        "avgPlaying": 11053,
+        "avgPlaying": 10945,
         "basis": "24h average",
         "tiers": {
           "low": {
@@ -65,8 +105,6 @@
         }
       },
       "spark": [
-        13543,
-        14085,
         13887,
         13718,
         13395,
@@ -112,12 +150,21 @@
         10586,
         10760,
         11206,
-        11332
+        11332,
+        11563,
+        11527
       ],
       "url": "https://www.roblox.com/games/92392444713742",
-      "change1h": 1.6,
-      "change24h": -20.3,
+      "change1h": 0.3,
+      "change24h": -18.8,
       "updates": [
+        {
+          "ts": 1798404300,
+          "playing": 11527,
+          "before": 11078,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798388100,
           "playing": 11325,
@@ -180,13 +227,6 @@
           "before": 13440,
           "after": 10523,
           "pct": -21.7
-        },
-        {
-          "ts": 1798119900,
-          "playing": 14962,
-          "before": 11275,
-          "after": 13975,
-          "pct": 24
         }
       ]
     }
