@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "universe_id": 9469309118,
-  "checked_at": "2026-12-28T01:41:18Z",
+  "checked_at": "2026-12-28T03:13:38Z",
   "chart_entry": {
     "universe_id": 9469309118,
     "name": "Build a Bakery 🥐",
-    "playing": 38716,
+    "playing": 44346,
     "root_place_id": 113450637321433,
     "creator": "Baking Community",
-    "visits": 67708256,
+    "visits": 67869659,
     "icon_url": "https://tr.rbxcdn.com/180DAY-8b0bd41dca8d09c61fb9c4492abab8a6/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 74
@@ -30,9 +30,9 @@
       "maxPlayers": 6,
       "created": "2025-12-30T20:13:47.783Z",
       "updated": "2026-12-26T22:32:19.579Z",
-      "playing": 38890,
-      "visits": 67710156,
-      "favorites": 2056225,
+      "playing": 44346,
+      "visits": 67872674,
+      "favorites": 2059603,
       "likes": 101802,
       "dislikes": 2083,
       "likeRatio": 98,
@@ -40,32 +40,29 @@
       "peakAt": 1797177600,
       "trackedSince": 1795661100,
       "estRevenue": {
-        "monthlyUsd": 130796,
-        "lowUsd": 78478,
-        "highUsd": 209274,
-        "monthlyRobux": 34420004,
-        "avgPlaying": 40123,
+        "monthlyUsd": 129416,
+        "lowUsd": 77650,
+        "highUsd": 207066,
+        "monthlyRobux": 34056910,
+        "avgPlaying": 40220,
         "basis": "Top Earning chart",
-        "earningRank": 102,
+        "earningRank": 103,
         "tiers": {
           "low": {
-            "usd": 78478,
-            "robux": 20652002
+            "usd": 77650,
+            "robux": 20434146
           },
           "typical": {
-            "usd": 130796,
-            "robux": 34420004
+            "usd": 129416,
+            "robux": 34056910
           },
           "high": {
-            "usd": 209274,
-            "robux": 55072006
+            "usd": 207066,
+            "robux": 54491056
           }
         }
       },
       "spark": [
-        37959,
-        40492,
-        43164,
         44554,
         45775,
         46562,
@@ -110,11 +107,14 @@
         34196,
         36023,
         37051,
-        38187
+        38187,
+        40024,
+        42249,
+        44439
       ],
       "url": "https://www.roblox.com/games/113450637321433",
-      "change1h": 6.2,
-      "change24h": 4.5,
+      "change1h": 8.1,
+      "change24h": 0.9,
       "updates": [
         {
           "ts": 1798325100,
@@ -189,180 +189,8 @@
       ]
     }
   },
-  "passes": [
-    {
-      "id": 2070295439,
-      "productId": 3727973486,
-      "name": "Advanced Building Tools",
-      "isForSale": true,
-      "price": 466,
-      "userBasePriceInRobux": 466,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1044434315,
-        "name": "Baking Community",
-        "deprecatedId": 11205562011
-      },
-      "displayName": "Advanced Building Tools",
-      "displayDescription": "",
-      "displayIconImageAssetId": 113204373940424,
-      "created": "2026-11-03T13:29:06.353Z",
-      "updated": "2026-12-24T12:57:07.638Z"
-    },
-    {
-      "id": 2066528032,
-      "productId": 3728173803,
-      "name": "More Colors!",
-      "isForSale": true,
-      "price": 179,
-      "userBasePriceInRobux": 179,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1044434315,
-        "name": "Baking Community",
-        "deprecatedId": 11205562011
-      },
-      "displayName": "More Colors!",
-      "displayDescription": "",
-      "displayIconImageAssetId": 98931170103775,
-      "created": "2026-11-04T11:32:13.649Z",
-      "updated": "2026-12-24T12:56:52.368Z"
-    },
-    {
-      "id": 2094356814,
-      "productId": 3732819581,
-      "name": "+1 Layout Slot",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1044434315,
-        "name": "Baking Community",
-        "deprecatedId": 11205562011
-      },
-      "displayName": "+1 Layout Slot",
-      "displayDescription": "Extra build slot for different bakery designs.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-17T13:53:46.365Z",
-      "updated": "2026-12-16T20:24:32.959Z"
-    },
-    {
-      "id": 2092328879,
-      "productId": 3732819646,
-      "name": "+1 Layout Slot II",
-      "isForSale": true,
-      "price": 129,
-      "userBasePriceInRobux": 129,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1044434315,
-        "name": "Baking Community",
-        "deprecatedId": 11205562011
-      },
-      "displayName": "+1 Layout Slot II",
-      "displayDescription": "Extra build slot for different bakery designs.",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-17T13:53:59.042Z",
-      "updated": "2026-12-16T20:24:27.194Z"
-    }
-  ],
-  "errors": [],
-  "passes_response": {
-    "gamePasses": [
-      {
-        "id": 2070295439,
-        "productId": 3727973486,
-        "name": "Advanced Building Tools",
-        "isForSale": true,
-        "price": 466,
-        "userBasePriceInRobux": 466,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1044434315,
-          "name": "Baking Community",
-          "deprecatedId": 11205562011
-        },
-        "displayName": "Advanced Building Tools",
-        "displayDescription": "",
-        "displayIconImageAssetId": 113204373940424,
-        "created": "2026-11-03T13:29:06.353Z",
-        "updated": "2026-12-24T12:57:07.638Z"
-      },
-      {
-        "id": 2066528032,
-        "productId": 3728173803,
-        "name": "More Colors!",
-        "isForSale": true,
-        "price": 179,
-        "userBasePriceInRobux": 179,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1044434315,
-          "name": "Baking Community",
-          "deprecatedId": 11205562011
-        },
-        "displayName": "More Colors!",
-        "displayDescription": "",
-        "displayIconImageAssetId": 98931170103775,
-        "created": "2026-11-04T11:32:13.649Z",
-        "updated": "2026-12-24T12:56:52.368Z"
-      },
-      {
-        "id": 2094356814,
-        "productId": 3732819581,
-        "name": "+1 Layout Slot",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1044434315,
-          "name": "Baking Community",
-          "deprecatedId": 11205562011
-        },
-        "displayName": "+1 Layout Slot",
-        "displayDescription": "Extra build slot for different bakery designs.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-17T13:53:46.365Z",
-        "updated": "2026-12-16T20:24:32.959Z"
-      },
-      {
-        "id": 2092328879,
-        "productId": 3732819646,
-        "name": "+1 Layout Slot II",
-        "isForSale": true,
-        "price": 129,
-        "userBasePriceInRobux": 129,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1044434315,
-          "name": "Baking Community",
-          "deprecatedId": 11205562011
-        },
-        "displayName": "+1 Layout Slot II",
-        "displayDescription": "Extra build slot for different bakery designs.",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-17T13:53:59.042Z",
-        "updated": "2026-12-16T20:24:27.194Z"
-      }
-    ],
-    "nextPageToken": ""
-  }
+  "passes": [],
+  "errors": [
+    "Game Passes: HTTP Error 503: Service Unavailable"
+  ]
 }

@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 7554119808,
-  "checked_at": "2026-12-28T01:41:34Z",
+  "checked_at": "2026-12-28T03:14:04Z",
   "chart_entry": {
     "universe_id": 7554119808,
     "name": "🛍️ My Avatar!",
-    "playing": 32108,
+    "playing": 31557,
     "root_place_id": 75387700043737,
     "creator": "THINK DIFFERENT.",
-    "visits": 593258965,
+    "visits": 593472979,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6456e2461fc537a77f35c225493137b9/150/150/Image/Png/noFilter",
-    "rank_change": 11,
-    "rank": 58
+    "rank_change": -1,
+    "rank": 59
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 7554119808,
+    "rootPlaceId": 75387700043737,
+    "name": "🛍️ My Avatar!",
+    "description": "👍  New FREE point shop item at 92% Likes. Please Like the game! \n\nMy Avatar! lets you browse the entire Roblox catalog and build avatars for free, plus explore a wide range of community-made outfits.\n\n✨ Earn Points whenever you make purchases in-game.\n🛍️ Spend Points in our Point Store to claim 100+ Free accessories.\n✅ All purchases made in-game will be be added to your Roblox inventory & can be used in all games. \n\n🤝 Sign up to Roblox Plus within My Avatar and earn 1,000 Points!\n\nMore updates coming soon!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 35878697,
+      "name": "THINK DIFFERENT.",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 31557,
+    "visits": 593476477,
+    "maxPlayers": 28,
+    "created": "2025-04-17T15:46:01.82Z",
+    "updated": "2026-12-28T01:58:47.873Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "PlayerChoice",
+    "genre": "All",
+    "genre_l1": "Shopping",
+    "genre_l2": "Avatar Shopping",
+    "untranslated_genre_l1": "shopping",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 6698629,
+    "canonicalUrlPath": "/games/75387700043737/My-Avatar",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": {
     "game": {
       "universeId": 7554119808,
@@ -29,45 +69,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-6456e2461fc537a77f35c225493137b9/150/150/Image/Png/noFilter",
       "maxPlayers": 28,
       "created": "2025-04-17T15:46:01.82Z",
-      "updated": "2026-12-28T01:38:42.717Z",
-      "playing": 32253,
-      "visits": 593265369,
-      "favorites": 6696957,
-      "likes": 207462,
-      "dislikes": 19718,
+      "updated": "2026-12-28T01:58:47.873Z",
+      "playing": 31680,
+      "visits": 593479924,
+      "favorites": 6698652,
+      "likes": 207498,
+      "dislikes": 19725,
       "likeRatio": 91.3,
       "peak": 56774,
       "peakAt": 1796487105,
       "trackedSince": 1795177980,
       "estRevenue": {
-        "monthlyUsd": 24126,
-        "lowUsd": 9651,
-        "highUsd": 60316,
-        "monthlyRobux": 6349050,
-        "avgPlaying": 24970,
+        "monthlyUsd": 24072,
+        "lowUsd": 9629,
+        "highUsd": 60181,
+        "monthlyRobux": 6334793,
+        "avgPlaying": 24981,
         "basis": "24h average",
         "tiers": {
           "low": {
-            "usd": 9651,
-            "robux": 2539620,
+            "usd": 9629,
+            "robux": 2533917,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24126,
-            "robux": 6349050,
+            "usd": 24072,
+            "robux": 6334793,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60316,
-            "robux": 15872626,
+            "usd": 60181,
+            "robux": 15836981,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        22492,
-        23194,
-        24895,
         27098,
         28754,
         30382,
@@ -112,12 +149,22 @@
         26201,
         28495,
         30471,
-        31699
+        31699,
+        32377,
+        32517,
+        31888
       ],
       "url": "https://www.roblox.com/games/75387700043737",
-      "change1h": 9,
-      "change24h": 3.5,
+      "change1h": -3.1,
+      "change24h": -1,
       "updates": [
+        {
+          "ts": 1798423200,
+          "playing": 32377,
+          "before": 28225,
+          "after": 32254,
+          "pct": 14.3
+        },
         {
           "ts": 1798407900,
           "playing": 23007,
@@ -180,13 +227,6 @@
           "before": 21134,
           "after": 26443,
           "pct": 25.1
-        },
-        {
-          "ts": 1797789600,
-          "playing": 22781,
-          "before": 22211,
-          "after": 21918,
-          "pct": -1.3
         }
       ]
     }

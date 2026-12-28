@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "universe_id": 10774788635,
-  "checked_at": "2026-12-28T01:41:09Z",
+  "checked_at": "2026-12-28T03:13:36Z",
   "chart_entry": {
     "universe_id": 10774788635,
     "name": "💰 Sneaky Thief [🎁]",
-    "playing": 48381,
+    "playing": 49441,
     "root_place_id": 109520242064017,
     "creator": "Hidden Atelier",
-    "visits": 24434981,
+    "visits": 24669606,
     "icon_url": "https://tr.rbxcdn.com/180DAY-be53f0fb0de96b3b4277e8c0a1830763/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 17
   },
   "robloxGame": null,
@@ -30,42 +30,39 @@
       "maxPlayers": 30,
       "created": "2026-11-05T11:15:23.804Z",
       "updated": "2026-12-27T23:55:07.254Z",
-      "playing": 48485,
-      "visits": 24438152,
-      "favorites": 128278,
-      "likes": 73328,
-      "dislikes": 3065,
+      "playing": 49441,
+      "visits": 24672372,
+      "favorites": 129291,
+      "likes": 73864,
+      "dislikes": 3097,
       "likeRatio": 96,
       "peak": 54479,
       "peakAt": 1798401359,
       "trackedSince": 1796593455,
       "estRevenue": {
-        "monthlyUsd": 76533,
-        "lowUsd": 45920,
-        "highUsd": 122453,
-        "monthlyRobux": 20140326,
-        "avgPlaying": 43857,
+        "monthlyUsd": 76038,
+        "lowUsd": 45623,
+        "highUsd": 121661,
+        "monthlyRobux": 20010047,
+        "avgPlaying": 44125,
         "basis": "Top Earning chart",
-        "earningRank": 167,
+        "earningRank": 168,
         "tiers": {
           "low": {
-            "usd": 45920,
-            "robux": 12084196
+            "usd": 45623,
+            "robux": 12006028
           },
           "typical": {
-            "usd": 76533,
-            "robux": 20140326
+            "usd": 76038,
+            "robux": 20010047
           },
           "high": {
-            "usd": 122453,
-            "robux": 32224522
+            "usd": 121661,
+            "robux": 32016076
           }
         }
       },
       "spark": [
-        43696,
-        45270,
-        45992,
         46319,
         47013,
         45835,
@@ -110,18 +107,21 @@
         45176,
         47180,
         47746,
-        48109
+        48109,
+        48879,
+        49580,
+        49564
       ],
       "url": "https://www.roblox.com/games/109520242064017",
-      "change1h": 2.1,
-      "change24h": 11.7,
+      "change1h": 1.6,
+      "change24h": 7,
       "updates": [
         {
           "ts": 1798416000,
           "playing": 45176,
           "before": 49162,
-          "after": 47599,
-          "pct": -3.2
+          "after": 48319,
+          "pct": -1.7
         },
         {
           "ts": 1798333200,
@@ -401,6 +401,27 @@
       "updated": "2026-11-18T08:24:41.426Z"
     },
     {
+      "id": 2109596673,
+      "productId": 3740954533,
+      "name": "Hire a Clerk",
+      "isForSale": true,
+      "price": 299,
+      "userBasePriceInRobux": 299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 35826879,
+        "name": "Hidden Atelier",
+        "deprecatedId": 8256041045
+      },
+      "displayName": "Hire a Clerk",
+      "displayDescription": "A clerk sells your shelved loot while you rob: a customer every 40-70 seconds, sold when the offer is at least your bar (any, +10%, +25% or +50%). His customers are everyday shoppers, never rich, outrageous or a buy-back. Full odds on the SHOP ODDS board in your shop. Forever.",
+      "displayIconImageAssetId": 123512055640260,
+      "created": "2026-12-07T01:40:42.413Z",
+      "updated": "2026-12-26T06:32:34.84Z"
+    },
+    {
       "id": 2108481600,
       "productId": 3740954536,
       "name": "Max Store",
@@ -483,27 +504,6 @@
       "displayIconImageAssetId": 89310706048864,
       "created": "2026-12-07T01:40:41.956Z",
       "updated": "2026-12-26T06:32:34.507Z"
-    },
-    {
-      "id": 2109596673,
-      "productId": 3740954533,
-      "name": "Hire a Clerk",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 35826879,
-        "name": "Hidden Atelier",
-        "deprecatedId": 8256041045
-      },
-      "displayName": "Hire a Clerk",
-      "displayDescription": "A clerk sells your shelved loot while you rob: a customer every 40-70 seconds, sold when the offer is at least your bar (any, +10%, +25% or +50%). His customers are everyday shoppers, never rich, outrageous or a buy-back. Full odds on the SHOP ODDS board in your shop. Forever.",
-      "displayIconImageAssetId": 123512055640260,
-      "created": "2026-12-07T01:40:42.413Z",
-      "updated": "2026-12-26T06:32:34.84Z"
     }
   ],
   "errors": [],
@@ -741,6 +741,27 @@
         "updated": "2026-11-18T08:24:41.426Z"
       },
       {
+        "id": 2109596673,
+        "productId": 3740954533,
+        "name": "Hire a Clerk",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 35826879,
+          "name": "Hidden Atelier",
+          "deprecatedId": 8256041045
+        },
+        "displayName": "Hire a Clerk",
+        "displayDescription": "A clerk sells your shelved loot while you rob: a customer every 40-70 seconds, sold when the offer is at least your bar (any, +10%, +25% or +50%). His customers are everyday shoppers, never rich, outrageous or a buy-back. Full odds on the SHOP ODDS board in your shop. Forever.",
+        "displayIconImageAssetId": 123512055640260,
+        "created": "2026-12-07T01:40:42.413Z",
+        "updated": "2026-12-26T06:32:34.84Z"
+      },
+      {
         "id": 2108481600,
         "productId": 3740954536,
         "name": "Max Store",
@@ -823,27 +844,6 @@
         "displayIconImageAssetId": 89310706048864,
         "created": "2026-12-07T01:40:41.956Z",
         "updated": "2026-12-26T06:32:34.507Z"
-      },
-      {
-        "id": 2109596673,
-        "productId": 3740954533,
-        "name": "Hire a Clerk",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 35826879,
-          "name": "Hidden Atelier",
-          "deprecatedId": 8256041045
-        },
-        "displayName": "Hire a Clerk",
-        "displayDescription": "A clerk sells your shelved loot while you rob: a customer every 40-70 seconds, sold when the offer is at least your bar (any, +10%, +25% or +50%). His customers are everyday shoppers, never rich, outrageous or a buy-back. Full odds on the SHOP ODDS board in your shop. Forever.",
-        "displayIconImageAssetId": 123512055640260,
-        "created": "2026-12-07T01:40:42.413Z",
-        "updated": "2026-12-26T06:32:34.84Z"
       }
     ],
     "nextPageToken": ""
