@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10776404377,
-  "checked_at": "2026-12-27T07:29:55Z",
+  "checked_at": "2026-12-28T07:57:53Z",
   "chart_entry": {
     "universe_id": 10776404377,
     "name": " [🔨] Block Building Sandbox [PLOTS]",
-    "playing": 16663,
+    "playing": 17491,
     "root_place_id": 80185241599008,
     "creator": "1 CCU Building Games",
-    "visits": 47282686,
+    "visits": 48639761,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7f6c59f2d005163b860dcb9e45e3a39b/150/150/Image/Png/noFilter",
-    "rank_change": -5,
-    "rank": 98
+    "rank_change": null,
+    "rank": 84
   },
   "robloxGame": null,
   "secondary": {
@@ -29,45 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-7f6c59f2d005163b860dcb9e45e3a39b/150/150/Image/Png/noFilter",
       "maxPlayers": 12,
       "created": "2026-11-13T18:49:44.38Z",
-      "updated": "2026-12-19T21:20:50.861Z",
-      "playing": 16651,
-      "visits": 47285499,
-      "favorites": 3355759,
-      "likes": 4279,
-      "dislikes": 1953,
+      "updated": "2026-12-27T13:42:34.832Z",
+      "playing": 17627,
+      "visits": 48643132,
+      "favorites": 3436098,
+      "likes": 4364,
+      "dislikes": 1987,
       "likeRatio": 68.7,
       "peak": 40632,
       "peakAt": 1797082200,
       "trackedSince": 1795986900,
       "estRevenue": {
-        "monthlyUsd": 24181,
-        "lowUsd": 9672,
-        "highUsd": 60452,
-        "monthlyRobux": 6363370,
-        "avgPlaying": 17427,
-        "basis": "24h average",
+        "monthlyUsd": 24072,
+        "lowUsd": 9629,
+        "highUsd": 60181,
+        "monthlyRobux": 6334793,
+        "avgPlaying": 17627,
+        "basis": "now",
         "tiers": {
           "low": {
-            "usd": 9672,
-            "robux": 2545348,
+            "usd": 9629,
+            "robux": 2533917,
             "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 24181,
-            "robux": 6363370,
+            "usd": 24072,
+            "robux": 6334793,
             "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 60452,
-            "robux": 15908425,
+            "usd": 60181,
+            "robux": 15836981,
             "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        18113,
-        17718,
-        17098,
         16335,
         15834,
         13942,
@@ -112,12 +109,22 @@
         18374,
         18072,
         17682,
-        16811
+        16811,
+        15652,
+        15789,
+        17103
       ],
       "url": "https://www.roblox.com/games/80185241599008",
-      "change1h": -7.7,
-      "change24h": 0.4,
+      "change1h": 13.1,
+      "change24h": null,
       "updates": [
+        {
+          "ts": 1798440300,
+          "playing": 15652,
+          "before": null,
+          "after": 16566,
+          "pct": null
+        },
         {
           "ts": 1797281100,
           "playing": 17220,
@@ -180,13 +187,6 @@
           "before": 14050,
           "after": 11842,
           "pct": -15.7
-        },
-        {
-          "ts": 1796096700,
-          "playing": 12734,
-          "before": 11618,
-          "after": 13172,
-          "pct": 13.4
         }
       ]
     }
@@ -361,27 +361,6 @@
       "updated": "2026-11-13T22:09:34.8Z"
     },
     {
-      "id": 2088680606,
-      "productId": 3730989896,
-      "name": "Ocean Pack",
-      "isForSale": true,
-      "price": 35,
-      "userBasePriceInRobux": 35,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1046311243,
-        "name": "1 CCU Building Games",
-        "deprecatedId": 11996260411
-      },
-      "displayName": "Ocean Pack",
-      "displayDescription": "Sea glass, shells, pearls, seaweed, ocean tiles, deep sea bricks, waves, starfish sand, a treasure chest and a jellyfish.",
-      "displayIconImageAssetId": 76293783774689,
-      "created": "2026-11-13T22:04:02.201Z",
-      "updated": "2026-11-13T22:09:53.586Z"
-    },
-    {
       "id": 2089124635,
       "productId": 3730989791,
       "name": "Boombox",
@@ -401,6 +380,27 @@
       "displayIconImageAssetId": 128167159831246,
       "created": "2026-11-13T22:03:39.993Z",
       "updated": "2026-11-13T22:09:34.018Z"
+    },
+    {
+      "id": 2088680606,
+      "productId": 3730989896,
+      "name": "Ocean Pack",
+      "isForSale": true,
+      "price": 35,
+      "userBasePriceInRobux": 35,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1046311243,
+        "name": "1 CCU Building Games",
+        "deprecatedId": 11996260411
+      },
+      "displayName": "Ocean Pack",
+      "displayDescription": "Sea glass, shells, pearls, seaweed, ocean tiles, deep sea bricks, waves, starfish sand, a treasure chest and a jellyfish.",
+      "displayIconImageAssetId": 76293783774689,
+      "created": "2026-11-13T22:04:02.201Z",
+      "updated": "2026-11-13T22:09:53.586Z"
     },
     {
       "id": 2089658904,
@@ -487,27 +487,6 @@
       "updated": "2026-12-14T19:32:25.889Z"
     },
     {
-      "id": 2098430262,
-      "productId": 3737626642,
-      "name": "Snow Weather",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1046311243,
-        "name": "1 CCU Building Games",
-        "deprecatedId": 11996260411
-      },
-      "displayName": "Snow Weather",
-      "displayDescription": "Snow falls on your plot for everyone to see. Turn it on in My Plot.",
-      "displayIconImageAssetId": 130937416450489,
-      "created": "2026-11-29T19:16:39.746Z",
-      "updated": "2026-11-29T19:43:57.962Z"
-    },
-    {
       "id": 2122007969,
       "productId": 3745255375,
       "name": "Space Void Sky",
@@ -529,12 +508,12 @@
       "updated": "2026-12-14T19:32:26.419Z"
     },
     {
-      "id": 2088272631,
-      "productId": 3730989782,
-      "name": "Save Slot 4",
+      "id": 2098430262,
+      "productId": 3737626642,
+      "name": "Snow Weather",
       "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -543,11 +522,11 @@
         "name": "1 CCU Building Games",
         "deprecatedId": 11996260411
       },
-      "displayName": "Save Slot 4",
-      "displayDescription": "Unlocks map save slot 4.",
-      "displayIconImageAssetId": 88408672375742,
-      "created": "2026-11-13T22:03:38.143Z",
-      "updated": "2026-11-13T22:33:02.327Z"
+      "displayName": "Snow Weather",
+      "displayDescription": "Snow falls on your plot for everyone to see. Turn it on in My Plot.",
+      "displayIconImageAssetId": 130937416450489,
+      "created": "2026-11-29T19:16:39.746Z",
+      "updated": "2026-11-29T19:43:57.962Z"
     },
     {
       "id": 2120821572,
@@ -569,6 +548,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-14T18:16:50.013Z",
       "updated": "2026-12-14T19:32:26.928Z"
+    },
+    {
+      "id": 2088272631,
+      "productId": 3730989782,
+      "name": "Save Slot 4",
+      "isForSale": true,
+      "price": 25,
+      "userBasePriceInRobux": 25,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1046311243,
+        "name": "1 CCU Building Games",
+        "deprecatedId": 11996260411
+      },
+      "displayName": "Save Slot 4",
+      "displayDescription": "Unlocks map save slot 4.",
+      "displayIconImageAssetId": 88408672375742,
+      "created": "2026-11-13T22:03:38.143Z",
+      "updated": "2026-11-13T22:33:02.327Z"
     },
     {
       "id": 2101789540,
@@ -613,27 +613,6 @@
       "updated": "2026-11-13T22:33:03.225Z"
     },
     {
-      "id": 2087882645,
-      "productId": 3730997456,
-      "name": "Save Slot 6",
-      "isForSale": true,
-      "price": 45,
-      "userBasePriceInRobux": 45,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 1046311243,
-        "name": "1 CCU Building Games",
-        "deprecatedId": 11996260411
-      },
-      "displayName": "Save Slot 6",
-      "displayDescription": "Unlocks map save slot 6 (needs slot 5).",
-      "displayIconImageAssetId": 72532659024113,
-      "created": "2026-11-13T22:33:04.262Z",
-      "updated": "2026-11-13T22:33:04.262Z"
-    },
-    {
       "id": 2089580640,
       "productId": 3730997542,
       "name": "Save Slot 10",
@@ -653,6 +632,27 @@
       "displayIconImageAssetId": 108154075031333,
       "created": "2026-11-13T22:33:24.16Z",
       "updated": "2026-11-13T22:33:24.16Z"
+    },
+    {
+      "id": 2087882645,
+      "productId": 3730997456,
+      "name": "Save Slot 6",
+      "isForSale": true,
+      "price": 45,
+      "userBasePriceInRobux": 45,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1046311243,
+        "name": "1 CCU Building Games",
+        "deprecatedId": 11996260411
+      },
+      "displayName": "Save Slot 6",
+      "displayDescription": "Unlocks map save slot 6 (needs slot 5).",
+      "displayIconImageAssetId": 72532659024113,
+      "created": "2026-11-13T22:33:04.262Z",
+      "updated": "2026-11-13T22:33:04.262Z"
     },
     {
       "id": 2089178617,
@@ -911,27 +911,6 @@
         "updated": "2026-11-13T22:09:34.8Z"
       },
       {
-        "id": 2088680606,
-        "productId": 3730989896,
-        "name": "Ocean Pack",
-        "isForSale": true,
-        "price": 35,
-        "userBasePriceInRobux": 35,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1046311243,
-          "name": "1 CCU Building Games",
-          "deprecatedId": 11996260411
-        },
-        "displayName": "Ocean Pack",
-        "displayDescription": "Sea glass, shells, pearls, seaweed, ocean tiles, deep sea bricks, waves, starfish sand, a treasure chest and a jellyfish.",
-        "displayIconImageAssetId": 76293783774689,
-        "created": "2026-11-13T22:04:02.201Z",
-        "updated": "2026-11-13T22:09:53.586Z"
-      },
-      {
         "id": 2089124635,
         "productId": 3730989791,
         "name": "Boombox",
@@ -951,6 +930,27 @@
         "displayIconImageAssetId": 128167159831246,
         "created": "2026-11-13T22:03:39.993Z",
         "updated": "2026-11-13T22:09:34.018Z"
+      },
+      {
+        "id": 2088680606,
+        "productId": 3730989896,
+        "name": "Ocean Pack",
+        "isForSale": true,
+        "price": 35,
+        "userBasePriceInRobux": 35,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1046311243,
+          "name": "1 CCU Building Games",
+          "deprecatedId": 11996260411
+        },
+        "displayName": "Ocean Pack",
+        "displayDescription": "Sea glass, shells, pearls, seaweed, ocean tiles, deep sea bricks, waves, starfish sand, a treasure chest and a jellyfish.",
+        "displayIconImageAssetId": 76293783774689,
+        "created": "2026-11-13T22:04:02.201Z",
+        "updated": "2026-11-13T22:09:53.586Z"
       },
       {
         "id": 2089658904,
@@ -1037,27 +1037,6 @@
         "updated": "2026-12-14T19:32:25.889Z"
       },
       {
-        "id": 2098430262,
-        "productId": 3737626642,
-        "name": "Snow Weather",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1046311243,
-          "name": "1 CCU Building Games",
-          "deprecatedId": 11996260411
-        },
-        "displayName": "Snow Weather",
-        "displayDescription": "Snow falls on your plot for everyone to see. Turn it on in My Plot.",
-        "displayIconImageAssetId": 130937416450489,
-        "created": "2026-11-29T19:16:39.746Z",
-        "updated": "2026-11-29T19:43:57.962Z"
-      },
-      {
         "id": 2122007969,
         "productId": 3745255375,
         "name": "Space Void Sky",
@@ -1079,12 +1058,12 @@
         "updated": "2026-12-14T19:32:26.419Z"
       },
       {
-        "id": 2088272631,
-        "productId": 3730989782,
-        "name": "Save Slot 4",
+        "id": 2098430262,
+        "productId": 3737626642,
+        "name": "Snow Weather",
         "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1093,11 +1072,11 @@
           "name": "1 CCU Building Games",
           "deprecatedId": 11996260411
         },
-        "displayName": "Save Slot 4",
-        "displayDescription": "Unlocks map save slot 4.",
-        "displayIconImageAssetId": 88408672375742,
-        "created": "2026-11-13T22:03:38.143Z",
-        "updated": "2026-11-13T22:33:02.327Z"
+        "displayName": "Snow Weather",
+        "displayDescription": "Snow falls on your plot for everyone to see. Turn it on in My Plot.",
+        "displayIconImageAssetId": 130937416450489,
+        "created": "2026-11-29T19:16:39.746Z",
+        "updated": "2026-11-29T19:43:57.962Z"
       },
       {
         "id": 2120821572,
@@ -1119,6 +1098,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-14T18:16:50.013Z",
         "updated": "2026-12-14T19:32:26.928Z"
+      },
+      {
+        "id": 2088272631,
+        "productId": 3730989782,
+        "name": "Save Slot 4",
+        "isForSale": true,
+        "price": 25,
+        "userBasePriceInRobux": 25,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1046311243,
+          "name": "1 CCU Building Games",
+          "deprecatedId": 11996260411
+        },
+        "displayName": "Save Slot 4",
+        "displayDescription": "Unlocks map save slot 4.",
+        "displayIconImageAssetId": 88408672375742,
+        "created": "2026-11-13T22:03:38.143Z",
+        "updated": "2026-11-13T22:33:02.327Z"
       },
       {
         "id": 2101789540,
@@ -1163,27 +1163,6 @@
         "updated": "2026-11-13T22:33:03.225Z"
       },
       {
-        "id": 2087882645,
-        "productId": 3730997456,
-        "name": "Save Slot 6",
-        "isForSale": true,
-        "price": 45,
-        "userBasePriceInRobux": 45,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 1046311243,
-          "name": "1 CCU Building Games",
-          "deprecatedId": 11996260411
-        },
-        "displayName": "Save Slot 6",
-        "displayDescription": "Unlocks map save slot 6 (needs slot 5).",
-        "displayIconImageAssetId": 72532659024113,
-        "created": "2026-11-13T22:33:04.262Z",
-        "updated": "2026-11-13T22:33:04.262Z"
-      },
-      {
         "id": 2089580640,
         "productId": 3730997542,
         "name": "Save Slot 10",
@@ -1203,6 +1182,27 @@
         "displayIconImageAssetId": 108154075031333,
         "created": "2026-11-13T22:33:24.16Z",
         "updated": "2026-11-13T22:33:24.16Z"
+      },
+      {
+        "id": 2087882645,
+        "productId": 3730997456,
+        "name": "Save Slot 6",
+        "isForSale": true,
+        "price": 45,
+        "userBasePriceInRobux": 45,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1046311243,
+          "name": "1 CCU Building Games",
+          "deprecatedId": 11996260411
+        },
+        "displayName": "Save Slot 6",
+        "displayDescription": "Unlocks map save slot 6 (needs slot 5).",
+        "displayIconImageAssetId": 72532659024113,
+        "created": "2026-11-13T22:33:04.262Z",
+        "updated": "2026-11-13T22:33:04.262Z"
       },
       {
         "id": 2089178617,
