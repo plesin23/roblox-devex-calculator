@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 994732206,
-  "checked_at": "2026-12-28T04:27:29Z",
+  "checked_at": "2026-12-28T06:22:21Z",
   "chart_entry": {
     "universe_id": 994732206,
     "name": "[FREE 🎁] Blox Fruits",
-    "playing": 815393,
+    "playing": 786331,
     "root_place_id": 2753915549,
     "creator": "",
     "visits": null,
@@ -30,11 +30,11 @@
       "maxPlayers": 12,
       "created": "2019-01-16T03:29:19.433Z",
       "updated": "2026-12-25T21:26:29.524Z",
-      "playing": 816165,
-      "visits": 66566615440,
-      "favorites": 20587809,
-      "likes": 13106438,
-      "dislikes": 1079937,
+      "playing": 784845,
+      "visits": 66571346383,
+      "favorites": 20588826,
+      "likes": 13107116,
+      "dislikes": 1080003,
       "likeRatio": 92.4,
       "peak": 1897911,
       "peakAt": 1798123500,
@@ -44,7 +44,7 @@
         "lowUsd": 5634749,
         "highUsd": 15025996,
         "monthlyRobux": 2471380969,
-        "avgPlaying": 946829,
+        "avgPlaying": 929937,
         "basis": "Top Earning chart",
         "earningRank": 2,
         "tiers": {
@@ -63,10 +63,6 @@
         }
       },
       "spark": [
-        994547,
-        1075640,
-        989637,
-        1027664,
         1004023,
         1076131,
         951132,
@@ -110,11 +106,15 @@
         761487,
         801627,
         771321,
-        818070
+        818070,
+        858641,
+        921613,
+        848584,
+        807252
       ],
       "url": "https://www.roblox.com/games/2753915549",
-      "change1h": 7,
-      "change24h": -17.8,
+      "change1h": -10.9,
+      "change24h": -23.6,
       "updates": [
         {
           "ts": 1798234200,
@@ -154,8 +154,264 @@
       ]
     }
   },
-  "passes": [],
-  "errors": [
-    "Game Passes: HTTP Error 503: Service Unavailable"
-  ]
+  "passes": [
+    {
+      "id": 6028786,
+      "productId": 558640669,
+      "name": "Dark Blade",
+      "isForSale": true,
+      "price": 1200,
+      "userBasePriceInRobux": 1200,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4372130,
+        "name": "Gamer Robot Inc",
+        "deprecatedId": 726527401
+      },
+      "displayName": "Dark Blade",
+      "displayDescription": "Unlocks Mythical sword Dark Blade. Check your item inventory to equip it!",
+      "displayIconImageAssetId": 101566803456273,
+      "created": "2019-03-10T05:13:45.017Z",
+      "updated": "2026-08-05T00:14:31.679Z"
+    },
+    {
+      "id": 6738811,
+      "productId": 601949534,
+      "name": "Fruit Notifier",
+      "isForSale": true,
+      "price": 2700,
+      "userBasePriceInRobux": 2700,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4372130,
+        "name": "Gamer Robot Inc",
+        "deprecatedId": 726527401
+      },
+      "displayName": "Fruit Notifier",
+      "displayDescription": "Alerts you when a fruit spawns in your server and displays how far away you are from it.",
+      "displayIconImageAssetId": 73453348177520,
+      "created": "2019-07-07T03:16:51.543Z",
+      "updated": "2026-11-13T17:31:30.547Z"
+    },
+    {
+      "id": 6240746,
+      "productId": 558648736,
+      "name": "2x Mastery",
+      "isForSale": true,
+      "price": 450,
+      "userBasePriceInRobux": 450,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4372130,
+        "name": "Gamer Robot Inc",
+        "deprecatedId": 726527401
+      },
+      "displayName": "2x Mastery",
+      "displayDescription": "Gain mastery twice as fast! \nYou gain mastery by finishing off enemies with the item you want to level up.",
+      "displayIconImageAssetId": 84070573866902,
+      "created": "2019-04-17T08:45:48.163Z",
+      "updated": "2026-11-13T17:31:29.54Z"
+    },
+    {
+      "id": 6028662,
+      "productId": 558639596,
+      "name": "2x Money",
+      "isForSale": true,
+      "price": 450,
+      "userBasePriceInRobux": 450,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4372130,
+        "name": "Gamer Robot Inc",
+        "deprecatedId": 726527401
+      },
+      "displayName": "2x Money",
+      "displayDescription": "Get 2x money for quest and kill rewards!",
+      "displayIconImageAssetId": 124506294538063,
+      "created": "2019-03-10T04:45:05.283Z",
+      "updated": "2026-11-13T17:31:28.542Z"
+    },
+    {
+      "id": 6525589,
+      "productId": 553904902,
+      "name": "Fast Boats",
+      "isForSale": true,
+      "price": 350,
+      "userBasePriceInRobux": 350,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4372130,
+        "name": "Gamer Robot Inc",
+        "deprecatedId": 726527401
+      },
+      "displayName": "Fast Boats",
+      "displayDescription": "Unlock access to the Luxury Boat Dealer! You can choose between the FREE Miracle boat, or the massive Sentinel.",
+      "displayIconImageAssetId": 96721551820099,
+      "created": "2019-06-04T06:49:02.953Z",
+      "updated": "2026-08-05T00:19:21.654Z"
+    },
+    {
+      "id": 7578721,
+      "productId": 933434480,
+      "name": "2x Boss Drops",
+      "isForSale": true,
+      "price": 350,
+      "userBasePriceInRobux": 350,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 4372130,
+        "name": "Gamer Robot Inc",
+        "deprecatedId": 726527401
+      },
+      "displayName": "2x Boss Drops",
+      "displayDescription": "Bosses will drop special items twice as often!",
+      "displayIconImageAssetId": 84816064670684,
+      "created": "2019-11-18T21:42:55.513Z",
+      "updated": "2026-11-13T17:31:32.543Z"
+    }
+  ],
+  "errors": [],
+  "passes_response": {
+    "gamePasses": [
+      {
+        "id": 6028786,
+        "productId": 558640669,
+        "name": "Dark Blade",
+        "isForSale": true,
+        "price": 1200,
+        "userBasePriceInRobux": 1200,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4372130,
+          "name": "Gamer Robot Inc",
+          "deprecatedId": 726527401
+        },
+        "displayName": "Dark Blade",
+        "displayDescription": "Unlocks Mythical sword Dark Blade. Check your item inventory to equip it!",
+        "displayIconImageAssetId": 101566803456273,
+        "created": "2019-03-10T05:13:45.017Z",
+        "updated": "2026-08-05T00:14:31.679Z"
+      },
+      {
+        "id": 6738811,
+        "productId": 601949534,
+        "name": "Fruit Notifier",
+        "isForSale": true,
+        "price": 2700,
+        "userBasePriceInRobux": 2700,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4372130,
+          "name": "Gamer Robot Inc",
+          "deprecatedId": 726527401
+        },
+        "displayName": "Fruit Notifier",
+        "displayDescription": "Alerts you when a fruit spawns in your server and displays how far away you are from it.",
+        "displayIconImageAssetId": 73453348177520,
+        "created": "2019-07-07T03:16:51.543Z",
+        "updated": "2026-11-13T17:31:30.547Z"
+      },
+      {
+        "id": 6240746,
+        "productId": 558648736,
+        "name": "2x Mastery",
+        "isForSale": true,
+        "price": 450,
+        "userBasePriceInRobux": 450,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4372130,
+          "name": "Gamer Robot Inc",
+          "deprecatedId": 726527401
+        },
+        "displayName": "2x Mastery",
+        "displayDescription": "Gain mastery twice as fast! \nYou gain mastery by finishing off enemies with the item you want to level up.",
+        "displayIconImageAssetId": 84070573866902,
+        "created": "2019-04-17T08:45:48.163Z",
+        "updated": "2026-11-13T17:31:29.54Z"
+      },
+      {
+        "id": 6028662,
+        "productId": 558639596,
+        "name": "2x Money",
+        "isForSale": true,
+        "price": 450,
+        "userBasePriceInRobux": 450,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4372130,
+          "name": "Gamer Robot Inc",
+          "deprecatedId": 726527401
+        },
+        "displayName": "2x Money",
+        "displayDescription": "Get 2x money for quest and kill rewards!",
+        "displayIconImageAssetId": 124506294538063,
+        "created": "2019-03-10T04:45:05.283Z",
+        "updated": "2026-11-13T17:31:28.542Z"
+      },
+      {
+        "id": 6525589,
+        "productId": 553904902,
+        "name": "Fast Boats",
+        "isForSale": true,
+        "price": 350,
+        "userBasePriceInRobux": 350,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4372130,
+          "name": "Gamer Robot Inc",
+          "deprecatedId": 726527401
+        },
+        "displayName": "Fast Boats",
+        "displayDescription": "Unlock access to the Luxury Boat Dealer! You can choose between the FREE Miracle boat, or the massive Sentinel.",
+        "displayIconImageAssetId": 96721551820099,
+        "created": "2019-06-04T06:49:02.953Z",
+        "updated": "2026-08-05T00:19:21.654Z"
+      },
+      {
+        "id": 7578721,
+        "productId": 933434480,
+        "name": "2x Boss Drops",
+        "isForSale": true,
+        "price": 350,
+        "userBasePriceInRobux": 350,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 4372130,
+          "name": "Gamer Robot Inc",
+          "deprecatedId": 726527401
+        },
+        "displayName": "2x Boss Drops",
+        "displayDescription": "Bosses will drop special items twice as often!",
+        "displayIconImageAssetId": 84816064670684,
+        "created": "2019-11-18T21:42:55.513Z",
+        "updated": "2026-11-13T17:31:32.543Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
 }
