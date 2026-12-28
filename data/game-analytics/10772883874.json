@@ -1,127 +1,24 @@
 {
   "schema_version": 1,
   "universe_id": 10772883874,
-  "checked_at": "2026-12-28T09:34:22Z",
+  "checked_at": "2026-12-28T21:00:40Z",
   "chart_entry": {
     "universe_id": 10772883874,
     "name": "Jump Down a Hole",
-    "playing": 3945,
+    "playing": 7047,
     "root_place_id": 121061562832549,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-98b8af62a511d4a9114f62975670b351/150/150/Image/Png/noFilter",
-    "rank_change": null,
-    "rank": 95
+    "rank_change": 8,
+    "rank": 87
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10772883874,
-      "placeId": 121061562832549,
-      "name": "Jump Down a Hole",
-      "creator": {
-        "id": 291507742,
-        "name": "Shiny Cardboard",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-98b8af62a511d4a9114f62975670b351/150/150/Image/Png/noFilter",
-      "maxPlayers": 6,
-      "created": "2026-10-25T06:51:18.088Z",
-      "updated": "2026-12-18T03:49:31.047Z",
-      "playing": 3918,
-      "visits": 2512085,
-      "favorites": 15059,
-      "likes": 25145,
-      "dislikes": 1581,
-      "likeRatio": 94.1,
-      "peak": 7607,
-      "peakAt": 1798407900,
-      "trackedSince": 1797489498,
-      "estRevenue": {
-        "monthlyUsd": 36027,
-        "lowUsd": 21616,
-        "highUsd": 57644,
-        "monthlyRobux": 9480842,
-        "avgPlaying": 6048,
-        "basis": "Top Earning chart",
-        "earningRank": 334,
-        "tiers": {
-          "low": {
-            "usd": 21616,
-            "robux": 5688505
-          },
-          "typical": {
-            "usd": 36027,
-            "robux": 9480842
-          },
-          "high": {
-            "usd": 57644,
-            "robux": 15169347
-          }
-        }
-      },
-      "spark": [
-        59,
-        59,
-        6044,
-        5387,
-        5852,
-        2725,
-        5571,
-        4081,
-        4156,
-        4102,
-        4317,
-        4424,
-        4645,
-        4858,
-        4927,
-        5106,
-        5216,
-        5407,
-        5610,
-        5965,
-        6121,
-        6231,
-        6565,
-        6855,
-        7078,
-        7181,
-        7238,
-        7388,
-        7387,
-        7351,
-        7467,
-        7607,
-        7549,
-        7455,
-        7351,
-        6932,
-        6489,
-        6358,
-        6226,
-        4208,
-        4009,
-        3962
-      ],
-      "url": "https://www.roblox.com/games/121061562832549",
-      "change1h": -6.9,
-      "change24h": -4.1,
-      "updates": [
-        {
-          "ts": 1798071300,
-          "playing": 6044,
-          "before": null,
-          "after": 5518,
-          "pct": null
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [],
     "nextPageToken": null

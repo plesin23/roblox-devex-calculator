@@ -1,154 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10786371548,
-  "checked_at": "2026-12-28T09:32:57Z",
+  "checked_at": "2026-12-28T20:59:33Z",
   "chart_entry": {
     "universe_id": 10786371548,
     "name": "Fight 100 Ragdolls",
-    "playing": 9547,
+    "playing": 19208,
     "root_place_id": 100004149878976,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0b43f387cdc25a196a54751e6550c64d/150/150/Image/Png/noFilter",
-    "rank_change": 5,
-    "rank": 35
+    "rank_change": -1,
+    "rank": 36
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10786371548,
-      "placeId": 100004149878976,
-      "name": "Fight 100 Ragdolls",
-      "creator": {
-        "id": 568380435,
-        "name": "Sunfruit Studios",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Action",
-      "icon": "https://tr.rbxcdn.com/180DAY-0b43f387cdc25a196a54751e6550c64d/150/150/Image/Png/noFilter",
-      "maxPlayers": 25,
-      "created": "2026-12-13T00:34:24.831Z",
-      "updated": "2026-12-27T01:13:10.119Z",
-      "playing": 9575,
-      "visits": 8117768,
-      "favorites": 15843,
-      "likes": 3067,
-      "dislikes": 785,
-      "likeRatio": 79.6,
-      "peak": 18347,
-      "peakAt": 1798415100,
-      "trackedSince": 1798065900,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 12959,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        10853,
-        11166,
-        11378,
-        12137,
-        12592,
-        13061,
-        13513,
-        13957,
-        14355,
-        15139,
-        14269,
-        14140,
-        14321,
-        14643,
-        14930,
-        15430,
-        15570,
-        16535,
-        16855,
-        17234,
-        17142,
-        17178,
-        16956,
-        16472,
-        16561,
-        16163,
-        16290,
-        17449,
-        15625,
-        11106,
-        9987,
-        10080,
-        10379,
-        10448,
-        10538,
-        10575,
-        10544,
-        10559,
-        9875,
-        9512,
-        9224,
-        8811,
-        8563,
-        8458,
-        8562,
-        8771,
-        9095,
-        9555
-      ],
-      "url": "https://www.roblox.com/games/100004149878976",
-      "change1h": 9.2,
-      "change24h": -8.2,
-      "updates": [
-        {
-          "ts": 1798333200,
-          "playing": 7935,
-          "before": 11890,
-          "after": 9737,
-          "pct": -18.1
-        },
-        {
-          "ts": 1798233300,
-          "playing": 11401,
-          "before": 11405,
-          "after": 10896,
-          "pct": -4.5
-        },
-        {
-          "ts": 1798159500,
-          "playing": 5207,
-          "before": 9025,
-          "after": 5300,
-          "pct": -41.3
-        },
-        {
-          "ts": 1798072200,
-          "playing": 5294,
-          "before": 8231,
-          "after": 5414,
-          "pct": -34.2
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2122097019,
@@ -592,7 +458,9 @@
       "updated": "2026-12-25T00:40:37.955Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

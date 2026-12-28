@@ -1,196 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10773889063,
-  "checked_at": "2026-12-28T09:34:03Z",
+  "checked_at": "2026-12-28T21:00:27Z",
   "chart_entry": {
     "universe_id": 10773889063,
     "name": "Dead Road: RV Escape 🚐",
-    "playing": 13839,
+    "playing": 13378,
     "root_place_id": 125813586722043,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-64d5ccad4114ddb0953d57dcfddc0fb5/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 83
+    "rank_change": 5,
+    "rank": 78
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10773889063,
-      "placeId": 125813586722043,
-      "name": "Dead Road: RV Escape 🚐",
-      "creator": {
-        "id": 5627242017,
-        "name": "ShadY_4761",
-        "type": "User",
-        "verified": false
-      },
-      "genre": "Survival",
-      "icon": "https://tr.rbxcdn.com/180DAY-64d5ccad4114ddb0953d57dcfddc0fb5/150/150/Image/Png/noFilter",
-      "maxPlayers": 16,
-      "created": "2026-10-30T22:00:06.805Z",
-      "updated": "2026-12-26T00:22:45.737Z",
-      "playing": 13920,
-      "visits": 12161274,
-      "favorites": 53729,
-      "likes": 8398,
-      "dislikes": 412,
-      "likeRatio": 95.3,
-      "peak": 18926,
-      "peakAt": 1798383600,
-      "trackedSince": 1797582600,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 12580,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        15547,
-        15400,
-        15665,
-        15901,
-        16849,
-        16927,
-        17436,
-        18135,
-        18437,
-        18813,
-        18926,
-        18286,
-        17537,
-        17225,
-        16831,
-        16062,
-        15524,
-        14786,
-        13780,
-        12657,
-        11840,
-        10608,
-        9621,
-        8850,
-        8092,
-        7892,
-        7790,
-        7829,
-        7133,
-        6951,
-        7297,
-        7709,
-        8157,
-        8636,
-        8888,
-        9361,
-        9501,
-        9871,
-        10287,
-        10679,
-        11230,
-        11648,
-        12339,
-        12732,
-        13022,
-        13465,
-        13769,
-        13837
-      ],
-      "url": "https://www.roblox.com/games/125813586722043",
-      "change1h": 3.4,
-      "change24h": -9,
-      "updates": [
-        {
-          "ts": 1798240500,
-          "playing": 5655,
-          "before": 7120,
-          "after": 5964,
-          "pct": -16.2
-        },
-        {
-          "ts": 1798199100,
-          "playing": 11893,
-          "before": 11813,
-          "after": 13643,
-          "pct": 15.5
-        },
-        {
-          "ts": 1798155000,
-          "playing": 4460,
-          "before": 5407,
-          "after": 4618,
-          "pct": -14.6
-        },
-        {
-          "ts": 1798120800,
-          "playing": 13572,
-          "before": null,
-          "after": 12765,
-          "pct": null
-        },
-        {
-          "ts": 1798090200,
-          "playing": 8485,
-          "before": null,
-          "after": 9922,
-          "pct": null
-        },
-        {
-          "ts": 1798070400,
-          "playing": 5942,
-          "before": null,
-          "after": null,
-          "pct": null
-        },
-        {
-          "ts": 1798047900,
-          "playing": 13267,
-          "before": 15637,
-          "after": 8886,
-          "pct": -43.2
-        },
-        {
-          "ts": 1798034400,
-          "playing": 15189,
-          "before": 12619,
-          "after": 15637,
-          "pct": 23.9
-        },
-        {
-          "ts": 1797974100,
-          "playing": 7084,
-          "before": null,
-          "after": 6077,
-          "pct": null
-        },
-        {
-          "ts": 1797885000,
-          "playing": 7647,
-          "before": null,
-          "after": 6179,
-          "pct": null
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2093172597,
@@ -403,7 +227,9 @@
       "updated": "2026-12-23T20:37:19.33Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

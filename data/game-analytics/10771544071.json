@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10771544071,
-  "checked_at": "2026-12-28T09:32:41Z",
+  "checked_at": "2026-12-28T20:59:18Z",
   "chart_entry": {
     "universe_id": 10771544071,
     "name": "Ragdoll Wars!",
-    "playing": 8241,
+    "playing": 8210,
     "root_place_id": 123701727018513,
     "creator": "",
     "visits": null,
@@ -14,181 +14,7 @@
     "rank": 96
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10771544071,
-      "placeId": 123701727018513,
-      "name": "Ragdoll Wars!",
-      "creator": {
-        "id": 1052078678,
-        "name": "Ragdoll Wars Studios",
-        "type": "Group",
-        "verified": true
-      },
-      "genre": "Action",
-      "icon": "https://tr.rbxcdn.com/180DAY-b89e8b84dca048ce6813eb51283b357d/150/150/Image/Png/noFilter",
-      "maxPlayers": 1,
-      "created": "2026-10-17T17:20:04.226Z",
-      "updated": "2026-12-28T05:05:01.001Z",
-      "playing": 8248,
-      "visits": 39670789,
-      "favorites": 179934,
-      "likes": 61449,
-      "dislikes": 5733,
-      "likeRatio": 91.5,
-      "peak": 36028,
-      "peakAt": 1797085800,
-      "trackedSince": 1795732395,
-      "estRevenue": {
-        "monthlyUsd": 175080,
-        "lowUsd": 105048,
-        "highUsd": 280128,
-        "monthlyRobux": 46073634,
-        "avgPlaying": 9844,
-        "basis": "Top Earning chart",
-        "earningRank": 78,
-        "tiers": {
-          "low": {
-            "usd": 105048,
-            "robux": 27644181
-          },
-          "typical": {
-            "usd": 175080,
-            "robux": 46073634
-          },
-          "high": {
-            "usd": 280128,
-            "robux": 73717815
-          }
-        }
-      },
-      "spark": [
-        11035,
-        11158,
-        11261,
-        11478,
-        11537,
-        11866,
-        11855,
-        12087,
-        11806,
-        11353,
-        11116,
-        10860,
-        10661,
-        10426,
-        10523,
-        10673,
-        10598,
-        10801,
-        10508,
-        10499,
-        10292,
-        9957,
-        9333,
-        9287,
-        8984,
-        8688,
-        8376,
-        8576,
-        8660,
-        8766,
-        9257,
-        9478,
-        9639,
-        9845,
-        9980,
-        9919,
-        9901,
-        9648,
-        9021,
-        8887,
-        8744,
-        8359,
-        7999,
-        7861,
-        7854,
-        8004,
-        7993,
-        8249
-      ],
-      "url": "https://www.roblox.com/games/123701727018513",
-      "change1h": 3,
-      "change24h": -24.4,
-      "updates": [
-        {
-          "ts": 1798434900,
-          "playing": 9028,
-          "before": 9731,
-          "after": 8214,
-          "pct": -15.6
-        },
-        {
-          "ts": 1798422300,
-          "playing": 9505,
-          "before": 8800,
-          "after": 9783,
-          "pct": 11.2
-        },
-        {
-          "ts": 1798410600,
-          "playing": 8688,
-          "before": 9642,
-          "after": 8800,
-          "pct": -8.7
-        },
-        {
-          "ts": 1798398900,
-          "playing": 10439,
-          "before": 10617,
-          "after": 9642,
-          "pct": -9.2
-        },
-        {
-          "ts": 1798308000,
-          "playing": 13892,
-          "before": 18078,
-          "after": 12992,
-          "pct": -28.1
-        },
-        {
-          "ts": 1798293600,
-          "playing": 17932,
-          "before": 15562,
-          "after": 20841,
-          "pct": 33.9
-        },
-        {
-          "ts": 1798251300,
-          "playing": 15944,
-          "before": 14083,
-          "after": 15774,
-          "pct": 12
-        },
-        {
-          "ts": 1798218000,
-          "playing": 18976,
-          "before": 20834,
-          "after": 16544,
-          "pct": -20.6
-        },
-        {
-          "ts": 1798206300,
-          "playing": 10739,
-          "before": 8304,
-          "after": 20834,
-          "pct": 150.9
-        },
-        {
-          "ts": 1797691500,
-          "playing": 25848,
-          "before": 15619,
-          "after": 20610,
-          "pct": 32
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2131602225,
@@ -653,7 +479,9 @@
       "updated": "2026-10-23T06:59:37.793Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

@@ -1,196 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10780639126,
-  "checked_at": "2026-12-28T09:34:08Z",
+  "checked_at": "2026-12-28T21:00:25Z",
   "chart_entry": {
     "universe_id": 10780639126,
     "name": "Anomaly Airlines ✈️",
-    "playing": 2974,
+    "playing": 4649,
     "root_place_id": 89331312018785,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-5e61edb81eb1faafb306ced09c333b62/150/150/Image/Png/noFilter",
-    "rank_change": -3,
-    "rank": 86
+    "rank_change": 10,
+    "rank": 76
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10780639126,
-      "placeId": 89331312018785,
-      "name": "Anomaly Airlines ✈️",
-      "creator": {
-        "id": 75978234,
-        "name": "flightmaxxers",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Survival",
-      "icon": "https://tr.rbxcdn.com/180DAY-5e61edb81eb1faafb306ced09c333b62/150/150/Image/Png/noFilter",
-      "maxPlayers": 24,
-      "created": "2026-12-03T01:51:43.596Z",
-      "updated": "2026-12-28T09:04:59.099Z",
-      "playing": 3004,
-      "visits": 15100014,
-      "favorites": 149830,
-      "likes": 27971,
-      "dislikes": 1073,
-      "likeRatio": 96.3,
-      "peak": 4908,
-      "peakAt": 1798070389,
-      "trackedSince": 1797721200,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 3504,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        2606,
-        2628,
-        2366,
-        2419,
-        2679,
-        2875,
-        3050,
-        3290,
-        3521,
-        3534,
-        3460,
-        3567,
-        3527,
-        3685,
-        3733,
-        3862,
-        3877,
-        3786,
-        3946,
-        4158,
-        3932,
-        4325,
-        4219,
-        4049,
-        3936,
-        3749,
-        3578,
-        3723,
-        4377,
-        3553,
-        3255,
-        3308,
-        3360,
-        3411,
-        3599,
-        3581,
-        3726,
-        3722,
-        3635,
-        3514,
-        3419,
-        3218,
-        3120,
-        3523,
-        3384,
-        3363,
-        3028,
-        2957
-      ],
-      "url": "https://www.roblox.com/games/89331312018785",
-      "change1h": -10.7,
-      "change24h": 15.4,
-      "updates": [
-        {
-          "ts": 1798445700,
-          "playing": 3396,
-          "before": 3366,
-          "after": 3110,
-          "pct": -7.6
-        },
-        {
-          "ts": 1798434000,
-          "playing": 3635,
-          "before": 3592,
-          "after": 3366,
-          "pct": -6.3
-        },
-        {
-          "ts": 1798375500,
-          "playing": 3105,
-          "before": 2579,
-          "after": 3409,
-          "pct": 32.2
-        },
-        {
-          "ts": 1798353900,
-          "playing": 3276,
-          "before": 3544,
-          "after": 2799,
-          "pct": -21
-        },
-        {
-          "ts": 1798302600,
-          "playing": 4081,
-          "before": 3869,
-          "after": 4020,
-          "pct": 3.9
-        },
-        {
-          "ts": 1798265700,
-          "playing": 3744,
-          "before": 3966,
-          "after": 3352,
-          "pct": -15.5
-        },
-        {
-          "ts": 1798182900,
-          "playing": 2847,
-          "before": 2817,
-          "after": 2581,
-          "pct": -8.4
-        },
-        {
-          "ts": 1798145100,
-          "playing": 3337,
-          "before": 3333,
-          "after": 2992,
-          "pct": -10.2
-        },
-        {
-          "ts": 1798128000,
-          "playing": 3391,
-          "before": 3256,
-          "after": 3257,
-          "pct": 0
-        },
-        {
-          "ts": 1798093800,
-          "playing": 3145,
-          "before": 3533,
-          "after": 2760,
-          "pct": -21.9
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2132624798,
@@ -319,7 +143,9 @@
       "updated": "2026-12-10T23:01:02.46Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

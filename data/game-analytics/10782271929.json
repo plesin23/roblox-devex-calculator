@@ -1,161 +1,24 @@
 {
   "schema_version": 1,
   "universe_id": 10782271929,
-  "checked_at": "2026-12-28T09:32:05Z",
+  "checked_at": "2026-12-28T20:58:47Z",
   "chart_entry": {
     "universe_id": 10782271929,
     "name": "Custom Tank Combat",
-    "playing": 12756,
+    "playing": 10200,
     "root_place_id": 136552669312905,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-f5ab6b66958f76238aa62d19b4ea4ba9/150/150/Image/Png/noFilter",
     "rank_change": -1,
-    "rank": 16
+    "rank": 17
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10782271929,
-      "placeId": 136552669312905,
-      "name": "Custom Tank Combat",
-      "creator": {
-        "id": 603614207,
-        "name": "Turion Studios",
-        "type": "Group",
-        "verified": true
-      },
-      "genre": "Shooter",
-      "icon": "https://tr.rbxcdn.com/180DAY-f5ab6b66958f76238aa62d19b4ea4ba9/150/150/Image/Png/noFilter",
-      "maxPlayers": 12,
-      "created": "2026-12-08T02:51:10.363Z",
-      "updated": "2026-12-27T01:23:01.695Z",
-      "playing": 12959,
-      "visits": 6119002,
-      "favorites": 32326,
-      "likes": 24355,
-      "dislikes": 3079,
-      "likeRatio": 88.8,
-      "peak": 18904,
-      "peakAt": 1798290900,
-      "trackedSince": 1797882300,
-      "estRevenue": {
-        "monthlyUsd": 89909,
-        "lowUsd": 53945,
-        "highUsd": 143854,
-        "monthlyRobux": 23660247,
-        "avgPlaying": 11881,
-        "basis": "Top Earning chart",
-        "earningRank": 144,
-        "tiers": {
-          "low": {
-            "usd": 53945,
-            "robux": 14196148
-          },
-          "typical": {
-            "usd": 89909,
-            "robux": 23660247
-          },
-          "high": {
-            "usd": 143854,
-            "robux": 37856395
-          }
-        }
-      },
-      "spark": [
-        16830,
-        17033,
-        16923,
-        17627,
-        18047,
-        18416,
-        18133,
-        18505,
-        18506,
-        18215,
-        17521,
-        17236,
-        17446,
-        17321,
-        16761,
-        16700,
-        16389,
-        15778,
-        15156,
-        13967,
-        12807,
-        11457,
-        9976,
-        8926,
-        8077,
-        7203,
-        6246,
-        5831,
-        5800,
-        6469,
-        5905,
-        6006,
-        5928,
-        5815,
-        5808,
-        5907,
-        6190,
-        6681,
-        6885,
-        7311,
-        7570,
-        8104,
-        8618,
-        9441,
-        10677,
-        11144,
-        11750,
-        12959
-      ],
-      "url": "https://www.roblox.com/games/136552669312905",
-      "change1h": 16.3,
-      "change24h": -19.7,
-      "updates": [
-        {
-          "ts": 1798324200,
-          "playing": 8051,
-          "before": 12042,
-          "after": 7101,
-          "pct": -41
-        },
-        {
-          "ts": 1798152300,
-          "playing": 5495,
-          "before": 7716,
-          "after": 4651,
-          "pct": -39.7
-        },
-        {
-          "ts": 1798130700,
-          "playing": 12945,
-          "before": 13919,
-          "after": 11896,
-          "pct": -14.5
-        },
-        {
-          "ts": 1798083000,
-          "playing": 4935,
-          "before": 4704,
-          "after": 5967,
-          "pct": 26.9
-        },
-        {
-          "ts": 1797975900,
-          "playing": 3854,
-          "before": 5420,
-          "after": 3651,
-          "pct": -32.6
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [],
     "nextPageToken": null

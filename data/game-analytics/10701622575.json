@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10701622575,
-  "checked_at": "2026-12-28T09:29:33Z",
+  "checked_at": "2026-12-28T20:56:48Z",
   "chart_entry": {
     "universe_id": 10701622575,
     "name": "Steal an Anime Pack",
-    "playing": 95381,
+    "playing": 93560,
     "root_place_id": 133151378618377,
     "creator": "",
     "visits": null,
@@ -14,181 +14,7 @@
     "rank": 87
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10701622575,
-      "placeId": 133151378618377,
-      "name": "Steal an Anime Pack",
-      "creator": {
-        "id": 289921005,
-        "name": "Anime Tuff Games",
-        "type": "Group",
-        "verified": true
-      },
-      "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-1fb1f87260cfae57b731ba5e44bc9c0b/150/150/Image/Png/noFilter",
-      "maxPlayers": 5,
-      "created": "2026-08-14T07:09:51.172Z",
-      "updated": "2026-12-28T08:28:48.605Z",
-      "playing": 95495,
-      "visits": 74392506,
-      "favorites": 1420974,
-      "likes": 128841,
-      "dislikes": 4894,
-      "likeRatio": 96.3,
-      "peak": 136844,
-      "peakAt": 1798386300,
-      "trackedSince": 1795177980,
-      "estRevenue": {
-        "monthlyUsd": 155484,
-        "lowUsd": 93290,
-        "highUsd": 248774,
-        "monthlyRobux": 40916820,
-        "avgPlaying": 92833,
-        "basis": "Top Earning chart",
-        "earningRank": 87,
-        "tiers": {
-          "low": {
-            "usd": 93290,
-            "robux": 24550092
-          },
-          "typical": {
-            "usd": 155484,
-            "robux": 40916820
-          },
-          "high": {
-            "usd": 248774,
-            "robux": 65466912
-          }
-        }
-      },
-      "spark": [
-        78391,
-        78052,
-        78686,
-        78588,
-        79492,
-        81005,
-        80566,
-        81015,
-        81582,
-        84560,
-        89314,
-        112458,
-        136844,
-        109661,
-        103973,
-        103292,
-        101784,
-        100587,
-        100115,
-        98464,
-        97864,
-        97168,
-        95243,
-        93451,
-        93013,
-        91351,
-        91125,
-        90348,
-        90777,
-        91765,
-        91880,
-        91726,
-        92336,
-        93335,
-        93322,
-        92601,
-        90908,
-        92918,
-        92562,
-        92398,
-        91924,
-        92219,
-        91346,
-        92569,
-        93943,
-        94183,
-        94802,
-        94620
-      ],
-      "url": "https://www.roblox.com/games/133151378618377",
-      "change1h": 0.1,
-      "change24h": 23.5,
-      "updates": [
-        {
-          "ts": 1798446600,
-          "playing": 95407,
-          "before": 92651,
-          "after": null,
-          "pct": null
-        },
-        {
-          "ts": 1798410600,
-          "playing": 90940,
-          "before": 95096,
-          "after": 91297,
-          "pct": -4
-        },
-        {
-          "ts": 1798395300,
-          "playing": 100587,
-          "before": 110669,
-          "after": 97351,
-          "pct": -12
-        },
-        {
-          "ts": 1798382700,
-          "playing": 89314,
-          "before": 81975,
-          "after": 109263,
-          "pct": 33.3
-        },
-        {
-          "ts": 1798371000,
-          "playing": 78841,
-          "before": 77969,
-          "after": 81975,
-          "pct": 5.1
-        },
-        {
-          "ts": 1798359300,
-          "playing": 77508,
-          "before": 78326,
-          "after": 77969,
-          "pct": -0.5
-        },
-        {
-          "ts": 1798328700,
-          "playing": 74164,
-          "before": 75332,
-          "after": 75861,
-          "pct": 0.7
-        },
-        {
-          "ts": 1798317000,
-          "playing": 77497,
-          "before": 81255,
-          "after": 75332,
-          "pct": -7.3
-        },
-        {
-          "ts": 1798303500,
-          "playing": 81863,
-          "before": 80751,
-          "after": 81555,
-          "pct": 1
-        },
-        {
-          "ts": 1798291800,
-          "playing": 78271,
-          "before": 78796,
-          "after": 80751,
-          "pct": 2.5
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 1988732372,
@@ -275,7 +101,9 @@
       "updated": "2026-10-29T13:15:28.609Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

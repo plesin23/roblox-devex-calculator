@@ -1,198 +1,24 @@
 {
   "schema_version": 1,
   "universe_id": 10776415800,
-  "checked_at": "2026-12-28T09:31:31Z",
+  "checked_at": "2026-12-28T20:58:34Z",
   "chart_entry": {
     "universe_id": 10776415800,
     "name": "100% MURDERER",
-    "playing": 17351,
+    "playing": 21583,
     "root_place_id": 107048881548426,
     "creator": "100% Murderer",
-    "visits": 47391001,
+    "visits": 48795005,
     "icon_url": "https://tr.rbxcdn.com/180DAY-2fc41b5fb26b9bc796a670e2dfc7ec44/150/150/Image/Png/noFilter",
-    "rank_change": null,
-    "rank": 87
+    "rank_change": -10,
+    "rank": 97
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10776415800,
-      "placeId": 107048881548426,
-      "name": "100% MURDERER",
-      "creator": {
-        "id": 146566258,
-        "name": "100% Murderer",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Survival",
-      "icon": "https://tr.rbxcdn.com/180DAY-2fc41b5fb26b9bc796a670e2dfc7ec44/150/150/Image/Png/noFilter",
-      "maxPlayers": 12,
-      "created": "2026-11-13T19:57:31.826Z",
-      "updated": "2026-12-26T09:14:28.404Z",
-      "playing": 17512,
-      "visits": 47393203,
-      "favorites": 2069395,
-      "likes": 120999,
-      "dislikes": 3593,
-      "likeRatio": 97.1,
-      "peak": 33372,
-      "peakAt": 1798305300,
-      "trackedSince": 1796114700,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 22224,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        20531,
-        19247,
-        16914,
-        17275,
-        17409,
-        17934,
-        18165,
-        18526,
-        18937,
-        19599,
-        19797,
-        20552,
-        21884,
-        22654,
-        23795,
-        24333,
-        24632,
-        25435,
-        25726,
-        25605,
-        26377,
-        27273,
-        27034,
-        26872,
-        26539,
-        25728,
-        25222,
-        23836,
-        23167,
-        21654,
-        20429,
-        19514,
-        18759,
-        17806,
-        17416,
-        17760,
-        20384,
-        22983,
-        23308,
-        23640,
-        23271,
-        22263,
-        21439,
-        19918,
-        18880,
-        15888,
-        16477,
-        17512
-      ],
-      "url": "https://www.roblox.com/games/107048881548426",
-      "change1h": 10.2,
-      "change24h": -5.5,
-      "updates": [
-        {
-          "ts": 1798276500,
-          "playing": 16880,
-          "before": 16491,
-          "after": 17979,
-          "pct": 9
-        },
-        {
-          "ts": 1797666300,
-          "playing": 8274,
-          "before": 16002,
-          "after": 18175,
-          "pct": 13.6
-        },
-        {
-          "ts": 1797147000,
-          "playing": 19889,
-          "before": 17773,
-          "after": 21825,
-          "pct": 22.8
-        },
-        {
-          "ts": 1797123600,
-          "playing": 19065,
-          "before": 15132,
-          "after": 19315,
-          "pct": 27.6
-        },
-        {
-          "ts": 1796687100,
-          "playing": 9028,
-          "before": 8542,
-          "after": 9715,
-          "pct": 13.7
-        },
-        {
-          "ts": 1796625900,
-          "playing": 4726,
-          "before": 4851,
-          "after": 5313,
-          "pct": 9.5
-        },
-        {
-          "ts": 1796391900,
-          "playing": 2518,
-          "before": null,
-          "after": 2781,
-          "pct": null
-        },
-        {
-          "ts": 1796317200,
-          "playing": 1414,
-          "before": 1063,
-          "after": 1085,
-          "pct": 2.1
-        },
-        {
-          "ts": 1796299200,
-          "playing": 852,
-          "before": null,
-          "after": 1063,
-          "pct": null
-        },
-        {
-          "ts": 1796254200,
-          "playing": 1009,
-          "before": null,
-          "after": 781,
-          "pct": null
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [],
     "nextPageToken": null

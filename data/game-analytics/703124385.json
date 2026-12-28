@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 703124385,
-  "checked_at": "2026-12-28T09:31:16Z",
+  "checked_at": "2026-12-28T20:58:24Z",
   "chart_entry": {
     "universe_id": 703124385,
     "name": "Tower of Hell",
-    "playing": 18659,
+    "playing": 23492,
     "root_place_id": 1962086868,
     "creator": "",
     "visits": null,
@@ -14,134 +14,7 @@
     "rank": 29
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 703124385,
-      "placeId": 1962086868,
-      "name": "Tower of Hell",
-      "creator": {
-        "id": 4217910,
-        "name": "YXceptional Studios",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Obby & Platformer",
-      "icon": "https://tr.rbxcdn.com/180DAY-9704151d9c8a70e7ebe0ced8cb2b95c1/150/150/Image/Png/noFilter",
-      "maxPlayers": 20,
-      "created": "2018-06-18T21:17:06.1Z",
-      "updated": "2026-12-04T06:18:26.791Z",
-      "playing": 18690,
-      "visits": 29697861814,
-      "favorites": 12231061,
-      "likes": 4434095,
-      "dislikes": 1583896,
-      "likeRatio": 73.7,
-      "peak": 36048,
-      "peakAt": 1795195800,
-      "trackedSince": 1795177980,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 22651,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        27763,
-        27003,
-        25814,
-        24309,
-        22776,
-        21119,
-        19389,
-        17838,
-        14165,
-        13401,
-        13768,
-        17273,
-        18268,
-        19144,
-        19977,
-        21127,
-        22212,
-        22709,
-        22833,
-        23502,
-        24329,
-        24604,
-        25137,
-        25068,
-        26012,
-        26777,
-        27114,
-        27464,
-        28357,
-        28825,
-        28624,
-        28818,
-        28650,
-        28340,
-        26525,
-        25550,
-        24638,
-        23266,
-        21179,
-        19722,
-        18356,
-        16283,
-        14305,
-        15394,
-        16127,
-        17162,
-        17854,
-        18690
-      ],
-      "url": "https://www.roblox.com/games/1962086868",
-      "change1h": 8.9,
-      "change24h": -8.4,
-      "updates": [
-        {
-          "ts": 1796365800,
-          "playing": 14898,
-          "before": 11558,
-          "after": 17795,
-          "pct": 54
-        },
-        {
-          "ts": 1796190300,
-          "playing": 10548,
-          "before": 9576,
-          "after": 12880,
-          "pct": 34.5
-        },
-        {
-          "ts": 1796130900,
-          "playing": 20515,
-          "before": 17545,
-          "after": 22817,
-          "pct": 30
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2105129027,
@@ -312,7 +185,9 @@
       "updated": "2026-08-05T00:07:17.614Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

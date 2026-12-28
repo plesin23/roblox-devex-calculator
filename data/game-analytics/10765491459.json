@@ -1,152 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10765491459,
-  "checked_at": "2026-12-28T09:33:52Z",
+  "checked_at": "2026-12-28T21:00:16Z",
   "chart_entry": {
     "universe_id": 10765491459,
     "name": "Superhero Arena",
-    "playing": 7641,
+    "playing": 11189,
     "root_place_id": 78710221869926,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-b45efdec72d9eaed1ff6a21cbf6295d1/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 76
+    "rank_change": 6,
+    "rank": 70
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10765491459,
-      "placeId": 78710221869926,
-      "name": "Superhero Arena",
-      "creator": {
-        "id": 1037313473,
-        "name": "The Duelists",
-        "type": "Group",
-        "verified": true
-      },
-      "genre": "Action",
-      "icon": "https://tr.rbxcdn.com/180DAY-b45efdec72d9eaed1ff6a21cbf6295d1/150/150/Image/Png/noFilter",
-      "maxPlayers": 15,
-      "created": "2026-09-06T23:30:10.741Z",
-      "updated": "2026-12-23T09:44:05.443Z",
-      "playing": 7677,
-      "visits": 58264731,
-      "favorites": 142953,
-      "likes": 79238,
-      "dislikes": 9952,
-      "likeRatio": 88.8,
-      "peak": 14408,
-      "peakAt": 1798131600,
-      "trackedSince": 1795985714,
-      "estRevenue": {
-        "monthlyUsd": 53789,
-        "lowUsd": 32274,
-        "highUsd": 86063,
-        "monthlyRobux": 14155105,
-        "avgPlaying": 10218,
-        "basis": "Top Earning chart",
-        "earningRank": 231,
-        "tiers": {
-          "low": {
-            "usd": 32274,
-            "robux": 8493063
-          },
-          "typical": {
-            "usd": 53789,
-            "robux": 14155105
-          },
-          "high": {
-            "usd": 86063,
-            "robux": 22648167
-          }
-        }
-      },
-      "spark": [
-        8455,
-        8393,
-        8362,
-        8382,
-        8744,
-        9030,
-        9302,
-        9786,
-        10170,
-        10577,
-        11135,
-        11357,
-        11554,
-        11683,
-        11694,
-        12056,
-        11980,
-        12336,
-        12041,
-        11916,
-        11752,
-        11629,
-        11051,
-        10708,
-        10539,
-        10505,
-        9849,
-        9475,
-        9443,
-        10086,
-        10461,
-        10906,
-        11730,
-        11627,
-        11365,
-        11462,
-        11232,
-        10834,
-        10562,
-        9958,
-        9310,
-        8849,
-        8329,
-        8140,
-        7773,
-        7617,
-        7619,
-        7663
-      ],
-      "url": "https://www.roblox.com/games/78710221869926",
-      "change1h": 0.8,
-      "change24h": -10.8,
-      "updates": [
-        {
-          "ts": 1798020900,
-          "playing": 6617,
-          "before": 6299,
-          "after": null,
-          "pct": null
-        },
-        {
-          "ts": 1796596200,
-          "playing": 3081,
-          "before": null,
-          "after": 3092,
-          "pct": null
-        },
-        {
-          "ts": 1796245200,
-          "playing": 2172,
-          "before": null,
-          "after": 2065,
-          "pct": null
-        },
-        {
-          "ts": 1796139000,
-          "playing": 2972,
-          "before": null,
-          "after": 3032,
-          "pct": null
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2036540593,
@@ -422,7 +290,9 @@
       "updated": "2026-10-23T13:50:42.604Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

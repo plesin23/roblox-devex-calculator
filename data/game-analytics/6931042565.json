@@ -1,194 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 6931042565,
-  "checked_at": "2026-12-28T09:29:45Z",
+  "checked_at": "2026-12-28T20:56:38Z",
   "chart_entry": {
     "universe_id": 6931042565,
     "name": "Volleyball Legends",
-    "playing": 70455,
+    "playing": 114538,
     "root_place_id": 73956553001240,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-cd0da0b7308f34a85eb306e71e59e2bc/150/150/Image/Png/noFilter",
+    "icon_url": "https://tr.rbxcdn.com/180DAY-c0a87f6f7aee73c3d6905001ffa32d76/150/150/Image/Png/noFilter",
     "rank_change": 0,
     "rank": 16
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 6931042565,
-      "placeId": 73956553001240,
-      "name": "Volleyball Legends",
-      "creator": {
-        "id": 35330702,
-        "name": "Volleyball Game Group",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Sports & Racing",
-      "icon": "https://tr.rbxcdn.com/180DAY-cd0da0b7308f34a85eb306e71e59e2bc/150/150/Image/Png/noFilter",
-      "maxPlayers": 12,
-      "created": "2024-12-17T02:31:13.453Z",
-      "updated": "2026-12-27T19:59:49.386Z",
-      "playing": 70635,
-      "visits": 4374099273,
-      "favorites": 6179445,
-      "likes": 2715817,
-      "dislikes": 142168,
-      "likeRatio": 95,
-      "peak": 258075,
-      "peakAt": 1798389900,
-      "trackedSince": 1795177980,
-      "estRevenue": {
-        "monthlyUsd": 1050828,
-        "lowUsd": 630497,
-        "highUsd": 1681325,
-        "monthlyRobux": 276533726,
-        "avgPlaying": 115909,
-        "basis": "Top Earning chart",
-        "earningRank": 15,
-        "tiers": {
-          "low": {
-            "usd": 630497,
-            "robux": 165920235
-          },
-          "typical": {
-            "usd": 1050828,
-            "robux": 276533726
-          },
-          "high": {
-            "usd": 1681325,
-            "robux": 442453961
-          }
-        }
-      },
-      "spark": [
-        71783,
-        71947,
-        73730,
-        75047,
-        79236,
-        83270,
-        86712,
-        107413,
-        120850,
-        130228,
-        135738,
-        136166,
-        162158,
-        200550,
-        258075,
-        238870,
-        212288,
-        176337,
-        157753,
-        146941,
-        140927,
-        132468,
-        128503,
-        122789,
-        118520,
-        114934,
-        112175,
-        109429,
-        109345,
-        110579,
-        111369,
-        110393,
-        110817,
-        109847,
-        108225,
-        104633,
-        102761,
-        98915,
-        96215,
-        91776,
-        87900,
-        82832,
-        79192,
-        75710,
-        72204,
-        70616,
-        69538,
-        70021
-      ],
-      "url": "https://www.roblox.com/games/73956553001240",
-      "change1h": 1,
-      "change24h": -0.6,
-      "updates": [
-        {
-          "ts": 1798401600,
-          "playing": 137587,
-          "before": 181068,
-          "after": 119645,
-          "pct": -33.9
-        },
-        {
-          "ts": 1798386300,
-          "playing": 162158,
-          "before": 122339,
-          "after": 208551,
-          "pct": 70.5
-        },
-        {
-          "ts": 1798327800,
-          "playing": 98477,
-          "before": 104792,
-          "after": 102934,
-          "pct": -1.8
-        },
-        {
-          "ts": 1798301700,
-          "playing": 138678,
-          "before": 116034,
-          "after": 161113,
-          "pct": 38.8
-        },
-        {
-          "ts": 1798218900,
-          "playing": 166724,
-          "before": 126083,
-          "after": 136293,
-          "pct": 8.1
-        },
-        {
-          "ts": 1798135200,
-          "playing": 66094,
-          "before": 65477,
-          "after": 63063,
-          "pct": -3.7
-        },
-        {
-          "ts": 1798119900,
-          "playing": 63081,
-          "before": 53852,
-          "after": 64708,
-          "pct": 20.2
-        },
-        {
-          "ts": 1797848100,
-          "playing": 38401,
-          "before": 37437,
-          "after": 46025,
-          "pct": 22.9
-        },
-        {
-          "ts": 1797710400,
-          "playing": 81365,
-          "before": 108671,
-          "after": 71831,
-          "pct": -33.9
-        },
-        {
-          "ts": 1797696900,
-          "playing": 115910,
-          "before": 70151,
-          "after": 123246,
-          "pct": 75.7
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 1019254559,
@@ -695,7 +521,9 @@
       "updated": "2026-10-03T15:33:58.618Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

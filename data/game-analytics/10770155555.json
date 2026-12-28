@@ -1,98 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10770155555,
-  "checked_at": "2026-12-28T09:30:53Z",
+  "checked_at": "2026-12-28T20:58:25Z",
   "chart_entry": {
     "universe_id": 10770155555,
     "name": "this game is botted",
-    "playing": 23337,
+    "playing": 23340,
     "root_place_id": 103868794450033,
     "creator": "its only bots",
-    "visits": 128413,
+    "visits": 160221,
     "icon_url": "https://tr.rbxcdn.com/180DAY-d4e6d9f753418a58d95fe1d4dcc52bc9/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 61
+    "rank_change": -30,
+    "rank": 91
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10770155555,
-      "placeId": 103868794450033,
-      "name": "this game is botted",
-      "creator": {
-        "id": 688755067,
-        "name": "its only bots",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-d4e6d9f753418a58d95fe1d4dcc52bc9/150/150/Image/Png/noFilter",
-      "maxPlayers": 200,
-      "created": "2026-10-10T10:45:35.379Z",
-      "updated": "2026-12-28T01:16:07.886Z",
-      "playing": 23340,
-      "visits": 128421,
-      "favorites": 1724,
-      "likes": 123,
-      "dislikes": 49,
-      "likeRatio": 71.5,
-      "peak": 23390,
-      "peakAt": 1798436700,
-      "trackedSince": 1798432185,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 23037,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        23018,
-        23164,
-        23235,
-        23357,
-        23371,
-        23390,
-        23365,
-        23312,
-        23291,
-        18881,
-        21770,
-        23344,
-        23335,
-        23333,
-        23342,
-        23342,
-        23338,
-        23340,
-        23334,
-        23335,
-        23340
-      ],
-      "url": "https://www.roblox.com/games/103868794450033",
-      "change1h": 0,
-      "change24h": null,
-      "updates": []
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2026580525,
@@ -158,7 +80,9 @@
       "updated": "2026-12-28T00:54:31.636Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

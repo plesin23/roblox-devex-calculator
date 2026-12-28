@@ -1,196 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10786709786,
-  "checked_at": "2026-12-28T09:32:43Z",
+  "checked_at": "2026-12-28T20:59:20Z",
   "chart_entry": {
     "universe_id": 10786709786,
     "name": "KITBOUND PVP ⚔️",
-    "playing": 4279,
+    "playing": 4173,
     "root_place_id": 112832411017399,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-03a4b0e80182ae36a056da478fb8833a/150/150/Image/Png/noFilter",
-    "rank_change": -3,
-    "rank": 51
+    "icon_url": "https://tr.rbxcdn.com/180DAY-f5eeeb6100cc0fa42bcb28a07e1ab56f/150/150/Image/Png/noFilter",
+    "rank_change": -2,
+    "rank": 53
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10786709786,
-      "placeId": 112832411017399,
-      "name": "KITBOUND PVP ⚔️",
-      "creator": {
-        "id": 549821075,
-        "name": "SPOKE STUDIOS",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Action",
-      "icon": "https://tr.rbxcdn.com/180DAY-03a4b0e80182ae36a056da478fb8833a/150/150/Image/Png/noFilter",
-      "maxPlayers": 30,
-      "created": "2026-12-13T08:49:56.177Z",
-      "updated": "2026-12-27T19:30:31.198Z",
-      "playing": 4279,
-      "visits": 4020437,
-      "favorites": 6204,
-      "likes": 1255,
-      "dislikes": 426,
-      "likeRatio": 74.7,
-      "peak": 11102,
-      "peakAt": 1798292700,
-      "trackedSince": 1798055100,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 4543,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        5925,
-        6351,
-        5802,
-        6241,
-        6610,
-        6499,
-        6419,
-        6862,
-        6499,
-        6489,
-        6396,
-        6322,
-        6224,
-        6090,
-        5669,
-        5615,
-        5512,
-        5219,
-        4960,
-        4824,
-        4433,
-        4289,
-        4034,
-        3681,
-        3387,
-        3207,
-        2920,
-        2864,
-        2930,
-        3018,
-        2901,
-        3144,
-        3266,
-        3163,
-        3080,
-        3215,
-        3198,
-        3300,
-        3330,
-        3286,
-        3327,
-        3417,
-        3462,
-        3669,
-        3650,
-        4014,
-        4035,
-        4290
-      ],
-      "url": "https://www.roblox.com/games/112832411017399",
-      "change1h": 6.6,
-      "change24h": -22.8,
-      "updates": [
-        {
-          "ts": 1798400700,
-          "playing": 4662,
-          "before": 5373,
-          "after": 3801,
-          "pct": -29.3
-        },
-        {
-          "ts": 1798344900,
-          "playing": 5296,
-          "before": 4886,
-          "after": 5179,
-          "pct": 6
-        },
-        {
-          "ts": 1798316100,
-          "playing": 6362,
-          "before": 8025,
-          "after": 5055,
-          "pct": -37
-        },
-        {
-          "ts": 1798304400,
-          "playing": 9764,
-          "before": 10285,
-          "after": 8025,
-          "pct": -22
-        },
-        {
-          "ts": 1798291800,
-          "playing": 11045,
-          "before": 9951,
-          "after": 10346,
-          "pct": 4
-        },
-        {
-          "ts": 1798229700,
-          "playing": 5194,
-          "before": 5832,
-          "after": 4230,
-          "pct": -27.5
-        },
-        {
-          "ts": 1798215300,
-          "playing": 6971,
-          "before": 6555,
-          "after": 6084,
-          "pct": -7.2
-        },
-        {
-          "ts": 1798200900,
-          "playing": 5982,
-          "before": 5574,
-          "after": 6626,
-          "pct": 18.9
-        },
-        {
-          "ts": 1798133400,
-          "playing": 6179,
-          "before": 7008,
-          "after": 5012,
-          "pct": -28.5
-        },
-        {
-          "ts": 1798108200,
-          "playing": 6093,
-          "before": 5435,
-          "after": 6928,
-          "pct": 27.5
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2130150865,
@@ -235,7 +59,9 @@
       "updated": "2026-12-25T17:56:53.572Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

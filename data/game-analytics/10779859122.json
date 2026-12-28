@@ -1,194 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10779859122,
-  "checked_at": "2026-12-28T09:29:44Z",
+  "checked_at": "2026-12-28T20:56:31Z",
   "chart_entry": {
     "universe_id": 10779859122,
     "name": "Thrift Off!",
-    "playing": 82170,
+    "playing": 164671,
     "root_place_id": 111608858745844,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-34b487725100fee75319d16372b3487a/150/150/Image/Png/noFilter",
-    "rank_change": 0,
-    "rank": 9
+    "rank_change": 1,
+    "rank": 8
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10779859122,
-      "placeId": 111608858745844,
-      "name": "Thrift Off!",
-      "creator": {
-        "id": 783933330,
-        "name": "Thrift Alchemy",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Roleplay & Avatar Sim",
-      "icon": "https://tr.rbxcdn.com/180DAY-34b487725100fee75319d16372b3487a/150/150/Image/Png/noFilter",
-      "maxPlayers": 12,
-      "created": "2026-11-29T19:39:37.849Z",
-      "updated": "2026-12-28T02:55:31.139Z",
-      "playing": 82295,
-      "visits": 50403724,
-      "favorites": 286705,
-      "likes": 73454,
-      "dislikes": 4132,
-      "likeRatio": 94.7,
-      "peak": 130728,
-      "peakAt": 1798398000,
-      "trackedSince": 1797543900,
-      "estRevenue": {
-        "monthlyUsd": 431743,
-        "lowUsd": 259046,
-        "highUsd": 690789,
-        "monthlyRobux": 113616582,
-        "avgPlaying": 104697,
-        "basis": "Top Earning chart",
-        "earningRank": 34,
-        "tiers": {
-          "low": {
-            "usd": 259046,
-            "robux": 68169949
-          },
-          "typical": {
-            "usd": 431743,
-            "robux": 113616582
-          },
-          "high": {
-            "usd": 690789,
-            "robux": 181786531
-          }
-        }
-      },
-      "spark": [
-        70019,
-        72527,
-        74525,
-        75233,
-        78294,
-        80595,
-        83944,
-        86974,
-        90146,
-        93035,
-        97109,
-        94391,
-        102521,
-        109130,
-        115633,
-        117398,
-        121715,
-        124755,
-        128614,
-        128502,
-        126835,
-        127404,
-        129592,
-        126920,
-        129969,
-        127254,
-        123116,
-        115560,
-        108811,
-        113298,
-        115298,
-        116881,
-        117915,
-        118522,
-        119845,
-        115545,
-        111062,
-        116056,
-        113821,
-        109438,
-        106156,
-        99560,
-        93317,
-        88589,
-        84957,
-        82689,
-        82425,
-        82012
-      ],
-      "url": "https://www.roblox.com/games/111608858745844",
-      "change1h": 0.3,
-      "change24h": 19.6,
-      "updates": [
-        {
-          "ts": 1798423200,
-          "playing": 117854,
-          "before": 114681,
-          "after": 115308,
-          "pct": 0.5
-        },
-        {
-          "ts": 1798411500,
-          "playing": 123116,
-          "before": 128225,
-          "after": 115158,
-          "pct": -10.2
-        },
-        {
-          "ts": 1798398900,
-          "playing": 128502,
-          "before": 120267,
-          "after": 128293,
-          "pct": 6.7
-        },
-        {
-          "ts": 1798382700,
-          "playing": 97109,
-          "before": 85611,
-          "after": 108780,
-          "pct": 27.1
-        },
-        {
-          "ts": 1798313400,
-          "playing": 98774,
-          "before": 94393,
-          "after": 97468,
-          "pct": 3.3
-        },
-        {
-          "ts": 1798301700,
-          "playing": 89899,
-          "before": 81121,
-          "after": 94393,
-          "pct": 16.4
-        },
-        {
-          "ts": 1798244100,
-          "playing": 72959,
-          "before": 78101,
-          "after": 73639,
-          "pct": -5.7
-        },
-        {
-          "ts": 1798216200,
-          "playing": 69960,
-          "before": 65124,
-          "after": 78237,
-          "pct": 20.1
-        },
-        {
-          "ts": 1798157700,
-          "playing": 54055,
-          "before": 62290,
-          "after": 53867,
-          "pct": -13.5
-        },
-        {
-          "ts": 1798127100,
-          "playing": 69152,
-          "before": 62727,
-          "after": 74062,
-          "pct": 18.1
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2108275120,
@@ -317,7 +143,9 @@
       "updated": "2026-12-09T16:46:58.004Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

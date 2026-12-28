@@ -1,196 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10786669735,
-  "checked_at": "2026-12-28T09:33:18Z",
+  "checked_at": "2026-12-28T20:59:44Z",
   "chart_entry": {
     "universe_id": 10786669735,
     "name": "El Silbón [HORROR]",
-    "playing": 3132,
+    "playing": 9658,
     "root_place_id": 73632514185270,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cfcaa8f52e14624ea0203ec327d70f64/150/150/Image/Png/noFilter",
-    "rank_change": 5,
-    "rank": 52
+    "rank_change": 8,
+    "rank": 44
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10786669735,
-      "placeId": 73632514185270,
-      "name": "El Silbón [HORROR]",
-      "creator": {
-        "id": 229198354,
-        "name": "XY3F Studios",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Adventure",
-      "icon": "https://tr.rbxcdn.com/180DAY-cfcaa8f52e14624ea0203ec327d70f64/150/150/Image/Png/noFilter",
-      "maxPlayers": 12,
-      "created": "2026-12-13T06:49:40.475Z",
-      "updated": "2026-12-28T06:31:57.555Z",
-      "playing": 3093,
-      "visits": 3938365,
-      "favorites": 73269,
-      "likes": 7359,
-      "dislikes": 1540,
-      "likeRatio": 82.7,
-      "peak": 6823,
-      "peakAt": 1798432330,
-      "trackedSince": 1798035300,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 4970,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        3191,
-        3113,
-        2889,
-        3123,
-        3334,
-        3810,
-        3778,
-        3972,
-        4061,
-        4283,
-        4202,
-        4134,
-        3996,
-        4131,
-        4262,
-        4265,
-        4782,
-        4991,
-        5099,
-        5528,
-        5773,
-        6130,
-        6231,
-        6147,
-        6087,
-        6055,
-        6060,
-        5986,
-        5462,
-        5150,
-        5299,
-        5801,
-        6179,
-        6200,
-        6524,
-        6516,
-        6622,
-        6814,
-        6374,
-        6258,
-        6064,
-        5681,
-        5201,
-        4596,
-        4070,
-        3689,
-        3302,
-        3130
-      ],
-      "url": "https://www.roblox.com/games/73632514185270",
-      "change1h": -16.2,
-      "change24h": -4.5,
-      "updates": [
-        {
-          "ts": 1798440300,
-          "playing": 5496,
-          "before": 6282,
-          "after": 3969,
-          "pct": -36.8
-        },
-        {
-          "ts": 1798428600,
-          "playing": 6516,
-          "before": 5934,
-          "after": 6282,
-          "pct": 5.9
-        },
-        {
-          "ts": 1798350300,
-          "playing": 5203,
-          "before": 5500,
-          "after": 4480,
-          "pct": -18.5
-        },
-        {
-          "ts": 1798337700,
-          "playing": 4923,
-          "before": 4416,
-          "after": 5467,
-          "pct": 23.8
-        },
-        {
-          "ts": 1798312500,
-          "playing": 3735,
-          "before": 3477,
-          "after": 4430,
-          "pct": 27.4
-        },
-        {
-          "ts": 1798278300,
-          "playing": 2144,
-          "before": 2557,
-          "after": 2316,
-          "pct": -9.4
-        },
-        {
-          "ts": 1798245900,
-          "playing": 2697,
-          "before": 4497,
-          "after": 3017,
-          "pct": -32.9
-        },
-        {
-          "ts": 1798234200,
-          "playing": 5201,
-          "before": 4303,
-          "after": 4497,
-          "pct": 4.5
-        },
-        {
-          "ts": 1798191000,
-          "playing": 1856,
-          "before": 2240,
-          "after": 2077,
-          "pct": -7.3
-        },
-        {
-          "ts": 1798165800,
-          "playing": 2159,
-          "before": 2281,
-          "after": 2182,
-          "pct": -4.4
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2126743082,
@@ -361,7 +185,9 @@
       "updated": "2026-12-18T23:50:58.407Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 111958650,
-  "checked_at": "2026-12-28T09:32:09Z",
+  "checked_at": "2026-12-28T20:58:53Z",
   "chart_entry": {
     "universe_id": 111958650,
     "name": "[❄️] Arsenal",
-    "playing": 3015,
+    "playing": 5471,
     "root_place_id": 286090429,
     "creator": "",
     "visits": null,
@@ -14,176 +14,7 @@
     "rank": 64
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 111958650,
-      "placeId": 286090429,
-      "name": "[❄️] Arsenal",
-      "creator": {
-        "id": 2613928,
-        "name": "ROLVe",
-        "type": "Group",
-        "verified": true
-      },
-      "genre": "Shooter",
-      "icon": "https://tr.rbxcdn.com/180DAY-804afb6ec60e88ba3567bfaf6a20e37d/150/150/Image/Png/noFilter",
-      "maxPlayers": 16,
-      "created": "2015-08-18T06:19:03.177Z",
-      "updated": "2026-12-24T11:00:03.608Z",
-      "playing": 2976,
-      "visits": 6357471372,
-      "favorites": 11543626,
-      "likes": 5139985,
-      "dislikes": 667812,
-      "likeRatio": 88.5,
-      "peak": 8634,
-      "peakAt": 1797542100,
-      "trackedSince": 1795931636,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 4157,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        4029,
-        4030,
-        3941,
-        4300,
-        4379,
-        4588,
-        4658,
-        4767,
-        4915,
-        4923,
-        4729,
-        4601,
-        4175,
-        4489,
-        4521,
-        4412,
-        4226,
-        3597,
-        3350,
-        2997,
-        2778,
-        2780,
-        2784,
-        2782,
-        3455,
-        3739,
-        4655,
-        4832,
-        4768,
-        5688,
-        5038,
-        2878,
-        3587,
-        4473,
-        4708,
-        4842,
-        4663,
-        5325,
-        5358,
-        2944,
-        2879,
-        3419,
-        3886,
-        4497,
-        5085,
-        4917,
-        4600,
-        3210
-      ],
-      "url": "https://www.roblox.com/games/286090429",
-      "change1h": -7.3,
-      "change24h": -0.7,
-      "updates": [
-        {
-          "ts": 1797463800,
-          "playing": 4118,
-          "before": 4189,
-          "after": 4676,
-          "pct": 11.6
-        },
-        {
-          "ts": 1797450300,
-          "playing": 4275,
-          "before": 4056,
-          "after": 4264,
-          "pct": 5.1
-        },
-        {
-          "ts": 1797426000,
-          "playing": 3584,
-          "before": 3074,
-          "after": 3873,
-          "pct": 26
-        },
-        {
-          "ts": 1797381900,
-          "playing": 5383,
-          "before": 4041,
-          "after": 5771,
-          "pct": 42.8
-        },
-        {
-          "ts": 1797065100,
-          "playing": 2984,
-          "before": 3387,
-          "after": 3005,
-          "pct": -11.3
-        },
-        {
-          "ts": 1796440500,
-          "playing": 5150,
-          "before": 4558,
-          "after": 4619,
-          "pct": 1.3
-        },
-        {
-          "ts": 1796414400,
-          "playing": 3614,
-          "before": 3408,
-          "after": 3829,
-          "pct": 12.4
-        },
-        {
-          "ts": 1796262300,
-          "playing": 3356,
-          "before": 3018,
-          "after": 3347,
-          "pct": 10.9
-        },
-        {
-          "ts": 1796159700,
-          "playing": 2554,
-          "before": 2625,
-          "after": 2716,
-          "pct": 3.5
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2060536418,
@@ -543,7 +374,9 @@
       "updated": "2026-08-04T23:34:01.978Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

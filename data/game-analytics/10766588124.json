@@ -1,127 +1,70 @@
 {
   "schema_version": 1,
   "universe_id": 10766588124,
-  "checked_at": "2026-12-28T09:33:49Z",
+  "checked_at": "2026-12-28T21:00:13Z",
   "chart_entry": {
     "universe_id": 10766588124,
     "name": "🎄 Siege A Kingdom ❄️",
-    "playing": 10671,
+    "playing": 11710,
     "root_place_id": 106246892239234,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-b2e865f62993d7539bf02a18941871f8/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 74
+    "rank_change": 6,
+    "rank": 68
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10766588124,
-      "placeId": 106246892239234,
-      "name": "🎄 Siege A Kingdom ❄️",
+  "secondary": null,
+  "passes": [
+    {
+      "id": 2134467099,
+      "productId": 3754603054,
+      "name": "Banner Maker",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
+      "priceDiscountDetails": [],
+      "isOwned": false,
       "creator": {
-        "id": 699831406,
+        "creatorType": "User",
+        "creatorId": 699831406,
         "name": "art_neta",
-        "type": "User",
-        "verified": false
+        "deprecatedId": 699831406
       },
-      "genre": "Action",
-      "icon": "https://tr.rbxcdn.com/180DAY-b2e865f62993d7539bf02a18941871f8/150/150/Image/Png/noFilter",
-      "maxPlayers": 6,
-      "created": "2026-09-15T19:15:14.602Z",
-      "updated": "2026-12-22T19:52:58.768Z",
-      "playing": 10762,
-      "visits": 8314642,
-      "favorites": 28786,
-      "likes": 9252,
-      "dislikes": 1306,
-      "likeRatio": 87.6,
-      "peak": 15472,
-      "peakAt": 1798301700,
-      "trackedSince": 1797974538,
-      "estRevenue": {
-        "monthlyUsd": 27726,
-        "lowUsd": 16635,
-        "highUsd": 44361,
-        "monthlyRobux": 7296264,
-        "avgPlaying": 11528,
-        "basis": "Top Earning chart",
-        "earningRank": 425,
-        "tiers": {
-          "low": {
-            "usd": 16635,
-            "robux": 4377758
-          },
-          "typical": {
-            "usd": 27726,
-            "robux": 7296264
-          },
-          "high": {
-            "usd": 44361,
-            "robux": 11674022
-          }
-        }
-      },
-      "spark": [
-        12410,
-        12998,
-        13303,
-        13492,
-        13717,
-        13979,
-        14314,
-        14609,
-        14935,
-        14821,
-        14933,
-        14967,
-        15005,
-        15278,
-        14988,
-        14599,
-        14121,
-        13890,
-        13713,
-        13375,
-        13317,
-        12836,
-        12120,
-        11614,
-        11090,
-        10488,
-        10107,
-        9905,
-        9454,
-        8994,
-        8819,
-        8857,
-        8673,
-        8511,
-        8352,
-        8361,
-        8373,
-        8343,
-        8419,
-        8637,
-        8658,
-        8801,
-        9038,
-        9247,
-        9508,
-        9851,
-        10184,
-        10691
-      ],
-      "url": "https://www.roblox.com/games/106246892239234",
-      "change1h": 9.2,
-      "change24h": -10.6,
-      "updates": []
+      "displayName": "Banner Maker",
+      "displayDescription": "Design your own banner with every symbol, pattern, colour and border, and choose the colour of your army and kingdom. One payment, for good. Looks only. Two kingdoms in a server never share a colour, so yours can differ there if it is taken.",
+      "displayIconImageAssetId": 134005416772365,
+      "created": "2026-12-28T20:10:24.264Z",
+      "updated": "2026-12-28T20:10:24.264Z"
     }
-  },
-  "passes": [],
-  "errors": [],
+  ],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
-    "gamePasses": [],
-    "nextPageToken": null
+    "gamePasses": [
+      {
+        "id": 2134467099,
+        "productId": 3754603054,
+        "name": "Banner Maker",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 699831406,
+          "name": "art_neta",
+          "deprecatedId": 699831406
+        },
+        "displayName": "Banner Maker",
+        "displayDescription": "Design your own banner with every symbol, pattern, colour and border, and choose the colour of your army and kingdom. One payment, for good. Looks only. Two kingdoms in a server never share a colour, so yours can differ there if it is taken.",
+        "displayIconImageAssetId": 134005416772365,
+        "created": "2026-12-28T20:10:24.264Z",
+        "updated": "2026-12-28T20:10:24.264Z"
+      }
+    ],
+    "nextPageToken": ""
   }
 }

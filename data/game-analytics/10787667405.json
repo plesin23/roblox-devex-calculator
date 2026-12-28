@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 10787667405,
-  "checked_at": "2026-12-28T09:31:54Z",
+  "checked_at": "2026-12-28T20:58:40Z",
   "chart_entry": {
     "universe_id": 10787667405,
     "name": "Giftsplosion",
-    "playing": 6136,
+    "playing": 3748,
     "root_place_id": 132335197074703,
     "creator": "",
     "visits": null,
@@ -14,171 +14,11 @@
     "rank": 37
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10787667405,
-      "placeId": 132335197074703,
-      "name": "Giftsplosion",
-      "creator": {
-        "id": 4111519,
-        "name": "Roblox Presents",
-        "type": "Group",
-        "verified": true
-      },
-      "genre": "Entertainment",
-      "icon": "https://tr.rbxcdn.com/180DAY-a5bffb6d89bbd35ad32e51769e2d40e2/150/150/Image/Png/noFilter",
-      "maxPlayers": 30,
-      "created": "2026-12-14T21:07:46.163Z",
-      "updated": "2026-12-26T21:31:25.874Z",
-      "playing": 6077,
-      "visits": 68545485,
-      "favorites": 97564,
-      "likes": 51411,
-      "dislikes": 14041,
-      "likeRatio": 78.5,
-      "peak": 217143,
-      "peakAt": 1797915600,
-      "trackedSince": 1797531300,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 7019,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        13836,
-        9547,
-        12148,
-        9063,
-        12885,
-        8908,
-        12828,
-        8998,
-        12567,
-        8551,
-        10418,
-        7971,
-        10019,
-        7554,
-        11520,
-        7533,
-        15186,
-        7059,
-        9941,
-        5496,
-        7096,
-        4716,
-        6074,
-        4252,
-        5982,
-        4454,
-        6513,
-        5195,
-        7616,
-        5350,
-        5572,
-        5628,
-        5673,
-        5584,
-        5327,
-        5244,
-        5179,
-        5170,
-        4965,
-        4817,
-        4789,
-        4493,
-        4582,
-        4663,
-        6328,
-        6320,
-        5818,
-        6077
-      ],
-      "url": "https://www.roblox.com/games/132335197074703",
-      "change1h": -3.8,
-      "change24h": -38.6,
-      "updates": [
-        {
-          "ts": 1798321500,
-          "playing": 4490,
-          "before": 4561,
-          "after": 9175,
-          "pct": 101.2
-        },
-        {
-          "ts": 1797918300,
-          "playing": 31262,
-          "before": 43665,
-          "after": 24822,
-          "pct": -43.2
-        },
-        {
-          "ts": 1797905700,
-          "playing": 9671,
-          "before": 7862,
-          "after": 42044,
-          "pct": 434.7
-        },
-        {
-          "ts": 1797731100,
-          "playing": 8678,
-          "before": 8034,
-          "after": 8820,
-          "pct": 9.8
-        },
-        {
-          "ts": 1797667200,
-          "playing": 13468,
-          "before": 11975,
-          "after": 13427,
-          "pct": 12.1
-        },
-        {
-          "ts": 1797618600,
-          "playing": 15631,
-          "before": 33368,
-          "after": 12561,
-          "pct": -62.4
-        },
-        {
-          "ts": 1797551100,
-          "playing": 34185,
-          "before": 34294,
-          "after": 33933,
-          "pct": -1.1
-        },
-        {
-          "ts": 1797533100,
-          "playing": 61218,
-          "before": 75218,
-          "after": 41058,
-          "pct": -45.4
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [],
     "nextPageToken": null

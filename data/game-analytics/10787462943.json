@@ -1,175 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10787462943,
-  "checked_at": "2026-12-28T09:33:17Z",
+  "checked_at": "2026-12-28T20:59:52Z",
   "chart_entry": {
     "universe_id": 10787462943,
     "name": "Realistic Ragdoll City",
-    "playing": 5363,
+    "playing": 5823,
     "root_place_id": 97979319402732,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-aea6951cc3cbc617106f77359c02b38d/150/150/Image/Png/noFilter",
-    "rank_change": 1,
+    "rank_change": 0,
     "rank": 50
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10787462943,
-      "placeId": 97979319402732,
-      "name": "Realistic Ragdoll City",
-      "creator": {
-        "id": 743451289,
-        "name": "Ragdoll Havoc",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-aea6951cc3cbc617106f77359c02b38d/150/150/Image/Png/noFilter",
-      "maxPlayers": 1,
-      "created": "2026-12-14T08:01:32.597Z",
-      "updated": "2026-12-26T11:45:08.925Z",
-      "playing": 5508,
-      "visits": 3957304,
-      "favorites": 144104,
-      "likes": 2038,
-      "dislikes": 722,
-      "likeRatio": 73.8,
-      "peak": 10224,
-      "peakAt": 1798035300,
-      "trackedSince": 1797882300,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 5934,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        7293,
-        7365,
-        7356,
-        7702,
-        7972,
-        8122,
-        8150,
-        8057,
-        7732,
-        7572,
-        7097,
-        7166,
-        7160,
-        7321,
-        7263,
-        7240,
-        7186,
-        7488,
-        7264,
-        7072,
-        6779,
-        6428,
-        6068,
-        5827,
-        5423,
-        5376,
-        5155,
-        4975,
-        4396,
-        4243,
-        4250,
-        4288,
-        4490,
-        4470,
-        4537,
-        4233,
-        4314,
-        4216,
-        4188,
-        4107,
-        4238,
-        4175,
-        4245,
-        4305,
-        4486,
-        4743,
-        5121,
-        5460
-      ],
-      "url": "https://www.roblox.com/games/97979319402732",
-      "change1h": 16.1,
-      "change24h": -22.6,
-      "updates": [
-        {
-          "ts": 1798285500,
-          "playing": 7391,
-          "before": 6675,
-          "after": 7857,
-          "pct": 17.7
-        },
-        {
-          "ts": 1798273800,
-          "playing": 6109,
-          "before": 5402,
-          "after": 6675,
-          "pct": 23.6
-        },
-        {
-          "ts": 1798262100,
-          "playing": 4989,
-          "before": 4868,
-          "after": 5402,
-          "pct": 11
-        },
-        {
-          "ts": 1798189200,
-          "playing": 5226,
-          "before": 4632,
-          "after": 6070,
-          "pct": 31
-        },
-        {
-          "ts": 1798177500,
-          "playing": 4273,
-          "before": 3802,
-          "after": 4632,
-          "pct": 21.8
-        },
-        {
-          "ts": 1797939900,
-          "playing": 2972,
-          "before": 2549,
-          "after": 3002,
-          "pct": 17.8
-        },
-        {
-          "ts": 1797885000,
-          "playing": 2696,
-          "before": 2413,
-          "after": 2114,
-          "pct": -12.4
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2122002969,
@@ -676,7 +521,9 @@
       "updated": "2026-12-14T08:06:36.492Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

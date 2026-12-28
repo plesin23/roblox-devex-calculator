@@ -1,196 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10779887351,
-  "checked_at": "2026-12-28T09:33:12Z",
+  "checked_at": "2026-12-28T20:59:41Z",
   "chart_entry": {
     "universe_id": 10779887351,
     "name": "[1-4 PLAYER] Do Not Swerve!",
-    "playing": 2091,
+    "playing": 3919,
     "root_place_id": 135369384333679,
     "creator": "",
     "visits": null,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-1b86be28ef4d57d7784df5d3e4835887/150/150/Image/Png/noFilter",
-    "rank_change": -3,
-    "rank": 47
+    "icon_url": "https://tr.rbxcdn.com/180DAY-1adb6aca46dc6ad69261f04411290374/150/150/Image/Png/noFilter",
+    "rank_change": 5,
+    "rank": 42
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10779887351,
-      "placeId": 135369384333679,
-      "name": "[1-4 PLAYER] Do Not Swerve!",
-      "creator": {
-        "id": 295243602,
-        "name": "Flatline Lab",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-1b86be28ef4d57d7784df5d3e4835887/150/150/Image/Png/noFilter",
-      "maxPlayers": 12,
-      "created": "2026-11-29T22:16:53.472Z",
-      "updated": "2026-12-28T01:05:58.755Z",
-      "playing": 2063,
-      "visits": 6627740,
-      "favorites": 108319,
-      "likes": 1836,
-      "dislikes": 887,
-      "likeRatio": 67.4,
-      "peak": 7206,
-      "peakAt": 1798415100,
-      "trackedSince": 1797186600,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 4591,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        2632,
-        2622,
-        2556,
-        2662,
-        2980,
-        3144,
-        3575,
-        4026,
-        4194,
-        4465,
-        4536,
-        4715,
-        4902,
-        4840,
-        4876,
-        4722,
-        4672,
-        4841,
-        5198,
-        5508,
-        5638,
-        5867,
-        6293,
-        6141,
-        6324,
-        5984,
-        6407,
-        6790,
-        6164,
-        4152,
-        4117,
-        3979,
-        4537,
-        4912,
-        5224,
-        5474,
-        5670,
-        5684,
-        5657,
-        5263,
-        4844,
-        4537,
-        4246,
-        3285,
-        2676,
-        2602,
-        2354,
-        2124
-      ],
-      "url": "https://www.roblox.com/games/135369384333679",
-      "change1h": -20.7,
-      "change24h": -25.4,
-      "updates": [
-        {
-          "ts": 1798420500,
-          "playing": 4061,
-          "before": 5812,
-          "after": 4959,
-          "pct": -14.7
-        },
-        {
-          "ts": 1798407900,
-          "playing": 6353,
-          "before": 5637,
-          "after": 6001,
-          "pct": 6.5
-        },
-        {
-          "ts": 1798384500,
-          "playing": 4648,
-          "before": 3965,
-          "after": 4808,
-          "pct": 21.3
-        },
-        {
-          "ts": 1798145100,
-          "playing": 2414,
-          "before": 2307,
-          "after": 2276,
-          "pct": -1.3
-        },
-        {
-          "ts": 1798032600,
-          "playing": 2940,
-          "before": 1988,
-          "after": 3353,
-          "pct": 68.7
-        },
-        {
-          "ts": 1797954300,
-          "playing": 2121,
-          "before": 1928,
-          "after": 2461,
-          "pct": 27.6
-        },
-        {
-          "ts": 1797896700,
-          "playing": 3107,
-          "before": 3260,
-          "after": 2373,
-          "pct": -27.2
-        },
-        {
-          "ts": 1797869700,
-          "playing": 2509,
-          "before": 2352,
-          "after": 3042,
-          "pct": 29.3
-        },
-        {
-          "ts": 1797797700,
-          "playing": 2724,
-          "before": 2402,
-          "after": 2821,
-          "pct": 17.5
-        },
-        {
-          "ts": 1797687000,
-          "playing": 765,
-          "before": 393,
-          "after": 1159,
-          "pct": 194.9
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2123811304,
@@ -634,7 +458,9 @@
       "updated": "2026-12-16T18:04:16.446Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

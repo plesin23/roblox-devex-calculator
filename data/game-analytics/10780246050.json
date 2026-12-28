@@ -1,196 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10780246050,
-  "checked_at": "2026-12-28T09:32:50Z",
+  "checked_at": "2026-12-28T20:59:24Z",
   "chart_entry": {
     "universe_id": 10780246050,
     "name": "[🗨] Word Battle!",
-    "playing": 6105,
+    "playing": 14072,
     "root_place_id": 83949585701274,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-de2185b604e58fa417fce956fd15398b/150/150/Image/Png/noFilter",
-    "rank_change": 2,
-    "rank": 30
+    "rank_change": 3,
+    "rank": 27
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10780246050,
-      "placeId": 83949585701274,
-      "name": "[🗨] Word Battle!",
-      "creator": {
-        "id": 143194810,
-        "name": "Manipulation Time",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Puzzle",
-      "icon": "https://tr.rbxcdn.com/180DAY-de2185b604e58fa417fce956fd15398b/150/150/Image/Png/noFilter",
-      "maxPlayers": 30,
-      "created": "2026-12-01T18:44:52.096Z",
-      "updated": "2026-12-27T16:02:38.131Z",
-      "playing": 5981,
-      "visits": 10630357,
-      "favorites": 19625,
-      "likes": 6181,
-      "dislikes": 1174,
-      "likeRatio": 84,
-      "peak": 15324,
-      "peakAt": 1798402500,
-      "trackedSince": 1797368400,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 11119,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        6333,
-        6434,
-        6629,
-        6873,
-        7182,
-        7802,
-        8173,
-        8575,
-        9350,
-        9970,
-        10279,
-        10737,
-        11502,
-        11927,
-        12233,
-        12754,
-        13173,
-        12541,
-        13946,
-        14683,
-        15299,
-        15038,
-        14786,
-        14401,
-        14075,
-        13108,
-        12394,
-        11578,
-        11834,
-        12369,
-        12587,
-        12689,
-        12837,
-        13124,
-        13132,
-        13267,
-        13175,
-        12938,
-        12418,
-        11864,
-        11253,
-        10266,
-        9134,
-        7872,
-        7207,
-        6812,
-        6225,
-        6098
-      ],
-      "url": "https://www.roblox.com/games/83949585701274",
-      "change1h": -12.2,
-      "change24h": -7.3,
-      "updates": [
-        {
-          "ts": 1798388100,
-          "playing": 11812,
-          "before": 10122,
-          "after": 13027,
-          "pct": 28.7
-        },
-        {
-          "ts": 1798257600,
-          "playing": 10992,
-          "before": 10792,
-          "after": 9330,
-          "pct": -13.5
-        },
-        {
-          "ts": 1798218900,
-          "playing": 10406,
-          "before": 8819,
-          "after": 11923,
-          "pct": 35.2
-        },
-        {
-          "ts": 1798189200,
-          "playing": 4596,
-          "before": 5288,
-          "after": 4986,
-          "pct": -5.7
-        },
-        {
-          "ts": 1798119000,
-          "playing": 8045,
-          "before": 6484,
-          "after": 9129,
-          "pct": 40.8
-        },
-        {
-          "ts": 1798053300,
-          "playing": 12893,
-          "before": 11576,
-          "after": 13122,
-          "pct": 13.4
-        },
-        {
-          "ts": 1797966900,
-          "playing": 11042,
-          "before": 9740,
-          "after": 12003,
-          "pct": 23.2
-        },
-        {
-          "ts": 1797951600,
-          "playing": 7776,
-          "before": 6318,
-          "after": 8850,
-          "pct": 40.1
-        },
-        {
-          "ts": 1797844500,
-          "playing": 3860,
-          "before": 5024,
-          "after": 4049,
-          "pct": -19.4
-        },
-        {
-          "ts": 1797806700,
-          "playing": 7544,
-          "before": 9148,
-          "after": 7733,
-          "pct": -15.5
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2125620436,
@@ -382,7 +206,9 @@
       "updated": "2026-12-15T03:38:01.18Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {
