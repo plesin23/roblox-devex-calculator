@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "universe_id": 10771959469,
-  "checked_at": "2026-12-24T23:57:27Z",
+  "checked_at": "2026-12-28T01:40:25Z",
   "chart_entry": {
     "universe_id": 10771959469,
-    "name": "CALAMITY [CLOSED ACCESS] ",
-    "playing": 19588,
+    "name": "CALAMITY [RELEASE] ",
+    "playing": 118617,
     "root_place_id": 113191753203169,
-    "creator": "",
-    "visits": null,
+    "creator": "Sushi Deluxe Studios",
+    "visits": 7826866,
     "icon_url": "https://tr.rbxcdn.com/180DAY-cb6e45cf4e47a8803460b1c48e3fb38b/150/150/Image/Png/noFilter",
-    "rank_change": 1,
-    "rank": 30
+    "rank_change": null,
+    "rank": 16
   },
   "robloxGame": null,
   "secondary": {
     "game": {
       "universeId": 10771959469,
       "placeId": 113191753203169,
-      "name": "CALAMITY [CLOSED ACCESS] ",
+      "name": "CALAMITY [RELEASE] ",
       "creator": {
         "id": 819859458,
         "name": "Sushi Deluxe Studios",
@@ -29,45 +29,42 @@
       "icon": "https://tr.rbxcdn.com/180DAY-cb6e45cf4e47a8803460b1c48e3fb38b/150/150/Image/Png/noFilter",
       "maxPlayers": 15,
       "created": "2026-10-19T18:37:19.488Z",
-      "updated": "2026-12-24T19:13:46.25Z",
-      "playing": 19548,
-      "visits": 7471073,
-      "favorites": 51696,
-      "likes": 30576,
-      "dislikes": 3499,
-      "likeRatio": 89.7,
-      "peak": 34942,
-      "peakAt": 1797995700,
+      "updated": "2026-12-28T01:02:03.806Z",
+      "playing": 118617,
+      "visits": 7834008,
+      "favorites": 54450,
+      "likes": 32711,
+      "dislikes": 3591,
+      "likeRatio": 90.1,
+      "peak": 118617,
+      "peakAt": 1798422025,
       "trackedSince": 1797525900,
       "estRevenue": {
-        "monthlyUsd": 2081058,
-        "lowUsd": 1248635,
-        "highUsd": 3329692,
-        "monthlyRobux": 547646716,
-        "avgPlaying": 20540,
-        "basis": "Top Earning chart",
-        "earningRank": 8,
+        "monthlyUsd": 24126,
+        "lowUsd": 9651,
+        "highUsd": 60316,
+        "monthlyRobux": 6349050,
+        "avgPlaying": 118617,
+        "basis": "now",
         "tiers": {
           "low": {
-            "usd": 1248635,
-            "robux": 328588029
+            "usd": 9651,
+            "robux": 2539620,
+            "robuxPerPlayerHour": 1.3
           },
           "typical": {
-            "usd": 2081058,
-            "robux": 547646716
+            "usd": 24126,
+            "robux": 6349050,
+            "robuxPerPlayerHour": 3.3
           },
           "high": {
-            "usd": 3329692,
-            "robux": 876234745
+            "usd": 60316,
+            "robux": 15872626,
+            "robuxPerPlayerHour": 8.3
           }
         }
       },
       "spark": [
-        30865,
-        30589,
-        31355,
-        30891,
-        30164,
         29863,
         29553,
         29153,
@@ -110,12 +107,31 @@
         22800,
         21805,
         20950,
-        19905
+        19905,
+        18843,
+        17723,
+        48,
+        6,
+        112205
       ],
       "url": "https://www.roblox.com/games/113191753203169",
-      "change1h": -8,
-      "change24h": -36.8,
+      "change1h": null,
+      "change24h": null,
       "updates": [
+        {
+          "ts": 1798420500,
+          "playing": 93658,
+          "before": null,
+          "after": null,
+          "pct": null
+        },
+        {
+          "ts": 1798384500,
+          "playing": 6,
+          "before": null,
+          "after": null,
+          "pct": null
+        },
         {
           "ts": 1798139700,
           "playing": 24114,
@@ -171,20 +187,6 @@
           "before": 22401,
           "after": 15430,
           "pct": -31.1
-        },
-        {
-          "ts": 1797709500,
-          "playing": 22368,
-          "before": 19224,
-          "after": 23744,
-          "pct": 23.5
-        },
-        {
-          "ts": 1797651900,
-          "playing": 17104,
-          "before": 17241,
-          "after": 15355,
-          "pct": -10.9
         }
       ]
     }
@@ -231,6 +233,27 @@
       "displayIconImageAssetId": 133448903949274,
       "created": "2026-12-17T00:48:36.211Z",
       "updated": "2026-12-17T00:48:36.211Z"
+    },
+    {
+      "id": 2133665145,
+      "productId": 3753094155,
+      "name": "Emotes",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 819859458,
+        "name": "Sushi Deluxe Studios",
+        "deprecatedId": 9712994525
+      },
+      "displayName": "Emotes",
+      "displayDescription": "Unlocks the emote wheel: every dance, pose and sit, with their music. Works on every slot of your account.",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-12-26T21:11:56.13Z",
+      "updated": "2026-12-26T21:11:56.13Z"
     },
     {
       "id": 2130770337,
@@ -298,6 +321,27 @@
         "displayIconImageAssetId": 133448903949274,
         "created": "2026-12-17T00:48:36.211Z",
         "updated": "2026-12-17T00:48:36.211Z"
+      },
+      {
+        "id": 2133665145,
+        "productId": 3753094155,
+        "name": "Emotes",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 819859458,
+          "name": "Sushi Deluxe Studios",
+          "deprecatedId": 9712994525
+        },
+        "displayName": "Emotes",
+        "displayDescription": "Unlocks the emote wheel: every dance, pose and sit, with their music. Works on every slot of your account.",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-12-26T21:11:56.13Z",
+        "updated": "2026-12-26T21:11:56.13Z"
       },
       {
         "id": 2130770337,
