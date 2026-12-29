@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10782037284,
-  "checked_at": "2026-12-28T21:00:49Z",
+  "checked_at": "2026-12-29T03:52:44Z",
   "chart_entry": {
     "universe_id": 10782037284,
     "name": "Ragdoll Hood",
-    "playing": 2954,
+    "playing": 2460,
     "root_place_id": 103703599915814,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-94d7fa9a2d4525820928e65b0fb7d42e/150/150/Image/Png/noFilter",
-    "rank_change": 4,
-    "rank": 93
+    "rank_change": -5,
+    "rank": 98
   },
   "robloxGame": null,
   "secondary": null,
@@ -80,27 +80,6 @@
       "updated": "2026-12-11T20:52:45.53Z"
     },
     {
-      "id": 2114941825,
-      "productId": 3742053245,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 795454802,
-        "name": "Bonkers Bash",
-        "deprecatedId": 11858617772
-      },
-      "displayName": "VIP",
-      "displayDescription": "Gold VIP tag over your head and in chat, 20% more cash from every robbery, and a one-time $95,000 paid into your bank.",
-      "displayIconImageAssetId": 119575575915454,
-      "created": "2026-12-09T15:28:55.538Z",
-      "updated": "2026-12-11T20:51:57.967Z"
-    },
-    {
       "id": 2113591648,
       "productId": 3742053303,
       "name": "2x Cash",
@@ -120,6 +99,27 @@
       "displayIconImageAssetId": 118634241700288,
       "created": "2026-12-09T15:29:12.198Z",
       "updated": "2026-12-11T20:52:10.877Z"
+    },
+    {
+      "id": 2114941825,
+      "productId": 3742053245,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 795454802,
+        "name": "Bonkers Bash",
+        "deprecatedId": 11858617772
+      },
+      "displayName": "VIP",
+      "displayDescription": "Gold VIP tag over your head and in chat, 20% more cash from every robbery, and a one-time $95,000 paid into your bank.",
+      "displayIconImageAssetId": 119575575915454,
+      "created": "2026-12-09T15:28:55.538Z",
+      "updated": "2026-12-11T20:51:57.967Z"
     },
     {
       "id": 2132677209,
@@ -248,12 +248,12 @@
       "updated": "2026-12-23T01:10:01.716Z"
     },
     {
-      "id": 2132539143,
-      "productId": 3750281736,
-      "name": "Bank Interest",
+      "id": 2128789545,
+      "productId": 3750281756,
+      "name": "Good Lawyer",
       "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
+      "price": 79,
+      "userBasePriceInRobux": 79,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -262,11 +262,11 @@
         "name": "Bonkers Bash",
         "deprecatedId": 11858617772
       },
-      "displayName": "Bank Interest",
-      "displayDescription": "Your in-game bank balance grows by 0.5% every 10 minutes you play, up to 10,000 in-game cash each time.",
-      "displayIconImageAssetId": 114887457151318,
-      "created": "2026-12-22T23:57:46.242Z",
-      "updated": "2026-12-23T01:09:57.145Z"
+      "displayName": "Good Lawyer",
+      "displayDescription": "When you're arrested you spend half the time in the cell, and your items unlock twice as fast.",
+      "displayIconImageAssetId": 85720903801597,
+      "created": "2026-12-22T23:57:48.926Z",
+      "updated": "2026-12-23T01:09:58.645Z"
     },
     {
       "id": 2114465700,
@@ -290,12 +290,12 @@
       "updated": "2026-12-09T16:40:40.912Z"
     },
     {
-      "id": 2128789545,
-      "productId": 3750281756,
-      "name": "Good Lawyer",
+      "id": 2132539143,
+      "productId": 3750281736,
+      "name": "Bank Interest",
       "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
+      "price": 99,
+      "userBasePriceInRobux": 99,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -304,32 +304,11 @@
         "name": "Bonkers Bash",
         "deprecatedId": 11858617772
       },
-      "displayName": "Good Lawyer",
-      "displayDescription": "When you're arrested you spend half the time in the cell, and your items unlock twice as fast.",
-      "displayIconImageAssetId": 85720903801597,
-      "created": "2026-12-22T23:57:48.926Z",
-      "updated": "2026-12-23T01:09:58.645Z"
-    },
-    {
-      "id": 2130721610,
-      "productId": 3750281819,
-      "name": "Tough Rides",
-      "isForSale": true,
-      "price": 89,
-      "userBasePriceInRobux": 89,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 795454802,
-        "name": "Bonkers Bash",
-        "deprecatedId": 11858617772
-      },
-      "displayName": "Tough Rides",
-      "displayDescription": "Every ride you call takes 40% less damage.",
-      "displayIconImageAssetId": 89212384201891,
-      "created": "2026-12-22T23:57:56.58Z",
-      "updated": "2026-12-23T01:10:03.097Z"
+      "displayName": "Bank Interest",
+      "displayDescription": "Your in-game bank balance grows by 0.5% every 10 minutes you play, up to 10,000 in-game cash each time.",
+      "displayIconImageAssetId": 114887457151318,
+      "created": "2026-12-22T23:57:46.242Z",
+      "updated": "2026-12-23T01:09:57.145Z"
     },
     {
       "id": 2114489578,
@@ -351,6 +330,27 @@
       "displayIconImageAssetId": 90357197211357,
       "created": "2026-12-09T15:29:14.333Z",
       "updated": "2026-12-11T20:52:20.732Z"
+    },
+    {
+      "id": 2130721610,
+      "productId": 3750281819,
+      "name": "Tough Rides",
+      "isForSale": true,
+      "price": 89,
+      "userBasePriceInRobux": 89,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 795454802,
+        "name": "Bonkers Bash",
+        "deprecatedId": 11858617772
+      },
+      "displayName": "Tough Rides",
+      "displayDescription": "Every ride you call takes 40% less damage.",
+      "displayIconImageAssetId": 89212384201891,
+      "created": "2026-12-22T23:57:56.58Z",
+      "updated": "2026-12-23T01:10:03.097Z"
     },
     {
       "id": 2132238591,
@@ -414,6 +414,111 @@
       "displayIconImageAssetId": 118612448850991,
       "created": "2026-12-22T23:57:41.05Z",
       "updated": "2026-12-23T01:09:54.071Z"
+    },
+    {
+      "id": 2134734902,
+      "productId": 3754836239,
+      "name": "Hood Arsenal",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 795454802,
+        "name": "Bonkers Bash",
+        "deprecatedId": 11858617772
+      },
+      "displayName": "Hood Arsenal",
+      "displayDescription": "Four items for good: ARP, MINI CHOPPER, SWITCH 9 and SHORTY PUMP. Any you already own pay you their cash price instead.",
+      "displayIconImageAssetId": 128100704095025,
+      "created": "2026-12-29T01:44:28.549Z",
+      "updated": "2026-12-29T03:40:01.486Z"
+    },
+    {
+      "id": 2134315900,
+      "productId": 3754836194,
+      "name": "Street Tuned",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 795454802,
+        "name": "Bonkers Bash",
+        "deprecatedId": 11858617772
+      },
+      "displayName": "Street Tuned",
+      "displayDescription": "Every ride you call goes 15% faster and pulls off 30% harder.",
+      "displayIconImageAssetId": 87396039345468,
+      "created": "2026-12-29T01:44:23.99Z",
+      "updated": "2026-12-29T03:40:43.102Z"
+    },
+    {
+      "id": 2134317841,
+      "productId": 3754836160,
+      "name": "Cash Magnet",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 795454802,
+        "name": "Bonkers Bash",
+        "deprecatedId": 11858617772
+      },
+      "displayName": "Cash Magnet",
+      "displayDescription": "Cash on the ground near you flies straight into your pocket. No tapping.",
+      "displayIconImageAssetId": 84085786869170,
+      "created": "2026-12-29T01:44:19.79Z",
+      "updated": "2026-12-29T03:40:47.031Z"
+    },
+    {
+      "id": 2134267997,
+      "productId": 3754836108,
+      "name": "Extended Mags",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 795454802,
+        "name": "Bonkers Bash",
+        "deprecatedId": 11858617772
+      },
+      "displayName": "Extended Mags",
+      "displayDescription": "Every gun with a mag holds 30% more rounds. Works on every gun you own now and later.",
+      "displayIconImageAssetId": 108097758734337,
+      "created": "2026-12-29T01:44:15.923Z",
+      "updated": "2026-12-29T03:40:34.512Z"
+    },
+    {
+      "id": 2134240230,
+      "productId": 3754835777,
+      "name": "Deep Pockets",
+      "isForSale": true,
+      "price": 129,
+      "userBasePriceInRobux": 129,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 795454802,
+        "name": "Bonkers Bash",
+        "deprecatedId": 11858617772
+      },
+      "displayName": "Deep Pockets",
+      "displayDescription": "Carry more of every throwable, and they come back twice as fast. Yours for good.",
+      "displayIconImageAssetId": 70872317922507,
+      "created": "2026-12-29T01:43:46.174Z",
+      "updated": "2026-12-29T03:40:38.861Z"
     },
     {
       "id": 2133782261,
@@ -506,27 +611,6 @@
         "updated": "2026-12-11T20:52:45.53Z"
       },
       {
-        "id": 2114941825,
-        "productId": 3742053245,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 795454802,
-          "name": "Bonkers Bash",
-          "deprecatedId": 11858617772
-        },
-        "displayName": "VIP",
-        "displayDescription": "Gold VIP tag over your head and in chat, 20% more cash from every robbery, and a one-time $95,000 paid into your bank.",
-        "displayIconImageAssetId": 119575575915454,
-        "created": "2026-12-09T15:28:55.538Z",
-        "updated": "2026-12-11T20:51:57.967Z"
-      },
-      {
         "id": 2113591648,
         "productId": 3742053303,
         "name": "2x Cash",
@@ -546,6 +630,27 @@
         "displayIconImageAssetId": 118634241700288,
         "created": "2026-12-09T15:29:12.198Z",
         "updated": "2026-12-11T20:52:10.877Z"
+      },
+      {
+        "id": 2114941825,
+        "productId": 3742053245,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 795454802,
+          "name": "Bonkers Bash",
+          "deprecatedId": 11858617772
+        },
+        "displayName": "VIP",
+        "displayDescription": "Gold VIP tag over your head and in chat, 20% more cash from every robbery, and a one-time $95,000 paid into your bank.",
+        "displayIconImageAssetId": 119575575915454,
+        "created": "2026-12-09T15:28:55.538Z",
+        "updated": "2026-12-11T20:51:57.967Z"
       },
       {
         "id": 2132677209,
@@ -674,12 +779,12 @@
         "updated": "2026-12-23T01:10:01.716Z"
       },
       {
-        "id": 2132539143,
-        "productId": 3750281736,
-        "name": "Bank Interest",
+        "id": 2128789545,
+        "productId": 3750281756,
+        "name": "Good Lawyer",
         "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
+        "price": 79,
+        "userBasePriceInRobux": 79,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -688,11 +793,11 @@
           "name": "Bonkers Bash",
           "deprecatedId": 11858617772
         },
-        "displayName": "Bank Interest",
-        "displayDescription": "Your in-game bank balance grows by 0.5% every 10 minutes you play, up to 10,000 in-game cash each time.",
-        "displayIconImageAssetId": 114887457151318,
-        "created": "2026-12-22T23:57:46.242Z",
-        "updated": "2026-12-23T01:09:57.145Z"
+        "displayName": "Good Lawyer",
+        "displayDescription": "When you're arrested you spend half the time in the cell, and your items unlock twice as fast.",
+        "displayIconImageAssetId": 85720903801597,
+        "created": "2026-12-22T23:57:48.926Z",
+        "updated": "2026-12-23T01:09:58.645Z"
       },
       {
         "id": 2114465700,
@@ -716,12 +821,12 @@
         "updated": "2026-12-09T16:40:40.912Z"
       },
       {
-        "id": 2128789545,
-        "productId": 3750281756,
-        "name": "Good Lawyer",
+        "id": 2132539143,
+        "productId": 3750281736,
+        "name": "Bank Interest",
         "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
+        "price": 99,
+        "userBasePriceInRobux": 99,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -730,32 +835,11 @@
           "name": "Bonkers Bash",
           "deprecatedId": 11858617772
         },
-        "displayName": "Good Lawyer",
-        "displayDescription": "When you're arrested you spend half the time in the cell, and your items unlock twice as fast.",
-        "displayIconImageAssetId": 85720903801597,
-        "created": "2026-12-22T23:57:48.926Z",
-        "updated": "2026-12-23T01:09:58.645Z"
-      },
-      {
-        "id": 2130721610,
-        "productId": 3750281819,
-        "name": "Tough Rides",
-        "isForSale": true,
-        "price": 89,
-        "userBasePriceInRobux": 89,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 795454802,
-          "name": "Bonkers Bash",
-          "deprecatedId": 11858617772
-        },
-        "displayName": "Tough Rides",
-        "displayDescription": "Every ride you call takes 40% less damage.",
-        "displayIconImageAssetId": 89212384201891,
-        "created": "2026-12-22T23:57:56.58Z",
-        "updated": "2026-12-23T01:10:03.097Z"
+        "displayName": "Bank Interest",
+        "displayDescription": "Your in-game bank balance grows by 0.5% every 10 minutes you play, up to 10,000 in-game cash each time.",
+        "displayIconImageAssetId": 114887457151318,
+        "created": "2026-12-22T23:57:46.242Z",
+        "updated": "2026-12-23T01:09:57.145Z"
       },
       {
         "id": 2114489578,
@@ -777,6 +861,27 @@
         "displayIconImageAssetId": 90357197211357,
         "created": "2026-12-09T15:29:14.333Z",
         "updated": "2026-12-11T20:52:20.732Z"
+      },
+      {
+        "id": 2130721610,
+        "productId": 3750281819,
+        "name": "Tough Rides",
+        "isForSale": true,
+        "price": 89,
+        "userBasePriceInRobux": 89,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 795454802,
+          "name": "Bonkers Bash",
+          "deprecatedId": 11858617772
+        },
+        "displayName": "Tough Rides",
+        "displayDescription": "Every ride you call takes 40% less damage.",
+        "displayIconImageAssetId": 89212384201891,
+        "created": "2026-12-22T23:57:56.58Z",
+        "updated": "2026-12-23T01:10:03.097Z"
       },
       {
         "id": 2132238591,
@@ -840,6 +945,111 @@
         "displayIconImageAssetId": 118612448850991,
         "created": "2026-12-22T23:57:41.05Z",
         "updated": "2026-12-23T01:09:54.071Z"
+      },
+      {
+        "id": 2134734902,
+        "productId": 3754836239,
+        "name": "Hood Arsenal",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 795454802,
+          "name": "Bonkers Bash",
+          "deprecatedId": 11858617772
+        },
+        "displayName": "Hood Arsenal",
+        "displayDescription": "Four items for good: ARP, MINI CHOPPER, SWITCH 9 and SHORTY PUMP. Any you already own pay you their cash price instead.",
+        "displayIconImageAssetId": 128100704095025,
+        "created": "2026-12-29T01:44:28.549Z",
+        "updated": "2026-12-29T03:40:01.486Z"
+      },
+      {
+        "id": 2134315900,
+        "productId": 3754836194,
+        "name": "Street Tuned",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 795454802,
+          "name": "Bonkers Bash",
+          "deprecatedId": 11858617772
+        },
+        "displayName": "Street Tuned",
+        "displayDescription": "Every ride you call goes 15% faster and pulls off 30% harder.",
+        "displayIconImageAssetId": 87396039345468,
+        "created": "2026-12-29T01:44:23.99Z",
+        "updated": "2026-12-29T03:40:43.102Z"
+      },
+      {
+        "id": 2134317841,
+        "productId": 3754836160,
+        "name": "Cash Magnet",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 795454802,
+          "name": "Bonkers Bash",
+          "deprecatedId": 11858617772
+        },
+        "displayName": "Cash Magnet",
+        "displayDescription": "Cash on the ground near you flies straight into your pocket. No tapping.",
+        "displayIconImageAssetId": 84085786869170,
+        "created": "2026-12-29T01:44:19.79Z",
+        "updated": "2026-12-29T03:40:47.031Z"
+      },
+      {
+        "id": 2134267997,
+        "productId": 3754836108,
+        "name": "Extended Mags",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 795454802,
+          "name": "Bonkers Bash",
+          "deprecatedId": 11858617772
+        },
+        "displayName": "Extended Mags",
+        "displayDescription": "Every gun with a mag holds 30% more rounds. Works on every gun you own now and later.",
+        "displayIconImageAssetId": 108097758734337,
+        "created": "2026-12-29T01:44:15.923Z",
+        "updated": "2026-12-29T03:40:34.512Z"
+      },
+      {
+        "id": 2134240230,
+        "productId": 3754835777,
+        "name": "Deep Pockets",
+        "isForSale": true,
+        "price": 129,
+        "userBasePriceInRobux": 129,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 795454802,
+          "name": "Bonkers Bash",
+          "deprecatedId": 11858617772
+        },
+        "displayName": "Deep Pockets",
+        "displayDescription": "Carry more of every throwable, and they come back twice as fast. Yours for good.",
+        "displayIconImageAssetId": 70872317922507,
+        "created": "2026-12-29T01:43:46.174Z",
+        "updated": "2026-12-29T03:40:38.861Z"
       },
       {
         "id": 2133782261,

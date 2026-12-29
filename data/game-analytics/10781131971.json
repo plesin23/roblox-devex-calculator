@@ -1,168 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10781131971,
-  "checked_at": "2026-12-28T09:30:44Z",
+  "checked_at": "2026-12-29T03:50:02Z",
   "chart_entry": {
     "universe_id": 10781131971,
     "name": "+1 Animal Rampage",
-    "playing": 26381,
+    "playing": 22241,
     "root_place_id": 91379343125946,
     "creator": "/toast.",
-    "visits": 8517013,
+    "visits": 10168220,
     "icon_url": "https://tr.rbxcdn.com/180DAY-91fda4ccfbc4cb23f856d37e30de7af8/150/150/Image/Png/noFilter",
-    "rank_change": 4,
-    "rank": 55
+    "rank_change": null,
+    "rank": 87
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10781131971,
-      "placeId": 91379343125946,
-      "name": "+1 Animal Rampage",
-      "creator": {
-        "id": 3517793,
-        "name": "/toast.",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Simulation",
-      "icon": "https://tr.rbxcdn.com/180DAY-91fda4ccfbc4cb23f856d37e30de7af8/150/150/Image/Png/noFilter",
-      "maxPlayers": 5,
-      "created": "2026-12-04T19:05:14.566Z",
-      "updated": "2026-12-25T20:49:31.384Z",
-      "playing": 26508,
-      "visits": 8518160,
-      "favorites": 11066,
-      "likes": 1246,
-      "dislikes": 385,
-      "likeRatio": 76.4,
-      "peak": 28795,
-      "peakAt": 1798377497,
-      "trackedSince": 1798039277,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 22621,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        24465,
-        25275,
-        26077,
-        26951,
-        27917,
-        28649,
-        28591,
-        28470,
-        27960,
-        26993,
-        25548,
-        24669,
-        23630,
-        23364,
-        23111,
-        22714,
-        22366,
-        22046,
-        20976,
-        20002,
-        18856,
-        18003,
-        17232,
-        16342,
-        15761,
-        16383,
-        17956,
-        18743,
-        16723,
-        17304,
-        18790,
-        20383,
-        21646,
-        22435,
-        23246,
-        23341,
-        23491,
-        23148,
-        22892,
-        23063,
-        22681,
-        22518,
-        22619,
-        22772,
-        23694,
-        24387,
-        25519,
-        26508
-      ],
-      "url": "https://www.roblox.com/games/91379343125946",
-      "change1h": 8.7,
-      "change24h": 13,
-      "updates": [
-        {
-          "ts": 1798227900,
-          "playing": 10721,
-          "before": null,
-          "after": 11339,
-          "pct": null
-        },
-        {
-          "ts": 1798196400,
-          "playing": 16694,
-          "before": 14489,
-          "after": 18204,
-          "pct": 25.6
-        },
-        {
-          "ts": 1798184700,
-          "playing": 13249,
-          "before": null,
-          "after": 14489,
-          "pct": null
-        },
-        {
-          "ts": 1798150500,
-          "playing": 9131,
-          "before": null,
-          "after": 9487,
-          "pct": null
-        },
-        {
-          "ts": 1798117200,
-          "playing": 19064,
-          "before": null,
-          "after": 17325,
-          "pct": null
-        },
-        {
-          "ts": 1798088400,
-          "playing": 10680,
-          "before": null,
-          "after": 10301,
-          "pct": null
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2129644734,
@@ -291,7 +143,9 @@
       "updated": "2026-12-23T19:47:46.693Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

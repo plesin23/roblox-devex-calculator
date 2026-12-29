@@ -1,196 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 9294074907,
-  "checked_at": "2026-12-28T09:30:59Z",
+  "checked_at": "2026-12-29T03:49:56Z",
   "chart_entry": {
     "universe_id": 9294074907,
     "name": "[FPS] One Tap",
-    "playing": 21761,
+    "playing": 22582,
     "root_place_id": 90568084448279,
     "creator": "Stringless Banjo",
-    "visits": 791444304,
+    "visits": 794172397,
     "icon_url": "https://tr.rbxcdn.com/180DAY-00155b28dc7219013f3365f5def385ef/150/150/Image/Png/noFilter",
-    "rank_change": 9,
-    "rank": 65
+    "rank_change": null,
+    "rank": 83
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 9294074907,
-      "placeId": 90568084448279,
-      "name": "[FPS] One Tap",
-      "creator": {
-        "id": 1047647644,
-        "name": "Stringless Banjo",
-        "type": "Group",
-        "verified": false
-      },
-      "genre": "Shooter",
-      "icon": "https://tr.rbxcdn.com/180DAY-00155b28dc7219013f3365f5def385ef/150/150/Image/Png/noFilter",
-      "maxPlayers": 8,
-      "created": "2025-12-04T00:44:19.27Z",
-      "updated": "2026-12-27T23:30:35.258Z",
-      "playing": 21834,
-      "visits": 791447686,
-      "favorites": 885242,
-      "likes": 269513,
-      "dislikes": 36626,
-      "likeRatio": 88,
-      "peak": 31331,
-      "peakAt": 1798376400,
-      "trackedSince": 1795177980,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 23367,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        24996,
-        25640,
-        26017,
-        27096,
-        28706,
-        29748,
-        31331,
-        31281,
-        31226,
-        30820,
-        30718,
-        29984,
-        29473,
-        28767,
-        28406,
-        27149,
-        26744,
-        25303,
-        24070,
-        22888,
-        21476,
-        20094,
-        18577,
-        17352,
-        16607,
-        16154,
-        16135,
-        16962,
-        18802,
-        19760,
-        21296,
-        21794,
-        22486,
-        22729,
-        22320,
-        21580,
-        21378,
-        20665,
-        19943,
-        19630,
-        18962,
-        19023,
-        18986,
-        19401,
-        19630,
-        20013,
-        20336,
-        21834
-      ],
-      "url": "https://www.roblox.com/games/90568084448279",
-      "change1h": 9.1,
-      "change24h": -9.6,
-      "updates": [
-        {
-          "ts": 1798410600,
-          "playing": 16154,
-          "before": 19386,
-          "after": 18648,
-          "pct": -3.8
-        },
-        {
-          "ts": 1797468300,
-          "playing": 14072,
-          "before": 11628,
-          "after": 15138,
-          "pct": 30.2
-        },
-        {
-          "ts": 1797389100,
-          "playing": 15551,
-          "before": 14375,
-          "after": 15320,
-          "pct": 6.6
-        },
-        {
-          "ts": 1796961600,
-          "playing": 14015,
-          "before": 14074,
-          "after": 13088,
-          "pct": -7
-        },
-        {
-          "ts": 1796765400,
-          "playing": 9779,
-          "before": 12153,
-          "after": 10391,
-          "pct": -14.5
-        },
-        {
-          "ts": 1796428800,
-          "playing": 13651,
-          "before": 11792,
-          "after": 15558,
-          "pct": 31.9
-        },
-        {
-          "ts": 1796414400,
-          "playing": 14015,
-          "before": 16594,
-          "after": 12011,
-          "pct": -27.6
-        },
-        {
-          "ts": 1796357700,
-          "playing": 10932,
-          "before": 10648,
-          "after": 10717,
-          "pct": 0.7
-        },
-        {
-          "ts": 1796338800,
-          "playing": 9884,
-          "before": 9812,
-          "after": 10508,
-          "pct": 7.1
-        },
-        {
-          "ts": 1796326200,
-          "playing": 12050,
-          "before": 13595,
-          "after": 9963,
-          "pct": -26.7
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 1647410905,
@@ -277,7 +101,9 @@
       "updated": "2026-08-10T06:16:53.031Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {

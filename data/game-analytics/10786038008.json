@@ -1,168 +1,20 @@
 {
   "schema_version": 1,
   "universe_id": 10786038008,
-  "checked_at": "2026-12-28T09:31:48Z",
+  "checked_at": "2026-12-29T03:49:45Z",
   "chart_entry": {
     "universe_id": 10786038008,
     "name": "Velo [Release]",
-    "playing": 15912,
+    "playing": 24532,
     "root_place_id": 140143617091915,
     "creator": "job_sybaufn",
-    "visits": 2571189,
+    "visits": 3412916,
     "icon_url": "https://tr.rbxcdn.com/180DAY-6f68c792d449567a23b0be271a372143/150/150/Image/Png/noFilter",
-    "rank_change": -18,
-    "rank": 99
+    "rank_change": null,
+    "rank": 75
   },
   "robloxGame": null,
-  "secondary": {
-    "game": {
-      "universeId": 10786038008,
-      "placeId": 140143617091915,
-      "name": "Velo [Release]",
-      "creator": {
-        "id": 8743650079,
-        "name": "job_sybaufn",
-        "type": "User",
-        "verified": false
-      },
-      "genre": "Sports & Racing",
-      "icon": "https://tr.rbxcdn.com/180DAY-6f68c792d449567a23b0be271a372143/150/150/Image/Png/noFilter",
-      "maxPlayers": 50,
-      "created": "2026-12-12T18:52:41.476Z",
-      "updated": "2026-12-28T09:08:33.616Z",
-      "playing": 15807,
-      "visits": 2572781,
-      "favorites": 6030,
-      "likes": 4198,
-      "dislikes": 163,
-      "likeRatio": 96.3,
-      "peak": 18608,
-      "peakAt": 1798437600,
-      "trackedSince": 1798179939,
-      "estRevenue": {
-        "monthlyUsd": 24018,
-        "lowUsd": 9607,
-        "highUsd": 60046,
-        "monthlyRobux": 6320596,
-        "avgPlaying": 11939,
-        "basis": "24h average",
-        "tiers": {
-          "low": {
-            "usd": 9607,
-            "robux": 2528238,
-            "robuxPerPlayerHour": 1.3
-          },
-          "typical": {
-            "usd": 24018,
-            "robux": 6320596,
-            "robuxPerPlayerHour": 3.3
-          },
-          "high": {
-            "usd": 60046,
-            "robux": 15801490,
-            "robuxPerPlayerHour": 8.3
-          }
-        }
-      },
-      "spark": [
-        15682,
-        17434,
-        15548,
-        16722,
-        17881,
-        18398,
-        17963,
-        17585,
-        16814,
-        15866,
-        14709,
-        13361,
-        11776,
-        10111,
-        8576,
-        7258,
-        5971,
-        4966,
-        4045,
-        3238,
-        2681,
-        2184,
-        1929,
-        1806,
-        1906,
-        2558,
-        3273,
-        4262,
-        5460,
-        7173,
-        8563,
-        10412,
-        11941,
-        13394,
-        14749,
-        15918,
-        16878,
-        17500,
-        17975,
-        17882,
-        18608,
-        18442,
-        18083,
-        17889,
-        17800,
-        16896,
-        16083,
-        15807
-      ],
-      "url": "https://www.roblox.com/games/140143617091915",
-      "change1h": -6.4,
-      "change24h": 6.2,
-      "updates": [
-        {
-          "ts": 1798449300,
-          "playing": 15919,
-          "before": 17636,
-          "after": null,
-          "pct": null
-        },
-        {
-          "ts": 1798403400,
-          "playing": 2184,
-          "before": 4464,
-          "after": 2523,
-          "pct": -43.5
-        },
-        {
-          "ts": 1798274700,
-          "playing": 8938,
-          "before": 9400,
-          "after": 9053,
-          "pct": -3.7
-        },
-        {
-          "ts": 1798227900,
-          "playing": 1281,
-          "before": null,
-          "after": 786,
-          "pct": null
-        },
-        {
-          "ts": 1798205400,
-          "playing": 7370,
-          "before": null,
-          "after": 5616,
-          "pct": null
-        },
-        {
-          "ts": 1798180200,
-          "playing": 4673,
-          "before": 4669,
-          "after": null,
-          "pct": null
-        }
-      ]
-    }
-  },
+  "secondary": null,
   "passes": [
     {
       "id": 2132522453,
@@ -333,7 +185,9 @@
       "updated": "2026-12-18T07:42:34.518Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    "DevStack: HTTP Error 530: <none>"
+  ],
   "passes_response": {
     "gamePasses": [
       {
