@@ -1,21 +1,42 @@
 {
   "schema_version": 1,
   "universe_id": 578392296,
-  "checked_at": "2026-12-30T02:00:56Z",
+  "checked_at": "2026-12-30T23:52:24Z",
   "chart_entry": {
     "universe_id": 578392296,
     "name": "ABA",
-    "playing": 33938,
+    "playing": 20366,
     "root_place_id": 1458767429,
-    "creator": "Dogs Studios: South",
-    "visits": 1427708996,
+    "creator": "",
+    "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-fd0331de2b162d81b8509e617ed2cfa9/150/150/Image/Png/noFilter",
-    "rank_change": 14,
-    "rank": 61
+    "rank_change": null,
+    "rank": 85
   },
   "robloxGame": null,
   "secondary": null,
   "passes": [
+    {
+      "id": 2134775764,
+      "productId": 3755502871,
+      "name": "My hero dlc",
+      "isForSale": true,
+      "price": 350,
+      "userBasePriceInRobux": 350,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3735330,
+        "name": "Dogs Studios: South",
+        "deprecatedId": 480113614
+      },
+      "displayName": "My hero dlc",
+      "displayDescription": "- Unlocks 2 characters",
+      "displayIconImageAssetId": 103808741781210,
+      "created": "2026-12-29T20:13:05.463Z",
+      "updated": "2026-12-29T20:17:21.074Z"
+    },
     {
       "id": 1875650265,
       "productId": 3608629859,
@@ -59,27 +80,6 @@
       "updated": "2026-11-28T20:57:13.319Z"
     },
     {
-      "id": 2039888502,
-      "productId": 3718827712,
-      "name": "Captain Random",
-      "isForSale": true,
-      "price": 500,
-      "userBasePriceInRobux": 500,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3735330,
-        "name": "Dogs Studios: South",
-        "deprecatedId": 480113614
-      },
-      "displayName": "Captain Random",
-      "displayDescription": "Every time you die with this character, it rolls a new character for you.\r\n",
-      "displayIconImageAssetId": 136556837074071,
-      "created": "2026-10-15T20:38:39.552Z",
-      "updated": "2026-11-28T20:56:48.811Z"
-    },
-    {
       "id": 5320039,
       "productId": 554970822,
       "name": "DLC Chars 1",
@@ -99,6 +99,27 @@
       "displayIconImageAssetId": 17809850251,
       "created": "2018-10-29T01:58:05.567Z",
       "updated": "2026-11-28T20:57:17.205Z"
+    },
+    {
+      "id": 2039888502,
+      "productId": 3718827712,
+      "name": "Captain Random",
+      "isForSale": true,
+      "price": 500,
+      "userBasePriceInRobux": 500,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3735330,
+        "name": "Dogs Studios: South",
+        "deprecatedId": 480113614
+      },
+      "displayName": "Captain Random",
+      "displayDescription": "Every time you die with this character, it rolls a new character for you.\r\n",
+      "displayIconImageAssetId": 136556837074071,
+      "created": "2026-10-15T20:38:39.552Z",
+      "updated": "2026-11-28T20:56:48.811Z"
     },
     {
       "id": 12529308,
@@ -374,27 +395,6 @@
       "updated": "2026-11-28T20:56:59.538Z"
     },
     {
-      "id": 2134775764,
-      "productId": 3755502871,
-      "name": "My hero dlc",
-      "isForSale": true,
-      "price": 350,
-      "userBasePriceInRobux": 350,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3735330,
-        "name": "Dogs Studios: South",
-        "deprecatedId": 480113614
-      },
-      "displayName": "My hero dlc",
-      "displayDescription": "- Unlocks 2 characters",
-      "displayIconImageAssetId": 103808741781210,
-      "created": "2026-12-29T20:13:05.463Z",
-      "updated": "2026-12-29T20:17:21.074Z"
-    },
-    {
       "id": 1876472260,
       "productId": 3607097928,
       "name": "UNLOCK EVERYONE",
@@ -443,6 +443,27 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2134775764,
+        "productId": 3755502871,
+        "name": "My hero dlc",
+        "isForSale": true,
+        "price": 350,
+        "userBasePriceInRobux": 350,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3735330,
+          "name": "Dogs Studios: South",
+          "deprecatedId": 480113614
+        },
+        "displayName": "My hero dlc",
+        "displayDescription": "- Unlocks 2 characters",
+        "displayIconImageAssetId": 103808741781210,
+        "created": "2026-12-29T20:13:05.463Z",
+        "updated": "2026-12-29T20:17:21.074Z"
+      },
+      {
         "id": 1875650265,
         "productId": 3608629859,
         "name": "JJK PASS",
@@ -485,27 +506,6 @@
         "updated": "2026-11-28T20:57:13.319Z"
       },
       {
-        "id": 2039888502,
-        "productId": 3718827712,
-        "name": "Captain Random",
-        "isForSale": true,
-        "price": 500,
-        "userBasePriceInRobux": 500,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3735330,
-          "name": "Dogs Studios: South",
-          "deprecatedId": 480113614
-        },
-        "displayName": "Captain Random",
-        "displayDescription": "Every time you die with this character, it rolls a new character for you.\r\n",
-        "displayIconImageAssetId": 136556837074071,
-        "created": "2026-10-15T20:38:39.552Z",
-        "updated": "2026-11-28T20:56:48.811Z"
-      },
-      {
         "id": 5320039,
         "productId": 554970822,
         "name": "DLC Chars 1",
@@ -525,6 +525,27 @@
         "displayIconImageAssetId": 17809850251,
         "created": "2018-10-29T01:58:05.567Z",
         "updated": "2026-11-28T20:57:17.205Z"
+      },
+      {
+        "id": 2039888502,
+        "productId": 3718827712,
+        "name": "Captain Random",
+        "isForSale": true,
+        "price": 500,
+        "userBasePriceInRobux": 500,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3735330,
+          "name": "Dogs Studios: South",
+          "deprecatedId": 480113614
+        },
+        "displayName": "Captain Random",
+        "displayDescription": "Every time you die with this character, it rolls a new character for you.\r\n",
+        "displayIconImageAssetId": 136556837074071,
+        "created": "2026-10-15T20:38:39.552Z",
+        "updated": "2026-11-28T20:56:48.811Z"
       },
       {
         "id": 12529308,
@@ -798,27 +819,6 @@
         "displayIconImageAssetId": 15733584629,
         "created": "2023-12-24T09:30:47.622Z",
         "updated": "2026-11-28T20:56:59.538Z"
-      },
-      {
-        "id": 2134775764,
-        "productId": 3755502871,
-        "name": "My hero dlc",
-        "isForSale": true,
-        "price": 350,
-        "userBasePriceInRobux": 350,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3735330,
-          "name": "Dogs Studios: South",
-          "deprecatedId": 480113614
-        },
-        "displayName": "My hero dlc",
-        "displayDescription": "- Unlocks 2 characters",
-        "displayIconImageAssetId": 103808741781210,
-        "created": "2026-12-29T20:13:05.463Z",
-        "updated": "2026-12-29T20:17:21.074Z"
       },
       {
         "id": 1876472260,
