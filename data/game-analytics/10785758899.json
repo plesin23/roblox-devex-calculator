@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10785758899,
-  "checked_at": "2026-12-30T02:03:52Z",
+  "checked_at": "2026-12-30T09:42:09Z",
   "chart_entry": {
     "universe_id": 10785758899,
     "name": "Dirt Fest [Sandbox]",
-    "playing": 14367,
+    "playing": 12127,
     "root_place_id": 92032458835785,
-    "creator": "",
-    "visits": null,
+    "creator": "Wonka4600",
+    "visits": 10913210,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0f87bf409e6dee760912e06bc3c47689/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 78
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10785758899,
+    "rootPlaceId": 92032458835785,
+    "name": "Dirt Fest [Sandbox]",
+    "description": "Open world Dirt Valley\nFind a machine and start moving dirt. \nBuild what you want add jumps and ramps.\nEnjoy the open world setup and have fun.\nNew gold to dig for!\nWeekly updates",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 10929240761,
+      "name": "Wonka4600",
+      "type": "User",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 12127,
+    "visits": 10913210,
+    "maxPlayers": 6,
+    "created": "2026-12-12T13:46:41.795Z",
+    "updated": "2026-12-30T06:42:17.154Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Sandbox",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 18665,
+    "canonicalUrlPath": "/games/92032458835785/Dirt-Fest",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": null,
   "passes": [
     {
@@ -269,48 +309,6 @@
       "updated": "2026-12-26T20:08:28.913Z"
     },
     {
-      "id": 2130032651,
-      "productId": 3747530738,
-      "name": "Wheel Loader",
-      "isForSale": true,
-      "price": 299,
-      "userBasePriceInRobux": 299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 10929240761,
-        "name": "Wonka4600",
-        "deprecatedId": 10929240761
-      },
-      "displayName": "Wheel Loader",
-      "displayDescription": "Unlock the Wheel Loader in every world you host.",
-      "displayIconImageAssetId": 140303155640162,
-      "created": "2026-12-18T11:17:52.554Z",
-      "updated": "2026-12-23T11:33:05.892Z"
-    },
-    {
-      "id": 2133156604,
-      "productId": 3751556896,
-      "name": "Heavy Wash Plant",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 10929240761,
-        "name": "Wonka4600",
-        "deprecatedId": 10929240761
-      },
-      "displayName": "Heavy Wash Plant",
-      "displayDescription": "Washes twice as fast and catches 88% of the gold.",
-      "displayIconImageAssetId": 94901688616192,
-      "created": "2026-12-24T21:02:02.49Z",
-      "updated": "2026-12-26T20:08:03.675Z"
-    },
-    {
       "id": 2120965931,
       "productId": 3746041032,
       "name": "Heavy Excavator",
@@ -332,12 +330,12 @@
       "updated": "2026-12-23T11:03:03.617Z"
     },
     {
-      "id": 2133112429,
-      "productId": 3751383240,
-      "name": "Mega Compactor",
+      "id": 2130032651,
+      "productId": 3747530738,
+      "name": "Wheel Loader",
       "isForSale": true,
-      "price": 1199,
-      "userBasePriceInRobux": 1199,
+      "price": 299,
+      "userBasePriceInRobux": 299,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -346,11 +344,32 @@
         "name": "Wonka4600",
         "deprecatedId": 10929240761
       },
-      "displayName": "Mega Compactor",
-      "displayDescription": "Mega compacting machine",
-      "displayIconImageAssetId": 87458367822547,
-      "created": "2026-12-24T15:37:44.493Z",
-      "updated": "2026-12-24T21:07:07.742Z"
+      "displayName": "Wheel Loader",
+      "displayDescription": "Unlock the Wheel Loader in every world you host.",
+      "displayIconImageAssetId": 140303155640162,
+      "created": "2026-12-18T11:17:52.554Z",
+      "updated": "2026-12-23T11:33:05.892Z"
+    },
+    {
+      "id": 2128716616,
+      "productId": 3749924431,
+      "name": "Giant Grader",
+      "isForSale": true,
+      "price": 1899,
+      "userBasePriceInRobux": 1899,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 10929240761,
+        "name": "Wonka4600",
+        "deprecatedId": 10929240761
+      },
+      "displayName": "Giant Grader",
+      "displayDescription": "A 40-wide blade. Builds a highway. Yours in every world.",
+      "displayIconImageAssetId": 107212618221300,
+      "created": "2026-12-22T11:15:51.244Z",
+      "updated": "2026-12-22T11:22:21.697Z"
     },
     {
       "id": 2133422275,
@@ -374,12 +393,12 @@
       "updated": "2026-12-24T15:45:28.147Z"
     },
     {
-      "id": 2129266689,
-      "productId": 3747530621,
-      "name": "Compact Loader",
+      "id": 2133156604,
+      "productId": 3751556896,
+      "name": "Heavy Wash Plant",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 699,
+      "userBasePriceInRobux": 699,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -388,32 +407,11 @@
         "name": "Wonka4600",
         "deprecatedId": 10929240761
       },
-      "displayName": "Compact Loader",
-      "displayDescription": "Unlock the Compact Loader in every world you host.",
-      "displayIconImageAssetId": 130002620694193,
-      "created": "2026-12-18T11:17:17.438Z",
-      "updated": "2026-12-23T11:33:11.887Z"
-    },
-    {
-      "id": 2121967497,
-      "productId": 3746041298,
-      "name": "Giant Excavator",
-      "isForSale": true,
-      "price": 1299,
-      "userBasePriceInRobux": 1299,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 10929240761,
-        "name": "Wonka4600",
-        "deprecatedId": 10929240761
-      },
-      "displayName": "Giant Excavator",
-      "displayDescription": "Fills a quarry truck in two swings. Dig ponds, pits and basements with ease. Yours in every world.",
-      "displayIconImageAssetId": 88414841755675,
-      "created": "2026-12-14T23:05:43.018Z",
-      "updated": "2026-12-23T11:02:43.076Z"
+      "displayName": "Heavy Wash Plant",
+      "displayDescription": "Washes twice as fast and catches 88% of the gold.",
+      "displayIconImageAssetId": 94901688616192,
+      "created": "2026-12-24T21:02:02.49Z",
+      "updated": "2026-12-26T20:08:03.675Z"
     },
     {
       "id": 2128806709,
@@ -437,12 +435,12 @@
       "updated": "2026-12-23T11:32:59.675Z"
     },
     {
-      "id": 2128716616,
-      "productId": 3749924431,
-      "name": "Giant Grader",
+      "id": 2133112429,
+      "productId": 3751383240,
+      "name": "Mega Compactor",
       "isForSale": true,
-      "price": 1899,
-      "userBasePriceInRobux": 1899,
+      "price": 1199,
+      "userBasePriceInRobux": 1199,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -451,11 +449,53 @@
         "name": "Wonka4600",
         "deprecatedId": 10929240761
       },
-      "displayName": "Giant Grader",
-      "displayDescription": "A 40-wide blade. Builds a highway. Yours in every world.",
-      "displayIconImageAssetId": 107212618221300,
-      "created": "2026-12-22T11:15:51.244Z",
-      "updated": "2026-12-22T11:22:21.697Z"
+      "displayName": "Mega Compactor",
+      "displayDescription": "Mega compacting machine",
+      "displayIconImageAssetId": 87458367822547,
+      "created": "2026-12-24T15:37:44.493Z",
+      "updated": "2026-12-24T21:07:07.742Z"
+    },
+    {
+      "id": 2121967497,
+      "productId": 3746041298,
+      "name": "Giant Excavator",
+      "isForSale": true,
+      "price": 1299,
+      "userBasePriceInRobux": 1299,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 10929240761,
+        "name": "Wonka4600",
+        "deprecatedId": 10929240761
+      },
+      "displayName": "Giant Excavator",
+      "displayDescription": "Fills a quarry truck in two swings. Dig ponds, pits and basements with ease. Yours in every world.",
+      "displayIconImageAssetId": 88414841755675,
+      "created": "2026-12-14T23:05:43.018Z",
+      "updated": "2026-12-23T11:02:43.076Z"
+    },
+    {
+      "id": 2129266689,
+      "productId": 3747530621,
+      "name": "Compact Loader",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 10929240761,
+        "name": "Wonka4600",
+        "deprecatedId": 10929240761
+      },
+      "displayName": "Compact Loader",
+      "displayDescription": "Unlock the Compact Loader in every world you host.",
+      "displayIconImageAssetId": 130002620694193,
+      "created": "2026-12-18T11:17:17.438Z",
+      "updated": "2026-12-23T11:33:11.887Z"
     },
     {
       "id": 2132843558,
@@ -500,6 +540,27 @@
       "updated": "2026-12-24T15:43:35.576Z"
     },
     {
+      "id": 2132220309,
+      "productId": 3749924125,
+      "name": "Heavy Grader",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 10929240761,
+        "name": "Wonka4600",
+        "deprecatedId": 10929240761
+      },
+      "displayName": "Heavy Grader",
+      "displayDescription": "A 26-wide blade grades a two-lane road in one pass. Yours in every world.",
+      "displayIconImageAssetId": 116329285564583,
+      "created": "2026-12-22T11:14:34.765Z",
+      "updated": "2026-12-22T11:22:41.479Z"
+    },
+    {
       "id": 2133144380,
       "productId": 3751382329,
       "name": "Soil Compactor",
@@ -519,6 +580,27 @@
       "displayIconImageAssetId": 93853143408998,
       "created": "2026-12-24T15:36:07.027Z",
       "updated": "2026-12-24T21:07:50.45Z"
+    },
+    {
+      "id": 2121877743,
+      "productId": 3746041828,
+      "name": "Heavy Quarry Truck",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 10929240761,
+        "name": "Wonka4600",
+        "deprecatedId": 10929240761
+      },
+      "displayName": "Heavy Quarry Truck",
+      "displayDescription": "Carries 150 loads per trip. Takes a big excavator to fill it. Yours in every world.",
+      "displayIconImageAssetId": 92379423248622,
+      "created": "2026-12-14T23:07:12.79Z",
+      "updated": "2026-12-26T20:07:51.762Z"
     },
     {
       "id": 2123524682,
@@ -563,12 +645,12 @@
       "updated": "2026-12-24T15:44:31.899Z"
     },
     {
-      "id": 2132220309,
-      "productId": 3749924125,
-      "name": "Heavy Grader",
+      "id": 2132744245,
+      "productId": 3751382757,
+      "name": "Heavy Compactor",
       "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
+      "price": 599,
+      "userBasePriceInRobux": 599,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -577,11 +659,11 @@
         "name": "Wonka4600",
         "deprecatedId": 10929240761
       },
-      "displayName": "Heavy Grader",
-      "displayDescription": "A 26-wide blade grades a two-lane road in one pass. Yours in every world.",
-      "displayIconImageAssetId": 116329285564583,
-      "created": "2026-12-22T11:14:34.765Z",
-      "updated": "2026-12-22T11:22:41.479Z"
+      "displayName": "Heavy Compactor",
+      "displayDescription": "Compacting machine heavy ",
+      "displayIconImageAssetId": 130977179788533,
+      "created": "2026-12-24T15:36:54.391Z",
+      "updated": "2026-12-24T21:07:14.565Z"
     },
     {
       "id": 2130296699,
@@ -603,48 +685,6 @@
       "displayIconImageAssetId": 113548818624535,
       "created": "2026-12-18T11:18:35.55Z",
       "updated": "2026-12-23T11:32:51.567Z"
-    },
-    {
-      "id": 2121877743,
-      "productId": 3746041828,
-      "name": "Heavy Quarry Truck",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 10929240761,
-        "name": "Wonka4600",
-        "deprecatedId": 10929240761
-      },
-      "displayName": "Heavy Quarry Truck",
-      "displayDescription": "Carries 150 loads per trip. Takes a big excavator to fill it. Yours in every world.",
-      "displayIconImageAssetId": 92379423248622,
-      "created": "2026-12-14T23:07:12.79Z",
-      "updated": "2026-12-26T20:07:51.762Z"
-    },
-    {
-      "id": 2132744245,
-      "productId": 3751382757,
-      "name": "Heavy Compactor",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 10929240761,
-        "name": "Wonka4600",
-        "deprecatedId": 10929240761
-      },
-      "displayName": "Heavy Compactor",
-      "displayDescription": "Compacting machine heavy ",
-      "displayIconImageAssetId": 130977179788533,
-      "created": "2026-12-24T15:36:54.391Z",
-      "updated": "2026-12-24T21:07:14.565Z"
     },
     {
       "id": 2130240933,
@@ -687,6 +727,48 @@
       "displayIconImageAssetId": 72932166752522,
       "created": "2026-12-24T15:42:11.984Z",
       "updated": "2026-12-24T21:06:22.72Z"
+    },
+    {
+      "id": 2134267344,
+      "productId": 3754264577,
+      "name": "Fuel Tanker",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 10929240761,
+        "name": "Wonka4600",
+        "deprecatedId": 10929240761
+      },
+      "displayName": "Fuel Tanker",
+      "displayDescription": "A big polished tanker that carries 1,000 gallons out to your machines. Park nearby and fuel everything within reach at once. Yours to keep in every world.",
+      "displayIconImageAssetId": 118940474676900,
+      "created": "2026-12-28T10:37:04.319Z",
+      "updated": "2026-12-29T14:07:14.945Z"
+    },
+    {
+      "id": 2134315035,
+      "productId": 3754264672,
+      "name": "Heavy Fuel Tanker",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "User",
+        "creatorId": 10929240761,
+        "name": "Wonka4600",
+        "deprecatedId": 10929240761
+      },
+      "displayName": "Heavy Fuel Tanker",
+      "displayDescription": "The biggest fuel truck in Dirt Fest. It carries 2,500 gallons, enough to fuel a whole fleet. Its hoses reach even further. Yours to keep in every world.",
+      "displayIconImageAssetId": 117747464364318,
+      "created": "2026-12-28T10:37:12.798Z",
+      "updated": "2026-12-29T14:07:07.065Z"
     },
     {
       "id": 2135018711,
@@ -792,48 +874,6 @@
       "displayIconImageAssetId": 136723573336109,
       "created": "2026-12-29T16:28:10.451Z",
       "updated": "2026-12-29T16:35:38.9Z"
-    },
-    {
-      "id": 2134315035,
-      "productId": 3754264672,
-      "name": "Heavy Fuel Tanker",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 10929240761,
-        "name": "Wonka4600",
-        "deprecatedId": 10929240761
-      },
-      "displayName": "Heavy Fuel Tanker",
-      "displayDescription": "The biggest fuel truck in Dirt Fest. It carries 2,500 gallons, enough to fuel a whole fleet. Its hoses reach even further. Yours to keep in every world.",
-      "displayIconImageAssetId": 117747464364318,
-      "created": "2026-12-28T10:37:12.798Z",
-      "updated": "2026-12-29T14:07:07.065Z"
-    },
-    {
-      "id": 2134267344,
-      "productId": 3754264577,
-      "name": "Fuel Tanker",
-      "isForSale": true,
-      "price": 599,
-      "userBasePriceInRobux": 599,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "User",
-        "creatorId": 10929240761,
-        "name": "Wonka4600",
-        "deprecatedId": 10929240761
-      },
-      "displayName": "Fuel Tanker",
-      "displayDescription": "A big polished tanker that carries 1,000 gallons out to your machines. Park nearby and fuel everything within reach at once. Yours to keep in every world.",
-      "displayIconImageAssetId": 118940474676900,
-      "created": "2026-12-28T10:37:04.319Z",
-      "updated": "2026-12-29T14:07:14.945Z"
     },
     {
       "id": 2129840626,
@@ -1136,48 +1176,6 @@
         "updated": "2026-12-26T20:08:28.913Z"
       },
       {
-        "id": 2130032651,
-        "productId": 3747530738,
-        "name": "Wheel Loader",
-        "isForSale": true,
-        "price": 299,
-        "userBasePriceInRobux": 299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 10929240761,
-          "name": "Wonka4600",
-          "deprecatedId": 10929240761
-        },
-        "displayName": "Wheel Loader",
-        "displayDescription": "Unlock the Wheel Loader in every world you host.",
-        "displayIconImageAssetId": 140303155640162,
-        "created": "2026-12-18T11:17:52.554Z",
-        "updated": "2026-12-23T11:33:05.892Z"
-      },
-      {
-        "id": 2133156604,
-        "productId": 3751556896,
-        "name": "Heavy Wash Plant",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 10929240761,
-          "name": "Wonka4600",
-          "deprecatedId": 10929240761
-        },
-        "displayName": "Heavy Wash Plant",
-        "displayDescription": "Washes twice as fast and catches 88% of the gold.",
-        "displayIconImageAssetId": 94901688616192,
-        "created": "2026-12-24T21:02:02.49Z",
-        "updated": "2026-12-26T20:08:03.675Z"
-      },
-      {
         "id": 2120965931,
         "productId": 3746041032,
         "name": "Heavy Excavator",
@@ -1199,12 +1197,12 @@
         "updated": "2026-12-23T11:03:03.617Z"
       },
       {
-        "id": 2133112429,
-        "productId": 3751383240,
-        "name": "Mega Compactor",
+        "id": 2130032651,
+        "productId": 3747530738,
+        "name": "Wheel Loader",
         "isForSale": true,
-        "price": 1199,
-        "userBasePriceInRobux": 1199,
+        "price": 299,
+        "userBasePriceInRobux": 299,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1213,11 +1211,32 @@
           "name": "Wonka4600",
           "deprecatedId": 10929240761
         },
-        "displayName": "Mega Compactor",
-        "displayDescription": "Mega compacting machine",
-        "displayIconImageAssetId": 87458367822547,
-        "created": "2026-12-24T15:37:44.493Z",
-        "updated": "2026-12-24T21:07:07.742Z"
+        "displayName": "Wheel Loader",
+        "displayDescription": "Unlock the Wheel Loader in every world you host.",
+        "displayIconImageAssetId": 140303155640162,
+        "created": "2026-12-18T11:17:52.554Z",
+        "updated": "2026-12-23T11:33:05.892Z"
+      },
+      {
+        "id": 2128716616,
+        "productId": 3749924431,
+        "name": "Giant Grader",
+        "isForSale": true,
+        "price": 1899,
+        "userBasePriceInRobux": 1899,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 10929240761,
+          "name": "Wonka4600",
+          "deprecatedId": 10929240761
+        },
+        "displayName": "Giant Grader",
+        "displayDescription": "A 40-wide blade. Builds a highway. Yours in every world.",
+        "displayIconImageAssetId": 107212618221300,
+        "created": "2026-12-22T11:15:51.244Z",
+        "updated": "2026-12-22T11:22:21.697Z"
       },
       {
         "id": 2133422275,
@@ -1241,12 +1260,12 @@
         "updated": "2026-12-24T15:45:28.147Z"
       },
       {
-        "id": 2129266689,
-        "productId": 3747530621,
-        "name": "Compact Loader",
+        "id": 2133156604,
+        "productId": 3751556896,
+        "name": "Heavy Wash Plant",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 699,
+        "userBasePriceInRobux": 699,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1255,32 +1274,11 @@
           "name": "Wonka4600",
           "deprecatedId": 10929240761
         },
-        "displayName": "Compact Loader",
-        "displayDescription": "Unlock the Compact Loader in every world you host.",
-        "displayIconImageAssetId": 130002620694193,
-        "created": "2026-12-18T11:17:17.438Z",
-        "updated": "2026-12-23T11:33:11.887Z"
-      },
-      {
-        "id": 2121967497,
-        "productId": 3746041298,
-        "name": "Giant Excavator",
-        "isForSale": true,
-        "price": 1299,
-        "userBasePriceInRobux": 1299,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 10929240761,
-          "name": "Wonka4600",
-          "deprecatedId": 10929240761
-        },
-        "displayName": "Giant Excavator",
-        "displayDescription": "Fills a quarry truck in two swings. Dig ponds, pits and basements with ease. Yours in every world.",
-        "displayIconImageAssetId": 88414841755675,
-        "created": "2026-12-14T23:05:43.018Z",
-        "updated": "2026-12-23T11:02:43.076Z"
+        "displayName": "Heavy Wash Plant",
+        "displayDescription": "Washes twice as fast and catches 88% of the gold.",
+        "displayIconImageAssetId": 94901688616192,
+        "created": "2026-12-24T21:02:02.49Z",
+        "updated": "2026-12-26T20:08:03.675Z"
       },
       {
         "id": 2128806709,
@@ -1304,12 +1302,12 @@
         "updated": "2026-12-23T11:32:59.675Z"
       },
       {
-        "id": 2128716616,
-        "productId": 3749924431,
-        "name": "Giant Grader",
+        "id": 2133112429,
+        "productId": 3751383240,
+        "name": "Mega Compactor",
         "isForSale": true,
-        "price": 1899,
-        "userBasePriceInRobux": 1899,
+        "price": 1199,
+        "userBasePriceInRobux": 1199,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1318,11 +1316,53 @@
           "name": "Wonka4600",
           "deprecatedId": 10929240761
         },
-        "displayName": "Giant Grader",
-        "displayDescription": "A 40-wide blade. Builds a highway. Yours in every world.",
-        "displayIconImageAssetId": 107212618221300,
-        "created": "2026-12-22T11:15:51.244Z",
-        "updated": "2026-12-22T11:22:21.697Z"
+        "displayName": "Mega Compactor",
+        "displayDescription": "Mega compacting machine",
+        "displayIconImageAssetId": 87458367822547,
+        "created": "2026-12-24T15:37:44.493Z",
+        "updated": "2026-12-24T21:07:07.742Z"
+      },
+      {
+        "id": 2121967497,
+        "productId": 3746041298,
+        "name": "Giant Excavator",
+        "isForSale": true,
+        "price": 1299,
+        "userBasePriceInRobux": 1299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 10929240761,
+          "name": "Wonka4600",
+          "deprecatedId": 10929240761
+        },
+        "displayName": "Giant Excavator",
+        "displayDescription": "Fills a quarry truck in two swings. Dig ponds, pits and basements with ease. Yours in every world.",
+        "displayIconImageAssetId": 88414841755675,
+        "created": "2026-12-14T23:05:43.018Z",
+        "updated": "2026-12-23T11:02:43.076Z"
+      },
+      {
+        "id": 2129266689,
+        "productId": 3747530621,
+        "name": "Compact Loader",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 10929240761,
+          "name": "Wonka4600",
+          "deprecatedId": 10929240761
+        },
+        "displayName": "Compact Loader",
+        "displayDescription": "Unlock the Compact Loader in every world you host.",
+        "displayIconImageAssetId": 130002620694193,
+        "created": "2026-12-18T11:17:17.438Z",
+        "updated": "2026-12-23T11:33:11.887Z"
       },
       {
         "id": 2132843558,
@@ -1367,6 +1407,27 @@
         "updated": "2026-12-24T15:43:35.576Z"
       },
       {
+        "id": 2132220309,
+        "productId": 3749924125,
+        "name": "Heavy Grader",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 10929240761,
+          "name": "Wonka4600",
+          "deprecatedId": 10929240761
+        },
+        "displayName": "Heavy Grader",
+        "displayDescription": "A 26-wide blade grades a two-lane road in one pass. Yours in every world.",
+        "displayIconImageAssetId": 116329285564583,
+        "created": "2026-12-22T11:14:34.765Z",
+        "updated": "2026-12-22T11:22:41.479Z"
+      },
+      {
         "id": 2133144380,
         "productId": 3751382329,
         "name": "Soil Compactor",
@@ -1386,6 +1447,27 @@
         "displayIconImageAssetId": 93853143408998,
         "created": "2026-12-24T15:36:07.027Z",
         "updated": "2026-12-24T21:07:50.45Z"
+      },
+      {
+        "id": 2121877743,
+        "productId": 3746041828,
+        "name": "Heavy Quarry Truck",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 10929240761,
+          "name": "Wonka4600",
+          "deprecatedId": 10929240761
+        },
+        "displayName": "Heavy Quarry Truck",
+        "displayDescription": "Carries 150 loads per trip. Takes a big excavator to fill it. Yours in every world.",
+        "displayIconImageAssetId": 92379423248622,
+        "created": "2026-12-14T23:07:12.79Z",
+        "updated": "2026-12-26T20:07:51.762Z"
       },
       {
         "id": 2123524682,
@@ -1430,12 +1512,12 @@
         "updated": "2026-12-24T15:44:31.899Z"
       },
       {
-        "id": 2132220309,
-        "productId": 3749924125,
-        "name": "Heavy Grader",
+        "id": 2132744245,
+        "productId": 3751382757,
+        "name": "Heavy Compactor",
         "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
+        "price": 599,
+        "userBasePriceInRobux": 599,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -1444,11 +1526,11 @@
           "name": "Wonka4600",
           "deprecatedId": 10929240761
         },
-        "displayName": "Heavy Grader",
-        "displayDescription": "A 26-wide blade grades a two-lane road in one pass. Yours in every world.",
-        "displayIconImageAssetId": 116329285564583,
-        "created": "2026-12-22T11:14:34.765Z",
-        "updated": "2026-12-22T11:22:41.479Z"
+        "displayName": "Heavy Compactor",
+        "displayDescription": "Compacting machine heavy ",
+        "displayIconImageAssetId": 130977179788533,
+        "created": "2026-12-24T15:36:54.391Z",
+        "updated": "2026-12-24T21:07:14.565Z"
       },
       {
         "id": 2130296699,
@@ -1470,48 +1552,6 @@
         "displayIconImageAssetId": 113548818624535,
         "created": "2026-12-18T11:18:35.55Z",
         "updated": "2026-12-23T11:32:51.567Z"
-      },
-      {
-        "id": 2121877743,
-        "productId": 3746041828,
-        "name": "Heavy Quarry Truck",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 10929240761,
-          "name": "Wonka4600",
-          "deprecatedId": 10929240761
-        },
-        "displayName": "Heavy Quarry Truck",
-        "displayDescription": "Carries 150 loads per trip. Takes a big excavator to fill it. Yours in every world.",
-        "displayIconImageAssetId": 92379423248622,
-        "created": "2026-12-14T23:07:12.79Z",
-        "updated": "2026-12-26T20:07:51.762Z"
-      },
-      {
-        "id": 2132744245,
-        "productId": 3751382757,
-        "name": "Heavy Compactor",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 10929240761,
-          "name": "Wonka4600",
-          "deprecatedId": 10929240761
-        },
-        "displayName": "Heavy Compactor",
-        "displayDescription": "Compacting machine heavy ",
-        "displayIconImageAssetId": 130977179788533,
-        "created": "2026-12-24T15:36:54.391Z",
-        "updated": "2026-12-24T21:07:14.565Z"
       },
       {
         "id": 2130240933,
@@ -1554,6 +1594,48 @@
         "displayIconImageAssetId": 72932166752522,
         "created": "2026-12-24T15:42:11.984Z",
         "updated": "2026-12-24T21:06:22.72Z"
+      },
+      {
+        "id": 2134267344,
+        "productId": 3754264577,
+        "name": "Fuel Tanker",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 10929240761,
+          "name": "Wonka4600",
+          "deprecatedId": 10929240761
+        },
+        "displayName": "Fuel Tanker",
+        "displayDescription": "A big polished tanker that carries 1,000 gallons out to your machines. Park nearby and fuel everything within reach at once. Yours to keep in every world.",
+        "displayIconImageAssetId": 118940474676900,
+        "created": "2026-12-28T10:37:04.319Z",
+        "updated": "2026-12-29T14:07:14.945Z"
+      },
+      {
+        "id": 2134315035,
+        "productId": 3754264672,
+        "name": "Heavy Fuel Tanker",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "User",
+          "creatorId": 10929240761,
+          "name": "Wonka4600",
+          "deprecatedId": 10929240761
+        },
+        "displayName": "Heavy Fuel Tanker",
+        "displayDescription": "The biggest fuel truck in Dirt Fest. It carries 2,500 gallons, enough to fuel a whole fleet. Its hoses reach even further. Yours to keep in every world.",
+        "displayIconImageAssetId": 117747464364318,
+        "created": "2026-12-28T10:37:12.798Z",
+        "updated": "2026-12-29T14:07:07.065Z"
       },
       {
         "id": 2135018711,
@@ -1659,48 +1741,6 @@
         "displayIconImageAssetId": 136723573336109,
         "created": "2026-12-29T16:28:10.451Z",
         "updated": "2026-12-29T16:35:38.9Z"
-      },
-      {
-        "id": 2134315035,
-        "productId": 3754264672,
-        "name": "Heavy Fuel Tanker",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 10929240761,
-          "name": "Wonka4600",
-          "deprecatedId": 10929240761
-        },
-        "displayName": "Heavy Fuel Tanker",
-        "displayDescription": "The biggest fuel truck in Dirt Fest. It carries 2,500 gallons, enough to fuel a whole fleet. Its hoses reach even further. Yours to keep in every world.",
-        "displayIconImageAssetId": 117747464364318,
-        "created": "2026-12-28T10:37:12.798Z",
-        "updated": "2026-12-29T14:07:07.065Z"
-      },
-      {
-        "id": 2134267344,
-        "productId": 3754264577,
-        "name": "Fuel Tanker",
-        "isForSale": true,
-        "price": 599,
-        "userBasePriceInRobux": 599,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "User",
-          "creatorId": 10929240761,
-          "name": "Wonka4600",
-          "deprecatedId": 10929240761
-        },
-        "displayName": "Fuel Tanker",
-        "displayDescription": "A big polished tanker that carries 1,000 gallons out to your machines. Park nearby and fuel everything within reach at once. Yours to keep in every world.",
-        "displayIconImageAssetId": 118940474676900,
-        "created": "2026-12-28T10:37:04.319Z",
-        "updated": "2026-12-29T14:07:14.945Z"
       },
       {
         "id": 2129840626,

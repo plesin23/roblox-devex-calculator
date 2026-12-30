@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10779549999,
-  "checked_at": "2026-12-29T20:56:00Z",
+  "checked_at": "2026-12-30T09:40:07Z",
   "chart_entry": {
     "universe_id": 10779549999,
     "name": "Voxel Building Sandbox 🔨",
-    "playing": 24141,
+    "playing": 18263,
     "root_place_id": 79136950459012,
     "creator": "Build Interactive",
-    "visits": 19106596,
+    "visits": 19968877,
     "icon_url": "https://tr.rbxcdn.com/180DAY-7bcea19fb503339ddb52d5678ffc08a1/150/150/Image/Png/noFilter",
-    "rank_change": -30,
-    "rank": 93
+    "rank_change": null,
+    "rank": 95
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10779549999,
+    "rootPlaceId": 79136950459012,
+    "name": "Voxel Building Sandbox 🔨",
+    "description": "🧱 Welcome to Voxel Building Sandbox 🔨\n\nGrab a plot, pick your blocks and build ANYTHING you can imagine! 🏰\nCreate with friends... or prank them with Troll TNT! 😈\n\n✨ FEATURES:\n🧱 500+ blocks to build & break\n🛋️ Furnish your home with beds, couches, lamps & more\n🐴 Raise animals and ride your own horse\n💥 Blow things up with TNT and the Rocket Launcher\n🏠 Place ready-made houses in one click\n🕊️ Fly around and build high in the sky\n🎁 Claim free rewards every day\n❤️ Like other players' plots and show off your own!\n💾 Your builds save automatically\n\n🔥 New blocks & features added often!\n👍 Like & ⭐ Favorite so you don't miss updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 735633383,
+      "name": "Build Interactive",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 18263,
+    "visits": 19969421,
+    "maxPlayers": 7,
+    "created": "2026-11-28T13:13:11.321Z",
+    "updated": "2026-12-27T23:21:07.613Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Sandbox",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 1794807,
+    "canonicalUrlPath": "/games/79136950459012/Voxel-Building-Sandbox",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": null,
   "passes": [
     {
@@ -206,9 +246,9 @@
       "updated": "2026-11-28T13:57:37.748Z"
     },
     {
-      "id": 2129436327,
-      "productId": 3747269139,
-      "name": "Kit: Palm Cove Villa",
+      "id": 2132479093,
+      "productId": 3750151228,
+      "name": "Kit: Rosewood Manor",
       "isForSale": true,
       "price": 19,
       "userBasePriceInRobux": 19,
@@ -220,11 +260,11 @@
         "name": "Build Interactive",
         "deprecatedId": 11918685565
       },
-      "displayName": "Kit: Palm Cove Villa",
-      "displayDescription": "Load a modern two-story villa with a pool, palm garden, furnished rooms and a private sun terrace. Reusable in Kits.",
-      "displayIconImageAssetId": 126946245028477,
-      "created": "2026-12-17T19:10:36.364Z",
-      "updated": "2026-12-17T19:46:17.817Z"
+      "displayName": "Kit: Rosewood Manor",
+      "displayDescription": "Place a pink double-gabled manor with a garden, bedrooms and a reading nook on your plot.",
+      "displayIconImageAssetId": 93987961178930,
+      "created": "2026-12-22T20:01:16.691Z",
+      "updated": "2026-12-22T20:22:41.014Z"
     },
     {
       "id": 2128940317,
@@ -269,9 +309,9 @@
       "updated": "2026-12-19T18:10:29.014Z"
     },
     {
-      "id": 2132479093,
-      "productId": 3750151228,
-      "name": "Kit: Rosewood Manor",
+      "id": 2129436327,
+      "productId": 3747269139,
+      "name": "Kit: Palm Cove Villa",
       "isForSale": true,
       "price": 19,
       "userBasePriceInRobux": 19,
@@ -283,11 +323,11 @@
         "name": "Build Interactive",
         "deprecatedId": 11918685565
       },
-      "displayName": "Kit: Rosewood Manor",
-      "displayDescription": "Place a pink double-gabled manor with a garden, bedrooms and a reading nook on your plot.",
-      "displayIconImageAssetId": 93987961178930,
-      "created": "2026-12-22T20:01:16.691Z",
-      "updated": "2026-12-22T20:22:41.014Z"
+      "displayName": "Kit: Palm Cove Villa",
+      "displayDescription": "Load a modern two-story villa with a pool, palm garden, furnished rooms and a private sun terrace. Reusable in Kits.",
+      "displayIconImageAssetId": 126946245028477,
+      "created": "2026-12-17T19:10:36.364Z",
+      "updated": "2026-12-17T19:46:17.817Z"
     },
     {
       "id": 2129028171,
@@ -332,27 +372,6 @@
       "updated": "2026-11-28T13:57:50.94Z"
     },
     {
-      "id": 2100109884,
-      "productId": 3737305589,
-      "name": "Permanent Rocket Launcher",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Permanent Rocket Launcher",
-      "displayDescription": "Unlock unlimited rockets forever. No ammo refills needed. Rockets can break blocks on your own plot.",
-      "displayIconImageAssetId": 94541243301720,
-      "created": "2026-11-28T13:57:34.496Z",
-      "updated": "2026-12-22T20:01:52.347Z"
-    },
-    {
       "id": 2098297882,
       "productId": 3737311267,
       "name": "Kit: Princess Castle",
@@ -372,6 +391,27 @@
       "displayIconImageAssetId": 99172519241686,
       "created": "2026-11-28T14:25:02.21Z",
       "updated": "2026-11-28T14:25:02.21Z"
+    },
+    {
+      "id": 2100109884,
+      "productId": 3737305589,
+      "name": "Permanent Rocket Launcher",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Permanent Rocket Launcher",
+      "displayDescription": "Unlock unlimited rockets forever. No ammo refills needed. Rockets can break blocks on your own plot.",
+      "displayIconImageAssetId": 94541243301720,
+      "created": "2026-11-28T13:57:34.496Z",
+      "updated": "2026-12-22T20:01:52.347Z"
     },
     {
       "id": 2128760336,
@@ -395,27 +435,6 @@
       "updated": "2026-12-17T19:46:19.167Z"
     },
     {
-      "id": 2129658327,
-      "productId": 3747269142,
-      "name": "Kit: Skyline Penthouse",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Kit: Skyline Penthouse",
-      "displayDescription": "Load a five-story glass tower with wraparound balconies, furnished floors and a rooftop lounge. Reusable in Kits.",
-      "displayIconImageAssetId": 79540570255787,
-      "created": "2026-12-17T19:10:37.505Z",
-      "updated": "2026-12-17T19:46:18.481Z"
-    },
-    {
       "id": 2132329539,
       "productId": 3750151155,
       "name": "Paint",
@@ -437,27 +456,6 @@
       "updated": "2026-12-22T20:22:39.127Z"
     },
     {
-      "id": 2102148999,
-      "productId": 3737311249,
-      "name": "Kit: Penthouse Tower",
-      "isForSale": true,
-      "price": 25,
-      "userBasePriceInRobux": 25,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Kit: Penthouse Tower",
-      "displayDescription": "Unlock the Penthouse Tower kit - load this build onto your plot any time!",
-      "displayIconImageAssetId": 94829837795102,
-      "created": "2026-11-28T14:24:57.06Z",
-      "updated": "2026-11-28T14:24:57.06Z"
-    },
-    {
       "id": 2130085073,
       "productId": 3750151186,
       "name": "Parrot Spawn Egg",
@@ -477,6 +475,48 @@
       "displayIconImageAssetId": 96581620441442,
       "created": "2026-12-22T20:01:12.042Z",
       "updated": "2026-12-23T17:31:23.254Z"
+    },
+    {
+      "id": 2129658327,
+      "productId": 3747269142,
+      "name": "Kit: Skyline Penthouse",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Kit: Skyline Penthouse",
+      "displayDescription": "Load a five-story glass tower with wraparound balconies, furnished floors and a rooftop lounge. Reusable in Kits.",
+      "displayIconImageAssetId": 79540570255787,
+      "created": "2026-12-17T19:10:37.505Z",
+      "updated": "2026-12-17T19:46:18.481Z"
+    },
+    {
+      "id": 2102148999,
+      "productId": 3737311249,
+      "name": "Kit: Penthouse Tower",
+      "isForSale": true,
+      "price": 25,
+      "userBasePriceInRobux": 25,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Kit: Penthouse Tower",
+      "displayDescription": "Unlock the Penthouse Tower kit - load this build onto your plot any time!",
+      "displayIconImageAssetId": 94829837795102,
+      "created": "2026-11-28T14:24:57.06Z",
+      "updated": "2026-11-28T14:24:57.06Z"
     },
     {
       "id": 2101771167,
@@ -521,27 +561,6 @@
       "updated": "2026-11-28T14:24:53.994Z"
     },
     {
-      "id": 2100181955,
-      "productId": 3737305572,
-      "name": "Sword",
-      "isForSale": true,
-      "price": 14,
-      "userBasePriceInRobux": 14,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Sword",
-      "displayDescription": "A sharp sword! Click to slash, double click to lunge.",
-      "displayIconImageAssetId": 129204347485211,
-      "created": "2026-11-28T13:57:31.702Z",
-      "updated": "2026-11-28T23:52:58.303Z"
-    },
-    {
       "id": 2101735021,
       "productId": 3737311274,
       "name": "Kit: Mushroom House",
@@ -561,6 +580,27 @@
       "displayIconImageAssetId": 116241198532052,
       "created": "2026-11-28T14:25:04.411Z",
       "updated": "2026-11-28T14:25:04.411Z"
+    },
+    {
+      "id": 2100181955,
+      "productId": 3737305572,
+      "name": "Sword",
+      "isForSale": true,
+      "price": 14,
+      "userBasePriceInRobux": 14,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Sword",
+      "displayDescription": "A sharp sword! Click to slash, double click to lunge.",
+      "displayIconImageAssetId": 129204347485211,
+      "created": "2026-11-28T13:57:31.702Z",
+      "updated": "2026-11-28T23:52:58.303Z"
     },
     {
       "id": 2100109885,
@@ -584,27 +624,6 @@
       "updated": "2026-11-28T13:57:39.682Z"
     },
     {
-      "id": 2130580198,
-      "productId": 3748311331,
-      "name": "JukeBox",
-      "isForSale": true,
-      "price": 19,
-      "userBasePriceInRobux": 19,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "JukeBox",
-      "displayDescription": "Place reusable JukeBox blocks and play music within 48 studs. Choose a preset or a Roblox audio ID available to the game. One JukeBox can play at a time on each plot.",
-      "displayIconImageAssetId": 108174127756844,
-      "created": "2026-12-19T18:13:33.266Z",
-      "updated": "2026-12-19T18:44:55.802Z"
-    },
-    {
       "id": 2102131068,
       "productId": 3737311318,
       "name": "Kit: Rocket Launch",
@@ -624,6 +643,27 @@
       "displayIconImageAssetId": 81617624321824,
       "created": "2026-11-28T14:25:15.177Z",
       "updated": "2026-11-28T14:25:15.177Z"
+    },
+    {
+      "id": 2130580198,
+      "productId": 3748311331,
+      "name": "JukeBox",
+      "isForSale": true,
+      "price": 19,
+      "userBasePriceInRobux": 19,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "JukeBox",
+      "displayDescription": "Place reusable JukeBox blocks and play music within 48 studs. Choose a preset or a Roblox audio ID available to the game. One JukeBox can play at a time on each plot.",
+      "displayIconImageAssetId": 108174127756844,
+      "created": "2026-12-19T18:13:33.266Z",
+      "updated": "2026-12-19T18:44:55.802Z"
     },
     {
       "id": 2102185044,
@@ -647,27 +687,6 @@
       "updated": "2026-11-28T13:57:45.579Z"
     },
     {
-      "id": 2099755819,
-      "productId": 3737305654,
-      "name": "Speed Coil",
-      "isForSale": true,
-      "price": 39,
-      "userBasePriceInRobux": 39,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 735633383,
-        "name": "Build Interactive",
-        "deprecatedId": 11918685565
-      },
-      "displayName": "Speed Coil",
-      "displayDescription": "Run twice as fast while holding it!",
-      "displayIconImageAssetId": 77201956969892,
-      "created": "2026-11-28T13:57:48.13Z",
-      "updated": "2026-11-28T13:57:48.13Z"
-    },
-    {
       "id": 2100397914,
       "productId": 3737311220,
       "name": "Kit: Cozy Cottage",
@@ -687,6 +706,27 @@
       "displayIconImageAssetId": 118003106663460,
       "created": "2026-11-28T14:24:48.526Z",
       "updated": "2026-11-28T14:24:48.526Z"
+    },
+    {
+      "id": 2099755819,
+      "productId": 3737305654,
+      "name": "Speed Coil",
+      "isForSale": true,
+      "price": 39,
+      "userBasePriceInRobux": 39,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 735633383,
+        "name": "Build Interactive",
+        "deprecatedId": 11918685565
+      },
+      "displayName": "Speed Coil",
+      "displayDescription": "Run twice as fast while holding it!",
+      "displayIconImageAssetId": 77201956969892,
+      "created": "2026-11-28T13:57:48.13Z",
+      "updated": "2026-11-28T13:57:48.13Z"
     },
     {
       "id": 2099803873,
@@ -1010,9 +1050,9 @@
         "updated": "2026-11-28T13:57:37.748Z"
       },
       {
-        "id": 2129436327,
-        "productId": 3747269139,
-        "name": "Kit: Palm Cove Villa",
+        "id": 2132479093,
+        "productId": 3750151228,
+        "name": "Kit: Rosewood Manor",
         "isForSale": true,
         "price": 19,
         "userBasePriceInRobux": 19,
@@ -1024,11 +1064,11 @@
           "name": "Build Interactive",
           "deprecatedId": 11918685565
         },
-        "displayName": "Kit: Palm Cove Villa",
-        "displayDescription": "Load a modern two-story villa with a pool, palm garden, furnished rooms and a private sun terrace. Reusable in Kits.",
-        "displayIconImageAssetId": 126946245028477,
-        "created": "2026-12-17T19:10:36.364Z",
-        "updated": "2026-12-17T19:46:17.817Z"
+        "displayName": "Kit: Rosewood Manor",
+        "displayDescription": "Place a pink double-gabled manor with a garden, bedrooms and a reading nook on your plot.",
+        "displayIconImageAssetId": 93987961178930,
+        "created": "2026-12-22T20:01:16.691Z",
+        "updated": "2026-12-22T20:22:41.014Z"
       },
       {
         "id": 2128940317,
@@ -1073,9 +1113,9 @@
         "updated": "2026-12-19T18:10:29.014Z"
       },
       {
-        "id": 2132479093,
-        "productId": 3750151228,
-        "name": "Kit: Rosewood Manor",
+        "id": 2129436327,
+        "productId": 3747269139,
+        "name": "Kit: Palm Cove Villa",
         "isForSale": true,
         "price": 19,
         "userBasePriceInRobux": 19,
@@ -1087,11 +1127,11 @@
           "name": "Build Interactive",
           "deprecatedId": 11918685565
         },
-        "displayName": "Kit: Rosewood Manor",
-        "displayDescription": "Place a pink double-gabled manor with a garden, bedrooms and a reading nook on your plot.",
-        "displayIconImageAssetId": 93987961178930,
-        "created": "2026-12-22T20:01:16.691Z",
-        "updated": "2026-12-22T20:22:41.014Z"
+        "displayName": "Kit: Palm Cove Villa",
+        "displayDescription": "Load a modern two-story villa with a pool, palm garden, furnished rooms and a private sun terrace. Reusable in Kits.",
+        "displayIconImageAssetId": 126946245028477,
+        "created": "2026-12-17T19:10:36.364Z",
+        "updated": "2026-12-17T19:46:17.817Z"
       },
       {
         "id": 2129028171,
@@ -1136,27 +1176,6 @@
         "updated": "2026-11-28T13:57:50.94Z"
       },
       {
-        "id": 2100109884,
-        "productId": 3737305589,
-        "name": "Permanent Rocket Launcher",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Permanent Rocket Launcher",
-        "displayDescription": "Unlock unlimited rockets forever. No ammo refills needed. Rockets can break blocks on your own plot.",
-        "displayIconImageAssetId": 94541243301720,
-        "created": "2026-11-28T13:57:34.496Z",
-        "updated": "2026-12-22T20:01:52.347Z"
-      },
-      {
         "id": 2098297882,
         "productId": 3737311267,
         "name": "Kit: Princess Castle",
@@ -1176,6 +1195,27 @@
         "displayIconImageAssetId": 99172519241686,
         "created": "2026-11-28T14:25:02.21Z",
         "updated": "2026-11-28T14:25:02.21Z"
+      },
+      {
+        "id": 2100109884,
+        "productId": 3737305589,
+        "name": "Permanent Rocket Launcher",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Permanent Rocket Launcher",
+        "displayDescription": "Unlock unlimited rockets forever. No ammo refills needed. Rockets can break blocks on your own plot.",
+        "displayIconImageAssetId": 94541243301720,
+        "created": "2026-11-28T13:57:34.496Z",
+        "updated": "2026-12-22T20:01:52.347Z"
       },
       {
         "id": 2128760336,
@@ -1199,27 +1239,6 @@
         "updated": "2026-12-17T19:46:19.167Z"
       },
       {
-        "id": 2129658327,
-        "productId": 3747269142,
-        "name": "Kit: Skyline Penthouse",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Kit: Skyline Penthouse",
-        "displayDescription": "Load a five-story glass tower with wraparound balconies, furnished floors and a rooftop lounge. Reusable in Kits.",
-        "displayIconImageAssetId": 79540570255787,
-        "created": "2026-12-17T19:10:37.505Z",
-        "updated": "2026-12-17T19:46:18.481Z"
-      },
-      {
         "id": 2132329539,
         "productId": 3750151155,
         "name": "Paint",
@@ -1241,27 +1260,6 @@
         "updated": "2026-12-22T20:22:39.127Z"
       },
       {
-        "id": 2102148999,
-        "productId": 3737311249,
-        "name": "Kit: Penthouse Tower",
-        "isForSale": true,
-        "price": 25,
-        "userBasePriceInRobux": 25,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Kit: Penthouse Tower",
-        "displayDescription": "Unlock the Penthouse Tower kit - load this build onto your plot any time!",
-        "displayIconImageAssetId": 94829837795102,
-        "created": "2026-11-28T14:24:57.06Z",
-        "updated": "2026-11-28T14:24:57.06Z"
-      },
-      {
         "id": 2130085073,
         "productId": 3750151186,
         "name": "Parrot Spawn Egg",
@@ -1281,6 +1279,48 @@
         "displayIconImageAssetId": 96581620441442,
         "created": "2026-12-22T20:01:12.042Z",
         "updated": "2026-12-23T17:31:23.254Z"
+      },
+      {
+        "id": 2129658327,
+        "productId": 3747269142,
+        "name": "Kit: Skyline Penthouse",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Kit: Skyline Penthouse",
+        "displayDescription": "Load a five-story glass tower with wraparound balconies, furnished floors and a rooftop lounge. Reusable in Kits.",
+        "displayIconImageAssetId": 79540570255787,
+        "created": "2026-12-17T19:10:37.505Z",
+        "updated": "2026-12-17T19:46:18.481Z"
+      },
+      {
+        "id": 2102148999,
+        "productId": 3737311249,
+        "name": "Kit: Penthouse Tower",
+        "isForSale": true,
+        "price": 25,
+        "userBasePriceInRobux": 25,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Kit: Penthouse Tower",
+        "displayDescription": "Unlock the Penthouse Tower kit - load this build onto your plot any time!",
+        "displayIconImageAssetId": 94829837795102,
+        "created": "2026-11-28T14:24:57.06Z",
+        "updated": "2026-11-28T14:24:57.06Z"
       },
       {
         "id": 2101771167,
@@ -1325,27 +1365,6 @@
         "updated": "2026-11-28T14:24:53.994Z"
       },
       {
-        "id": 2100181955,
-        "productId": 3737305572,
-        "name": "Sword",
-        "isForSale": true,
-        "price": 14,
-        "userBasePriceInRobux": 14,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Sword",
-        "displayDescription": "A sharp sword! Click to slash, double click to lunge.",
-        "displayIconImageAssetId": 129204347485211,
-        "created": "2026-11-28T13:57:31.702Z",
-        "updated": "2026-11-28T23:52:58.303Z"
-      },
-      {
         "id": 2101735021,
         "productId": 3737311274,
         "name": "Kit: Mushroom House",
@@ -1365,6 +1384,27 @@
         "displayIconImageAssetId": 116241198532052,
         "created": "2026-11-28T14:25:04.411Z",
         "updated": "2026-11-28T14:25:04.411Z"
+      },
+      {
+        "id": 2100181955,
+        "productId": 3737305572,
+        "name": "Sword",
+        "isForSale": true,
+        "price": 14,
+        "userBasePriceInRobux": 14,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Sword",
+        "displayDescription": "A sharp sword! Click to slash, double click to lunge.",
+        "displayIconImageAssetId": 129204347485211,
+        "created": "2026-11-28T13:57:31.702Z",
+        "updated": "2026-11-28T23:52:58.303Z"
       },
       {
         "id": 2100109885,
@@ -1388,27 +1428,6 @@
         "updated": "2026-11-28T13:57:39.682Z"
       },
       {
-        "id": 2130580198,
-        "productId": 3748311331,
-        "name": "JukeBox",
-        "isForSale": true,
-        "price": 19,
-        "userBasePriceInRobux": 19,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "JukeBox",
-        "displayDescription": "Place reusable JukeBox blocks and play music within 48 studs. Choose a preset or a Roblox audio ID available to the game. One JukeBox can play at a time on each plot.",
-        "displayIconImageAssetId": 108174127756844,
-        "created": "2026-12-19T18:13:33.266Z",
-        "updated": "2026-12-19T18:44:55.802Z"
-      },
-      {
         "id": 2102131068,
         "productId": 3737311318,
         "name": "Kit: Rocket Launch",
@@ -1428,6 +1447,27 @@
         "displayIconImageAssetId": 81617624321824,
         "created": "2026-11-28T14:25:15.177Z",
         "updated": "2026-11-28T14:25:15.177Z"
+      },
+      {
+        "id": 2130580198,
+        "productId": 3748311331,
+        "name": "JukeBox",
+        "isForSale": true,
+        "price": 19,
+        "userBasePriceInRobux": 19,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "JukeBox",
+        "displayDescription": "Place reusable JukeBox blocks and play music within 48 studs. Choose a preset or a Roblox audio ID available to the game. One JukeBox can play at a time on each plot.",
+        "displayIconImageAssetId": 108174127756844,
+        "created": "2026-12-19T18:13:33.266Z",
+        "updated": "2026-12-19T18:44:55.802Z"
       },
       {
         "id": 2102185044,
@@ -1451,27 +1491,6 @@
         "updated": "2026-11-28T13:57:45.579Z"
       },
       {
-        "id": 2099755819,
-        "productId": 3737305654,
-        "name": "Speed Coil",
-        "isForSale": true,
-        "price": 39,
-        "userBasePriceInRobux": 39,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 735633383,
-          "name": "Build Interactive",
-          "deprecatedId": 11918685565
-        },
-        "displayName": "Speed Coil",
-        "displayDescription": "Run twice as fast while holding it!",
-        "displayIconImageAssetId": 77201956969892,
-        "created": "2026-11-28T13:57:48.13Z",
-        "updated": "2026-11-28T13:57:48.13Z"
-      },
-      {
         "id": 2100397914,
         "productId": 3737311220,
         "name": "Kit: Cozy Cottage",
@@ -1491,6 +1510,27 @@
         "displayIconImageAssetId": 118003106663460,
         "created": "2026-11-28T14:24:48.526Z",
         "updated": "2026-11-28T14:24:48.526Z"
+      },
+      {
+        "id": 2099755819,
+        "productId": 3737305654,
+        "name": "Speed Coil",
+        "isForSale": true,
+        "price": 39,
+        "userBasePriceInRobux": 39,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 735633383,
+          "name": "Build Interactive",
+          "deprecatedId": 11918685565
+        },
+        "displayName": "Speed Coil",
+        "displayDescription": "Run twice as fast while holding it!",
+        "displayIconImageAssetId": 77201956969892,
+        "created": "2026-11-28T13:57:48.13Z",
+        "updated": "2026-11-28T13:57:48.13Z"
       },
       {
         "id": 2099803873,

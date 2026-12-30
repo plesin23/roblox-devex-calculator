@@ -1,42 +1,61 @@
 {
   "schema_version": 1,
   "universe_id": 10769793118,
-  "checked_at": "2026-12-30T02:03:10Z",
+  "checked_at": "2026-12-30T09:41:23Z",
   "chart_entry": {
     "universe_id": 10769793118,
     "name": "IRONCLAD (Beta)",
-    "playing": 6835,
+    "playing": 4781,
     "root_place_id": 139232873660945,
-    "creator": "",
-    "visits": null,
+    "creator": "[ IRONCLAD ]",
+    "visits": 1713168,
     "icon_url": "https://tr.rbxcdn.com/180DAY-3aeab4317d6623f097e66f7e45e3a05f/150/150/Image/Png/noFilter",
-    "rank_change": null,
-    "rank": 50
+    "rank_change": 5,
+    "rank": 45
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10769793118,
+    "rootPlaceId": 139232873660945,
+    "name": "IRONCLAD (Beta)",
+    "description": "This is the BETA of IRONCLAD. It's still in testing, so expect bugs and unfinished stuff.\n\nYou make your own suits in your own base. You mine for materials, make parts with your machines and put your suit on with a gantry. You can also make a faction with your friends and build an HQ together.\n\nIf you find a bug, report it in our community server.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 580808392,
+      "name": "[ IRONCLAD ]",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 4804,
+    "visits": 1713168,
+    "maxPlayers": 15,
+    "created": "2026-10-07T21:42:21.093Z",
+    "updated": "2026-12-29T17:02:54.361Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Open World Action",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 24627,
+    "canonicalUrlPath": "/games/139232873660945/IRONCLAD",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": null,
   "passes": [
-    {
-      "id": 2092635004,
-      "productId": 3732961064,
-      "name": "Advanced Customization",
-      "isForSale": true,
-      "price": 150,
-      "userBasePriceInRobux": 150,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 580808392,
-        "name": "[ IRONCLAD ]",
-        "deprecatedId": 11773720176
-      },
-      "displayName": "Advanced Customization",
-      "displayDescription": "",
-      "displayIconImageAssetId": 133448903949274,
-      "created": "2026-11-18T02:03:27.262Z",
-      "updated": "2026-11-18T02:03:36.09Z"
-    },
     {
       "id": 2132710906,
       "productId": 3748800680,
@@ -57,6 +76,27 @@
       "displayIconImageAssetId": 117769624079807,
       "created": "2026-12-20T13:58:00.462Z",
       "updated": "2026-12-25T02:13:39.677Z"
+    },
+    {
+      "id": 2092635004,
+      "productId": 3732961064,
+      "name": "Advanced Customization",
+      "isForSale": true,
+      "price": 150,
+      "userBasePriceInRobux": 150,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 580808392,
+        "name": "[ IRONCLAD ]",
+        "deprecatedId": 11773720176
+      },
+      "displayName": "Advanced Customization",
+      "displayDescription": "",
+      "displayIconImageAssetId": 133448903949274,
+      "created": "2026-11-18T02:03:27.262Z",
+      "updated": "2026-11-18T02:03:36.09Z"
     },
     {
       "id": 2037728299,
@@ -86,27 +126,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2092635004,
-        "productId": 3732961064,
-        "name": "Advanced Customization",
-        "isForSale": true,
-        "price": 150,
-        "userBasePriceInRobux": 150,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 580808392,
-          "name": "[ IRONCLAD ]",
-          "deprecatedId": 11773720176
-        },
-        "displayName": "Advanced Customization",
-        "displayDescription": "",
-        "displayIconImageAssetId": 133448903949274,
-        "created": "2026-11-18T02:03:27.262Z",
-        "updated": "2026-11-18T02:03:36.09Z"
-      },
-      {
         "id": 2132710906,
         "productId": 3748800680,
         "name": "Assistant Customization",
@@ -126,6 +145,27 @@
         "displayIconImageAssetId": 117769624079807,
         "created": "2026-12-20T13:58:00.462Z",
         "updated": "2026-12-25T02:13:39.677Z"
+      },
+      {
+        "id": 2092635004,
+        "productId": 3732961064,
+        "name": "Advanced Customization",
+        "isForSale": true,
+        "price": 150,
+        "userBasePriceInRobux": 150,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 580808392,
+          "name": "[ IRONCLAD ]",
+          "deprecatedId": 11773720176
+        },
+        "displayName": "Advanced Customization",
+        "displayDescription": "",
+        "displayIconImageAssetId": 133448903949274,
+        "created": "2026-11-18T02:03:27.262Z",
+        "updated": "2026-11-18T02:03:36.09Z"
       },
       {
         "id": 2037728299,

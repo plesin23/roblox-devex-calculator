@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "universe_id": 7633926880,
-  "checked_at": "2026-12-30T02:01:56Z",
+  "checked_at": "2026-12-30T09:40:14Z",
   "chart_entry": {
     "universe_id": 7633926880,
     "name": "[❄️] BloxStrike",
-    "playing": 6653,
+    "playing": 15784,
     "root_place_id": 114234929420007,
     "creator": "",
     "visits": null,
@@ -13,30 +13,49 @@
     "rank_change": 0,
     "rank": 25
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 7633926880,
+    "rootPlaceId": 114234929420007,
+    "name": "[❄️] BloxStrike",
+    "description": "BloxStrike is a fast-paced, competitive 5v5 shooter where strategy, aim, and teamwork decide the outcome. Battle across detailed maps in intense round-based combat. Eliminate opponents, plant or defuse the objective, and outplay the enemy team.\n\nEarn cash each round by performing well—then spend them on a wide arsenal of weapons, utility, and gear to gain the upper hand in future rounds.\n\nFeaturing an evolving weapon skin economy, unique gameplay, and regular updates, BloxStrike delivers a next-generation FPS experience—built from the ground up for Roblox.\n\n💥 Tactical shooter gameplay inspired by the classics\n🧠 Every decision counts—buy wisely, aim true, and play smart\n🎨 Deep cosmetic system with rare skins, patterns, and wear\n\nThis is just the beginning. Join now and help shape the future of BloxStrike.",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 33751825,
+      "name": "BloxStrike",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": true,
+    "copyingAllowed": false,
+    "playing": 15814,
+    "visits": 401164337,
+    "maxPlayers": 14,
+    "created": "2025-05-02T20:39:54.717Z",
+    "updated": "2026-12-29T10:52:07.567Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Shooter",
+    "genre_l2": "Deathmatch Shooter",
+    "untranslated_genre_l1": "shooter",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 1669513,
+    "canonicalUrlPath": "/games/114234929420007/BloxStrike",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": null,
   "passes": [
-    {
-      "id": 1826267025,
-      "productId": 3588160514,
-      "name": "Invisibility Remote",
-      "isForSale": true,
-      "price": 99,
-      "userBasePriceInRobux": 99,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 33751825,
-        "name": "BloxStrike",
-        "deprecatedId": 5477891800
-      },
-      "displayName": "Invisibility Remote",
-      "displayDescription": "Invisibility Remote",
-      "displayIconImageAssetId": 104616611783396,
-      "created": "2026-05-06T22:59:22.971Z",
-      "updated": "2026-08-11T13:54:03.758Z"
-    },
     {
       "id": 1819900809,
       "productId": 3587185848,
@@ -57,6 +76,27 @@
       "displayIconImageAssetId": 122781595993659,
       "created": "2026-04-30T21:08:31.154Z",
       "updated": "2026-11-13T17:30:12.546Z"
+    },
+    {
+      "id": 1826267025,
+      "productId": 3588160514,
+      "name": "Invisibility Remote",
+      "isForSale": true,
+      "price": 99,
+      "userBasePriceInRobux": 99,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33751825,
+        "name": "BloxStrike",
+        "deprecatedId": 5477891800
+      },
+      "displayName": "Invisibility Remote",
+      "displayDescription": "Invisibility Remote",
+      "displayIconImageAssetId": 104616611783396,
+      "created": "2026-05-06T22:59:22.971Z",
+      "updated": "2026-08-11T13:54:03.758Z"
     },
     {
       "id": 1828937564,
@@ -275,27 +315,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 1826267025,
-        "productId": 3588160514,
-        "name": "Invisibility Remote",
-        "isForSale": true,
-        "price": 99,
-        "userBasePriceInRobux": 99,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 33751825,
-          "name": "BloxStrike",
-          "deprecatedId": 5477891800
-        },
-        "displayName": "Invisibility Remote",
-        "displayDescription": "Invisibility Remote",
-        "displayIconImageAssetId": 104616611783396,
-        "created": "2026-05-06T22:59:22.971Z",
-        "updated": "2026-08-11T13:54:03.758Z"
-      },
-      {
         "id": 1819900809,
         "productId": 3587185848,
         "name": "Trade VIP",
@@ -315,6 +334,27 @@
         "displayIconImageAssetId": 122781595993659,
         "created": "2026-04-30T21:08:31.154Z",
         "updated": "2026-11-13T17:30:12.546Z"
+      },
+      {
+        "id": 1826267025,
+        "productId": 3588160514,
+        "name": "Invisibility Remote",
+        "isForSale": true,
+        "price": 99,
+        "userBasePriceInRobux": 99,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33751825,
+          "name": "BloxStrike",
+          "deprecatedId": 5477891800
+        },
+        "displayName": "Invisibility Remote",
+        "displayDescription": "Invisibility Remote",
+        "displayIconImageAssetId": 104616611783396,
+        "created": "2026-05-06T22:59:22.971Z",
+        "updated": "2026-08-11T13:54:03.758Z"
       },
       {
         "id": 1828937564,

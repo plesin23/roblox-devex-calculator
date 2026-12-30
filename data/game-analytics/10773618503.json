@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10773618503,
-  "checked_at": "2026-12-30T01:59:51Z",
+  "checked_at": "2026-12-30T09:38:13Z",
   "chart_entry": {
     "universe_id": 10773618503,
     "name": "Hyper Realistic Ragdoll",
-    "playing": 104946,
+    "playing": 93342,
     "root_place_id": 101277003916102,
     "creator": "",
     "visits": null,
     "icon_url": "https://tr.rbxcdn.com/180DAY-34d9c5d1f40e1305c1fe78adb07a9b01/150/150/Image/Png/noFilter",
-    "rank_change": -1,
+    "rank_change": 0,
     "rank": 14
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10773618503,
+    "rootPlaceId": 101277003916102,
+    "name": "Hyper Realistic Ragdoll",
+    "description": "Hyper realistic ragdoll physics sandbox where every punch, shot and blast makes dummies stumble, limp and fall in a different way!\n\n🎯 Real ragdoll physics: each body part reacts on its own\n🦴 Shoot a leg and they limp, break it and they crawl\n✋ Grab dummies, swing them and throw them\n🔫 Weapons and tools: Katana, Sniper, Railgun, Plasma Saber, Mega Magnet and more\n💥 Destroy everything: walls, towers, trees and cars break apart\n🌪️ Start events: Tornado, Tsunami, Meteor Rain, Black Hole, animal raids\n🐉 Wild creatures: shark, T-Rex, dragon, lion, zombies and more\n🎡 Machines and traps: giant fan, cannon, crusher, minefield, Fight Ring\n🧠 Smart dummies talk, spot danger and become your buddies\n🩹 Play medic: Body Scan, Splint, Prosthetic, heal and revive\n🚗 Vehicles: car, Monster Truck, tank, Fighter Jet, UFO and more\n🐶 Pet the cat and the dog\n🌅 Pick your map, weather and time of day\n👥 Play solo or with friends in Multiplayer\n\n🎮 Supports PC, Mobile, Tablet and Console!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 500380578,
+      "name": "Emo Playworks",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 93273,
+    "visits": 354503719,
+    "maxPlayers": 1,
+    "created": "2026-10-29T08:44:13.696Z",
+    "updated": "2026-12-30T09:29:22.158Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Physics Sim",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 820305,
+    "canonicalUrlPath": "/games/101277003916102/Hyper-Realistic-Ragdoll",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": null,
   "passes": [
     {
@@ -143,27 +183,6 @@
       "updated": "2026-12-23T13:07:38.79Z"
     },
     {
-      "id": 2057663809,
-      "productId": 3723524212,
-      "name": "Lab Controls",
-      "isForSale": true,
-      "price": 69,
-      "userBasePriceInRobux": 69,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "Lab Controls",
-      "displayDescription": "Adds fly mode, stop time and spawning many dummies at once.",
-      "displayIconImageAssetId": 111600294503359,
-      "created": "2026-10-29T11:37:06.563Z",
-      "updated": "2026-11-28T15:18:08.807Z"
-    },
-    {
       "id": 2099135156,
       "productId": 3735837906,
       "name": "UFO",
@@ -183,6 +202,27 @@
       "displayIconImageAssetId": 73740676989334,
       "created": "2026-11-24T20:02:06.89Z",
       "updated": "2026-12-23T13:07:38.317Z"
+    },
+    {
+      "id": 2057663809,
+      "productId": 3723524212,
+      "name": "Lab Controls",
+      "isForSale": true,
+      "price": 69,
+      "userBasePriceInRobux": 69,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "Lab Controls",
+      "displayDescription": "Adds fly mode, stop time and spawning many dummies at once.",
+      "displayIconImageAssetId": 111600294503359,
+      "created": "2026-10-29T11:37:06.563Z",
+      "updated": "2026-11-28T15:18:08.807Z"
     },
     {
       "id": 2058437792,
@@ -353,27 +393,6 @@
       "updated": "2026-12-23T14:27:51.868Z"
     },
     {
-      "id": 2098322118,
-      "productId": 3737590080,
-      "name": "Vehicle Pack III",
-      "isForSale": true,
-      "price": 749,
-      "userBasePriceInRobux": 749,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 500380578,
-        "name": "Emo Playworks",
-        "deprecatedId": 11706596141
-      },
-      "displayName": "Vehicle Pack III",
-      "displayDescription": "Fly the Fighter Jet and drive the Shredder Truck, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
-      "displayIconImageAssetId": 117953984569060,
-      "created": "2026-11-29T16:41:47.351Z",
-      "updated": "2026-12-14T17:57:46.506Z"
-    },
-    {
       "id": 2098679596,
       "productId": 3736098335,
       "name": "Bulldozer",
@@ -393,6 +412,27 @@
       "displayIconImageAssetId": 72433615892286,
       "created": "2026-11-25T11:13:14.145Z",
       "updated": "2026-12-23T13:07:37.807Z"
+    },
+    {
+      "id": 2098322118,
+      "productId": 3737590080,
+      "name": "Vehicle Pack III",
+      "isForSale": true,
+      "price": 749,
+      "userBasePriceInRobux": 749,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 500380578,
+        "name": "Emo Playworks",
+        "deprecatedId": 11706596141
+      },
+      "displayName": "Vehicle Pack III",
+      "displayDescription": "Fly the Fighter Jet and drive the Shredder Truck, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
+      "displayIconImageAssetId": 117953984569060,
+      "created": "2026-11-29T16:41:47.351Z",
+      "updated": "2026-12-14T17:57:46.506Z"
     },
     {
       "id": 2058605855,
@@ -884,27 +924,6 @@
         "updated": "2026-12-23T13:07:38.79Z"
       },
       {
-        "id": 2057663809,
-        "productId": 3723524212,
-        "name": "Lab Controls",
-        "isForSale": true,
-        "price": 69,
-        "userBasePriceInRobux": 69,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "Lab Controls",
-        "displayDescription": "Adds fly mode, stop time and spawning many dummies at once.",
-        "displayIconImageAssetId": 111600294503359,
-        "created": "2026-10-29T11:37:06.563Z",
-        "updated": "2026-11-28T15:18:08.807Z"
-      },
-      {
         "id": 2099135156,
         "productId": 3735837906,
         "name": "UFO",
@@ -924,6 +943,27 @@
         "displayIconImageAssetId": 73740676989334,
         "created": "2026-11-24T20:02:06.89Z",
         "updated": "2026-12-23T13:07:38.317Z"
+      },
+      {
+        "id": 2057663809,
+        "productId": 3723524212,
+        "name": "Lab Controls",
+        "isForSale": true,
+        "price": 69,
+        "userBasePriceInRobux": 69,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "Lab Controls",
+        "displayDescription": "Adds fly mode, stop time and spawning many dummies at once.",
+        "displayIconImageAssetId": 111600294503359,
+        "created": "2026-10-29T11:37:06.563Z",
+        "updated": "2026-11-28T15:18:08.807Z"
       },
       {
         "id": 2058437792,
@@ -1094,27 +1134,6 @@
         "updated": "2026-12-23T14:27:51.868Z"
       },
       {
-        "id": 2098322118,
-        "productId": 3737590080,
-        "name": "Vehicle Pack III",
-        "isForSale": true,
-        "price": 749,
-        "userBasePriceInRobux": 749,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 500380578,
-          "name": "Emo Playworks",
-          "deprecatedId": 11706596141
-        },
-        "displayName": "Vehicle Pack III",
-        "displayDescription": "Fly the Fighter Jet and drive the Shredder Truck, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
-        "displayIconImageAssetId": 117953984569060,
-        "created": "2026-11-29T16:41:47.351Z",
-        "updated": "2026-12-14T17:57:46.506Z"
-      },
-      {
         "id": 2098679596,
         "productId": 3736098335,
         "name": "Bulldozer",
@@ -1134,6 +1153,27 @@
         "displayIconImageAssetId": 72433615892286,
         "created": "2026-11-25T11:13:14.145Z",
         "updated": "2026-12-23T13:07:37.807Z"
+      },
+      {
+        "id": 2098322118,
+        "productId": 3737590080,
+        "name": "Vehicle Pack III",
+        "isForSale": true,
+        "price": 749,
+        "userBasePriceInRobux": 749,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 500380578,
+          "name": "Emo Playworks",
+          "deprecatedId": 11706596141
+        },
+        "displayName": "Vehicle Pack III",
+        "displayDescription": "Fly the Fighter Jet and drive the Shredder Truck, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
+        "displayIconImageAssetId": 117953984569060,
+        "created": "2026-11-29T16:41:47.351Z",
+        "updated": "2026-12-14T17:57:46.506Z"
       },
       {
         "id": 2058605855,

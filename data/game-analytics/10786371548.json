@@ -1,19 +1,59 @@
 {
   "schema_version": 1,
   "universe_id": 10786371548,
-  "checked_at": "2026-12-30T02:02:41Z",
+  "checked_at": "2026-12-30T09:41:03Z",
   "chart_entry": {
     "universe_id": 10786371548,
     "name": "Fight 100 Ragdolls",
-    "playing": 9555,
+    "playing": 8828,
     "root_place_id": 100004149878976,
-    "creator": "",
-    "visits": null,
+    "creator": "Sunfruit Studios",
+    "visits": 12260463,
     "icon_url": "https://tr.rbxcdn.com/180DAY-0b43f387cdc25a196a54751e6550c64d/150/150/Image/Png/noFilter",
-    "rank_change": -1,
-    "rank": 32
+    "rank_change": -4,
+    "rank": 36
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10786371548,
+    "rootPlaceId": 100004149878976,
+    "name": "Fight 100 Ragdolls",
+    "description": "Start a huge brawl and fight 100 ragdolls with anything you can grab!\nChairs, frying pans, guitars, birthday cake: if you can pick it up, you can hit with it.\n\n🪑 70+ things to swing, throw and smash\n💥 Real ragdoll physics: they stumble, limp, crawl and fly\n🍔 The Diner: 7 bosses, from Normal to Nightmare\n🏢 The Infinity Tower: how high can you climb?\n👊 Fighters with their own powers, and weapons to keep\n👥 Up to 4 players: bring your friends",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 568380435,
+      "name": "Sunfruit Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 8828,
+    "visits": 12260463,
+    "maxPlayers": 25,
+    "created": "2026-12-13T00:34:24.831Z",
+    "updated": "2026-12-27T01:13:10.119Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Action",
+    "genre_l2": "Battlegrounds & Fighting",
+    "untranslated_genre_l1": "action",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 23140,
+    "canonicalUrlPath": "/games/100004149878976/Fight-100-Ragdolls",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": null,
   "passes": [
     {
@@ -59,27 +99,6 @@
       "updated": "2026-12-24T00:28:58.996Z"
     },
     {
-      "id": 2120656800,
-      "productId": 3744550201,
-      "name": "Flamethrower",
-      "isForSale": true,
-      "price": 399,
-      "userBasePriceInRobux": 399,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 568380435,
-        "name": "Sunfruit Studios",
-        "deprecatedId": 11319500019
-      },
-      "displayName": "Flamethrower",
-      "displayDescription": "Weapon: Burn, sets them on fire. Yours in every run.",
-      "displayIconImageAssetId": 88658863435979,
-      "created": "2026-12-13T01:26:55.353Z",
-      "updated": "2026-12-13T01:38:01.603Z"
-    },
-    {
       "id": 2133006302,
       "productId": 3750979124,
       "name": "Thunder Hammer",
@@ -120,6 +139,27 @@
       "displayIconImageAssetId": 92022761751077,
       "created": "2026-12-13T01:26:54.128Z",
       "updated": "2026-12-13T01:38:01.979Z"
+    },
+    {
+      "id": 2120656800,
+      "productId": 3744550201,
+      "name": "Flamethrower",
+      "isForSale": true,
+      "price": 399,
+      "userBasePriceInRobux": 399,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 568380435,
+        "name": "Sunfruit Studios",
+        "deprecatedId": 11319500019
+      },
+      "displayName": "Flamethrower",
+      "displayDescription": "Weapon: Burn, sets them on fire. Yours in every run.",
+      "displayIconImageAssetId": 88658863435979,
+      "created": "2026-12-13T01:26:55.353Z",
+      "updated": "2026-12-13T01:38:01.603Z"
     },
     {
       "id": 2130829616,
@@ -164,27 +204,6 @@
       "updated": "2026-12-24T00:28:58.636Z"
     },
     {
-      "id": 2120728891,
-      "productId": 3744550226,
-      "name": "Gravity Gun",
-      "isForSale": true,
-      "price": 1099,
-      "userBasePriceInRobux": 1099,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 568380435,
-        "name": "Sunfruit Studios",
-        "deprecatedId": 11319500019
-      },
-      "displayName": "Gravity Gun",
-      "displayDescription": "Weapon: Grab and fire. Yours in every run.",
-      "displayIconImageAssetId": 130492385621799,
-      "created": "2026-12-13T01:26:56.644Z",
-      "updated": "2026-12-13T01:38:01.239Z"
-    },
-    {
       "id": 2128723986,
       "productId": 3750978840,
       "name": "Revolver",
@@ -206,6 +225,27 @@
       "updated": "2026-12-24T00:28:57.189Z"
     },
     {
+      "id": 2120728891,
+      "productId": 3744550226,
+      "name": "Gravity Gun",
+      "isForSale": true,
+      "price": 1099,
+      "userBasePriceInRobux": 1099,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 568380435,
+        "name": "Sunfruit Studios",
+        "deprecatedId": 11319500019
+      },
+      "displayName": "Gravity Gun",
+      "displayDescription": "Weapon: Grab and fire. Yours in every run.",
+      "displayIconImageAssetId": 130492385621799,
+      "created": "2026-12-13T01:26:56.644Z",
+      "updated": "2026-12-13T01:38:01.239Z"
+    },
+    {
       "id": 2122354603,
       "productId": 3744550167,
       "name": "Sledgehammer",
@@ -225,27 +265,6 @@
       "displayIconImageAssetId": 129498088344502,
       "created": "2026-12-13T01:26:52.976Z",
       "updated": "2026-12-13T01:38:02.353Z"
-    },
-    {
-      "id": 2120554809,
-      "productId": 3744550145,
-      "name": "Werewolf",
-      "isForSale": true,
-      "price": 999,
-      "userBasePriceInRobux": 999,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 568380435,
-        "name": "Sunfruit Studios",
-        "deprecatedId": 11319500019
-      },
-      "displayName": "Werewolf",
-      "displayDescription": "Fighter: rage and the Full Moon power. Yours for good.",
-      "displayIconImageAssetId": 110286726032129,
-      "created": "2026-12-13T01:26:51.819Z",
-      "updated": "2026-12-13T01:38:02.744Z"
     },
     {
       "id": 2132641856,
@@ -290,6 +309,27 @@
       "updated": "2026-12-24T00:28:57.914Z"
     },
     {
+      "id": 2120554809,
+      "productId": 3744550145,
+      "name": "Werewolf",
+      "isForSale": true,
+      "price": 999,
+      "userBasePriceInRobux": 999,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 568380435,
+        "name": "Sunfruit Studios",
+        "deprecatedId": 11319500019
+      },
+      "displayName": "Werewolf",
+      "displayDescription": "Fighter: rage and the Full Moon power. Yours for good.",
+      "displayIconImageAssetId": 110286726032129,
+      "created": "2026-12-13T01:26:51.819Z",
+      "updated": "2026-12-13T01:38:02.744Z"
+    },
+    {
       "id": 2129079713,
       "productId": 3750978941,
       "name": "The Butcher",
@@ -309,27 +349,6 @@
       "displayIconImageAssetId": 135988687445000,
       "created": "2026-12-24T00:05:39.621Z",
       "updated": "2026-12-24T00:28:58.273Z"
-    },
-    {
-      "id": 2121503001,
-      "productId": 3744550099,
-      "name": "Cyborg",
-      "isForSale": true,
-      "price": 199,
-      "userBasePriceInRobux": 199,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 568380435,
-        "name": "Sunfruit Studios",
-        "deprecatedId": 11319500019
-      },
-      "displayName": "Cyborg",
-      "displayDescription": "Fighter: robot claw and the Laser Sweep power. Yours for good.",
-      "displayIconImageAssetId": 123433189722010,
-      "created": "2026-12-13T01:26:49.368Z",
-      "updated": "2026-12-13T01:38:03.513Z"
     },
     {
       "id": 2129765845,
@@ -372,6 +391,27 @@
       "displayIconImageAssetId": 78472539701186,
       "created": "2026-12-24T00:05:23.679Z",
       "updated": "2026-12-24T00:28:56.841Z"
+    },
+    {
+      "id": 2121503001,
+      "productId": 3744550099,
+      "name": "Cyborg",
+      "isForSale": true,
+      "price": 199,
+      "userBasePriceInRobux": 199,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 568380435,
+        "name": "Sunfruit Studios",
+        "deprecatedId": 11319500019
+      },
+      "displayName": "Cyborg",
+      "displayDescription": "Fighter: robot claw and the Laser Sweep power. Yours for good.",
+      "displayIconImageAssetId": 123433189722010,
+      "created": "2026-12-13T01:26:49.368Z",
+      "updated": "2026-12-13T01:38:03.513Z"
     },
     {
       "id": 2132962258,
@@ -506,27 +546,6 @@
         "updated": "2026-12-24T00:28:58.996Z"
       },
       {
-        "id": 2120656800,
-        "productId": 3744550201,
-        "name": "Flamethrower",
-        "isForSale": true,
-        "price": 399,
-        "userBasePriceInRobux": 399,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 568380435,
-          "name": "Sunfruit Studios",
-          "deprecatedId": 11319500019
-        },
-        "displayName": "Flamethrower",
-        "displayDescription": "Weapon: Burn, sets them on fire. Yours in every run.",
-        "displayIconImageAssetId": 88658863435979,
-        "created": "2026-12-13T01:26:55.353Z",
-        "updated": "2026-12-13T01:38:01.603Z"
-      },
-      {
         "id": 2133006302,
         "productId": 3750979124,
         "name": "Thunder Hammer",
@@ -567,6 +586,27 @@
         "displayIconImageAssetId": 92022761751077,
         "created": "2026-12-13T01:26:54.128Z",
         "updated": "2026-12-13T01:38:01.979Z"
+      },
+      {
+        "id": 2120656800,
+        "productId": 3744550201,
+        "name": "Flamethrower",
+        "isForSale": true,
+        "price": 399,
+        "userBasePriceInRobux": 399,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 568380435,
+          "name": "Sunfruit Studios",
+          "deprecatedId": 11319500019
+        },
+        "displayName": "Flamethrower",
+        "displayDescription": "Weapon: Burn, sets them on fire. Yours in every run.",
+        "displayIconImageAssetId": 88658863435979,
+        "created": "2026-12-13T01:26:55.353Z",
+        "updated": "2026-12-13T01:38:01.603Z"
       },
       {
         "id": 2130829616,
@@ -611,27 +651,6 @@
         "updated": "2026-12-24T00:28:58.636Z"
       },
       {
-        "id": 2120728891,
-        "productId": 3744550226,
-        "name": "Gravity Gun",
-        "isForSale": true,
-        "price": 1099,
-        "userBasePriceInRobux": 1099,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 568380435,
-          "name": "Sunfruit Studios",
-          "deprecatedId": 11319500019
-        },
-        "displayName": "Gravity Gun",
-        "displayDescription": "Weapon: Grab and fire. Yours in every run.",
-        "displayIconImageAssetId": 130492385621799,
-        "created": "2026-12-13T01:26:56.644Z",
-        "updated": "2026-12-13T01:38:01.239Z"
-      },
-      {
         "id": 2128723986,
         "productId": 3750978840,
         "name": "Revolver",
@@ -653,6 +672,27 @@
         "updated": "2026-12-24T00:28:57.189Z"
       },
       {
+        "id": 2120728891,
+        "productId": 3744550226,
+        "name": "Gravity Gun",
+        "isForSale": true,
+        "price": 1099,
+        "userBasePriceInRobux": 1099,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 568380435,
+          "name": "Sunfruit Studios",
+          "deprecatedId": 11319500019
+        },
+        "displayName": "Gravity Gun",
+        "displayDescription": "Weapon: Grab and fire. Yours in every run.",
+        "displayIconImageAssetId": 130492385621799,
+        "created": "2026-12-13T01:26:56.644Z",
+        "updated": "2026-12-13T01:38:01.239Z"
+      },
+      {
         "id": 2122354603,
         "productId": 3744550167,
         "name": "Sledgehammer",
@@ -672,27 +712,6 @@
         "displayIconImageAssetId": 129498088344502,
         "created": "2026-12-13T01:26:52.976Z",
         "updated": "2026-12-13T01:38:02.353Z"
-      },
-      {
-        "id": 2120554809,
-        "productId": 3744550145,
-        "name": "Werewolf",
-        "isForSale": true,
-        "price": 999,
-        "userBasePriceInRobux": 999,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 568380435,
-          "name": "Sunfruit Studios",
-          "deprecatedId": 11319500019
-        },
-        "displayName": "Werewolf",
-        "displayDescription": "Fighter: rage and the Full Moon power. Yours for good.",
-        "displayIconImageAssetId": 110286726032129,
-        "created": "2026-12-13T01:26:51.819Z",
-        "updated": "2026-12-13T01:38:02.744Z"
       },
       {
         "id": 2132641856,
@@ -737,6 +756,27 @@
         "updated": "2026-12-24T00:28:57.914Z"
       },
       {
+        "id": 2120554809,
+        "productId": 3744550145,
+        "name": "Werewolf",
+        "isForSale": true,
+        "price": 999,
+        "userBasePriceInRobux": 999,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 568380435,
+          "name": "Sunfruit Studios",
+          "deprecatedId": 11319500019
+        },
+        "displayName": "Werewolf",
+        "displayDescription": "Fighter: rage and the Full Moon power. Yours for good.",
+        "displayIconImageAssetId": 110286726032129,
+        "created": "2026-12-13T01:26:51.819Z",
+        "updated": "2026-12-13T01:38:02.744Z"
+      },
+      {
         "id": 2129079713,
         "productId": 3750978941,
         "name": "The Butcher",
@@ -756,27 +796,6 @@
         "displayIconImageAssetId": 135988687445000,
         "created": "2026-12-24T00:05:39.621Z",
         "updated": "2026-12-24T00:28:58.273Z"
-      },
-      {
-        "id": 2121503001,
-        "productId": 3744550099,
-        "name": "Cyborg",
-        "isForSale": true,
-        "price": 199,
-        "userBasePriceInRobux": 199,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 568380435,
-          "name": "Sunfruit Studios",
-          "deprecatedId": 11319500019
-        },
-        "displayName": "Cyborg",
-        "displayDescription": "Fighter: robot claw and the Laser Sweep power. Yours for good.",
-        "displayIconImageAssetId": 123433189722010,
-        "created": "2026-12-13T01:26:49.368Z",
-        "updated": "2026-12-13T01:38:03.513Z"
       },
       {
         "id": 2129765845,
@@ -819,6 +838,27 @@
         "displayIconImageAssetId": 78472539701186,
         "created": "2026-12-24T00:05:23.679Z",
         "updated": "2026-12-24T00:28:56.841Z"
+      },
+      {
+        "id": 2121503001,
+        "productId": 3744550099,
+        "name": "Cyborg",
+        "isForSale": true,
+        "price": 199,
+        "userBasePriceInRobux": 199,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 568380435,
+          "name": "Sunfruit Studios",
+          "deprecatedId": 11319500019
+        },
+        "displayName": "Cyborg",
+        "displayDescription": "Fighter: robot claw and the Laser Sweep power. Yours for good.",
+        "displayIconImageAssetId": 123433189722010,
+        "created": "2026-12-13T01:26:49.368Z",
+        "updated": "2026-12-13T01:38:03.513Z"
       },
       {
         "id": 2132962258,

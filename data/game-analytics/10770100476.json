@@ -1,42 +1,61 @@
 {
   "schema_version": 1,
   "universe_id": 10770100476,
-  "checked_at": "2026-12-30T02:03:41Z",
+  "checked_at": "2026-12-30T09:42:07Z",
   "chart_entry": {
     "universe_id": 10770100476,
     "name": "🌍 Grow a Planet",
-    "playing": 1865,
+    "playing": 1836,
     "root_place_id": 123467409844694,
-    "creator": "",
-    "visits": null,
+    "creator": "Impulsion",
+    "visits": 3607173,
     "icon_url": "https://tr.rbxcdn.com/180DAY-5a4e1ee9e2b2a9eae9345b39f8886f4f/150/150/Image/Png/noFilter",
-    "rank_change": -3,
-    "rank": 71
+    "rank_change": -6,
+    "rank": 77
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10770100476,
+    "rootPlaceId": 123467409844694,
+    "name": "🌍 Grow a Planet",
+    "description": "🌍 From a tiny rock to an entire living world!\n\nCreate your own planet and watch it evolve from a lifeless rock into a thriving world filled with life, dinosaurs, civilisations and futuristic technology!\n\n☄️ Collect meteorites and grow your planet.\n🌋 Form mountains, volcanoes, oceans and atmospheres.\n🧬 Discover unique species and rare mutations.\n🦕 Evolve dinosaurs and incredible prehistoric creatures.\n🏙️ Watch civilisations rise and reach for the stars.\n🌌 Discover rare astronomical events.\n🤝 Visit your friends' planets and help each other grow.\n✨ Customise your world and make it truly yours.\n\nEvery planet is different. What will yours become?\n\n💤 Your planet continues evolving while you're away. Come back to discover what happened!\n\n👍 Like and favourite the game to support future updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 3533327,
+      "name": "Impulsion",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 1849,
+    "visits": 3607173,
+    "maxPlayers": 8,
+    "created": "2026-10-10T01:49:28.991Z",
+    "updated": "2026-12-30T08:37:41.966Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Idle",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 25652,
+    "canonicalUrlPath": "/games/123467409844694/Grow-a-Planet",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": null,
   "passes": [
-    {
-      "id": 2123820492,
-      "productId": 3746304845,
-      "name": "Double Resources",
-      "isForSale": true,
-      "price": 249,
-      "userBasePriceInRobux": 249,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3533327,
-        "name": "Impulsion",
-        "deprecatedId": 413969324
-      },
-      "displayName": "Double Resources",
-      "displayDescription": "Doubles the Matter, Water, Bioenergy and Knowledge you gather, while you play and while you are away. Boosts add on top. Yours for ever.",
-      "displayIconImageAssetId": 82220301262779,
-      "created": "2026-12-15T15:02:31.69Z",
-      "updated": "2026-12-15T15:05:38.903Z"
-    },
     {
       "id": 2132121000,
       "productId": 3747751348,
@@ -59,12 +78,12 @@
       "updated": "2026-12-22T16:48:53.621Z"
     },
     {
-      "id": 2120765897,
-      "productId": 3745019603,
-      "name": "Gravity Magnet",
+      "id": 2123820492,
+      "productId": 3746304845,
+      "name": "Double Resources",
       "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
+      "price": 249,
+      "userBasePriceInRobux": 249,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -73,11 +92,11 @@
         "name": "Impulsion",
         "deprecatedId": 413969324
       },
-      "displayName": "Gravity Magnet",
-      "displayDescription": "Your planet pulls in nearby meteorites by itself while you play, so you gather even when your hands are busy. Yours for ever.",
-      "displayIconImageAssetId": 121394528222717,
-      "created": "2026-12-13T16:01:05.822Z",
-      "updated": "2026-12-13T16:01:05.822Z"
+      "displayName": "Double Resources",
+      "displayDescription": "Doubles the Matter, Water, Bioenergy and Knowledge you gather, while you play and while you are away. Boosts add on top. Yours for ever.",
+      "displayIconImageAssetId": 82220301262779,
+      "created": "2026-12-15T15:02:31.69Z",
+      "updated": "2026-12-15T15:05:38.903Z"
     },
     {
       "id": 2121146186,
@@ -99,6 +118,27 @@
       "displayIconImageAssetId": 129751650622085,
       "created": "2026-12-15T15:03:18.717Z",
       "updated": "2026-12-15T15:05:41.621Z"
+    },
+    {
+      "id": 2120765897,
+      "productId": 3745019603,
+      "name": "Gravity Magnet",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3533327,
+        "name": "Impulsion",
+        "deprecatedId": 413969324
+      },
+      "displayName": "Gravity Magnet",
+      "displayDescription": "Your planet pulls in nearby meteorites by itself while you play, so you gather even when your hands are busy. Yours for ever.",
+      "displayIconImageAssetId": 121394528222717,
+      "created": "2026-12-13T16:01:05.822Z",
+      "updated": "2026-12-13T16:01:05.822Z"
     },
     {
       "id": 2121179941,
@@ -269,27 +309,6 @@
       "updated": "2026-12-22T16:48:50.495Z"
     },
     {
-      "id": 2111456997,
-      "productId": 3740602381,
-      "name": "Planet Customisation Pack",
-      "isForSale": true,
-      "price": 149,
-      "userBasePriceInRobux": 149,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 3533327,
-        "name": "Impulsion",
-        "deprecatedId": 413969324
-      },
-      "displayName": "Planet Customisation Pack",
-      "displayDescription": "Make your planet truly yours. Three decorative rings, three glows, three orbital trails and three companions to mix and match in the Wardrobe. Yours for ever.",
-      "displayIconImageAssetId": 86364260351586,
-      "created": "2026-12-06T09:35:26.887Z",
-      "updated": "2026-12-13T12:35:24.144Z"
-    },
-    {
       "id": 2108037216,
       "productId": 3740602407,
       "name": "Cosmic Themes",
@@ -309,6 +328,27 @@
       "displayIconImageAssetId": 115004712175831,
       "created": "2026-12-06T09:35:34.735Z",
       "updated": "2026-12-13T12:35:25.142Z"
+    },
+    {
+      "id": 2111456997,
+      "productId": 3740602381,
+      "name": "Planet Customisation Pack",
+      "isForSale": true,
+      "price": 149,
+      "userBasePriceInRobux": 149,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 3533327,
+        "name": "Impulsion",
+        "deprecatedId": 413969324
+      },
+      "displayName": "Planet Customisation Pack",
+      "displayDescription": "Make your planet truly yours. Three decorative rings, three glows, three orbital trails and three companions to mix and match in the Wardrobe. Yours for ever.",
+      "displayIconImageAssetId": 86364260351586,
+      "created": "2026-12-06T09:35:26.887Z",
+      "updated": "2026-12-13T12:35:24.144Z"
     },
     {
       "id": 2123922277,
@@ -464,27 +504,6 @@
   "passes_response": {
     "gamePasses": [
       {
-        "id": 2123820492,
-        "productId": 3746304845,
-        "name": "Double Resources",
-        "isForSale": true,
-        "price": 249,
-        "userBasePriceInRobux": 249,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3533327,
-          "name": "Impulsion",
-          "deprecatedId": 413969324
-        },
-        "displayName": "Double Resources",
-        "displayDescription": "Doubles the Matter, Water, Bioenergy and Knowledge you gather, while you play and while you are away. Boosts add on top. Yours for ever.",
-        "displayIconImageAssetId": 82220301262779,
-        "created": "2026-12-15T15:02:31.69Z",
-        "updated": "2026-12-15T15:05:38.903Z"
-      },
-      {
         "id": 2132121000,
         "productId": 3747751348,
         "name": "Ultimate Christmas Bundle",
@@ -506,12 +525,12 @@
         "updated": "2026-12-22T16:48:53.621Z"
       },
       {
-        "id": 2120765897,
-        "productId": 3745019603,
-        "name": "Gravity Magnet",
+        "id": 2123820492,
+        "productId": 3746304845,
+        "name": "Double Resources",
         "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
+        "price": 249,
+        "userBasePriceInRobux": 249,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -520,11 +539,11 @@
           "name": "Impulsion",
           "deprecatedId": 413969324
         },
-        "displayName": "Gravity Magnet",
-        "displayDescription": "Your planet pulls in nearby meteorites by itself while you play, so you gather even when your hands are busy. Yours for ever.",
-        "displayIconImageAssetId": 121394528222717,
-        "created": "2026-12-13T16:01:05.822Z",
-        "updated": "2026-12-13T16:01:05.822Z"
+        "displayName": "Double Resources",
+        "displayDescription": "Doubles the Matter, Water, Bioenergy and Knowledge you gather, while you play and while you are away. Boosts add on top. Yours for ever.",
+        "displayIconImageAssetId": 82220301262779,
+        "created": "2026-12-15T15:02:31.69Z",
+        "updated": "2026-12-15T15:05:38.903Z"
       },
       {
         "id": 2121146186,
@@ -546,6 +565,27 @@
         "displayIconImageAssetId": 129751650622085,
         "created": "2026-12-15T15:03:18.717Z",
         "updated": "2026-12-15T15:05:41.621Z"
+      },
+      {
+        "id": 2120765897,
+        "productId": 3745019603,
+        "name": "Gravity Magnet",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3533327,
+          "name": "Impulsion",
+          "deprecatedId": 413969324
+        },
+        "displayName": "Gravity Magnet",
+        "displayDescription": "Your planet pulls in nearby meteorites by itself while you play, so you gather even when your hands are busy. Yours for ever.",
+        "displayIconImageAssetId": 121394528222717,
+        "created": "2026-12-13T16:01:05.822Z",
+        "updated": "2026-12-13T16:01:05.822Z"
       },
       {
         "id": 2121179941,
@@ -716,27 +756,6 @@
         "updated": "2026-12-22T16:48:50.495Z"
       },
       {
-        "id": 2111456997,
-        "productId": 3740602381,
-        "name": "Planet Customisation Pack",
-        "isForSale": true,
-        "price": 149,
-        "userBasePriceInRobux": 149,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 3533327,
-          "name": "Impulsion",
-          "deprecatedId": 413969324
-        },
-        "displayName": "Planet Customisation Pack",
-        "displayDescription": "Make your planet truly yours. Three decorative rings, three glows, three orbital trails and three companions to mix and match in the Wardrobe. Yours for ever.",
-        "displayIconImageAssetId": 86364260351586,
-        "created": "2026-12-06T09:35:26.887Z",
-        "updated": "2026-12-13T12:35:24.144Z"
-      },
-      {
         "id": 2108037216,
         "productId": 3740602407,
         "name": "Cosmic Themes",
@@ -756,6 +775,27 @@
         "displayIconImageAssetId": 115004712175831,
         "created": "2026-12-06T09:35:34.735Z",
         "updated": "2026-12-13T12:35:25.142Z"
+      },
+      {
+        "id": 2111456997,
+        "productId": 3740602381,
+        "name": "Planet Customisation Pack",
+        "isForSale": true,
+        "price": 149,
+        "userBasePriceInRobux": 149,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 3533327,
+          "name": "Impulsion",
+          "deprecatedId": 413969324
+        },
+        "displayName": "Planet Customisation Pack",
+        "displayDescription": "Make your planet truly yours. Three decorative rings, three glows, three orbital trails and three companions to mix and match in the Wardrobe. Yours for ever.",
+        "displayIconImageAssetId": 86364260351586,
+        "created": "2026-12-06T09:35:26.887Z",
+        "updated": "2026-12-13T12:35:24.144Z"
       },
       {
         "id": 2123922277,

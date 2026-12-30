@@ -1,42 +1,61 @@
 {
   "schema_version": 1,
   "universe_id": 10785898290,
-  "checked_at": "2026-12-30T02:02:01Z",
+  "checked_at": "2026-12-30T09:39:48Z",
   "chart_entry": {
     "universe_id": 10785898290,
     "name": "One Armed Drivers [ALPHA]",
-    "playing": 12142,
+    "playing": 19799,
     "root_place_id": 118491569200856,
-    "creator": "",
-    "visits": null,
+    "creator": "QualifiedGames",
+    "visits": 6628918,
     "icon_url": "https://tr.rbxcdn.com/180DAY-9c509b86bed9ee7e16e0efb20efcd7b4/150/150/Image/Png/noFilter",
-    "rank_change": 4,
-    "rank": 6
+    "rank_change": -1,
+    "rank": 7
   },
-  "robloxGame": null,
+  "robloxGame": {
+    "id": 10785898290,
+    "rootPlaceId": 118491569200856,
+    "name": "One Armed Drivers [ALPHA]",
+    "description": "It's time for a joy ride, be careful! The road looks very dangerous today...\n\n🚗 Avoid the traffic and other obstacles\n⛽Keep an eye on your fuel and upcoming stations\n⭐Upgrade your car and climb the leaderboard\n🫶 This game is best experienced with friends!\n\nGame inspired by Enviro-Bear 2000",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 33879112,
+      "name": "QualifiedGames",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 19799,
+    "visits": 6628918,
+    "maxPlayers": 25,
+    "created": "2026-12-12T16:35:59.997Z",
+    "updated": "2026-12-29T20:37:35.623Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Adventure",
+    "genre_l2": "",
+    "untranslated_genre_l1": "adventure",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 104450,
+    "canonicalUrlPath": "/games/118491569200856/One-Armed-Drivers",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  },
   "secondary": null,
   "passes": [
-    {
-      "id": 2123667002,
-      "productId": 3746580373,
-      "name": "Repair Hammer",
-      "isForSale": true,
-      "price": 79,
-      "userBasePriceInRobux": 79,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 33879112,
-        "name": "QualifiedGames",
-        "deprecatedId": 5574610730
-      },
-      "displayName": "Repair Hammer",
-      "displayDescription": "",
-      "displayIconImageAssetId": 115503715183262,
-      "created": "2026-12-16T02:42:21.95Z",
-      "updated": "2026-12-16T03:19:33.371Z"
-    },
     {
       "id": 2123960734,
       "productId": 3746580414,
@@ -57,6 +76,27 @@
       "displayIconImageAssetId": 125833013911732,
       "created": "2026-12-16T02:42:27.358Z",
       "updated": "2026-12-16T03:19:19.125Z"
+    },
+    {
+      "id": 2123667002,
+      "productId": 3746580373,
+      "name": "Repair Hammer",
+      "isForSale": true,
+      "price": 79,
+      "userBasePriceInRobux": 79,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 33879112,
+        "name": "QualifiedGames",
+        "deprecatedId": 5574610730
+      },
+      "displayName": "Repair Hammer",
+      "displayDescription": "",
+      "displayIconImageAssetId": 115503715183262,
+      "created": "2026-12-16T02:42:21.95Z",
+      "updated": "2026-12-16T03:19:33.371Z"
     }
   ],
   "errors": [
@@ -64,27 +104,6 @@
   ],
   "passes_response": {
     "gamePasses": [
-      {
-        "id": 2123667002,
-        "productId": 3746580373,
-        "name": "Repair Hammer",
-        "isForSale": true,
-        "price": 79,
-        "userBasePriceInRobux": 79,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 33879112,
-          "name": "QualifiedGames",
-          "deprecatedId": 5574610730
-        },
-        "displayName": "Repair Hammer",
-        "displayDescription": "",
-        "displayIconImageAssetId": 115503715183262,
-        "created": "2026-12-16T02:42:21.95Z",
-        "updated": "2026-12-16T03:19:33.371Z"
-      },
       {
         "id": 2123960734,
         "productId": 3746580414,
@@ -105,6 +124,27 @@
         "displayIconImageAssetId": 125833013911732,
         "created": "2026-12-16T02:42:27.358Z",
         "updated": "2026-12-16T03:19:19.125Z"
+      },
+      {
+        "id": 2123667002,
+        "productId": 3746580373,
+        "name": "Repair Hammer",
+        "isForSale": true,
+        "price": 79,
+        "userBasePriceInRobux": 79,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 33879112,
+          "name": "QualifiedGames",
+          "deprecatedId": 5574610730
+        },
+        "displayName": "Repair Hammer",
+        "displayDescription": "",
+        "displayIconImageAssetId": 115503715183262,
+        "created": "2026-12-16T02:42:21.95Z",
+        "updated": "2026-12-16T03:19:33.371Z"
       }
     ],
     "nextPageToken": ""
