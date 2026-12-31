@@ -1,61 +1,42 @@
 {
   "schema_version": 1,
   "universe_id": 10770755130,
-  "checked_at": "2026-12-30T09:39:52Z",
+  "checked_at": "2026-12-31T06:58:14Z",
   "chart_entry": {
     "universe_id": 10770755130,
     "name": "Moped Street Racing [BETA]",
-    "playing": 19366,
+    "playing": 24613,
     "root_place_id": 131614127560969,
     "creator": "Moped Street Racer",
-    "visits": 557362,
+    "visits": 1867322,
     "icon_url": "https://tr.rbxcdn.com/180DAY-a78cc4c63e4eb434def411099e37063a/150/150/Image/Png/noFilter",
     "rank_change": null,
-    "rank": 85
+    "rank": 65
   },
-  "robloxGame": {
-    "id": 10770755130,
-    "rootPlaceId": 131614127560969,
-    "name": "Moped Street Racing [BETA]",
-    "description": "MOPED STREET RACING\n\nVERSION: BETA\nFound a bug? Report it in our community server. Updates and sneak peeks are posted there too!\n\nPC Controls:\nGas / Brake: W / S\nSteer: A / D\nGear Up / Down: E / Q\nWheelie: T\nHand Clutch: Left Shift\nSuperman: F\nHeadlight: L\nHigh Beam: H\nSignal Left / Right: , / .\nHazard: N\nDouble Stand: Z\nFirst Person: V\nMouse Look: B\nMSR360 Camera: C (X to change angle)\nFree Cam: Shift + P\n\nController:\nGas / Brake: R2 / L2\nGear Up / Down: Y / X\nWheelie: R1\nSuperman: L3\nFirst Person: R3\nLights and Signals: D-pad\n\nMobile players get on-screen buttons for everything, and you can move and resize them in Settings.",
-    "sourceName": null,
-    "sourceDescription": null,
-    "creator": {
-      "id": 1061768892,
-      "name": "Moped Street Racer",
-      "type": "Group",
-      "isRNVAccount": false,
-      "hasVerifiedBadge": false
-    },
-    "price": null,
-    "allowedGearGenres": [
-      "All"
-    ],
-    "allowedGearCategories": [],
-    "isGenreEnforced": false,
-    "copyingAllowed": false,
-    "playing": 19366,
-    "visits": 557934,
-    "maxPlayers": 25,
-    "created": "2026-10-14T01:22:57.069Z",
-    "updated": "2026-12-30T08:18:13.957Z",
-    "studioAccessToApisAllowed": false,
-    "createVipServersAllowed": false,
-    "universeAvatarType": "MorphToR15",
-    "genre": "All",
-    "genre_l1": "Simulation",
-    "genre_l2": "Vehicle Sim",
-    "untranslated_genre_l1": "simulation",
-    "isAllGenre": true,
-    "isFavoritedByUser": false,
-    "favoritedCount": 2772,
-    "canonicalUrlPath": "/games/131614127560969/Moped-Street-Racing",
-    "isContentRestricted": false,
-    "isOfficiallyLicensed": false,
-    "isCommunityLicensed": false
-  },
+  "robloxGame": null,
   "secondary": null,
   "passes": [
+    {
+      "id": 2102022840,
+      "productId": 3737192612,
+      "name": "VIP",
+      "isForSale": true,
+      "price": 699,
+      "userBasePriceInRobux": 699,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 1061768892,
+        "name": "Moped Street Racer",
+        "deprecatedId": 11819089937
+      },
+      "displayName": "VIP",
+      "displayDescription": "Become a VIP!\r\n2x Money: every RM you earn in the game counts double\r\nGold VIP title over your head\r\nEntry to the VIP Room at the snooker hall\r\nPick which title to show in Settings > Title\r\nWorks on every server, forever\r\nAdmin gifts, codes, cash packs and the Paycheck are not doubled",
+      "displayIconImageAssetId": 89257064414958,
+      "created": "2026-11-28T07:40:05.327Z",
+      "updated": "2026-12-09T02:39:44.438Z"
+    },
     {
       "id": 2113275216,
       "productId": 3741849079,
@@ -78,12 +59,12 @@
       "updated": "2026-12-09T02:35:08.424Z"
     },
     {
-      "id": 2102022840,
-      "productId": 3737192612,
-      "name": "VIP",
-      "isForSale": true,
-      "price": 699,
-      "userBasePriceInRobux": 699,
+      "id": 2135051810,
+      "productId": 3756205039,
+      "name": "Advanced Stripe",
+      "isForSale": false,
+      "price": null,
+      "userBasePriceInRobux": 0,
       "priceDiscountDetails": [],
       "isOwned": false,
       "creator": {
@@ -92,11 +73,11 @@
         "name": "Moped Street Racer",
         "deprecatedId": 11819089937
       },
-      "displayName": "VIP",
-      "displayDescription": "Become a VIP!\r\n2x Money: every RM you earn in the game counts double\r\nGold VIP title over your head\r\nEntry to the VIP Room at the snooker hall\r\nPick which title to show in Settings > Title\r\nWorks on every server, forever\r\nAdmin gifts, codes, cash packs and the Paycheck are not doubled",
-      "displayIconImageAssetId": 89257064414958,
-      "created": "2026-11-28T07:40:05.327Z",
-      "updated": "2026-12-09T02:39:44.438Z"
+      "displayName": "Advanced Stripe",
+      "displayDescription": "Unlock the Advanced Stripe liveries for your bikes (garage > Paint > Livery). Works on every server, forever.",
+      "displayIconImageAssetId": 116561815259800,
+      "created": "2026-12-30T14:07:54.267Z",
+      "updated": "2026-12-30T15:43:29.152Z"
     },
     {
       "id": 2130487144,
@@ -336,6 +317,27 @@
   "passes_response": {
     "gamePasses": [
       {
+        "id": 2102022840,
+        "productId": 3737192612,
+        "name": "VIP",
+        "isForSale": true,
+        "price": 699,
+        "userBasePriceInRobux": 699,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 1061768892,
+          "name": "Moped Street Racer",
+          "deprecatedId": 11819089937
+        },
+        "displayName": "VIP",
+        "displayDescription": "Become a VIP!\r\n2x Money: every RM you earn in the game counts double\r\nGold VIP title over your head\r\nEntry to the VIP Room at the snooker hall\r\nPick which title to show in Settings > Title\r\nWorks on every server, forever\r\nAdmin gifts, codes, cash packs and the Paycheck are not doubled",
+        "displayIconImageAssetId": 89257064414958,
+        "created": "2026-11-28T07:40:05.327Z",
+        "updated": "2026-12-09T02:39:44.438Z"
+      },
+      {
         "id": 2113275216,
         "productId": 3741849079,
         "name": "2X Paycheck ",
@@ -357,12 +359,12 @@
         "updated": "2026-12-09T02:35:08.424Z"
       },
       {
-        "id": 2102022840,
-        "productId": 3737192612,
-        "name": "VIP",
-        "isForSale": true,
-        "price": 699,
-        "userBasePriceInRobux": 699,
+        "id": 2135051810,
+        "productId": 3756205039,
+        "name": "Advanced Stripe",
+        "isForSale": false,
+        "price": null,
+        "userBasePriceInRobux": 0,
         "priceDiscountDetails": [],
         "isOwned": false,
         "creator": {
@@ -371,11 +373,11 @@
           "name": "Moped Street Racer",
           "deprecatedId": 11819089937
         },
-        "displayName": "VIP",
-        "displayDescription": "Become a VIP!\r\n2x Money: every RM you earn in the game counts double\r\nGold VIP title over your head\r\nEntry to the VIP Room at the snooker hall\r\nPick which title to show in Settings > Title\r\nWorks on every server, forever\r\nAdmin gifts, codes, cash packs and the Paycheck are not doubled",
-        "displayIconImageAssetId": 89257064414958,
-        "created": "2026-11-28T07:40:05.327Z",
-        "updated": "2026-12-09T02:39:44.438Z"
+        "displayName": "Advanced Stripe",
+        "displayDescription": "Unlock the Advanced Stripe liveries for your bikes (garage > Paint > Livery). Works on every server, forever.",
+        "displayIconImageAssetId": 116561815259800,
+        "created": "2026-12-30T14:07:54.267Z",
+        "updated": "2026-12-30T15:43:29.152Z"
       },
       {
         "id": 2130487144,
