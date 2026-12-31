@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "universe_id": 10780320827,
-  "checked_at": "2026-12-31T15:33:40Z",
+  "checked_at": "2026-12-31T22:02:02Z",
   "chart_entry": {
     "universe_id": 10780320827,
-    "name": "[UPD 3.1] Ragdoll Prison",
-    "playing": 24948,
+    "name": "[NEW PRISON] Ragdoll Prison",
+    "playing": 22006,
     "root_place_id": 92528719214375,
     "creator": "Ragdoll Prison Game",
-    "visits": 49127240,
-    "icon_url": "https://tr.rbxcdn.com/180DAY-09bdf11a35f759d3ec61613fefccb5de/150/150/Image/Png/noFilter",
-    "rank_change": null,
-    "rank": 96
+    "visits": 49788011,
+    "icon_url": "https://tr.rbxcdn.com/180DAY-1f1b52a496127cb3e4760a82a2133489/150/150/Image/Png/noFilter",
+    "rank_change": 10,
+    "rank": 86
   },
   "robloxGame": null,
   "secondary": null,
@@ -500,6 +500,48 @@
       "updated": "2026-12-22T20:17:44.019Z"
     },
     {
+      "id": 2135123883,
+      "productId": 3756374433,
+      "name": "Army Pass",
+      "isForSale": true,
+      "price": 599,
+      "userBasePriceInRobux": 599,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 502476408,
+        "name": "Ragdoll Prison Game",
+        "deprecatedId": 12119731005
+      },
+      "displayName": "Army Pass",
+      "displayDescription": "Lead an army squad for good: convoys, Fort Point, the Badger, the Grizzly and the Condor helicopter.",
+      "displayIconImageAssetId": 72830891769381,
+      "created": "2026-12-30T18:13:55.239Z",
+      "updated": "2026-12-31T16:33:06.017Z"
+    },
+    {
+      "id": 2135303522,
+      "productId": 3756373930,
+      "name": "SWAT Pass",
+      "isForSale": true,
+      "price": 499,
+      "userBasePriceInRobux": 499,
+      "priceDiscountDetails": [],
+      "isOwned": false,
+      "creator": {
+        "creatorType": "Group",
+        "creatorId": 502476408,
+        "name": "Ragdoll Prison Game",
+        "deprecatedId": 12119731005
+      },
+      "displayName": "SWAT Pass",
+      "displayDescription": "Lead a SWAT squad for good: raids, the Most Wanted, the Bulwark ram truck and a helicopter.",
+      "displayIconImageAssetId": 119955326767620,
+      "created": "2026-12-30T18:13:19.32Z",
+      "updated": "2026-12-31T16:32:30.088Z"
+    },
+    {
       "id": 2135499341,
       "productId": 3756374852,
       "name": "Task Force Bundle",
@@ -519,48 +561,6 @@
       "displayIconImageAssetId": 130602462563890,
       "created": "2026-12-30T18:14:29.174Z",
       "updated": "2026-12-30T18:14:29.174Z"
-    },
-    {
-      "id": 2135123883,
-      "productId": 3756374433,
-      "name": "Army Pass",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 502476408,
-        "name": "Ragdoll Prison Game",
-        "deprecatedId": 12119731005
-      },
-      "displayName": "Army Pass",
-      "displayDescription": "Lead an army squad for good: convoys, Fort Point, the Badger, the Grizzly and the Condor helicopter.",
-      "displayIconImageAssetId": 72830891769381,
-      "created": "2026-12-30T18:13:55.239Z",
-      "updated": "2026-12-30T18:13:55.239Z"
-    },
-    {
-      "id": 2135303522,
-      "productId": 3756373930,
-      "name": "SWAT Pass",
-      "isForSale": false,
-      "price": null,
-      "userBasePriceInRobux": 0,
-      "priceDiscountDetails": [],
-      "isOwned": false,
-      "creator": {
-        "creatorType": "Group",
-        "creatorId": 502476408,
-        "name": "Ragdoll Prison Game",
-        "deprecatedId": 12119731005
-      },
-      "displayName": "SWAT Pass",
-      "displayDescription": "Lead a SWAT squad for good: raids, the Most Wanted, the Bulwark ram truck and a helicopter.",
-      "displayIconImageAssetId": 119955326767620,
-      "created": "2026-12-30T18:13:19.32Z",
-      "updated": "2026-12-30T18:13:19.32Z"
     },
     {
       "id": 2125140067,
@@ -1094,6 +1094,48 @@
         "updated": "2026-12-22T20:17:44.019Z"
       },
       {
+        "id": 2135123883,
+        "productId": 3756374433,
+        "name": "Army Pass",
+        "isForSale": true,
+        "price": 599,
+        "userBasePriceInRobux": 599,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 502476408,
+          "name": "Ragdoll Prison Game",
+          "deprecatedId": 12119731005
+        },
+        "displayName": "Army Pass",
+        "displayDescription": "Lead an army squad for good: convoys, Fort Point, the Badger, the Grizzly and the Condor helicopter.",
+        "displayIconImageAssetId": 72830891769381,
+        "created": "2026-12-30T18:13:55.239Z",
+        "updated": "2026-12-31T16:33:06.017Z"
+      },
+      {
+        "id": 2135303522,
+        "productId": 3756373930,
+        "name": "SWAT Pass",
+        "isForSale": true,
+        "price": 499,
+        "userBasePriceInRobux": 499,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 502476408,
+          "name": "Ragdoll Prison Game",
+          "deprecatedId": 12119731005
+        },
+        "displayName": "SWAT Pass",
+        "displayDescription": "Lead a SWAT squad for good: raids, the Most Wanted, the Bulwark ram truck and a helicopter.",
+        "displayIconImageAssetId": 119955326767620,
+        "created": "2026-12-30T18:13:19.32Z",
+        "updated": "2026-12-31T16:32:30.088Z"
+      },
+      {
         "id": 2135499341,
         "productId": 3756374852,
         "name": "Task Force Bundle",
@@ -1113,48 +1155,6 @@
         "displayIconImageAssetId": 130602462563890,
         "created": "2026-12-30T18:14:29.174Z",
         "updated": "2026-12-30T18:14:29.174Z"
-      },
-      {
-        "id": 2135123883,
-        "productId": 3756374433,
-        "name": "Army Pass",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 502476408,
-          "name": "Ragdoll Prison Game",
-          "deprecatedId": 12119731005
-        },
-        "displayName": "Army Pass",
-        "displayDescription": "Lead an army squad for good: convoys, Fort Point, the Badger, the Grizzly and the Condor helicopter.",
-        "displayIconImageAssetId": 72830891769381,
-        "created": "2026-12-30T18:13:55.239Z",
-        "updated": "2026-12-30T18:13:55.239Z"
-      },
-      {
-        "id": 2135303522,
-        "productId": 3756373930,
-        "name": "SWAT Pass",
-        "isForSale": false,
-        "price": null,
-        "userBasePriceInRobux": 0,
-        "priceDiscountDetails": [],
-        "isOwned": false,
-        "creator": {
-          "creatorType": "Group",
-          "creatorId": 502476408,
-          "name": "Ragdoll Prison Game",
-          "deprecatedId": 12119731005
-        },
-        "displayName": "SWAT Pass",
-        "displayDescription": "Lead a SWAT squad for good: raids, the Most Wanted, the Bulwark ram truck and a helicopter.",
-        "displayIconImageAssetId": 119955326767620,
-        "created": "2026-12-30T18:13:19.32Z",
-        "updated": "2026-12-30T18:13:19.32Z"
       },
       {
         "id": 2125140067,
